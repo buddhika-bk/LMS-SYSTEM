@@ -1,0 +1,166 @@
+name: ganitha-lms
+
+x-laravel-image: &laravel-image
+  image: ganitha-laravel:local
+  build:
+    context: .
+    dockerfile: infra/docker/api.Dockerfile
+
+x-laravel-env: &laravel-env
+  APP_NAME: Ganitha Mithura
+  APP_ENV: local
+  APP_DEBUG: "false"
+  APP_KEY: ${APP_KEY:?Create .env.compose using infra/docker/New-LocalEnvironment.ps1}
+  APP_URL: http://localhost:${WEB_PORT:-8080}
+  LOG_CHANNEL: stderr
+  DB_CONNECTION: mysql
+  DB_HOST: mysql
+  DB_PORT: "3306"
+  DB_DATABASE: ganitha
+  DB_USERNAME: ganitha_app
+  DB_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in .env.compose}
+  CACHE_STORE: redis
+  SESSION_DRIVER: database
+  SESSION_ENCRYPT: "true"
+  SESSION_SECURE_COOKIE: "false"
+  SESSION_HTTP_ONLY: "true"
+  SESSION_SAME_SITE: lax
+  QUEUE_CONNECTION: redis
+  REDIS_CLIENT: phpredis
+  REDIS_HOST: redis
+  REDIS_QUEUE_RETRY_AFTER: "150"
+  PRIVATE_UPLOAD_DISK: local
+  MAIL_MAILER: log
+  AI_SERVICE_URL: http://ai:8000
+  AI_SERVICE_TOKEN: ${AI_SERVICE_TOKEN:?Set AI_SERVICE_TOKEN in .env.compose}
+  GAME_ENABLED: ${GAME_ENABLED:-false}
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: infra/docker/web.Dockerfile
+    ports:
+      - "127.0.0.1:${WEB_PORT:-8080}:80"
+    depends_on:
+      api:
+        condition: service_healthy
+    networks: [web]
+    healthcheck:
+      test: [CMD-SHELL, 'wget -q -O /dev/null http://127.0.0.1/ && wget -q -O /dev/null http://127.0.0.1/up']
+      interval: 15s
+      timeout: 5s
+      retries: 4
+
+  api:
+    <<: *laravel-image
+    environment: *laravel-env
+    volumes:
+      - private-uploads:/var/www/html/storage/app/private
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      ai:
+        condition: service_healthy
+    networks: [web, data, ai]
+    healthcheck:
+      test: [CMD, php, -r, "exit(@fsockopen('127.0.0.1', 9000) !== false ? 0 : 1);"]
+      interval: 10s
+      timeout: 5s
+      retries: 4
+
+  migrate:
+    <<: *laravel-image
+    environment: *laravel-env
+    command: [php, artisan, migrate, --force]
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks: [data]
+
+  queue:
+    <<: *laravel-image
+    environment: *laravel-env
+    command: [php, artisan, 'queue:work', --tries=3, --timeout=120, --sleep=2]
+    stop_grace_period: 125s
+    restart: unless-stopped
+    volumes:
+      - private-uploads:/var/www/html/storage/app/private
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      ai:
+        condition: service_healthy
+    networks: [data, ai]
+
+  scheduler:
+    <<: *laravel-image
+    environment: *laravel-env
+    command: [php, artisan, 'schedule:work']
+    restart: unless-stopped
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    networks: [data]
+
+  ai:
+    build:
+      context: ./apps/ai-service
+    environment:
+      AI_SERVICE_TOKEN: ${AI_SERVICE_TOKEN:?Set AI_SERVICE_TOKEN in .env.compose}
+      PYTHONDONTWRITEBYTECODE: "1"
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
+    mem_limit: 512m
+    networks: [ai]
+    healthcheck:
+      test: [CMD, python, -c, "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health', timeout=3).close()"]
+      interval: 15s
+      timeout: 5s
+      retries: 4
+      start_period: 10s
+
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: ganitha
+      MYSQL_USER: ganitha_app
+      MYSQL_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in .env.compose}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Set MYSQL_ROOT_PASSWORD in .env.compose}
+    command: [--character-set-server=utf8mb4, --collation-server=utf8mb4_0900_ai_ci]
+    volumes:
+      - mysql-data:/var/lib/mysql
+    networks: [data]
+    healthcheck:
+      test: [CMD-SHELL, 'MYSQL_PWD="$$MYSQL_PASSWORD" mysql --protocol=TCP -h 127.0.0.1 -u "$$MYSQL_USER" "$$MYSQL_DATABASE" -e "SELECT 1" >/dev/null']
+      interval: 5s
+      timeout: 5s
+      retries: 24
+      start_period: 20s
+
+  redis:
+    image: redis:7-alpine
+    command: [redis-server, --appendonly, "yes"]
+    volumes:
+      - redis-data:/data
+    networks: [data]
+    healthcheck:
+      test: [CMD, redis-cli, ping]
+      interval: 5s
+      timeout: 3s
+      retries: 6
+
+networks:
+  web:
+  data:
+    internal: true
+  ai:
+    internal: true
+
+volumes:
+  mysql-data:
+  redis-data:
+  private-uploads:

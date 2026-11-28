@@ -1,0 +1,95 @@
+name: Platform checks
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/web
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: apps/web/package-lock.json
+      - run: npm ci
+      - run: npm run build
+
+  api:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/api
+    services:
+      mysql:
+        image: mysql:8.4
+        env:
+          MYSQL_ROOT_PASSWORD: ephemeral-test-root
+          MYSQL_DATABASE: ganitha_test
+          MYSQL_USER: ganitha_test
+          MYSQL_PASSWORD: ephemeral-test-password
+        ports:
+          - '3306:3306'
+        options: >-
+          --health-cmd="mysqladmin ping --protocol=TCP -h 127.0.0.1"
+          --health-interval=5s
+          --health-timeout=5s
+          --health-retries=24
+    steps:
+      - uses: actions/checkout@v5
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: mbstring, pdo_mysql, pdo_sqlite
+          coverage: none
+          tools: composer:v2
+      - run: composer install --no-interaction --prefer-dist --no-progress
+      - run: |
+          cp .env.example .env
+          php artisan key:generate
+      - run: php artisan test
+        env:
+          DB_CONNECTION: sqlite
+          DB_DATABASE: ':memory:'
+      - run: |
+          php artisan migrate --force
+          php artisan migrate:rollback --force
+        env:
+          DB_CONNECTION: mysql
+          DB_HOST: '127.0.0.1'
+          DB_PORT: '3306'
+          DB_DATABASE: ganitha_test
+          DB_USERNAME: ganitha_test
+          DB_PASSWORD: ephemeral-test-password
+
+  ai:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/ai-service
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: apps/ai-service/requirements.txt
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+
+  compose:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: docker compose config --quiet
+        env:
+          APP_KEY: local-validation-placeholder
+          DB_PASSWORD: local-validation-placeholder
+          MYSQL_ROOT_PASSWORD: local-validation-placeholder
+          AI_SERVICE_TOKEN: local-validation-placeholder

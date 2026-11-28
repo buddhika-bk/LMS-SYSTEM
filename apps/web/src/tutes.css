@@ -1,0 +1,58 @@
+.tute-progress {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+.tute-progress-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 9px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.tute-progress-label strong { color: var(--ink); }
+.tute-list { display: grid; gap: 10px; }
+.tute-list .item-row { min-height: 83px; }
+.tute-list .row-copy { display: grid; gap: 3px; }
+.tute-list .row-copy > strong { font-size: 14px; overflow-wrap: anywhere; }
+.tute-list .tute-done { color: var(--blue-dark); font-weight: 750; }
+.tute-list .tute-progress { flex: 0 1 235px; }
+.tute-lesson-progress { width: min(100%, 340px); margin-top: 8px; }
+.tute-filters { width: min(100%, 340px); margin-bottom: 15px; }
+.tute-details { display: grid; gap: 16px; }
+.tute-overview { display: grid; gap: 12px; }
+.tute-overview .tute-progress { width: min(100%, 440px); }
+.tute-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.tute-workspace {
+  display: grid;
+  grid-template-columns: minmax(180px, .55fr) minmax(0, 1.45fr);
+  align-items: start;
+  gap: 15px;
+}
+.tute-exercise-picker {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(44px, 1fr));
+  gap: 7px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.tute-exercise-picker .button { width: 100%; padding: 6px 2px; gap: 2px; }
+.tute-exercise-picker .is-submitted:not([aria-current]) { color: var(--ink); border-color: var(--edge); background: var(--soft-blue); }
+.tute-file-note { color: var(--muted); font-size: 12px; }
+.tute-date { font-size: 11px; color: var(--muted); }
+.tute-student-list .item-row { box-shadow: none; }
+.tute-student-list .item-row + .item-row { margin-top: 8px; }
+.tute-student-list .row-copy { display: grid; gap: 5px; }
+.tute-student-list a[aria-current] { background: var(--soft-blue); border-color: var(--blue); }
+.tute-reader { min-width: 0; }
+.tute-reader .preserve { color: var(--ink); }
+
+@media (max-width: 700px) {
+  .tute-workspace { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .tute-list .item-row { flex-wrap: wrap; }
+  .tute-list .tute-progress { flex-basis: 100%; order: 1; }
+}

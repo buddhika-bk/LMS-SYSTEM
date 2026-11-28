@@ -1,0 +1,374 @@
+import { useLanguage, type Locale, type Theme } from './language'
+import { useCallback, useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react'
+import { Link, NavLink, Navigate, Route, Routes, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
+import { api, ApiError, type Role, type User, type Workspace } from './api'
+import { displayWorkspace } from './demo-language'
+import { Assessments, Audit, Classes, ParentHome, ParentSettings, QuestionBank, Reviews, roleLabels, StaffHome, Users } from './management'
+import { TeacherLessonFiles } from './lesson-files'
+import { Messages } from './messages'
+import { Profile, ProfileAvatar } from './profile'
+import { LearnerProgress, PracticeAttempt, PracticeList, StudentHome, TopicLesson, Topics, Tutor } from './student'
+import { StudentTute, StudentTutes, TeacherTuteProgress } from './tutes'
+import { Brand, Button, dateLabel, Empty, Field, Icon, Notice, PageTitle, type IconName } from './ui'
+
+const menu: Record<Role, { path: string; text: readonly [string, string]; icon: IconName }[]> = {
+  student: [
+    { path: '/', text: ["මුල් පිටුව", "Home"] as const, icon: 'home' },
+    { path: '/topics', text: ["ගණිත පාඩම්", "Math lessons"] as const, icon: 'book' },
+    { path: '/practice', text: ["පුහුණුව", "Practice"] as const, icon: 'calculator' },
+    { path: '/tutes', text: ['මගේ ටියුට්', 'My tutes'], icon: 'file' },
+    { path: '/tutor', text: ["ගණිත සහායක", "Math tutor"] as const, icon: 'spark' },
+    { path: '/messages', text: ['පණිවිඩ', 'Messages'], icon: 'messages' },
+    { path: '/progress', text: ["මගේ ප්‍රගතිය", "My progress"] as const, icon: 'bars' },
+  ],
+  teacher: [
+    { path: '/', text: ["ගුරු වැඩබිම", "Teacher dashboard"] as const, icon: 'home' },
+    { path: '/classes', text: ["පන්ති සහ සිසුන්", "Classes and students"] as const, icon: 'school' },
+    { path: '/textbooks', text: ['පාඩම් ගොනු', 'Lesson files'], icon: 'book' },
+    { path: '/questions', text: ["ප්‍රශ්න බැංකුව", "Question bank"] as const, icon: 'calculator' },
+    { path: '/assessments', text: ["පුහුණු පත්‍ර", "Assignments"] as const, icon: 'file' },
+    { path: '/reviews', text: ["පිළිතුරු සමාලෝචනය", "Review answers"] as const, icon: 'check' },
+    { path: '/tutor', text: ["ගණිත සහායක", "Math tutor"] as const, icon: 'spark' },
+    { path: '/messages', text: ['පණිවිඩ', 'Messages'], icon: 'messages' },
+  ],
+  parent: [
+    { path: '/', text: ["දරුවන්ගේ ප්‍රගතිය", "Learner progress"] as const, icon: 'chart' },
+    { path: '/preferences', text: ["දැනුම්දීම් සැකසුම්", "Notification settings"] as const, icon: 'settings' },
+  ],
+  admin: [
+    { path: '/', text: ["පරිපාලන වැඩබිම", "Admin dashboard"] as const, icon: 'home' },
+    { path: '/classes', text: ["පන්ති සහ සිසුන්", "Classes and students"] as const, icon: 'school' },
+    { path: '/users', text: ["ගිණුම් සහ භාරකරුවන්", "Accounts and guardians"] as const, icon: 'people' },
+    { path: '/audit', text: ["විගණන සටහන්", "Audit log"] as const, icon: 'file' },
+  ],
+}
+
+const demo = import.meta.env.DEV || import.meta.env.VITE_SHOW_DEMO === 'true'
+const demoIcons: Record<Role, IconName> = { student: 'school', teacher: 'book', parent: 'people', admin: 'settings' }
+const publicRoutes = ['/login', '/forgot-password', '/reset-password', '/privacy', '/help']
+type Preferences = Pick<User, 'locale' | 'theme'>
+type SavePreferences = (changes: Partial<Preferences>) => Promise<void>
+
+export function App() {
+  const { t, locale, theme, setLocale, setTheme } = useLanguage()
+  const [data, setData] = useState<Workspace>()
+  const [loading, setLoading] = useState(true)
+  const [connectionError, setConnectionError] = useState('')
+  const [preferenceError, setPreferenceError] = useState('')
+  const guestChanges = useRef<Partial<Preferences>>({})
+  const accountLocale = data?.user.locale
+  const accountTheme = data?.user.theme
+  const accountId = data?.user.id
+  const location = useLocation()
+  const navigate = useNavigate()
+  const refresh = useCallback(async () => {
+    try {
+      setData(await api<Workspace>('/workspace'))
+      setConnectionError('')
+    } catch (reason) {
+      if (reason instanceof ApiError && reason.status === 401) setData(undefined)
+      else setConnectionError((reason as Error).message)
+    } finally { setLoading(false) }
+  }, [])
+  useEffect(() => { void refresh() }, [refresh])
+  useEffect(() => { window.scrollTo(0, 0) }, [location.pathname])
+  useEffect(() => {
+    if (accountLocale) setLocale(accountLocale)
+    if (accountTheme) setTheme(accountTheme)
+  }, [accountId, accountLocale, accountTheme, setLocale, setTheme])
+
+  function applyPreferences(changes: Partial<Preferences>) {
+    if (changes.locale) setLocale(changes.locale)
+    if (changes.theme) setTheme(changes.theme)
+  }
+
+  async function savePreferences(changes: Partial<Preferences>) {
+    setPreferenceError('')
+    applyPreferences(changes)
+    if (!accountId) {
+      Object.assign(guestChanges.current, changes)
+      return
+    }
+    try {
+      const user = await api<User>('/me', 'PATCH', changes)
+      setData(current => current?.user.id === user.id ? { ...current, user } : current)
+    } catch (reason) {
+      applyPreferences({ locale, theme })
+      setPreferenceError((reason as Error).message)
+    }
+  }
+
+  async function signIn(email: string, password: string) {
+    await api('/auth/login', 'POST', { email, password })
+    if (Object.keys(guestChanges.current).length) {
+      try { await api('/me', 'PATCH', guestChanges.current) }
+      catch (reason) { setPreferenceError((reason as Error).message) }
+      finally { guestChanges.current = {} }
+    }
+    await refresh()
+    navigate('/')
+  }
+
+  async function signOut() {
+    await api('/auth/logout', 'POST')
+    setData(undefined)
+    setPreferenceError('')
+    navigate('/login')
+  }
+
+  if (!data) {
+    if (loading && !publicRoutes.includes(location.pathname)) return <div className="loading-screen"><Brand /><p role="status">{t("වැඩබිම සූදානම් කරමින්…", "Loading your workspace…")}</p></div>
+    return <Routes>
+      <Route path="/help" element={<PublicInformation help />} />
+      <Route path="/privacy" element={<PublicInformation />} />
+      <Route path="/forgot-password" element={<ResetPassword />} />
+      <Route path="/reset-password" element={<ResetPassword reset />} />
+      <Route path="*" element={<SignIn signIn={signIn} connectionError={connectionError} appearance={<AppearanceControls save={savePreferences} />} />} />
+    </Routes>
+  }
+
+  return <Shell data={displayWorkspace(data, locale)} signOut={signOut} connectionError={connectionError} refresh={refresh}
+    savePreferences={savePreferences} preferenceError={preferenceError} />
+}
+
+function AppearanceControls({ save }: { save: SavePreferences }) {
+  const { locale, theme, t } = useLanguage()
+  const [busy, setBusy] = useState(false)
+  async function change(changes: Partial<Preferences>) {
+    setBusy(true)
+    try { await save(changes) }
+    finally { setBusy(false) }
+  }
+  return <fieldset className="appearance-controls" disabled={busy} aria-label={t('භාෂාව සහ පෙනුම', 'Language and appearance')}>
+    <Field label={t('භාෂාව', 'Language')}>
+      <select value={locale} onChange={event => void change({ locale: event.target.value as Locale })}>
+        <option value="si" lang="si">සිංහල</option><option value="en" lang="en">English</option>
+      </select>
+    </Field>
+    <Field label={t('පෙනුම', 'Appearance')}>
+      <select value={theme} onChange={event => void change({ theme: event.target.value as Theme })}>
+        <option value="light">{t('ආලෝක ප්‍රකාරය', 'Light mode')}</option>
+        <option value="dark">{t('අඳුරු ප්‍රකාරය', 'Dark mode')}</option>
+      </select>
+    </Field>
+  </fieldset>
+}
+
+function SignIn({ signIn, connectionError, appearance }: {
+  signIn: (email: string, password: string) => Promise<void>; connectionError: string; appearance: ReactNode
+}) {
+  const { t } = useLanguage()
+  const [email, setEmail] = useState('')
+  const [password, setPassword] = useState('')
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState('')
+  async function submit(event: FormEvent) {
+    event.preventDefault()
+    await login(email, password)
+  }
+  async function login(address: string, secret: string) {
+    setBusy(true); setError('')
+    try { await signIn(address, secret) }
+    catch (reason) {
+      const problem = reason as ApiError
+      setError([401, 422].includes(problem.status) ? t("ඊමේල් ලිපිනය හෝ මුරපදය පරීක්ෂා කරන්න.", "Check your email address and password.") : problem.message)
+    } finally { setBusy(false) }
+  }
+  return <main className="login-layout" id="main-content">
+    <section className="login-visual">
+      <Brand />
+      <div className="login-pitch"><span className="hero-tag"><Icon name="school" size={17} />{t(" 6 ශ්‍රේණිය · සිංහල මාධ්‍යය", " Grade 6 · Mathematics")}</span>
+        <h2>{t("ගණිතය ඉගෙන ගමු.", "Let's learn math.")}<br /><em>{t("පියවරෙන් පියවර.", "One step at a time.")}</em></h2>
+        <p>{t("පාඩම් බලන්න. ප්‍රශ්න අහන්න. ඔයාගේ වේගයට පුහුණු වෙන්න.", "Explore lessons, ask questions, and practice at your own pace.")}</p>
+      </div>
+      <img className="login-art" src="/math-forms.webp" alt="" width="980" height="653" fetchPriority="high" />
+    </section>
+    <section className="login-side">
+      <div className="login-card">
+        <div className="login-appearance">{appearance}</div>
+        <span className="icon-tile blue"><Icon name="school" size={24} /></span>
+        <PageTitle title={t("ගිණුමට පිවිසෙන්න", "Sign in")} description={t("ඔයාගේ ගණිත වැඩබිම මෙතැනින් විවෘත කරන්න.", "Sign in to open your math workspace.")} />
+        {(error || connectionError) && <Notice>{error || connectionError}</Notice>}
+        <form className="form-stack" onSubmit={submit}>
+          <Field label={t("ඊමේල් ලිපිනය", "Email address")}><input required type="email" autoComplete="username" value={email} onChange={event => setEmail(event.target.value)} placeholder="name@school.lk" /></Field>
+          <Field label={t("මුරපදය", "Password")}><input required type="password" autoComplete="current-password" value={password} onChange={event => setPassword(event.target.value)} /></Field>
+          <Link className="text-link lost-password" to="/forgot-password">{t("මුරපදය අමතකද?", "Forgot your password?")}</Link>
+          <Button type="submit" disabled={busy} className="full">{busy ? t("පිවිසෙමින්…", "Signing in…") : t("පිවිසෙන්න", "Sign in")} <Icon name="right" size={18} /></Button>
+        </form>
+        {demo && <section className="demo-options"><h2>{t("ආදර්ශ ගිණුමකින් අත්හදා බලන්න", "Try a demo account")}</h2>
+          <div>{(Object.keys(roleLabels) as Role[]).map(role => <Button variant="outline" key={role} disabled={busy}
+            onClick={() => login(`${role}@demo.mathpath.lk`, 'MathpathDemo!26')}><Icon name={demoIcons[role]} size={18} /> {t(...roleLabels[role])}</Button>)}</div>
+        </section>}
+        <div className="public-links"><Link to="/help">{t("උදව්", "Help")}</Link><Link to="/privacy">{t("පෞද්ගලිකත්වය", "Privacy")}</Link></div>
+      </div>
+    </section>
+  </main>
+}
+
+function ResetPassword({ reset = false }: { reset?: boolean }) {
+  const { t } = useLanguage()
+  const [params] = useSearchParams()
+  const [error, setError] = useState('')
+  const [success, setSuccess] = useState('')
+  const [busy, setBusy] = useState(false)
+  async function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault()
+    const values = Object.fromEntries(new FormData(event.currentTarget))
+    setBusy(true); setError(''); setSuccess('')
+    try {
+      await api(reset ? '/auth/reset-password' : '/auth/forgot-password', 'POST', {
+        ...values, ...(reset ? { token: params.get('token') } : {}),
+      })
+      setSuccess(reset ? t("මුරපදය වෙනස් කළා. දැන් පිවිසෙන්න.", "Your password changed. You can sign in now.") : t("ගිණුමක් තිබේ නම් මුරපදය වෙනස් කිරීමේ සබැඳිය ඊමේල් ලිපිනයට යවනු ලැබේ.", "If an account exists, we'll send a reset link to that email address."))
+    } catch (reason) { setError((reason as Error).message) }
+    finally { setBusy(false) }
+  }
+  return <main className="public-page panel">
+    <Link to="/login" className="text-link back-link"><Icon name="back" size={18} />{t(" පිවිසුම", " Sign in")}</Link>
+    <PageTitle title={reset ? t("නව මුරපදයක් යොදන්න", "Choose a new password") : t("මුරපදය නැවත සකසන්න", "Reset your password")} />
+    {error && <Notice>{error}</Notice>}{success && <Notice tone="success">{success}</Notice>}
+    <form className="form-stack" onSubmit={submit}>
+      <Field label={t("ඊමේල් ලිපිනය", "Email address")}><input type="email" name="email" autoComplete="email" defaultValue={params.get('email') ?? ''} required /></Field>
+      {reset && <><Field label={t("නව මුරපදය", "New password")}><input type="password" name="password" minLength={12} autoComplete="new-password" required /></Field>
+        <Field label={t("මුරපදය තහවුරු කරන්න", "Confirm password")}><input type="password" name="password_confirmation" minLength={12} autoComplete="new-password" required /></Field></>}
+      <Button type="submit" disabled={busy}>{reset ? t("මුරපදය සුරකින්න", "Save password") : t("මුරපද සබැඳිය ඉල්ලන්න", "Request a reset link")}</Button>
+    </form>
+  </main>
+}
+
+function PublicInformation({ help = false, inside = false }: { help?: boolean; inside?: boolean }) {
+  const { t } = useLanguage()
+  const Tag = inside ? 'article' : 'main'
+  return <Tag className={inside ? 'panel action-panel' : 'public-page panel'}>
+    {!inside && <Link to="/login" className="text-link back-link"><Icon name="back" size={18} />{t(" පිවිසුම", " Sign in")}</Link>}
+    <PageTitle title={help ? t("ගණිත මිතුරා උපකාර", "Ganitha Mithura help") : t("පෞද්ගලිකත්වය", "Privacy")} />
+    {help ? <p>{t("පාඩමක් තෝරන්න, පුහුණු ප්‍රශ්නවලට පිළිතුරු දෙන්න, ඉන්පසු ප්‍රගතිය බලන්න. ගිණුමක් හෝ පන්තියක් ගැන උදව් අවශ්‍ය නම් ඔබේ ගුරුවරයා හෝ ආයතන පරිපාලකයා අමතන්න.", "Pick a lesson, answer practice questions, and check your progress. For help with an account or class, contact your teacher or institution administrator.")}</p>
+      : <><p>{t("ගණිත මිතුරා පාඩම් සහ ප්‍රගති වාර්තා ලබා දීමට ගිණුම් විස්තර, පන්ති සම්බන්ධතා සහ පිළිතුරු සුරකියි.", "Ganitha Mithura stores account details, class memberships, and answers to provide lessons and progress reports.")}</p>
+        <p>{t("සිසුන්ගේ පිළිතුරු සහ ප්‍රගතියට ප්‍රවේශය භූමිකාව හා පන්තිය අනුව සීමා වේ. ගිණුම හෝ සුරැකි දත්ත පිළිබඳ විමසීමට ඔබේ ආයතන පරිපාලකයා අමතන්න.", "Student answers and progress are limited by role and class. Contact your institution administrator with questions about your account or stored data.")}</p></>}
+  </Tag>
+}
+
+function Notifications({ data, refresh }: { data: Workspace; refresh: () => Promise<void> }) {
+  const { t, locale } = useLanguage()
+  const navigate = useNavigate()
+  const [open, setOpen] = useState(false)
+  const [error, setError] = useState('')
+  const unread = data.notifications.filter(item => !item.readAt).length
+  async function visit(item: Workspace['notifications'][number]) {
+    setError('')
+    try {
+      if (!item.readAt) {
+        await api(`/notifications/${item.id}/read`, 'PATCH')
+        await refresh()
+      }
+      setOpen(false)
+      if (item.path.startsWith('/') && !item.path.startsWith('//')) navigate(item.path)
+    } catch (reason) { setError((reason as Error).message) }
+  }
+  return <details className="popover notifications" open={open} onToggle={event => setOpen(event.currentTarget.open)}>
+    <summary aria-label={unread ? t(`දැනුම්දීම් · නොකියවූ ${unread}`, `Notifications · unread ${unread}`) : t("දැනුම්දීම්", "Notifications")}><Icon name="bell" size={21} />{unread > 0 && <span aria-hidden="true" className="unread-dot" />}</summary>
+    <section className="popover-panel"><h2>{t("දැනුම්දීම්", "Notifications")}</h2>
+      {error && <Notice>{error}</Notice>}
+      {data.notifications.length ? <ul className="notification-list">{data.notifications.map(item => <li key={item.id}>
+        <button type="button" className={item.readAt ? '' : 'unread'} onClick={() => void visit(item)}>
+          <strong>{item.title}</strong><span>{item.message}</span><small>{dateLabel(item.createdAt, locale)}</small>
+        </button>
+      </li>)}</ul> : <p>{t("අලුත් දැනුම්දීම් නැත.", "No new notifications.")}</p>}
+    </section>
+  </details>
+}
+
+function Shell({ data, signOut, connectionError, refresh, savePreferences, preferenceError }: {
+  data: Workspace; signOut: () => Promise<void>; connectionError: string; refresh: () => Promise<void>
+  savePreferences: SavePreferences; preferenceError: string
+}) {
+  const { t } = useLanguage()
+  const { user, institution } = data
+  const location = useLocation()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [signOutError, setSignOutError] = useState('')
+  useEffect(() => { setMenuOpen(false) }, [location.pathname])
+  useEffect(() => {
+    if (!menuOpen) return
+    function closeOnEscape(event: KeyboardEvent) { if (event.key === 'Escape') setMenuOpen(false) }
+    window.addEventListener('keydown', closeOnEscape)
+    return () => window.removeEventListener('keydown', closeOnEscape)
+  }, [menuOpen])
+  const activePage = menu[user.role].find(item => item.path === '/' ? location.pathname === '/' : location.pathname.startsWith(item.path))
+  const props = { data, refresh }
+  const isStaff = user.role === 'teacher' || user.role === 'admin'
+  const canMessage = user.role === 'student' || user.role === 'teacher'
+
+  return <div className="app-shell">
+    <a href="#main-content" className="skip-link">{t("ප්‍රධාන අන්තර්ගතයට යන්න", "Skip to main content")}</a>
+    {menuOpen && <button tabIndex={-1} className="nav-scrim" type="button" aria-label={t("මෙනුව වසන්න", "Close menu")} onClick={() => setMenuOpen(false)} />}
+    <aside className={`sidebar ${menuOpen ? 'open' : ''}`} id="sidebar">
+      <Link to="/" className="sidebar-brand" aria-label={t("ගණිත මිතුරා මුල් පිටුව", "Ganitha Mithura home")}><Brand /></Link>
+      <div className="sidebar-main">
+        <p className="sidebar-label">{t("වැඩබිම", "Workspace")}</p>
+        <nav aria-label={t("ප්‍රධාන මෙනුව", "Main navigation")}>{menu[user.role].map(item => <NavLink key={item.path} end={item.path === '/'} to={item.path} className="nav-link">
+          <Icon name={item.icon} size={21} /><span>{t(...item.text)}</span></NavLink>)}</nav>
+      </div>
+      <div className="sidebar-bottom">
+        <NavLink to="/profile" className="nav-link"><Icon name="profile" size={21} /><span>{t('මගේ පැතිකඩ', 'My profile')}</span></NavLink>
+        <NavLink to="/help" className="nav-link"><Icon name="help" size={21} /><span>{t("උදව්", "Help")}</span></NavLink>
+        <Link to="/profile" className="sidebar-account"><ProfileAvatar user={user} /><div><strong>{user.name}</strong><small>{t(...roleLabels[user.role])}{t(" ගිණුම", " account")}</small></div></Link>
+      </div>
+    </aside>
+    <div className="shell-body">
+      <header className="topbar">
+        <div className="breadcrumb"><Button className="mobile-menu icon-button" variant="outline" aria-label={t("මෙනුව විවෘත කරන්න", "Open menu")} aria-expanded={menuOpen} aria-controls="sidebar" onClick={() => setMenuOpen(!menuOpen)}><Icon name={menuOpen ? 'close' : 'menu'} /></Button>
+          <span className="crumb-parent">{t("වැඩබිම", "Workspace")}</span><span className="crumb-divider" aria-hidden="true">/</span><strong>{activePage ? t(...activePage.text) : location.pathname === '/profile' ? t('මගේ පැතිකඩ', 'My profile') : location.pathname === '/help' ? t("උදව්", "Help") : t("ගණිත මිතුරා", "Ganitha Mithura")}</strong></div>
+        <div className="topbar-actions">
+          {institution.demo && <span className="demo-label">{t("ආදර්ශ වැඩබිම", "Demo workspace")}</span>}
+          <Notifications data={data} refresh={refresh} />
+          <details key={location.pathname} className="popover details-account"><summary aria-label={t("ගිණුම් මෙනුව", "Account menu")}><ProfileAvatar user={user} /><strong>{user.name.split(' ')[0]}</strong><span aria-hidden="true">⌄</span></summary>
+            <div className="popover-panel"><strong>{user.name}</strong><p>{user.email}</p>
+              <AppearanceControls save={savePreferences} />
+              <div className="account-links"><Link className="text-link" to="/profile">{t('පැතිකඩ සංස්කරණය', 'Edit profile')}</Link><Link className="text-link" to="/privacy">{t("පෞද්ගලිකත්වය", "Privacy")}</Link></div>
+              <Button variant="outline" className="full" onClick={() => { void signOut().catch(reason => setSignOutError(reason.message)) }}>{t("පිටවෙන්න", "Sign out")}</Button></div>
+          </details>
+        </div>
+      </header>
+      <main id="main-content" className="main-content" tabIndex={-1}>
+        {connectionError && <Notice tone="info">{connectionError} <Button variant="text" onClick={() => void refresh()}>{t("නැවත උත්සාහ කරන්න", "Try again")}</Button></Notice>}
+        {signOutError && <Notice>{signOutError}</Notice>}
+        {preferenceError && <Notice>{preferenceError}</Notice>}
+        <Routes>
+          <Route path="/" element={user.role === 'student' ? <StudentHome data={data} /> : user.role === 'parent' ? <ParentHome data={data} /> : <StaffHome data={data} />} />
+          {user.role === 'student' && <>
+            <Route path="/topics" element={<Topics data={data} />} />
+            <Route path="/topics/:id" element={<TopicLesson data={data} />} />
+            <Route path="/practice" element={<PracticeList data={data} />} />
+            <Route path="/practice/:id" element={<PracticeAttempt key={location.pathname} {...props} />} />
+            <Route path="/tutes" element={<StudentTutes topics={data.topics} />} />
+            <Route path="/tutes/:id" element={<StudentTute key={location.pathname} topics={data.topics} />} />
+            <Route path="/progress" element={<LearnerProgress data={data} />} />
+          </>}
+          {canMessage && <>
+            <Route path="/tutor" element={<Tutor data={data} />} />
+            <Route path="/messages" element={<Messages key={user.id} user={user} />} />
+          </>}
+          {isStaff && <Route path="/classes" element={<Classes {...props} />} />}
+          {user.role === 'teacher' && <>
+            <Route path="/textbooks" element={<TeacherLessonFiles {...props} />} />
+            <Route path="/tutes/:id/class-progress" element={<TeacherTuteProgress key={location.pathname} topics={data.topics} />} />
+            <Route path="/questions" element={<QuestionBank {...props} />} />
+            <Route path="/assessments" element={<Assessments {...props} />} />
+            <Route path="/reviews" element={<Reviews {...props} />} />
+          </>}
+          {user.role === 'admin' && <>
+            <Route path="/users" element={<Users {...props} />} />
+            <Route path="/audit" element={<Audit data={data} />} />
+          </>}
+          {user.role === 'parent' && <Route path="/preferences" element={<ParentSettings {...props} />} />}
+          <Route path="/profile" element={<Profile {...props} preferences={<AppearanceControls save={savePreferences} />} />} />
+          <Route path="/help" element={<PublicInformation help inside />} />
+          <Route path="/privacy" element={<PublicInformation inside />} />
+          <Route path="/login" element={<Navigate to="/" replace />} />
+          <Route path="*" element={<><Empty title={t("මෙම පිටුව ලබා ගත නොහැක", "This page is unavailable")} /><Link to="/" className="back-link text-link"><Icon name="back" size={18} />{t(" මුල් පිටුවට යන්න", " Go to home")}</Link></>} />
+        </Routes>
+      </main>
+    </div>
+  </div>
+}
