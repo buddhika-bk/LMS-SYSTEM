@@ -1,0 +1,229 @@
+{
+ "number": 21,
+ "part": 3,
+ "title": "වෘත්ත චතුරස්‍ර",
+ "titleEn": "Cyclic Quadrilaterals",
+ "outcomes": [
+  "වෘත්ත චතුරස්‍රයක සම්මුඛ කෝණ පරිපූරක බව හා එහි විලෝමය",
+  "වෘත්ත චතුරස්‍රයක පාදයක් දික් කළ විට බාහිර කෝණය අභ්‍යන්තර සම්මුඛ කෝණයට සමාන බව"
+ ],
+ "outcomesEn": [
+  "Use that opposite angles of a cyclic quadrilateral are supplementary, and its converse",
+  "Use that an exterior angle of a cyclic quadrilateral equals the interior opposite angle"
+ ],
+ "questions": [
+  {
+   "key": "g11-ch21-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "ABCD වෘත්ත චතුරස්‍රයේ ∠A = 70° නම් ∠C කීයද? (අංශක)",
+   "promptEn": "In cyclic quadrilateral ABCD, ∠A = 70°. Find ∠C. (degrees)",
+   "answer": "110",
+   "explanation": "180 − 70 = 110.",
+   "explanationEn": "180 − 70 = 110.",
+   "learningOutcome": "Use opposite angles of a cyclic quadrilateral"
+  },
+  {
+   "key": "g11-ch21-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "ABCD වෘත්ත චතුරස්‍රයේ ∠B = 95° නම් ∠D කීයද? (අංශක)",
+   "promptEn": "In cyclic quadrilateral ABCD, ∠B = 95°. Find ∠D. (degrees)",
+   "answer": "85",
+   "explanation": "180 − 95 = 85.",
+   "explanationEn": "180 − 95 = 85.",
+   "learningOutcome": "Use opposite angles of a cyclic quadrilateral"
+  },
+  {
+   "key": "g11-ch21-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ABCD වෘත්ත චතුරස්‍රයේ BC පාදය E දක්වා දික් කර ඇත. ∠DCE = 75° නම් ∠A කීයද? (අංශක)",
+   "promptEn": "In cyclic quadrilateral ABCD, BC is extended to E. ∠DCE = 75°. Find ∠A. (degrees)",
+   "answer": "75",
+   "explanation": "බාහිර කෝණය = අභ්‍යන්තර සම්මුඛ කෝණය.",
+   "explanationEn": "The exterior angle equals the interior opposite angle.",
+   "learningOutcome": "Use the exterior angle of a cyclic quadrilateral"
+  },
+  {
+   "key": "g11-ch21-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ABCD වෘත්ත චතුරස්‍රයේ ∠A = 2x° හා ∠C = 3x° නම් x කීයද?",
+   "promptEn": "In cyclic quadrilateral ABCD, ∠A = 2x° and ∠C = 3x°. Find x.",
+   "answer": "36",
+   "explanation": "5x = 180 → x = 36.",
+   "explanationEn": "5x = 180, so x = 36.",
+   "learningOutcome": "Use opposite angles of a cyclic quadrilateral"
+  },
+  {
+   "key": "g11-ch21-q05",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ABCD වෘත්ත චතුරස්‍රයේ ∠A = (x + 20)° හා ∠C = (2x + 10)° නම් ∠A කීයද? (අංශක)",
+   "promptEn": "In cyclic quadrilateral ABCD, ∠A = (x + 20)° and ∠C = (2x + 10)°. Find ∠A. (degrees)",
+   "answer": "70",
+   "explanation": "3x + 30 = 180 → x = 50 → ∠A = 70.",
+   "explanationEn": "3x + 30 = 180, so x = 50 and ∠A = 70.",
+   "learningOutcome": "Use opposite angles of a cyclic quadrilateral"
+  },
+  {
+   "key": "g11-ch21-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ABCD වෘත්ත චතුරස්‍රයේ AB = AD හා ∠C = 80°. ∠ABD කීයද? (අංශක)",
+   "promptEn": "In cyclic quadrilateral ABCD, AB = AD and ∠C = 80°. Find ∠ABD. (degrees)",
+   "answer": "40",
+   "explanation": "∠A = 100°, ABD සමද්විපාද → (180 − 100) ÷ 2 = 40.",
+   "explanationEn": "∠A = 100°, and triangle ABD is isosceles: (180 − 100) ÷ 2 = 40.",
+   "learningOutcome": "Solve problems on cyclic quadrilaterals"
+  },
+  {
+   "key": "g11-ch21-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "O කේන්ද්‍රය වන වෘත්තයක ABCD වෘත්ත චතුරස්‍රයකි. ∠BAD = 70° නම් ∠BCD කීයද? (අංශක)",
+   "promptEn": "ABCD is a cyclic quadrilateral in a circle with centre O. ∠BAD = 70°. Find ∠BCD. (degrees)",
+   "answer": "110",
+   "explanation": "සම්මුඛ කෝණ පරිපූරක: 180 − 70 = 110.",
+   "explanationEn": "Opposite angles are supplementary: 180 − 70 = 110.",
+   "learningOutcome": "Solve problems on cyclic quadrilaterals"
+  },
+  {
+   "key": "g11-ch21-q08",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "වෘත්ත චතුරස්‍රයක් යනු කුමක්ද?",
+   "promptEn": "What is a cyclic quadrilateral?",
+   "options": [
+    "ශීර්ෂ හතරම එකම වෘත්තයක් මත ඇති චතුරස්‍රය",
+    "සමාන පාද ඇති චතුරස්‍රය",
+    "සෘජු කෝණ ඇති චතුරස්‍රය",
+    "වෘත්තයක් තුළ ඇඳි ඕනෑම රූපයක්"
+   ],
+   "optionsEn": [
+    "A quadrilateral with all four vertices on one circle",
+    "One with equal sides",
+    "One with right angles",
+    "Any shape drawn inside a circle"
+   ],
+   "correct": 0,
+   "explanation": "අර්ථ දැක්වීම.",
+   "explanationEn": "The definition.",
+   "learningOutcome": "Identify cyclic quadrilaterals"
+  },
+  {
+   "key": "g11-ch21-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "වෘත්ත චතුරස්‍රයක සම්මුඛ කෝණ පිළිබඳ සත්‍ය කුමක්ද?",
+   "promptEn": "What is true about opposite angles of a cyclic quadrilateral?",
+   "options": [
+    "ඒවා එකතුව 180°",
+    "ඒවා සමාන වේ",
+    "ඒවා එකතුව 90°",
+    "ඒවා එකතුව 360°"
+   ],
+   "optionsEn": [
+    "They add to 180°",
+    "They are equal",
+    "They add to 90°",
+    "They add to 360°"
+   ],
+   "correct": 0,
+   "explanation": "පරිපූරක.",
+   "explanationEn": "They are supplementary.",
+   "learningOutcome": "Use opposite angles of a cyclic quadrilateral"
+  },
+  {
+   "key": "g11-ch21-q10",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පහත දැක්වෙන ඒවා අතරින් සැමවිටම වෘත්ත චතුරස්‍රයක් වන්නේ කුමක්ද?",
+   "promptEn": "Which of these is always a cyclic quadrilateral?",
+   "options": [
+    "සෘජුකෝණාස්‍රය",
+    "රොම්බසය",
+    "සමාන්තරාස්‍රය",
+    "ත්‍රපීසියම"
+   ],
+   "optionsEn": [
+    "A rectangle",
+    "A rhombus",
+    "A parallelogram",
+    "A trapezium"
+   ],
+   "correct": 0,
+   "explanation": "සම්මුඛ කෝණ 90° + 90° = 180°.",
+   "explanationEn": "Opposite angles 90° + 90° = 180°.",
+   "learningOutcome": "Use the converse theorem"
+  },
+  {
+   "key": "g11-ch21-q11",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "චතුරස්‍රයක කෝණ 85°, 110°, 95°, 70° (පිළිවෙළින්) නම් එය ගැන සත්‍ය කුමක්ද?",
+   "promptEn": "A quadrilateral has angles 85°, 110°, 95°, 70° in order. What is true about it?",
+   "options": [
+    "එය වෘත්ත චතුරස්‍රයකි",
+    "එය වෘත්ත චතුරස්‍රයක් නොවේ",
+    "එය සමාන්තරාස්‍රයකි",
+    "එවැනි චතුරස්‍රයක් නැත"
+   ],
+   "optionsEn": [
+    "It is cyclic",
+    "It is not cyclic",
+    "It is a parallelogram",
+    "It cannot exist"
+   ],
+   "correct": 0,
+   "explanation": "85 + 95 = 180 හා 110 + 70 = 180.",
+   "explanationEn": "85 + 95 = 180 and 110 + 70 = 180.",
+   "learningOutcome": "Use the converse theorem"
+  },
+  {
+   "key": "g11-ch21-q12",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "වෘත්ත චතුරස්‍රයක කෝණ හතරේ එකතුව 360° වේ.",
+   "promptEn": "The four angles of a cyclic quadrilateral add to 360°.",
+   "correct": 0,
+   "explanation": "ඕනෑම චතුරස්‍රයක මෙන්.",
+   "explanationEn": "As for any quadrilateral.",
+   "learningOutcome": "Identify cyclic quadrilaterals"
+  },
+  {
+   "key": "g11-ch21-q13",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "සම්මුඛ කෝණ 100° හා 90° වූ චතුරස්‍රයක් වෘත්ත චතුරස්‍රයකි.",
+   "promptEn": "A quadrilateral with opposite angles 100° and 90° is cyclic.",
+   "correct": 1,
+   "explanation": "100 + 90 ≠ 180.",
+   "explanationEn": "100 + 90 ≠ 180.",
+   "learningOutcome": "Use the converse theorem"
+  },
+  {
+   "key": "g11-ch21-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "සමචතුරස්‍රයක ශීර්ෂ හතර හරහා වෘත්තයක් ඇඳිය හැක.",
+   "promptEn": "A circle can be drawn through the four vertices of a square.",
+   "correct": 0,
+   "explanation": "සම්මුඛ කෝණ 90° + 90° = 180°.",
+   "explanationEn": "Opposite angles 90° + 90° = 180°.",
+   "learningOutcome": "Use the converse theorem"
+  },
+  {
+   "key": "g11-ch21-q15",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ABCD වෘත්ත චතුරස්‍රයේ ∠A = 88° හා ∠B = 102° නම් ∠C + ∠D කීයද? (අංශක)",
+   "promptEn": "In cyclic quadrilateral ABCD, ∠A = 88° and ∠B = 102°. Find ∠C + ∠D. (degrees)",
+   "answer": "170",
+   "explanation": "∠C = 92, ∠D = 78 → 170.",
+   "explanationEn": "∠C = 92 and ∠D = 78, total 170.",
+   "learningOutcome": "Use opposite angles of a cyclic quadrilateral"
+  }
+ ]
+}

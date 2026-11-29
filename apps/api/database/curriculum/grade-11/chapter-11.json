@@ -1,0 +1,229 @@
+{
+ "number": 11,
+ "part": 2,
+ "title": "මධ්‍ය ලක්ෂ්‍ය ප්‍රමේයය",
+ "titleEn": "The Midpoint Theorem",
+ "outcomes": [
+  "මධ්‍ය ලක්ෂ්‍ය ප්‍රමේයය හා එහි විලෝමය හඳුනා ගැනීම",
+  "මධ්‍ය ලක්ෂ්‍ය ප්‍රමේයය හා විලෝමය භාවිතයෙන් ගණනය කිරීම්"
+ ],
+ "outcomesEn": [
+  "Understand the midpoint theorem and its converse",
+  "Perform calculations using the midpoint theorem and its converse"
+ ],
+ "questions": [
+  {
+   "key": "g11-ch11-q01",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "ත්‍රිකෝණයක පාද දෙකක මධ්‍ය ලක්ෂ්‍ය යා කරන රේඛාව තුන්වන පාදයට සමාන්තර වේ.",
+   "promptEn": "The line joining the midpoints of two sides of a triangle is parallel to the third side.",
+   "correct": 0,
+   "explanation": "මධ්‍ය ලක්ෂ්‍ය ප්‍රමේයය.",
+   "explanationEn": "The midpoint theorem.",
+   "learningOutcome": "Understand the midpoint theorem"
+  },
+  {
+   "key": "g11-ch11-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "ABC ත්‍රිකෝණයේ AB හා AC හි මධ්‍ය ලක්ෂ්‍ය P හා Q යි. BC = 12 cm නම් PQ කීයද? (cm)",
+   "promptEn": "P and Q are the midpoints of AB and AC in triangle ABC. BC = 12 cm. Find PQ. (cm)",
+   "answer": "6",
+   "explanation": "PQ = ½ BC.",
+   "explanationEn": "PQ = ½ BC.",
+   "learningOutcome": "Use the midpoint theorem"
+  },
+  {
+   "key": "g11-ch11-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ABC ත්‍රිකෝණයේ AB හා AC හි මධ්‍ය ලක්ෂ්‍ය P හා Q යි. PQ = 7.5 cm නම් BC කීයද? (cm)",
+   "promptEn": "P and Q are the midpoints of AB and AC. PQ = 7.5 cm. Find BC. (cm)",
+   "answer": "15",
+   "explanation": "BC = 2 PQ.",
+   "explanationEn": "BC = 2 PQ.",
+   "learningOutcome": "Use the midpoint theorem"
+  },
+  {
+   "key": "g11-ch11-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ABC ත්‍රිකෝණයේ AB හා AC හි මධ්‍ය ලක්ෂ්‍ය P හා Q යි. ABC = 65° නම් APQ කීයද? (අංශක)",
+   "promptEn": "P and Q are midpoints of AB and AC. Angle ABC = 65°. Find angle APQ. (degrees)",
+   "answer": "65",
+   "explanation": "PQ ∥ BC නිසා අනුරූප කෝණ.",
+   "explanationEn": "PQ ∥ BC, so they are corresponding angles.",
+   "learningOutcome": "Use the midpoint theorem"
+  },
+  {
+   "key": "g11-ch11-q05",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "පාද 8 cm, 10 cm හා 12 cm වූ ත්‍රිකෝණයක පාදවල මධ්‍ය ලක්ෂ්‍ය යා කිරීමෙන් සෑදෙන ත්‍රිකෝණයේ පරිමිතිය කීයද? (cm)",
+   "promptEn": "The midpoints of the sides of a triangle with sides 8 cm, 10 cm and 12 cm are joined. Find the perimeter of the new triangle. (cm)",
+   "answer": "15",
+   "explanation": "4 + 5 + 6 = 15.",
+   "explanationEn": "4 + 5 + 6 = 15.",
+   "learningOutcome": "Use the midpoint theorem"
+  },
+  {
+   "key": "g11-ch11-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ABC හි AB හි මධ්‍ය ලක්ෂ්‍යය P හරහා BC ට සමාන්තරව ඇඳි රේඛාව AC, Q හිදී හමු වේ. AC = 18 cm නම් AQ කීයද? (cm)",
+   "promptEn": "Through the midpoint P of AB, a line parallel to BC meets AC at Q. AC = 18 cm. Find AQ. (cm)",
+   "answer": "9",
+   "explanation": "විලෝමයෙන් Q යනු AC හි මධ්‍ය ලක්ෂ්‍යයයි.",
+   "explanationEn": "By the converse, Q is the midpoint of AC.",
+   "learningOutcome": "Use the converse of the midpoint theorem"
+  },
+  {
+   "key": "g11-ch11-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "චතුරස්‍රයක පාදවල මධ්‍ය ලක්ෂ්‍ය යා කළ විට සෑදෙන රූපයේ පරිමිතිය 20 cm යි. චතුරස්‍රයේ විකර්ණ දෙකේ දිගවල එකතුව කීයද? (cm)",
+   "promptEn": "Joining the midpoints of a quadrilateral's sides gives a figure with perimeter 20 cm. What is the sum of the quadrilateral's diagonals? (cm)",
+   "answer": "20",
+   "explanation": "සෑම පාදයක්ම විකර්ණයක අඩකි, එක් විකර්ණයකට පාද දෙකක්.",
+   "explanationEn": "Each side is half a diagonal, and each diagonal gives two sides.",
+   "learningOutcome": "Use the midpoint theorem"
+  },
+  {
+   "key": "g11-ch11-q08",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "ත්‍රිකෝණයක පාද දෙකක මධ්‍ය ලක්ෂ්‍ය යා කරන රේඛාවේ දිග තුන්වන පාදයට සාපේක්ෂව කොපමණද?",
+   "promptEn": "How long is the line joining the midpoints of two sides compared with the third side?",
+   "options": [
+    "අඩක්",
+    "සමාන",
+    "දෙගුණයක්",
+    "තුනෙන් එකක්"
+   ],
+   "optionsEn": [
+    "Half",
+    "Equal",
+    "Double",
+    "One third"
+   ],
+   "correct": 0,
+   "explanation": "½.",
+   "explanationEn": "Half.",
+   "learningOutcome": "Understand the midpoint theorem"
+  },
+  {
+   "key": "g11-ch11-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "මධ්‍ය ලක්ෂ්‍ය ප්‍රමේයයේ විලෝමය කුමක්ද?",
+   "promptEn": "What is the converse of the midpoint theorem?",
+   "options": [
+    "එක් පාදයක මධ්‍ය ලක්ෂ්‍යය හරහා දෙවන පාදයට සමාන්තර රේඛාව තුන්වන පාදය සමච්ඡේදනය කරයි",
+    "සියලු මධ්‍යස්ථ එක ලක්ෂ්‍යයක හමු වේ",
+    "ප්‍රතිවිරුද්ධ පාද සමාන ය",
+    "පාද දෙකක එකතුව තුන්වැන්නට වඩා විශාලයි"
+   ],
+   "optionsEn": [
+    "A line through the midpoint of one side parallel to another side bisects the third side",
+    "All medians meet at one point",
+    "Opposite sides are equal",
+    "Two sides add to more than the third"
+   ],
+   "correct": 0,
+   "explanation": "මෙය විලෝම ප්‍රමේයයයි.",
+   "explanationEn": "This is the converse theorem.",
+   "learningOutcome": "Understand the converse"
+  },
+  {
+   "key": "g11-ch11-q10",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "ඕනෑම චතුරස්‍රයක පාදවල මධ්‍ය ලක්ෂ්‍ය යා කළ විට ලැබෙන රූපය කුමක්ද?",
+   "promptEn": "Joining the midpoints of the sides of any quadrilateral gives what shape?",
+   "options": [
+    "සමාන්තරාස්‍රයක්",
+    "සමචතුරස්‍රයක්",
+    "ත්‍රිකෝණයක්",
+    "ත්‍රපීසියමක්"
+   ],
+   "optionsEn": [
+    "A parallelogram",
+    "A square",
+    "A triangle",
+    "A trapezium"
+   ],
+   "correct": 0,
+   "explanation": "ප්‍රතිවිරුද්ධ පාද එකම විකර්ණයට සමාන්තරයි.",
+   "explanationEn": "Opposite sides are parallel to the same diagonal.",
+   "learningOutcome": "Use the midpoint theorem"
+  },
+  {
+   "key": "g11-ch11-q11",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "ABC හි P, Q, R යනු පිළිවෙළින් AB, BC, CA හි මධ්‍ය ලක්ෂ්‍ය වේ. PQR ත්‍රිකෝණයේ වර්ගඵලය ABC හි වර්ගඵලයෙන් කොපමණද?",
+   "promptEn": "P, Q, R are the midpoints of AB, BC, CA. What fraction of the area of ABC is triangle PQR?",
+   "options": [
+    "1/4",
+    "1/2",
+    "1/3",
+    "1/8"
+   ],
+   "optionsEn": [
+    "1/4",
+    "1/2",
+    "1/3",
+    "1/8"
+   ],
+   "correct": 0,
+   "explanation": "ABC අංගසම ත්‍රිකෝණ 4 කට බෙදේ.",
+   "explanationEn": "ABC splits into 4 congruent triangles.",
+   "learningOutcome": "Use the midpoint theorem"
+  },
+  {
+   "key": "g11-ch11-q12",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "මධ්‍ය ලක්ෂ්‍ය යා කරන රේඛාව තුන්වන පාදයට සමාන දිගකි.",
+   "promptEn": "The line joining two midpoints equals the third side in length.",
+   "correct": 1,
+   "explanation": "එය තුන්වන පාදයේ අඩකි.",
+   "explanationEn": "It is half the third side.",
+   "learningOutcome": "Understand the midpoint theorem"
+  },
+  {
+   "key": "g11-ch11-q13",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "ත්‍රිකෝණයක පාදවල මධ්‍ය ලක්ෂ්‍ය යා කිරීමෙන් අංගසම ත්‍රිකෝණ 4 ක් ලැබේ.",
+   "promptEn": "Joining the midpoints of a triangle's sides makes 4 congruent triangles.",
+   "correct": 0,
+   "explanation": "සෑම ත්‍රිකෝණයකම පාද මුල් පාදවල අඩකි.",
+   "explanationEn": "Each small triangle has sides half the original.",
+   "learningOutcome": "Use the midpoint theorem"
+  },
+  {
+   "key": "g11-ch11-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "සෘජුකෝණාස්‍රයක පාදවල මධ්‍ය ලක්ෂ්‍ය යා කළ විට රොම්බසයක් ලැබේ.",
+   "promptEn": "Joining the midpoints of a rectangle's sides gives a rhombus.",
+   "correct": 0,
+   "explanation": "සෘජුකෝණාස්‍රයේ විකර්ණ සමාන නිසා පාද හතරම සමාන වේ.",
+   "explanationEn": "The rectangle's diagonals are equal, so all four sides are equal.",
+   "learningOutcome": "Use the midpoint theorem"
+  },
+  {
+   "key": "g11-ch11-q15",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "AB, AC හි මධ්‍ය ලක්ෂ්‍ය P, Q යි. BC = 2x + 4 හා PQ = 7 නම් x කීයද?",
+   "promptEn": "P, Q are the midpoints of AB, AC. BC = 2x + 4 and PQ = 7. Find x.",
+   "answer": "5",
+   "explanation": "2x + 4 = 14 → x = 5.",
+   "explanationEn": "2x + 4 = 14, so x = 5.",
+   "learningOutcome": "Use the midpoint theorem"
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "number": 24,
+ "part": 2,
+ "title": "සරල රේඛීය තල රූප නිර්මාණය",
+ "titleEn": "Construction of Rectilinear Plane Figures",
+ "outcomes": [
+  "දී ඇති දිගකින් යුත් සරල රේඛා ඛණ්ඩයක් නිර්මාණය කිරීම",
+  "දී ඇති පාද දිගකින් යුත් සමපාද ත්‍රිකෝණයක් නිර්මාණය කිරීම",
+  "සමපාද ත්‍රිකෝණයක් හෝ වෘත්තයක් ඇසුරෙන් ෂඩස්‍රයක් නිර්මාණය කිරීම"
+ ],
+ "outcomesEn": [
+  "Construct a straight line segment of given length",
+  "Construct an equilateral triangle of given side length",
+  "Construct a hexagon by means of an equilateral triangle or a circle"
+ ],
+ "questions": [
+  {
+   "key": "g7-ch24-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "ජ්‍යාමිතික නිර්මාණවලදී භාවිත කරන උපකරණ දෙක කුමක්ද?",
+   "promptEn": "Which two instruments are used in geometric constructions?",
+   "options": [
+    "කවකටුව හා සරල දාරය",
+    "කෝණමානය හා ඔරලෝසුව",
+    "කැල්කියුලේටරය හා රූලය",
+    "විහිත චතුරස්‍රය හා තරාදිය"
+   ],
+   "optionsEn": [
+    "Pair of compasses and straight edge",
+    "Protractor and clock",
+    "Calculator and ruler",
+    "Set square and balance"
+   ],
+   "correct": 0,
+   "explanation": "නිර්මාණ කරන්නේ කවකටුව හා සරල දාරය පමණක් භාවිතයෙනි.",
+   "explanationEn": "Constructions use only a pair of compasses and a straight edge.",
+   "learningOutcome": "Construct line segments"
+  },
+  {
+   "key": "g7-ch24-q02",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "AB = 6 cm වන සරල රේඛා ඛණ්ඩයක් නිර්මාණය කිරීමේදී කවකටුව විවෘත කළ යුත්තේ කොපමණ දුරකටද?",
+   "promptEn": "When constructing AB = 6 cm, how wide should the compasses be opened?",
+   "options": [
+    "6 cm",
+    "3 cm",
+    "12 cm",
+    "9 cm"
+   ],
+   "optionsEn": [
+    "6 cm",
+    "3 cm",
+    "12 cm",
+    "9 cm"
+   ],
+   "correct": 0,
+   "explanation": "රූලයෙන් කවකටුව 6 cm ට සකසා, A සිට චාපයක් ඇඳ B ලකුණු කරයි.",
+   "explanationEn": "Set the compasses to 6 cm on a ruler and draw an arc from A to mark B.",
+   "learningOutcome": "Construct a line segment of given length"
+  },
+  {
+   "key": "g7-ch24-q03",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පාදය 5 cm වන සමපාද ත්‍රිකෝණයක් නිර්මාණය කිරීමේදී පළමු පියවර කුමක්ද?",
+   "promptEn": "What is the first step in constructing an equilateral triangle with 5 cm sides?",
+   "options": [
+    "5 cm සරල රේඛා ඛණ්ඩයක් නිර්මාණය කිරීම",
+    "කෝණමානයෙන් 60° මැනීම",
+    "10 cm රේඛාවක් ඇඳීම",
+    "වෘත්තයක් ඇඳීම"
+   ],
+   "optionsEn": [
+    "Construct a 5 cm line segment",
+    "Measure 60° with a protractor",
+    "Draw a 10 cm line",
+    "Draw a circle"
+   ],
+   "correct": 0,
+   "explanation": "පළමුව AB = 5 cm පාදය නිර්මාණය කර, ඉන්පසු A හා B සිට 5 cm චාප අඳී.",
+   "explanationEn": "First construct side AB = 5 cm, then draw 5 cm arcs from A and from B.",
+   "learningOutcome": "Construct an equilateral triangle"
+  },
+  {
+   "key": "g7-ch24-q04",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "සමපාද ත්‍රිකෝණයේ තුන්වන ශීර්ෂය ලැබෙන්නේ කොහේද?",
+   "promptEn": "Where is the third vertex of the equilateral triangle found?",
+   "options": [
+    "A හා B සිට අඳින සමාන අරයන් සහිත චාප දෙක ඡේදනය වන ලක්ෂ්‍යයේ",
+    "AB හි මධ්‍ය ලක්ෂ්‍යයේ",
+    "A මත",
+    "AB රේඛාව දිගේ ඕනෑම තැනක"
+   ],
+   "optionsEn": [
+    "Where the two equal arcs from A and B cross",
+    "At the midpoint of AB",
+    "At A",
+    "Anywhere along AB"
+   ],
+   "correct": 0,
+   "explanation": "චාප දෙකේ ඡේදන ලක්ෂ්‍යය A හා B දෙකටම සමාන දුරින් පිහිටයි.",
+   "explanationEn": "The point where the arcs cross is the same distance from A and B.",
+   "learningOutcome": "Construct an equilateral triangle"
+  },
+  {
+   "key": "g7-ch24-q05",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "සමපාද ත්‍රිකෝණයක එක් කෝණයක් අංශක කීයද?",
+   "promptEn": "How many degrees is each angle of an equilateral triangle?",
+   "answer": "60",
+   "explanation": "කෝණ තුනම සමාන හා එකතුව 180°. 180 ÷ 3 = 60°.",
+   "explanationEn": "The three equal angles add to 180°, so each is 60°.",
+   "learningOutcome": "Construct an equilateral triangle"
+  },
+  {
+   "key": "g7-ch24-q06",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "සවිධි ෂඩස්‍රයකට පාද කීයක් තිබේද?",
+   "promptEn": "How many sides does a regular hexagon have?",
+   "answer": "6",
+   "explanation": "ෂඩස්‍රයක පාද 6 කි.",
+   "explanationEn": "A hexagon has 6 sides.",
+   "learningOutcome": "Construct a hexagon"
+  },
+  {
+   "key": "g7-ch24-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "සවිධි ෂඩස්‍රයක් සමාන සමපාද ත්‍රිකෝණ කීයකට බෙදිය හැකිද?",
+   "promptEn": "Into how many equal equilateral triangles can a regular hexagon be divided?",
+   "answer": "6",
+   "explanation": "කේන්ද්‍රය ශීර්ෂ 6 ට යා කළ විට සමපාද ත්‍රිකෝණ 6 ක් ලැබේ.",
+   "explanationEn": "Joining the centre to the 6 vertices gives 6 equilateral triangles.",
+   "learningOutcome": "Construct a hexagon using equilateral triangles"
+  },
+  {
+   "key": "g7-ch24-q08",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "වෘත්තයක් ඇසුරෙන් සවිධි ෂඩස්‍රයක් නිර්මාණය කිරීමේදී පරිධිය මත ලකුණු කරන එක් එක් චාපය සඳහා කවකටුව විවෘත කළ යුත්තේ කොපමණටද?",
+   "promptEn": "When constructing a regular hexagon in a circle, how wide should the compasses be opened to step around the circle?",
+   "options": [
+    "වෘත්තයේ අරයට සමානව",
+    "විෂ්කම්භයට සමානව",
+    "අරයෙන් භාගයට",
+    "ඕනෑම දුරකට"
+   ],
+   "optionsEn": [
+    "Equal to the radius",
+    "Equal to the diameter",
+    "Half the radius",
+    "Any width"
+   ],
+   "correct": 0,
+   "explanation": "සවිධි ෂඩස්‍රයක පාදයක දිග වෘත්තයේ අරයට සමාන වේ.",
+   "explanationEn": "The side of the regular hexagon equals the circle's radius.",
+   "learningOutcome": "Construct a hexagon using a circle"
+  },
+  {
+   "key": "g7-ch24-q09",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "අරය 4 cm වන වෘත්තයක් තුළ නිර්මාණය කළ සවිධි ෂඩස්‍රයක පරිමිතිය කීයද? (cm වලින්)",
+   "promptEn": "A regular hexagon is constructed in a circle of radius 4 cm. What is its perimeter in cm?",
+   "answer": "24",
+   "explanation": "පාදය = අරය = 4 cm. පරිමිතිය 6 × 4 = 24 cm.",
+   "explanationEn": "Each side = radius = 4 cm, so perimeter = 6 × 4 = 24 cm.",
+   "learningOutcome": "Construct a hexagon using a circle"
+  },
+  {
+   "key": "g7-ch24-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "සමපාද ත්‍රිකෝණයක පාද තුනම දිගින් සමාන වේ.",
+   "promptEn": "All three sides of an equilateral triangle are equal.",
+   "correct": 0,
+   "explanation": "\"සමපාද\" යනු පාද සමාන බවයි.",
+   "explanationEn": "\"Equilateral\" means equal sides.",
+   "learningOutcome": "Construct an equilateral triangle"
+  },
+  {
+   "key": "g7-ch24-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "සමපාද ත්‍රිකෝණයක් නිර්මාණය කිරීමට කෝණමානයක් අත්‍යවශ්‍ය වේ.",
+   "promptEn": "A protractor is essential to construct an equilateral triangle.",
+   "correct": 1,
+   "explanation": "කවකටුව හා සරල දාරය පමණක් ප්‍රමාණවත්ය.",
+   "explanationEn": "A pair of compasses and a straight edge are enough.",
+   "learningOutcome": "Construct an equilateral triangle"
+  },
+  {
+   "key": "g7-ch24-q12",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "පාදය 7 cm වන සමපාද ත්‍රිකෝණයක පරිමිතිය කීයද? (cm වලින්)",
+   "promptEn": "What is the perimeter of an equilateral triangle with 7 cm sides, in cm?",
+   "answer": "21",
+   "explanation": "3 × 7 = 21 cm.",
+   "explanationEn": "3 × 7 = 21 cm.",
+   "learningOutcome": "Construct an equilateral triangle"
+  },
+  {
+   "key": "g7-ch24-q13",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "සවිධි ෂඩස්‍රයක ශීර්ෂ කේන්ද්‍රයට යා කළ විට කේන්ද්‍රයේ ඇති සෑම කෝණයක්ම අංශක කීයද?",
+   "promptEn": "When the vertices of a regular hexagon are joined to the centre, how big is each angle at the centre?",
+   "options": [
+    "60°",
+    "90°",
+    "45°",
+    "120°"
+   ],
+   "optionsEn": [
+    "60°",
+    "90°",
+    "45°",
+    "120°"
+   ],
+   "correct": 0,
+   "explanation": "කේන්ද්‍රය වටා 360° සමාන කොටස් 6 කට බෙදේ: 360 ÷ 6 = 60°.",
+   "explanationEn": "360° around the centre is split into 6 equal parts: 360 ÷ 6 = 60°.",
+   "learningOutcome": "Construct a hexagon using equilateral triangles"
+  },
+  {
+   "key": "g7-ch24-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "අරය 5 cm වන වෘත්තයක ඇඳි සවිධි ෂඩස්‍රයක ශීර්ෂ සියල්ල වෘත්තය මත පිහිටයි.",
+   "promptEn": "All vertices of a regular hexagon constructed in a circle of radius 5 cm lie on the circle.",
+   "correct": 0,
+   "explanation": "ශීර්ෂ ලකුණු කරන්නේ වෘත්තයේ පරිධිය මත ය.",
+   "explanationEn": "The vertices are marked on the circle itself.",
+   "learningOutcome": "Construct a hexagon using a circle"
+  },
+  {
+   "key": "g7-ch24-q15",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "පාදය 3 cm වන සමපාද ත්‍රිකෝණ 6 ක් එකට තබා සවිධි ෂඩස්‍රයක් සැදූ විට එහි පරිමිතිය කීයද?",
+   "promptEn": "Six equilateral triangles with 3 cm sides are put together to make a regular hexagon. What is its perimeter?",
+   "options": [
+    "18 cm",
+    "54 cm",
+    "36 cm",
+    "9 cm"
+   ],
+   "optionsEn": [
+    "18 cm",
+    "54 cm",
+    "36 cm",
+    "9 cm"
+   ],
+   "correct": 0,
+   "explanation": "ෂඩස්‍රයේ පිටත පාද 6 ම 3 cm බැගින්: 6 × 3 = 18 cm.",
+   "explanationEn": "The hexagon's 6 outer sides are 3 cm each: 6 × 3 = 18 cm.",
+   "learningOutcome": "Construct a hexagon using equilateral triangles"
+  }
+ ]
+}

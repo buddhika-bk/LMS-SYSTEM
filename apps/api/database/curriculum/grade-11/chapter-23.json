@@ -1,0 +1,243 @@
+{
+ "number": 23,
+ "part": 3,
+ "title": "නිර්මාණ",
+ "titleEn": "Constructions",
+ "outcomes": [
+  "සරල රේඛා හා කෝණ ආශ්‍රිත නිර්මාණ",
+  "ත්‍රිකෝණ ආශ්‍රිත වෘත්ත නිර්මාණය",
+  "වෘත්තවලට ස්පර්ශක නිර්මාණය"
+ ],
+ "outcomesEn": [
+  "Do constructions related to straight lines and angles",
+  "Construct circles related to triangles",
+  "Construct tangents to circles"
+ ],
+ "questions": [
+  {
+   "key": "g11-ch23-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "ත්‍රිකෝණයක පරිවෘත්තයේ කේන්ද්‍රය සොයන්නේ කෙසේද?",
+   "promptEn": "How is the centre of a triangle's circumcircle found?",
+   "options": [
+    "පාදවල ලම්බ සමච්ඡේදක හමු වන ලක්ෂ්‍යය",
+    "කෝණ සමච්ඡේදක හමු වන ලක්ෂ්‍යය",
+    "මධ්‍යස්ථ හමු වන ලක්ෂ්‍යය",
+    "උච්ච රේඛා හමු වන ලක්ෂ්‍යය"
+   ],
+   "optionsEn": [
+    "Where the perpendicular bisectors of the sides meet",
+    "Where the angle bisectors meet",
+    "Where the medians meet",
+    "Where the altitudes meet"
+   ],
+   "correct": 0,
+   "explanation": "ශීර්ෂ තුනටම සම දුරින් ලක්ෂ්‍යය.",
+   "explanationEn": "The point equidistant from all three vertices.",
+   "learningOutcome": "Construct the circumcircle"
+  },
+  {
+   "key": "g11-ch23-q02",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "ත්‍රිකෝණයක අන්තඃවෘත්තයේ කේන්ද්‍රය සොයන්නේ කෙසේද?",
+   "promptEn": "How is the centre of a triangle's incircle found?",
+   "options": [
+    "කෝණ සමච්ඡේදක හමු වන ලක්ෂ්‍යය",
+    "ලම්බ සමච්ඡේදක හමු වන ලක්ෂ්‍යය",
+    "මධ්‍යස්ථ හමු වන ලක්ෂ්‍යය",
+    "ශීර්ෂයක"
+   ],
+   "optionsEn": [
+    "Where the angle bisectors meet",
+    "Where the perpendicular bisectors meet",
+    "Where the medians meet",
+    "At a vertex"
+   ],
+   "correct": 0,
+   "explanation": "පාද තුනටම සම දුරින් ලක්ෂ්‍යය.",
+   "explanationEn": "The point equidistant from all three sides.",
+   "learningOutcome": "Construct the incircle"
+  },
+  {
+   "key": "g11-ch23-q03",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "වෘත්තයක් මත ලක්ෂ්‍යයක ස්පර්ශකය නිර්මාණය කරන්නේ කෙසේද?",
+   "promptEn": "How do you construct the tangent at a point on a circle?",
+   "options": [
+    "එම ලක්ෂ්‍යයට අරය ඇඳ එයට ලම්බයක් ඇඳීම",
+    "ජ්‍යායක් ඇඳීම",
+    "කේන්ද්‍රය හරහා රේඛාවක් ඇඳීම",
+    "විෂ්කම්භය ඇඳීම"
+   ],
+   "optionsEn": [
+    "Draw the radius to the point and construct a perpendicular to it there",
+    "Draw a chord",
+    "Draw any line through the centre",
+    "Draw a diameter"
+   ],
+   "correct": 0,
+   "explanation": "ස්පර්ශකය අරයට ලම්බයි.",
+   "explanationEn": "The tangent is perpendicular to the radius.",
+   "learningOutcome": "Construct tangents"
+  },
+  {
+   "key": "g11-ch23-q04",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "බාහිර P ලක්ෂ්‍යයක සිට ස්පර්ශක නිර්මාණයේදී OP (O කේන්ද්‍රය) මත කුමක් අඳිනවාද?",
+   "promptEn": "To construct tangents from an external point P, what is drawn on OP (O the centre)?",
+   "options": [
+    "OP විෂ්කම්භය ලෙස ගත් වෘත්තයක්",
+    "OP ට සමාන්තර රේඛාවක්",
+    "OP අරය ලෙස ගත් වෘත්තයක්",
+    "OP හි කෝණ සමච්ඡේදකයක්"
+   ],
+   "optionsEn": [
+    "A circle with OP as diameter",
+    "A line parallel to OP",
+    "A circle with radius OP",
+    "An angle bisector of OP"
+   ],
+   "correct": 0,
+   "explanation": "අර්ධ වෘත්තයක කෝණය 90° නිසා ස්පර්ශ ලක්ෂ්‍ය ලැබේ.",
+   "explanationEn": "The angle in a semicircle is 90°, giving the points of contact.",
+   "learningOutcome": "Construct tangents from an external point"
+  },
+  {
+   "key": "g11-ch23-q05",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "සෘජුකෝණී ත්‍රිකෝණයක පරිවෘත්ත කේන්ද්‍රය පිහිටන්නේ කොතැනද?",
+   "promptEn": "Where is the circumcentre of a right triangle?",
+   "options": [
+    "කර්ණයේ මධ්‍ය ලක්ෂ්‍යයේ",
+    "සෘජු කෝණ ශීර්ෂයේ",
+    "ත්‍රිකෝණය තුළ",
+    "ත්‍රිකෝණයෙන් පිටත"
+   ],
+   "optionsEn": [
+    "At the midpoint of the hypotenuse",
+    "At the right-angle vertex",
+    "Inside the triangle",
+    "Outside the triangle"
+   ],
+   "correct": 0,
+   "explanation": "කර්ණය විෂ්කම්භය වේ.",
+   "explanationEn": "The hypotenuse is a diameter.",
+   "learningOutcome": "Construct the circumcircle"
+  },
+  {
+   "key": "g11-ch23-q06",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "60° කෝණයක් සමච්ඡේදනය කළ විට ලැබෙන එක් කෝණයක් කීයද? (අංශක)",
+   "promptEn": "A 60° angle is bisected. What is each part? (degrees)",
+   "answer": "30",
+   "explanation": "60 ÷ 2.",
+   "explanationEn": "60 ÷ 2.",
+   "learningOutcome": "Construct angles"
+  },
+  {
+   "key": "g11-ch23-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "කර්ණය 10 cm වූ සෘජුකෝණී ත්‍රිකෝණයක පරිවෘත්තයේ අරය කීයද? (cm)",
+   "promptEn": "A right triangle has hypotenuse 10 cm. What is the radius of its circumcircle? (cm)",
+   "answer": "5",
+   "explanation": "කර්ණය = විෂ්කම්භය.",
+   "explanationEn": "The hypotenuse is the diameter.",
+   "learningOutcome": "Construct the circumcircle"
+  },
+  {
+   "key": "g11-ch23-q08",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "90° හා 60° කෝණ නිර්මාණය කර ඒවා අතර වෙනස සලකන විට ලැබෙන කෝණය කීයද? (අංශක)",
+   "promptEn": "Constructing 90° and 60° and taking the difference gives what angle? (degrees)",
+   "answer": "30",
+   "explanation": "90 − 60 = 30.",
+   "explanationEn": "90 − 60 = 30.",
+   "learningOutcome": "Construct angles"
+  },
+  {
+   "key": "g11-ch23-q09",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "45° කෝණයක් ලබා ගැනීමට 90° කෝණයක් කී වරක් සමච්ඡේදනය කළ යුතුද?",
+   "promptEn": "How many times must a 90° angle be bisected to get 45°?",
+   "answer": "1",
+   "explanation": "90 ÷ 2 = 45.",
+   "explanationEn": "90 ÷ 2 = 45.",
+   "learningOutcome": "Construct angles"
+  },
+  {
+   "key": "g11-ch23-q10",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "අරය 6 cm වූ වෘත්තයක කේන්ද්‍රයේ සිට 10 cm දුරින් ඇති P සිට නිර්මාණය කළ ස්පර්ශකයේ දිග කීයද? (cm)",
+   "promptEn": "A tangent is constructed from P, 10 cm from the centre of a circle of radius 6 cm. How long is it? (cm)",
+   "answer": "8",
+   "explanation": "√(100 − 36) = 8.",
+   "explanationEn": "√(100 − 36) = 8.",
+   "learningOutcome": "Construct tangents from an external point"
+  },
+  {
+   "key": "g11-ch23-q11",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "පාද 6, 8, 10 cm වූ ත්‍රිකෝණයේ පරිවෘත්ත අරය කීයද? (cm)",
+   "promptEn": "Find the circumradius of a triangle with sides 6, 8 and 10 cm. (cm)",
+   "answer": "5",
+   "explanation": "6² + 8² = 10² නිසා සෘජුකෝණී; R = 10 ÷ 2.",
+   "explanationEn": "6² + 8² = 10², so it is right-angled and R = 10 ÷ 2.",
+   "learningOutcome": "Construct the circumcircle"
+  },
+  {
+   "key": "g11-ch23-q12",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "ත්‍රිකෝණයක පරිවෘත්තය ශීර්ෂ තුනම හරහා යයි.",
+   "promptEn": "A triangle's circumcircle passes through all three vertices.",
+   "correct": 0,
+   "explanation": "අර්ථ දැක්වීම.",
+   "explanationEn": "The definition.",
+   "learningOutcome": "Construct the circumcircle"
+  },
+  {
+   "key": "g11-ch23-q13",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "අන්තඃවෘත්තය ත්‍රිකෝණයේ ශීර්ෂ හරහා යයි.",
+   "promptEn": "The incircle passes through the vertices of the triangle.",
+   "correct": 1,
+   "explanation": "එය පාද තුනම ස්පර්ශ කරයි.",
+   "explanationEn": "It touches all three sides.",
+   "learningOutcome": "Construct the incircle"
+  },
+  {
+   "key": "g11-ch23-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "මහාකෝණී ත්‍රිකෝණයක පරිවෘත්ත කේන්ද්‍රය ත්‍රිකෝණයෙන් පිටත පිහිටයි.",
+   "promptEn": "The circumcentre of an obtuse triangle lies outside the triangle.",
+   "correct": 0,
+   "explanation": "ලම්බ සමච්ඡේදක පිටතදී හමු වේ.",
+   "explanationEn": "The perpendicular bisectors meet outside.",
+   "learningOutcome": "Construct the circumcircle"
+  },
+  {
+   "key": "g11-ch23-q15",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "ලක්ෂ්‍යයක සිට රේඛාවකට ලම්බයක් කවකටුව හා සරල දාරයෙන් නිර්මාණය කළ හැක.",
+   "promptEn": "A perpendicular from a point to a line can be constructed with compasses and a straight edge.",
+   "correct": 0,
+   "explanation": "මූලික නිර්මාණයකි.",
+   "explanationEn": "It is a basic construction.",
+   "learningOutcome": "Do constructions with lines and angles"
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "number": 4,
+ "part": 1,
+ "title": "කාලය",
+ "titleEn": "Time",
+ "outcomes": [
+  "කාලය මනින ඒකක හඳුනා ගැනීම",
+  "කාලය මනින විවිධ ඒකක අතර සම්බන්ධතා හඳුනා ගැනීම",
+  "ක්‍රියාකාරකමකට ගත වූ කාලය සෙවීම",
+  "වේලාව පැය 24 ඔරලෝසුව අනුව ප්‍රකාශ කිරීම",
+  "දිනය සම්මත ආකාරයෙන් ලිවීම"
+ ],
+ "outcomesEn": [
+  "Identify the units of measuring time",
+  "Identify the relationships between different units of measuring time",
+  "Find the time taken for an activity",
+  "Express the time in terms of the 24 hour clock",
+  "Write the date in standard form"
+ ],
+ "questions": [
+  {
+   "key": "g6-ch04-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "මිනිත්තුවක තත්පර කීයක් තිබේද?",
+   "promptEn": "How many seconds are there in one minute?",
+   "answer": "60",
+   "explanation": "මිනිත්තු 1 = තත්පර 60.",
+   "explanationEn": "1 minute = 60 seconds.",
+   "learningOutcome": "Know relationships between units of time"
+  },
+  {
+   "key": "g6-ch04-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "දිනයක පැය කීයක් තිබේද?",
+   "promptEn": "How many hours are there in one day?",
+   "answer": "24",
+   "explanation": "දින 1 = පැය 24.",
+   "explanationEn": "1 day = 24 hours.",
+   "learningOutcome": "Know relationships between units of time"
+  },
+  {
+   "key": "g6-ch04-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "පැය 3 ක් මිනිත්තුවලින් කීයද?",
+   "promptEn": "How many minutes are there in 3 hours?",
+   "answer": "180",
+   "explanation": "පැය 1 = මිනිත්තු 60. පැය 3 = 3 × 60 = මිනිත්තු 180.",
+   "explanationEn": "1 hour = 60 minutes, so 3 hours = 3 × 60 = 180 minutes.",
+   "learningOutcome": "Convert between units of time"
+  },
+  {
+   "key": "g6-ch04-q04",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "පස්වරු 6.00 පැය 24 ඔරලෝසුව අනුව ලියූ විට කුමක්ද?",
+   "promptEn": "How is 6.00 p.m. written using the 24 hour clock?",
+   "options": [
+    "06:00",
+    "16:00",
+    "18:00",
+    "12:06"
+   ],
+   "optionsEn": [
+    "06:00",
+    "16:00",
+    "18:00",
+    "12:06"
+   ],
+   "correct": 2,
+   "explanation": "පස්වරු වේලාවට 12 එකතු කරයි: 6 + 12 = 18 → 18:00.",
+   "explanationEn": "Add 12 to p.m. hours: 6 + 12 = 18, so 18:00.",
+   "learningOutcome": "Express time using the 24 hour clock"
+  },
+  {
+   "key": "g6-ch04-q05",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "14:30 පැය 12 ඔරලෝසුව අනුව ලියූ විට කුමක්ද?",
+   "promptEn": "How is 14:30 written using the 12 hour clock?",
+   "options": [
+    "පෙ.ව. 2.30",
+    "ප.ව. 2.30",
+    "ප.ව. 4.30",
+    "පෙ.ව. 14.30"
+   ],
+   "optionsEn": [
+    "2.30 a.m.",
+    "2.30 p.m.",
+    "4.30 p.m.",
+    "14.30 a.m."
+   ],
+   "correct": 1,
+   "explanation": "14 − 12 = 2, එය දහවලෙන් පසු නිසා ප.ව. 2.30.",
+   "explanationEn": "14 − 12 = 2 and it is after noon, so 2.30 p.m.",
+   "learningOutcome": "Convert from the 24 hour clock"
+  },
+  {
+   "key": "g6-ch04-q06",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "2015 අප්‍රේල් 8 වැනි දින සම්මත ආකාරයෙන් ලියූ විට කුමක්ද?",
+   "promptEn": "How is 8th April 2015 written in standard form?",
+   "options": [
+    "2015 - 04 - 08",
+    "08 - 04 - 2015",
+    "2015 - 08 - 04",
+    "04 - 08 - 2015"
+   ],
+   "optionsEn": [
+    "2015 - 04 - 08",
+    "08 - 04 - 2015",
+    "2015 - 08 - 04",
+    "04 - 08 - 2015"
+   ],
+   "correct": 0,
+   "explanation": "සම්මත ආකාරය: පළමුව වර්ෂය (ඉලක්කම් 4), ඊළඟට මාසය (ඉලක්කම් 2), අවසානයේ දිනය (ඉලක්කම් 2).",
+   "explanationEn": "Standard form: year first (4 digits), then month (2 digits), then day (2 digits).",
+   "learningOutcome": "Write the date in standard form"
+  },
+  {
+   "key": "g6-ch04-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "පාසල පෙ.ව. 7.30 ට ආරම්භ වී ප.ව. 1.30 ට අවසන් වේ. පාසල පැවැත්වෙන කාලය පැය කීයද?",
+   "promptEn": "School starts at 7.30 a.m. and ends at 1.30 p.m. For how many hours is school held?",
+   "answer": "6",
+   "explanation": "පෙ.ව. 7.30 සිට ප.ව. 12.30 දක්වා පැය 5 යි. ප.ව. 1.30 දක්වා තවත් පැය 1 යි. මුළු පැය 6.",
+   "explanationEn": "From 7.30 a.m. to 12.30 p.m. is 5 hours, and one more hour to 1.30 p.m., so 6 hours.",
+   "learningOutcome": "Find the time taken for an activity"
+  },
+  {
+   "key": "g6-ch04-q08",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "දුම්රියක් 09:15 ට පිටත් වී 11:45 ට ගමනාන්තයට ළඟා විය. ගමනට ගත වූ කාලය මිනිත්තුවලින් කීයද?",
+   "promptEn": "A train left at 09:15 and arrived at 11:45. How many minutes did the journey take?",
+   "answer": "150",
+   "explanation": "09:15 සිට 11:15 දක්වා පැය 2 = මිනිත්තු 120. 11:15 සිට 11:45 දක්වා මිනිත්තු 30. මුළු මිනිත්තු 150.",
+   "explanationEn": "09:15 to 11:15 is 2 hours = 120 minutes; 11:15 to 11:45 is 30 minutes. Total 150 minutes.",
+   "learningOutcome": "Find the time taken for an activity"
+  },
+  {
+   "key": "g6-ch04-q09",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "සතියක දින කීයක් තිබේද?",
+   "promptEn": "How many days are there in a week?",
+   "answer": "7",
+   "explanation": "සතියක දින 7 කි.",
+   "explanationEn": "A week has 7 days.",
+   "learningOutcome": "Know units of time"
+  },
+  {
+   "key": "g6-ch04-q10",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "අධික අවුරුද්දක දින කීයක් තිබේද?",
+   "promptEn": "How many days are there in a leap year?",
+   "answer": "366",
+   "explanation": "සාමාන්‍ය අවුරුද්දක දින 365 කි. අධික අවුරුද්දේ පෙබරවාරියට දින 29 ක් ඇති නිසා දින 366 කි.",
+   "explanationEn": "A normal year has 365 days. A leap year has 29 days in February, so 366 days.",
+   "learningOutcome": "Know units of time"
+  },
+  {
+   "key": "g6-ch04-q11",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "00:00 යනු මධ්‍යම රාත්‍රිය වේ.",
+   "promptEn": "00:00 is midnight.",
+   "correct": 0,
+   "explanation": "පැය 24 ඔරලෝසුවේ නව දිනය ආරම්භ වන මධ්‍යම රාත්‍රිය 00:00 ලෙස ලියයි.",
+   "explanationEn": "On the 24 hour clock, midnight at the start of a new day is written 00:00.",
+   "learningOutcome": "Express time using the 24 hour clock"
+  },
+  {
+   "key": "g6-ch04-q12",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "13:00 යනු පෙ.ව. 1.00 වේ.",
+   "promptEn": "13:00 is 1.00 a.m.",
+   "correct": 1,
+   "explanation": "13:00 යනු දහවල් 12 න් පැයකට පසු, එනම් ප.ව. 1.00 යි.",
+   "explanationEn": "13:00 is one hour after noon, which is 1.00 p.m.",
+   "learningOutcome": "Convert from the 24 hour clock"
+  },
+  {
+   "key": "g6-ch04-q13",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "මිනිත්තු 150 ක් පැය හා මිනිත්තුවලින් ලියූ විට පැය 2 යි මිනිත්තු කීයද?",
+   "promptEn": "150 minutes is 2 hours and how many minutes?",
+   "answer": "30",
+   "explanation": "150 − 120 = 30. එබැවින් මිනිත්තු 150 = පැය 2 මිනිත්තු 30.",
+   "explanationEn": "150 − 120 = 30, so 150 minutes = 2 hours 30 minutes.",
+   "learningOutcome": "Convert between units of time"
+  },
+  {
+   "key": "g6-ch04-q14",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "ප.ව. 11.45 පැය 24 ඔරලෝසුව අනුව ලියූ විට කුමක්ද?",
+   "promptEn": "How is 11.45 p.m. written using the 24 hour clock?",
+   "options": [
+    "11:45",
+    "21:45",
+    "23:45",
+    "13:45"
+   ],
+   "optionsEn": [
+    "11:45",
+    "21:45",
+    "23:45",
+    "13:45"
+   ],
+   "correct": 2,
+   "explanation": "11 + 12 = 23 → 23:45.",
+   "explanationEn": "11 + 12 = 23, so 23:45.",
+   "learningOutcome": "Express time using the 24 hour clock"
+  },
+  {
+   "key": "g6-ch04-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "කමල් 2016 - 03 - 25 දින ගමනක් ගොස් 2016 - 04 - 02 දින ආපසු පැමිණියේය. ඔහු ගමන් ගිය දිනයේ සිට ආපසු පැමිණි දිනය දක්වා දින කීයක් ගත විය? (මාර්තු මාසයේ දින 31 යි)",
+   "promptEn": "Kamal left on 2016 - 03 - 25 and returned on 2016 - 04 - 02. How many days passed from the day he left to the day he returned? (March has 31 days)",
+   "answer": "8",
+   "explanation": "මාර්තු 25 සිට 31 දක්වා දින 6 යි. අප්‍රේල් 2 දක්වා තවත් දින 2 යි. මුළු දින 8.",
+   "explanationEn": "From 25 to 31 March is 6 days, and 2 more days to 2 April. Total 8 days.",
+   "learningOutcome": "Find the time between two dates"
+  }
+ ]
+}

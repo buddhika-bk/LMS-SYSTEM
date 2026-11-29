@@ -1,0 +1,231 @@
+{
+ "number": 15,
+ "part": 1,
+ "title": "සමීකරණ",
+ "titleEn": "Equations",
+ "outcomes": [
+  "වීජීය භාග සහිත සරල සමීකරණ ගොඩනැගීම හා විසඳීම",
+  "සමගාමී සමීකරණ ගොඩනැගීම හා විසඳීම",
+  "සාධක භාවිතයෙන් වර්ගජ සමීකරණ විසඳීම"
+ ],
+ "outcomesEn": [
+  "Construct and solve simple equations with algebraic fractions",
+  "Construct and solve simultaneous equations",
+  "Solve quadratic equations using factors"
+ ],
+ "questions": [
+  {
+   "key": "g10-ch15-q01",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "3/x = 1/2 විසඳන්න.",
+   "promptEn": "Solve 3/x = 1/2.",
+   "answer": "6",
+   "explanation": "x = 6.",
+   "explanationEn": "x = 6.",
+   "learningOutcome": "Solve equations with algebraic fractions"
+  },
+  {
+   "key": "g10-ch15-q02",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "2/(x − 1) = 1/3 විසඳන්න.",
+   "promptEn": "Solve 2/(x − 1) = 1/3.",
+   "answer": "7",
+   "explanation": "x − 1 = 6 → x = 7.",
+   "explanationEn": "x − 1 = 6, so x = 7.",
+   "learningOutcome": "Solve equations with algebraic fractions"
+  },
+  {
+   "key": "g10-ch15-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "2x + 3y = 12 හා x − 3y = −3 විසඳූ විට x හි අගය කීයද?",
+   "promptEn": "Solve 2x + 3y = 12 and x − 3y = −3. What is x?",
+   "answer": "3",
+   "explanation": "එකතු කළ විට 3x = 9 → x = 3.",
+   "explanationEn": "Adding gives 3x = 9, so x = 3.",
+   "learningOutcome": "Solve simultaneous equations"
+  },
+  {
+   "key": "g10-ch15-q04",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "2x + 3y = 12 හා x − 3y = −3 විසඳූ විට y හි අගය කීයද?",
+   "promptEn": "Solve 2x + 3y = 12 and x − 3y = −3. What is y?",
+   "answer": "2",
+   "explanation": "x = 3 → 6 + 3y = 12 → y = 2.",
+   "explanationEn": "With x = 3: 6 + 3y = 12, so y = 2.",
+   "learningOutcome": "Solve simultaneous equations"
+  },
+  {
+   "key": "g10-ch15-q05",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "3x + 2y = 16 හා 2x + 3y = 14 විසඳූ විට x හි අගය කීයද?",
+   "promptEn": "Solve 3x + 2y = 16 and 2x + 3y = 14. What is x?",
+   "answer": "4",
+   "explanation": "9x + 6y = 48, 4x + 6y = 28 → 5x = 20 → x = 4.",
+   "explanationEn": "9x + 6y = 48 and 4x + 6y = 28, so 5x = 20 and x = 4.",
+   "learningOutcome": "Solve simultaneous equations"
+  },
+  {
+   "key": "g10-ch15-q06",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "x² − 5x + 6 = 0 විසඳූ විට විසඳුම් මොනවාද?",
+   "promptEn": "Solve x² − 5x + 6 = 0.",
+   "options": [
+    "x = 2 හෝ x = 3",
+    "x = −2 හෝ x = −3",
+    "x = 1 හෝ x = 6",
+    "x = 5 හෝ x = 6"
+   ],
+   "optionsEn": [
+    "x = 2 or x = 3",
+    "x = −2 or x = −3",
+    "x = 1 or x = 6",
+    "x = 5 or x = 6"
+   ],
+   "correct": 0,
+   "explanation": "(x − 2)(x − 3) = 0.",
+   "explanationEn": "(x − 2)(x − 3) = 0.",
+   "learningOutcome": "Solve quadratic equations using factors"
+  },
+  {
+   "key": "g10-ch15-q07",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "x² + 2x − 15 = 0 විසඳූ විට විසඳුම් මොනවාද?",
+   "promptEn": "Solve x² + 2x − 15 = 0.",
+   "options": [
+    "x = 3 හෝ x = −5",
+    "x = −3 හෝ x = 5",
+    "x = 3 හෝ x = 5",
+    "x = 15 හෝ x = −1"
+   ],
+   "optionsEn": [
+    "x = 3 or x = −5",
+    "x = −3 or x = 5",
+    "x = 3 or x = 5",
+    "x = 15 or x = −1"
+   ],
+   "correct": 0,
+   "explanation": "(x + 5)(x − 3) = 0.",
+   "explanationEn": "(x + 5)(x − 3) = 0.",
+   "learningOutcome": "Solve quadratic equations using factors"
+  },
+  {
+   "key": "g10-ch15-q08",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "x² − 16 = 0 විසඳූ විට විසඳුම් මොනවාද?",
+   "promptEn": "Solve x² − 16 = 0.",
+   "options": [
+    "x = 4 හෝ x = −4",
+    "x = 4 පමණි",
+    "x = 16",
+    "x = 8 හෝ x = −8"
+   ],
+   "optionsEn": [
+    "x = 4 or x = −4",
+    "Only x = 4",
+    "x = 16",
+    "x = 8 or x = −8"
+   ],
+   "correct": 0,
+   "explanation": "(x + 4)(x − 4) = 0.",
+   "explanationEn": "(x + 4)(x − 4) = 0.",
+   "learningOutcome": "Solve quadratic equations using factors"
+  },
+  {
+   "key": "g10-ch15-q09",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "x² − 7x = 0 විසඳූ විට විසඳුම් මොනවාද?",
+   "promptEn": "Solve x² − 7x = 0.",
+   "options": [
+    "x = 0 හෝ x = 7",
+    "x = 7 පමණි",
+    "x = −7 හෝ x = 0",
+    "x = 49"
+   ],
+   "optionsEn": [
+    "x = 0 or x = 7",
+    "Only x = 7",
+    "x = −7 or x = 0",
+    "x = 49"
+   ],
+   "correct": 0,
+   "explanation": "x(x − 7) = 0. (x න් බෙදීමෙන් x = 0 විසඳුම අහිමි වේ.)",
+   "explanationEn": "x(x − 7) = 0. (Dividing by x would lose the solution x = 0.)",
+   "learningOutcome": "Solve quadratic equations using factors"
+  },
+  {
+   "key": "g10-ch15-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "x = 3, x² − 9 = 0 හි විසඳුමකි.",
+   "promptEn": "x = 3 is a solution of x² − 9 = 0.",
+   "correct": 0,
+   "explanation": "9 − 9 = 0.",
+   "explanationEn": "9 − 9 = 0.",
+   "learningOutcome": "Solve quadratic equations"
+  },
+  {
+   "key": "g10-ch15-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "වර්ගජ සමීකරණයකට සෑම විටම එක් විසඳුමක් පමණක් ඇත.",
+   "promptEn": "A quadratic equation always has exactly one solution.",
+   "correct": 1,
+   "explanation": "බොහෝ විට විසඳුම් දෙකක් ඇත (උදා: x² − 5x + 6 = 0 → 2, 3).",
+   "explanationEn": "It often has two solutions (e.g. x² − 5x + 6 = 0 gives 2 and 3).",
+   "learningOutcome": "Solve quadratic equations"
+  },
+  {
+   "key": "g10-ch15-q12",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ඍජුකෝණාස්‍රයක දිග පළලට වඩා 3 cm වැඩි වන අතර වර්ගඵලය 40 cm² වේ. පළල කීයද? (cm)",
+   "promptEn": "A rectangle's length is 3 cm more than its width and its area is 40 cm². Find the width. (cm)",
+   "answer": "5",
+   "explanation": "x(x + 3) = 40 → x² + 3x − 40 = 0 → (x + 8)(x − 5) = 0 → x = 5.",
+   "explanationEn": "x(x + 3) = 40, so (x + 8)(x − 5) = 0 and x = 5.",
+   "learningOutcome": "Construct and solve quadratic equations"
+  },
+  {
+   "key": "g10-ch15-q13",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "x/3 + x/6 = 5 විසඳන්න.",
+   "promptEn": "Solve x/3 + x/6 = 5.",
+   "answer": "10",
+   "explanation": "2x + x = 30 → x = 10.",
+   "explanationEn": "2x + x = 30, so x = 10.",
+   "learningOutcome": "Solve equations with fractions"
+  },
+  {
+   "key": "g10-ch15-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "(x − 4)(x + 1) = 0 හි විසඳුම් x = 4 හා x = −1 වේ.",
+   "promptEn": "The solutions of (x − 4)(x + 1) = 0 are x = 4 and x = −1.",
+   "correct": 0,
+   "explanation": "ඕනෑම සාධකයක් ශුන්‍ය විය යුතුය.",
+   "explanationEn": "One of the factors must be zero.",
+   "learningOutcome": "Solve quadratic equations using factors"
+  },
+  {
+   "key": "g10-ch15-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ධන සංඛ්‍යාවක වර්ගයට එම සංඛ්‍යාව එකතු කළ විට 42 ලැබේ. සංඛ්‍යාව කීයද?",
+   "promptEn": "A positive number added to its square gives 42. What is the number?",
+   "answer": "6",
+   "explanation": "x² + x − 42 = 0 → (x + 7)(x − 6) = 0 → x = 6.",
+   "explanationEn": "x² + x − 42 = 0, so (x + 7)(x − 6) = 0 and x = 6.",
+   "learningOutcome": "Construct and solve quadratic equations"
+  }
+ ]
+}

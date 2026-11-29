@@ -124,6 +124,8 @@ class WorldMapTest extends TestCase
 
     public function test_level_publication_requires_a_sufficient_approved_pool(): void
     {
+        // Pool rules only; curriculum sign-off is covered in CurriculumTest.
+        config(['learning.game_require_curriculum_signoff' => false]);
         $teacher = $this->demo('teacher');
         $world = DB::table('game_worlds')->value('id');
         $level = $this->levels()[0];

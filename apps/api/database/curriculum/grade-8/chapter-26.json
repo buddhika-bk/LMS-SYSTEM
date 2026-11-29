@@ -1,0 +1,241 @@
+{
+ "number": 26,
+ "part": 2,
+ "title": "ත්‍රිකෝණ නිර්මාණය",
+ "titleEn": "Triangle Constructions",
+ "outcomes": [
+  "ත්‍රිකෝණයක ඕනෑම පාද දෙකක දිගවල එකතුව ඉතිරි පාදයේ දිගට වඩා විශාල බව හඳුනා ගැනීම",
+  "පාද තුනේම දිග දී ඇති විට ත්‍රිකෝණයක් නිර්මාණය කිරීම"
+ ],
+ "outcomesEn": [
+  "Identify that the sum of any two sides of a triangle is greater than the third side",
+  "Construct a triangle when the lengths of all three sides are given"
+ ],
+ "questions": [
+  {
+   "key": "g8-ch26-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "පහත දැක්වෙන දිග තුන් අතරින් ත්‍රිකෝණයක් නිර්මාණය කළ හැක්කේ කුමකින්ද?",
+   "promptEn": "Which set of three lengths can form a triangle?",
+   "options": [
+    "4 cm, 5 cm, 6 cm",
+    "2 cm, 3 cm, 6 cm",
+    "1 cm, 2 cm, 3 cm",
+    "3 cm, 4 cm, 8 cm"
+   ],
+   "optionsEn": [
+    "4 cm, 5 cm, 6 cm",
+    "2 cm, 3 cm, 6 cm",
+    "1 cm, 2 cm, 3 cm",
+    "3 cm, 4 cm, 8 cm"
+   ],
+   "correct": 0,
+   "explanation": "4 + 5 > 6, 4 + 6 > 5, 5 + 6 > 4. අනෙක් ඒවා කොන්දේසිය තෘප්ත නොකරයි.",
+   "explanationEn": "4 + 5 > 6, 4 + 6 > 5 and 5 + 6 > 4. The other sets fail the rule.",
+   "learningOutcome": "Use the triangle inequality"
+  },
+  {
+   "key": "g8-ch26-q02",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "3 cm, 4 cm හා 5 cm දිගින් ත්‍රිකෝණයක් නිර්මාණය කළ හැක.",
+   "promptEn": "A triangle can be made with sides 3 cm, 4 cm and 5 cm.",
+   "correct": 0,
+   "explanation": "3 + 4 = 7 > 5. සියලු කොන්දේසි තෘප්ත වේ.",
+   "explanationEn": "3 + 4 = 7 > 5, and all conditions hold.",
+   "learningOutcome": "Use the triangle inequality"
+  },
+  {
+   "key": "g8-ch26-q03",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "2 cm, 3 cm හා 7 cm දිගින් ත්‍රිකෝණයක් නිර්මාණය කළ හැක.",
+   "promptEn": "A triangle can be made with sides 2 cm, 3 cm and 7 cm.",
+   "correct": 1,
+   "explanation": "2 + 3 = 5, එය 7 ට වඩා අඩුය.",
+   "explanationEn": "2 + 3 = 5, which is less than 7.",
+   "learningOutcome": "Use the triangle inequality"
+  },
+  {
+   "key": "g8-ch26-q04",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "3 cm, 4 cm හා 7 cm දිගින් ත්‍රිකෝණයක් නිර්මාණය කළ හැක.",
+   "promptEn": "A triangle can be made with sides 3 cm, 4 cm and 7 cm.",
+   "correct": 1,
+   "explanation": "3 + 4 = 7 වන අතර එය 7 ට වඩා විශාල නොවේ. පාද සරල රේඛාවක් මත වැටේ.",
+   "explanationEn": "3 + 4 = 7, which is not greater than 7, so the sides lie flat in a line.",
+   "learningOutcome": "Use the triangle inequality"
+  },
+  {
+   "key": "g8-ch26-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ත්‍රිකෝණයක පාද දෙකක් 5 cm හා 8 cm වේ. තුන්වන පාදයට ගත හැකි විශාලතම පූර්ණ සංඛ්‍යා දිග කීයද? (cm)",
+   "promptEn": "Two sides of a triangle are 5 cm and 8 cm. What is the largest whole-number length the third side can have? (cm)",
+   "answer": "12",
+   "explanation": "තුන්වන පාදය 5 + 8 = 13 ට වඩා අඩු විය යුතුය. විශාලතම පූර්ණ සංඛ්‍යාව 12.",
+   "explanationEn": "The third side must be less than 5 + 8 = 13, so the largest whole number is 12.",
+   "learningOutcome": "Use the triangle inequality"
+  },
+  {
+   "key": "g8-ch26-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ත්‍රිකෝණයක පාද දෙකක් 5 cm හා 8 cm වේ. තුන්වන පාදයට ගත හැකි කුඩාම පූර්ණ සංඛ්‍යා දිග කීයද? (cm)",
+   "promptEn": "Two sides of a triangle are 5 cm and 8 cm. What is the smallest whole-number length the third side can have? (cm)",
+   "answer": "4",
+   "explanation": "තුන්වන පාදය 8 − 5 = 3 ට වඩා විශාල විය යුතුය. කුඩාම පූර්ණ සංඛ්‍යාව 4.",
+   "explanationEn": "The third side must be more than 8 − 5 = 3, so the smallest whole number is 4.",
+   "learningOutcome": "Use the triangle inequality"
+  },
+  {
+   "key": "g8-ch26-q07",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පාද 6 cm, 5 cm හා 4 cm ත්‍රිකෝණයක් නිර්මාණය කිරීමේදී පළමුව කළ යුත්තේ කුමක්ද?",
+   "promptEn": "When constructing a triangle with sides 6 cm, 5 cm and 4 cm, what is usually done first?",
+   "options": [
+    "එක් පාදයක් (උදා: 6 cm) සරල රේඛා ඛණ්ඩයක් ලෙස නිර්මාණය කිරීම",
+    "කෝණමානයෙන් කෝණ මැනීම",
+    "වෘත්තයක් ඇඳීම",
+    "පාද තුනම එකවර ඇඳීම"
+   ],
+   "optionsEn": [
+    "Construct one side (e.g. 6 cm) as a line segment",
+    "Measure angles with a protractor",
+    "Draw a circle",
+    "Draw all three sides at once"
+   ],
+   "correct": 0,
+   "explanation": "පළමුව පාදමක් නිර්මාණය කර, ඉන්පසු කෙළවර දෙකේ සිට චාප ඇඳ තුන්වන ශීර්ෂය සොයයි.",
+   "explanationEn": "Construct a base first, then draw arcs from both ends to find the third vertex.",
+   "learningOutcome": "Construct a triangle given three sides"
+  },
+  {
+   "key": "g8-ch26-q08",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "AB = 6 cm පාදමක් නිර්මාණය කළ පසු, AC = 5 cm හා BC = 4 cm සඳහා කළ යුත්තේ කුමක්ද?",
+   "promptEn": "After constructing AB = 6 cm, what do you do for AC = 5 cm and BC = 4 cm?",
+   "options": [
+    "A සිට අරය 5 cm චාපයක් හා B සිට අරය 4 cm චාපයක් ඇඳ ඡේදන ලක්ෂ්‍යය C ලෙස ගැනීම",
+    "A සිට 4 cm චාපයක් පමණක් ඇඳීම",
+    "B සිට 6 cm චාපයක් ඇඳීම",
+    "AB හි මධ්‍ය ලක්ෂ්‍යයේ සිට චාපයක් ඇඳීම"
+   ],
+   "optionsEn": [
+    "Draw an arc of radius 5 cm from A and 4 cm from B; where they cross is C",
+    "Draw only a 4 cm arc from A",
+    "Draw a 6 cm arc from B",
+    "Draw an arc from the midpoint of AB"
+   ],
+   "correct": 0,
+   "explanation": "C, A සිට 5 cm හා B සිට 4 cm දුරින් පිහිටිය යුතුය.",
+   "explanationEn": "C must be 5 cm from A and 4 cm from B.",
+   "learningOutcome": "Construct a triangle given three sides"
+  },
+  {
+   "key": "g8-ch26-q09",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "ත්‍රිකෝණයක දිගම පාදය අනෙක් පාද දෙකේ එකතුවට වඩා කුඩා විය යුතුය.",
+   "promptEn": "The longest side of a triangle must be shorter than the sum of the other two.",
+   "correct": 0,
+   "explanation": "එය ත්‍රිකෝණ අසමානතාවයි.",
+   "explanationEn": "That is the triangle inequality.",
+   "learningOutcome": "Use the triangle inequality"
+  },
+  {
+   "key": "g8-ch26-q10",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "සමපාද ත්‍රිකෝණයක පාදයක් 7 cm නම් නිර්මාණයේදී කවකටුව විවෘත කළ යුතු දුර කීයද? (cm)",
+   "promptEn": "To construct an equilateral triangle with 7 cm sides, how wide should the compasses be opened? (cm)",
+   "answer": "7",
+   "explanation": "සියලු පාද 7 cm නිසා චාප දෙකම 7 cm අරයෙන්.",
+   "explanationEn": "All sides are 7 cm, so both arcs use a 7 cm radius.",
+   "learningOutcome": "Construct a triangle given three sides"
+  },
+  {
+   "key": "g8-ch26-q11",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "ත්‍රිකෝණයක පාද දෙකක් 4 cm හා 9 cm නම් තුන්වන පාදය විය හැක්කේ කුමක්ද?",
+   "promptEn": "Two sides of a triangle are 4 cm and 9 cm. Which could the third side be?",
+   "options": [
+    "10 cm",
+    "5 cm",
+    "13 cm",
+    "3 cm"
+   ],
+   "optionsEn": [
+    "10 cm",
+    "5 cm",
+    "13 cm",
+    "3 cm"
+   ],
+   "correct": 0,
+   "explanation": "තුන්වන පාදය 5 cm ට වැඩි හා 13 cm ට අඩු විය යුතුය.",
+   "explanationEn": "The third side must be between 5 cm and 13 cm.",
+   "learningOutcome": "Use the triangle inequality"
+  },
+  {
+   "key": "g8-ch26-q12",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ත්‍රිකෝණයක පාද දෙකක් 6 cm හා 10 cm නම් තුන්වන පාදයට ගත හැකි පූර්ණ සංඛ්‍යා දිග කීයක් තිබේද?",
+   "promptEn": "Two sides of a triangle are 6 cm and 10 cm. How many whole-number lengths can the third side have?",
+   "answer": "11",
+   "explanation": "4 < x < 16 → 5 සිට 15 දක්වා: 11 ක්.",
+   "explanationEn": "4 < x < 16, so 5 to 15: 11 lengths.",
+   "learningOutcome": "Use the triangle inequality"
+  },
+  {
+   "key": "g8-ch26-q13",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "සමද්විපාද ත්‍රිකෝණයක සමාන පාද 3 cm බැගින් නම් පාදම 7 cm විය හැක.",
+   "promptEn": "An isosceles triangle with equal sides of 3 cm can have a 7 cm base.",
+   "correct": 1,
+   "explanation": "3 + 3 = 6 < 7. ත්‍රිකෝණයක් සෑදිය නොහැක.",
+   "explanationEn": "3 + 3 = 6 < 7, so no triangle can be formed.",
+   "learningOutcome": "Use the triangle inequality"
+  },
+  {
+   "key": "g8-ch26-q14",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "ත්‍රිකෝණයක් නිර්මාණය කිරීමට අවශ්‍ය උපකරණ කුමක්ද?",
+   "promptEn": "Which instruments are used to construct a triangle from three sides?",
+   "options": [
+    "කවකටුව හා සරල දාරය",
+    "කෝණමානය පමණි",
+    "තරාදිය",
+    "ඔරලෝසුව"
+   ],
+   "optionsEn": [
+    "Pair of compasses and straight edge",
+    "Protractor only",
+    "Balance",
+    "Clock"
+   ],
+   "correct": 0,
+   "explanation": "පාද තුන දී ඇති විට කවකටුව හා සරල දාරය ප්‍රමාණවත්ය.",
+   "explanationEn": "With three sides given, compasses and a straight edge are enough.",
+   "learningOutcome": "Construct a triangle given three sides"
+  },
+  {
+   "key": "g8-ch26-q15",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "5 cm, 5 cm හා 5 cm දිගින් නිර්මාණය කරන ත්‍රිකෝණය සමපාද ත්‍රිකෝණයකි.",
+   "promptEn": "A triangle constructed with sides 5 cm, 5 cm and 5 cm is equilateral.",
+   "correct": 0,
+   "explanation": "පාද තුනම සමාන වේ.",
+   "explanationEn": "All three sides are equal.",
+   "learningOutcome": "Construct a triangle given three sides"
+  }
+ ]
+}

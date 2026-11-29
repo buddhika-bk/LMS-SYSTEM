@@ -1,0 +1,219 @@
+{
+ "number": 23,
+ "part": 3,
+ "title": "වර්ගඵලය",
+ "titleEn": "Area",
+ "outcomes": [
+  "සමාන්තරාස්‍රයක වර්ගඵලය සෙවීම",
+  "ත්‍රපීසියමක වර්ගඵලය සෙවීම",
+  "වෘත්තයක වර්ගඵලය සෙවීම"
+ ],
+ "outcomesEn": [
+  "Find the area of a parallelogram",
+  "Find the area of a trapezium",
+  "Find the area of a circle"
+ ],
+ "questions": [
+  {
+   "key": "g9-ch23-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "පාදම 9 cm හා ලම්බ උස 5 cm වන සමාන්තරාස්‍රයක වර්ගඵලය කීයද? (cm²)",
+   "promptEn": "Find the area of a parallelogram with base 9 cm and perpendicular height 5 cm. (cm²)",
+   "answer": "45",
+   "explanation": "පාදම × උස = 9 × 5 = 45 cm².",
+   "explanationEn": "Base × height = 9 × 5 = 45 cm².",
+   "learningOutcome": "Find the area of a parallelogram"
+  },
+  {
+   "key": "g9-ch23-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "සමාන්තර පාද 6 cm හා 10 cm ද උස 4 cm ද වන ත්‍රපීසියමක වර්ගඵලය කීයද? (cm²)",
+   "promptEn": "A trapezium has parallel sides 6 cm and 10 cm and height 4 cm. Find its area. (cm²)",
+   "answer": "32",
+   "explanation": "1/2 × (6 + 10) × 4 = 32 cm².",
+   "explanationEn": "1/2 × (6 + 10) × 4 = 32 cm².",
+   "learningOutcome": "Find the area of a trapezium"
+  },
+  {
+   "key": "g9-ch23-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "අරය 7 cm වන වෘත්තයක වර්ගඵලය කීයද? (π = 22/7, cm²)",
+   "promptEn": "Find the area of a circle of radius 7 cm. (π = 22/7, cm²)",
+   "answer": "154",
+   "explanation": "22/7 × 7 × 7 = 154 cm².",
+   "explanationEn": "22/7 × 7 × 7 = 154 cm².",
+   "learningOutcome": "Find the area of a circle"
+  },
+  {
+   "key": "g9-ch23-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "අරය 14 cm වන වෘත්තයක වර්ගඵලය කීයද? (π = 22/7, cm²)",
+   "promptEn": "Find the area of a circle of radius 14 cm. (π = 22/7, cm²)",
+   "answer": "616",
+   "explanation": "22/7 × 14 × 14 = 616 cm².",
+   "explanationEn": "22/7 × 14 × 14 = 616 cm².",
+   "learningOutcome": "Find the area of a circle"
+  },
+  {
+   "key": "g9-ch23-q05",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "අරය 7 cm වන අර්ධ වෘත්තයක වර්ගඵලය කීයද? (π = 22/7, cm²)",
+   "promptEn": "Find the area of a semicircle of radius 7 cm. (π = 22/7, cm²)",
+   "answer": "77",
+   "explanation": "154 ÷ 2 = 77 cm².",
+   "explanationEn": "154 ÷ 2 = 77 cm².",
+   "learningOutcome": "Find the area of a circle"
+  },
+  {
+   "key": "g9-ch23-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "වර්ගඵලය 60 cm² වන සමාන්තරාස්‍රයක පාදම 12 cm නම් ලම්බ උස කීයද? (cm)",
+   "promptEn": "A parallelogram has area 60 cm² and base 12 cm. Find its height. (cm)",
+   "answer": "5",
+   "explanation": "60 ÷ 12 = 5 cm.",
+   "explanationEn": "60 ÷ 12 = 5 cm.",
+   "learningOutcome": "Find the area of a parallelogram"
+  },
+  {
+   "key": "g9-ch23-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "වර්ගඵලය 45 cm² වන ත්‍රපීසියමක සමාන්තර පාද 7 cm හා 8 cm නම් උස කීයද? (cm)",
+   "promptEn": "A trapezium has area 45 cm² and parallel sides 7 cm and 8 cm. Find its height. (cm)",
+   "answer": "6",
+   "explanation": "1/2 × 15 × h = 45 → h = 6.",
+   "explanationEn": "1/2 × 15 × h = 45, so h = 6.",
+   "learningOutcome": "Find the area of a trapezium"
+  },
+  {
+   "key": "g9-ch23-q08",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "වෘත්තයක වර්ගඵලය සඳහා සූත්‍රය කුමක්ද?",
+   "promptEn": "What is the formula for the area of a circle?",
+   "options": [
+    "πr²",
+    "2πr",
+    "πd",
+    "2πr²"
+   ],
+   "optionsEn": [
+    "πr²",
+    "2πr",
+    "πd",
+    "2πr²"
+   ],
+   "correct": 0,
+   "explanation": "වර්ගඵලය = πr².",
+   "explanationEn": "Area = πr².",
+   "learningOutcome": "Find the area of a circle"
+  },
+  {
+   "key": "g9-ch23-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "ත්‍රපීසියමක වර්ගඵලය සඳහා සූත්‍රය කුමක්ද? (a, b = සමාන්තර පාද, h = උස)",
+   "promptEn": "What is the formula for the area of a trapezium? (a, b = parallel sides, h = height)",
+   "options": [
+    "1/2 (a + b) h",
+    "(a + b) h",
+    "1/2 ab h",
+    "a × b"
+   ],
+   "optionsEn": [
+    "1/2 (a + b) h",
+    "(a + b) h",
+    "1/2 ab h",
+    "a × b"
+   ],
+   "correct": 0,
+   "explanation": "සමාන්තර පාදවල එකතුවෙන් අඩක් × උස.",
+   "explanationEn": "Half the sum of the parallel sides × height.",
+   "learningOutcome": "Find the area of a trapezium"
+  },
+  {
+   "key": "g9-ch23-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "සමාන්තරාස්‍රයක වර්ගඵලය = පාදම × ලම්බ උස වේ.",
+   "promptEn": "The area of a parallelogram = base × perpendicular height.",
+   "correct": 0,
+   "explanation": "ඇල පාදය නොව ලම්බ උස භාවිත කළ යුතුය.",
+   "explanationEn": "Use the perpendicular height, not the slanting side.",
+   "learningOutcome": "Find the area of a parallelogram"
+  },
+  {
+   "key": "g9-ch23-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "අරය දෙගුණ කළ විට වෘත්තයක වර්ගඵලය ද දෙගුණ වේ.",
+   "promptEn": "Doubling the radius doubles the area of a circle.",
+   "correct": 1,
+   "explanation": "වර්ගඵලය r² ට සමානුපාතිකයි. අරය දෙගුණ කළ විට වර්ගඵලය හතර ගුණ වේ.",
+   "explanationEn": "Area depends on r², so doubling the radius makes it four times larger.",
+   "learningOutcome": "Find the area of a circle"
+  },
+  {
+   "key": "g9-ch23-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "14 cm × 14 cm සමචතුරස්‍රයක් තුළ ඇඳිය හැකි විශාලතම වෘත්තයේ වර්ගඵලය කීයද? (π = 22/7)",
+   "promptEn": "What is the area of the largest circle that fits in a 14 cm × 14 cm square? (π = 22/7)",
+   "options": [
+    "154 cm²",
+    "616 cm²",
+    "196 cm²",
+    "44 cm²"
+   ],
+   "optionsEn": [
+    "154 cm²",
+    "616 cm²",
+    "196 cm²",
+    "44 cm²"
+   ],
+   "correct": 0,
+   "explanation": "විෂ්කම්භය 14 cm, අරය 7 cm. 22/7 × 49 = 154.",
+   "explanationEn": "Diameter 14 cm, radius 7 cm: 22/7 × 49 = 154.",
+   "learningOutcome": "Find the area of a circle"
+  },
+  {
+   "key": "g9-ch23-q13",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "14 cm × 14 cm සමචතුරස්‍රයකින් එය තුළ ඇති විශාලතම වෘත්තය ඉවත් කළ විට ඉතිරි වර්ගඵලය කීයද? (π = 22/7, cm²)",
+   "promptEn": "The largest circle is cut from a 14 cm × 14 cm square. What area is left? (π = 22/7, cm²)",
+   "answer": "42",
+   "explanation": "196 − 154 = 42 cm².",
+   "explanationEn": "196 − 154 = 42 cm².",
+   "learningOutcome": "Find areas of composite figures"
+  },
+  {
+   "key": "g9-ch23-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "එකම පාදම හා එකම උස ඇති සමාන්තරාස්‍රයක හා ඍජුකෝණාස්‍රයක වර්ගඵල සමාන වේ.",
+   "promptEn": "A parallelogram and a rectangle with the same base and height have equal areas.",
+   "correct": 0,
+   "explanation": "දෙකේම වර්ගඵලය පාදම × උස.",
+   "explanationEn": "Both areas are base × height.",
+   "learningOutcome": "Find the area of a parallelogram"
+  },
+  {
+   "key": "g9-ch23-q15",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "පාදම 15 m හා ලම්බ උස 8 m වන සමාන්තරාස්‍රාකාර බිමක වර්ගඵලය කීයද? (m²)",
+   "promptEn": "Find the area of a parallelogram-shaped plot with base 15 m and height 8 m. (m²)",
+   "answer": "120",
+   "explanation": "15 × 8 = 120 m².",
+   "explanationEn": "15 × 8 = 120 m².",
+   "learningOutcome": "Find the area of a parallelogram"
+  }
+ ]
+}

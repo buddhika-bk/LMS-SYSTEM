@@ -1,0 +1,219 @@
+{
+ "number": 8,
+ "part": 1,
+ "title": "වර්ගමූලය",
+ "titleEn": "Square Root",
+ "outcomes": [
+  "පූර්ණ වර්ගයක් යනු කුමක්දැයි හඳුනා ගැනීම",
+  "1 සිට 20 දක්වා පූර්ණ සංඛ්‍යාවල වර්ග ලිවීම",
+  "1 සිට 1000 දක්වා පූර්ණ වර්ගවල වර්ගමූලය නිරීක්ෂණයෙන් හා ප්‍රථමක සාධක ඇසුරෙන් සෙවීම"
+ ],
+ "outcomesEn": [
+  "Identify what a perfect square is",
+  "Write the squares of the whole numbers from 1 to 20",
+  "Find square roots of perfect squares from 1 to 1000"
+ ],
+ "questions": [
+  {
+   "key": "g8-ch08-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "12² හි අගය කීයද?",
+   "promptEn": "What is 12²?",
+   "answer": "144",
+   "explanation": "12 × 12 = 144.",
+   "explanationEn": "12 × 12 = 144.",
+   "learningOutcome": "Write squares of whole numbers"
+  },
+  {
+   "key": "g8-ch08-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "√81 හි අගය කීයද?",
+   "promptEn": "What is √81?",
+   "answer": "9",
+   "explanation": "9 × 9 = 81.",
+   "explanationEn": "9 × 9 = 81.",
+   "learningOutcome": "Find square roots"
+  },
+  {
+   "key": "g8-ch08-q03",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "15² හි අගය කීයද?",
+   "promptEn": "What is 15²?",
+   "answer": "225",
+   "explanation": "15 × 15 = 225.",
+   "explanationEn": "15 × 15 = 225.",
+   "learningOutcome": "Write squares of whole numbers"
+  },
+  {
+   "key": "g8-ch08-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "√196 හි අගය කීයද?",
+   "promptEn": "What is √196?",
+   "answer": "14",
+   "explanation": "14 × 14 = 196.",
+   "explanationEn": "14 × 14 = 196.",
+   "learningOutcome": "Find square roots"
+  },
+  {
+   "key": "g8-ch08-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "√400 හි අගය කීයද?",
+   "promptEn": "What is √400?",
+   "answer": "20",
+   "explanation": "20 × 20 = 400.",
+   "explanationEn": "20 × 20 = 400.",
+   "learningOutcome": "Find square roots"
+  },
+  {
+   "key": "g8-ch08-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ප්‍රථමක සාධක ඇසුරෙන් √324 සොයන්න.",
+   "promptEn": "Use prime factors to find √324.",
+   "answer": "18",
+   "explanation": "324 = 2 × 2 × 3 × 3 × 3 × 3 = (2 × 3 × 3)². √324 = 18.",
+   "explanationEn": "324 = 2 × 2 × 3 × 3 × 3 × 3 = (2 × 3 × 3)², so √324 = 18.",
+   "learningOutcome": "Find square roots using prime factors"
+  },
+  {
+   "key": "g8-ch08-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ප්‍රථමක සාධක ඇසුරෙන් √576 සොයන්න.",
+   "promptEn": "Use prime factors to find √576.",
+   "answer": "24",
+   "explanation": "576 = 2⁶ × 3² = (2³ × 3)² = 24².",
+   "explanationEn": "576 = 2⁶ × 3² = (2³ × 3)² = 24².",
+   "learningOutcome": "Find square roots using prime factors"
+  },
+  {
+   "key": "g8-ch08-q08",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "පහත දැක්වෙන ඒවා අතරින් පූර්ණ වර්ගයක් කුමක්ද?",
+   "promptEn": "Which of these is a perfect square?",
+   "options": [
+    "169",
+    "150",
+    "200",
+    "120"
+   ],
+   "optionsEn": [
+    "169",
+    "150",
+    "200",
+    "120"
+   ],
+   "correct": 0,
+   "explanation": "169 = 13 × 13.",
+   "explanationEn": "169 = 13 × 13.",
+   "learningOutcome": "Identify perfect squares"
+  },
+  {
+   "key": "g8-ch08-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පහත දැක්වෙන ඒවා අතරින් පූර්ණ වර්ගයක් නොවන්නේ කුමක්ද?",
+   "promptEn": "Which of these is NOT a perfect square?",
+   "options": [
+    "250",
+    "256",
+    "289",
+    "361"
+   ],
+   "optionsEn": [
+    "250",
+    "256",
+    "289",
+    "361"
+   ],
+   "correct": 0,
+   "explanation": "256 = 16², 289 = 17², 361 = 19². 250 පූර්ණ වර්ගයක් නොවේ.",
+   "explanationEn": "256 = 16², 289 = 17² and 361 = 19², but 250 is not a perfect square.",
+   "learningOutcome": "Identify perfect squares"
+  },
+  {
+   "key": "g8-ch08-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "√64 = 8 වේ.",
+   "promptEn": "√64 = 8.",
+   "correct": 0,
+   "explanation": "8 × 8 = 64.",
+   "explanationEn": "8 × 8 = 64.",
+   "learningOutcome": "Find square roots"
+  },
+  {
+   "key": "g8-ch08-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "√50 = 25 වේ.",
+   "promptEn": "√50 = 25.",
+   "correct": 1,
+   "explanation": "25 × 25 = 625. 50 පූර්ණ වර්ගයක් නොවේ.",
+   "explanationEn": "25 × 25 = 625; 50 is not a perfect square.",
+   "learningOutcome": "Find square roots"
+  },
+  {
+   "key": "g8-ch08-q12",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "වර්ගඵලය 225 cm² වන සමචතුරස්‍රයක පාදයක දිග කීයද? (cm)",
+   "promptEn": "A square has area 225 cm². How long is a side? (cm)",
+   "answer": "15",
+   "explanation": "√225 = 15.",
+   "explanationEn": "√225 = 15.",
+   "learningOutcome": "Solve problems with square roots"
+  },
+  {
+   "key": "g8-ch08-q13",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "2² × 5² හි වර්ගමූලය කුමක්ද?",
+   "promptEn": "What is the square root of 2² × 5²?",
+   "options": [
+    "10",
+    "100",
+    "7",
+    "20"
+   ],
+   "optionsEn": [
+    "10",
+    "100",
+    "7",
+    "20"
+   ],
+   "correct": 0,
+   "explanation": "√(2² × 5²) = 2 × 5 = 10.",
+   "explanationEn": "√(2² × 5²) = 2 × 5 = 10.",
+   "learningOutcome": "Find square roots using prime factors"
+  },
+  {
+   "key": "g8-ch08-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "පූර්ණ වර්ගයක ප්‍රථමක සාධකවල එක් එක් සාධකය ඉරට්ටේ වාර ගණනක් ඇත.",
+   "promptEn": "In a perfect square, each prime factor appears an even number of times.",
+   "correct": 0,
+   "explanation": "උදා: 36 = 2 × 2 × 3 × 3. සාධක යුගල ලෙස පවතී.",
+   "explanationEn": "For example 36 = 2 × 2 × 3 × 3: the factors come in pairs.",
+   "learningOutcome": "Identify perfect squares"
+  },
+  {
+   "key": "g8-ch08-q15",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "18² හි අගය කීයද?",
+   "promptEn": "What is 18²?",
+   "answer": "324",
+   "explanation": "18 × 18 = 324.",
+   "explanationEn": "18 × 18 = 324.",
+   "learningOutcome": "Write squares of whole numbers"
+  }
+ ]
+}

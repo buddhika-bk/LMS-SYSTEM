@@ -1,0 +1,255 @@
+{
+ "number": 30,
+ "part": 2,
+ "title": "ටෙසලාකරණය",
+ "titleEn": "Tessellation",
+ "outcomes": [
+  "සවිධි ටෙසලාකරණ හා අර්ධ සවිධි ටෙසලාකරණ හඳුනා ගැනීම",
+  "සවිධි හා අර්ධ සවිධි ටෙසලාකරණ සෑදීමට සුදුසු බහුඅස්‍ර තෝරා ගැනීම",
+  "සවිධි හා අර්ධ සවිධි ටෙසලාකරණ නිර්මාණය කිරීම"
+ ],
+ "outcomesEn": [
+  "Identify regular and semi-regular tessellations",
+  "Select suitable polygons to create regular and semi-regular tessellations",
+  "Create regular and semi-regular tessellations"
+ ],
+ "questions": [
+  {
+   "key": "g8-ch30-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "එක් වර්ගයක සවිධි බහුඅස්‍රයක් පමණක් භාවිත කර සාදන ටෙසලාකරණය හඳුන්වන්නේ කෙසේද?",
+   "promptEn": "What is a tessellation made from only one kind of regular polygon called?",
+   "options": [
+    "සවිධි ටෙසලාකරණය",
+    "අර්ධ සවිධි ටෙසලාකරණය",
+    "අවතල ටෙසලාකරණය",
+    "ජාලය"
+   ],
+   "optionsEn": [
+    "Regular tessellation",
+    "Semi-regular tessellation",
+    "Concave tessellation",
+    "Net"
+   ],
+   "correct": 0,
+   "explanation": "එක් සවිධි බහුඅස්‍රයක් පමණක් ඇති ටෙසලාකරණය සවිධි ටෙසලාකරණයයි.",
+   "explanationEn": "A tessellation of a single regular polygon is a regular tessellation.",
+   "learningOutcome": "Identify regular tessellations"
+  },
+  {
+   "key": "g8-ch30-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "සවිධි ටෙසලාකරණ සෑදිය හැකි සවිධි බහුඅස්‍ර වර්ග කීයක් තිබේද?",
+   "promptEn": "How many kinds of regular polygon can form a regular tessellation?",
+   "answer": "3",
+   "explanation": "සමපාද ත්‍රිකෝණය, සමචතුරස්‍රය, සවිධි ෂඩස්‍රය පමණි.",
+   "explanationEn": "Only the equilateral triangle, the square and the regular hexagon.",
+   "learningOutcome": "Select polygons for regular tessellations"
+  },
+  {
+   "key": "g8-ch30-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "සවිධි පංචාස්‍රයක එක් අභ්‍යන්තර කෝණයක් අංශක කීයද?",
+   "promptEn": "What is each interior angle of a regular pentagon, in degrees?",
+   "answer": "108",
+   "explanation": "(5 − 2) × 180 ÷ 5 = 108°.",
+   "explanationEn": "(5 − 2) × 180 ÷ 5 = 108°.",
+   "learningOutcome": "Select polygons for tessellations"
+  },
+  {
+   "key": "g8-ch30-q04",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "සවිධි පංචාස්‍ර පමණක් භාවිතයෙන් සවිධි ටෙසලාකරණයක් සෑදිය හැක.",
+   "promptEn": "Regular pentagons alone can form a regular tessellation.",
+   "correct": 1,
+   "explanation": "108° මඟින් 360° හරියටම නොබෙදේ (360 ÷ 108 පූර්ණ සංඛ්‍යාවක් නොවේ).",
+   "explanationEn": "108° does not divide 360° exactly.",
+   "learningOutcome": "Select polygons for regular tessellations"
+  },
+  {
+   "key": "g8-ch30-q05",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "සවිධි බහුඅස්‍ර වර්ග දෙකක් හෝ වැඩි ගණනක් භාවිත කර, සෑම ශීර්ෂයකම එකම රටාවෙන් හමු වන ටෙසලාකරණය හඳුන්වන්නේ කෙසේද?",
+   "promptEn": "What is a tessellation of two or more kinds of regular polygon, with the same arrangement at every vertex, called?",
+   "options": [
+    "අර්ධ සවිධි ටෙසලාකරණය",
+    "සවිධි ටෙසලාකරණය",
+    "සමමිතික රූපය",
+    "පරිමාණ රූපය"
+   ],
+   "optionsEn": [
+    "Semi-regular tessellation",
+    "Regular tessellation",
+    "Symmetric figure",
+    "Scale diagram"
+   ],
+   "correct": 0,
+   "explanation": "සවිධි බහුඅස්‍ර කිහිපයක් ඇති, ශීර්ෂ සමාන ටෙසලාකරණය අර්ධ සවිධි වේ.",
+   "explanationEn": "Several regular polygons with identical vertices make a semi-regular tessellation.",
+   "learningOutcome": "Identify semi-regular tessellations"
+  },
+  {
+   "key": "g8-ch30-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "සවිධි අෂ්ටාස්‍රයක එක් අභ්‍යන්තර කෝණයක් අංශක කීයද?",
+   "promptEn": "What is each interior angle of a regular octagon, in degrees?",
+   "answer": "135",
+   "explanation": "(8 − 2) × 180 ÷ 8 = 135°.",
+   "explanationEn": "(8 − 2) × 180 ÷ 8 = 135°.",
+   "learningOutcome": "Select polygons for tessellations"
+  },
+  {
+   "key": "g8-ch30-q07",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "සවිධි අෂ්ටාස්‍ර දෙකක් ශීර්ෂයක හමු වූ විට ඉතිරි හිඩැස පිරවීමට සුදුසු සවිධි බහුඅස්‍රය කුමක්ද?",
+   "promptEn": "Two regular octagons meet at a vertex. Which regular polygon fills the remaining gap?",
+   "options": [
+    "සමචතුරස්‍රය",
+    "සමපාද ත්‍රිකෝණය",
+    "සවිධි ෂඩස්‍රය",
+    "සවිධි පංචාස්‍රය"
+   ],
+   "optionsEn": [
+    "Square",
+    "Equilateral triangle",
+    "Regular hexagon",
+    "Regular pentagon"
+   ],
+   "correct": 0,
+   "explanation": "360 − 2 × 135 = 90°. එය සමචතුරස්‍රයක කෝණයයි.",
+   "explanationEn": "360 − 2 × 135 = 90°, the angle of a square.",
+   "learningOutcome": "Create semi-regular tessellations"
+  },
+  {
+   "key": "g8-ch30-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "සවිධි ෂඩස්‍ර 2 ක් ශීර්ෂයක හමු වේ. ඉතිරිය පිරවීමට සමපාද ත්‍රිකෝණ කීයක් අවශ්‍යද?",
+   "promptEn": "Two regular hexagons meet at a vertex. How many equilateral triangles fill the rest?",
+   "answer": "2",
+   "explanation": "360 − 240 = 120°. 120 ÷ 60 = 2.",
+   "explanationEn": "360 − 240 = 120°, and 120 ÷ 60 = 2.",
+   "learningOutcome": "Create semi-regular tessellations"
+  },
+  {
+   "key": "g8-ch30-q09",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "ටෙසලාකරණයක ශීර්ෂයක් වටා කෝණවල එකතුව 360° වේ.",
+   "promptEn": "The angles around a vertex of a tessellation add to 360°.",
+   "correct": 0,
+   "explanation": "හිඩැස් හෝ අතිච්ඡාදන නොවීමට එකතුව 360° විය යුතුය.",
+   "explanationEn": "They must add to 360° to leave no gaps or overlaps.",
+   "learningOutcome": "Identify tessellations"
+  },
+  {
+   "key": "g8-ch30-q10",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "සමචතුරස්‍ර හා සමපාද ත්‍රිකෝණ එකට භාවිතයෙන් අර්ධ සවිධි ටෙසලාකරණයක් සෑදිය හැක.",
+   "promptEn": "Squares and equilateral triangles together can form a semi-regular tessellation.",
+   "correct": 0,
+   "explanation": "උදා: සමචතුරස්‍ර 2 + ත්‍රිකෝණ 3: 180 + 180 = 360°.",
+   "explanationEn": "For example 2 squares + 3 triangles: 180 + 180 = 360°.",
+   "learningOutcome": "Create semi-regular tessellations"
+  },
+  {
+   "key": "g8-ch30-q11",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "සවිධි ද්වාදශාස්‍රයක (පාද 12) එක් අභ්‍යන්තර කෝණයක් අංශක කීයද?",
+   "promptEn": "What is each interior angle of a regular dodecagon (12 sides), in degrees?",
+   "answer": "150",
+   "explanation": "(12 − 2) × 180 ÷ 12 = 150°.",
+   "explanationEn": "(12 − 2) × 180 ÷ 12 = 150°.",
+   "learningOutcome": "Select polygons for tessellations"
+  },
+  {
+   "key": "g8-ch30-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "සවිධි ද්වාදශාස්‍ර 2 ක් ශීර්ෂයක හමු වූ විට ඉතිරිය පිරවිය හැක්කේ කුමකින්ද?",
+   "promptEn": "Two regular dodecagons meet at a vertex. What fills the rest?",
+   "options": [
+    "සමපාද ත්‍රිකෝණයක්",
+    "සමචතුරස්‍රයක්",
+    "සවිධි ෂඩස්‍රයක්",
+    "සවිධි පංචාස්‍රයක්"
+   ],
+   "optionsEn": [
+    "An equilateral triangle",
+    "A square",
+    "A regular hexagon",
+    "A regular pentagon"
+   ],
+   "correct": 0,
+   "explanation": "360 − 300 = 60°, සමපාද ත්‍රිකෝණයක කෝණය.",
+   "explanationEn": "360 − 300 = 60°, the angle of an equilateral triangle.",
+   "learningOutcome": "Create semi-regular tessellations"
+  },
+  {
+   "key": "g8-ch30-q13",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "සවිධි ෂඩස්‍ර පමණක් ඇති ටෙසලාකරණයක ශීර්ෂයක හමු වන ෂඩස්‍ර ගණන කීයද?",
+   "promptEn": "In a tessellation of regular hexagons only, how many hexagons meet at each vertex?",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "2"
+   ],
+   "optionsEn": [
+    "3",
+    "4",
+    "6",
+    "2"
+   ],
+   "correct": 0,
+   "explanation": "360 ÷ 120 = 3.",
+   "explanationEn": "360 ÷ 120 = 3.",
+   "learningOutcome": "Identify regular tessellations"
+  },
+  {
+   "key": "g8-ch30-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "සවිධි බහුඅස්‍රයක අභ්‍යන්තර කෝණයෙන් 360° හරියටම බෙදේ නම් පමණක් එයින් සවිධි ටෙසලාකරණයක් සෑදිය හැක.",
+   "promptEn": "A regular polygon forms a regular tessellation only if its interior angle divides 360° exactly.",
+   "correct": 0,
+   "explanation": "60°, 90°, 120° පමණක් 360° හරියටම බෙදන සවිධි බහුඅස්‍ර කෝණ වේ.",
+   "explanationEn": "Only 60°, 90° and 120° are regular-polygon angles that divide 360° exactly.",
+   "learningOutcome": "Select polygons for regular tessellations"
+  },
+  {
+   "key": "g8-ch30-q15",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "බිම් ටයිල් එළීමේදී ටෙසලාකරණය වැදගත් වන්නේ ඇයි?",
+   "promptEn": "Why is tessellation useful when laying floor tiles?",
+   "options": [
+    "හිඩැස් හා අතිච්ඡාදන නැතිව බිම ආවරණය කිරීමට",
+    "ටයිල් බර අඩු කිරීමට",
+    "ටයිල් වර්ණය වෙනස් කිරීමට",
+    "ටයිල් වටකුරු කිරීමට"
+   ],
+   "optionsEn": [
+    "To cover the floor with no gaps or overlaps",
+    "To make tiles lighter",
+    "To change tile colours",
+    "To make tiles round"
+   ],
+   "correct": 0,
+   "explanation": "ටෙසලාකරණයෙන් ටයිල් හිඩැස් නැතිව එකට ගැළපේ.",
+   "explanationEn": "Tessellating tiles fit together without gaps.",
+   "learningOutcome": "Identify tessellations"
+  }
+ ]
+}

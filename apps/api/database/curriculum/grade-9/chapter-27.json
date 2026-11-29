@@ -1,0 +1,241 @@
+{
+ "number": 27,
+ "part": 3,
+ "title": "පරිමාණ රූප",
+ "titleEn": "Scale Diagrams",
+ "outcomes": [
+  "දිගංශ (bearing) හඳුනා ගැනීම",
+  "දිගංශ හා දුර දී ඇති විට තිරස් තලයක පිහිටීම් පරිමාණ රූපයකින් ඇඳ නොදන්නා රාශි සෙවීම"
+ ],
+ "outcomesEn": [
+  "Identify bearings",
+  "Draw scale diagrams of locations using bearings and distances and find unknown quantities"
+ ],
+ "questions": [
+  {
+   "key": "g9-ch27-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "දිගංශයක් මනින්නේ කුමන දිශාවේ සිට කුමන අතටද?",
+   "promptEn": "A bearing is measured from which direction, and which way?",
+   "options": [
+    "උතුරේ සිට දක්ෂිණාවර්තව",
+    "උතුරේ සිට වාමාවර්තව",
+    "නැගෙනහිරේ සිට දක්ෂිණාවර්තව",
+    "දකුණේ සිට වාමාවර්තව"
+   ],
+   "optionsEn": [
+    "From north, clockwise",
+    "From north, anticlockwise",
+    "From east, clockwise",
+    "From south, anticlockwise"
+   ],
+   "correct": 0,
+   "explanation": "දිගංශය උතුරේ සිට දක්ෂිණාවර්තව අංක 3 කින් දක්වයි (උදා: 045°).",
+   "explanationEn": "A bearing is measured clockwise from north, written with 3 digits (e.g. 045°).",
+   "learningOutcome": "Identify bearings"
+  },
+  {
+   "key": "g9-ch27-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "නැගෙනහිර දිශාවේ දිගංශය අංශක කීයද?",
+   "promptEn": "What is the bearing of due east, in degrees?",
+   "answer": "90",
+   "explanation": "උතුරේ සිට දක්ෂිණාවර්තව 90° → 090°.",
+   "explanationEn": "90° clockwise from north: 090°.",
+   "learningOutcome": "Identify bearings"
+  },
+  {
+   "key": "g9-ch27-q03",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "දකුණ දිශාවේ දිගංශය අංශක කීයද?",
+   "promptEn": "What is the bearing of due south, in degrees?",
+   "answer": "180",
+   "explanation": "180°.",
+   "explanationEn": "180°.",
+   "learningOutcome": "Identify bearings"
+  },
+  {
+   "key": "g9-ch27-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "බටහිර දිශාවේ දිගංශය අංශක කීයද?",
+   "promptEn": "What is the bearing of due west, in degrees?",
+   "answer": "270",
+   "explanation": "270°.",
+   "explanationEn": "270°.",
+   "learningOutcome": "Identify bearings"
+  },
+  {
+   "key": "g9-ch27-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "නිරිත (දකුණු-බටහිර) දිශාවේ දිගංශය අංශක කීයද?",
+   "promptEn": "What is the bearing of south-west, in degrees?",
+   "answer": "225",
+   "explanation": "180 + 45 = 225°.",
+   "explanationEn": "180 + 45 = 225°.",
+   "learningOutcome": "Identify bearings"
+  },
+  {
+   "key": "g9-ch27-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "A සිට B හි දිගංශය 060° නම් B සිට A හි දිගංශය අංශක කීයද?",
+   "promptEn": "The bearing of B from A is 060°. What is the bearing of A from B, in degrees?",
+   "answer": "240",
+   "explanation": "ප්‍රතිදිගංශය = 060 + 180 = 240°.",
+   "explanationEn": "The back bearing is 060 + 180 = 240°.",
+   "learningOutcome": "Identify bearings"
+  },
+  {
+   "key": "g9-ch27-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "A සිට B හි දිගංශය 300° නම් B සිට A හි දිගංශය අංශක කීයද?",
+   "promptEn": "The bearing of B from A is 300°. What is the bearing of A from B, in degrees?",
+   "answer": "120",
+   "explanation": "300 − 180 = 120°.",
+   "explanationEn": "300 − 180 = 120°.",
+   "learningOutcome": "Identify bearings"
+  },
+  {
+   "key": "g9-ch27-q08",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "045° දිගංශය අට දිශා අතරින් කුමකට සමානද?",
+   "promptEn": "Which of the eight directions has bearing 045°?",
+   "options": [
+    "ඊසාන",
+    "ගිනිකොන",
+    "වයඹ",
+    "නිරිත"
+   ],
+   "optionsEn": [
+    "North-east",
+    "South-east",
+    "North-west",
+    "South-west"
+   ],
+   "correct": 0,
+   "explanation": "උතුරේ සිට 45° දක්ෂිණාවර්තව = ඊසාන.",
+   "explanationEn": "45° clockwise from north is north-east.",
+   "learningOutcome": "Identify bearings"
+  },
+  {
+   "key": "g9-ch27-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පරිමාණය 1 cm : 2 km නම් 7 km දුරක් රූපයේ කීයකින් දැක්වේද?",
+   "promptEn": "With a scale of 1 cm : 2 km, how is a distance of 7 km shown on the drawing?",
+   "options": [
+    "3.5 cm",
+    "14 cm",
+    "7 cm",
+    "9 cm"
+   ],
+   "optionsEn": [
+    "3.5 cm",
+    "14 cm",
+    "7 cm",
+    "9 cm"
+   ],
+   "correct": 0,
+   "explanation": "7 ÷ 2 = 3.5 cm.",
+   "explanationEn": "7 ÷ 2 = 3.5 cm.",
+   "learningOutcome": "Draw scale diagrams with bearings"
+  },
+  {
+   "key": "g9-ch27-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "135° දිගංශය ගිනිකොන දිශාවට සමාන වේ.",
+   "promptEn": "A bearing of 135° is south-east.",
+   "correct": 0,
+   "explanation": "90 + 45 = 135° → ගිනිකොන.",
+   "explanationEn": "90 + 45 = 135°, south-east.",
+   "learningOutcome": "Identify bearings"
+  },
+  {
+   "key": "g9-ch27-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "දිගංශ 45° ලෙස අංක දෙකකින් ලිවීම සම්මතයයි.",
+   "promptEn": "The standard way to write a bearing of 45° is \"45°\" with two digits.",
+   "correct": 1,
+   "explanation": "දිගංශ අංක 3 කින් ලියයි: 045°.",
+   "explanationEn": "Bearings are written with three digits: 045°.",
+   "learningOutcome": "Identify bearings"
+  },
+  {
+   "key": "g9-ch27-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "නැවක් A සිට 8 km උතුරට ද ඉන්පසු 6 km නැගෙනහිරට ද යයි. A සිට එහි දුර කීයද?",
+   "promptEn": "A ship sails 8 km north from A and then 6 km east. How far is it from A?",
+   "options": [
+    "10 km",
+    "14 km",
+    "2 km",
+    "48 km"
+   ],
+   "optionsEn": [
+    "10 km",
+    "14 km",
+    "2 km",
+    "48 km"
+   ],
+   "correct": 0,
+   "explanation": "පයිතගරස්: √(64 + 36) = 10 km.",
+   "explanationEn": "By Pythagoras: √(64 + 36) = 10 km.",
+   "learningOutcome": "Find unknown quantities using a scale diagram"
+  },
+  {
+   "key": "g9-ch27-q13",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "පරිමාණය 1 cm : 500 m ට ඇඳි රූපයක ස්ථාන දෙකක් අතර 4.4 cm වේ. සැබෑ දුර මීටර කීයද?",
+   "promptEn": "On a drawing at 1 cm : 500 m, two places are 4.4 cm apart. What is the real distance in metres?",
+   "answer": "2200",
+   "explanation": "4.4 × 500 = 2200 m.",
+   "explanationEn": "4.4 × 500 = 2200 m.",
+   "learningOutcome": "Find unknown quantities using a scale diagram"
+  },
+  {
+   "key": "g9-ch27-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "A සිට B හි දිගංශය 090° නම් A සිට B ඇත්තේ නැගෙනහිරටයි.",
+   "promptEn": "If the bearing of B from A is 090°, B is due east of A.",
+   "correct": 0,
+   "explanation": "090° = නැගෙනහිර.",
+   "explanationEn": "090° is due east.",
+   "learningOutcome": "Identify bearings"
+  },
+  {
+   "key": "g9-ch27-q15",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "දිගංශයක් සාමාන්‍යයෙන් ලියන්නේ ඉලක්කම් කීයකින්ද?",
+   "promptEn": "How many digits are normally used to write a bearing?",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "4"
+   ],
+   "optionsEn": [
+    "3",
+    "2",
+    "1",
+    "4"
+   ],
+   "correct": 0,
+   "explanation": "උදා: 005°, 045°, 270°.",
+   "explanationEn": "For example 005°, 045°, 270°.",
+   "learningOutcome": "Identify bearings"
+  }
+ ]
+}

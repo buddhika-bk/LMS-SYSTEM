@@ -1,0 +1,243 @@
+{
+ "number": 1,
+ "part": 1,
+ "title": "සංඛ්‍යා රටා",
+ "titleEn": "Number Patterns",
+ "outcomes": [
+  "යාබද පද අතර සමාන වෙනසක් ඇති සංඛ්‍යා රටාවක සාධාරණ පදය ගොඩනැගීම",
+  "සාධාරණ පදය දී ඇති විට සංඛ්‍යා රටාව ගොඩනැගීම",
+  "සංඛ්‍යා රටා ආශ්‍රිත ගැටලු විසඳීම"
+ ],
+ "outcomesEn": [
+  "Develop the general term of a number pattern with a common difference",
+  "Develop the number pattern when the general term is known",
+  "Solve problems associated with number patterns"
+ ],
+ "questions": [
+  {
+   "key": "g9-ch01-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "7, 11, 15, 19, ... රටාවේ සාධාරණ පදය (Tn) කුමක්ද?",
+   "promptEn": "What is the general term (Tn) of 7, 11, 15, 19, ...?",
+   "options": [
+    "4n + 3",
+    "4n + 7",
+    "3n + 4",
+    "7n"
+   ],
+   "optionsEn": [
+    "4n + 3",
+    "4n + 7",
+    "3n + 4",
+    "7n"
+   ],
+   "correct": 0,
+   "explanation": "පොදු අන්තරය 4. T1 = 7 වීමට 4n + 3.",
+   "explanationEn": "The common difference is 4, and T1 = 7 gives 4n + 3.",
+   "learningOutcome": "Develop the general term"
+  },
+  {
+   "key": "g9-ch01-q02",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "10, 7, 4, 1, ... රටාවේ සාධාරණ පදය කුමක්ද?",
+   "promptEn": "What is the general term of 10, 7, 4, 1, ...?",
+   "options": [
+    "13 − 3n",
+    "10 − 3n",
+    "3n + 7",
+    "13 + 3n"
+   ],
+   "optionsEn": [
+    "13 − 3n",
+    "10 − 3n",
+    "3n + 7",
+    "13 + 3n"
+   ],
+   "correct": 0,
+   "explanation": "අන්තරය −3. T1 = 13 − 3 = 10.",
+   "explanationEn": "The difference is −3, and T1 = 13 − 3 = 10.",
+   "learningOutcome": "Develop the general term"
+  },
+  {
+   "key": "g9-ch01-q03",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "Tn = 5n − 2 රටාවේ 6 වන පදය කුමක්ද?",
+   "promptEn": "In the pattern Tn = 5n − 2, what is the 6th term?",
+   "answer": "28",
+   "explanation": "5 × 6 − 2 = 28.",
+   "explanationEn": "5 × 6 − 2 = 28.",
+   "learningOutcome": "Develop a pattern from the general term"
+  },
+  {
+   "key": "g9-ch01-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "Tn = 3n + 4 රටාවේ 15 වන පදය කුමක්ද?",
+   "promptEn": "In the pattern Tn = 3n + 4, what is the 15th term?",
+   "answer": "49",
+   "explanation": "3 × 15 + 4 = 49.",
+   "explanationEn": "3 × 15 + 4 = 49.",
+   "learningOutcome": "Develop a pattern from the general term"
+  },
+  {
+   "key": "g9-ch01-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "2, 9, 16, 23, ... රටාවේ 10 වන පදය කුමක්ද?",
+   "promptEn": "What is the 10th term of 2, 9, 16, 23, ...?",
+   "answer": "65",
+   "explanation": "Tn = 7n − 5. T10 = 70 − 5 = 65.",
+   "explanationEn": "Tn = 7n − 5, so T10 = 70 − 5 = 65.",
+   "learningOutcome": "Solve problems with number patterns"
+  },
+  {
+   "key": "g9-ch01-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "5, 8, 11, 14, ... රටාවේ 95 යන්න කීවෙනි පදයද?",
+   "promptEn": "Which term of 5, 8, 11, 14, ... is 95?",
+   "answer": "31",
+   "explanation": "Tn = 3n + 2 = 95 → 3n = 93 → n = 31.",
+   "explanationEn": "Tn = 3n + 2 = 95, so 3n = 93 and n = 31.",
+   "learningOutcome": "Solve problems with number patterns"
+  },
+  {
+   "key": "g9-ch01-q07",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "Tn = 2n + 1 රටාවේ පද 3, 5, 7, ... වේ.",
+   "promptEn": "The pattern Tn = 2n + 1 has terms 3, 5, 7, ...",
+   "correct": 0,
+   "explanation": "n = 1, 2, 3 ආදේශ කළ විට 3, 5, 7.",
+   "explanationEn": "Substituting n = 1, 2, 3 gives 3, 5, 7.",
+   "learningOutcome": "Develop a pattern from the general term"
+  },
+  {
+   "key": "g9-ch01-q08",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "4, 8, 12, 16, ... රටාවේ සාධාරණ පදය n + 4 වේ.",
+   "promptEn": "The general term of 4, 8, 12, 16, ... is n + 4.",
+   "correct": 1,
+   "explanation": "Tn = 4n. (n + 4 මඟින් 5, 6, 7 ... ලැබේ.)",
+   "explanationEn": "Tn = 4n. (n + 4 gives 5, 6, 7, ...)",
+   "learningOutcome": "Develop the general term"
+  },
+  {
+   "key": "g9-ch01-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "රටාවක පද 6, 11, 16, 21, ... වේ. 50 ට වඩා විශාල පළමු පදය කුමක්ද?",
+   "promptEn": "A pattern is 6, 11, 16, 21, ... What is the first term greater than 50?",
+   "options": [
+    "51",
+    "56",
+    "50",
+    "46"
+   ],
+   "optionsEn": [
+    "51",
+    "56",
+    "50",
+    "46"
+   ],
+   "correct": 0,
+   "explanation": "Tn = 5n + 1. T10 = 51 > 50 හා T9 = 46.",
+   "explanationEn": "Tn = 5n + 1. T10 = 51 is over 50 and T9 = 46 is not.",
+   "learningOutcome": "Solve problems with number patterns"
+  },
+  {
+   "key": "g9-ch01-q10",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "රටාවක 3 වන පදය 11 ද 7 වන පදය 23 ද වේ. පොදු අන්තරය කීයද?",
+   "promptEn": "The 3rd term of a pattern is 11 and the 7th term is 23. What is the common difference?",
+   "answer": "3",
+   "explanation": "(23 − 11) ÷ (7 − 3) = 12 ÷ 4 = 3.",
+   "explanationEn": "(23 − 11) ÷ (7 − 3) = 12 ÷ 4 = 3.",
+   "learningOutcome": "Solve problems with number patterns"
+  },
+  {
+   "key": "g9-ch01-q11",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "රටාවක 3 වන පදය 11 ද 7 වන පදය 23 ද වේ. පළමු පදය කීයද?",
+   "promptEn": "The 3rd term is 11 and the 7th term is 23. What is the first term?",
+   "answer": "5",
+   "explanation": "අන්තරය 3. T1 = 11 − 2 × 3 = 5.",
+   "explanationEn": "The difference is 3, so T1 = 11 − 2 × 3 = 5.",
+   "learningOutcome": "Solve problems with number patterns"
+  },
+  {
+   "key": "g9-ch01-q12",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "1, 4, 7, 10, ... රටාවේ පොදු අන්තරය කුමක්ද?",
+   "promptEn": "What is the common difference of 1, 4, 7, 10, ...?",
+   "options": [
+    "3",
+    "1",
+    "4",
+    "7"
+   ],
+   "optionsEn": [
+    "3",
+    "1",
+    "4",
+    "7"
+   ],
+   "correct": 0,
+   "explanation": "4 − 1 = 3.",
+   "explanationEn": "4 − 1 = 3.",
+   "learningOutcome": "Develop the general term"
+  },
+  {
+   "key": "g9-ch01-q13",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "Tn = 100 − 6n රටාවේ ධන පද 16 ක් ඇත.",
+   "promptEn": "The pattern Tn = 100 − 6n has 16 positive terms.",
+   "correct": 0,
+   "explanation": "100 − 6n > 0 → n < 16.67. n = 1 සිට 16 දක්වා.",
+   "explanationEn": "100 − 6n > 0 means n < 16.67, so n = 1 to 16.",
+   "learningOutcome": "Solve problems with number patterns"
+  },
+  {
+   "key": "g9-ch01-q14",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ගිනිකූරු භාවිතයෙන් සමචතුරස්‍ර පේළියක් සාදයි. සමචතුරස්‍ර n සඳහා කූරු 3n + 1 ක් අවශ්‍ය වේ. සමචතුරස්‍ර 12 කට කූරු කීයද?",
+   "promptEn": "A row of squares is made from matchsticks. n squares need 3n + 1 sticks. How many sticks for 12 squares?",
+   "answer": "37",
+   "explanation": "3 × 12 + 1 = 37.",
+   "explanationEn": "3 × 12 + 1 = 37.",
+   "learningOutcome": "Solve problems with number patterns"
+  },
+  {
+   "key": "g9-ch01-q15",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "3, 7, 11, ... රටාවේ පළමු පද 10 හි එකතුව කීයද?",
+   "promptEn": "What is the sum of the first 10 terms of 3, 7, 11, ...?",
+   "options": [
+    "210",
+    "39",
+    "200",
+    "420"
+   ],
+   "optionsEn": [
+    "210",
+    "39",
+    "200",
+    "420"
+   ],
+   "correct": 0,
+   "explanation": "T10 = 39. එකතුව = 10 × (3 + 39) ÷ 2 = 210.",
+   "explanationEn": "T10 = 39, so the sum is 10 × (3 + 39) ÷ 2 = 210.",
+   "learningOutcome": "Solve problems with number patterns"
+  }
+ ]
+}

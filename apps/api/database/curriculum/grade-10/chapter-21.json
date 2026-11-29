@@ -1,0 +1,229 @@
+{
+ "number": 21,
+ "part": 2,
+ "title": "ප්‍රස්තාර",
+ "titleEn": "Graphs",
+ "outcomes": [
+  "සරල රේඛාවක ප්‍රස්තාරයේ අනුක්‍රමණය සෙවීම",
+  "y = ax² + b ආකාරයේ ශ්‍රිතයක ප්‍රස්තාරය ඇඳීම"
+ ],
+ "outcomesEn": [
+  "Find the gradient of a straight-line graph",
+  "Draw the graph of a function of the form y = ax² + b"
+ ],
+ "questions": [
+  {
+   "key": "g10-ch21-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "(0, 1) හා (2, 7) ලක්ෂ්‍ය හරහා යන සරල රේඛාවේ අනුක්‍රමණය කීයද?",
+   "promptEn": "Find the gradient of the line through (0, 1) and (2, 7).",
+   "answer": "3",
+   "explanation": "(7 − 1) ÷ (2 − 0) = 3.",
+   "explanationEn": "(7 − 1) ÷ (2 − 0) = 3.",
+   "learningOutcome": "Find the gradient of a straight line"
+  },
+  {
+   "key": "g10-ch21-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "(1, 5) හා (4, −1) ලක්ෂ්‍ය හරහා යන සරල රේඛාවේ අනුක්‍රමණය කීයද?",
+   "promptEn": "Find the gradient of the line through (1, 5) and (4, −1).",
+   "answer": "-2",
+   "explanation": "(−1 − 5) ÷ (4 − 1) = −6 ÷ 3 = −2.",
+   "explanationEn": "(−1 − 5) ÷ (4 − 1) = −6 ÷ 3 = −2.",
+   "learningOutcome": "Find the gradient of a straight line"
+  },
+  {
+   "key": "g10-ch21-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "y = x² + 3 ප්‍රස්තාරයේ අවම ලක්ෂ්‍යයේ y ඛණ්ඩාංකය කීයද?",
+   "promptEn": "What is the y-coordinate of the minimum point of y = x² + 3?",
+   "answer": "3",
+   "explanation": "x = 0 විට y = 3. අවම ලක්ෂ්‍යය (0, 3).",
+   "explanationEn": "At x = 0, y = 3, so the minimum point is (0, 3).",
+   "learningOutcome": "Draw graphs of y = ax² + b"
+  },
+  {
+   "key": "g10-ch21-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "y = 2x² − 1 හි x = 2 විට y කීයද?",
+   "promptEn": "For y = 2x² − 1, find y when x = 2.",
+   "answer": "7",
+   "explanation": "2 × 4 − 1 = 7.",
+   "explanationEn": "2 × 4 − 1 = 7.",
+   "learningOutcome": "Draw graphs of y = ax² + b"
+  },
+  {
+   "key": "g10-ch21-q05",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "y = −x² + 4 ප්‍රස්තාරයේ උපරිම ලක්ෂ්‍යයේ y ඛණ්ඩාංකය කීයද?",
+   "promptEn": "What is the y-coordinate of the maximum point of y = −x² + 4?",
+   "answer": "4",
+   "explanation": "x = 0 විට y = 4.",
+   "explanationEn": "At x = 0, y = 4.",
+   "learningOutcome": "Draw graphs of y = ax² + b"
+  },
+  {
+   "key": "g10-ch21-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "y = x² − 9 ප්‍රස්තාරය x අක්ෂය ඡේදනය කරන ධන x අගය කීයද?",
+   "promptEn": "At what positive x does y = x² − 9 cross the x-axis?",
+   "answer": "3",
+   "explanation": "x² − 9 = 0 → x = ±3.",
+   "explanationEn": "x² − 9 = 0, so x = ±3.",
+   "learningOutcome": "Draw graphs of y = ax² + b"
+  },
+  {
+   "key": "g10-ch21-q07",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "y = x² ප්‍රස්තාරයේ හැඩය කුමක්ද?",
+   "promptEn": "What shape is the graph of y = x²?",
+   "options": [
+    "පරාවලයක්",
+    "සරල රේඛාවක්",
+    "වෘත්තයක්",
+    "ත්‍රිකෝණයක්"
+   ],
+   "optionsEn": [
+    "A parabola",
+    "A straight line",
+    "A circle",
+    "A triangle"
+   ],
+   "correct": 0,
+   "explanation": "y = ax² + b ප්‍රස්තාර පරාවල වේ.",
+   "explanationEn": "Graphs of y = ax² + b are parabolas.",
+   "learningOutcome": "Draw graphs of y = ax² + b"
+  },
+  {
+   "key": "g10-ch21-q08",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "y = ax² + b හි a < 0 නම් ප්‍රස්තාරයට ඇත්තේ කුමක්ද?",
+   "promptEn": "In y = ax² + b, if a < 0, what does the graph have?",
+   "options": [
+    "උපරිම ලක්ෂ්‍යයක්",
+    "අවම ලක්ෂ්‍යයක්",
+    "සරල රේඛා හැඩයක්",
+    "ලක්ෂ්‍ය නැත"
+   ],
+   "optionsEn": [
+    "A maximum point",
+    "A minimum point",
+    "A straight-line shape",
+    "No turning point"
+   ],
+   "correct": 0,
+   "explanation": "a සෘණ නම් පරාවලය පහළට විවෘතව උපරිමයක් ඇත.",
+   "explanationEn": "With a negative, the parabola opens downwards and has a maximum.",
+   "learningOutcome": "Draw graphs of y = ax² + b"
+  },
+  {
+   "key": "g10-ch21-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "y = x² + b ප්‍රස්තාරයේ සමමිති අක්ෂය කුමක්ද?",
+   "promptEn": "What is the axis of symmetry of y = x² + b?",
+   "options": [
+    "x = 0 (y අක්ෂය)",
+    "y = 0",
+    "x = b",
+    "y = b"
+   ],
+   "optionsEn": [
+    "x = 0 (the y-axis)",
+    "y = 0",
+    "x = b",
+    "y = b"
+   ],
+   "correct": 0,
+   "explanation": "ප්‍රස්තාරය y අක්ෂය වටා සමමිතිකයි.",
+   "explanationEn": "The graph is symmetric about the y-axis.",
+   "learningOutcome": "Draw graphs of y = ax² + b"
+  },
+  {
+   "key": "g10-ch21-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "තිරස් රේඛාවක අනුක්‍රමණය 0 වේ.",
+   "promptEn": "A horizontal line has gradient 0.",
+   "correct": 0,
+   "explanation": "y වෙනස් නොවේ.",
+   "explanationEn": "y does not change.",
+   "learningOutcome": "Find the gradient of a straight line"
+  },
+  {
+   "key": "g10-ch21-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "y = 3x² + 2 ප්‍රස්තාරයට උපරිම ලක්ෂ්‍යයක් ඇත.",
+   "promptEn": "The graph of y = 3x² + 2 has a maximum point.",
+   "correct": 1,
+   "explanation": "a = 3 > 0 නිසා අවම ලක්ෂ්‍යයක් ඇත.",
+   "explanationEn": "a = 3 > 0, so it has a minimum point.",
+   "learningOutcome": "Draw graphs of y = ax² + b"
+  },
+  {
+   "key": "g10-ch21-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "y = x² − 4 ප්‍රස්තාරය x අක්ෂය ඡේදනය කරන ලක්ෂ්‍ය මොනවාද?",
+   "promptEn": "Where does y = x² − 4 cross the x-axis?",
+   "options": [
+    "(2, 0) හා (−2, 0)",
+    "(4, 0) හා (−4, 0)",
+    "(0, −4)",
+    "(2, 0) පමණි"
+   ],
+   "optionsEn": [
+    "(2, 0) and (−2, 0)",
+    "(4, 0) and (−4, 0)",
+    "(0, −4)",
+    "Only (2, 0)"
+   ],
+   "correct": 0,
+   "explanation": "x² = 4 → x = ±2.",
+   "explanationEn": "x² = 4, so x = ±2.",
+   "learningOutcome": "Draw graphs of y = ax² + b"
+  },
+  {
+   "key": "g10-ch21-q13",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "y = x² හා y = x² + 5 ප්‍රස්තාර එකම හැඩයෙන් යුක්ත වන අතර දෙවැන්න ඒකක 5 කින් ඉහළින් ඇත.",
+   "promptEn": "y = x² and y = x² + 5 have the same shape, the second shifted 5 units up.",
+   "correct": 0,
+   "explanation": "b මඟින් ප්‍රස්තාරය සිරස්ව ගෙන යයි.",
+   "explanationEn": "b shifts the graph vertically.",
+   "learningOutcome": "Draw graphs of y = ax² + b"
+  },
+  {
+   "key": "g10-ch21-q14",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "y = 4x − 3 රේඛාවේ අනුක්‍රමණය කීයද?",
+   "promptEn": "What is the gradient of y = 4x − 3?",
+   "answer": "4",
+   "explanation": "m = 4.",
+   "explanationEn": "m = 4.",
+   "learningOutcome": "Find the gradient of a straight line"
+  },
+  {
+   "key": "g10-ch21-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "y = x² + 1 හි x = −3 විට y කීයද?",
+   "promptEn": "For y = x² + 1, find y when x = −3.",
+   "answer": "10",
+   "explanation": "9 + 1 = 10.",
+   "explanationEn": "9 + 1 = 10.",
+   "learningOutcome": "Draw graphs of y = ax² + b"
+  }
+ ]
+}

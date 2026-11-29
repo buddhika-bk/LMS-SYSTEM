@@ -1,0 +1,257 @@
+{
+ "number": 6,
+ "part": 1,
+ "title": "නිමානය හා වටැයීම",
+ "titleEn": "Estimation and Rounding Off",
+ "outcomes": [
+  "නිමානය යන්නෙහි අදහස අවබෝධ කර ගැනීම",
+  "අවශ්‍ය අවස්ථාවලදී හොඳ නිමානයක් ලබා දීම",
+  "වටැයීම යන්නෙහි අදහස අවබෝධ කර ගැනීම",
+  "පූර්ණ සංඛ්‍යාවක් ආසන්න දහයේ ගුණාකාරයට වටැයීම"
+ ],
+ "outcomesEn": [
+  "Understand what estimation means",
+  "Give a good estimate when required",
+  "Understand what rounding off means",
+  "Round off a whole number to the nearest multiple of ten"
+ ],
+ "questions": [
+  {
+   "key": "g6-ch06-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "47 ආසන්න දහයේ ගුණාකාරයට වටයන්න.",
+   "promptEn": "Round off 47 to the nearest multiple of ten.",
+   "answer": "50",
+   "explanation": "47, 40 ට වඩා 50 ට ආසන්නයි (ඒකක ඉලක්කම 7 ≥ 5).",
+   "explanationEn": "47 is closer to 50 than to 40 (the ones digit 7 is 5 or more).",
+   "learningOutcome": "Round off to the nearest ten"
+  },
+  {
+   "key": "g6-ch06-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "83 ආසන්න දහයේ ගුණාකාරයට වටයන්න.",
+   "promptEn": "Round off 83 to the nearest multiple of ten.",
+   "answer": "80",
+   "explanation": "ඒකක ඉලක්කම 3 < 5 නිසා පහළට වටයයි → 80.",
+   "explanationEn": "The ones digit 3 is less than 5, so round down to 80.",
+   "learningOutcome": "Round off to the nearest ten"
+  },
+  {
+   "key": "g6-ch06-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "65 ආසන්න දහයේ ගුණාකාරයට වටයන්න.",
+   "promptEn": "Round off 65 to the nearest multiple of ten.",
+   "answer": "70",
+   "explanation": "ඒකක ඉලක්කම 5 වන විට ඉහළට වටයයි → 70.",
+   "explanationEn": "When the ones digit is 5, round up, giving 70.",
+   "learningOutcome": "Round off to the nearest ten"
+  },
+  {
+   "key": "g6-ch06-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "1 234 ආසන්න දහයේ ගුණාකාරයට වටයන්න.",
+   "promptEn": "Round off 1 234 to the nearest multiple of ten.",
+   "answer": "1230",
+   "explanation": "ඒකක ඉලක්කම 4 < 5 නිසා 1 230.",
+   "explanationEn": "The ones digit 4 is less than 5, so 1 230.",
+   "learningOutcome": "Round off to the nearest ten"
+  },
+  {
+   "key": "g6-ch06-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "598 ආසන්න දහයේ ගුණාකාරයට වටයන්න.",
+   "promptEn": "Round off 598 to the nearest multiple of ten.",
+   "answer": "600",
+   "explanation": "598, 590 ට වඩා 600 ට ආසන්නයි.",
+   "explanationEn": "598 is closer to 600 than to 590.",
+   "learningOutcome": "Round off to the nearest ten"
+  },
+  {
+   "key": "g6-ch06-q06",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "නිමානය කිරීම යනු කුමක්ද?",
+   "promptEn": "What does estimating mean?",
+   "options": [
+    "ගණන් නොකර ආසන්න අගයක් ලබා දීම",
+    "නිවැරදි අගය ගණන් කිරීම",
+    "සංඛ්‍යා එකතු කිරීම",
+    "සංඛ්‍යාවක් දෙකෙන් බෙදීම"
+   ],
+   "optionsEn": [
+    "Giving an approximate value without counting exactly",
+    "Counting the exact value",
+    "Adding numbers",
+    "Dividing a number by two"
+   ],
+   "correct": 0,
+   "explanation": "නිමානයක් යනු නිවැරදිව ගණන් නොකර දෙන හොඳ ආසන්න අගයකි.",
+   "explanationEn": "An estimate is a good approximate value given without exact counting.",
+   "learningOutcome": "Understand what estimation means"
+  },
+  {
+   "key": "g6-ch06-q07",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "28 + 41 හි අගය ආසන්න දහයට වටයා නිමානය කළ විට කුමක්ද?",
+   "promptEn": "Estimate 28 + 41 by rounding each number to the nearest ten.",
+   "options": [
+    "70",
+    "60",
+    "69",
+    "80"
+   ],
+   "optionsEn": [
+    "70",
+    "60",
+    "69",
+    "80"
+   ],
+   "correct": 0,
+   "explanation": "28 → 30, 41 → 40. 30 + 40 = 70.",
+   "explanationEn": "28 → 30 and 41 → 40. 30 + 40 = 70.",
+   "learningOutcome": "Give a good estimate"
+  },
+  {
+   "key": "g6-ch06-q08",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "52 ආසන්න දහයට වටයූ විට 50 වේ. 50 ලෙස වටයන සංඛ්‍යා පරාසය කුමක්ද?",
+   "promptEn": "52 rounds off to 50. Which numbers round off to 50 at the nearest ten?",
+   "options": [
+    "45 සිට 54 දක්වා",
+    "50 සිට 59 දක්වා",
+    "40 සිට 50 දක්වා",
+    "46 සිට 55 දක්වා"
+   ],
+   "optionsEn": [
+    "45 to 54",
+    "50 to 59",
+    "40 to 50",
+    "46 to 55"
+   ],
+   "correct": 0,
+   "explanation": "45 ඉහළට 50 ට වටයයි, 54 පහළට 50 ට වටයයි. 55 වටයන්නේ 60 ටයි.",
+   "explanationEn": "45 rounds up to 50 and 54 rounds down to 50. 55 rounds to 60.",
+   "learningOutcome": "Understand rounding off"
+  },
+  {
+   "key": "g6-ch06-q09",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "34 ආසන්න දහයට වටයූ විට 40 වේ.",
+   "promptEn": "34 rounded off to the nearest ten is 40.",
+   "correct": 1,
+   "explanation": "ඒකක ඉලක්කම 4 < 5 නිසා 34 → 30.",
+   "explanationEn": "The ones digit 4 is less than 5, so 34 rounds to 30.",
+   "learningOutcome": "Round off to the nearest ten"
+  },
+  {
+   "key": "g6-ch06-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "75 ආසන්න දහයට වටයූ විට 80 වේ.",
+   "promptEn": "75 rounded off to the nearest ten is 80.",
+   "correct": 0,
+   "explanation": "ඒකක ඉලක්කම 5 නිසා ඉහළට වටයයි → 80.",
+   "explanationEn": "The ones digit is 5, so round up to 80.",
+   "learningOutcome": "Round off to the nearest ten"
+  },
+  {
+   "key": "g6-ch06-q11",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පන්තියක සිසුන් 38 දෙනෙක් සිටී. සිසුන් ගණන ආසන්න දහයට වටයූ විට කීයද?",
+   "promptEn": "A class has 38 students. What is the number of students rounded off to the nearest ten?",
+   "options": [
+    "40",
+    "30",
+    "38",
+    "35"
+   ],
+   "optionsEn": [
+    "40",
+    "30",
+    "38",
+    "35"
+   ],
+   "correct": 0,
+   "explanation": "38 → 40, ඒකක ඉලක්කම 8 ≥ 5.",
+   "explanationEn": "38 rounds to 40 since the ones digit 8 is 5 or more.",
+   "learningOutcome": "Round off to the nearest ten"
+  },
+  {
+   "key": "g6-ch06-q12",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "බෝතලයක අඹ ජූස් ලීටර් 1 ක් ඇත. එයින් ජූස් වීදුරු කීයක් පිරවිය හැකි දැයි හොඳින්ම නිමානය කළ හැක්කේ කුමක් ද? (එක් වීදුරුවක මිලිලීටර් 200 ක් පමණ ඇත)",
+   "promptEn": "A bottle holds 1 litre of mango juice. A glass holds about 200 ml. What is a good estimate of how many glasses it can fill?",
+   "options": [
+    "5 පමණ",
+    "50 පමණ",
+    "1 පමණ",
+    "200 පමණ"
+   ],
+   "optionsEn": [
+    "About 5",
+    "About 50",
+    "About 1",
+    "About 200"
+   ],
+   "correct": 0,
+   "explanation": "ලීටර් 1 = මිලිලීටර් 1000. 1000 ÷ 200 = 5.",
+   "explanationEn": "1 litre = 1000 ml, and 1000 ÷ 200 = 5.",
+   "learningOutcome": "Give a good estimate"
+  },
+  {
+   "key": "g6-ch06-q13",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ආසන්න දහයට වටයූ විට 90 ලැබෙන විශාලතම පූර්ණ සංඛ්‍යාව කුමක්ද?",
+   "promptEn": "What is the largest whole number that rounds off to 90 at the nearest ten?",
+   "answer": "94",
+   "explanation": "94 → 90, නමුත් 95 → 100. එබැවින් විශාලතම සංඛ්‍යාව 94.",
+   "explanationEn": "94 rounds to 90 but 95 rounds to 100, so the largest is 94.",
+   "learningOutcome": "Understand rounding off"
+  },
+  {
+   "key": "g6-ch06-q14",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ආසන්න දහයට වටයූ විට 90 ලැබෙන කුඩාම පූර්ණ සංඛ්‍යාව කුමක්ද?",
+   "promptEn": "What is the smallest whole number that rounds off to 90 at the nearest ten?",
+   "answer": "85",
+   "explanation": "85 → 90, නමුත් 84 → 80. එබැවින් කුඩාම සංඛ්‍යාව 85.",
+   "explanationEn": "85 rounds to 90 but 84 rounds to 80, so the smallest is 85.",
+   "learningOutcome": "Understand rounding off"
+  },
+  {
+   "key": "g6-ch06-q15",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "396 + 207 හි අගය ආසන්න දහයට වටයා නිමානය කළ විට කුමක්ද?",
+   "promptEn": "Estimate 396 + 207 by rounding each number to the nearest ten.",
+   "options": [
+    "610",
+    "600",
+    "603",
+    "590"
+   ],
+   "optionsEn": [
+    "610",
+    "600",
+    "603",
+    "590"
+   ],
+   "correct": 0,
+   "explanation": "396 → 400, 207 → 210. 400 + 210 = 610.",
+   "explanationEn": "396 → 400 and 207 → 210. 400 + 210 = 610.",
+   "learningOutcome": "Give a good estimate"
+  }
+ ]
+}

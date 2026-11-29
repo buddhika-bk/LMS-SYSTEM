@@ -1,0 +1,219 @@
+{
+ "number": 6,
+ "part": 1,
+ "title": "ඝන වස්තු",
+ "titleEn": "Solids",
+ "outcomes": [
+  "සවිධි අෂ්ටතලය, සවිධි ද්වාදශතලය හා සවිධි විංශතිතලය ආකෘති සෑදීම",
+  "එම ඝන වස්තු සඳහා ඔයිලර් සම්බන්ධය සත්‍යාපනය කිරීම",
+  "ප්ලේටෝනික ඝන වස්තු හඳුනා ගැනීම හා ඒවායේ ලක්ෂණ විස්තර කිරීම"
+ ],
+ "outcomesEn": [
+  "Prepare models of regular octahedrons, dodecahedrons and icosahedrons",
+  "Verify Euler's relationship for these solids",
+  "Identify the Platonic solids and describe their characteristics"
+ ],
+ "questions": [
+  {
+   "key": "g8-ch06-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "ප්ලේටෝනික ඝන වස්තු (සවිධි බහුතල) කීයක් තිබේද?",
+   "promptEn": "How many Platonic solids (regular polyhedra) are there?",
+   "answer": "5",
+   "explanation": "සවිධි චතුස්තලය, ඝනකය, සවිධි අෂ්ටතලය, සවිධි ද්වාදශතලය, සවිධි විංශතිතලය.",
+   "explanationEn": "Tetrahedron, cube, octahedron, dodecahedron and icosahedron.",
+   "learningOutcome": "Identify the Platonic solids"
+  },
+  {
+   "key": "g8-ch06-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "සවිධි අෂ්ටතලයකට මුහුණත් කීයක් තිබේද?",
+   "promptEn": "How many faces does a regular octahedron have?",
+   "answer": "8",
+   "explanation": "\"අෂ්ට\" යනු අටයි. සමපාද ත්‍රිකෝණාකාර මුහුණත් 8 කි.",
+   "explanationEn": "\"Octa\" means eight: 8 equilateral triangle faces.",
+   "learningOutcome": "Describe regular octahedrons"
+  },
+  {
+   "key": "g8-ch06-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "සවිධි අෂ්ටතලයකට ශීර්ෂ කීයක් තිබේද?",
+   "promptEn": "How many vertices does a regular octahedron have?",
+   "answer": "6",
+   "explanation": "ඉහළ 1, පහළ 1, මැද 4 → 6.",
+   "explanationEn": "1 top, 1 bottom and 4 in the middle make 6.",
+   "learningOutcome": "Describe regular octahedrons"
+  },
+  {
+   "key": "g8-ch06-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "සවිධි අෂ්ටතලයකට දාර කීයක් තිබේද?",
+   "promptEn": "How many edges does a regular octahedron have?",
+   "answer": "12",
+   "explanation": "ඔයිලර්: F + V = E + 2 → 8 + 6 = E + 2 → E = 12.",
+   "explanationEn": "Euler: F + V = E + 2, so 8 + 6 = E + 2 and E = 12.",
+   "learningOutcome": "Verify Euler's relationship"
+  },
+  {
+   "key": "g8-ch06-q05",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "සවිධි ද්වාදශතලයකට මුහුණත් කීයක් තිබේද?",
+   "promptEn": "How many faces does a regular dodecahedron have?",
+   "answer": "12",
+   "explanation": "\"ද්වාදශ\" යනු දොළහයි. සවිධි පංචාස්‍රාකාර මුහුණත් 12 කි.",
+   "explanationEn": "\"Dodeca\" means twelve: 12 regular pentagon faces.",
+   "learningOutcome": "Describe regular dodecahedrons"
+  },
+  {
+   "key": "g8-ch06-q06",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "සවිධි ද්වාදශතලයක මුහුණත්වල හැඩය කුමක්ද?",
+   "promptEn": "What shape are the faces of a regular dodecahedron?",
+   "options": [
+    "සවිධි පංචාස්‍රය",
+    "සමපාද ත්‍රිකෝණය",
+    "සමචතුරස්‍රය",
+    "සවිධි ෂඩස්‍රය"
+   ],
+   "optionsEn": [
+    "Regular pentagon",
+    "Equilateral triangle",
+    "Square",
+    "Regular hexagon"
+   ],
+   "correct": 0,
+   "explanation": "ද්වාදශතලයේ මුහුණත් සවිධි පංචාස්‍ර 12 කි.",
+   "explanationEn": "Its 12 faces are regular pentagons.",
+   "learningOutcome": "Describe regular dodecahedrons"
+  },
+  {
+   "key": "g8-ch06-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "සවිධි විංශතිතලයකට මුහුණත් කීයක් තිබේද?",
+   "promptEn": "How many faces does a regular icosahedron have?",
+   "answer": "20",
+   "explanation": "\"විංශති\" යනු විස්සයි. සමපාද ත්‍රිකෝණාකාර මුහුණත් 20 කි.",
+   "explanationEn": "\"Icosa\" means twenty: 20 equilateral triangle faces.",
+   "learningOutcome": "Describe regular icosahedrons"
+  },
+  {
+   "key": "g8-ch06-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "සවිධි විංශතිතලයකට ශීර්ෂ 12 ක් ඇත. ඔයිලර් සම්බන්ධය අනුව දාර කීයක් තිබේද?",
+   "promptEn": "A regular icosahedron has 12 vertices. By Euler's relationship, how many edges does it have?",
+   "answer": "30",
+   "explanation": "20 + 12 = E + 2 → E = 30.",
+   "explanationEn": "20 + 12 = E + 2, so E = 30.",
+   "learningOutcome": "Verify Euler's relationship"
+  },
+  {
+   "key": "g8-ch06-q09",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "සවිධි ද්වාදශතලයකට දාර 30 ක් ඇත. ඔයිලර් සම්බන්ධය අනුව ශීර්ෂ කීයක් තිබේද?",
+   "promptEn": "A regular dodecahedron has 30 edges. By Euler's relationship, how many vertices does it have?",
+   "answer": "20",
+   "explanation": "12 + V = 30 + 2 → V = 20.",
+   "explanationEn": "12 + V = 30 + 2, so V = 20.",
+   "learningOutcome": "Verify Euler's relationship"
+  },
+  {
+   "key": "g8-ch06-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "ප්ලේටෝනික ඝන වස්තුවක සියලු මුහුණත් සමාන සවිධි බහුඅස්‍ර වේ.",
+   "promptEn": "All faces of a Platonic solid are identical regular polygons.",
+   "correct": 0,
+   "explanation": "එය ප්ලේටෝනික ඝන වස්තුවක ප්‍රධාන ලක්ෂණයකි.",
+   "explanationEn": "That is the main property of a Platonic solid.",
+   "learningOutcome": "Describe the characteristics of Platonic solids"
+  },
+  {
+   "key": "g8-ch06-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "ඝනකාභයක් (ඝනකයක් නොවන) ප්ලේටෝනික ඝන වස්තුවකි.",
+   "promptEn": "A cuboid that is not a cube is a Platonic solid.",
+   "correct": 1,
+   "explanation": "එහි මුහුණත් සමාන සවිධි බහුඅස්‍ර නොවේ (ඍජුකෝණාස්‍ර).",
+   "explanationEn": "Its faces are rectangles, not identical regular polygons.",
+   "learningOutcome": "Identify the Platonic solids"
+  },
+  {
+   "key": "g8-ch06-q12",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "සමපාද ත්‍රිකෝණාකාර මුහුණත් පමණක් ඇති ප්ලේටෝනික ඝන වස්තු මොනවාද?",
+   "promptEn": "Which Platonic solids have only equilateral triangle faces?",
+   "options": [
+    "චතුස්තලය, අෂ්ටතලය, විංශතිතලය",
+    "ඝනකය, ද්වාදශතලය",
+    "ඝනකය, අෂ්ටතලය",
+    "චතුස්තලය පමණි"
+   ],
+   "optionsEn": [
+    "Tetrahedron, octahedron, icosahedron",
+    "Cube, dodecahedron",
+    "Cube, octahedron",
+    "Only the tetrahedron"
+   ],
+   "correct": 0,
+   "explanation": "චතුස්තලය (4), අෂ්ටතලය (8), විංශතිතලය (20) මුහුණත් සමපාද ත්‍රිකෝණ ය.",
+   "explanationEn": "The tetrahedron (4), octahedron (8) and icosahedron (20) have triangle faces.",
+   "learningOutcome": "Describe the characteristics of Platonic solids"
+  },
+  {
+   "key": "g8-ch06-q13",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ඝනකයක් සඳහා F + V − E හි අගය කීයද?",
+   "promptEn": "For a cube, what is F + V − E?",
+   "answer": "2",
+   "explanation": "6 + 8 − 12 = 2.",
+   "explanationEn": "6 + 8 − 12 = 2.",
+   "learningOutcome": "Verify Euler's relationship"
+  },
+  {
+   "key": "g8-ch06-q14",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "සවිධි අෂ්ටතලයක එක් ශීර්ෂයක හමු වන මුහුණත් ගණන කීයද?",
+   "promptEn": "How many faces meet at each vertex of a regular octahedron?",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "6"
+   ],
+   "optionsEn": [
+    "4",
+    "3",
+    "5",
+    "6"
+   ],
+   "correct": 0,
+   "explanation": "අෂ්ටතලයේ එක් එක් ශීර්ෂයේ ත්‍රිකෝණ 4 ක් හමු වේ.",
+   "explanationEn": "Four triangles meet at each vertex of an octahedron.",
+   "learningOutcome": "Describe regular octahedrons"
+  },
+  {
+   "key": "g8-ch06-q15",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "සවිධි විංශතිතලයක එක් ශීර්ෂයක සමපාද ත්‍රිකෝණ 5 ක් හමු වේ.",
+   "promptEn": "Five equilateral triangles meet at each vertex of a regular icosahedron.",
+   "correct": 0,
+   "explanation": "මුහුණත් 20 × ශීර්ෂ 3 = 60 ත්‍රිකෝණ කොන්. 60 ÷ 12 ශීර්ෂ = 5.",
+   "explanationEn": "20 faces × 3 corners = 60 corners, and 60 ÷ 12 vertices = 5 per vertex.",
+   "learningOutcome": "Describe regular icosahedrons"
+  }
+ ]
+}

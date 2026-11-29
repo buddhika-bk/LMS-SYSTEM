@@ -1,0 +1,243 @@
+{
+ "number": 10,
+ "part": 1,
+ "title": "භාග",
+ "titleEn": "Fractions",
+ "outcomes": [
+  "මිශ්‍ර සංඛ්‍යා හා විෂම භාග හඳුනා ගැනීම",
+  "මිශ්‍ර සංඛ්‍යාවක් විෂම භාගයකටත් විෂම භාගයක් මිශ්‍ර සංඛ්‍යාවකටත් පරිවර්තනය කිරීම",
+  "භාග එකතු කිරීම හා අඩු කිරීම"
+ ],
+ "outcomesEn": [
+  "Identify mixed numbers and improper fractions",
+  "Convert a mixed number into an improper fraction and an improper fraction into a mixed number",
+  "Add and subtract fractions"
+ ],
+ "questions": [
+  {
+   "key": "g7-ch10-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "පහත දැක්වෙන ඒවා අතරින් විෂම භාගයක් කුමක්ද?",
+   "promptEn": "Which of the following is an improper fraction?",
+   "options": [
+    "7/4",
+    "3/4",
+    "1/2",
+    "5/8"
+   ],
+   "optionsEn": [
+    "7/4",
+    "3/4",
+    "1/2",
+    "5/8"
+   ],
+   "correct": 0,
+   "explanation": "ලවය හරයට සමාන හෝ විශාල භාග විෂම භාග වේ. 7 > 4.",
+   "explanationEn": "An improper fraction has a numerator equal to or larger than the denominator. 7 > 4.",
+   "learningOutcome": "Identify improper fractions"
+  },
+  {
+   "key": "g7-ch10-q02",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "2 1/3 (දෙකයි තුනෙන් එකක්) විෂම භාගයක් ලෙස ලියූ විට කුමක්ද?",
+   "promptEn": "Write 2 1/3 (two and one third) as an improper fraction.",
+   "options": [
+    "7/3",
+    "5/3",
+    "6/3",
+    "3/7"
+   ],
+   "optionsEn": [
+    "7/3",
+    "5/3",
+    "6/3",
+    "3/7"
+   ],
+   "correct": 0,
+   "explanation": "2 × 3 + 1 = 7. එබැවින් 7/3.",
+   "explanationEn": "2 × 3 + 1 = 7, so 7/3.",
+   "learningOutcome": "Convert a mixed number to an improper fraction"
+  },
+  {
+   "key": "g7-ch10-q03",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "11/4 මිශ්‍ර සංඛ්‍යාවක් ලෙස ලියූ විට කුමක්ද?",
+   "promptEn": "Write 11/4 as a mixed number.",
+   "options": [
+    "2 3/4",
+    "3 1/4",
+    "2 1/4",
+    "1 3/4"
+   ],
+   "optionsEn": [
+    "2 3/4",
+    "3 1/4",
+    "2 1/4",
+    "1 3/4"
+   ],
+   "correct": 0,
+   "explanation": "11 ÷ 4 = 2 ශේෂය 3. එබැවින් 2 3/4.",
+   "explanationEn": "11 ÷ 4 = 2 remainder 3, so 2 3/4.",
+   "learningOutcome": "Convert an improper fraction to a mixed number"
+  },
+  {
+   "key": "g7-ch10-q04",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "3/8 + 2/8 හි අගය සොයන්න.",
+   "promptEn": "Find 3/8 + 2/8.",
+   "answer": "5/8",
+   "explanation": "හර සමාන නිසා ලව එකතු කරයි: 5/8.",
+   "explanationEn": "Same denominators, so add the numerators: 5/8.",
+   "learningOutcome": "Add fractions"
+  },
+  {
+   "key": "g7-ch10-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "1/2 + 1/3 හි අගය සොයන්න.",
+   "promptEn": "Find 1/2 + 1/3.",
+   "answer": "5/6",
+   "explanation": "පොදු හරය 6: 3/6 + 2/6 = 5/6.",
+   "explanationEn": "Common denominator 6: 3/6 + 2/6 = 5/6.",
+   "learningOutcome": "Add fractions with different denominators"
+  },
+  {
+   "key": "g7-ch10-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "3/4 − 1/6 හි අගය සොයන්න.",
+   "promptEn": "Find 3/4 − 1/6.",
+   "answer": "7/12",
+   "explanation": "පොදු හරය 12: 9/12 − 2/12 = 7/12.",
+   "explanationEn": "Common denominator 12: 9/12 − 2/12 = 7/12.",
+   "learningOutcome": "Subtract fractions with different denominators"
+  },
+  {
+   "key": "g7-ch10-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "1 1/2 + 2 1/4 හි අගය විෂම භාගයක් හෝ දශමයක් ලෙස සොයන්න.",
+   "promptEn": "Find 1 1/2 + 2 1/4 as an improper fraction or decimal.",
+   "answer": "15/4",
+   "explanation": "3/2 + 9/4 = 6/4 + 9/4 = 15/4 = 3 3/4.",
+   "explanationEn": "3/2 + 9/4 = 6/4 + 9/4 = 15/4 = 3 3/4.",
+   "learningOutcome": "Add mixed numbers"
+  },
+  {
+   "key": "g7-ch10-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "3 1/3 − 1 1/2 හි අගය විෂම භාගයක් ලෙස සොයන්න.",
+   "promptEn": "Find 3 1/3 − 1 1/2 as an improper fraction.",
+   "answer": "11/6",
+   "explanation": "10/3 − 3/2 = 20/6 − 9/6 = 11/6 = 1 5/6.",
+   "explanationEn": "10/3 − 3/2 = 20/6 − 9/6 = 11/6 = 1 5/6.",
+   "learningOutcome": "Subtract mixed numbers"
+  },
+  {
+   "key": "g7-ch10-q09",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "5/5 = 1 වේ.",
+   "promptEn": "5/5 = 1.",
+   "correct": 0,
+   "explanation": "ලවය හා හරය සමාන භාගයක අගය 1 වේ.",
+   "explanationEn": "A fraction with equal numerator and denominator equals 1.",
+   "learningOutcome": "Identify improper fractions"
+  },
+  {
+   "key": "g7-ch10-q10",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "9/2 = 4 1/2 වේ.",
+   "promptEn": "9/2 = 4 1/2.",
+   "correct": 0,
+   "explanation": "9 ÷ 2 = 4 ශේෂය 1. 4 1/2.",
+   "explanationEn": "9 ÷ 2 = 4 remainder 1, so 4 1/2.",
+   "learningOutcome": "Convert an improper fraction to a mixed number"
+  },
+  {
+   "key": "g7-ch10-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "1/4 + 1/4 = 2/8 වේ.",
+   "promptEn": "1/4 + 1/4 = 2/8.",
+   "correct": 1,
+   "explanation": "හර සමාන විට හර එකතු නොකරයි: 1/4 + 1/4 = 2/4 = 1/2. (2/8 = 1/4, වැරදියි.)",
+   "explanationEn": "With equal denominators you do not add the denominators: 1/4 + 1/4 = 2/4 = 1/2. (2/8 = 1/4 is wrong.)",
+   "learningOutcome": "Add fractions"
+  },
+  {
+   "key": "g7-ch10-q12",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "කේක් එකකින් 2/5 ක් නිමල් ද 1/4 ක් කමලා ද කෑහ. ඔවුන් කෑ කේක් ප්‍රමාණය භාගයක් ලෙස කීයද?",
+   "promptEn": "Nimal ate 2/5 of a cake and Kamala ate 1/4. What fraction of the cake did they eat?",
+   "answer": "13/20",
+   "explanation": "8/20 + 5/20 = 13/20.",
+   "explanationEn": "8/20 + 5/20 = 13/20.",
+   "learningOutcome": "Add fractions with different denominators"
+  },
+  {
+   "key": "g7-ch10-q13",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ලීටර 2 ක ජල භාජනයකින් 3/4 l ක් ද තවත් 5/8 l ක් ද භාවිත කළේය. ඉතිරි ජල ප්‍රමාණය ලීටරවලින් භාගයක් ලෙස කීයද?",
+   "promptEn": "From 2 litres of water, 3/4 l and then 5/8 l were used. How many litres are left, as a fraction?",
+   "answer": "5/8",
+   "explanation": "3/4 + 5/8 = 11/8. 2 − 11/8 = 16/8 − 11/8 = 5/8.",
+   "explanationEn": "3/4 + 5/8 = 11/8, and 2 − 11/8 = 16/8 − 11/8 = 5/8.",
+   "learningOutcome": "Subtract fractions"
+  },
+  {
+   "key": "g7-ch10-q14",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "3 2/5 විෂම භාගයක් ලෙස ලියූ විට ලවය කුමක්ද?",
+   "promptEn": "When 3 2/5 is written as an improper fraction, what is its numerator?",
+   "options": [
+    "17",
+    "15",
+    "32",
+    "13"
+   ],
+   "optionsEn": [
+    "17",
+    "15",
+    "32",
+    "13"
+   ],
+   "correct": 0,
+   "explanation": "3 × 5 + 2 = 17. 17/5.",
+   "explanationEn": "3 × 5 + 2 = 17, giving 17/5.",
+   "learningOutcome": "Convert a mixed number to an improper fraction"
+  },
+  {
+   "key": "g7-ch10-q15",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "7/3, 2 1/2, 9/4 අතරින් විශාලතම අගය කුමක්ද?",
+   "promptEn": "Which is largest: 7/3, 2 1/2 or 9/4?",
+   "options": [
+    "2 1/2",
+    "7/3",
+    "9/4",
+    "සියල්ල සමානයි"
+   ],
+   "optionsEn": [
+    "2 1/2",
+    "7/3",
+    "9/4",
+    "They are all equal"
+   ],
+   "correct": 0,
+   "explanation": "හරය 12: 7/3 = 28/12, 2 1/2 = 30/12, 9/4 = 27/12. විශාලතම 2 1/2.",
+   "explanationEn": "With denominator 12: 7/3 = 28/12, 2 1/2 = 30/12, 9/4 = 27/12. The largest is 2 1/2.",
+   "learningOutcome": "Compare mixed numbers and improper fractions"
+  }
+ ]
+}

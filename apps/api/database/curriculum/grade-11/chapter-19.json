@@ -1,0 +1,229 @@
+{
+ "number": 19,
+ "part": 3,
+ "title": "න්‍යාස",
+ "titleEn": "Matrices",
+ "outcomes": [
+  "න්‍යාසයක් හා එහි අවයව හා ගණය හඳුනා ගැනීම",
+  "න්‍යාස එකතු කිරීම, අඩු කිරීම, නිඛිලයකින් ගුණ කිරීම හා න්‍යාස දෙකක් ගුණ කිරීම"
+ ],
+ "outcomesEn": [
+  "Identify a matrix, its elements and its order",
+  "Add, subtract, multiply by an integer and multiply two matrices"
+ ],
+ "questions": [
+  {
+   "key": "g11-ch19-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "පේළි 2 ක් හා තීරු 3 ක් ඇති න්‍යාසයක ගණය කුමක්ද?",
+   "promptEn": "What is the order of a matrix with 2 rows and 3 columns?",
+   "options": [
+    "2 × 3",
+    "3 × 2",
+    "6",
+    "5"
+   ],
+   "optionsEn": [
+    "2 × 3",
+    "3 × 2",
+    "6",
+    "5"
+   ],
+   "correct": 0,
+   "explanation": "පේළි × තීරු.",
+   "explanationEn": "Rows × columns.",
+   "learningOutcome": "Identify the order of a matrix"
+  },
+  {
+   "key": "g11-ch19-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "3 × 4 ගණයේ න්‍යාසයක අවයව කීයක් තිබේද?",
+   "promptEn": "How many elements does a 3 × 4 matrix have?",
+   "answer": "12",
+   "explanation": "3 × 4 = 12.",
+   "explanationEn": "3 × 4 = 12.",
+   "learningOutcome": "Identify the elements of a matrix"
+  },
+  {
+   "key": "g11-ch19-q03",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "A = [[2, 5], [7, 1]] නම් 1 වන පේළියේ 2 වන තීරුවේ අවයවය කීයද?",
+   "promptEn": "A = [[2, 5], [7, 1]]. What is the element in row 1, column 2?",
+   "answer": "5",
+   "explanation": "පළමු පේළිය [2, 5].",
+   "explanationEn": "Row 1 is [2, 5].",
+   "learningOutcome": "Identify the elements of a matrix"
+  },
+  {
+   "key": "g11-ch19-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "[[1, 2], [3, 4]] + [[5, 6], [7, 8]] හි 2 වන පේළියේ 1 වන තීරුවේ අවයවය කීයද?",
+   "promptEn": "In [[1, 2], [3, 4]] + [[5, 6], [7, 8]], what is the element in row 2, column 1?",
+   "answer": "10",
+   "explanation": "3 + 7 = 10.",
+   "explanationEn": "3 + 7 = 10.",
+   "learningOutcome": "Add matrices"
+  },
+  {
+   "key": "g11-ch19-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "3 × [[2, −1], [0, 4]] හි 2 වන පේළියේ 2 වන තීරුවේ අවයවය කීයද?",
+   "promptEn": "In 3 × [[2, −1], [0, 4]], what is the element in row 2, column 2?",
+   "answer": "12",
+   "explanation": "3 × 4 = 12.",
+   "explanationEn": "3 × 4 = 12.",
+   "learningOutcome": "Multiply a matrix by an integer"
+  },
+  {
+   "key": "g11-ch19-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "[[9, 4], [6, 2]] − [[3, 1], [2, 5]] හි 2 වන පේළියේ 2 වන තීරුවේ අවයවය කීයද?",
+   "promptEn": "In [[9, 4], [6, 2]] − [[3, 1], [2, 5]], what is the element in row 2, column 2?",
+   "answer": "-3",
+   "explanation": "2 − 5 = −3.",
+   "explanationEn": "2 − 5 = −3.",
+   "learningOutcome": "Subtract matrices"
+  },
+  {
+   "key": "g11-ch19-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "[[1, 2], [3, 4]] × [[5], [6]] ගුණිතයේ පළමු අවයවය කීයද?",
+   "promptEn": "In [[1, 2], [3, 4]] × [[5], [6]], what is the first element of the product?",
+   "answer": "17",
+   "explanation": "1 × 5 + 2 × 6 = 17.",
+   "explanationEn": "1 × 5 + 2 × 6 = 17.",
+   "learningOutcome": "Multiply two matrices"
+  },
+  {
+   "key": "g11-ch19-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "[[1, 2], [3, 4]] × [[5], [6]] ගුණිතයේ දෙවන අවයවය කීයද?",
+   "promptEn": "In [[1, 2], [3, 4]] × [[5], [6]], what is the second element of the product?",
+   "answer": "39",
+   "explanation": "3 × 5 + 4 × 6 = 39.",
+   "explanationEn": "3 × 5 + 4 × 6 = 39.",
+   "learningOutcome": "Multiply two matrices"
+  },
+  {
+   "key": "g11-ch19-q09",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "[[2, 0], [1, 3]] × [[1, 4], [2, 1]] හි 2 වන පේළියේ 2 වන තීරුවේ අවයවය කීයද?",
+   "promptEn": "In [[2, 0], [1, 3]] × [[1, 4], [2, 1]], what is the element in row 2, column 2?",
+   "answer": "7",
+   "explanation": "1 × 4 + 3 × 1 = 7.",
+   "explanationEn": "1 × 4 + 3 × 1 = 7.",
+   "learningOutcome": "Multiply two matrices"
+  },
+  {
+   "key": "g11-ch19-q10",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "න්‍යාස දෙකක් එකතු කළ හැක්කේ කවදාද?",
+   "promptEn": "When can two matrices be added?",
+   "options": [
+    "ගණය සමාන විට",
+    "පේළි ගණන සමාන විට පමණි",
+    "සැමවිටම",
+    "සමචතුරස්‍ර න්‍යාස විට පමණි"
+   ],
+   "optionsEn": [
+    "When they have the same order",
+    "Only when rows match",
+    "Always",
+    "Only for square matrices"
+   ],
+   "correct": 0,
+   "explanation": "අනුරූප අවයව එකතු කරයි.",
+   "explanationEn": "Corresponding elements are added.",
+   "learningOutcome": "Add matrices"
+  },
+  {
+   "key": "g11-ch19-q11",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "2 × 3 න්‍යාසයක් 3 × 1 න්‍යාසයකින් ගුණ කළ විට ලැබෙන ගණය කුමක්ද?",
+   "promptEn": "A 2 × 3 matrix times a 3 × 1 matrix gives what order?",
+   "options": [
+    "2 × 1",
+    "3 × 3",
+    "2 × 3",
+    "1 × 2"
+   ],
+   "optionsEn": [
+    "2 × 1",
+    "3 × 3",
+    "2 × 3",
+    "1 × 2"
+   ],
+   "correct": 0,
+   "explanation": "(m × n)(n × p) = m × p.",
+   "explanationEn": "(m × n)(n × p) = m × p.",
+   "learningOutcome": "Multiply two matrices"
+  },
+  {
+   "key": "g11-ch19-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "A ගණය 2 × 3 හා B ගණය 2 × 3 නම් AB ගුණිතය ගැන සත්‍ය කුමක්ද?",
+   "promptEn": "A is 2 × 3 and B is 2 × 3. What is true about the product AB?",
+   "options": [
+    "එය අර්ථ දැක්විය නොහැක",
+    "එය 2 × 2 වේ",
+    "එය 3 × 3 වේ",
+    "එය 2 × 3 වේ"
+   ],
+   "optionsEn": [
+    "It is not defined",
+    "It is 2 × 2",
+    "It is 3 × 3",
+    "It is 2 × 3"
+   ],
+   "correct": 0,
+   "explanation": "A හි තීරු (3) ≠ B හි පේළි (2).",
+   "explanationEn": "A's columns (3) do not match B's rows (2).",
+   "learningOutcome": "Multiply two matrices"
+  },
+  {
+   "key": "g11-ch19-q13",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "2 × 2 න්‍යාසයක් සමචතුරස්‍ර න්‍යාසයකි.",
+   "promptEn": "A 2 × 2 matrix is a square matrix.",
+   "correct": 0,
+   "explanation": "පේළි ගණන = තීරු ගණන.",
+   "explanationEn": "Rows equal columns.",
+   "learningOutcome": "Identify a matrix"
+  },
+  {
+   "key": "g11-ch19-q14",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "න්‍යාස ගුණ කිරීමේදී සැමවිටම AB = BA වේ.",
+   "promptEn": "For matrices, AB = BA always.",
+   "correct": 1,
+   "explanation": "න්‍යාස ගුණනය සාමාන්‍යයෙන් ක්‍රමනිරපේක්ෂ නොවේ.",
+   "explanationEn": "Matrix multiplication is not generally commutative.",
+   "learningOutcome": "Multiply two matrices"
+  },
+  {
+   "key": "g11-ch19-q15",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "ඒකක න්‍යාසය I න් ගුණ කළ විට න්‍යාසය වෙනස් නොවේ (AI = A).",
+   "promptEn": "Multiplying by the identity matrix I leaves a matrix unchanged (AI = A).",
+   "correct": 0,
+   "explanation": "I හි විකර්ණය 1 ද අනෙක් අවයව 0 ද වේ.",
+   "explanationEn": "I has 1s on the diagonal and 0s elsewhere.",
+   "learningOutcome": "Multiply two matrices"
+  }
+ ]
+}

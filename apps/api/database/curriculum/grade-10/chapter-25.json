@@ -1,0 +1,265 @@
+{
+ "number": 25,
+ "part": 2,
+ "title": "වීජීය අසමානතා",
+ "titleEn": "Algebraic Inequalities",
+ "outcomes": [
+  "අසමානතා විසඳීම හා විසඳුම් සංඛ්‍යා රේඛාව මත නිරූපණය කිරීම",
+  "අසමානතා ඛණ්ඩාංක තලයක නිරූපණය කිරීම"
+ ],
+ "outcomesEn": [
+  "Solve inequalities and represent the solutions on a number line",
+  "Represent inequalities on a coordinate plane"
+ ],
+ "questions": [
+  {
+   "key": "g10-ch25-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "3x − 2 > 7 විසඳූ විට කුමක්ද?",
+   "promptEn": "Solve 3x − 2 > 7.",
+   "options": [
+    "x > 3",
+    "x > 5/3",
+    "x < 3",
+    "x > 9"
+   ],
+   "optionsEn": [
+    "x > 3",
+    "x > 5/3",
+    "x < 3",
+    "x > 9"
+   ],
+   "correct": 0,
+   "explanation": "3x > 9 → x > 3.",
+   "explanationEn": "3x > 9, so x > 3.",
+   "learningOutcome": "Solve inequalities"
+  },
+  {
+   "key": "g10-ch25-q02",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "5 − 2x ≤ 1 විසඳූ විට කුමක්ද?",
+   "promptEn": "Solve 5 − 2x ≤ 1.",
+   "options": [
+    "x ≥ 2",
+    "x ≤ 2",
+    "x ≥ −2",
+    "x ≤ 3"
+   ],
+   "optionsEn": [
+    "x ≥ 2",
+    "x ≤ 2",
+    "x ≥ −2",
+    "x ≤ 3"
+   ],
+   "correct": 0,
+   "explanation": "−2x ≤ −4 → x ≥ 2 (සෘණයෙන් බෙදූ විට ලකුණ මාරු වේ).",
+   "explanationEn": "−2x ≤ −4, so x ≥ 2 (the sign flips when dividing by a negative).",
+   "learningOutcome": "Solve inequalities"
+  },
+  {
+   "key": "g10-ch25-q03",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "−1 < 2x + 3 ≤ 9 විසඳූ විට කුමක්ද?",
+   "promptEn": "Solve −1 < 2x + 3 ≤ 9.",
+   "options": [
+    "−2 < x ≤ 3",
+    "−1 < x ≤ 6",
+    "−2 ≤ x < 3",
+    "2 < x ≤ 3"
+   ],
+   "optionsEn": [
+    "−2 < x ≤ 3",
+    "−1 < x ≤ 6",
+    "−2 ≤ x < 3",
+    "2 < x ≤ 3"
+   ],
+   "correct": 0,
+   "explanation": "−4 < 2x ≤ 6 → −2 < x ≤ 3.",
+   "explanationEn": "−4 < 2x ≤ 6, so −2 < x ≤ 3.",
+   "learningOutcome": "Solve double inequalities"
+  },
+  {
+   "key": "g10-ch25-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "2x + 5 < 17 තෘප්ත කරන විශාලතම නිඛිලය කුමක්ද?",
+   "promptEn": "What is the largest integer satisfying 2x + 5 < 17?",
+   "answer": "5",
+   "explanation": "2x < 12 → x < 6. විශාලතම නිඛිලය 5.",
+   "explanationEn": "2x < 12, so x < 6 and the largest integer is 5.",
+   "learningOutcome": "Find integer solutions"
+  },
+  {
+   "key": "g10-ch25-q05",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "−1 < 2x + 3 ≤ 9 තෘප්ත කරන නිඛිල කීයක් තිබේද?",
+   "promptEn": "How many integers satisfy −1 < 2x + 3 ≤ 9?",
+   "answer": "5",
+   "explanation": "−2 < x ≤ 3 → −1, 0, 1, 2, 3.",
+   "explanationEn": "−2 < x ≤ 3 gives −1, 0, 1, 2 and 3.",
+   "learningOutcome": "Find integer solutions"
+  },
+  {
+   "key": "g10-ch25-q06",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "ඛණ්ඩාංක තලයක x ≥ 2 ප්‍රදේශය කුමක්ද?",
+   "promptEn": "On a coordinate plane, which region is x ≥ 2?",
+   "options": [
+    "x = 2 රේඛාව හා එහි දකුණු පැත්ත",
+    "x = 2 රේඛාව හා එහි වම් පැත්ත",
+    "y = 2 ට ඉහළ ප්‍රදේශය",
+    "y = 2 ට පහළ ප්‍රදේශය"
+   ],
+   "optionsEn": [
+    "The line x = 2 and the region to its right",
+    "The line x = 2 and the region to its left",
+    "Above y = 2",
+    "Below y = 2"
+   ],
+   "correct": 0,
+   "explanation": "x ≥ 2 → x = 2 සිරස් රේඛාව ඇතුළුව දකුණට.",
+   "explanationEn": "x ≥ 2 is the vertical line x = 2 and everything to its right.",
+   "learningOutcome": "Represent inequalities on a coordinate plane"
+  },
+  {
+   "key": "g10-ch25-q07",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "y < x + 1 ප්‍රදේශය ඛණ්ඩාංක තලයක නිරූපණය කිරීමේදී y = x + 1 රේඛාව අඳින්නේ කෙසේද?",
+   "promptEn": "When showing y < x + 1 on a coordinate plane, how is the line y = x + 1 drawn?",
+   "options": [
+    "කඩ ඉරකින් (රේඛාව ඇතුළත් නැත)",
+    "ඝන රේඛාවකින්",
+    "කිසිසේත් නොඅඳී",
+    "ඊතලයකින්"
+   ],
+   "optionsEn": [
+    "As a dashed line (not included)",
+    "As a solid line",
+    "It is not drawn",
+    "As an arrow"
+   ],
+   "correct": 0,
+   "explanation": "< හෝ > විට රේඛාව ඇතුළත් නොවන නිසා කඩ ඉරකි.",
+   "explanationEn": "With < or > the line is not included, so it is dashed.",
+   "learningOutcome": "Represent inequalities on a coordinate plane"
+  },
+  {
+   "key": "g10-ch25-q08",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "(1, 1) ලක්ෂ්‍යය y < x + 1 තෘප්ත කරයි.",
+   "promptEn": "The point (1, 1) satisfies y < x + 1.",
+   "correct": 0,
+   "explanation": "1 < 2.",
+   "explanationEn": "1 < 2.",
+   "learningOutcome": "Represent inequalities on a coordinate plane"
+  },
+  {
+   "key": "g10-ch25-q09",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "(0, 3) ලක්ෂ්‍යය y < x + 1 තෘප්ත කරයි.",
+   "promptEn": "The point (0, 3) satisfies y < x + 1.",
+   "correct": 1,
+   "explanation": "3 < 1 අසත්‍යයි.",
+   "explanationEn": "3 < 1 is false.",
+   "learningOutcome": "Represent inequalities on a coordinate plane"
+  },
+  {
+   "key": "g10-ch25-q10",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "x/3 ≥ 2 තෘප්ත කරන කුඩාම නිඛිලය කුමක්ද?",
+   "promptEn": "What is the smallest integer satisfying x/3 ≥ 2?",
+   "answer": "6",
+   "explanation": "x ≥ 6.",
+   "explanationEn": "x ≥ 6.",
+   "learningOutcome": "Find integer solutions"
+  },
+  {
+   "key": "g10-ch25-q11",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "x > 1 හා y ≤ 3 යන අසමානතා දෙකම තෘප්ත කරන ලක්ෂ්‍යය කුමක්ද?",
+   "promptEn": "Which point satisfies both x > 1 and y ≤ 3?",
+   "options": [
+    "(2, 3)",
+    "(1, 2)",
+    "(3, 4)",
+    "(0, 0)"
+   ],
+   "optionsEn": [
+    "(2, 3)",
+    "(1, 2)",
+    "(3, 4)",
+    "(0, 0)"
+   ],
+   "correct": 0,
+   "explanation": "2 > 1 හා 3 ≤ 3.",
+   "explanationEn": "2 > 1 and 3 ≤ 3.",
+   "learningOutcome": "Represent inequalities on a coordinate plane"
+  },
+  {
+   "key": "g10-ch25-q12",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "x + y ≤ 4 ප්‍රදේශයට මූල ලක්ෂ්‍යය (0, 0) අයත් වේ.",
+   "promptEn": "The origin (0, 0) lies in the region x + y ≤ 4.",
+   "correct": 0,
+   "explanation": "0 + 0 = 0 ≤ 4.",
+   "explanationEn": "0 + 0 = 0 ≤ 4.",
+   "learningOutcome": "Represent inequalities on a coordinate plane"
+  },
+  {
+   "key": "g10-ch25-q13",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "4(x − 1) < 2x + 6 තෘප්ත කරන විශාලතම නිඛිලය කුමක්ද?",
+   "promptEn": "What is the largest integer satisfying 4(x − 1) < 2x + 6?",
+   "answer": "4",
+   "explanation": "4x − 4 < 2x + 6 → 2x < 10 → x < 5.",
+   "explanationEn": "4x − 4 < 2x + 6, so 2x < 10 and x < 5.",
+   "learningOutcome": "Find integer solutions"
+  },
+  {
+   "key": "g10-ch25-q14",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "≥ සංකේතයේ අදහස කුමක්ද?",
+   "promptEn": "What does the symbol ≥ mean?",
+   "options": [
+    "වඩා විශාල හෝ සමාන",
+    "වඩා කුඩා",
+    "සමාන නොවේ",
+    "වඩා විශාල පමණි"
+   ],
+   "optionsEn": [
+    "Greater than or equal to",
+    "Less than",
+    "Not equal to",
+    "Only greater than"
+   ],
+   "correct": 0,
+   "explanation": "≥ = \"වඩා විශාල හෝ සමාන\".",
+   "explanationEn": "≥ means \"greater than or equal to\".",
+   "learningOutcome": "Solve inequalities"
+  },
+  {
+   "key": "g10-ch25-q15",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "7 − x > 2 තෘප්ත කරන විශාලතම නිඛිලය කුමක්ද?",
+   "promptEn": "What is the largest integer satisfying 7 − x > 2?",
+   "answer": "4",
+   "explanation": "−x > −5 → x < 5. විශාලතම නිඛිලය 4.",
+   "explanationEn": "−x > −5, so x < 5 and the largest integer is 4.",
+   "learningOutcome": "Find integer solutions"
+  }
+ ]
+}

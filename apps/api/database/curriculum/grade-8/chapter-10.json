@@ -1,0 +1,243 @@
+{
+ "number": 10,
+ "part": 1,
+ "title": "දර්ශක",
+ "titleEn": "Indices",
+ "outcomes": [
+  "ගුණිතයක බලයක් බලවල ගුණිතයක් ලෙස ප්‍රකාශ කිරීම",
+  "බලවල ගුණිතයක් ගුණිතයක බලයක් ලෙස ප්‍රකාශ කිරීම",
+  "ප්‍රසාරණයෙන් සෘණ නිඛිලයක බලයක අගය සෙවීම"
+ ],
+ "outcomesEn": [
+  "Express a power of a product as a product of powers",
+  "Express a product of powers as a power of a product",
+  "Find the value of a power of a negative integer by expansion"
+ ],
+ "questions": [
+  {
+   "key": "g8-ch10-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "(ab)³ බලවල ගුණිතයක් ලෙස ලියූ විට කුමක්ද?",
+   "promptEn": "Write (ab)³ as a product of powers.",
+   "options": [
+    "a³b³",
+    "ab³",
+    "3ab",
+    "a³b"
+   ],
+   "optionsEn": [
+    "a³b³",
+    "ab³",
+    "3ab",
+    "a³b"
+   ],
+   "correct": 0,
+   "explanation": "(ab)³ = ab × ab × ab = a³b³.",
+   "explanationEn": "(ab)³ = ab × ab × ab = a³b³.",
+   "learningOutcome": "Express a power of a product as a product of powers"
+  },
+  {
+   "key": "g8-ch10-q02",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "x²y² ගුණිතයක බලයක් ලෙස ලියූ විට කුමක්ද?",
+   "promptEn": "Write x²y² as a power of a product.",
+   "options": [
+    "(xy)²",
+    "xy²",
+    "(x + y)²",
+    "2xy"
+   ],
+   "optionsEn": [
+    "(xy)²",
+    "xy²",
+    "(x + y)²",
+    "2xy"
+   ],
+   "correct": 0,
+   "explanation": "x²y² = (xy)².",
+   "explanationEn": "x²y² = (xy)².",
+   "learningOutcome": "Express a product of powers as a power of a product"
+  },
+  {
+   "key": "g8-ch10-q03",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "(−2)³ හි අගය කීයද?",
+   "promptEn": "Find (−2)³.",
+   "answer": "-8",
+   "explanation": "(−2) × (−2) × (−2) = −8.",
+   "explanationEn": "(−2) × (−2) × (−2) = −8.",
+   "learningOutcome": "Find powers of negative integers"
+  },
+  {
+   "key": "g8-ch10-q04",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "(−3)² හි අගය කීයද?",
+   "promptEn": "Find (−3)².",
+   "answer": "9",
+   "explanation": "(−3) × (−3) = 9.",
+   "explanationEn": "(−3) × (−3) = 9.",
+   "learningOutcome": "Find powers of negative integers"
+  },
+  {
+   "key": "g8-ch10-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "(−1)⁷ හි අගය කීයද?",
+   "promptEn": "Find (−1)⁷.",
+   "answer": "-1",
+   "explanation": "ඔත්තේ දර්ශකයක් නිසා සෘණ: −1.",
+   "explanationEn": "An odd index keeps the negative sign: −1.",
+   "learningOutcome": "Find powers of negative integers"
+  },
+  {
+   "key": "g8-ch10-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "(−2)⁴ හි අගය කීයද?",
+   "promptEn": "Find (−2)⁴.",
+   "answer": "16",
+   "explanation": "ඉරට්ටේ දර්ශකයක් නිසා ධන: 16.",
+   "explanationEn": "An even index gives a positive result: 16.",
+   "learningOutcome": "Find powers of negative integers"
+  },
+  {
+   "key": "g8-ch10-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "(2 × 5)² හි අගය කීයද?",
+   "promptEn": "Find (2 × 5)².",
+   "answer": "100",
+   "explanation": "10² = 100 (2² × 5² = 4 × 25 = 100).",
+   "explanationEn": "10² = 100 (2² × 5² = 4 × 25 = 100).",
+   "learningOutcome": "Express a power of a product as a product of powers"
+  },
+  {
+   "key": "g8-ch10-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "2³ × 5³ ගුණිතයක බලයක් ලෙස ලියා අගය සොයන්න.",
+   "promptEn": "Write 2³ × 5³ as a power of a product and find its value.",
+   "answer": "1000",
+   "explanation": "2³ × 5³ = (2 × 5)³ = 10³ = 1000.",
+   "explanationEn": "2³ × 5³ = (2 × 5)³ = 10³ = 1000.",
+   "learningOutcome": "Express a product of powers as a power of a product"
+  },
+  {
+   "key": "g8-ch10-q09",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "(−5)² = 25 වේ.",
+   "promptEn": "(−5)² = 25.",
+   "correct": 0,
+   "explanation": "(−5) × (−5) = 25.",
+   "explanationEn": "(−5) × (−5) = 25.",
+   "learningOutcome": "Find powers of negative integers"
+  },
+  {
+   "key": "g8-ch10-q10",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "(−4)³ = 64 වේ.",
+   "promptEn": "(−4)³ = 64.",
+   "correct": 1,
+   "explanation": "(−4)³ = −64 (ඔත්තේ දර්ශකය).",
+   "explanationEn": "(−4)³ = −64 because the index is odd.",
+   "learningOutcome": "Find powers of negative integers"
+  },
+  {
+   "key": "g8-ch10-q11",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "(2x)³ ප්‍රසාරණය කළ විට කුමක්ද?",
+   "promptEn": "Simplify (2x)³.",
+   "options": [
+    "8x³",
+    "2x³",
+    "6x³",
+    "6x"
+   ],
+   "optionsEn": [
+    "8x³",
+    "2x³",
+    "6x³",
+    "6x"
+   ],
+   "correct": 0,
+   "explanation": "2³ × x³ = 8x³.",
+   "explanationEn": "2³ × x³ = 8x³.",
+   "learningOutcome": "Express a power of a product as a product of powers"
+  },
+  {
+   "key": "g8-ch10-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "(3a)² × a හි සරලම ආකාරය කුමක්ද?",
+   "promptEn": "Simplify (3a)² × a.",
+   "options": [
+    "9a³",
+    "3a³",
+    "6a²",
+    "9a²"
+   ],
+   "optionsEn": [
+    "9a³",
+    "3a³",
+    "6a²",
+    "9a²"
+   ],
+   "correct": 0,
+   "explanation": "9a² × a = 9a³.",
+   "explanationEn": "9a² × a = 9a³.",
+   "learningOutcome": "Simplify powers"
+  },
+  {
+   "key": "g8-ch10-q13",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "x = −3 නම් x³ හි අගය කීයද?",
+   "promptEn": "If x = −3, find x³.",
+   "answer": "-27",
+   "explanation": "(−3)³ = −27.",
+   "explanationEn": "(−3)³ = −27.",
+   "learningOutcome": "Substitute negative integers into powers"
+  },
+  {
+   "key": "g8-ch10-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "(−1)¹⁰⁰ = 1 වේ.",
+   "promptEn": "(−1)¹⁰⁰ = 1.",
+   "correct": 0,
+   "explanation": "ඉරට්ටේ දර්ශකයක් නිසා ධන 1.",
+   "explanationEn": "An even index gives +1.",
+   "learningOutcome": "Find powers of negative integers"
+  },
+  {
+   "key": "g8-ch10-q15",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "a²b²c² ගුණිතයක බලයක් ලෙස ලියූ විට කුමක්ද?",
+   "promptEn": "Write a²b²c² as a power of a product.",
+   "options": [
+    "(abc)²",
+    "abc²",
+    "(a + b + c)²",
+    "2abc"
+   ],
+   "optionsEn": [
+    "(abc)²",
+    "abc²",
+    "(a + b + c)²",
+    "2abc"
+   ],
+   "correct": 0,
+   "explanation": "a²b²c² = (abc)².",
+   "explanationEn": "a²b²c² = (abc)².",
+   "learningOutcome": "Express a product of powers as a power of a product"
+  }
+ ]
+}

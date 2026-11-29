@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers\Game;
 
+use App\Domain\Game\AvatarCatalog;
 use App\Domain\Game\GameAccess;
 use App\Domain\Game\GameProgress;
 use Illuminate\Http\Request;
@@ -32,7 +33,13 @@ class GameController
                 'basePresentation' => $profile->base_presentation,
                 'totalXp' => (int) $profile->total_xp,
                 'coins' => (int) $profile->coin_balance_cache,
+                'equipped' => AvatarCatalog::character($profile, $world)['equipped'],
             ],
+            'recentAchievements' => DB::table('student_achievements')
+                ->join('game_achievements', 'game_achievements.id', '=', 'student_achievements.achievement_id')
+                ->where('student_achievements.profile_id', $profile->id)->orderByDesc('student_achievements.achieved_at')->limit(3)
+                ->get(['game_achievements.code', 'game_achievements.title', 'student_achievements.achieved_at'])
+                ->map(fn ($row) => ['code' => $row->code, 'title' => $row->title, 'achievedAt' => $row->achieved_at]),
             'levels' => [
                 'published' => $levels->count(),
                 'total' => $all->count(),

@@ -1,0 +1,231 @@
+{
+ "number": 13,
+ "part": 2,
+ "title": "වටැයීම හා විද්‍යාත්මක අංකනය",
+ "titleEn": "Rounding Off and Scientific Notation",
+ "outcomes": [
+  "විද්‍යාත්මක අංකනය හඳුනා ගැනීම හා මිලියන කාණ්ඩය දක්වා සංඛ්‍යා විද්‍යාත්මක අංකනයෙන් ලිවීම",
+  "විද්‍යාත්මක අංකනයෙන් දී ඇති සංඛ්‍යා සාමාන්‍ය ආකාරයට හැරවීම",
+  "සංඛ්‍යා ආසන්න දහයට, සියයට, දහසට හා දශමස්ථානයකට වටැයීම"
+ ],
+ "outcomesEn": [
+  "Write numbers up to millions in scientific notation",
+  "Convert numbers in scientific notation to normal form",
+  "Round numbers to the nearest ten, hundred, thousand and decimal place"
+ ],
+ "questions": [
+  {
+   "key": "g9-ch13-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "4 500 විද්‍යාත්මක අංකනයෙන් ලියූ විට කුමක්ද?",
+   "promptEn": "Write 4 500 in scientific notation.",
+   "options": [
+    "4.5 × 10³",
+    "45 × 10²",
+    "0.45 × 10⁴",
+    "4.5 × 10²"
+   ],
+   "optionsEn": [
+    "4.5 × 10³",
+    "45 × 10²",
+    "0.45 × 10⁴",
+    "4.5 × 10²"
+   ],
+   "correct": 0,
+   "explanation": "A × 10ⁿ ආකාරය, 1 ≤ A < 10: 4.5 × 10³.",
+   "explanationEn": "The form A × 10ⁿ with 1 ≤ A < 10: 4.5 × 10³.",
+   "learningOutcome": "Write numbers in scientific notation"
+  },
+  {
+   "key": "g9-ch13-q02",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "2 300 000 විද්‍යාත්මක අංකනයෙන් ලියූ විට කුමක්ද?",
+   "promptEn": "Write 2 300 000 in scientific notation.",
+   "options": [
+    "2.3 × 10⁶",
+    "23 × 10⁵",
+    "2.3 × 10⁵",
+    "0.23 × 10⁷"
+   ],
+   "optionsEn": [
+    "2.3 × 10⁶",
+    "23 × 10⁵",
+    "2.3 × 10⁵",
+    "0.23 × 10⁷"
+   ],
+   "correct": 0,
+   "explanation": "දශම තිත ස්ථාන 6 ක් වමට ගෙන යයි.",
+   "explanationEn": "The decimal point moves 6 places.",
+   "learningOutcome": "Write numbers in scientific notation"
+  },
+  {
+   "key": "g9-ch13-q03",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "0.0072 විද්‍යාත්මක අංකනයෙන් ලියූ විට කුමක්ද?",
+   "promptEn": "Write 0.0072 in scientific notation.",
+   "options": [
+    "7.2 × 10⁻³",
+    "72 × 10⁻⁴",
+    "7.2 × 10³",
+    "0.72 × 10⁻²"
+   ],
+   "optionsEn": [
+    "7.2 × 10⁻³",
+    "72 × 10⁻⁴",
+    "7.2 × 10³",
+    "0.72 × 10⁻²"
+   ],
+   "correct": 0,
+   "explanation": "දශම තිත දකුණට ස්ථාන 3 ක්: 10⁻³.",
+   "explanationEn": "The decimal point moves 3 places right: 10⁻³.",
+   "learningOutcome": "Write numbers in scientific notation"
+  },
+  {
+   "key": "g9-ch13-q04",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "3.6 × 10⁴ සාමාන්‍ය ආකාරයෙන් ලියන්න.",
+   "promptEn": "Write 3.6 × 10⁴ in normal form.",
+   "answer": "36000",
+   "explanation": "3.6 × 10 000 = 36 000.",
+   "explanationEn": "3.6 × 10 000 = 36 000.",
+   "learningOutcome": "Convert scientific notation to normal form"
+  },
+  {
+   "key": "g9-ch13-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "5.04 × 10² සාමාන්‍ය ආකාරයෙන් ලියන්න.",
+   "promptEn": "Write 5.04 × 10² in normal form.",
+   "answer": "504",
+   "explanation": "5.04 × 100 = 504.",
+   "explanationEn": "5.04 × 100 = 504.",
+   "learningOutcome": "Convert scientific notation to normal form"
+  },
+  {
+   "key": "g9-ch13-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "8.1 × 10⁻² සාමාන්‍ය ආකාරයෙන් ලියන්න.",
+   "promptEn": "Write 8.1 × 10⁻² in normal form.",
+   "answer": "0.081",
+   "explanation": "8.1 ÷ 100 = 0.081.",
+   "explanationEn": "8.1 ÷ 100 = 0.081.",
+   "learningOutcome": "Convert scientific notation to normal form"
+  },
+  {
+   "key": "g9-ch13-q07",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "3 748 ආසන්න සියයට වටයන්න.",
+   "promptEn": "Round 3 748 to the nearest hundred.",
+   "answer": "3700",
+   "explanation": "දහය ඉලක්කම 4 < 5 නිසා 3 700.",
+   "explanationEn": "The tens digit 4 is less than 5, so 3 700.",
+   "learningOutcome": "Round to the nearest hundred"
+  },
+  {
+   "key": "g9-ch13-q08",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "26 501 ආසන්න දහසට වටයන්න.",
+   "promptEn": "Round 26 501 to the nearest thousand.",
+   "answer": "27000",
+   "explanation": "සියය ඉලක්කම 5 නිසා ඉහළට: 27 000.",
+   "explanationEn": "The hundreds digit is 5, so round up: 27 000.",
+   "learningOutcome": "Round to the nearest thousand"
+  },
+  {
+   "key": "g9-ch13-q09",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "4.276 එක් දශමස්ථානයකට වටයන්න.",
+   "promptEn": "Round 4.276 to one decimal place.",
+   "answer": "4.3",
+   "explanation": "දෙවන දශමස්ථානය 7 ≥ 5 නිසා 4.3.",
+   "explanationEn": "The second decimal digit 7 is 5 or more, so 4.3.",
+   "learningOutcome": "Round to a decimal place"
+  },
+  {
+   "key": "g9-ch13-q10",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "0.0849 දශමස්ථාන දෙකකට වටයන්න.",
+   "promptEn": "Round 0.0849 to two decimal places.",
+   "answer": "0.08",
+   "explanation": "තුන්වන දශමස්ථානය 4 < 5 නිසා 0.08.",
+   "explanationEn": "The third decimal digit 4 is less than 5, so 0.08.",
+   "learningOutcome": "Round to decimal places"
+  },
+  {
+   "key": "g9-ch13-q11",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "විද්‍යාත්මක අංකනයේදී A × 10ⁿ හි A අගය 1 ≤ A < 10 විය යුතුය.",
+   "promptEn": "In scientific notation A × 10ⁿ, A must satisfy 1 ≤ A < 10.",
+   "correct": 0,
+   "explanation": "එය විද්‍යාත්මක අංකනයේ නීතියයි.",
+   "explanationEn": "That is the rule for scientific notation.",
+   "learningOutcome": "Write numbers in scientific notation"
+  },
+  {
+   "key": "g9-ch13-q12",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "25 × 10³ විද්‍යාත්මක අංකනයෙන් ලියා ඇත.",
+   "promptEn": "25 × 10³ is written in scientific notation.",
+   "correct": 1,
+   "explanation": "25 ≥ 10. නිවැරදි ආකාරය 2.5 × 10⁴.",
+   "explanationEn": "25 is not less than 10; the correct form is 2.5 × 10⁴.",
+   "learningOutcome": "Write numbers in scientific notation"
+  },
+  {
+   "key": "g9-ch13-q13",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "පෘථිවියේ සිට සූර්යයාට දුර ආසන්න වශයෙන් කිලෝමීටර 150 000 000 කි. එය විද්‍යාත්මක අංකනයෙන් කුමක්ද?",
+   "promptEn": "The sun is about 150 000 000 km from the earth. Write this in scientific notation.",
+   "options": [
+    "1.5 × 10⁸ km",
+    "15 × 10⁷ km",
+    "1.5 × 10⁹ km",
+    "1.5 × 10⁷ km"
+   ],
+   "optionsEn": [
+    "1.5 × 10⁸ km",
+    "15 × 10⁷ km",
+    "1.5 × 10⁹ km",
+    "1.5 × 10⁷ km"
+   ],
+   "correct": 0,
+   "explanation": "දශම තිත ස්ථාන 8 කි.",
+   "explanationEn": "The decimal point moves 8 places.",
+   "learningOutcome": "Write numbers in scientific notation"
+  },
+  {
+   "key": "g9-ch13-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "7 950 ආසන්න දහයට වටයූ විට 7 950 ම වේ.",
+   "promptEn": "7 950 rounded to the nearest ten is 7 950.",
+   "correct": 0,
+   "explanation": "ඒකක ඉලක්කම 0 නිසා වෙනසක් නැත.",
+   "explanationEn": "The ones digit is 0, so it does not change.",
+   "learningOutcome": "Round to the nearest ten"
+  },
+  {
+   "key": "g9-ch13-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "9.96 එක් දශමස්ථානයකට වටයන්න.",
+   "promptEn": "Round 9.96 to one decimal place.",
+   "answer": "10",
+   "explanation": "9.96 → 10.0 (9.9 + 0.1 = 10.0).",
+   "explanationEn": "9.96 rounds up to 10.0.",
+   "learningOutcome": "Round to a decimal place"
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "number": 5,
+ "part": 1,
+ "title": "දර්ශක",
+ "titleEn": "Indices",
+ "outcomes": [
+  "සංඛ්‍යාවක් ප්‍රථමක සංඛ්‍යාවක් පාදය ලෙස ඇති බලයක් ලෙස ලිවීම",
+  "වීජීය සංකේතයක් පාදය ලෙස ඇති බල හඳුනා ගැනීම හා ප්‍රසාරණය කිරීම",
+  "නොදන්නා පදවලට ධන නිඛිල ආදේශ කර වීජීය ප්‍රකාශනයක අගය සෙවීම"
+ ],
+ "outcomesEn": [
+  "Write a number in index form as a power with a prime number as the base",
+  "Identify and expand powers that have an algebraic symbol as the base",
+  "Find the value of an algebraic expression by substituting positive integers"
+ ],
+ "questions": [
+  {
+   "key": "g7-ch05-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "16 යන්න 2 හි බලයක් ලෙස ලියූ විට කුමක්ද?",
+   "promptEn": "Write 16 as a power of 2.",
+   "options": [
+    "2⁴",
+    "2³",
+    "2⁸",
+    "4²"
+   ],
+   "optionsEn": [
+    "2⁴",
+    "2³",
+    "2⁸",
+    "4²"
+   ],
+   "correct": 0,
+   "explanation": "2 × 2 × 2 × 2 = 16. ප්‍රථමක පාදය 2 සමඟ: 2⁴.",
+   "explanationEn": "2 × 2 × 2 × 2 = 16, so with prime base 2 it is 2⁴.",
+   "learningOutcome": "Write a number as a power of a prime"
+  },
+  {
+   "key": "g7-ch05-q02",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "81 යන්න 3 හි බලයක් ලෙස ලියූ විට කුමක්ද?",
+   "promptEn": "Write 81 as a power of 3.",
+   "options": [
+    "3⁴",
+    "3³",
+    "9²",
+    "3⁹"
+   ],
+   "optionsEn": [
+    "3⁴",
+    "3³",
+    "9²",
+    "3⁹"
+   ],
+   "correct": 0,
+   "explanation": "3 × 3 × 3 × 3 = 81 = 3⁴.",
+   "explanationEn": "3 × 3 × 3 × 3 = 81 = 3⁴.",
+   "learningOutcome": "Write a number as a power of a prime"
+  },
+  {
+   "key": "g7-ch05-q03",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "72 ප්‍රථමක පාද සහිත බලවල ගුණිතයක් ලෙස ලියූ විට කුමක්ද?",
+   "promptEn": "Write 72 as a product of powers of primes.",
+   "options": [
+    "2³ × 3²",
+    "2² × 3³",
+    "8 × 9",
+    "2³ × 9"
+   ],
+   "optionsEn": [
+    "2³ × 3²",
+    "2² × 3³",
+    "8 × 9",
+    "2³ × 9"
+   ],
+   "correct": 0,
+   "explanation": "72 = 2 × 2 × 2 × 3 × 3 = 2³ × 3².",
+   "explanationEn": "72 = 2 × 2 × 2 × 3 × 3 = 2³ × 3².",
+   "learningOutcome": "Write a number in index form with prime bases"
+  },
+  {
+   "key": "g7-ch05-q04",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "x × x × x × x දර්ශක ආකාරයෙන් ලියූ විට කුමක්ද?",
+   "promptEn": "Write x × x × x × x in index form.",
+   "options": [
+    "x⁴",
+    "4x",
+    "x + 4",
+    "x³"
+   ],
+   "optionsEn": [
+    "x⁴",
+    "4x",
+    "x + 4",
+    "x³"
+   ],
+   "correct": 0,
+   "explanation": "x හතර වරක් ගුණ කර ඇති නිසා x⁴.",
+   "explanationEn": "x is multiplied four times, so x⁴.",
+   "learningOutcome": "Identify powers with an algebraic base"
+  },
+  {
+   "key": "g7-ch05-q05",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "a³ ප්‍රසාරණය කළ විට කුමක්ද?",
+   "promptEn": "Expand a³.",
+   "options": [
+    "a × a × a",
+    "3 × a",
+    "a + a + a",
+    "a × 3"
+   ],
+   "optionsEn": [
+    "a × a × a",
+    "3 × a",
+    "a + a + a",
+    "a × 3"
+   ],
+   "correct": 0,
+   "explanation": "a³ යනු a තුන් වරක් ගුණ කිරීමයි.",
+   "explanationEn": "a³ means a multiplied three times.",
+   "learningOutcome": "Expand powers with an algebraic base"
+  },
+  {
+   "key": "g7-ch05-q06",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "x² = 2x වේ.",
+   "promptEn": "x² = 2x.",
+   "correct": 1,
+   "explanation": "x² = x × x, නමුත් 2x = x + x. උදා: x = 3 නම් x² = 9, 2x = 6.",
+   "explanationEn": "x² = x × x but 2x = x + x. For x = 3, x² = 9 while 2x = 6.",
+   "learningOutcome": "Expand powers with an algebraic base"
+  },
+  {
+   "key": "g7-ch05-q07",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "x = 3 නම් x² හි අගය කීයද?",
+   "promptEn": "If x = 3, what is the value of x²?",
+   "answer": "9",
+   "explanation": "3² = 3 × 3 = 9.",
+   "explanationEn": "3² = 3 × 3 = 9.",
+   "learningOutcome": "Substitute into powers"
+  },
+  {
+   "key": "g7-ch05-q08",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "a = 2 නම් a⁵ හි අගය කීයද?",
+   "promptEn": "If a = 2, what is the value of a⁵?",
+   "answer": "32",
+   "explanation": "2⁵ = 2 × 2 × 2 × 2 × 2 = 32.",
+   "explanationEn": "2⁵ = 2 × 2 × 2 × 2 × 2 = 32.",
+   "learningOutcome": "Substitute into powers"
+  },
+  {
+   "key": "g7-ch05-q09",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "x = 4 හා y = 2 නම් x² + y³ හි අගය කීයද?",
+   "promptEn": "If x = 4 and y = 2, find x² + y³.",
+   "answer": "24",
+   "explanation": "4² = 16, 2³ = 8. 16 + 8 = 24.",
+   "explanationEn": "4² = 16 and 2³ = 8, so 16 + 8 = 24.",
+   "learningOutcome": "Substitute into algebraic expressions with powers"
+  },
+  {
+   "key": "g7-ch05-q10",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "p = 3 නම් 2p² හි අගය කීයද?",
+   "promptEn": "If p = 3, find the value of 2p².",
+   "answer": "18",
+   "explanation": "p² = 9. 2 × 9 = 18. (2p² යනු 2 × p × p.)",
+   "explanationEn": "p² = 9, so 2 × 9 = 18. (2p² means 2 × p × p.)",
+   "learningOutcome": "Substitute into algebraic expressions with powers"
+  },
+  {
+   "key": "g7-ch05-q11",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "a = 2 හා b = 3 නම් a² × b² හි අගය කීයද?",
+   "promptEn": "If a = 2 and b = 3, find a² × b².",
+   "answer": "36",
+   "explanation": "4 × 9 = 36.",
+   "explanationEn": "4 × 9 = 36.",
+   "learningOutcome": "Substitute into algebraic expressions with powers"
+  },
+  {
+   "key": "g7-ch05-q12",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "m × m × n × n × n දර්ශක ආකාරයෙන් ලියූ විට කුමක්ද?",
+   "promptEn": "Write m × m × n × n × n in index form.",
+   "options": [
+    "m²n³",
+    "m³n²",
+    "2m3n",
+    "(mn)⁵"
+   ],
+   "optionsEn": [
+    "m²n³",
+    "m³n²",
+    "2m3n",
+    "(mn)⁵"
+   ],
+   "correct": 0,
+   "explanation": "m දෙවරක් හා n තුන්වරක් ගුණ වී ඇත: m² × n³ = m²n³.",
+   "explanationEn": "m appears twice and n three times: m² × n³ = m²n³.",
+   "learningOutcome": "Identify powers with an algebraic base"
+  },
+  {
+   "key": "g7-ch05-q13",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "5³ හි පාදය 5 හා දර්ශකය 3 වේ.",
+   "promptEn": "In 5³ the base is 5 and the index is 3.",
+   "correct": 0,
+   "explanation": "පහළ විශාල සංඛ්‍යාව පාදය ද ඉහළ කුඩා සංඛ්‍යාව දර්ශකය ද වේ.",
+   "explanationEn": "The large lower number is the base and the small raised number is the index.",
+   "learningOutcome": "Recognize index notation"
+  },
+  {
+   "key": "g7-ch05-q14",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "3⁴ හි අගය කීයද?",
+   "promptEn": "What is the value of 3⁴?",
+   "answer": "81",
+   "explanation": "3 × 3 × 3 × 3 = 81.",
+   "explanationEn": "3 × 3 × 3 × 3 = 81.",
+   "learningOutcome": "Expand a power and find its value"
+  },
+  {
+   "key": "g7-ch05-q15",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "2⁵ > 5² වේ.",
+   "promptEn": "2⁵ > 5².",
+   "correct": 0,
+   "explanation": "2⁵ = 32 හා 5² = 25. 32 > 25.",
+   "explanationEn": "2⁵ = 32 and 5² = 25, and 32 > 25.",
+   "learningOutcome": "Compare powers"
+  }
+ ]
+}

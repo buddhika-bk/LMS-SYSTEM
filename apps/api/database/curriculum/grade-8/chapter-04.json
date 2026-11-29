@@ -1,0 +1,205 @@
+{
+ "number": 4,
+ "part": 1,
+ "title": "සදිශ සංඛ්‍යා",
+ "titleEn": "Directed Numbers",
+ "outcomes": [
+  "සදිශ සංඛ්‍යාවකින් තවත් සදිශ සංඛ්‍යාවක් අඩු කිරීම",
+  "සදිශ සංඛ්‍යා ගුණ කිරීම හා බෙදීම"
+ ],
+ "outcomesEn": [
+  "Subtract a directed number from another directed number",
+  "Multiply and divide directed numbers"
+ ],
+ "questions": [
+  {
+   "key": "g8-ch04-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "(+7) − (+3) හි අගය කීයද?",
+   "promptEn": "Find (+7) − (+3).",
+   "answer": "4",
+   "explanation": "7 − 3 = 4.",
+   "explanationEn": "7 − 3 = 4.",
+   "learningOutcome": "Subtract directed numbers"
+  },
+  {
+   "key": "g8-ch04-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "(+5) − (−3) හි අගය කීයද?",
+   "promptEn": "Find (+5) − (−3).",
+   "answer": "8",
+   "explanation": "සෘණ සංඛ්‍යාවක් අඩු කිරීම යනු එහි ප්‍රතිවිරුද්ධය එකතු කිරීමයි: 5 + 3 = 8.",
+   "explanationEn": "Subtracting a negative is adding its opposite: 5 + 3 = 8.",
+   "learningOutcome": "Subtract directed numbers"
+  },
+  {
+   "key": "g8-ch04-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "(−4) − (+6) හි අගය කීයද?",
+   "promptEn": "Find (−4) − (+6).",
+   "answer": "-10",
+   "explanation": "(−4) + (−6) = −10.",
+   "explanationEn": "(−4) + (−6) = −10.",
+   "learningOutcome": "Subtract directed numbers"
+  },
+  {
+   "key": "g8-ch04-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "(−2) − (−9) හි අගය කීයද?",
+   "promptEn": "Find (−2) − (−9).",
+   "answer": "7",
+   "explanation": "(−2) + (+9) = 7.",
+   "explanationEn": "(−2) + (+9) = 7.",
+   "learningOutcome": "Subtract directed numbers"
+  },
+  {
+   "key": "g8-ch04-q05",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "(−3) × (+4) හි අගය කීයද?",
+   "promptEn": "Find (−3) × (+4).",
+   "answer": "-12",
+   "explanation": "ලකුණු වෙනස් නිසා ගුණිතය සෘණ: −12.",
+   "explanationEn": "Different signs give a negative product: −12.",
+   "learningOutcome": "Multiply directed numbers"
+  },
+  {
+   "key": "g8-ch04-q06",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "(−5) × (−6) හි අගය කීයද?",
+   "promptEn": "Find (−5) × (−6).",
+   "answer": "30",
+   "explanation": "ලකුණු සමාන නිසා ගුණිතය ධන: 30.",
+   "explanationEn": "Same signs give a positive product: 30.",
+   "learningOutcome": "Multiply directed numbers"
+  },
+  {
+   "key": "g8-ch04-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "(−24) ÷ (+3) හි අගය කීයද?",
+   "promptEn": "Find (−24) ÷ (+3).",
+   "answer": "-8",
+   "explanation": "ලකුණු වෙනස් නිසා සෘණ: −8.",
+   "explanationEn": "Different signs give a negative answer: −8.",
+   "learningOutcome": "Divide directed numbers"
+  },
+  {
+   "key": "g8-ch04-q08",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "(−36) ÷ (−4) හි අගය කීයද?",
+   "promptEn": "Find (−36) ÷ (−4).",
+   "answer": "9",
+   "explanation": "ලකුණු සමාන නිසා ධන: 9.",
+   "explanationEn": "Same signs give a positive answer: 9.",
+   "learningOutcome": "Divide directed numbers"
+  },
+  {
+   "key": "g8-ch04-q09",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "(−2) × (−3) × (−5) හි අගය කීයද?",
+   "promptEn": "Find (−2) × (−3) × (−5).",
+   "answer": "-30",
+   "explanation": "(−2) × (−3) = 6. 6 × (−5) = −30.",
+   "explanationEn": "(−2) × (−3) = 6, then 6 × (−5) = −30.",
+   "learningOutcome": "Multiply directed numbers"
+  },
+  {
+   "key": "g8-ch04-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "සෘණ සංඛ්‍යා දෙකක ගුණිතය ධන වේ.",
+   "promptEn": "The product of two negative numbers is positive.",
+   "correct": 0,
+   "explanation": "උදා: (−2) × (−3) = 6.",
+   "explanationEn": "For example, (−2) × (−3) = 6.",
+   "learningOutcome": "Multiply directed numbers"
+  },
+  {
+   "key": "g8-ch04-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "(−8) − (−8) = −16 වේ.",
+   "promptEn": "(−8) − (−8) = −16.",
+   "correct": 1,
+   "explanation": "(−8) + 8 = 0.",
+   "explanationEn": "(−8) + 8 = 0.",
+   "learningOutcome": "Subtract directed numbers"
+  },
+  {
+   "key": "g8-ch04-q12",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "උෂ්ණත්වය 5 °C සිට −3 °C දක්වා පහත වැටුණි. උෂ්ණත්වයේ වෙනස කීයද?",
+   "promptEn": "The temperature fell from 5 °C to −3 °C. By how many degrees did it change?",
+   "options": [
+    "8 °C",
+    "2 °C",
+    "−2 °C",
+    "15 °C"
+   ],
+   "optionsEn": [
+    "8 °C",
+    "2 °C",
+    "−2 °C",
+    "15 °C"
+   ],
+   "correct": 0,
+   "explanation": "5 − (−3) = 8.",
+   "explanationEn": "5 − (−3) = 8.",
+   "learningOutcome": "Subtract directed numbers in context"
+  },
+  {
+   "key": "g8-ch04-q13",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "(−12) ÷ (+3) × (−2) හි අගය කීයද?",
+   "promptEn": "Find (−12) ÷ (+3) × (−2).",
+   "options": [
+    "8",
+    "−8",
+    "2",
+    "−2"
+   ],
+   "optionsEn": [
+    "8",
+    "−8",
+    "2",
+    "−2"
+   ],
+   "correct": 0,
+   "explanation": "වමේ සිට: (−12) ÷ 3 = −4. (−4) × (−2) = 8.",
+   "explanationEn": "Left to right: (−12) ÷ 3 = −4, then (−4) × (−2) = 8.",
+   "learningOutcome": "Multiply and divide directed numbers"
+  },
+  {
+   "key": "g8-ch04-q14",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "(−3)² හි අගය කීයද?",
+   "promptEn": "Find (−3)².",
+   "answer": "9",
+   "explanation": "(−3) × (−3) = 9.",
+   "explanationEn": "(−3) × (−3) = 9.",
+   "learningOutcome": "Multiply directed numbers"
+  },
+  {
+   "key": "g8-ch04-q15",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "ධන සංඛ්‍යාවක් සෘණ සංඛ්‍යාවකින් බෙදූ විට පිළිතුර සෘණ වේ.",
+   "promptEn": "A positive number divided by a negative number gives a negative answer.",
+   "correct": 0,
+   "explanation": "ලකුණු වෙනස් නිසා පිළිතුර සෘණ. උදා: 10 ÷ (−2) = −5.",
+   "explanationEn": "Different signs give a negative answer, e.g. 10 ÷ (−2) = −5.",
+   "learningOutcome": "Divide directed numbers"
+  }
+ ]
+}

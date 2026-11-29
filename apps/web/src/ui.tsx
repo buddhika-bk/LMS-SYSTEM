@@ -8,6 +8,7 @@ import {
   CubeIcon, DashboardSquare01Icon, File01Icon, FireIcon, FunctionSquareIcon,
   GraduationCapIcon, HelpCircleIcon, Menu01Icon, Message01Icon, Notification02Icon, Search01Icon,
   Settings02Icon, SparklesIcon, UserCircleIcon, UserMultipleIcon,
+  Coins01Icon, GameController01Icon, ListViewIcon, LockIcon, MapIcon, StarIcon,
 } from '@hugeicons/core-free-icons'
 
 const icons = {
@@ -19,6 +20,7 @@ const icons = {
   school: GraduationCapIcon, help: HelpCircleIcon, menu: Menu01Icon, bell: Notification02Icon,
   search: Search01Icon, settings: Settings02Icon, spark: SparklesIcon, people: UserMultipleIcon,
   messages: Message01Icon, profile: UserCircleIcon,
+  coins: Coins01Icon, game: GameController01Icon, list: ListViewIcon, lock: LockIcon, map: MapIcon, star: StarIcon,
 }
 export type IconName = keyof typeof icons
 export function Icon({ name, size = 20 }: { name: IconName; size?: number }) {

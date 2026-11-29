@@ -1,0 +1,255 @@
+{
+ "number": 11,
+ "part": 1,
+ "title": "සාධක හා ගුණාකාර",
+ "titleEn": "Factors and Multiples",
+ "outcomes": [
+  "පූර්ණ සංඛ්‍යාවක සාධක හා ගුණාකාර සෙවීම",
+  "සාධක හා ගුණාකාර ආශ්‍රිත ගැටලු විසඳීම",
+  "පූර්ණ සංඛ්‍යාවක් 2, 5 හා 10 න් බෙදේ දැයි පරීක්ෂා කිරීම"
+ ],
+ "outcomesEn": [
+  "Find the factors and multiples of a whole number",
+  "Solve problems related to factors and multiples",
+  "Examine whether a whole number is divisible by 2, 5 and 10"
+ ],
+ "questions": [
+  {
+   "key": "g6-ch11-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "12 හි සියලු සාධක මොනවාද?",
+   "promptEn": "What are all the factors of 12?",
+   "options": [
+    "1, 2, 3, 4, 6, 12",
+    "1, 2, 3, 4, 12",
+    "2, 3, 4, 6",
+    "12, 24, 36"
+   ],
+   "optionsEn": [
+    "1, 2, 3, 4, 6, 12",
+    "1, 2, 3, 4, 12",
+    "2, 3, 4, 6",
+    "12, 24, 36"
+   ],
+   "correct": 0,
+   "explanation": "1 × 12, 2 × 6, 3 × 4 → සාධක 1, 2, 3, 4, 6, 12.",
+   "explanationEn": "1 × 12, 2 × 6 and 3 × 4 give the factors 1, 2, 3, 4, 6 and 12.",
+   "learningOutcome": "Find the factors of a whole number"
+  },
+  {
+   "key": "g6-ch11-q02",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "7 හි ගුණාකාර පළමු හතර මොනවාද?",
+   "promptEn": "What are the first four multiples of 7?",
+   "options": [
+    "7, 14, 21, 28",
+    "1, 7, 14, 21",
+    "7, 17, 27, 37",
+    "14, 21, 28, 35"
+   ],
+   "optionsEn": [
+    "7, 14, 21, 28",
+    "1, 7, 14, 21",
+    "7, 17, 27, 37",
+    "14, 21, 28, 35"
+   ],
+   "correct": 0,
+   "explanation": "7 × 1 = 7, 7 × 2 = 14, 7 × 3 = 21, 7 × 4 = 28.",
+   "explanationEn": "7 × 1 = 7, 7 × 2 = 14, 7 × 3 = 21 and 7 × 4 = 28.",
+   "learningOutcome": "Find the multiples of a whole number"
+  },
+  {
+   "key": "g6-ch11-q03",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "18 හි සාධක කීයක් තිබේද?",
+   "promptEn": "How many factors does 18 have?",
+   "answer": "6",
+   "explanation": "18 හි සාධක: 1, 2, 3, 6, 9, 18 → 6 කි.",
+   "explanationEn": "The factors of 18 are 1, 2, 3, 6, 9 and 18, so there are 6.",
+   "learningOutcome": "Find the factors of a whole number"
+  },
+  {
+   "key": "g6-ch11-q04",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "1 සෑම පූර්ණ සංඛ්‍යාවකම සාධකයකි.",
+   "promptEn": "1 is a factor of every whole number.",
+   "correct": 0,
+   "explanation": "ඕනෑම සංඛ්‍යාවක් 1 න් ඉතිරි නැතිව බෙදේ.",
+   "explanationEn": "Every whole number divides exactly by 1.",
+   "learningOutcome": "Understand factors"
+  },
+  {
+   "key": "g6-ch11-q05",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "35 යන්න 2 න් ඉතිරි නැතිව බෙදේ.",
+   "promptEn": "35 is divisible by 2.",
+   "correct": 1,
+   "explanation": "35 හි ඒකක ඉලක්කම 5 ඔත්තේ නිසා 2 න් නොබෙදේ.",
+   "explanationEn": "The ones digit of 35 is 5, which is odd, so 35 is not divisible by 2.",
+   "learningOutcome": "Test divisibility by 2"
+  },
+  {
+   "key": "g6-ch11-q06",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "පහත දැක්වෙන සංඛ්‍යා අතරින් 5 න් ඉතිරි නැතිව බෙදෙන්නේ කුමක්ද?",
+   "promptEn": "Which number is divisible by 5?",
+   "options": [
+    "245",
+    "452",
+    "524",
+    "254"
+   ],
+   "optionsEn": [
+    "245",
+    "452",
+    "524",
+    "254"
+   ],
+   "correct": 0,
+   "explanation": "ඒකක ඉලක්කම 0 හෝ 5 වන සංඛ්‍යා 5 න් බෙදේ. 245 හි ඒකක ඉලක්කම 5.",
+   "explanationEn": "Numbers ending in 0 or 5 are divisible by 5. 245 ends in 5.",
+   "learningOutcome": "Test divisibility by 5"
+  },
+  {
+   "key": "g6-ch11-q07",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "පහත දැක්වෙන සංඛ්‍යා අතරින් 10 න් ඉතිරි නැතිව බෙදෙන්නේ කුමක්ද?",
+   "promptEn": "Which number is divisible by 10?",
+   "options": [
+    "3 470",
+    "3 475",
+    "3 407",
+    "3 704"
+   ],
+   "optionsEn": [
+    "3 470",
+    "3 475",
+    "3 407",
+    "3 704"
+   ],
+   "correct": 0,
+   "explanation": "ඒකක ඉලක්කම 0 වන සංඛ්‍යා 10 න් බෙදේ.",
+   "explanationEn": "Numbers ending in 0 are divisible by 10.",
+   "learningOutcome": "Test divisibility by 10"
+  },
+  {
+   "key": "g6-ch11-q08",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "10 න් බෙදෙන සෑම සංඛ්‍යාවක්ම 2 න් හා 5 න් ද බෙදේ.",
+   "promptEn": "Every number divisible by 10 is also divisible by 2 and by 5.",
+   "correct": 0,
+   "explanation": "10 = 2 × 5. ඒකක ඉලක්කම 0 වන සංඛ්‍යා 2 න් හා 5 න් බෙදේ.",
+   "explanationEn": "10 = 2 × 5, and numbers ending in 0 are divisible by both 2 and 5.",
+   "learningOutcome": "Test divisibility by 2, 5 and 10"
+  },
+  {
+   "key": "g6-ch11-q09",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "6 හා 8 යන සංඛ්‍යා දෙකෙහිම පොදු ගුණාකාර අතරින් කුඩාම එක කුමක්ද?",
+   "promptEn": "What is the smallest common multiple of 6 and 8?",
+   "answer": "24",
+   "explanation": "6 හි ගුණාකාර: 6, 12, 18, 24 ... 8 හි ගුණාකාර: 8, 16, 24 ... පොදු කුඩාම ගුණාකාරය 24.",
+   "explanationEn": "Multiples of 6: 6, 12, 18, 24 ... Multiples of 8: 8, 16, 24 ... The smallest common one is 24.",
+   "learningOutcome": "Find common multiples"
+  },
+  {
+   "key": "g6-ch11-q10",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "12 හා 18 යන සංඛ්‍යා දෙකෙහිම පොදු සාධක අතරින් විශාලතම එක කුමක්ද?",
+   "promptEn": "What is the largest common factor of 12 and 18?",
+   "answer": "6",
+   "explanation": "12 හි සාධක: 1, 2, 3, 4, 6, 12. 18 හි සාධක: 1, 2, 3, 6, 9, 18. පොදු විශාලතම සාධකය 6.",
+   "explanationEn": "Factors of 12: 1, 2, 3, 4, 6, 12. Factors of 18: 1, 2, 3, 6, 9, 18. The largest common factor is 6.",
+   "learningOutcome": "Find common factors"
+  },
+  {
+   "key": "g6-ch11-q11",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "4 හි ගුණාකාරයක් නොවන්නේ කුමක්ද?",
+   "promptEn": "Which number is NOT a multiple of 4?",
+   "options": [
+    "18",
+    "12",
+    "20",
+    "28"
+   ],
+   "optionsEn": [
+    "18",
+    "12",
+    "20",
+    "28"
+   ],
+   "correct": 0,
+   "explanation": "18 ÷ 4 = 4 ශේෂය 2. එබැවින් 18, 4 හි ගුණාකාරයක් නොවේ.",
+   "explanationEn": "18 ÷ 4 = 4 remainder 2, so 18 is not a multiple of 4.",
+   "learningOutcome": "Find the multiples of a whole number"
+  },
+  {
+   "key": "g6-ch11-q12",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "අඹ ගෙඩි 24 ක් ළමයින් අතර, එක් එක් ළමයාට ගෙඩි 6 බැගින් ඉතිරි නැතිව බෙදා දිය හැක. ළමයින් කී දෙනෙක් සිටීද?",
+   "promptEn": "24 mangoes are shared equally so that each child gets 6, with none left over. How many children are there?",
+   "answer": "4",
+   "explanation": "24 ÷ 6 = 4. (6, 24 හි සාධකයකි.)",
+   "explanationEn": "24 ÷ 6 = 4. (6 is a factor of 24.)",
+   "learningOutcome": "Solve problems using factors"
+  },
+  {
+   "key": "g6-ch11-q13",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "බස් එකක් සෑම මිනිත්තු 10 කටම වරක් ද තවත් බස් එකක් සෑම මිනිත්තු 15 කටම වරක් ද නැවතුමකට පැමිණේ. බස් දෙකම දැන් එකට පැමිණියේ නම් ඊළඟට එකට පැමිණෙන්නේ මිනිත්තු කීයකට පසුවද?",
+   "promptEn": "One bus arrives at a stop every 10 minutes and another every 15 minutes. If both arrive together now, after how many minutes will they next arrive together?",
+   "answer": "30",
+   "explanation": "10 හා 15 හි කුඩාම පොදු ගුණාකාරය 30.",
+   "explanationEn": "The smallest common multiple of 10 and 15 is 30.",
+   "learningOutcome": "Solve problems using multiples"
+  },
+  {
+   "key": "g6-ch11-q14",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "36 හි සාධක යුගලයක් නොවන්නේ කුමක්ද?",
+   "promptEn": "Which is NOT a factor pair of 36?",
+   "options": [
+    "5 හා 7",
+    "4 හා 9",
+    "3 හා 12",
+    "6 හා 6"
+   ],
+   "optionsEn": [
+    "5 and 7",
+    "4 and 9",
+    "3 and 12",
+    "6 and 6"
+   ],
+   "correct": 0,
+   "explanation": "5 × 7 = 35, 36 නොවේ. අනෙක් යුගලවල ගුණිතය 36 යි.",
+   "explanationEn": "5 × 7 = 35, not 36. The other pairs multiply to 36.",
+   "learningOutcome": "Find the factors of a whole number"
+  },
+  {
+   "key": "g6-ch11-q15",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "0 යනු 5 හි ගුණාකාරයකි.",
+   "promptEn": "0 is a multiple of 5.",
+   "correct": 0,
+   "explanation": "5 × 0 = 0 නිසා 0, 5 හි ගුණාකාරයකි. (0 ද 5 න් ඉතිරි නැතිව බෙදේ.)",
+   "explanationEn": "5 × 0 = 0, so 0 is a multiple of 5. (0 is divisible by 5 too.)",
+   "learningOutcome": "Understand multiples"
+  }
+ ]
+}

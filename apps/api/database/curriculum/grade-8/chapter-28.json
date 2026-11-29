@@ -1,0 +1,243 @@
+{
+ "number": 28,
+ "part": 2,
+ "title": "පරිමාණ රූප",
+ "titleEn": "Scale Drawings",
+ "outcomes": [
+  "පරිමාණ රූපයක් යනු කුමක්දැයි හඳුනා ගැනීම",
+  "දී ඇති පරිමාණයකට ඇඳි සරල රේඛීය තල රූපයක සැබෑ දිග ගණනය කිරීම",
+  "සැබෑ මිනුම් දී ඇති විට දී ඇති පරිමාණයකට පරිමාණ රූපයක් ඇඳීම"
+ ],
+ "outcomesEn": [
+  "Identify what a scale diagram is",
+  "Calculate actual lengths of a figure drawn to a given scale",
+  "Draw a scale diagram to a given scale from actual measurements"
+ ],
+ "questions": [
+  {
+   "key": "g8-ch28-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "පරිමාණය 1 : 200 නම් රූපයේ 3 cm ක දිග සැබෑ ලෙස මීටර කීයද?",
+   "promptEn": "With scale 1 : 200, how many metres is 3 cm on the drawing?",
+   "answer": "6",
+   "explanation": "3 × 200 = 600 cm = 6 m.",
+   "explanationEn": "3 × 200 = 600 cm = 6 m.",
+   "learningOutcome": "Calculate actual lengths using a scale"
+  },
+  {
+   "key": "g8-ch28-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "පරිමාණය 1 : 500 නම් සැබෑ 40 m ක දිගක් රූපයේ සෙන්ටිමීටර කීයකින් දැක්වේද?",
+   "promptEn": "With scale 1 : 500, how many centimetres on the drawing show 40 m?",
+   "answer": "8",
+   "explanation": "40 m = 4000 cm. 4000 ÷ 500 = 8 cm.",
+   "explanationEn": "40 m = 4000 cm, and 4000 ÷ 500 = 8 cm.",
+   "learningOutcome": "Draw a scale diagram"
+  },
+  {
+   "key": "g8-ch28-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "පරිමාණය 1 cm : 5 m නම් රූපයේ 7.5 cm ක දිග සැබෑ ලෙස මීටර කීයද?",
+   "promptEn": "With scale 1 cm : 5 m, how many metres is 7.5 cm on the drawing?",
+   "answer": "37.5",
+   "explanation": "7.5 × 5 = 37.5 m.",
+   "explanationEn": "7.5 × 5 = 37.5 m.",
+   "learningOutcome": "Calculate actual lengths using a scale"
+  },
+  {
+   "key": "g8-ch28-q04",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "පරිමාණය 1 : 1000 ට ඇඳි ඍජුකෝණාස්‍රාකාර බිමක් රූපයේ 6 cm × 4 cm වේ. සැබෑ පරිමිතිය මීටර කීයද?",
+   "promptEn": "A rectangular plot drawn at 1 : 1000 measures 6 cm × 4 cm. What is its actual perimeter in metres?",
+   "answer": "200",
+   "explanation": "සැබෑ 60 m × 40 m. පරිමිතිය 2(60 + 40) = 200 m.",
+   "explanationEn": "Actual size 60 m × 40 m, so perimeter = 2(60 + 40) = 200 m.",
+   "learningOutcome": "Calculate actual lengths using a scale"
+  },
+  {
+   "key": "g8-ch28-q05",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "පරිමාණය 1 : 1000 ට ඇඳි ඍජුකෝණාස්‍රාකාර බිමක් රූපයේ 6 cm × 4 cm වේ. සැබෑ වර්ගඵලය වර්ග මීටර කීයද?",
+   "promptEn": "A plot drawn at 1 : 1000 measures 6 cm × 4 cm. What is its actual area in m²?",
+   "answer": "2400",
+   "explanation": "60 m × 40 m = 2400 m².",
+   "explanationEn": "60 m × 40 m = 2400 m².",
+   "learningOutcome": "Calculate actual lengths using a scale"
+  },
+  {
+   "key": "g8-ch28-q06",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "1 : 100 පරිමාණයේ අදහස කුමක්ද?",
+   "promptEn": "What does a scale of 1 : 100 mean?",
+   "options": [
+    "රූපයේ ඒකක 1 = සැබෑ ඒකක 100",
+    "සැබෑ ඒකක 1 = රූපයේ ඒකක 100",
+    "රූපය සැබෑ ප්‍රමාණයම",
+    "රූපය 100 ගුණයකින් විශාලයි"
+   ],
+   "optionsEn": [
+    "1 unit on the drawing = 100 real units",
+    "1 real unit = 100 drawing units",
+    "The drawing is actual size",
+    "The drawing is 100 times bigger"
+   ],
+   "correct": 0,
+   "explanation": "රූපයේ සෑම දිගක්ම සැබෑ දිගෙන් 1/100 කි.",
+   "explanationEn": "Every length on the drawing is 1/100 of the real length.",
+   "learningOutcome": "Identify scale diagrams"
+  },
+  {
+   "key": "g8-ch28-q07",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "12 m දිග කාමරයක් රූපයක 6 cm ලෙස ඇඳ ඇත. පරිමාණය කුමක්ද?",
+   "promptEn": "A 12 m room is drawn as 6 cm. What is the scale?",
+   "options": [
+    "1 : 200",
+    "1 : 20",
+    "1 : 2",
+    "1 : 2000"
+   ],
+   "optionsEn": [
+    "1 : 200",
+    "1 : 20",
+    "1 : 2",
+    "1 : 2000"
+   ],
+   "correct": 0,
+   "explanation": "1200 cm ÷ 6 cm = 200. පරිමාණය 1 : 200.",
+   "explanationEn": "1200 cm ÷ 6 cm = 200, so the scale is 1 : 200.",
+   "learningOutcome": "Identify the scale of a diagram"
+  },
+  {
+   "key": "g8-ch28-q08",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "පරිමාණ රූපයක කෝණ සැබෑ රූපයේ කෝණවලට සමාන වේ.",
+   "promptEn": "Angles in a scale diagram are the same as in the real figure.",
+   "correct": 0,
+   "explanation": "දිග පමණක් පරිමාණයට වෙනස් වන අතර හැඩය හා කෝණ එලෙසම පවතී.",
+   "explanationEn": "Only lengths are scaled; the shape and angles stay the same.",
+   "learningOutcome": "Identify scale diagrams"
+  },
+  {
+   "key": "g8-ch28-q09",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "පරිමාණය 1 : 50 නම් රූපයේ 2 cm යනු සැබෑ 25 cm කි.",
+   "promptEn": "With scale 1 : 50, 2 cm on the drawing is 25 cm in reality.",
+   "correct": 1,
+   "explanation": "2 × 50 = 100 cm = 1 m.",
+   "explanationEn": "2 × 50 = 100 cm = 1 m.",
+   "learningOutcome": "Calculate actual lengths using a scale"
+  },
+  {
+   "key": "g8-ch28-q10",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "සිතියමක 1 cm : 2 km පරිමාණයට නගර දෙකක් අතර 9 cm වේ. සැබෑ දුර කීයද?",
+   "promptEn": "On a map with 1 cm : 2 km, two towns are 9 cm apart. What is the real distance?",
+   "options": [
+    "18 km",
+    "4.5 km",
+    "11 km",
+    "90 km"
+   ],
+   "optionsEn": [
+    "18 km",
+    "4.5 km",
+    "11 km",
+    "90 km"
+   ],
+   "correct": 0,
+   "explanation": "9 × 2 = 18 km.",
+   "explanationEn": "9 × 2 = 18 km.",
+   "learningOutcome": "Calculate actual lengths using a scale"
+  },
+  {
+   "key": "g8-ch28-q11",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "පරිමාණය 1 cm : 4 m නම් සැබෑ 26 m දිගක් රූපයේ සෙන්ටිමීටර කීයකින් දැක්වේද?",
+   "promptEn": "With scale 1 cm : 4 m, how many centimetres show 26 m?",
+   "answer": "6.5",
+   "explanation": "26 ÷ 4 = 6.5 cm.",
+   "explanationEn": "26 ÷ 4 = 6.5 cm.",
+   "learningOutcome": "Draw a scale diagram"
+  },
+  {
+   "key": "g8-ch28-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "30 m × 18 m ක්‍රීඩා පිටියක් 1 : 600 පරිමාණයට ඇඳීමට රූපයේ මිනුම් කුමක්ද?",
+   "promptEn": "A 30 m × 18 m court is drawn at 1 : 600. What are the drawing's measurements?",
+   "options": [
+    "5 cm × 3 cm",
+    "50 cm × 30 cm",
+    "0.5 cm × 0.3 cm",
+    "6 cm × 3.6 cm"
+   ],
+   "optionsEn": [
+    "5 cm × 3 cm",
+    "50 cm × 30 cm",
+    "0.5 cm × 0.3 cm",
+    "6 cm × 3.6 cm"
+   ],
+   "correct": 0,
+   "explanation": "3000 ÷ 600 = 5 cm, 1800 ÷ 600 = 3 cm.",
+   "explanationEn": "3000 ÷ 600 = 5 cm and 1800 ÷ 600 = 3 cm.",
+   "learningOutcome": "Draw a scale diagram"
+  },
+  {
+   "key": "g8-ch28-q13",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "1 : 100 පරිමාණයට ඇඳි රූපයක වර්ගඵලය සැබෑ වර්ගඵලයෙන් 1/100 කි.",
+   "promptEn": "A drawing at scale 1 : 100 has 1/100 of the real area.",
+   "correct": 1,
+   "explanation": "දිග 1/100 නම් වර්ගඵලය (1/100)² = 1/10 000 කි.",
+   "explanationEn": "Lengths are 1/100, so area is (1/100)² = 1/10 000.",
+   "learningOutcome": "Calculate actual measurements using a scale"
+  },
+  {
+   "key": "g8-ch28-q14",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "පරිමාණය 1 : 250 නම් රූපයේ 8 cm සැබෑ ලෙස මීටර කීයද?",
+   "promptEn": "With scale 1 : 250, how many metres is 8 cm on the drawing?",
+   "answer": "20",
+   "explanation": "8 × 250 = 2000 cm = 20 m.",
+   "explanationEn": "8 × 250 = 2000 cm = 20 m.",
+   "learningOutcome": "Calculate actual lengths using a scale"
+  },
+  {
+   "key": "g8-ch28-q15",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "නිවසක බිම් සැලැස්මක් කුමන වර්ගයේ රූපයක්ද?",
+   "promptEn": "A floor plan of a house is which kind of drawing?",
+   "options": [
+    "පරිමාණ රූපයක්",
+    "තීරු ප්‍රස්තාරයක්",
+    "වෙන් රූප සටහනක්",
+    "ජාලයක්"
+   ],
+   "optionsEn": [
+    "A scale diagram",
+    "A column graph",
+    "A Venn diagram",
+    "A net"
+   ],
+   "correct": 0,
+   "explanation": "බිම් සැලැස්මක් නිවසේ මිනුම් පරිමාණයකට අඩු කර අඳී.",
+   "explanationEn": "A floor plan draws the house reduced to a scale.",
+   "learningOutcome": "Identify scale diagrams"
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "number": 14,
+ "part": 1,
+ "title": "ප්‍රතිශත",
+ "titleEn": "Percentages",
+ "outcomes": [
+  "විවිධ බදු වර්ග හඳුනා ගැනීම හා ඒ ආශ්‍රිත ගැටලු විසඳීම",
+  "සරල පොලිය ආශ්‍රිත ගැටලු විසඳීම"
+ ],
+ "outcomesEn": [
+  "Identify different types of taxes and solve related problems",
+  "Solve problems on simple interest"
+ ],
+ "questions": [
+  {
+   "key": "g10-ch14-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "රුපියල් 10 000 ක් 8% වාර්ෂික සරල පොලියට වසර 1 කට තැන්පත් කළ විට පොලිය කීයද? (රුපියල්)",
+   "promptEn": "Rs. 10 000 is deposited at 8% simple interest per year for 1 year. What is the interest? (rupees)",
+   "answer": "800",
+   "explanation": "10 000 × 8/100 = 800.",
+   "explanationEn": "10 000 × 8/100 = 800.",
+   "learningOutcome": "Solve problems on simple interest"
+  },
+  {
+   "key": "g10-ch14-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "රුපියල් 25 000 ක් 6% වාර්ෂික සරල පොලියට වසර 3 කට තැන්පත් කළ විට පොලිය කීයද? (රුපියල්)",
+   "promptEn": "Rs. 25 000 is deposited at 6% simple interest per year for 3 years. What is the interest? (rupees)",
+   "answer": "4500",
+   "explanation": "25 000 × 6/100 × 3 = 4500.",
+   "explanationEn": "25 000 × 6/100 × 3 = 4500.",
+   "learningOutcome": "Solve problems on simple interest"
+  },
+  {
+   "key": "g10-ch14-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "රුපියල් 25 000 ක් 6% වාර්ෂික සරල පොලියට වසර 3 කට තැන්පත් කළ විට ලැබෙන මුළු මුදල කීයද? (රුපියල්)",
+   "promptEn": "Rs. 25 000 at 6% simple interest for 3 years. What is the total amount? (rupees)",
+   "answer": "29500",
+   "explanation": "25 000 + 4500 = 29 500.",
+   "explanationEn": "25 000 + 4500 = 29 500.",
+   "learningOutcome": "Solve problems on simple interest"
+  },
+  {
+   "key": "g10-ch14-q04",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "රුපියල් 40 000 ක් වසර 2 කින් රුපියල් 6 400 ක සරල පොලියක් ලබා දෙයි. වාර්ෂික පොලී අනුපාතිකය කීයද? (%, සංඛ්‍යාව පමණක්)",
+   "promptEn": "Rs. 40 000 earns Rs. 6 400 simple interest in 2 years. What is the annual rate? (%, number only)",
+   "answer": "8",
+   "explanation": "6400 ÷ (40 000 × 2) × 100 = 8%.",
+   "explanationEn": "6400 ÷ (40 000 × 2) × 100 = 8%.",
+   "learningOutcome": "Solve problems on simple interest"
+  },
+  {
+   "key": "g10-ch14-q05",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "10% වාර්ෂික සරල පොලියට මුදලක් දෙගුණ වීමට වසර කීයක් ගත වේද?",
+   "promptEn": "At 10% simple interest per year, how many years does it take money to double?",
+   "answer": "10",
+   "explanation": "පොලිය = මුල් මුදල වීමට 10% × n = 100% → n = 10.",
+   "explanationEn": "Interest must equal the principal: 10% × n = 100%, so n = 10.",
+   "learningOutcome": "Solve problems on simple interest"
+  },
+  {
+   "key": "g10-ch14-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "රුපියල් 50 000 ක භාණ්ඩයකට 15% ක එකතු කළ අගය මත බද්දක් (VAT) අය කෙරේ. බද්ද කීයද? (රුපියල්)",
+   "promptEn": "A 15% VAT is charged on goods worth Rs. 50 000. How much is the tax? (rupees)",
+   "answer": "7500",
+   "explanation": "50 000 × 15/100 = 7500.",
+   "explanationEn": "50 000 × 15/100 = 7500.",
+   "learningOutcome": "Solve problems on taxes"
+  },
+  {
+   "key": "g10-ch14-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "වාර්ෂික වටිනාකම රුපියල් 120 000 වන නිවසකට 6% වරිපනම් බද්දක් අය කෙරේ. කාර්තුවකට (මාස 3 කට) ගෙවිය යුතු බද්ද කීයද? (රුපියල්)",
+   "promptEn": "A house with annual value Rs. 120 000 pays 6% rates. How much is paid per quarter (3 months)? (rupees)",
+   "answer": "1800",
+   "explanation": "වාර්ෂික බද්ද 7200. කාර්තුවකට 7200 ÷ 4 = 1800.",
+   "explanationEn": "Annual rates 7200; per quarter 7200 ÷ 4 = 1800.",
+   "learningOutcome": "Solve problems on taxes"
+  },
+  {
+   "key": "g10-ch14-q08",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "සරල පොලිය සඳහා සූත්‍රය කුමක්ද? (P = මුල් මුදල, R = වාර්ෂික %, T = වසර)",
+   "promptEn": "What is the simple interest formula? (P = principal, R = annual %, T = years)",
+   "options": [
+    "PRT/100",
+    "P + R + T",
+    "PR/T",
+    "100P/RT"
+   ],
+   "optionsEn": [
+    "PRT/100",
+    "P + R + T",
+    "PR/T",
+    "100P/RT"
+   ],
+   "correct": 0,
+   "explanation": "I = PRT/100.",
+   "explanationEn": "I = PRT/100.",
+   "learningOutcome": "Solve problems on simple interest"
+  },
+  {
+   "key": "g10-ch14-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පළාත් පාලන ආයතනයකට නිවසක වාර්ෂික වටිනාකම මත ගෙවන බද්ද හඳුන්වන්නේ කෙසේද?",
+   "promptEn": "What is the tax paid to a local authority on a house's annual value called?",
+   "options": [
+    "වරිපනම් බද්ද (rates)",
+    "ආදායම් බද්ද",
+    "රේගු බද්ද",
+    "එකතු කළ අගය මත බද්ද"
+   ],
+   "optionsEn": [
+    "Rates",
+    "Income tax",
+    "Customs duty",
+    "VAT"
+   ],
+   "correct": 0,
+   "explanation": "වරිපනම් පළාත් පාලන ආයතනවලට ගෙවයි.",
+   "explanationEn": "Rates are paid to the local authority.",
+   "learningOutcome": "Identify types of taxes"
+  },
+  {
+   "key": "g10-ch14-q10",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "විදේශයෙන් ආනයනය කරන භාණ්ඩ මත අය කරන බද්ද හඳුන්වන්නේ කෙසේද?",
+   "promptEn": "What is the tax charged on goods imported from abroad called?",
+   "options": [
+    "රේගු බද්ද",
+    "වරිපනම් බද්ද",
+    "ආදායම් බද්ද",
+    "මුද්දර ගාස්තු"
+   ],
+   "optionsEn": [
+    "Customs duty",
+    "Rates",
+    "Income tax",
+    "Stamp duty"
+   ],
+   "correct": 0,
+   "explanation": "ආනයන භාණ්ඩ මත රේගු බද්ද අය කරයි.",
+   "explanationEn": "Customs duty is charged on imported goods.",
+   "learningOutcome": "Identify types of taxes"
+  },
+  {
+   "key": "g10-ch14-q11",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "සරල පොලියේදී සෑම වසරකම පොලිය එකම ප්‍රමාණයකි.",
+   "promptEn": "With simple interest, the interest is the same every year.",
+   "correct": 0,
+   "explanation": "පොලිය ගණනය කරන්නේ මුල් මුදල මත පමණි.",
+   "explanationEn": "Interest is calculated on the original principal only.",
+   "learningOutcome": "Solve problems on simple interest"
+  },
+  {
+   "key": "g10-ch14-q12",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "රුපියල් 5 000 ක් 10% සරල පොලියට වසර 2 කට තැබූ විට පොලිය රුපියල් 500 කි.",
+   "promptEn": "Rs. 5 000 at 10% simple interest for 2 years earns Rs. 500.",
+   "correct": 1,
+   "explanation": "5000 × 10/100 × 2 = 1000.",
+   "explanationEn": "5000 × 10/100 × 2 = 1000.",
+   "learningOutcome": "Solve problems on simple interest"
+  },
+  {
+   "key": "g10-ch14-q13",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "කුමන මුල් මුදලක් 5% වාර්ෂික සරල පොලියට වසර 4 කින් රුපියල් 3 000 ක පොලියක් ලබා දේද?",
+   "promptEn": "What principal earns Rs. 3 000 simple interest at 5% per year in 4 years?",
+   "options": [
+    "රු. 15 000",
+    "රු. 12 000",
+    "රු. 60 000",
+    "රු. 6 000"
+   ],
+   "optionsEn": [
+    "Rs. 15 000",
+    "Rs. 12 000",
+    "Rs. 60 000",
+    "Rs. 6 000"
+   ],
+   "correct": 0,
+   "explanation": "P = 100I/(RT) = 300 000 ÷ 20 = 15 000.",
+   "explanationEn": "P = 100I/(RT) = 300 000 ÷ 20 = 15 000.",
+   "learningOutcome": "Solve problems on simple interest"
+  },
+  {
+   "key": "g10-ch14-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "VAT 15% ක් ඇතුළත් කළ පසු භාණ්ඩයක මිල රුපියල් 2 300 නම් බදු රහිත මිල රුපියල් 2 000 කි.",
+   "promptEn": "If an item costs Rs. 2 300 including 15% VAT, its price before tax is Rs. 2 000.",
+   "correct": 0,
+   "explanation": "115% = 2300 → 100% = 2000.",
+   "explanationEn": "115% = 2300, so 100% = 2000.",
+   "learningOutcome": "Solve problems on taxes"
+  },
+  {
+   "key": "g10-ch14-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "රුපියල් 18 000 ක ණයක් 12% වාර්ෂික සරල පොලියට මාස 6 කට ගත් විට පොලිය කීයද? (රුපියල්)",
+   "promptEn": "A loan of Rs. 18 000 is taken at 12% simple interest per year for 6 months. What is the interest? (rupees)",
+   "answer": "1080",
+   "explanation": "18 000 × 12/100 × 1/2 = 1080.",
+   "explanationEn": "18 000 × 12/100 × 1/2 = 1080.",
+   "learningOutcome": "Solve problems on simple interest"
+  }
+ ]
+}

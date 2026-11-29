@@ -1,0 +1,231 @@
+{
+ "number": 3,
+ "part": 1,
+ "title": "කෝණ",
+ "titleEn": "Angles",
+ "outcomes": [
+  "අනුපූරක, පරිපූරක, බද්ධ හා ප්‍රතිමුඛ කෝණ යුගල හඳුනා ගැනීම",
+  "සරල රේඛාවක එක් පැත්තක ලක්ෂ්‍යයක් වටා කෝණවල එකතුව 180° බව හා ලක්ෂ්‍යයක් වටා කෝණවල එකතුව 360° බව හඳුනා ගැනීම",
+  "ප්‍රතිමුඛ කෝණ සමාන බව හඳුනා ගැනීම හා කෝණ ගණනය කිරීම"
+ ],
+ "outcomesEn": [
+  "Identify complementary, supplementary, adjacent and vertically opposite angles",
+  "Identify that angles on a straight line sum to 180° and angles around a point sum to 360°",
+  "Identify that vertically opposite angles are equal and calculate angles"
+ ],
+ "questions": [
+  {
+   "key": "g8-ch03-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "35° කෝණයක අනුපූරක කෝණය (එකතුව 90°) අංශක කීයද?",
+   "promptEn": "What is the complement of 35° (they add to 90°)?",
+   "answer": "55",
+   "explanation": "90 − 35 = 55°.",
+   "explanationEn": "90 − 35 = 55°.",
+   "learningOutcome": "Identify complementary angles"
+  },
+  {
+   "key": "g8-ch03-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "70° කෝණයක පරිපූරක කෝණය (එකතුව 180°) අංශක කීයද?",
+   "promptEn": "What is the supplement of 70° (they add to 180°)?",
+   "answer": "110",
+   "explanation": "180 − 70 = 110°.",
+   "explanationEn": "180 − 70 = 110°.",
+   "learningOutcome": "Identify supplementary angles"
+  },
+  {
+   "key": "g8-ch03-q03",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "එකතුව 90° වන කෝණ යුගලයක් හඳුන්වන්නේ කෙසේද?",
+   "promptEn": "What is a pair of angles that add up to 90° called?",
+   "options": [
+    "අනුපූරක කෝණ",
+    "පරිපූරක කෝණ",
+    "ප්‍රතිමුඛ කෝණ",
+    "පරාවර්ත කෝණ"
+   ],
+   "optionsEn": [
+    "Complementary angles",
+    "Supplementary angles",
+    "Vertically opposite angles",
+    "Reflex angles"
+   ],
+   "correct": 0,
+   "explanation": "එකතුව 90° නම් අනුපූරක, 180° නම් පරිපූරක.",
+   "explanationEn": "Adding to 90° means complementary; to 180° means supplementary.",
+   "learningOutcome": "Identify complementary angles"
+  },
+  {
+   "key": "g8-ch03-q04",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "සරල රේඛා දෙකක් ඡේදනය වූ විට එකිනෙකට ප්‍රතිවිරුද්ධව සෑදෙන කෝණ හඳුන්වන්නේ කෙසේද?",
+   "promptEn": "When two straight lines cross, what are the angles opposite each other called?",
+   "options": [
+    "ප්‍රතිමුඛ කෝණ",
+    "බද්ධ කෝණ",
+    "අනුපූරක කෝණ",
+    "පරාවර්ත කෝණ"
+   ],
+   "optionsEn": [
+    "Vertically opposite angles",
+    "Adjacent angles",
+    "Complementary angles",
+    "Reflex angles"
+   ],
+   "correct": 0,
+   "explanation": "ඡේදන ලක්ෂ්‍යයේ ප්‍රතිවිරුද්ධ කෝණ ප්‍රතිමුඛ කෝණ වන අතර ඒවා සමාන වේ.",
+   "explanationEn": "Opposite angles at the crossing point are vertically opposite and equal.",
+   "learningOutcome": "Identify vertically opposite angles"
+  },
+  {
+   "key": "g8-ch03-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "සරල රේඛා දෙකක් ඡේදනය වී එක් කෝණයක් 48° වේ. එහි ප්‍රතිමුඛ කෝණය අංශක කීයද?",
+   "promptEn": "Two straight lines cross and one angle is 48°. What is the vertically opposite angle?",
+   "answer": "48",
+   "explanation": "ප්‍රතිමුඛ කෝණ සමාන වේ.",
+   "explanationEn": "Vertically opposite angles are equal.",
+   "learningOutcome": "Use vertically opposite angles"
+  },
+  {
+   "key": "g8-ch03-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "සරල රේඛා දෙකක් ඡේදනය වී එක් කෝණයක් 48° වේ. ඊට බද්ධ කෝණය අංශක කීයද?",
+   "promptEn": "Two straight lines cross and one angle is 48°. What is an angle adjacent to it?",
+   "answer": "132",
+   "explanation": "සරල රේඛාවක කෝණ එකතුව 180°. 180 − 48 = 132°.",
+   "explanationEn": "Angles on a straight line add to 180°: 180 − 48 = 132°.",
+   "learningOutcome": "Use angles on a straight line"
+  },
+  {
+   "key": "g8-ch03-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "සරල රේඛාවක එක් පැත්තක ලක්ෂ්‍යයක කෝණ තුනක් 40°, 75° හා x° වේ. x කීයද?",
+   "promptEn": "Three angles on a straight line at a point are 40°, 75° and x°. Find x.",
+   "answer": "65",
+   "explanation": "180 − 40 − 75 = 65.",
+   "explanationEn": "180 − 40 − 75 = 65.",
+   "learningOutcome": "Use angles on a straight line"
+  },
+  {
+   "key": "g8-ch03-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ලක්ෂ්‍යයක් වටා කෝණ හතරක් 90°, 110°, 85° හා x° වේ. x කීයද?",
+   "promptEn": "Four angles around a point are 90°, 110°, 85° and x°. Find x.",
+   "answer": "75",
+   "explanation": "360 − 90 − 110 − 85 = 75.",
+   "explanationEn": "360 − 90 − 110 − 85 = 75.",
+   "learningOutcome": "Use angles around a point"
+  },
+  {
+   "key": "g8-ch03-q09",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "ලක්ෂ්‍යයක් වටා ඇති කෝණවල එකතුව 360° වේ.",
+   "promptEn": "The angles around a point add up to 360°.",
+   "correct": 0,
+   "explanation": "ලක්ෂ්‍යයක් වටා සම්පූර්ණ භ්‍රමණයක් 360°.",
+   "explanationEn": "A full turn around a point is 360°.",
+   "learningOutcome": "Use angles around a point"
+  },
+  {
+   "key": "g8-ch03-q10",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "120° හා 70° පරිපූරක කෝණ වේ.",
+   "promptEn": "120° and 70° are supplementary angles.",
+   "correct": 1,
+   "explanation": "120 + 70 = 190°, 180° නොවේ.",
+   "explanationEn": "120 + 70 = 190°, not 180°.",
+   "learningOutcome": "Identify supplementary angles"
+  },
+  {
+   "key": "g8-ch03-q11",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පොදු ශීර්ෂයක් හා පොදු බාහුවක් ඇති, එකිනෙක අතිච්ඡාදනය නොවන කෝණ හඳුන්වන්නේ කෙසේද?",
+   "promptEn": "What are angles with a common vertex and a common arm that do not overlap called?",
+   "options": [
+    "බද්ධ කෝණ",
+    "ප්‍රතිමුඛ කෝණ",
+    "අනුපූරක කෝණ පමණි",
+    "සමාන කෝණ"
+   ],
+   "optionsEn": [
+    "Adjacent angles",
+    "Vertically opposite angles",
+    "Only complementary angles",
+    "Equal angles"
+   ],
+   "correct": 0,
+   "explanation": "පොදු ශීර්ෂයක් හා පොදු බාහුවක් ඇති කෝණ බද්ධ කෝණ වේ.",
+   "explanationEn": "Angles sharing a vertex and an arm are adjacent angles.",
+   "learningOutcome": "Identify adjacent angles"
+  },
+  {
+   "key": "g8-ch03-q12",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "පරිපූරක කෝණ දෙකකින් එකක් අනෙකට වඩා 40° කින් විශාල ය. විශාල කෝණය අංශක කීයද?",
+   "promptEn": "Two supplementary angles differ by 40°. What is the larger angle?",
+   "answer": "110",
+   "explanation": "x + (x + 40) = 180 → 2x = 140 → x = 70. විශාල කෝණය 110°.",
+   "explanationEn": "x + (x + 40) = 180, so x = 70 and the larger angle is 110°.",
+   "learningOutcome": "Calculate angles"
+  },
+  {
+   "key": "g8-ch03-q13",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "අනුපූරක කෝණ දෙකක් සමාන වේ. එක් කෝණයක් අංශක කීයද?",
+   "promptEn": "Two complementary angles are equal. How big is each one?",
+   "answer": "45",
+   "explanation": "90 ÷ 2 = 45°.",
+   "explanationEn": "90 ÷ 2 = 45°.",
+   "learningOutcome": "Calculate angles"
+  },
+  {
+   "key": "g8-ch03-q14",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "සරල රේඛාවක ලක්ෂ්‍යයක කෝණ 2x හා 3x වේ. x හි අගය කීයද?",
+   "promptEn": "Two angles on a straight line are 2x and 3x. Find x.",
+   "options": [
+    "36",
+    "45",
+    "30",
+    "72"
+   ],
+   "optionsEn": [
+    "36",
+    "45",
+    "30",
+    "72"
+   ],
+   "correct": 0,
+   "explanation": "2x + 3x = 180 → 5x = 180 → x = 36.",
+   "explanationEn": "2x + 3x = 180, so 5x = 180 and x = 36.",
+   "learningOutcome": "Calculate angles"
+  },
+  {
+   "key": "g8-ch03-q15",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "ප්‍රතිමුඛ කෝණ යුගලයක එකතුව සෑම විටම 180° වේ.",
+   "promptEn": "A pair of vertically opposite angles always adds to 180°.",
+   "correct": 1,
+   "explanation": "ප්‍රතිමුඛ කෝණ සමාන වේ. ඒවායේ එකතුව 180° වන්නේ එක් එක් කෝණය 90° නම් පමණි.",
+   "explanationEn": "Vertically opposite angles are equal; they add to 180° only if each is 90°.",
+   "learningOutcome": "Use vertically opposite angles"
+  }
+ ]
+}

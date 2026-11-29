@@ -1,0 +1,227 @@
+{
+ "number": 31,
+ "part": 2,
+ "title": "වෘත්තයක කෝණ",
+ "titleEn": "Angles in a Circle",
+ "outcomes": [
+  "වෘත්තයක කෝණ ආශ්‍රිත ප්‍රමේය භාවිතය"
+ ],
+ "outcomesEn": [
+  "Use the theorems on angles in a circle"
+ ],
+ "questions": [
+  {
+   "key": "g10-ch31-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "වෘත්තයක චාපයක් කේන්ද්‍රයේ ආපාතනය කරන කෝණය 100° නම් පරිධියේ ආපාතනය කරන කෝණය කීයද? (අංශක)",
+   "promptEn": "An arc subtends 100° at the centre. What angle does it subtend at the circumference? (degrees)",
+   "answer": "50",
+   "explanation": "කේන්ද්‍රයේ කෝණය = පරිධියේ කෝණය × 2.",
+   "explanationEn": "The angle at the centre is twice the angle at the circumference.",
+   "learningOutcome": "Use the angle at the centre theorem"
+  },
+  {
+   "key": "g10-ch31-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "චාපයක් පරිධියේ ආපාතනය කරන කෝණය 35° නම් කේන්ද්‍රයේ ආපාතනය කරන කෝණය කීයද? (අංශක)",
+   "promptEn": "An arc subtends 35° at the circumference. What angle does it subtend at the centre? (degrees)",
+   "answer": "70",
+   "explanation": "35 × 2 = 70.",
+   "explanationEn": "35 × 2 = 70.",
+   "learningOutcome": "Use the angle at the centre theorem"
+  },
+  {
+   "key": "g10-ch31-q03",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "අර්ධ වෘත්තයක කෝණය කීයද? (අංශක)",
+   "promptEn": "What is the angle in a semicircle? (degrees)",
+   "answer": "90",
+   "explanation": "විෂ්කම්භය පරිධියේ ආපාතනය කරන කෝණය 90°.",
+   "explanationEn": "A diameter subtends 90° at the circumference.",
+   "learningOutcome": "Use the angle in a semicircle"
+  },
+  {
+   "key": "g10-ch31-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "AB විෂ්කම්භය වන වෘත්තයක C පරිධිය මත ලක්ෂ්‍යයකි. CAB කෝණය 30° නම් CBA කෝණය කීයද? (අංශක)",
+   "promptEn": "AB is a diameter and C is on the circle. Angle CAB is 30°. Find angle CBA. (degrees)",
+   "answer": "60",
+   "explanation": "ACB = 90°, එබැවින් CBA = 180 − 90 − 30 = 60.",
+   "explanationEn": "ACB = 90°, so CBA = 180 − 90 − 30 = 60.",
+   "learningOutcome": "Use the angle in a semicircle"
+  },
+  {
+   "key": "g10-ch31-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "එකම ඛණ්ඩයේ කෝණයක් 42° නම් එම චාපයෙන්ම එම ඛණ්ඩයේ ආපාතනය කරන අනෙක් කෝණය කීයද? (අංශක)",
+   "promptEn": "An angle in a segment is 42°. What is another angle in the same segment on the same arc? (degrees)",
+   "answer": "42",
+   "explanation": "එකම ඛණ්ඩයේ කෝණ සමාන.",
+   "explanationEn": "Angles in the same segment are equal.",
+   "learningOutcome": "Use angles in the same segment"
+  },
+  {
+   "key": "g10-ch31-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "O කේන්ද්‍රය වන වෘත්තයක AOB = 140°. C ලක්ෂ්‍යය දීර්ඝ චාපය මත ඇත. ACB කීයද? (අංශක)",
+   "promptEn": "O is the centre, angle AOB = 140°, and C is on the major arc. Find angle ACB. (degrees)",
+   "answer": "70",
+   "explanation": "140 ÷ 2 = 70.",
+   "explanationEn": "140 ÷ 2 = 70.",
+   "learningOutcome": "Use the angle at the centre theorem"
+  },
+  {
+   "key": "g10-ch31-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "O කේන්ද්‍රය වන වෘත්තයක OAB ත්‍රිකෝණයේ AOB = 80° (OA, OB අරය). OAB කීයද? (අංශක)",
+   "promptEn": "O is the centre and OA, OB are radii with angle AOB = 80°. Find angle OAB. (degrees)",
+   "answer": "50",
+   "explanation": "OA = OB නිසා සමද්විපාද; (180 − 80) ÷ 2 = 50.",
+   "explanationEn": "OA = OB makes it isosceles: (180 − 80) ÷ 2 = 50.",
+   "learningOutcome": "Use radii and isosceles triangles"
+  },
+  {
+   "key": "g10-ch31-q08",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "වෘත්තයක එකම ඛණ්ඩයේ කෝණ පිළිබඳ සත්‍ය වන්නේ කුමක්ද?",
+   "promptEn": "What is true about angles in the same segment of a circle?",
+   "options": [
+    "ඒවා සමාන වේ",
+    "ඒවා එකතුව 180°",
+    "ඒවා එකතුව 90°",
+    "ඒවා දෙගුණ වේ"
+   ],
+   "optionsEn": [
+    "They are equal",
+    "They add to 180°",
+    "They add to 90°",
+    "One is double the other"
+   ],
+   "correct": 0,
+   "explanation": "එකම චාපයෙන් එකම ඛණ්ඩයේ ආපාතනය කරන කෝණ සමාන.",
+   "explanationEn": "Angles subtended by the same arc in the same segment are equal.",
+   "learningOutcome": "Use angles in the same segment"
+  },
+  {
+   "key": "g10-ch31-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "AB විෂ්කම්භය නම් පරිධියේ ඕනෑම P ලක්ෂ්‍යයක APB කෝණය කීයද?",
+   "promptEn": "If AB is a diameter, what is angle APB for any point P on the circle?",
+   "options": [
+    "90°",
+    "180°",
+    "60°",
+    "45°"
+   ],
+   "optionsEn": [
+    "90°",
+    "180°",
+    "60°",
+    "45°"
+   ],
+   "correct": 0,
+   "explanation": "අර්ධ වෘත්තයක කෝණය 90°.",
+   "explanationEn": "The angle in a semicircle is 90°.",
+   "learningOutcome": "Use the angle in a semicircle"
+  },
+  {
+   "key": "g10-ch31-q10",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "කේන්ද්‍රයේ කෝණය හා පරිධියේ කෝණය අතර සම්බන්ධය කුමක්ද? (එකම චාපය)",
+   "promptEn": "How is the angle at the centre related to the angle at the circumference on the same arc?",
+   "options": [
+    "කේන්ද්‍රයේ කෝණය දෙගුණයකි",
+    "ඒවා සමාන ය",
+    "පරිධියේ කෝණය දෙගුණයකි",
+    "ඒවා එකතුව 180°"
+   ],
+   "optionsEn": [
+    "The centre angle is double",
+    "They are equal",
+    "The circumference angle is double",
+    "They add to 180°"
+   ],
+   "correct": 0,
+   "explanation": "∠කේන්ද්‍රය = 2 × ∠පරිධිය.",
+   "explanationEn": "Centre angle = 2 × circumference angle.",
+   "learningOutcome": "Use the angle at the centre theorem"
+  },
+  {
+   "key": "g10-ch31-q11",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "අර්ධ වෘත්තයක කෝණය සෘජු කෝණයකි.",
+   "promptEn": "The angle in a semicircle is a right angle.",
+   "correct": 0,
+   "explanation": "90°.",
+   "explanationEn": "90°.",
+   "learningOutcome": "Use the angle in a semicircle"
+  },
+  {
+   "key": "g10-ch31-q12",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "චාපයක් කේන්ද්‍රයේ 60° ආපාතනය කරයි නම් පරිධියේ 120° ආපාතනය කරයි.",
+   "promptEn": "If an arc subtends 60° at the centre, it subtends 120° at the circumference.",
+   "correct": 1,
+   "explanation": "පරිධියේ කෝණය 30° යි.",
+   "explanationEn": "The angle at the circumference is 30°.",
+   "learningOutcome": "Use the angle at the centre theorem"
+  },
+  {
+   "key": "g10-ch31-q13",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "O කේන්ද්‍රය වන වෘත්තයක ACB = 55° (C පරිධිය මත). AOB කීයද?",
+   "promptEn": "O is the centre and angle ACB = 55° (C on the circle). Find angle AOB.",
+   "options": [
+    "110°",
+    "55°",
+    "27.5°",
+    "125°"
+   ],
+   "optionsEn": [
+    "110°",
+    "55°",
+    "27.5°",
+    "125°"
+   ],
+   "correct": 0,
+   "explanation": "55 × 2 = 110.",
+   "explanationEn": "55 × 2 = 110.",
+   "learningOutcome": "Use the angle at the centre theorem"
+  },
+  {
+   "key": "g10-ch31-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "O කේන්ද්‍රය වන වෘත්තයක AOB = 180° නම් AB විෂ්කම්භයකි.",
+   "promptEn": "If angle AOB = 180° at the centre O, then AB is a diameter.",
+   "correct": 0,
+   "explanation": "A, O, B එක රේඛාවක ඇත.",
+   "explanationEn": "A, O and B lie on one line.",
+   "learningOutcome": "Use the angle in a semicircle"
+  },
+  {
+   "key": "g10-ch31-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "PQ විෂ්කම්භය වන වෘත්තයක R පරිධිය මත ඇත. PQR = 2 × QPR නම් QPR කීයද? (අංශක)",
+   "promptEn": "PQ is a diameter and R is on the circle. Angle PQR = 2 × angle QPR. Find angle QPR. (degrees)",
+   "answer": "30",
+   "explanation": "PRQ = 90°, QPR + 2 QPR = 90 → QPR = 30.",
+   "explanationEn": "PRQ = 90°, so 3 × QPR = 90 and QPR = 30.",
+   "learningOutcome": "Use the angle in a semicircle"
+  }
+ ]
+}

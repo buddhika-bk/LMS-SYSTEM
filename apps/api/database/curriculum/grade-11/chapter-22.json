@@ -1,0 +1,231 @@
+{
+ "number": 22,
+ "part": 3,
+ "title": "ස්පර්ශක",
+ "titleEn": "Tangents",
+ "outcomes": [
+  "වෘත්තයක් මත ලක්ෂ්‍යයක් හරහා ඇඳි ස්පර්ශකය හා එහි ලක්ෂණ",
+  "බාහිර ලක්ෂ්‍යයක සිට වෘත්තයකට ඇඳි ස්පර්ශක හා ඒවායේ ලක්ෂණ",
+  "ඒකාන්තර වෘත්ත ඛණ්ඩයේ කෝණ"
+ ],
+ "outcomesEn": [
+  "Identify the tangent at a point on a circle and its properties",
+  "Identify tangents from an external point and their properties",
+  "Use angles in the alternate segment"
+ ],
+ "questions": [
+  {
+   "key": "g11-ch22-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "වෘත්තයක ස්පර්ශකය හා ස්පර්ශ ලක්ෂ්‍යයට ඇඳි අරය අතර කෝණය කීයද? (අංශක)",
+   "promptEn": "What is the angle between a tangent and the radius at the point of contact? (degrees)",
+   "answer": "90",
+   "explanation": "ස්පර්ශකය අරයට ලම්බයි.",
+   "explanationEn": "The tangent is perpendicular to the radius.",
+   "learningOutcome": "Use the tangent–radius property"
+  },
+  {
+   "key": "g11-ch22-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "P බාහිර ලක්ෂ්‍යයේ සිට වෘත්තයට ඇඳි ස්පර්ශක PA හා PB යි. PA = 9 cm නම් PB කීයද? (cm)",
+   "promptEn": "PA and PB are tangents from an external point P. PA = 9 cm. Find PB. (cm)",
+   "answer": "9",
+   "explanation": "බාහිර ලක්ෂ්‍යයක සිට ස්පර්ශක සමාන.",
+   "explanationEn": "Tangents from an external point are equal.",
+   "learningOutcome": "Use tangents from an external point"
+  },
+  {
+   "key": "g11-ch22-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "අරය 5 cm වූ වෘත්තයක කේන්ද්‍රයේ සිට 13 cm දුරින් ඇති ලක්ෂ්‍යයක සිට ස්පර්ශකයේ දිග කීයද? (cm)",
+   "promptEn": "A point is 13 cm from the centre of a circle of radius 5 cm. How long is the tangent from it? (cm)",
+   "answer": "12",
+   "explanation": "√(169 − 25) = 12.",
+   "explanationEn": "√(169 − 25) = 12.",
+   "learningOutcome": "Use the tangent–radius property"
+  },
+  {
+   "key": "g11-ch22-q04",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ස්පර්ශකයේ දිග 8 cm හා ලක්ෂ්‍යයේ සිට කේන්ද්‍රයට දුර 10 cm නම් අරය කීයද? (cm)",
+   "promptEn": "A tangent from a point is 8 cm long and the point is 10 cm from the centre. Find the radius. (cm)",
+   "answer": "6",
+   "explanation": "√(100 − 64) = 6.",
+   "explanationEn": "√(100 − 64) = 6.",
+   "learningOutcome": "Use the tangent–radius property"
+  },
+  {
+   "key": "g11-ch22-q05",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "P සිට ස්පර්ශක PA හා PB යි; O කේන්ද්‍රයයි. ∠APB = 50° නම් ∠AOB කීයද? (අංශක)",
+   "promptEn": "PA and PB are tangents from P to a circle with centre O. ∠APB = 50°. Find ∠AOB. (degrees)",
+   "answer": "130",
+   "explanation": "OAPB හි ∠A = ∠B = 90° → 360 − 180 − 50 = 130.",
+   "explanationEn": "In OAPB, ∠A = ∠B = 90°, so 360 − 180 − 50 = 130.",
+   "learningOutcome": "Use tangents from an external point"
+  },
+  {
+   "key": "g11-ch22-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "P සිට ස්පර්ශක PA හා PB යි. ∠APB = 60° නම් ∠PAB කීයද? (අංශක)",
+   "promptEn": "PA and PB are tangents from P. ∠APB = 60°. Find ∠PAB. (degrees)",
+   "answer": "60",
+   "explanation": "PA = PB → (180 − 60) ÷ 2 = 60.",
+   "explanationEn": "PA = PB, so (180 − 60) ÷ 2 = 60.",
+   "learningOutcome": "Use tangents from an external point"
+  },
+  {
+   "key": "g11-ch22-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "A හිදී ස්පර්ශකය හා AB ජ්‍යාය අතර කෝණය 40° යි. ඒකාන්තර ඛණ්ඩයේ C ලක්ෂ්‍යයක ∠ACB කීයද? (අංශක)",
+   "promptEn": "The angle between the tangent at A and chord AB is 40°. Find ∠ACB for a point C in the alternate segment. (degrees)",
+   "answer": "40",
+   "explanation": "ඒකාන්තර වෘත්ත ඛණ්ඩ ප්‍රමේයය.",
+   "explanationEn": "The alternate segment theorem.",
+   "learningOutcome": "Use the alternate segment theorem"
+  },
+  {
+   "key": "g11-ch22-q08",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "වෘත්තයක් එක් ලක්ෂ්‍යයකදී පමණක් ස්පර්ශ කරන රේඛාව කුමක්ද?",
+   "promptEn": "What is a line that touches a circle at exactly one point called?",
+   "options": [
+    "ස්පර්ශකය",
+    "ජ්‍යාය",
+    "ඡේදකය",
+    "විෂ්කම්භය"
+   ],
+   "optionsEn": [
+    "A tangent",
+    "A chord",
+    "A secant",
+    "A diameter"
+   ],
+   "correct": 0,
+   "explanation": "අර්ථ දැක්වීම.",
+   "explanationEn": "The definition.",
+   "learningOutcome": "Identify tangents"
+  },
+  {
+   "key": "g11-ch22-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "බාහිර ලක්ෂ්‍යයක සිට වෘත්තයකට ඇඳිය හැකි ස්පර්ශක ගණන කීයද?",
+   "promptEn": "How many tangents can be drawn to a circle from an external point?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "අනන්ත"
+   ],
+   "optionsEn": [
+    "2",
+    "1",
+    "3",
+    "Infinitely many"
+   ],
+   "correct": 0,
+   "explanation": "ස්පර්ශක දෙකක්.",
+   "explanationEn": "Two tangents.",
+   "learningOutcome": "Use tangents from an external point"
+  },
+  {
+   "key": "g11-ch22-q10",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "ඒකාන්තර වෘත්ත ඛණ්ඩ ප්‍රමේයය කුමක්ද?",
+   "promptEn": "What does the alternate segment theorem state?",
+   "options": [
+    "ස්පර්ශකය හා ජ්‍යාය අතර කෝණය ඒකාන්තර ඛණ්ඩයේ කෝණයට සමාන ය",
+    "ස්පර්ශක දෙක සමාන ය",
+    "ස්පර්ශකය අරයට ලම්බ ය",
+    "සම්මුඛ කෝණ පරිපූරක ය"
+   ],
+   "optionsEn": [
+    "The tangent–chord angle equals the angle in the alternate segment",
+    "Two tangents are equal",
+    "The tangent is perpendicular to the radius",
+    "Opposite angles are supplementary"
+   ],
+   "correct": 0,
+   "explanation": "ප්‍රමේයයේ ප්‍රකාශය.",
+   "explanationEn": "The statement of the theorem.",
+   "learningOutcome": "Use the alternate segment theorem"
+  },
+  {
+   "key": "g11-ch22-q11",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "P සිට ස්පර්ශක PA, PB හා O කේන්ද්‍රය නම් OP රේඛාව ගැන සත්‍ය කුමක්ද?",
+   "promptEn": "PA and PB are tangents from P and O is the centre. What is true about OP?",
+   "options": [
+    "එය ∠APB සමච්ඡේදනය කරයි",
+    "එය PA ට ලම්බ ය",
+    "එය AB ට සමාන්තර ය",
+    "එය අරයට සමාන ය"
+   ],
+   "optionsEn": [
+    "It bisects ∠APB",
+    "It is perpendicular to PA",
+    "It is parallel to AB",
+    "It equals the radius"
+   ],
+   "correct": 0,
+   "explanation": "△OAP ≡ △OBP.",
+   "explanationEn": "Triangles OAP and OBP are congruent.",
+   "learningOutcome": "Use tangents from an external point"
+  },
+  {
+   "key": "g11-ch22-q12",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "වෘත්තයක් මත ඕනෑම ලක්ෂ්‍යයකදී එක් ස්පර්ශකයක් පමණක් ඇඳිය හැක.",
+   "promptEn": "Only one tangent can be drawn at a point on a circle.",
+   "correct": 0,
+   "explanation": "අරයට ලම්බ රේඛාව එකකි.",
+   "explanationEn": "There is only one line perpendicular to the radius there.",
+   "learningOutcome": "Identify tangents"
+  },
+  {
+   "key": "g11-ch22-q13",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "බාහිර ලක්ෂ්‍යයක සිට ඇඳි ස්පර්ශක දෙක දිගින් වෙනස් වේ.",
+   "promptEn": "The two tangents from an external point have different lengths.",
+   "correct": 1,
+   "explanation": "ඒවා සමාන ය.",
+   "explanationEn": "They are equal.",
+   "learningOutcome": "Use tangents from an external point"
+  },
+  {
+   "key": "g11-ch22-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "ස්පර්ශ ලක්ෂ්‍යයේදී ස්පර්ශකයට ලම්බව ඇඳි රේඛාව කේන්ද්‍රය හරහා යයි.",
+   "promptEn": "The line perpendicular to a tangent at the point of contact passes through the centre.",
+   "correct": 0,
+   "explanation": "එය අරය දිගේ ඇත.",
+   "explanationEn": "It lies along the radius.",
+   "learningOutcome": "Use the tangent–radius property"
+  },
+  {
+   "key": "g11-ch22-q15",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "P සිට ස්පර්ශක PA හා PB යි. ∠PAB = 65° නම් ∠APB කීයද? (අංශක)",
+   "promptEn": "PA and PB are tangents from P. ∠PAB = 65°. Find ∠APB. (degrees)",
+   "answer": "50",
+   "explanation": "∠PBA = 65° → 180 − 130 = 50.",
+   "explanationEn": "∠PBA = 65°, so 180 − 130 = 50.",
+   "learningOutcome": "Use tangents from an external point"
+  }
+ ]
+}

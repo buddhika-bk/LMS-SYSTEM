@@ -1,0 +1,241 @@
+{
+ "number": 1,
+ "part": 1,
+ "title": "තාත්වික සංඛ්‍යා",
+ "titleEn": "Real Numbers",
+ "outcomes": [
+  "සංඛ්‍යා කුලක විමර්ශනය",
+  "කරණී ආශ්‍රිත මූලික ගණිත කර්ම"
+ ],
+ "outcomesEn": [
+  "Investigate number sets",
+  "Carry out basic operations with surds"
+ ],
+ "questions": [
+  {
+   "key": "g11-ch01-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "පහත සංඛ්‍යා අතරින් අපරිමේය සංඛ්‍යාව කුමක්ද?",
+   "promptEn": "Which of these numbers is irrational?",
+   "options": [
+    "√2",
+    "√9",
+    "0.25",
+    "3/7"
+   ],
+   "optionsEn": [
+    "√2",
+    "√9",
+    "0.25",
+    "3/7"
+   ],
+   "correct": 0,
+   "explanation": "√2 භාග ලෙස ලිවිය නොහැක.",
+   "explanationEn": "√2 cannot be written as a fraction.",
+   "learningOutcome": "Investigate number sets"
+  },
+  {
+   "key": "g11-ch01-q02",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "−5 අයත් වන්නේ කුමන සංඛ්‍යා කුලකයටද?",
+   "promptEn": "Which number set does −5 belong to?",
+   "options": [
+    "නිඛිල",
+    "ස්වාභාවික සංඛ්‍යා",
+    "අපරිමේය සංඛ්‍යා",
+    "පූර්ණ සංඛ්‍යා පමණි"
+   ],
+   "optionsEn": [
+    "Integers",
+    "Natural numbers",
+    "Irrational numbers",
+    "Only whole numbers"
+   ],
+   "correct": 0,
+   "explanation": "−5 සෘණ නිඛිලයකි.",
+   "explanationEn": "−5 is a negative integer.",
+   "learningOutcome": "Investigate number sets"
+  },
+  {
+   "key": "g11-ch01-q03",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "සෑම පරිමේය සංඛ්‍යාවක්ම තාත්වික සංඛ්‍යාවකි.",
+   "promptEn": "Every rational number is a real number.",
+   "correct": 0,
+   "explanation": "තාත්වික සංඛ්‍යා = පරිමේය + අපරිමේය.",
+   "explanationEn": "Real numbers are the rationals together with the irrationals.",
+   "learningOutcome": "Investigate number sets"
+  },
+  {
+   "key": "g11-ch01-q04",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "0.333... (පුනරාවර්තන) අපරිමේය සංඛ්‍යාවකි.",
+   "promptEn": "0.333... (recurring) is an irrational number.",
+   "correct": 1,
+   "explanation": "0.333... = 1/3, පරිමේයයි.",
+   "explanationEn": "0.333... = 1/3, which is rational.",
+   "learningOutcome": "Investigate number sets"
+  },
+  {
+   "key": "g11-ch01-q05",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "√3 × √12 හි අගය කීයද?",
+   "promptEn": "What is √3 × √12?",
+   "answer": "6",
+   "explanation": "√36 = 6.",
+   "explanationEn": "√36 = 6.",
+   "learningOutcome": "Multiply surds"
+  },
+  {
+   "key": "g11-ch01-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "√50 = a√2 නම් a කීයද?",
+   "promptEn": "If √50 = a√2, find a.",
+   "answer": "5",
+   "explanation": "√50 = √(25 × 2) = 5√2.",
+   "explanationEn": "√50 = √(25 × 2) = 5√2.",
+   "learningOutcome": "Simplify surds"
+  },
+  {
+   "key": "g11-ch01-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "3√5 + 4√5 = k√5 නම් k කීයද?",
+   "promptEn": "If 3√5 + 4√5 = k√5, find k.",
+   "answer": "7",
+   "explanation": "සමාන කරණී එකතු කරයි.",
+   "explanationEn": "Add like surds.",
+   "learningOutcome": "Add surds"
+  },
+  {
+   "key": "g11-ch01-q08",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "√18 + √8 = k√2 නම් k කීයද?",
+   "promptEn": "If √18 + √8 = k√2, find k.",
+   "answer": "5",
+   "explanation": "3√2 + 2√2 = 5√2.",
+   "explanationEn": "3√2 + 2√2 = 5√2.",
+   "learningOutcome": "Add surds"
+  },
+  {
+   "key": "g11-ch01-q09",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "√75 − √27 = k√3 නම් k කීයද?",
+   "promptEn": "If √75 − √27 = k√3, find k.",
+   "answer": "2",
+   "explanation": "5√3 − 3√3 = 2√3.",
+   "explanationEn": "5√3 − 3√3 = 2√3.",
+   "learningOutcome": "Subtract surds"
+  },
+  {
+   "key": "g11-ch01-q10",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "(√5 + 2)(√5 − 2) හි අගය කීයද?",
+   "promptEn": "What is (√5 + 2)(√5 − 2)?",
+   "answer": "1",
+   "explanation": "5 − 4 = 1.",
+   "explanationEn": "5 − 4 = 1.",
+   "learningOutcome": "Multiply surds"
+  },
+  {
+   "key": "g11-ch01-q11",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "2√3 × 3√3 හි අගය කීයද?",
+   "promptEn": "What is 2√3 × 3√3?",
+   "answer": "18",
+   "explanation": "6 × 3 = 18.",
+   "explanationEn": "6 × 3 = 18.",
+   "learningOutcome": "Multiply surds"
+  },
+  {
+   "key": "g11-ch01-q12",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "6/√3 හි හරය පරිමේය කළ විට කුමක්ද?",
+   "promptEn": "Rationalize the denominator of 6/√3.",
+   "options": [
+    "2√3",
+    "6√3",
+    "√3/6",
+    "3√2"
+   ],
+   "optionsEn": [
+    "2√3",
+    "6√3",
+    "√3/6",
+    "3√2"
+   ],
+   "correct": 0,
+   "explanation": "6√3/3 = 2√3.",
+   "explanationEn": "6√3/3 = 2√3.",
+   "learningOutcome": "Rationalize denominators"
+  },
+  {
+   "key": "g11-ch01-q13",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "√48 සරලම කරණී ආකාරයෙන් කුමක්ද?",
+   "promptEn": "Write √48 in simplest surd form.",
+   "options": [
+    "4√3",
+    "3√4",
+    "2√12",
+    "16√3"
+   ],
+   "optionsEn": [
+    "4√3",
+    "3√4",
+    "2√12",
+    "16√3"
+   ],
+   "correct": 0,
+   "explanation": "√(16 × 3) = 4√3.",
+   "explanationEn": "√(16 × 3) = 4√3.",
+   "learningOutcome": "Simplify surds"
+  },
+  {
+   "key": "g11-ch01-q14",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "1/(√3 − 1) හි හරය පරිමේය කළ විට කුමක්ද?",
+   "promptEn": "Rationalize the denominator of 1/(√3 − 1).",
+   "options": [
+    "(√3 + 1)/2",
+    "√3 + 1",
+    "(√3 − 1)/2",
+    "(√3 + 1)/4"
+   ],
+   "optionsEn": [
+    "(√3 + 1)/2",
+    "√3 + 1",
+    "(√3 − 1)/2",
+    "(√3 + 1)/4"
+   ],
+   "correct": 0,
+   "explanation": "(√3 + 1) න් ගුණ කළ විට හරය 3 − 1 = 2.",
+   "explanationEn": "Multiplying by (√3 + 1) gives denominator 3 − 1 = 2.",
+   "learningOutcome": "Rationalize denominators"
+  },
+  {
+   "key": "g11-ch01-q15",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "√2 + √3 = √5 වේ.",
+   "promptEn": "√2 + √3 = √5.",
+   "correct": 1,
+   "explanation": "√2 + √3 ≈ 3.15, √5 ≈ 2.24.",
+   "explanationEn": "√2 + √3 ≈ 3.15 but √5 ≈ 2.24.",
+   "learningOutcome": "Add surds"
+  }
+ ]
+}

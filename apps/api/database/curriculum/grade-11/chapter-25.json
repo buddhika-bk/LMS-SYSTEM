@@ -1,0 +1,239 @@
+{
+ "number": 25,
+ "part": 3,
+ "title": "සම්භාවිතාව",
+ "titleEn": "Probability",
+ "outcomes": [
+  "අදියර දෙකකින් සිදු වන සසම්භාවී පරීක්ෂණවල සිද්ධි කොටු දැලකින් හා රුක් සටහනකින් විසඳීම"
+ ],
+ "outcomesEn": [
+  "Solve problems on two-stage random experiments using a grid and a tree diagram"
+ ],
+ "questions": [
+  {
+   "key": "g11-ch25-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "n(A) = 23 හා n(S) = 50 නම් P(A) කුමක්ද?",
+   "promptEn": "n(A) = 23 and n(S) = 50. What is P(A)?",
+   "options": [
+    "23/50",
+    "50/23",
+    "27/50",
+    "23/27"
+   ],
+   "optionsEn": [
+    "23/50",
+    "50/23",
+    "27/50",
+    "23/27"
+   ],
+   "correct": 0,
+   "explanation": "n(A)/n(S).",
+   "explanationEn": "n(A)/n(S).",
+   "learningOutcome": "Find probabilities"
+  },
+  {
+   "key": "g11-ch25-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "P(A) = 0.35 නම් P(A') කීයද?",
+   "promptEn": "P(A) = 0.35. Find P(A').",
+   "answer": "0.65",
+   "explanation": "1 − 0.35.",
+   "explanationEn": "1 − 0.35.",
+   "learningOutcome": "Use complementary events"
+  },
+  {
+   "key": "g11-ch25-q03",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "බෑගයක රතු බෝල 4 ක් හා කළු බෝල 6 ක් ඇත. ආපසු නොදමා බෝල දෙකක් ගනී. දෙකම රතු වීමේ සම්භාවිතාව කුමක්ද?",
+   "promptEn": "A bag has 4 red and 6 black balls. Two are taken without replacement. What is the probability both are red?",
+   "options": [
+    "2/15",
+    "4/25",
+    "1/5",
+    "4/15"
+   ],
+   "optionsEn": [
+    "2/15",
+    "4/25",
+    "1/5",
+    "4/15"
+   ],
+   "correct": 0,
+   "explanation": "4/10 × 3/9 = 12/90 = 2/15.",
+   "explanationEn": "4/10 × 3/9 = 12/90 = 2/15.",
+   "learningOutcome": "Use tree diagrams without replacement"
+  },
+  {
+   "key": "g11-ch25-q04",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "ඉහත බෑගයෙන් ආපසු දමමින් බෝල දෙකක් ගනී. දෙකම රතු වීමේ සම්භාවිතාව කුමක්ද?",
+   "promptEn": "From the same bag, two balls are taken with replacement. What is the probability both are red?",
+   "options": [
+    "4/25",
+    "2/15",
+    "2/5",
+    "8/25"
+   ],
+   "optionsEn": [
+    "4/25",
+    "2/15",
+    "2/5",
+    "8/25"
+   ],
+   "correct": 0,
+   "explanation": "4/10 × 4/10 = 4/25.",
+   "explanationEn": "4/10 × 4/10 = 4/25.",
+   "learningOutcome": "Use tree diagrams with replacement"
+  },
+  {
+   "key": "g11-ch25-q05",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "රතු 4, කළු 6 බෑගයෙන් ආපසු නොදමා බෝල දෙකක් ගනී. එක් රතු හා එක් කළු බෝලයක් ලැබීමේ සම්භාවිතාව කුමක්ද?",
+   "promptEn": "From a bag of 4 red and 6 black, two are taken without replacement. What is the probability of one red and one black?",
+   "options": [
+    "8/15",
+    "4/15",
+    "12/25",
+    "2/5"
+   ],
+   "optionsEn": [
+    "8/15",
+    "4/15",
+    "12/25",
+    "2/5"
+   ],
+   "correct": 0,
+   "explanation": "4/10 × 6/9 + 6/10 × 4/9 = 48/90 = 8/15.",
+   "explanationEn": "4/10 × 6/9 + 6/10 × 4/9 = 48/90 = 8/15.",
+   "learningOutcome": "Use tree diagrams"
+  },
+  {
+   "key": "g11-ch25-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "දාදු කැට දෙකක් පෙරළූ විට එකතුව 10 හෝ ඊට වැඩි වන ප්‍රතිඵල කීයද?",
+   "promptEn": "Two dice are rolled. How many outcomes give a total of 10 or more?",
+   "answer": "6",
+   "explanation": "(4,6), (5,5), (6,4), (5,6), (6,5), (6,6).",
+   "explanationEn": "(4,6), (5,5), (6,4), (5,6), (6,5), (6,6).",
+   "learningOutcome": "Use grids"
+  },
+  {
+   "key": "g11-ch25-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "දාදු කැට දෙකක් පෙරළූ විට එකතුව 10 හෝ ඊට වැඩි වීමේ සම්භාවිතාව භාගයක් ලෙස කුමක්ද?",
+   "promptEn": "Two dice are rolled. What is the probability of a total of 10 or more, as a fraction?",
+   "answer": "1/6",
+   "explanation": "6/36 = 1/6.",
+   "explanationEn": "6/36 = 1/6.",
+   "learningOutcome": "Use grids"
+  },
+  {
+   "key": "g11-ch25-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "දාදු කැට දෙකක් පෙරළූ විට අංක දෙකම සමාන වීමේ සම්භාවිතාව භාගයක් ලෙස කුමක්ද?",
+   "promptEn": "Two dice are rolled. What is the probability both show the same number, as a fraction?",
+   "answer": "1/6",
+   "explanation": "ද්විත්ව 6 → 6/36.",
+   "explanationEn": "6 doubles out of 36.",
+   "learningOutcome": "Use grids"
+  },
+  {
+   "key": "g11-ch25-q09",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "කාසියක් උඩ දමා දාදු කැටයක් පෙරළයි. සිරස හා 6 ලැබීමේ සම්භාවිතාව භාගයක් ලෙස කුමක්ද?",
+   "promptEn": "A coin is tossed and a die is rolled. What is the probability of heads and a 6, as a fraction?",
+   "answer": "1/12",
+   "explanation": "½ × 1/6 = 1/12.",
+   "explanationEn": "½ × 1/6 = 1/12.",
+   "learningOutcome": "Use grids"
+  },
+  {
+   "key": "g11-ch25-q10",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "එක් දිනක වැසි ඇතිවීමේ සම්භාවිතාව 0.3 කි. දින දෙකම වැසි ඇතිවීමේ සම්භාවිතාව කීයද? (ස්වායත්ත යැයි සලකන්න)",
+   "promptEn": "The probability of rain on a day is 0.3. What is the probability of rain on both of two days? (assume independence)",
+   "answer": "0.09",
+   "explanation": "0.3 × 0.3 = 0.09.",
+   "explanationEn": "0.3 × 0.3 = 0.09.",
+   "learningOutcome": "Use tree diagrams"
+  },
+  {
+   "key": "g11-ch25-q11",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "කාසියක් උඩ දමා දාදු කැටයක් පෙරළූ විට නියැදි අවකාශයේ ප්‍රතිඵල කීයද?",
+   "promptEn": "A coin is tossed and a die rolled. How many outcomes are in the sample space?",
+   "options": [
+    "12",
+    "8",
+    "6",
+    "36"
+   ],
+   "optionsEn": [
+    "12",
+    "8",
+    "6",
+    "36"
+   ],
+   "correct": 0,
+   "explanation": "2 × 6 = 12.",
+   "explanationEn": "2 × 6 = 12.",
+   "learningOutcome": "Use grids"
+  },
+  {
+   "key": "g11-ch25-q12",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "රුක් සටහනක එක් අදියරක ශාඛාවල සම්භාවිතා එකතුව 1 වේ.",
+   "promptEn": "In a tree diagram, the probabilities on the branches of one stage add to 1.",
+   "correct": 0,
+   "explanation": "හැකි සියලු ප්‍රතිඵල.",
+   "explanationEn": "They cover every outcome.",
+   "learningOutcome": "Use tree diagrams"
+  },
+  {
+   "key": "g11-ch25-q13",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "ආපසු නොදමා ගැනීමේදී දෙවන අදියරේ සම්භාවිතා පළමු අදියරට සමාන වේ.",
+   "promptEn": "Without replacement, the second-stage probabilities are the same as the first.",
+   "correct": 1,
+   "explanation": "බෝල ගණන වෙනස් වන නිසා සම්භාවිතා වෙනස් වේ.",
+   "explanationEn": "The number of balls changes, so the probabilities change.",
+   "learningOutcome": "Use tree diagrams without replacement"
+  },
+  {
+   "key": "g11-ch25-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "දාදු කැට දෙකක එකතුව 1 වීමේ සම්භාවිතාව 0 වේ.",
+   "promptEn": "The probability of a total of 1 with two dice is 0.",
+   "correct": 0,
+   "explanation": "අවම එකතුව 2.",
+   "explanationEn": "The smallest total is 2.",
+   "learningOutcome": "Use grids"
+  },
+  {
+   "key": "g11-ch25-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "එක් දිනක වැසි ඇතිවීමේ සම්භාවිතාව 0.3 නම් දින දෙකෙන් හරියටම එක් දිනක වැසි ඇතිවීමේ සම්භාවිතාව කීයද?",
+   "promptEn": "The probability of rain on a day is 0.3. What is the probability of rain on exactly one of two days?",
+   "answer": "0.42",
+   "explanation": "0.3 × 0.7 + 0.7 × 0.3 = 0.42.",
+   "explanationEn": "0.3 × 0.7 + 0.7 × 0.3 = 0.42.",
+   "learningOutcome": "Use tree diagrams"
+  }
+ ]
+}

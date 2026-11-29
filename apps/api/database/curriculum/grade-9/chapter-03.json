@@ -1,0 +1,231 @@
+{
+ "number": 3,
+ "part": 1,
+ "title": "භාග",
+ "titleEn": "Fractions",
+ "outcomes": [
+  "\"න්\" (of) ඇතුළත් භාග ප්‍රකාශන සුළු කිරීම",
+  "වරහන් ඇතුළත් භාග ප්‍රකාශන සුළු කිරීම",
+  "BODMAS ක්‍රමය හඳුනා ගෙන භාග ආශ්‍රිත ගැටලු විසඳීම"
+ ],
+ "outcomesEn": [
+  "Simplify fraction expressions containing \"of\"",
+  "Simplify fraction expressions containing brackets",
+  "Identify BODMAS and solve problems involving fractions"
+ ],
+ "questions": [
+  {
+   "key": "g9-ch03-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "12 න් 2/3 කීයද?",
+   "promptEn": "What is 2/3 of 12?",
+   "answer": "8",
+   "explanation": "12 × 2/3 = 8.",
+   "explanationEn": "12 × 2/3 = 8.",
+   "learningOutcome": "Simplify expressions with \"of\""
+  },
+  {
+   "key": "g9-ch03-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "1/2 + 1/4 න් 2/3 සුළු කරන්න. (1/2 + 2/3 × 1/4)",
+   "promptEn": "Simplify 1/2 + 2/3 of 1/4.",
+   "answer": "2/3",
+   "explanation": "\"න්\" මුලින්: 2/3 × 1/4 = 1/6. 1/2 + 1/6 = 4/6 = 2/3.",
+   "explanationEn": "\"Of\" first: 2/3 × 1/4 = 1/6, then 1/2 + 1/6 = 2/3.",
+   "learningOutcome": "Simplify expressions with \"of\""
+  },
+  {
+   "key": "g9-ch03-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "(1/2 + 1/3) × 6/5 සුළු කරන්න.",
+   "promptEn": "Simplify (1/2 + 1/3) × 6/5.",
+   "answer": "1",
+   "explanation": "වරහන: 5/6. 5/6 × 6/5 = 1.",
+   "explanationEn": "Brackets: 5/6, then 5/6 × 6/5 = 1.",
+   "learningOutcome": "Simplify expressions with brackets"
+  },
+  {
+   "key": "g9-ch03-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "3/4 − 1/2 ÷ 2 සුළු කරන්න.",
+   "promptEn": "Simplify 3/4 − 1/2 ÷ 2.",
+   "answer": "1/2",
+   "explanation": "බෙදීම මුලින්: 1/2 ÷ 2 = 1/4. 3/4 − 1/4 = 1/2.",
+   "explanationEn": "Divide first: 1/2 ÷ 2 = 1/4, then 3/4 − 1/4 = 1/2.",
+   "learningOutcome": "Use BODMAS with fractions"
+  },
+  {
+   "key": "g9-ch03-q05",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "(2/3 − 1/6) ÷ 3/4 සුළු කරන්න.",
+   "promptEn": "Simplify (2/3 − 1/6) ÷ 3/4.",
+   "answer": "2/3",
+   "explanation": "වරහන: 1/2. 1/2 × 4/3 = 2/3.",
+   "explanationEn": "Brackets: 1/2, then 1/2 × 4/3 = 2/3.",
+   "learningOutcome": "Simplify expressions with brackets"
+  },
+  {
+   "key": "g9-ch03-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "2 1/2 න් 2/5 + 1 සුළු කරන්න. (2/5 × 2 1/2 + 1)",
+   "promptEn": "Simplify 2/5 of 2 1/2 + 1.",
+   "answer": "2",
+   "explanation": "2/5 × 5/2 = 1. 1 + 1 = 2.",
+   "explanationEn": "2/5 × 5/2 = 1, then 1 + 1 = 2.",
+   "learningOutcome": "Simplify expressions with \"of\""
+  },
+  {
+   "key": "g9-ch03-q07",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "BODMAS හි \"O\" අකුරෙන් දැක්වෙන්නේ කුමක්ද?",
+   "promptEn": "In BODMAS, what does \"O\" stand for?",
+   "options": [
+    "න් (of)",
+    "එකතු කිරීම",
+    "අඩු කිරීම",
+    "බෙදීම"
+   ],
+   "optionsEn": [
+    "Of",
+    "Addition",
+    "Subtraction",
+    "Division"
+   ],
+   "correct": 0,
+   "explanation": "Brackets, Of, Division, Multiplication, Addition, Subtraction.",
+   "explanationEn": "Brackets, Of, Division, Multiplication, Addition, Subtraction.",
+   "learningOutcome": "Identify BODMAS"
+  },
+  {
+   "key": "g9-ch03-q08",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "1/2 + 1/2 × 1/2 හි අගය කුමක්ද?",
+   "promptEn": "What is 1/2 + 1/2 × 1/2?",
+   "options": [
+    "3/4",
+    "1/2",
+    "1",
+    "1/4"
+   ],
+   "optionsEn": [
+    "3/4",
+    "1/2",
+    "1",
+    "1/4"
+   ],
+   "correct": 0,
+   "explanation": "ගුණ කිරීම මුලින්: 1/4. 1/2 + 1/4 = 3/4.",
+   "explanationEn": "Multiply first: 1/4, then 1/2 + 1/4 = 3/4.",
+   "learningOutcome": "Use BODMAS with fractions"
+  },
+  {
+   "key": "g9-ch03-q09",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "20 න් 1/4 = 5 වේ.",
+   "promptEn": "1/4 of 20 = 5.",
+   "correct": 0,
+   "explanation": "20 × 1/4 = 5.",
+   "explanationEn": "20 × 1/4 = 5.",
+   "learningOutcome": "Simplify expressions with \"of\""
+  },
+  {
+   "key": "g9-ch03-q10",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "(1/2 + 1/2) × 1/3 = 2/3 වේ.",
+   "promptEn": "(1/2 + 1/2) × 1/3 = 2/3.",
+   "correct": 1,
+   "explanation": "වරහන 1. 1 × 1/3 = 1/3.",
+   "explanationEn": "The bracket is 1, so 1 × 1/3 = 1/3.",
+   "learningOutcome": "Simplify expressions with brackets"
+  },
+  {
+   "key": "g9-ch03-q11",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "පන්තියක ළමයින් 36 දෙනාගෙන් 3/4 ක් පැමිණියහ. පැමිණි අයගෙන් 1/3 ක් ගැහැනු ළමයින් ය. පැමිණි ගැහැනු ළමයින් කී දෙනෙක්ද?",
+   "promptEn": "3/4 of 36 children came to class, and 1/3 of those were girls. How many girls came?",
+   "answer": "9",
+   "explanation": "36 න් 3/4 = 27. 27 න් 1/3 = 9.",
+   "explanationEn": "3/4 of 36 = 27, and 1/3 of 27 = 9.",
+   "learningOutcome": "Solve problems involving fractions"
+  },
+  {
+   "key": "g9-ch03-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "වැටුපකින් 1/4 ක් කෑමට ද ඉතිරියෙන් 1/3 ක් ගමනට ද වැය කළේය. ගමනට වැය කළේ මුළු වැටුපේ කවර භාගයක්ද?",
+   "promptEn": "1/4 of a wage is spent on food and 1/3 of the remainder on travel. What fraction of the whole wage is spent on travel?",
+   "options": [
+    "1/4",
+    "1/3",
+    "1/12",
+    "7/12"
+   ],
+   "optionsEn": [
+    "1/4",
+    "1/3",
+    "1/12",
+    "7/12"
+   ],
+   "correct": 0,
+   "explanation": "ඉතිරිය 3/4. 3/4 න් 1/3 = 1/4.",
+   "explanationEn": "The remainder is 3/4, and 1/3 of 3/4 = 1/4.",
+   "learningOutcome": "Solve problems involving fractions"
+  },
+  {
+   "key": "g9-ch03-q13",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "3/5 ÷ (1/2 − 1/5) සුළු කරන්න.",
+   "promptEn": "Simplify 3/5 ÷ (1/2 − 1/5).",
+   "answer": "2",
+   "explanation": "වරහන 3/10. 3/5 × 10/3 = 2.",
+   "explanationEn": "The bracket is 3/10, so 3/5 × 10/3 = 2.",
+   "learningOutcome": "Simplify expressions with brackets"
+  },
+  {
+   "key": "g9-ch03-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "1/2 ÷ 1/4 × 1/2 = 1 වේ.",
+   "promptEn": "1/2 ÷ 1/4 × 1/2 = 1.",
+   "correct": 0,
+   "explanation": "වමේ සිට: 1/2 ÷ 1/4 = 2. 2 × 1/2 = 1.",
+   "explanationEn": "Left to right: 1/2 ÷ 1/4 = 2, then 2 × 1/2 = 1.",
+   "learningOutcome": "Use BODMAS with fractions"
+  },
+  {
+   "key": "g9-ch03-q15",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "2/3 + 1/3 න් 3/4 හි අගය කුමක්ද?",
+   "promptEn": "What is 2/3 + 3/4 of 1/3?",
+   "options": [
+    "11/12",
+    "3/4",
+    "1",
+    "5/12"
+   ],
+   "optionsEn": [
+    "11/12",
+    "3/4",
+    "1",
+    "5/12"
+   ],
+   "correct": 0,
+   "explanation": "3/4 × 1/3 = 1/4. 2/3 + 1/4 = 11/12.",
+   "explanationEn": "3/4 × 1/3 = 1/4, then 2/3 + 1/4 = 11/12.",
+   "learningOutcome": "Simplify expressions with \"of\""
+  }
+ ]
+}

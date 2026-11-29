@@ -1,0 +1,219 @@
+{
+ "number": 4,
+ "part": 1,
+ "title": "ප්‍රතිශත",
+ "titleEn": "Percentages",
+ "outcomes": [
+  "විකිණීමකින් ලැබෙන ලාභය හෝ සිදුවන අලාභය ගණනය කිරීම",
+  "ලාභ ප්‍රතිශතය හෝ අලාභ ප්‍රතිශතය ගණනය කිරීම",
+  "කොමිස් හා වට්ටම් හඳුනා ගැනීම හා ඒ ආශ්‍රිත ගණනය කිරීම්"
+ ],
+ "outcomesEn": [
+  "Calculate the profit or loss from a sale",
+  "Calculate the profit or loss percentage",
+  "Identify and calculate commissions and discounts"
+ ],
+ "questions": [
+  {
+   "key": "g9-ch04-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "රුපියල් 800 කට මිල දී ගත් භාණ්ඩයක් රුපියල් 1 000 කට විකුණුවේය. ලාභය කීයද? (රුපියල්)",
+   "promptEn": "An item bought for Rs. 800 is sold for Rs. 1 000. What is the profit? (rupees)",
+   "answer": "200",
+   "explanation": "1000 − 800 = 200.",
+   "explanationEn": "1000 − 800 = 200.",
+   "learningOutcome": "Calculate profit"
+  },
+  {
+   "key": "g9-ch04-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "රුපියල් 800 කට මිල දී ගත් භාණ්ඩයක් රුපියල් 1 000 කට විකුණුවේය. ලාභ ප්‍රතිශතය කීයද? (සංඛ්‍යාව පමණක්)",
+   "promptEn": "An item bought for Rs. 800 is sold for Rs. 1 000. What is the profit percentage? (Number only)",
+   "answer": "25",
+   "explanation": "200 ÷ 800 × 100 = 25%.",
+   "explanationEn": "200 ÷ 800 × 100 = 25%.",
+   "learningOutcome": "Calculate profit percentage"
+  },
+  {
+   "key": "g9-ch04-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "රුපියල් 1 200 කට ගත් බයිසිකලයක් රුපියල් 900 කට විකුණුවේය. අලාභ ප්‍රතිශතය කීයද? (සංඛ්‍යාව පමණක්)",
+   "promptEn": "A bicycle bought for Rs. 1 200 is sold for Rs. 900. What is the loss percentage? (Number only)",
+   "answer": "25",
+   "explanation": "අලාභය 300. 300 ÷ 1200 × 100 = 25%.",
+   "explanationEn": "The loss is 300; 300 ÷ 1200 × 100 = 25%.",
+   "learningOutcome": "Calculate loss percentage"
+  },
+  {
+   "key": "g9-ch04-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "රුපියල් 2 000 ක මිලට 10% වට්ටමක් දුන් විට ගෙවිය යුතු මුදල කීයද? (රුපියල්)",
+   "promptEn": "A 10% discount is given on a price of Rs. 2 000. How much is paid? (rupees)",
+   "answer": "1800",
+   "explanation": "වට්ටම 200. 2000 − 200 = 1800.",
+   "explanationEn": "The discount is 200, so 2000 − 200 = 1800.",
+   "learningOutcome": "Calculate discounts"
+  },
+  {
+   "key": "g9-ch04-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "නියෝජිතයෙකුට විකුණුම් මිලෙන් 5% ක කොමිසක් ලැබේ. රුපියල් 60 000 ක භාණ්ඩ විකුණූ විට කොමිස කීයද? (රුපියල්)",
+   "promptEn": "An agent earns 5% commission on sales. What is the commission on Rs. 60 000 of sales? (rupees)",
+   "answer": "3000",
+   "explanation": "60 000 × 5/100 = 3000.",
+   "explanationEn": "60 000 × 5/100 = 3000.",
+   "learningOutcome": "Calculate commissions"
+  },
+  {
+   "key": "g9-ch04-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "භාණ්ඩයක් 20% ලාභයට රුපියල් 1 440 කට විකුණුවේය. ගැනුම් මිල කීයද? (රුපියල්)",
+   "promptEn": "An item sold at 20% profit for Rs. 1 440. What was the cost price? (rupees)",
+   "answer": "1200",
+   "explanation": "120% = 1440 → 100% = 1200.",
+   "explanationEn": "120% = 1440, so 100% = 1200.",
+   "learningOutcome": "Calculate cost price from profit percentage"
+  },
+  {
+   "key": "g9-ch04-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "15% වට්ටමකට පසු භාණ්ඩයක මිල රුපියල් 850 කි. සලකුණු කළ මිල කීයද? (රුපියල්)",
+   "promptEn": "After a 15% discount an item costs Rs. 850. What was the marked price? (rupees)",
+   "answer": "1000",
+   "explanation": "85% = 850 → 100% = 1000.",
+   "explanationEn": "85% = 850, so 100% = 1000.",
+   "learningOutcome": "Calculate discounts"
+  },
+  {
+   "key": "g9-ch04-q08",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "විකුණුම් මිල ගැනුම් මිලට වඩා වැඩි නම් ලැබෙන්නේ කුමක්ද?",
+   "promptEn": "If the selling price is higher than the cost price, what is made?",
+   "options": [
+    "ලාභයක්",
+    "අලාභයක්",
+    "වට්ටමක්",
+    "කොමිසක්"
+   ],
+   "optionsEn": [
+    "A profit",
+    "A loss",
+    "A discount",
+    "A commission"
+   ],
+   "correct": 0,
+   "explanation": "ලාභය = විකුණුම් මිල − ගැනුම් මිල.",
+   "explanationEn": "Profit = selling price − cost price.",
+   "learningOutcome": "Calculate profit"
+  },
+  {
+   "key": "g9-ch04-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "ලාභ ප්‍රතිශතය ගණනය කරන්නේ කුමක් මත පදනම්වද?",
+   "promptEn": "Profit percentage is calculated on which amount?",
+   "options": [
+    "ගැනුම් මිල",
+    "විකුණුම් මිල",
+    "වට්ටම",
+    "කොමිස"
+   ],
+   "optionsEn": [
+    "The cost price",
+    "The selling price",
+    "The discount",
+    "The commission"
+   ],
+   "correct": 0,
+   "explanation": "ලාභ ප්‍රතිශතය = ලාභය ÷ ගැනුම් මිල × 100.",
+   "explanationEn": "Profit % = profit ÷ cost price × 100.",
+   "learningOutcome": "Calculate profit percentage"
+  },
+  {
+   "key": "g9-ch04-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "වට්ටමක් යනු සලකුණු කළ මිලෙන් අඩු කරන මුදලකි.",
+   "promptEn": "A discount is an amount taken off the marked price.",
+   "correct": 0,
+   "explanation": "වට්ටමෙන් පසු ගෙවිය යුතු මිල අඩු වේ.",
+   "explanationEn": "After a discount the price paid is lower.",
+   "learningOutcome": "Identify discounts"
+  },
+  {
+   "key": "g9-ch04-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "රුපියල් 500 කට ගෙන රුපියල් 450 කට විකුණූ විට 10% ලාභයකි.",
+   "promptEn": "Buying at Rs. 500 and selling at Rs. 450 is a 10% profit.",
+   "correct": 1,
+   "explanation": "එය 10% අලාභයකි (50 ÷ 500 × 100).",
+   "explanationEn": "It is a 10% loss (50 ÷ 500 × 100).",
+   "learningOutcome": "Calculate loss percentage"
+  },
+  {
+   "key": "g9-ch04-q12",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "නිවාස තැරැව්කරුවෙකුට 2% කොමිසක් ලැබේ. ඔහුට රුපියල් 50 000 ක කොමිසක් ලැබුණි නම් නිවසේ මිල කීයද? (රුපියල්)",
+   "promptEn": "An estate agent earns 2% commission. If the commission was Rs. 50 000, what was the house price? (rupees)",
+   "answer": "2500000",
+   "explanation": "2% = 50 000 → 100% = 2 500 000.",
+   "explanationEn": "2% = 50 000, so 100% = 2 500 000.",
+   "learningOutcome": "Calculate commissions"
+  },
+  {
+   "key": "g9-ch04-q13",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "භාණ්ඩයක් රුපියල් 400 ට ගෙන 25% ලාභයක් ලබා ගැනීමට විකිණිය යුතු මිල කීයද?",
+   "promptEn": "An item cost Rs. 400. At what price must it be sold to make a 25% profit?",
+   "options": [
+    "රු. 500",
+    "රු. 425",
+    "රු. 300",
+    "රු. 100"
+   ],
+   "optionsEn": [
+    "Rs. 500",
+    "Rs. 425",
+    "Rs. 300",
+    "Rs. 100"
+   ],
+   "correct": 0,
+   "explanation": "400 × 125/100 = 500.",
+   "explanationEn": "400 × 125/100 = 500.",
+   "learningOutcome": "Calculate selling price from profit percentage"
+  },
+  {
+   "key": "g9-ch04-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "10% වට්ටමකට පසු තවත් 10% වට්ටමක් දීම මුළු 20% වට්ටමකට සමාන වේ.",
+   "promptEn": "A 10% discount followed by another 10% discount equals a 20% discount.",
+   "correct": 1,
+   "explanation": "රු. 100 → 90 → 81. මුළු වට්ටම 19% කි.",
+   "explanationEn": "Rs. 100 → 90 → 81, so the total discount is 19%.",
+   "learningOutcome": "Calculate discounts"
+  },
+  {
+   "key": "g9-ch04-q15",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "රුපියල් 750 කට ගත් භාණ්ඩයක් රුපියල් 600 කට විකුණුවේය. අලාභය කීයද? (රුපියල්)",
+   "promptEn": "An item bought for Rs. 750 is sold for Rs. 600. What is the loss? (rupees)",
+   "answer": "150",
+   "explanation": "750 − 600 = 150.",
+   "explanationEn": "750 − 600 = 150.",
+   "learningOutcome": "Calculate loss"
+  }
+ ]
+}

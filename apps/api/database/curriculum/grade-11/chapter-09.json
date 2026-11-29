@@ -1,0 +1,231 @@
+{
+ "number": 9,
+ "part": 2,
+ "title": "ප්‍රතිශත",
+ "titleEn": "Percentages",
+ "outcomes": [
+  "හීන වන ශේෂය මත පොලිය ගණනය කරන විට ණය වාරිකය සෙවීම",
+  "වාරිකය දී ඇති විට හීන වන ශේෂ පොලී අනුපාතිකය සෙවීම",
+  "වැල් පොලිය ආශ්‍රිත ගැටලු විසඳීම"
+ ],
+ "outcomesEn": [
+  "Compute the loan instalment when interest is on the reducing balance",
+  "Find the reducing-balance interest rate given the instalment",
+  "Solve problems on compound interest"
+ ],
+ "questions": [
+  {
+   "key": "g11-ch09-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "රුපියල් 10 000 ක් වාර්ෂික 10% වැල් පොලියට වසර 1 ක් තැබූ විට පොලිය කීයද? (රුපියල්)",
+   "promptEn": "Rs. 10 000 is invested at 10% compound interest per year for 1 year. What is the interest? (rupees)",
+   "answer": "1000",
+   "explanation": "10 000 × 10% = 1000.",
+   "explanationEn": "10 000 × 10% = 1000.",
+   "learningOutcome": "Solve problems on compound interest"
+  },
+  {
+   "key": "g11-ch09-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "රුපියල් 10 000 ක් වාර්ෂික 10% වැල් පොලියට වසර 2 ක් තැබූ විට මුළු මුදල කීයද? (රුපියල්)",
+   "promptEn": "Rs. 10 000 is invested at 10% compound interest per year for 2 years. What is the total amount? (rupees)",
+   "answer": "12100",
+   "explanation": "10 000 × 1.1 × 1.1 = 12 100.",
+   "explanationEn": "10 000 × 1.1 × 1.1 = 12 100.",
+   "learningOutcome": "Solve problems on compound interest"
+  },
+  {
+   "key": "g11-ch09-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "රුපියල් 10 000 ක් වාර්ෂික 10% වැල් පොලියට වසර 2 ක් තැබූ විට වැල් පොලිය කීයද? (රුපියල්)",
+   "promptEn": "Rs. 10 000 at 10% compound interest per year for 2 years. What is the compound interest? (rupees)",
+   "answer": "2100",
+   "explanation": "12 100 − 10 000 = 2100.",
+   "explanationEn": "12 100 − 10 000 = 2100.",
+   "learningOutcome": "Solve problems on compound interest"
+  },
+  {
+   "key": "g11-ch09-q04",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "රුපියල් 20 000 ක් වාර්ෂික 5% වැල් පොලියට වසර 2 ක් තැබූ විට මුළු මුදල කීයද? (රුපියල්)",
+   "promptEn": "Rs. 20 000 at 5% compound interest per year for 2 years. What is the total amount? (rupees)",
+   "answer": "22050",
+   "explanation": "20 000 × 1.05² = 22 050.",
+   "explanationEn": "20 000 × 1.05² = 22 050.",
+   "learningOutcome": "Solve problems on compound interest"
+  },
+  {
+   "key": "g11-ch09-q05",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "රුපියල් 8 000 ක් වාර්ෂික 10% වැල් පොලියට වසර 3 ක් තැබූ විට මුළු මුදල කීයද? (රුපියල්)",
+   "promptEn": "Rs. 8 000 at 10% compound interest per year for 3 years. What is the total amount? (rupees)",
+   "answer": "10648",
+   "explanation": "8000 × 1.1³ = 10 648.",
+   "explanationEn": "8000 × 1.1³ = 10 648.",
+   "learningOutcome": "Solve problems on compound interest"
+  },
+  {
+   "key": "g11-ch09-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "රුපියල් 12 000 ක ණයක් මාස 12 කින් සමාන වාරිකවලින් ගෙවයි. පොලිය නැති නම් මාසික වාරිකය කීයද? (රුපියල්)",
+   "promptEn": "A loan of Rs. 12 000 is repaid in 12 equal monthly instalments with no interest. What is each instalment? (rupees)",
+   "answer": "1000",
+   "explanation": "12 000 ÷ 12 = 1000.",
+   "explanationEn": "12 000 ÷ 12 = 1000.",
+   "learningOutcome": "Compute loan instalments"
+  },
+  {
+   "key": "g11-ch09-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "රුපියල් 6 000 ක ණයක් මාස 3 කින් ගෙවයි. සෑම මසකම රු. 2 000 ක් ප්‍රාග්ධනයෙන් අඩු කරයි. ශේෂය මත මාසික පොලිය 1% නම් මුළු පොලිය කීයද? (රුපියල්)",
+   "promptEn": "A Rs. 6 000 loan is repaid over 3 months, reducing the principal by Rs. 2 000 a month. Interest is 1% a month on the balance. What is the total interest? (rupees)",
+   "answer": "120",
+   "explanation": "60 + 40 + 20 = 120.",
+   "explanationEn": "60 + 40 + 20 = 120.",
+   "learningOutcome": "Compute interest on the reducing balance"
+  },
+  {
+   "key": "g11-ch09-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ඉහත ණයේ (රු. 6 000, මාස 3, ශේෂ පොලිය 1%) සමාන මාසික වාරිකය කීයද? (රුපියල්)",
+   "promptEn": "For the loan above (Rs. 6 000, 3 months, 1% a month on the balance), what is the equal monthly instalment? (rupees)",
+   "answer": "2040",
+   "explanation": "(6000 + 120) ÷ 3 = 2040.",
+   "explanationEn": "(6000 + 120) ÷ 3 = 2040.",
+   "learningOutcome": "Compute loan instalments"
+  },
+  {
+   "key": "g11-ch09-q09",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "වැල් පොලියේදී දෙවන වසරේ පොලිය ගණනය කරන්නේ කුමක් මතද?",
+   "promptEn": "In compound interest, the second year's interest is calculated on what?",
+   "options": [
+    "පළමු වසර අවසානයේ මුළු මුදල මත",
+    "මුල් මුදල මත පමණි",
+    "පොලිය මත පමණි",
+    "ශුන්‍යය මත"
+   ],
+   "optionsEn": [
+    "The amount at the end of the first year",
+    "Only the original principal",
+    "Only the interest",
+    "Nothing"
+   ],
+   "correct": 0,
+   "explanation": "පොලියට ද පොලිය ලැබේ.",
+   "explanationEn": "Interest also earns interest.",
+   "learningOutcome": "Solve problems on compound interest"
+  },
+  {
+   "key": "g11-ch09-q10",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "හීන වන ශේෂ ක්‍රමයේදී පොලිය ගණනය කරන්නේ කුමක් මතද?",
+   "promptEn": "In the reducing balance method, interest is calculated on what?",
+   "options": [
+    "ඉතිරිව ඇති ණය ශේෂය මත",
+    "මුල් ණය මුදල මත සැමවිටම",
+    "ගෙවූ මුදල මත",
+    "වාරිකය මත"
+   ],
+   "optionsEn": [
+    "The outstanding balance",
+    "Always the original loan",
+    "The amount repaid",
+    "The instalment"
+   ],
+   "correct": 0,
+   "explanation": "ශේෂය අඩු වන විට පොලිය ද අඩු වේ.",
+   "explanationEn": "As the balance falls, so does the interest.",
+   "learningOutcome": "Compute interest on the reducing balance"
+  },
+  {
+   "key": "g11-ch09-q11",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "P මුදලක් වාර්ෂික r% වැල් පොලියට වසර n ක් තැබූ විට මුළු මුදල කුමක්ද?",
+   "promptEn": "What is the amount after n years when P is invested at r% compound interest per year?",
+   "options": [
+    "P(1 + r/100)ⁿ",
+    "P(1 + nr/100)",
+    "P × r × n",
+    "P + rⁿ"
+   ],
+   "optionsEn": [
+    "P(1 + r/100)ⁿ",
+    "P(1 + nr/100)",
+    "P × r × n",
+    "P + rⁿ"
+   ],
+   "correct": 0,
+   "explanation": "සෑම වසරකම (1 + r/100) න් ගුණ වේ.",
+   "explanationEn": "Each year multiplies by (1 + r/100).",
+   "learningOutcome": "Solve problems on compound interest"
+  },
+  {
+   "key": "g11-ch09-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "රු. 10 000 ක් වසර 2 කට 10% සරල පොලියට හා 10% වැල් පොලියට තැබූ විට පොලී අතර වෙනස කීයද?",
+   "promptEn": "Rs. 10 000 is invested for 2 years at 10%. What is the difference between compound and simple interest?",
+   "options": [
+    "රු. 100",
+    "රු. 0",
+    "රු. 200",
+    "රු. 1 000"
+   ],
+   "optionsEn": [
+    "Rs. 100",
+    "Rs. 0",
+    "Rs. 200",
+    "Rs. 1 000"
+   ],
+   "correct": 0,
+   "explanation": "2100 − 2000 = 100.",
+   "explanationEn": "2100 − 2000 = 100.",
+   "learningOutcome": "Compare simple and compound interest"
+  },
+  {
+   "key": "g11-ch09-q13",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "වසර 1 කට පසු සරල පොලිය හා වැල් පොලිය සමාන වේ.",
+   "promptEn": "After 1 year, simple and compound interest are equal.",
+   "correct": 0,
+   "explanation": "පළමු වසරේ දෙකම මුල් මුදල මත.",
+   "explanationEn": "In the first year both use the original principal.",
+   "learningOutcome": "Compare simple and compound interest"
+  },
+  {
+   "key": "g11-ch09-q14",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "හීන වන ශේෂ ක්‍රමයේදී සෑම මසකම පොලිය සමාන වේ.",
+   "promptEn": "Under the reducing balance method, the interest is the same every month.",
+   "correct": 1,
+   "explanation": "ශේෂය අඩු වන නිසා පොලිය අඩු වේ.",
+   "explanationEn": "The balance falls, so the interest falls.",
+   "learningOutcome": "Compute interest on the reducing balance"
+  },
+  {
+   "key": "g11-ch09-q15",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "එකම අනුපාතිකයට හා කාලයට (වසර 1 ට වැඩි) වැල් පොලිය සරල පොලියට වඩා වැඩි වේ.",
+   "promptEn": "For the same rate and time (over 1 year), compound interest is more than simple interest.",
+   "correct": 0,
+   "explanation": "පොලියට ද පොලිය ලැබේ.",
+   "explanationEn": "Interest earns interest.",
+   "learningOutcome": "Compare simple and compound interest"
+  }
+ ]
+}

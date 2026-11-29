@@ -1,0 +1,253 @@
+{
+ "number": 23,
+ "part": 2,
+ "title": "සූත්‍ර",
+ "titleEn": "Formulae",
+ "outcomes": [
+  "වර්ග හා මූල ඇතුළත් සූත්‍රයක උක්තය වෙනස් කිරීම",
+  "අනෙක් පදවල අගයන් දී ඇති විට සූත්‍රයක නොදන්නා පදයක අගය සෙවීම"
+ ],
+ "outcomesEn": [
+  "Change the subject of a formula involving squares and roots",
+  "Find the value of an unknown in a formula given the others"
+ ],
+ "questions": [
+  {
+   "key": "g10-ch23-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "A = πr² හි r උක්තය කළ විට කුමක්ද?",
+   "promptEn": "Make r the subject of A = πr².",
+   "options": [
+    "r = √(A/π)",
+    "r = A/π",
+    "r = √A/π",
+    "r = (A/π)²"
+   ],
+   "optionsEn": [
+    "r = √(A/π)",
+    "r = A/π",
+    "r = √A/π",
+    "r = (A/π)²"
+   ],
+   "correct": 0,
+   "explanation": "r² = A/π → r = √(A/π).",
+   "explanationEn": "r² = A/π, so r = √(A/π).",
+   "learningOutcome": "Change the subject with squares"
+  },
+  {
+   "key": "g10-ch23-q02",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "v² = u² + 2as හි u උක්තය කළ විට කුමක්ද? (u > 0)",
+   "promptEn": "Make u the subject of v² = u² + 2as (u > 0).",
+   "options": [
+    "u = √(v² − 2as)",
+    "u = v − 2as",
+    "u = √v² − 2as",
+    "u = v² − √(2as)"
+   ],
+   "optionsEn": [
+    "u = √(v² − 2as)",
+    "u = v − 2as",
+    "u = √v² − 2as",
+    "u = v² − √(2as)"
+   ],
+   "correct": 0,
+   "explanation": "u² = v² − 2as → u = √(v² − 2as).",
+   "explanationEn": "u² = v² − 2as, so u = √(v² − 2as).",
+   "learningOutcome": "Change the subject with squares"
+  },
+  {
+   "key": "g10-ch23-q03",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "T = 2π√(l/g) හි l උක්තය කළ විට කුමක්ද?",
+   "promptEn": "Make l the subject of T = 2π√(l/g).",
+   "options": [
+    "l = gT²/(4π²)",
+    "l = gT/(2π)",
+    "l = T²/(4π²g)",
+    "l = 4π²/(gT²)"
+   ],
+   "optionsEn": [
+    "l = gT²/(4π²)",
+    "l = gT/(2π)",
+    "l = T²/(4π²g)",
+    "l = 4π²/(gT²)"
+   ],
+   "correct": 0,
+   "explanation": "T/(2π) = √(l/g) → T²/(4π²) = l/g → l = gT²/(4π²).",
+   "explanationEn": "T/(2π) = √(l/g), so T²/(4π²) = l/g and l = gT²/(4π²).",
+   "learningOutcome": "Change the subject with roots"
+  },
+  {
+   "key": "g10-ch23-q04",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "a = √(b + c) හි c උක්තය කළ විට කුමක්ද?",
+   "promptEn": "Make c the subject of a = √(b + c).",
+   "options": [
+    "c = a² − b",
+    "c = a − b",
+    "c = √a − b",
+    "c = b − a²"
+   ],
+   "optionsEn": [
+    "c = a² − b",
+    "c = a − b",
+    "c = √a − b",
+    "c = b − a²"
+   ],
+   "correct": 0,
+   "explanation": "a² = b + c → c = a² − b.",
+   "explanationEn": "a² = b + c, so c = a² − b.",
+   "learningOutcome": "Change the subject with roots"
+  },
+  {
+   "key": "g10-ch23-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "A = πr² හි A = 154 නම් r කීයද? (π = 22/7)",
+   "promptEn": "In A = πr², find r when A = 154. (π = 22/7)",
+   "answer": "7",
+   "explanation": "r² = 154 × 7/22 = 49 → r = 7.",
+   "explanationEn": "r² = 154 × 7/22 = 49, so r = 7.",
+   "learningOutcome": "Find the value of an unknown"
+  },
+  {
+   "key": "g10-ch23-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "v² = u² + 2as හි v = 10, a = 2 හා s = 16 නම් u කීයද? (u > 0)",
+   "promptEn": "In v² = u² + 2as, find u when v = 10, a = 2 and s = 16 (u > 0).",
+   "answer": "6",
+   "explanation": "u² = 100 − 64 = 36 → u = 6.",
+   "explanationEn": "u² = 100 − 64 = 36, so u = 6.",
+   "learningOutcome": "Find the value of an unknown"
+  },
+  {
+   "key": "g10-ch23-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "c = √(a² + b²) හි c = 13 හා a = 5 නම් b කීයද? (b > 0)",
+   "promptEn": "In c = √(a² + b²), find b when c = 13 and a = 5 (b > 0).",
+   "answer": "12",
+   "explanation": "b² = 169 − 25 = 144 → b = 12.",
+   "explanationEn": "b² = 169 − 25 = 144, so b = 12.",
+   "learningOutcome": "Find the value of an unknown"
+  },
+  {
+   "key": "g10-ch23-q08",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "a = √(b + c) හි b = 7 හා c = 9 නම් a කීයද?",
+   "promptEn": "In a = √(b + c), find a when b = 7 and c = 9.",
+   "answer": "4",
+   "explanation": "√16 = 4.",
+   "explanationEn": "√16 = 4.",
+   "learningOutcome": "Find the value of an unknown"
+  },
+  {
+   "key": "g10-ch23-q09",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "V = x³ හි V = 125 නම් x කීයද?",
+   "promptEn": "In V = x³, find x when V = 125.",
+   "answer": "5",
+   "explanation": "5³ = 125.",
+   "explanationEn": "5³ = 125.",
+   "learningOutcome": "Find the value of an unknown"
+  },
+  {
+   "key": "g10-ch23-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "y = x² හි x උක්තය කළ විට x = ±√y වේ.",
+   "promptEn": "Making x the subject of y = x² gives x = ±√y.",
+   "correct": 0,
+   "explanation": "වර්ගමූලයට ධන හා සෘණ අගයන් දෙකක් ඇත.",
+   "explanationEn": "A square root has a positive and a negative value.",
+   "learningOutcome": "Change the subject with squares"
+  },
+  {
+   "key": "g10-ch23-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "E = mc² හි c උක්තය කළ විට c = E/m වේ.",
+   "promptEn": "Making c the subject of E = mc² gives c = E/m.",
+   "correct": 1,
+   "explanation": "c² = E/m → c = √(E/m).",
+   "explanationEn": "c² = E/m, so c = √(E/m).",
+   "learningOutcome": "Change the subject with squares"
+  },
+  {
+   "key": "g10-ch23-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "S = 4πr² හි r උක්තය කළ විට කුමක්ද? (r > 0)",
+   "promptEn": "Make r the subject of S = 4πr² (r > 0).",
+   "options": [
+    "r = √(S/(4π))",
+    "r = S/(4π)",
+    "r = √S/4π",
+    "r = 4π√S"
+   ],
+   "optionsEn": [
+    "r = √(S/(4π))",
+    "r = S/(4π)",
+    "r = √S/4π",
+    "r = 4π√S"
+   ],
+   "correct": 0,
+   "explanation": "r² = S/(4π).",
+   "explanationEn": "r² = S/(4π).",
+   "learningOutcome": "Change the subject with squares"
+  },
+  {
+   "key": "g10-ch23-q13",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "x = √y හි y උක්තය කළ විට y = x² වේ.",
+   "promptEn": "Making y the subject of x = √y gives y = x².",
+   "correct": 0,
+   "explanation": "දෙපැත්තම වර්ග කරයි.",
+   "explanationEn": "Square both sides.",
+   "learningOutcome": "Change the subject with roots"
+  },
+  {
+   "key": "g10-ch23-q14",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "E = mc²/2 හි E = 100 හා m = 8 නම් c කීයද? (c > 0)",
+   "promptEn": "In E = mc²/2, find c when E = 100 and m = 8 (c > 0).",
+   "answer": "5",
+   "explanation": "c² = 2E/m = 25 → c = 5.",
+   "explanationEn": "c² = 2E/m = 25, so c = 5.",
+   "learningOutcome": "Find the value of an unknown"
+  },
+  {
+   "key": "g10-ch23-q15",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "සූත්‍රයක වර්ගයක් ඉවත් කිරීමට දෙපැත්තටම යෙදිය යුත්තේ කුමක්ද?",
+   "promptEn": "To undo a square in a formula, what do you apply to both sides?",
+   "options": [
+    "වර්ගමූලය",
+    "වර්ගය",
+    "2 න් බෙදීම",
+    "2 න් ගුණ කිරීම"
+   ],
+   "optionsEn": [
+    "The square root",
+    "The square",
+    "Divide by 2",
+    "Multiply by 2"
+   ],
+   "correct": 0,
+   "explanation": "වර්ගමූලය වර්ගයේ ප්‍රතිලෝම කර්මයයි.",
+   "explanationEn": "The square root undoes squaring.",
+   "learningOutcome": "Change the subject with squares"
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "number": 24,
+ "part": 2,
+ "title": "සමාන්තර ශ්‍රේඪි",
+ "titleEn": "Arithmetic Progressions",
+ "outcomes": [
+  "සමාන්තර ශ්‍රේඪි හඳුනා ගැනීම හා ඒ ආශ්‍රිත ගැටලු විසඳීම"
+ ],
+ "outcomesEn": [
+  "Recognize arithmetic progressions and solve related problems"
+ ],
+ "questions": [
+  {
+   "key": "g10-ch24-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "3, 7, 11, 15, ... සමාන්තර ශ්‍රේඪියේ පොදු අන්තරය කීයද?",
+   "promptEn": "What is the common difference of the AP 3, 7, 11, 15, ...?",
+   "answer": "4",
+   "explanation": "7 − 3 = 4.",
+   "explanationEn": "7 − 3 = 4.",
+   "learningOutcome": "Recognize arithmetic progressions"
+  },
+  {
+   "key": "g10-ch24-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "5, 8, 11, ... සමාන්තර ශ්‍රේඪියේ 10 වන පදය කීයද?",
+   "promptEn": "What is the 10th term of the AP 5, 8, 11, ...?",
+   "answer": "32",
+   "explanation": "Tₙ = a + (n − 1)d = 5 + 9 × 3 = 32.",
+   "explanationEn": "Tₙ = a + (n − 1)d = 5 + 9 × 3 = 32.",
+   "learningOutcome": "Find a term of an AP"
+  },
+  {
+   "key": "g10-ch24-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "20, 17, 14, ... සමාන්තර ශ්‍රේඪියේ 8 වන පදය කීයද?",
+   "promptEn": "What is the 8th term of the AP 20, 17, 14, ...?",
+   "answer": "-1",
+   "explanation": "20 + 7 × (−3) = −1.",
+   "explanationEn": "20 + 7 × (−3) = −1.",
+   "learningOutcome": "Find a term of an AP"
+  },
+  {
+   "key": "g10-ch24-q04",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "2, 5, 8, ... සමාන්තර ශ්‍රේඪියේ පළමු පද 10 හි එකතුව කීයද?",
+   "promptEn": "What is the sum of the first 10 terms of the AP 2, 5, 8, ...?",
+   "answer": "155",
+   "explanation": "Sₙ = n/2 [2a + (n − 1)d] = 5 × (4 + 27) = 155.",
+   "explanationEn": "Sₙ = n/2 [2a + (n − 1)d] = 5 × (4 + 27) = 155.",
+   "learningOutcome": "Find the sum of an AP"
+  },
+  {
+   "key": "g10-ch24-q05",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "1 සිට 100 දක්වා පූර්ණ සංඛ්‍යාවල එකතුව කීයද?",
+   "promptEn": "What is the sum of the whole numbers from 1 to 100?",
+   "answer": "5050",
+   "explanation": "100/2 × (1 + 100) = 5050.",
+   "explanationEn": "100/2 × (1 + 100) = 5050.",
+   "learningOutcome": "Find the sum of an AP"
+  },
+  {
+   "key": "g10-ch24-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "4, 9, 14, ... සමාන්තර ශ්‍රේඪියේ 99 යන්න කීවෙනි පදයද?",
+   "promptEn": "Which term of the AP 4, 9, 14, ... is 99?",
+   "answer": "20",
+   "explanation": "4 + (n − 1)5 = 99 → n − 1 = 19 → n = 20.",
+   "explanationEn": "4 + (n − 1)5 = 99, so n − 1 = 19 and n = 20.",
+   "learningOutcome": "Find the position of a term"
+  },
+  {
+   "key": "g10-ch24-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "සමාන්තර ශ්‍රේඪියක පළමු පදය 7 හා 5 වන පදය 19 නම් පොදු අන්තරය කීයද?",
+   "promptEn": "An AP has first term 7 and 5th term 19. What is the common difference?",
+   "answer": "3",
+   "explanation": "7 + 4d = 19 → d = 3.",
+   "explanationEn": "7 + 4d = 19, so d = 3.",
+   "learningOutcome": "Solve problems on APs"
+  },
+  {
+   "key": "g10-ch24-q08",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "සමාන්තර ශ්‍රේඪියක n වන පදය සඳහා සූත්‍රය කුමක්ද? (a = පළමු පදය, d = පොදු අන්තරය)",
+   "promptEn": "What is the formula for the nth term of an AP? (a = first term, d = common difference)",
+   "options": [
+    "a + (n − 1)d",
+    "a + nd",
+    "an + d",
+    "a(n − 1)d"
+   ],
+   "optionsEn": [
+    "a + (n − 1)d",
+    "a + nd",
+    "an + d",
+    "a(n − 1)d"
+   ],
+   "correct": 0,
+   "explanation": "Tₙ = a + (n − 1)d.",
+   "explanationEn": "Tₙ = a + (n − 1)d.",
+   "learningOutcome": "Find a term of an AP"
+  },
+  {
+   "key": "g10-ch24-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පහත දැක්වෙන ඒවා අතරින් සමාන්තර ශ්‍රේඪියක් කුමක්ද?",
+   "promptEn": "Which of these is an arithmetic progression?",
+   "options": [
+    "2, 6, 10, 14, ...",
+    "2, 4, 8, 16, ...",
+    "1, 4, 9, 16, ...",
+    "1, 1, 2, 3, 5, ..."
+   ],
+   "optionsEn": [
+    "2, 6, 10, 14, ...",
+    "2, 4, 8, 16, ...",
+    "1, 4, 9, 16, ...",
+    "1, 1, 2, 3, 5, ..."
+   ],
+   "correct": 0,
+   "explanation": "යාබද පද අතර නියත අන්තරය 4 ඇත.",
+   "explanationEn": "It has a constant difference of 4 between terms.",
+   "learningOutcome": "Recognize arithmetic progressions"
+  },
+  {
+   "key": "g10-ch24-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "සමාන්තර ශ්‍රේඪියක යාබද පද දෙකක් අතර අන්තරය නියතයකි.",
+   "promptEn": "In an AP, the difference between consecutive terms is constant.",
+   "correct": 0,
+   "explanation": "එය පොදු අන්තරයයි.",
+   "explanationEn": "That is the common difference.",
+   "learningOutcome": "Recognize arithmetic progressions"
+  },
+  {
+   "key": "g10-ch24-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "3, 6, 12, 24, ... සමාන්තර ශ්‍රේඪියකි.",
+   "promptEn": "3, 6, 12, 24, ... is an arithmetic progression.",
+   "correct": 1,
+   "explanation": "අන්තර 3, 6, 12 වෙනස් ය. එය ගුණෝත්තර ශ්‍රේඪියකි.",
+   "explanationEn": "The differences 3, 6, 12 vary; it is a geometric progression.",
+   "learningOutcome": "Recognize arithmetic progressions"
+  },
+  {
+   "key": "g10-ch24-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "සෑම මාසයකම රුපියල් 500 කින් ඉතිරි කිරීම වැඩි කරයි. පළමු මාසයේ රුපියල් 1 000 ක් ඉතිරි කළේ නම් 12 වන මාසයේ ඉතිරි කිරීම කීයද?",
+   "promptEn": "Monthly savings rise by Rs. 500 each month, starting at Rs. 1 000. How much is saved in month 12?",
+   "options": [
+    "රු. 6 500",
+    "රු. 7 000",
+    "රු. 6 000",
+    "රු. 12 000"
+   ],
+   "optionsEn": [
+    "Rs. 6 500",
+    "Rs. 7 000",
+    "Rs. 6 000",
+    "Rs. 12 000"
+   ],
+   "correct": 0,
+   "explanation": "1000 + 11 × 500 = 6500.",
+   "explanationEn": "1000 + 11 × 500 = 6500.",
+   "learningOutcome": "Solve problems on APs"
+  },
+  {
+   "key": "g10-ch24-q13",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "සෑම මාසයකම රුපියල් 500 කින් ඉතිරි කිරීම වැඩි කරයි. පළමු මාසයේ රුපියල් 1 000 ක් නම් මාස 12 ක මුළු ඉතිරි කිරීම කීයද? (රුපියල්)",
+   "promptEn": "Savings start at Rs. 1 000 and rise by Rs. 500 a month. What is saved in total over 12 months? (rupees)",
+   "answer": "45000",
+   "explanation": "12/2 × (1000 + 6500) = 6 × 7500 = 45 000.",
+   "explanationEn": "12/2 × (1000 + 6500) = 6 × 7500 = 45 000.",
+   "learningOutcome": "Find the sum of an AP"
+  },
+  {
+   "key": "g10-ch24-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "සමාන්තර ශ්‍රේඪියක පළමු හා අවසාන පද a හා l නම් පද n හි එකතුව n(a + l)/2 වේ.",
+   "promptEn": "If an AP has first term a and last term l, the sum of n terms is n(a + l)/2.",
+   "correct": 0,
+   "explanation": "Sₙ = n/2 (a + l).",
+   "explanationEn": "Sₙ = n/2 (a + l).",
+   "learningOutcome": "Find the sum of an AP"
+  },
+  {
+   "key": "g10-ch24-q15",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "10, 15, 20, ... සමාන්තර ශ්‍රේඪියේ 6 වන පදය කීයද?",
+   "promptEn": "What is the 6th term of the AP 10, 15, 20, ...?",
+   "answer": "35",
+   "explanation": "10 + 5 × 5 = 35.",
+   "explanationEn": "10 + 5 × 5 = 35.",
+   "learningOutcome": "Find a term of an AP"
+  }
+ ]
+}

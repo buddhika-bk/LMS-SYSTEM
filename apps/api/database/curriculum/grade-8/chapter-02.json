@@ -1,0 +1,217 @@
+{
+ "number": 2,
+ "part": 1,
+ "title": "පරිමිතිය",
+ "titleEn": "Perimeter",
+ "outcomes": [
+  "සමපාද ත්‍රිකෝණ, සමද්විපාද ත්‍රිකෝණ, සමචතුරස්‍ර හා ඍජුකෝණාස්‍රවලින් සැදි සංයුක්ත තල රූපවල පරිමිතිය ගණනය කිරීම",
+  "සංයුක්ත තල රූපවල පරිමිතිය ආශ්‍රිත ගැටලු විසඳීම"
+ ],
+ "outcomesEn": [
+  "Calculate the perimeters of composite rectilinear figures made of equilateral and isosceles triangles, squares and rectangles",
+  "Solve problems involving the perimeters of composite rectilinear figures"
+ ],
+ "questions": [
+  {
+   "key": "g8-ch02-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "පාදය 6 cm වන සමචතුරස්‍රයක පරිමිතිය කීයද? (cm)",
+   "promptEn": "What is the perimeter of a square with 6 cm sides? (cm)",
+   "answer": "24",
+   "explanation": "4 × 6 = 24 cm.",
+   "explanationEn": "4 × 6 = 24 cm.",
+   "learningOutcome": "Find perimeters of plane figures"
+  },
+  {
+   "key": "g8-ch02-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "පාද 7 cm, 7 cm හා 4 cm වන සමද්විපාද ත්‍රිකෝණයක පරිමිතිය කීයද? (cm)",
+   "promptEn": "An isosceles triangle has sides 7 cm, 7 cm and 4 cm. What is its perimeter? (cm)",
+   "answer": "18",
+   "explanation": "7 + 7 + 4 = 18 cm.",
+   "explanationEn": "7 + 7 + 4 = 18 cm.",
+   "learningOutcome": "Find perimeters of plane figures"
+  },
+  {
+   "key": "g8-ch02-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "පාදය 5 cm වන සමචතුරස්‍රයක එක් පාදයක් මත, පාදය 5 cm වන සමපාද ත්‍රිකෝණයක් තබා සංයුක්ත රූපයක් සාදා ඇත. එහි පරිමිතිය කීයද? (cm)",
+   "promptEn": "An equilateral triangle with 5 cm sides is placed on one side of a 5 cm square. What is the perimeter of the composite figure? (cm)",
+   "answer": "25",
+   "explanation": "හවුල් පාදය පරිමිතියට නොගැනේ. සමචතුරස්‍රයේ පාද 3 + ත්‍රිකෝණයේ පාද 2 = 5 × 5 = 25 cm.",
+   "explanationEn": "The shared side is not on the outside. 3 square sides + 2 triangle sides = 5 × 5 = 25 cm.",
+   "learningOutcome": "Find perimeters of composite figures"
+  },
+  {
+   "key": "g8-ch02-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "8 cm × 4 cm ඍජුකෝණාස්‍ර දෙකක් දිගින් දිගට (8 cm පාද එකට) තබා සාදන රූපයේ පරිමිතිය කීයද? (cm)",
+   "promptEn": "Two 8 cm × 4 cm rectangles are placed with their 8 cm sides together. What is the perimeter of the new figure? (cm)",
+   "answer": "32",
+   "explanation": "නව රූපය 8 cm × 8 cm. පරිමිතිය 4 × 8 = 32 cm.",
+   "explanationEn": "The new figure is 8 cm × 8 cm, so its perimeter is 4 × 8 = 32 cm.",
+   "learningOutcome": "Find perimeters of composite figures"
+  },
+  {
+   "key": "g8-ch02-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "8 cm × 4 cm ඍජුකෝණාස්‍ර දෙකක් කෙටි පාද (4 cm) එකට තබා සාදන රූපයේ පරිමිතිය කීයද? (cm)",
+   "promptEn": "Two 8 cm × 4 cm rectangles are placed with their 4 cm sides together. What is the perimeter of the new figure? (cm)",
+   "answer": "40",
+   "explanation": "නව රූපය 16 cm × 4 cm. පරිමිතිය 2(16 + 4) = 40 cm.",
+   "explanationEn": "The new figure is 16 cm × 4 cm, so its perimeter is 2(16 + 4) = 40 cm.",
+   "learningOutcome": "Find perimeters of composite figures"
+  },
+  {
+   "key": "g8-ch02-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "පාදය 4 cm වන සමචතුරස්‍ර 3 ක් පේළියකට (පාද එකට) තබා ඇත. සංයුක්ත රූපයේ පරිමිතිය කීයද? (cm)",
+   "promptEn": "Three 4 cm squares are placed in a row, sharing sides. What is the perimeter of the composite figure? (cm)",
+   "answer": "32",
+   "explanation": "රූපය 12 cm × 4 cm. පරිමිතිය 2(12 + 4) = 32 cm.",
+   "explanationEn": "The figure is 12 cm × 4 cm, so its perimeter is 2(12 + 4) = 32 cm.",
+   "learningOutcome": "Find perimeters of composite figures"
+  },
+  {
+   "key": "g8-ch02-q07",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "සංයුක්ත රූපයක පරිමිතිය සෙවීමේදී රූප දෙකට පොදු පාදය එකතු නොකරයි.",
+   "promptEn": "When finding the perimeter of a composite figure, a side shared by two shapes is not added.",
+   "correct": 0,
+   "explanation": "පොදු පාදය රූපයේ ඇතුළත ඇති නිසා මායිමේ නැත.",
+   "explanationEn": "A shared side is inside the figure, not on its boundary.",
+   "learningOutcome": "Find perimeters of composite figures"
+  },
+  {
+   "key": "g8-ch02-q08",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "රූප දෙකක් එකට එකතු කළ විට සංයුක්ත රූපයේ පරිමිතිය සෑම විටම රූප දෙකේ පරිමිතිවල එකතුවට සමාන වේ.",
+   "promptEn": "When two shapes are joined, the composite figure's perimeter always equals the sum of their perimeters.",
+   "correct": 1,
+   "explanation": "පොදු පාද ඉවත් වන නිසා පරිමිතිය අඩු වේ.",
+   "explanationEn": "Shared sides drop out, so the perimeter is less.",
+   "learningOutcome": "Find perimeters of composite figures"
+  },
+  {
+   "key": "g8-ch02-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පාදය 6 cm වන සමපාද ත්‍රිකෝණ දෙකක් එක් පාදයක් පොදුවන සේ එකට තබා ඇත. සංයුක්ත රූපයේ පරිමිතිය කීයද?",
+   "promptEn": "Two equilateral triangles with 6 cm sides share one side. What is the perimeter of the composite figure?",
+   "options": [
+    "24 cm",
+    "36 cm",
+    "30 cm",
+    "18 cm"
+   ],
+   "optionsEn": [
+    "24 cm",
+    "36 cm",
+    "30 cm",
+    "18 cm"
+   ],
+   "correct": 0,
+   "explanation": "පිටත පාද 4 කි: 4 × 6 = 24 cm.",
+   "explanationEn": "There are 4 outside sides: 4 × 6 = 24 cm.",
+   "learningOutcome": "Find perimeters of composite figures"
+  },
+  {
+   "key": "g8-ch02-q10",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "10 m × 6 m ඍජුකෝණාස්‍රාකාර බිමක එක් කෙටි පැත්තක් මත පාද 6 m සමපාද ත්‍රිකෝණාකාර කොටසක් එකතු කර ඇත. මුළු බිම වටා වැටේ දිග කීයද? (m)",
+   "promptEn": "An equilateral triangular piece with 6 m sides is added on a short side of a 10 m × 6 m rectangular plot. How long is the fence around the whole plot? (m)",
+   "answer": "38",
+   "explanation": "10 + 6 + 10 + 6 + 6 = 38 m (පොදු 6 m පැත්ත හැර).",
+   "explanationEn": "10 + 10 + 6 (other short side) + 6 + 6 (triangle sides) = 38 m.",
+   "learningOutcome": "Solve problems on perimeter"
+  },
+  {
+   "key": "g8-ch02-q11",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "පරිමිතිය 36 cm වන සමචතුරස්‍රයක පාදයක දිග කීයද? (cm)",
+   "promptEn": "A square has a perimeter of 36 cm. How long is one side? (cm)",
+   "answer": "9",
+   "explanation": "36 ÷ 4 = 9 cm.",
+   "explanationEn": "36 ÷ 4 = 9 cm.",
+   "learningOutcome": "Solve problems on perimeter"
+  },
+  {
+   "key": "g8-ch02-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "පරිමිතිය 30 cm වන සමද්විපාද ත්‍රිකෝණයක පාදම 10 cm නම් සමාන පාදයක දිග කීයද?",
+   "promptEn": "An isosceles triangle has perimeter 30 cm and base 10 cm. How long is each equal side?",
+   "options": [
+    "10 cm",
+    "20 cm",
+    "15 cm",
+    "5 cm"
+   ],
+   "optionsEn": [
+    "10 cm",
+    "20 cm",
+    "15 cm",
+    "5 cm"
+   ],
+   "correct": 0,
+   "explanation": "(30 − 10) ÷ 2 = 10 cm.",
+   "explanationEn": "(30 − 10) ÷ 2 = 10 cm.",
+   "learningOutcome": "Solve problems on perimeter"
+  },
+  {
+   "key": "g8-ch02-q13",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "පාදය 3 cm වන සමපාද ත්‍රිකෝණ 4 ක් එකට තබා පාදය 6 cm වන විශාල සමපාද ත්‍රිකෝණයක් සාදා ඇත. විශාල ත්‍රිකෝණයේ පරිමිතිය කීයද? (cm)",
+   "promptEn": "Four equilateral triangles with 3 cm sides form one large equilateral triangle with 6 cm sides. What is the large triangle's perimeter? (cm)",
+   "answer": "18",
+   "explanation": "3 × 6 = 18 cm.",
+   "explanationEn": "3 × 6 = 18 cm.",
+   "learningOutcome": "Find perimeters of composite figures"
+  },
+  {
+   "key": "g8-ch02-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "සමාන සමචතුරස්‍ර 4 ක් 2 × 2 ලෙස තැබූ විට ලැබෙන රූපයේ පරිමිතිය, ඒවා පේළියකට තැබූ විට ලැබෙන රූපයේ පරිමිතියට වඩා අඩු ය.",
+   "promptEn": "Four equal squares arranged 2 × 2 make a smaller perimeter than the same squares in a row.",
+   "correct": 0,
+   "explanation": "පාදය a නම් 2 × 2 රූපය 8a, පේළිය 10a.",
+   "explanationEn": "With side a, the 2 × 2 block has perimeter 8a and the row has 10a.",
+   "learningOutcome": "Compare perimeters of composite figures"
+  },
+  {
+   "key": "g8-ch02-q15",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "පරිමිතිය මනින ඒකකයක් කුමක්ද?",
+   "promptEn": "Which is a unit for perimeter?",
+   "options": [
+    "cm",
+    "cm²",
+    "cm³",
+    "kg"
+   ],
+   "optionsEn": [
+    "cm",
+    "cm²",
+    "cm³",
+    "kg"
+   ],
+   "correct": 0,
+   "explanation": "පරිමිතිය දිගක් නිසා cm, m වැනි දිග ඒකකවලින් මනී.",
+   "explanationEn": "Perimeter is a length, so it is measured in units like cm or m.",
+   "learningOutcome": "Find perimeters of plane figures"
+  }
+ ]
+}

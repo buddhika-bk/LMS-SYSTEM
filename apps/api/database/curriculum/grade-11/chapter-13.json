@@ -1,0 +1,229 @@
+{
+ "number": 13,
+ "part": 2,
+ "title": "සමීකරණ",
+ "titleEn": "Equations",
+ "outcomes": [
+  "පරිමේය සංගුණක සහිත සමගාමී සමීකරණ ගොඩනැගීම හා විසඳීම",
+  "සාධක, වර්ග පූර්ණ කිරීම හා සූත්‍රය භාවිතයෙන් වර්ගජ සමීකරණ විසඳීම"
+ ],
+ "outcomesEn": [
+  "Construct and solve simultaneous equations with rational coefficients",
+  "Solve quadratic equations by factoring, completing the square and the formula"
+ ],
+ "questions": [
+  {
+   "key": "g11-ch13-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "x² − 5x + 6 = 0 හි විශාල විසඳුම කුමක්ද?",
+   "promptEn": "What is the larger solution of x² − 5x + 6 = 0?",
+   "answer": "3",
+   "explanation": "(x − 2)(x − 3) = 0.",
+   "explanationEn": "(x − 2)(x − 3) = 0.",
+   "learningOutcome": "Solve quadratics by factoring"
+  },
+  {
+   "key": "g11-ch13-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "x² + x − 12 = 0 හි ධන විසඳුම කුමක්ද?",
+   "promptEn": "What is the positive solution of x² + x − 12 = 0?",
+   "answer": "3",
+   "explanation": "(x + 4)(x − 3) = 0.",
+   "explanationEn": "(x + 4)(x − 3) = 0.",
+   "learningOutcome": "Solve quadratics by factoring"
+  },
+  {
+   "key": "g11-ch13-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "2x² − 7x + 3 = 0 හි කුඩා විසඳුම කුමක්ද?",
+   "promptEn": "What is the smaller solution of 2x² − 7x + 3 = 0?",
+   "answer": "0.5",
+   "explanation": "(2x − 1)(x − 3) = 0 → x = ½ හෝ 3.",
+   "explanationEn": "(2x − 1)(x − 3) = 0 gives x = ½ or 3.",
+   "learningOutcome": "Solve quadratics by factoring"
+  },
+  {
+   "key": "g11-ch13-q04",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "x² + 6x + k = (x + 3)² වීමට k කීයද?",
+   "promptEn": "Find k so that x² + 6x + k = (x + 3)².",
+   "answer": "9",
+   "explanation": "(x + 3)² = x² + 6x + 9.",
+   "explanationEn": "(x + 3)² = x² + 6x + 9.",
+   "learningOutcome": "Complete the square"
+  },
+  {
+   "key": "g11-ch13-q05",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "x² − 2x − 1 = 0 හි ධන විසඳුම ආසන්න දශම 2 කට කීයද?",
+   "promptEn": "Find the positive solution of x² − 2x − 1 = 0 to 2 decimal places.",
+   "answer": "2.41",
+   "explanation": "x = 1 + √2 ≈ 2.41.",
+   "explanationEn": "x = 1 + √2 ≈ 2.41.",
+   "learningOutcome": "Solve quadratics using the formula"
+  },
+  {
+   "key": "g11-ch13-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "x/2 + y/3 = 4 හා x − y = 3 විසඳන්න. x කීයද?",
+   "promptEn": "Solve x/2 + y/3 = 4 and x − y = 3. What is x?",
+   "answer": "6",
+   "explanation": "3x + 2y = 24, y = x − 3 → 5x = 30 → x = 6.",
+   "explanationEn": "3x + 2y = 24 and y = x − 3, so 5x = 30 and x = 6.",
+   "learningOutcome": "Solve simultaneous equations with rational coefficients"
+  },
+  {
+   "key": "g11-ch13-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "x/2 + y/3 = 4 හා x − y = 3 විසඳන්න. y කීයද?",
+   "promptEn": "Solve x/2 + y/3 = 4 and x − y = 3. What is y?",
+   "answer": "3",
+   "explanation": "y = 6 − 3 = 3.",
+   "explanationEn": "y = 6 − 3 = 3.",
+   "learningOutcome": "Solve simultaneous equations with rational coefficients"
+  },
+  {
+   "key": "g11-ch13-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "සෘජුකෝණාස්‍රයක දිග පළලට වඩා 2 cm වැඩි ය; වර්ගඵලය 48 cm² යි. පළල කීයද? (cm)",
+   "promptEn": "A rectangle is 2 cm longer than it is wide, with area 48 cm². Find the width. (cm)",
+   "answer": "6",
+   "explanation": "x(x + 2) = 48 → x = 6.",
+   "explanationEn": "x(x + 2) = 48, so x = 6.",
+   "learningOutcome": "Construct quadratic equations"
+  },
+  {
+   "key": "g11-ch13-q09",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "ax² + bx + c = 0 විසඳීමේ සූත්‍රය කුමක්ද?",
+   "promptEn": "What is the formula for solving ax² + bx + c = 0?",
+   "options": [
+    "x = (−b ± √(b² − 4ac)) / 2a",
+    "x = (b ± √(b² − 4ac)) / 2a",
+    "x = −b / 2a",
+    "x = (−b ± √(b² + 4ac)) / 2a"
+   ],
+   "optionsEn": [
+    "x = (−b ± √(b² − 4ac)) / 2a",
+    "x = (b ± √(b² − 4ac)) / 2a",
+    "x = −b / 2a",
+    "x = (−b ± √(b² + 4ac)) / 2a"
+   ],
+   "correct": 0,
+   "explanation": "වර්ගජ සූත්‍රය.",
+   "explanationEn": "The quadratic formula.",
+   "learningOutcome": "Solve quadratics using the formula"
+  },
+  {
+   "key": "g11-ch13-q10",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "x² − 9 = 0 හි විසඳුම් මොනවාද?",
+   "promptEn": "What are the solutions of x² − 9 = 0?",
+   "options": [
+    "x = 3 හෝ x = −3",
+    "x = 3 පමණි",
+    "x = 9",
+    "x = 81"
+   ],
+   "optionsEn": [
+    "x = 3 or x = −3",
+    "Only x = 3",
+    "x = 9",
+    "x = 81"
+   ],
+   "correct": 0,
+   "explanation": "(x − 3)(x + 3) = 0.",
+   "explanationEn": "(x − 3)(x + 3) = 0.",
+   "learningOutcome": "Solve quadratics by factoring"
+  },
+  {
+   "key": "g11-ch13-q11",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "x² + 4x = 5 වර්ග පූර්ණ කළ විට කුමක්ද?",
+   "promptEn": "Complete the square for x² + 4x = 5.",
+   "options": [
+    "(x + 2)² = 9",
+    "(x + 4)² = 5",
+    "(x + 2)² = 5",
+    "(x + 2)² = 1"
+   ],
+   "optionsEn": [
+    "(x + 2)² = 9",
+    "(x + 4)² = 5",
+    "(x + 2)² = 5",
+    "(x + 2)² = 1"
+   ],
+   "correct": 0,
+   "explanation": "දෙපැත්තටම 4 එකතු කරයි.",
+   "explanationEn": "Add 4 to both sides.",
+   "learningOutcome": "Complete the square"
+  },
+  {
+   "key": "g11-ch13-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "x² + 2x + 5 = 0 සමීකරණයට තාත්වික විසඳුම් කීයක් තිබේද?",
+   "promptEn": "How many real solutions does x² + 2x + 5 = 0 have?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "අනන්ත"
+   ],
+   "optionsEn": [
+    "0",
+    "1",
+    "2",
+    "Infinitely many"
+   ],
+   "correct": 0,
+   "explanation": "b² − 4ac = 4 − 20 < 0.",
+   "explanationEn": "b² − 4ac = 4 − 20 < 0.",
+   "learningOutcome": "Solve quadratics using the formula"
+  },
+  {
+   "key": "g11-ch13-q13",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "වර්ගජ සමීකරණයකට උපරිම විසඳුම් 2 ක් ඇත.",
+   "promptEn": "A quadratic equation has at most 2 solutions.",
+   "correct": 0,
+   "explanation": "x² අංශක 2 කි.",
+   "explanationEn": "It has degree 2.",
+   "learningOutcome": "Solve quadratic equations"
+  },
+  {
+   "key": "g11-ch13-q14",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "x² = 4x හි එකම විසඳුම x = 4 වේ.",
+   "promptEn": "The only solution of x² = 4x is x = 4.",
+   "correct": 1,
+   "explanation": "x(x − 4) = 0 → x = 0 හෝ 4.",
+   "explanationEn": "x(x − 4) = 0 gives x = 0 or 4.",
+   "learningOutcome": "Solve quadratics by factoring"
+  },
+  {
+   "key": "g11-ch13-q15",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "x² − 6x + 9 = 0 ට සමාන විසඳුම් දෙකක් (x = 3) ඇත.",
+   "promptEn": "x² − 6x + 9 = 0 has two equal solutions (x = 3).",
+   "correct": 0,
+   "explanation": "(x − 3)² = 0.",
+   "explanationEn": "(x − 3)² = 0.",
+   "learningOutcome": "Solve quadratics by factoring"
+  }
+ ]
+}

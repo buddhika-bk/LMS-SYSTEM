@@ -1,0 +1,219 @@
+{
+ "number": 13,
+ "part": 1,
+ "title": "භාග I",
+ "titleEn": "Fractions I",
+ "outcomes": [
+  "භාගයක් පූර්ණ සංඛ්‍යාවකින් ගුණ කිරීම",
+  "භාගයක් භාගයකින් ගුණ කිරීම",
+  "භාගයක් මිශ්‍ර සංඛ්‍යාවකින් හා මිශ්‍ර සංඛ්‍යාවක් මිශ්‍ර සංඛ්‍යාවකින් ගුණ කිරීම"
+ ],
+ "outcomesEn": [
+  "Multiply a fraction by a whole number",
+  "Multiply a fraction by a fraction",
+  "Multiply a fraction by a mixed number and a mixed number by a mixed number"
+ ],
+ "questions": [
+  {
+   "key": "g8-ch13-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "2/5 × 3 හි අගය සොයන්න.",
+   "promptEn": "Find 2/5 × 3.",
+   "answer": "6/5",
+   "explanation": "2 × 3 = 6 → 6/5 = 1 1/5.",
+   "explanationEn": "2 × 3 = 6, giving 6/5 = 1 1/5.",
+   "learningOutcome": "Multiply a fraction by a whole number"
+  },
+  {
+   "key": "g8-ch13-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "3/4 × 8 හි අගය සොයන්න.",
+   "promptEn": "Find 3/4 × 8.",
+   "answer": "6",
+   "explanation": "3 × 8 ÷ 4 = 6.",
+   "explanationEn": "3 × 8 ÷ 4 = 6.",
+   "learningOutcome": "Multiply a fraction by a whole number"
+  },
+  {
+   "key": "g8-ch13-q03",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "2/3 × 4/5 හි අගය සොයන්න.",
+   "promptEn": "Find 2/3 × 4/5.",
+   "answer": "8/15",
+   "explanation": "ලව × ලව, හර × හර: 8/15.",
+   "explanationEn": "Multiply numerators and denominators: 8/15.",
+   "learningOutcome": "Multiply a fraction by a fraction"
+  },
+  {
+   "key": "g8-ch13-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "3/8 × 4/9 හි අගය සරලම ආකාරයෙන් සොයන්න.",
+   "promptEn": "Find 3/8 × 4/9 in simplest form.",
+   "answer": "1/6",
+   "explanation": "12/72 = 1/6.",
+   "explanationEn": "12/72 = 1/6.",
+   "learningOutcome": "Multiply a fraction by a fraction"
+  },
+  {
+   "key": "g8-ch13-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "1/2 × 2 2/3 හි අගය සොයන්න.",
+   "promptEn": "Find 1/2 × 2 2/3.",
+   "answer": "4/3",
+   "explanation": "2 2/3 = 8/3. 1/2 × 8/3 = 8/6 = 4/3.",
+   "explanationEn": "2 2/3 = 8/3, and 1/2 × 8/3 = 8/6 = 4/3.",
+   "learningOutcome": "Multiply a fraction by a mixed number"
+  },
+  {
+   "key": "g8-ch13-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "1 1/2 × 2 1/3 හි අගය විෂම භාගයක් ලෙස සොයන්න.",
+   "promptEn": "Find 1 1/2 × 2 1/3 as an improper fraction.",
+   "answer": "7/2",
+   "explanation": "3/2 × 7/3 = 21/6 = 7/2.",
+   "explanationEn": "3/2 × 7/3 = 21/6 = 7/2.",
+   "learningOutcome": "Multiply mixed numbers"
+  },
+  {
+   "key": "g8-ch13-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "2 1/4 × 1 1/3 හි අගය සොයන්න.",
+   "promptEn": "Find 2 1/4 × 1 1/3.",
+   "answer": "3",
+   "explanation": "9/4 × 4/3 = 36/12 = 3.",
+   "explanationEn": "9/4 × 4/3 = 36/12 = 3.",
+   "learningOutcome": "Multiply mixed numbers"
+  },
+  {
+   "key": "g8-ch13-q08",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "1/2 × 1/2 = 1/4 වේ.",
+   "promptEn": "1/2 × 1/2 = 1/4.",
+   "correct": 0,
+   "explanation": "1 × 1 = 1, 2 × 2 = 4.",
+   "explanationEn": "1 × 1 = 1 and 2 × 2 = 4.",
+   "learningOutcome": "Multiply a fraction by a fraction"
+  },
+  {
+   "key": "g8-ch13-q09",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "2/3 × 3/4 = 5/7 වේ.",
+   "promptEn": "2/3 × 3/4 = 5/7.",
+   "correct": 1,
+   "explanation": "6/12 = 1/2. (ලව හා හර එකතු නොකරයි.)",
+   "explanationEn": "It is 6/12 = 1/2. (Numerators and denominators are not added.)",
+   "learningOutcome": "Multiply a fraction by a fraction"
+  },
+  {
+   "key": "g8-ch13-q10",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "රුපියල් 600 කින් 2/3 ක් කීයද? (රුපියල්වලින්)",
+   "promptEn": "What is 2/3 of Rs. 600? (rupees)",
+   "answer": "400",
+   "explanation": "600 × 2/3 = 400.",
+   "explanationEn": "600 × 2/3 = 400.",
+   "learningOutcome": "Multiply a fraction by a whole number"
+  },
+  {
+   "key": "g8-ch13-q11",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "3/5 × 10/9 හි අගය කුමක්ද?",
+   "promptEn": "What is 3/5 × 10/9?",
+   "options": [
+    "2/3",
+    "13/14",
+    "3/2",
+    "30/14"
+   ],
+   "optionsEn": [
+    "2/3",
+    "13/14",
+    "3/2",
+    "30/14"
+   ],
+   "correct": 0,
+   "explanation": "30/45 = 2/3 (15 න් බෙදූ විට).",
+   "explanationEn": "30/45 = 2/3 (dividing by 15).",
+   "learningOutcome": "Multiply a fraction by a fraction"
+  },
+  {
+   "key": "g8-ch13-q12",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "2 1/2 × 4 හි අගය කුමක්ද?",
+   "promptEn": "What is 2 1/2 × 4?",
+   "options": [
+    "10",
+    "8 1/2",
+    "6",
+    "9"
+   ],
+   "optionsEn": [
+    "10",
+    "8 1/2",
+    "6",
+    "9"
+   ],
+   "correct": 0,
+   "explanation": "5/2 × 4 = 20/2 = 10.",
+   "explanationEn": "5/2 × 4 = 20/2 = 10.",
+   "learningOutcome": "Multiply a mixed number by a whole number"
+  },
+  {
+   "key": "g8-ch13-q13",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ඉඩමක 3/4 ක වගා කර ඇති අතර, ඉන් 2/3 ක එළවළු වගා කර ඇත. එළවළු වගා කළ කොටස සම්පූර්ණ ඉඩමේ භාගයක් ලෙස කීයද?",
+   "promptEn": "3/4 of a plot is cultivated, and 2/3 of that has vegetables. What fraction of the whole plot has vegetables?",
+   "answer": "1/2",
+   "explanation": "3/4 × 2/3 = 6/12 = 1/2.",
+   "explanationEn": "3/4 × 2/3 = 6/12 = 1/2.",
+   "learningOutcome": "Multiply a fraction by a fraction"
+  },
+  {
+   "key": "g8-ch13-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "නියම භාග දෙකක ගුණිතය සෑම විටම එම භාග දෙකටම වඩා කුඩා වේ.",
+   "promptEn": "The product of two proper fractions is always smaller than each of them.",
+   "correct": 0,
+   "explanation": "1 ට අඩු සංඛ්‍යාවකින් ගුණ කළ විට අගය අඩු වේ. උදා: 1/2 × 1/3 = 1/6.",
+   "explanationEn": "Multiplying by a number less than 1 makes it smaller, e.g. 1/2 × 1/3 = 1/6.",
+   "learningOutcome": "Multiply a fraction by a fraction"
+  },
+  {
+   "key": "g8-ch13-q15",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "1 2/3 × 1 1/5 හි අගය කුමක්ද?",
+   "promptEn": "What is 1 2/3 × 1 1/5?",
+   "options": [
+    "2",
+    "1 2/15",
+    "2 2/15",
+    "1"
+   ],
+   "optionsEn": [
+    "2",
+    "1 2/15",
+    "2 2/15",
+    "1"
+   ],
+   "correct": 0,
+   "explanation": "5/3 × 6/5 = 30/15 = 2.",
+   "explanationEn": "5/3 × 6/5 = 30/15 = 2.",
+   "learningOutcome": "Multiply mixed numbers"
+  }
+ ]
+}

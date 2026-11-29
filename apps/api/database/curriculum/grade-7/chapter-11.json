@@ -1,0 +1,243 @@
+{
+ "number": 11,
+ "part": 1,
+ "title": "දශම",
+ "titleEn": "Decimals",
+ "outcomes": [
+  "හරය දහයේ බලයක් ලෙස ලිවිය හැකි භාගයක් දශම සංඛ්‍යාවක් ලෙස ලිවීම",
+  "දශම සංඛ්‍යාවක් භාගයක් ලෙස ලිවීම",
+  "දශම සංඛ්‍යාවක් පූර්ණ සංඛ්‍යාවකින් ගුණ කිරීම හා බෙදීම"
+ ],
+ "outcomesEn": [
+  "Represent a fraction whose denominator is a power of ten as a decimal",
+  "Represent a decimal number as a fraction",
+  "Multiply and divide a decimal number by a whole number"
+ ],
+ "questions": [
+  {
+   "key": "g7-ch11-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "37/100 දශමයක් ලෙස ලියූ විට කුමක්ද?",
+   "promptEn": "Write 37/100 as a decimal.",
+   "options": [
+    "0.37",
+    "3.7",
+    "0.037",
+    "37.0"
+   ],
+   "optionsEn": [
+    "0.37",
+    "3.7",
+    "0.037",
+    "37.0"
+   ],
+   "correct": 0,
+   "explanation": "සියයෙන් පංගු 37 = 0.37.",
+   "explanationEn": "37 hundredths = 0.37.",
+   "learningOutcome": "Write a fraction with denominator a power of ten as a decimal"
+  },
+  {
+   "key": "g7-ch11-q02",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "9/1000 දශමයක් ලෙස ලියූ විට කුමක්ද?",
+   "promptEn": "Write 9/1000 as a decimal.",
+   "options": [
+    "0.009",
+    "0.09",
+    "0.9",
+    "9.000"
+   ],
+   "optionsEn": [
+    "0.009",
+    "0.09",
+    "0.9",
+    "9.000"
+   ],
+   "correct": 0,
+   "explanation": "දහසෙන් පංගු 9 = 0.009.",
+   "explanationEn": "9 thousandths = 0.009.",
+   "learningOutcome": "Write a fraction with denominator a power of ten as a decimal"
+  },
+  {
+   "key": "g7-ch11-q03",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "3/5 දශමයක් ලෙස ලියූ විට කුමක්ද?",
+   "promptEn": "Write 3/5 as a decimal.",
+   "options": [
+    "0.6",
+    "0.35",
+    "0.53",
+    "3.5"
+   ],
+   "optionsEn": [
+    "0.6",
+    "0.35",
+    "0.53",
+    "3.5"
+   ],
+   "correct": 0,
+   "explanation": "3/5 = 6/10 = 0.6.",
+   "explanationEn": "3/5 = 6/10 = 0.6.",
+   "learningOutcome": "Write a fraction as a decimal"
+  },
+  {
+   "key": "g7-ch11-q04",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "0.25 සරලම ආකාරයේ භාගයක් ලෙස ලියූ විට කුමක්ද?",
+   "promptEn": "Write 0.25 as a fraction in simplest form.",
+   "options": [
+    "1/4",
+    "25/10",
+    "2/5",
+    "1/25"
+   ],
+   "optionsEn": [
+    "1/4",
+    "25/10",
+    "2/5",
+    "1/25"
+   ],
+   "correct": 0,
+   "explanation": "0.25 = 25/100 = 1/4.",
+   "explanationEn": "0.25 = 25/100 = 1/4.",
+   "learningOutcome": "Write a decimal as a fraction"
+  },
+  {
+   "key": "g7-ch11-q05",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "2.4 × 3 හි අගය සොයන්න.",
+   "promptEn": "Find 2.4 × 3.",
+   "answer": "7.2",
+   "explanation": "24 × 3 = 72, දශමස්ථාන 1 ක් → 7.2.",
+   "explanationEn": "24 × 3 = 72 with one decimal place, so 7.2.",
+   "learningOutcome": "Multiply a decimal by a whole number"
+  },
+  {
+   "key": "g7-ch11-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "1.25 × 4 හි අගය සොයන්න.",
+   "promptEn": "Find 1.25 × 4.",
+   "answer": "5",
+   "explanation": "125 × 4 = 500, දශමස්ථාන 2 → 5.00 = 5.",
+   "explanationEn": "125 × 4 = 500 with two decimal places, so 5.00 = 5.",
+   "learningOutcome": "Multiply a decimal by a whole number"
+  },
+  {
+   "key": "g7-ch11-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "0.36 × 10 හි අගය සොයන්න.",
+   "promptEn": "Find 0.36 × 10.",
+   "answer": "3.6",
+   "explanation": "10 න් ගුණ කරන විට දශම තිත දකුණට එක් ස්ථානයක් යයි.",
+   "explanationEn": "Multiplying by 10 moves the decimal point one place right.",
+   "learningOutcome": "Multiply a decimal by a whole number"
+  },
+  {
+   "key": "g7-ch11-q08",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "8.4 ÷ 4 හි අගය සොයන්න.",
+   "promptEn": "Find 8.4 ÷ 4.",
+   "answer": "2.1",
+   "explanation": "84 ÷ 4 = 21 → 2.1.",
+   "explanationEn": "84 ÷ 4 = 21, so 2.1.",
+   "learningOutcome": "Divide a decimal by a whole number"
+  },
+  {
+   "key": "g7-ch11-q09",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "7.5 ÷ 5 හි අගය සොයන්න.",
+   "promptEn": "Find 7.5 ÷ 5.",
+   "answer": "1.5",
+   "explanation": "75 ÷ 5 = 15 → 1.5.",
+   "explanationEn": "75 ÷ 5 = 15, so 1.5.",
+   "learningOutcome": "Divide a decimal by a whole number"
+  },
+  {
+   "key": "g7-ch11-q10",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "4.56 ÷ 100 හි අගය සොයන්න.",
+   "promptEn": "Find 4.56 ÷ 100.",
+   "answer": "0.0456",
+   "explanation": "100 න් බෙදන විට දශම තිත වමට ස්ථාන දෙකක් යයි.",
+   "explanationEn": "Dividing by 100 moves the decimal point two places left.",
+   "learningOutcome": "Divide a decimal by a whole number"
+  },
+  {
+   "key": "g7-ch11-q11",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "0.5 = 5/10 = 1/2 වේ.",
+   "promptEn": "0.5 = 5/10 = 1/2.",
+   "correct": 0,
+   "explanation": "5/10 සරල කළ විට 1/2.",
+   "explanationEn": "5/10 simplifies to 1/2.",
+   "learningOutcome": "Write a decimal as a fraction"
+  },
+  {
+   "key": "g7-ch11-q12",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "0.4 × 3 = 0.12 වේ.",
+   "promptEn": "0.4 × 3 = 0.12.",
+   "correct": 1,
+   "explanation": "4 × 3 = 12, දශමස්ථාන එකක් → 1.2.",
+   "explanationEn": "4 × 3 = 12 with one decimal place gives 1.2.",
+   "learningOutcome": "Multiply a decimal by a whole number"
+  },
+  {
+   "key": "g7-ch11-q13",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "එක් පෑනක මිල රුපියල් 12.50 කි. පෑන් 6 ක මිල කීයද? (රුපියල්වලින්)",
+   "promptEn": "One pen costs Rs. 12.50. What do 6 pens cost in rupees?",
+   "answer": "75",
+   "explanation": "12.50 × 6 = 75.00.",
+   "explanationEn": "12.50 × 6 = 75.00.",
+   "learningOutcome": "Multiply a decimal by a whole number"
+  },
+  {
+   "key": "g7-ch11-q14",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "රිබන් 4.8 m ක් සමාන කැබලි 6 කට කැපූ විට එක් කැබැල්ලක දිග කීයද? (m වලින්)",
+   "promptEn": "A 4.8 m ribbon is cut into 6 equal pieces. How long is each piece in metres?",
+   "answer": "0.8",
+   "explanation": "4.8 ÷ 6 = 0.8.",
+   "explanationEn": "4.8 ÷ 6 = 0.8.",
+   "learningOutcome": "Divide a decimal by a whole number"
+  },
+  {
+   "key": "g7-ch11-q15",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "3.75 භාගයක් ලෙස (සරලම ආකාරයෙන්) ලියූ විට කුමක්ද?",
+   "promptEn": "Write 3.75 as a fraction in simplest form.",
+   "options": [
+    "15/4",
+    "375/10",
+    "3/75",
+    "7/2"
+   ],
+   "optionsEn": [
+    "15/4",
+    "375/10",
+    "3/75",
+    "7/2"
+   ],
+   "correct": 0,
+   "explanation": "3.75 = 375/100 = 15/4 (25 න් බෙදූ විට).",
+   "explanationEn": "3.75 = 375/100 = 15/4 (dividing by 25).",
+   "learningOutcome": "Write a decimal as a fraction"
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "number": 12,
+ "part": 1,
+ "title": "වීජීය ප්‍රකාශන",
+ "titleEn": "Algebraic Expressions",
+ "outcomes": [
+  "වීජීය ප්‍රකාශන ගොඩනැගීම",
+  "වීජීය ප්‍රකාශන සුළු කිරීම",
+  "සංඛ්‍යා ආදේශ කර වීජීය ප්‍රකාශනවල අගය සෙවීම"
+ ],
+ "outcomesEn": [
+  "Construct algebraic expressions",
+  "Simplify algebraic expressions",
+  "Find the value of algebraic expressions by substituting numbers"
+ ],
+ "questions": [
+  {
+   "key": "g7-ch12-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "\"x හි තුන් ගුණයට 5 ක් එකතු කිරීම\" වීජීය ප්‍රකාශනයක් ලෙස කුමක්ද?",
+   "promptEn": "Which expression means \"5 added to three times x\"?",
+   "options": [
+    "3x + 5",
+    "5x + 3",
+    "3(x + 5)",
+    "x + 15"
+   ],
+   "optionsEn": [
+    "3x + 5",
+    "5x + 3",
+    "3(x + 5)",
+    "x + 15"
+   ],
+   "correct": 0,
+   "explanation": "x හි තුන් ගුණය 3x. එයට 5 එකතු කිරීම 3x + 5.",
+   "explanationEn": "Three times x is 3x; adding 5 gives 3x + 5.",
+   "learningOutcome": "Construct algebraic expressions"
+  },
+  {
+   "key": "g7-ch12-q02",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "2a + 3a සුළු කළ විට කුමක්ද?",
+   "promptEn": "Simplify 2a + 3a.",
+   "options": [
+    "5a",
+    "6a",
+    "5a²",
+    "23a"
+   ],
+   "optionsEn": [
+    "5a",
+    "6a",
+    "5a²",
+    "23a"
+   ],
+   "correct": 0,
+   "explanation": "සමාන පද එකතු කරයි: 2 + 3 = 5 → 5a.",
+   "explanationEn": "Add like terms: 2 + 3 = 5, so 5a.",
+   "learningOutcome": "Simplify algebraic expressions"
+  },
+  {
+   "key": "g7-ch12-q03",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "7x − 2x + y සුළු කළ විට කුමක්ද?",
+   "promptEn": "Simplify 7x − 2x + y.",
+   "options": [
+    "5x + y",
+    "5xy",
+    "9x + y",
+    "6x"
+   ],
+   "optionsEn": [
+    "5x + y",
+    "5xy",
+    "9x + y",
+    "6x"
+   ],
+   "correct": 0,
+   "explanation": "7x − 2x = 5x. y වෙනස් පදයක් නිසා එලෙසම තබයි: 5x + y.",
+   "explanationEn": "7x − 2x = 5x; y is an unlike term so it stays: 5x + y.",
+   "learningOutcome": "Simplify algebraic expressions"
+  },
+  {
+   "key": "g7-ch12-q04",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "4m + 3n − m + 2n සුළු කළ විට කුමක්ද?",
+   "promptEn": "Simplify 4m + 3n − m + 2n.",
+   "options": [
+    "3m + 5n",
+    "5m + 5n",
+    "3m + n",
+    "8mn"
+   ],
+   "optionsEn": [
+    "3m + 5n",
+    "5m + 5n",
+    "3m + n",
+    "8mn"
+   ],
+   "correct": 0,
+   "explanation": "m පද: 4m − m = 3m. n පද: 3n + 2n = 5n.",
+   "explanationEn": "m terms: 4m − m = 3m. n terms: 3n + 2n = 5n.",
+   "learningOutcome": "Simplify algebraic expressions"
+  },
+  {
+   "key": "g7-ch12-q05",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "x = 4 නම් 3x + 2 හි අගය කීයද?",
+   "promptEn": "If x = 4, find 3x + 2.",
+   "answer": "14",
+   "explanation": "3 × 4 + 2 = 12 + 2 = 14.",
+   "explanationEn": "3 × 4 + 2 = 12 + 2 = 14.",
+   "learningOutcome": "Substitute into algebraic expressions"
+  },
+  {
+   "key": "g7-ch12-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "a = 5 හා b = 2 නම් 2a − 3b හි අගය කීයද?",
+   "promptEn": "If a = 5 and b = 2, find 2a − 3b.",
+   "answer": "4",
+   "explanation": "2 × 5 − 3 × 2 = 10 − 6 = 4.",
+   "explanationEn": "2 × 5 − 3 × 2 = 10 − 6 = 4.",
+   "learningOutcome": "Substitute into algebraic expressions"
+  },
+  {
+   "key": "g7-ch12-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "p = 3 නම් 5p − 7 හි අගය කීයද?",
+   "promptEn": "If p = 3, find 5p − 7.",
+   "answer": "8",
+   "explanation": "15 − 7 = 8.",
+   "explanationEn": "15 − 7 = 8.",
+   "learningOutcome": "Substitute into algebraic expressions"
+  },
+  {
+   "key": "g7-ch12-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "x = −2 නම් x + 9 හි අගය කීයද?",
+   "promptEn": "If x = −2, find x + 9.",
+   "answer": "7",
+   "explanation": "(−2) + 9 = 7.",
+   "explanationEn": "(−2) + 9 = 7.",
+   "learningOutcome": "Substitute directed numbers into expressions"
+  },
+  {
+   "key": "g7-ch12-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පෑනක මිල රුපියල් x ද පොතක මිල රුපියල් y ද වේ. පෑන් 3 ක හා පොත් 2 ක මිල දැක්වෙන ප්‍රකාශනය කුමක්ද?",
+   "promptEn": "A pen costs Rs. x and a book costs Rs. y. Which expression gives the cost of 3 pens and 2 books?",
+   "options": [
+    "3x + 2y",
+    "5xy",
+    "3y + 2x",
+    "6xy"
+   ],
+   "optionsEn": [
+    "3x + 2y",
+    "5xy",
+    "3y + 2x",
+    "6xy"
+   ],
+   "correct": 0,
+   "explanation": "පෑන් 3 = 3x, පොත් 2 = 2y. එකතුව 3x + 2y.",
+   "explanationEn": "3 pens cost 3x and 2 books cost 2y, so 3x + 2y.",
+   "learningOutcome": "Construct algebraic expressions"
+  },
+  {
+   "key": "g7-ch12-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "3x හා 3y සමාන පද වේ.",
+   "promptEn": "3x and 3y are like terms.",
+   "correct": 1,
+   "explanation": "සමාන පදවල අක්ෂර කොටස එකම විය යුතුය. x හා y වෙනස් ය.",
+   "explanationEn": "Like terms must have the same letter part; x and y are different.",
+   "learningOutcome": "Identify like terms"
+  },
+  {
+   "key": "g7-ch12-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "5a − 5a = 0 වේ.",
+   "promptEn": "5a − 5a = 0.",
+   "correct": 0,
+   "explanation": "එකම පදය අඩු කළ විට 0 ලැබේ.",
+   "explanationEn": "Subtracting a term from itself gives 0.",
+   "learningOutcome": "Simplify algebraic expressions"
+  },
+  {
+   "key": "g7-ch12-q12",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ඍජුකෝණාස්‍රයක දිග (x + 3) cm හා පළල x cm වේ. x = 5 නම් පරිමිතිය කීයද? (2(x + 3) + 2x)",
+   "promptEn": "A rectangle is (x + 3) cm long and x cm wide. If x = 5, find its perimeter. (2(x + 3) + 2x)",
+   "answer": "26",
+   "explanation": "දිග 8, පළල 5. පරිමිතිය 2 × 8 + 2 × 5 = 26 cm.",
+   "explanationEn": "Length 8 and width 5, so perimeter = 2 × 8 + 2 × 5 = 26 cm.",
+   "learningOutcome": "Substitute into algebraic expressions"
+  },
+  {
+   "key": "g7-ch12-q13",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "2(x + 4) සුළු කළ විට (වරහන් ඉවත් කළ විට) කුමක්ද?",
+   "promptEn": "Expand 2(x + 4).",
+   "options": [
+    "2x + 8",
+    "2x + 4",
+    "x + 8",
+    "2x + 6"
+   ],
+   "optionsEn": [
+    "2x + 8",
+    "2x + 4",
+    "x + 8",
+    "2x + 6"
+   ],
+   "correct": 0,
+   "explanation": "2 × x + 2 × 4 = 2x + 8.",
+   "explanationEn": "2 × x + 2 × 4 = 2x + 8.",
+   "learningOutcome": "Simplify algebraic expressions"
+  },
+  {
+   "key": "g7-ch12-q14",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "y = 6 නම් y/2 + 4 හි අගය කීයද?",
+   "promptEn": "If y = 6, find y/2 + 4.",
+   "answer": "7",
+   "explanation": "6 ÷ 2 + 4 = 3 + 4 = 7.",
+   "explanationEn": "6 ÷ 2 + 4 = 3 + 4 = 7.",
+   "learningOutcome": "Substitute into algebraic expressions"
+  },
+  {
+   "key": "g7-ch12-q15",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "x = 2 නම් 4x + x හි අගය 10 වේ.",
+   "promptEn": "If x = 2, the value of 4x + x is 10.",
+   "correct": 0,
+   "explanation": "4x + x = 5x. 5 × 2 = 10.",
+   "explanationEn": "4x + x = 5x, and 5 × 2 = 10.",
+   "learningOutcome": "Simplify and substitute"
+  }
+ ]
+}

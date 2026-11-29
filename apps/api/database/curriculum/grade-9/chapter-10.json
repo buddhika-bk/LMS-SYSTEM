@@ -1,0 +1,221 @@
+{
+ "number": 10,
+ "part": 2,
+ "title": "අනුලෝම සමානුපාත",
+ "titleEn": "Direct Proportions",
+ "outcomes": [
+  "අනුලෝම සමානුපාත හඳුනා ගැනීම",
+  "ඒකීය ක්‍රමය හා අර්ථ දැක්වීම භාවිතයෙන් අනුලෝම සමානුපාත ගැටලු විසඳීම",
+  "අනුලෝමව සමානුපාතික රාශි දෙකක් අතර සම්බන්ධය y = kx ආකාරයෙන් ලිවීම",
+  "විදේශ මුදල් පරිවර්තනය ආශ්‍රිත ගැටලු විසඳීම"
+ ],
+ "outcomesEn": [
+  "Identify direct proportions",
+  "Solve direct proportion problems using the unitary method and the definition",
+  "Write the relationship between two directly proportional quantities as y = kx",
+  "Solve problems on converting foreign currencies"
+ ],
+ "questions": [
+  {
+   "key": "g9-ch10-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "පෑන් 4 ක මිල රුපියල් 120 කි. පෑන් 7 ක මිල කීයද? (රුපියල්)",
+   "promptEn": "4 pens cost Rs. 120. What do 7 pens cost? (rupees)",
+   "answer": "210",
+   "explanation": "එක් පෑනක් 30. 7 × 30 = 210.",
+   "explanationEn": "One pen costs 30, so 7 × 30 = 210.",
+   "learningOutcome": "Use the unitary method"
+  },
+  {
+   "key": "g9-ch10-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ලීටර 5 කින් මෝටර් රථයක් 60 km ධාවනය වේ. ලීටර 12 කින් කිලෝමීටර කීයක් යා හැකිද?",
+   "promptEn": "A car travels 60 km on 5 litres. How far can it travel on 12 litres? (km)",
+   "answer": "144",
+   "explanation": "ලීටරයකට 12 km. 12 × 12 = 144 km.",
+   "explanationEn": "12 km per litre, so 12 × 12 = 144 km.",
+   "learningOutcome": "Use the unitary method"
+  },
+  {
+   "key": "g9-ch10-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "y, x ට අනුලෝමව සමානුපාතික වේ. x = 4 විට y = 20 නම් k (y = kx) කීයද?",
+   "promptEn": "y is directly proportional to x. When x = 4, y = 20. Find k in y = kx.",
+   "answer": "5",
+   "explanation": "k = y ÷ x = 20 ÷ 4 = 5.",
+   "explanationEn": "k = y ÷ x = 20 ÷ 4 = 5.",
+   "learningOutcome": "Write y = kx"
+  },
+  {
+   "key": "g9-ch10-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "y = 5x නම් x = 9 විට y කීයද?",
+   "promptEn": "If y = 5x, find y when x = 9.",
+   "answer": "45",
+   "explanation": "5 × 9 = 45.",
+   "explanationEn": "5 × 9 = 45.",
+   "learningOutcome": "Use y = kx"
+  },
+  {
+   "key": "g9-ch10-q05",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "y, x ට අනුලෝමව සමානුපාතික වේ. x = 6 විට y = 15 නම් x = 10 විට y කීයද?",
+   "promptEn": "y is directly proportional to x. y = 15 when x = 6. Find y when x = 10.",
+   "answer": "25",
+   "explanation": "k = 15/6 = 2.5. y = 2.5 × 10 = 25.",
+   "explanationEn": "k = 15/6 = 2.5, so y = 2.5 × 10 = 25.",
+   "learningOutcome": "Solve problems using the definition"
+  },
+  {
+   "key": "g9-ch10-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ඇමරිකානු ඩොලරයක් රුපියල් 300 නම් ඩොලර් 25 ක් රුපියල් කීයද?",
+   "promptEn": "If one US dollar is Rs. 300, how many rupees is 25 dollars?",
+   "answer": "7500",
+   "explanation": "25 × 300 = 7500.",
+   "explanationEn": "25 × 300 = 7500.",
+   "learningOutcome": "Convert foreign currencies"
+  },
+  {
+   "key": "g9-ch10-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ඇමරිකානු ඩොලරයක් රුපියල් 320 නම් රුපියල් 9 600 ක් ඩොලර් කීයද?",
+   "promptEn": "If one US dollar is Rs. 320, how many dollars is Rs. 9 600?",
+   "answer": "30",
+   "explanation": "9600 ÷ 320 = 30.",
+   "explanationEn": "9600 ÷ 320 = 30.",
+   "learningOutcome": "Convert foreign currencies"
+  },
+  {
+   "key": "g9-ch10-q08",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "පහත දැක්වෙන ඒවා අතරින් අනුලෝම සමානුපාතයක් කුමක්ද?",
+   "promptEn": "Which of these is a direct proportion?",
+   "options": [
+    "ගන්නා පොත් ගණන හා මුළු මිල",
+    "වාහනයේ වේගය හා ගමනට ගතවන කාලය",
+    "වැඩකරුවන් ගණන හා වැඩය අවසන් වීමට ගතවන දින",
+    "ළමයින්ගේ උස හා වයස"
+   ],
+   "optionsEn": [
+    "Number of books bought and total cost",
+    "Speed of a vehicle and journey time",
+    "Number of workers and days to finish a job",
+    "Children's height and age"
+   ],
+   "correct": 0,
+   "explanation": "පොත් ගණන දෙගුණ වන විට මිල ද දෙගුණ වේ.",
+   "explanationEn": "Doubling the number of books doubles the cost.",
+   "learningOutcome": "Identify direct proportions"
+  },
+  {
+   "key": "g9-ch10-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "y = kx සම්බන්ධයේ ප්‍රස්තාරය කෙබඳුද?",
+   "promptEn": "What does the graph of y = kx look like?",
+   "options": [
+    "මූල ලක්ෂ්‍යය හරහා යන සරල රේඛාවක්",
+    "වක්‍රයක්",
+    "x අක්ෂයට සමාන්තර රේඛාවක්",
+    "මූල ලක්ෂ්‍යය හරහා නොයන රේඛාවක්"
+   ],
+   "optionsEn": [
+    "A straight line through the origin",
+    "A curve",
+    "A line parallel to the x-axis",
+    "A line not through the origin"
+   ],
+   "correct": 0,
+   "explanation": "x = 0 විට y = 0. ප්‍රස්තාරය මූල ලක්ෂ්‍යය හරහා යන සරල රේඛාවකි.",
+   "explanationEn": "When x = 0, y = 0, so the graph is a straight line through the origin.",
+   "learningOutcome": "Identify direct proportions"
+  },
+  {
+   "key": "g9-ch10-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "අනුලෝම සමානුපාතයකදී එක් රාශියක් දෙගුණ වන විට අනෙක ද දෙගුණ වේ.",
+   "promptEn": "In a direct proportion, when one quantity doubles, the other doubles too.",
+   "correct": 0,
+   "explanation": "y = kx නිසා x දෙගුණ වූ විට y ද දෙගුණ වේ.",
+   "explanationEn": "Since y = kx, doubling x doubles y.",
+   "learningOutcome": "Identify direct proportions"
+  },
+  {
+   "key": "g9-ch10-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "y = x + 3 යන්න අනුලෝම සමානුපාතයකි.",
+   "promptEn": "y = x + 3 is a direct proportion.",
+   "correct": 1,
+   "explanation": "x = 0 විට y = 3, 0 නොවේ. y/x නියතයක් නොවේ.",
+   "explanationEn": "When x = 0, y = 3, not 0, so y/x is not constant.",
+   "learningOutcome": "Identify direct proportions"
+  },
+  {
+   "key": "g9-ch10-q12",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "රෙදි 3 m ක මිල රුපියල් 750 කි. රුපියල් 2 000 කට මිලදී ගත හැකි රෙදි මීටර කීයද?",
+   "promptEn": "3 m of cloth costs Rs. 750. How many metres can be bought for Rs. 2 000?",
+   "answer": "8",
+   "explanation": "මීටරයක් රු. 250. 2000 ÷ 250 = 8.",
+   "explanationEn": "Rs. 250 per metre, so 2000 ÷ 250 = 8.",
+   "learningOutcome": "Use the unitary method"
+  },
+  {
+   "key": "g9-ch10-q13",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "x : y = 3 : 12 වන ලෙස x හා y අනුලෝමව සමානුපාතික නම් y = kx හි k කීයද?",
+   "promptEn": "x and y are directly proportional with x : y = 3 : 12. What is k in y = kx?",
+   "options": [
+    "4",
+    "3",
+    "12",
+    "1/4"
+   ],
+   "optionsEn": [
+    "4",
+    "3",
+    "12",
+    "1/4"
+   ],
+   "correct": 0,
+   "explanation": "k = 12 ÷ 3 = 4.",
+   "explanationEn": "k = 12 ÷ 3 = 4.",
+   "learningOutcome": "Write y = kx"
+  },
+  {
+   "key": "g9-ch10-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "යුරෝ 1 = රුපියල් 350 නම් යුරෝ 4 = රුපියල් 1 400 වේ.",
+   "promptEn": "If 1 euro = Rs. 350, then 4 euros = Rs. 1 400.",
+   "correct": 0,
+   "explanation": "4 × 350 = 1400.",
+   "explanationEn": "4 × 350 = 1400.",
+   "learningOutcome": "Convert foreign currencies"
+  },
+  {
+   "key": "g9-ch10-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "y, x ට අනුලෝමව සමානුපාතික වේ. x = 3 විට y = 18 නම් y = 42 විට x කීයද?",
+   "promptEn": "y is directly proportional to x, and y = 18 when x = 3. Find x when y = 42.",
+   "answer": "7",
+   "explanation": "k = 18 ÷ 3 = 6. 42 = 6x → x = 7.",
+   "explanationEn": "k = 18 ÷ 3 = 6, so 42 = 6x and x = 7.",
+   "learningOutcome": "Solve problems using the definition"
+  }
+ ]
+}

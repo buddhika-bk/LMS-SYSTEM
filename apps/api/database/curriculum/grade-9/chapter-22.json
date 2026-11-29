@@ -1,0 +1,257 @@
+{
+ "number": 22,
+ "part": 3,
+ "title": "කුලක",
+ "titleEn": "Sets",
+ "outcomes": [
+  "පරිමිත හා අපරිමිත කුලක හඳුනා ගැනීම",
+  "දී ඇති කුලකයක උපකුලක ලිවීම",
+  "තුල්‍ය, සමාන, වියුක්ත හා සර්වත්‍ර කුලක හඳුනා ගැනීම",
+  "කුලක දෙකක ඡේදනය, මේලය හා කුලකයක අනුපූරකය හඳුනා ගැනීම හා වෙන් රූප සටහන්වලින් නිරූපණය"
+ ],
+ "outcomesEn": [
+  "Identify finite and infinite sets",
+  "Write the subsets of a given set",
+  "Identify equivalent, equal, disjoint and universal sets",
+  "Identify intersection, union and complement and use Venn diagrams"
+ ],
+ "questions": [
+  {
+   "key": "g9-ch22-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "A = {1, 2, 3, 4} හා B = {3, 4, 5} නම් A ∩ B කුමක්ද?",
+   "promptEn": "If A = {1, 2, 3, 4} and B = {3, 4, 5}, what is A ∩ B?",
+   "options": [
+    "{3, 4}",
+    "{1, 2, 3, 4, 5}",
+    "{1, 2}",
+    "{5}"
+   ],
+   "optionsEn": [
+    "{3, 4}",
+    "{1, 2, 3, 4, 5}",
+    "{1, 2}",
+    "{5}"
+   ],
+   "correct": 0,
+   "explanation": "ඡේදනය = කුලක දෙකටම පොදු අවයව.",
+   "explanationEn": "The intersection is the elements common to both.",
+   "learningOutcome": "Identify the intersection of sets"
+  },
+  {
+   "key": "g9-ch22-q02",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "A = {1, 2, 3, 4} හා B = {3, 4, 5} නම් A ∪ B කුමක්ද?",
+   "promptEn": "If A = {1, 2, 3, 4} and B = {3, 4, 5}, what is A ∪ B?",
+   "options": [
+    "{1, 2, 3, 4, 5}",
+    "{3, 4}",
+    "{1, 2, 5}",
+    "{1, 2, 3, 3, 4, 4, 5}"
+   ],
+   "optionsEn": [
+    "{1, 2, 3, 4, 5}",
+    "{3, 4}",
+    "{1, 2, 5}",
+    "{1, 2, 3, 3, 4, 4, 5}"
+   ],
+   "correct": 0,
+   "explanation": "මේලය = කුලක දෙකේම සියලු අවයව (එක් වරක් බැගින්).",
+   "explanationEn": "The union is all elements of both sets, each listed once.",
+   "learningOutcome": "Identify the union of sets"
+  },
+  {
+   "key": "g9-ch22-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "{a, b, c} කුලකයේ උපකුලක කීයක් තිබේද?",
+   "promptEn": "How many subsets does {a, b, c} have?",
+   "answer": "8",
+   "explanation": "2³ = 8 (∅ හා කුලකයම ඇතුළුව).",
+   "explanationEn": "2³ = 8 (including ∅ and the set itself).",
+   "learningOutcome": "Write subsets"
+  },
+  {
+   "key": "g9-ch22-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "{1, 2} කුලකයේ උපකුලක කීයක් තිබේද?",
+   "promptEn": "How many subsets does {1, 2} have?",
+   "answer": "4",
+   "explanation": "∅, {1}, {2}, {1, 2}.",
+   "explanationEn": "∅, {1}, {2} and {1, 2}.",
+   "learningOutcome": "Write subsets"
+  },
+  {
+   "key": "g9-ch22-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ξ = {1, 2, ..., 10} හා A = {ඉරට්ටේ සංඛ්‍යා} නම් n(A') කීයද?",
+   "promptEn": "ξ = {1, 2, ..., 10} and A = {even numbers}. What is n(A')?",
+   "answer": "5",
+   "explanation": "A' = {1, 3, 5, 7, 9} → 5.",
+   "explanationEn": "A' = {1, 3, 5, 7, 9}, so 5.",
+   "learningOutcome": "Identify the complement of a set"
+  },
+  {
+   "key": "g9-ch22-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "n(A) = 12, n(B) = 9 හා n(A ∩ B) = 4 නම් n(A ∪ B) කීයද?",
+   "promptEn": "n(A) = 12, n(B) = 9 and n(A ∩ B) = 4. Find n(A ∪ B).",
+   "answer": "17",
+   "explanation": "12 + 9 − 4 = 17.",
+   "explanationEn": "12 + 9 − 4 = 17.",
+   "learningOutcome": "Use Venn diagrams"
+  },
+  {
+   "key": "g9-ch22-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "පන්තියක ළමයින් 30 දෙනෙකුගෙන් 18 ක් ක්‍රිකට්, 12 ක් පාපන්දු, 5 ක් දෙකම ක්‍රීඩා කරති. කිසිවක් නොකරන ළමයින් කී දෙනෙක්ද?",
+   "promptEn": "In a class of 30, 18 play cricket, 12 play football and 5 play both. How many play neither?",
+   "answer": "5",
+   "explanation": "එකක් හෝ දෙකම = 18 + 12 − 5 = 25. කිසිවක් නැති 30 − 25 = 5.",
+   "explanationEn": "At least one = 18 + 12 − 5 = 25, so neither = 30 − 25 = 5.",
+   "learningOutcome": "Solve problems using Venn diagrams"
+  },
+  {
+   "key": "g9-ch22-q08",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පොදු අවයව කිසිවක් නොමැති කුලක දෙකක් හඳුන්වන්නේ කෙසේද?",
+   "promptEn": "What are two sets with no common elements called?",
+   "options": [
+    "වියුක්ත කුලක",
+    "සමාන කුලක",
+    "තුල්‍ය කුලක",
+    "සර්වත්‍ර කුලක"
+   ],
+   "optionsEn": [
+    "Disjoint sets",
+    "Equal sets",
+    "Equivalent sets",
+    "Universal sets"
+   ],
+   "correct": 0,
+   "explanation": "A ∩ B = ∅ නම් A හා B වියුක්ත වේ.",
+   "explanationEn": "If A ∩ B = ∅, A and B are disjoint.",
+   "learningOutcome": "Identify disjoint sets"
+  },
+  {
+   "key": "g9-ch22-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "අවයව ගණන සමාන නමුත් අවයව වෙනස් විය හැකි කුලක හඳුන්වන්නේ කෙසේද?",
+   "promptEn": "What are sets with the same number of elements (possibly different elements) called?",
+   "options": [
+    "තුල්‍ය කුලක",
+    "සමාන කුලක",
+    "වියුක්ත කුලක",
+    "අභිශුන්‍ය කුලක"
+   ],
+   "optionsEn": [
+    "Equivalent sets",
+    "Equal sets",
+    "Disjoint sets",
+    "Null sets"
+   ],
+   "correct": 0,
+   "explanation": "n(A) = n(B) නම් තුල්‍ය කුලක වේ.",
+   "explanationEn": "If n(A) = n(B), the sets are equivalent.",
+   "learningOutcome": "Identify equivalent sets"
+  },
+  {
+   "key": "g9-ch22-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "ධන පූර්ණ සංඛ්‍යා කුලකය අපරිමිත කුලකයකි.",
+   "promptEn": "The set of positive whole numbers is an infinite set.",
+   "correct": 0,
+   "explanation": "අවසානයක් නැති නිසා අවයව ගණන් කර අවසන් කළ නොහැක.",
+   "explanationEn": "It never ends, so its elements cannot all be counted.",
+   "learningOutcome": "Identify finite and infinite sets"
+  },
+  {
+   "key": "g9-ch22-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "{1, 2, 3} හා {a, b, c} සමාන කුලක වේ.",
+   "promptEn": "{1, 2, 3} and {a, b, c} are equal sets.",
+   "correct": 1,
+   "explanation": "ඒවා තුල්‍ය (අවයව 3 බැගින්) නමුත් සමාන නොවේ (අවයව වෙනස්).",
+   "explanationEn": "They are equivalent (3 elements each) but not equal (different elements).",
+   "learningOutcome": "Identify equal and equivalent sets"
+  },
+  {
+   "key": "g9-ch22-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "A ⊂ B නම් A ∩ B කුමක්ද?",
+   "promptEn": "If A ⊂ B, what is A ∩ B?",
+   "options": [
+    "A",
+    "B",
+    "∅",
+    "A ∪ B"
+   ],
+   "optionsEn": [
+    "A",
+    "B",
+    "∅",
+    "A ∪ B"
+   ],
+   "correct": 0,
+   "explanation": "A හි සියලු අවයව B හි ඇති නිසා පොදු අවයව A ම වේ.",
+   "explanationEn": "Every element of A is in B, so the common part is A.",
+   "learningOutcome": "Identify the intersection of sets"
+  },
+  {
+   "key": "g9-ch22-q13",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "ඕනෑම කුලකයක් හා එහි අනුපූරකයේ ඡේදනය අභිශුන්‍ය කුලකයයි.",
+   "promptEn": "The intersection of any set and its complement is the null set.",
+   "correct": 0,
+   "explanation": "A හා A' හි පොදු අවයව නැත.",
+   "explanationEn": "A and A' have no common elements.",
+   "learningOutcome": "Identify the complement of a set"
+  },
+  {
+   "key": "g9-ch22-q14",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "සලකා බලන සියලු අවයව ඇතුළත් කුලකය හඳුන්වන්නේ කෙසේද?",
+   "promptEn": "What is the set containing all the elements under consideration called?",
+   "options": [
+    "සර්වත්‍ර කුලකය",
+    "අභිශුන්‍ය කුලකය",
+    "උපකුලකය",
+    "ඡේදනය"
+   ],
+   "optionsEn": [
+    "The universal set",
+    "The null set",
+    "A subset",
+    "The intersection"
+   ],
+   "correct": 0,
+   "explanation": "සර්වත්‍ර කුලකය ξ හෝ U ලෙස දක්වයි.",
+   "explanationEn": "The universal set is written ξ or U.",
+   "learningOutcome": "Identify universal sets"
+  },
+  {
+   "key": "g9-ch22-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "n(A ∪ B) = 20, n(A) = 13, n(B) = 11 නම් n(A ∩ B) කීයද?",
+   "promptEn": "n(A ∪ B) = 20, n(A) = 13 and n(B) = 11. Find n(A ∩ B).",
+   "answer": "4",
+   "explanation": "13 + 11 − 20 = 4.",
+   "explanationEn": "13 + 11 − 20 = 4.",
+   "learningOutcome": "Use Venn diagrams"
+  }
+ ]
+}

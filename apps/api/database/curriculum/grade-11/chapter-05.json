@@ -1,0 +1,227 @@
+{
+ "number": 5,
+ "part": 1,
+ "title": "ඝන වස්තුවල පරිමාව",
+ "titleEn": "Volume of Solids",
+ "outcomes": [
+  "සමචතුරස්‍රාකාර පාදමක සෘජු පිරමිඩයක, සෘජු වෘත්තාකාර කේතුවක හා ගෝලයක පරිමාව"
+ ],
+ "outcomesEn": [
+  "Find the volume of a square-based right pyramid, a right circular cone and a sphere"
+ ],
+ "questions": [
+  {
+   "key": "g11-ch05-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "පාදය 6 cm හා උස 10 cm වූ සමචතුරස්‍රාකාර පාදමක පිරමිඩයක පරිමාව කීයද? (cm³)",
+   "promptEn": "A square-based pyramid has base edge 6 cm and height 10 cm. Find its volume. (cm³)",
+   "answer": "120",
+   "explanation": "⅓ × 36 × 10 = 120.",
+   "explanationEn": "⅓ × 36 × 10 = 120.",
+   "learningOutcome": "Find the volume of a pyramid"
+  },
+  {
+   "key": "g11-ch05-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "අරය 7 cm හා උස 12 cm වූ කේතුවක පරිමාව කීයද? (cm³, π = 22/7)",
+   "promptEn": "A cone has radius 7 cm and height 12 cm. Find its volume. (cm³, π = 22/7)",
+   "answer": "616",
+   "explanation": "⅓ × 22/7 × 49 × 12 = 616.",
+   "explanationEn": "⅓ × 22/7 × 49 × 12 = 616.",
+   "learningOutcome": "Find the volume of a cone"
+  },
+  {
+   "key": "g11-ch05-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "අරය 21 cm වූ ගෝලයක පරිමාව කීයද? (cm³, π = 22/7)",
+   "promptEn": "Find the volume of a sphere of radius 21 cm. (cm³, π = 22/7)",
+   "answer": "38808",
+   "explanation": "4/3 × 22/7 × 9261 = 38 808.",
+   "explanationEn": "4/3 × 22/7 × 9261 = 38 808.",
+   "learningOutcome": "Find the volume of a sphere"
+  },
+  {
+   "key": "g11-ch05-q04",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "අරය 3 cm වූ ගෝලයක පරිමාව π × k ලෙස ලියූ විට k කීයද?",
+   "promptEn": "The volume of a sphere of radius 3 cm is kπ cm³. Find k.",
+   "answer": "36",
+   "explanation": "4/3 × 27 = 36.",
+   "explanationEn": "4/3 × 27 = 36.",
+   "learningOutcome": "Find the volume of a sphere"
+  },
+  {
+   "key": "g11-ch05-q05",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "අරය 7 cm වූ අර්ධගෝලයක පරිමාව කීයද? (cm³, π = 22/7, ආසන්න දශම 2 කට)",
+   "promptEn": "Find the volume of a hemisphere of radius 7 cm. (cm³, π = 22/7, to 2 decimal places)",
+   "answer": "718.67",
+   "explanation": "2/3 × 22/7 × 343 = 718.67.",
+   "explanationEn": "2/3 × 22/7 × 343 = 718.67.",
+   "learningOutcome": "Find the volume of a hemisphere"
+  },
+  {
+   "key": "g11-ch05-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "පරිමාව 96 cm³ හා උස 8 cm වූ සමචතුරස්‍රාකාර පාදමක පිරමිඩයක පාදයේ දිග කීයද? (cm)",
+   "promptEn": "A square-based pyramid has volume 96 cm³ and height 8 cm. Find its base edge. (cm)",
+   "answer": "6",
+   "explanation": "⅓ × a² × 8 = 96 → a² = 36 → a = 6.",
+   "explanationEn": "⅓ × a² × 8 = 96, so a² = 36 and a = 6.",
+   "learningOutcome": "Find the volume of a pyramid"
+  },
+  {
+   "key": "g11-ch05-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "එකම පාදම හා උස ඇති සිලින්ඩරයක පරිමාව 90 cm³ නම් කේතුවේ පරිමාව කීයද? (cm³)",
+   "promptEn": "A cylinder of volume 90 cm³ has the same base and height as a cone. What is the cone's volume? (cm³)",
+   "answer": "30",
+   "explanation": "කේතුව = ⅓ සිලින්ඩරය.",
+   "explanationEn": "The cone is one third of the cylinder.",
+   "learningOutcome": "Find the volume of a cone"
+  },
+  {
+   "key": "g11-ch05-q08",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "කේතුවක පරිමාව සඳහා සූත්‍රය කුමක්ද?",
+   "promptEn": "What is the formula for the volume of a cone?",
+   "options": [
+    "⅓πr²h",
+    "πr²h",
+    "πrl",
+    "4/3 πr³"
+   ],
+   "optionsEn": [
+    "⅓πr²h",
+    "πr²h",
+    "πrl",
+    "4/3 πr³"
+   ],
+   "correct": 0,
+   "explanation": "⅓ × ආධාරක වර්ගඵලය × උස.",
+   "explanationEn": "⅓ × base area × height.",
+   "learningOutcome": "Find the volume of a cone"
+  },
+  {
+   "key": "g11-ch05-q09",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "ගෝලයක පරිමාව සඳහා සූත්‍රය කුමක්ද?",
+   "promptEn": "What is the formula for the volume of a sphere?",
+   "options": [
+    "4/3 πr³",
+    "4πr²",
+    "⅓πr³",
+    "2πr³"
+   ],
+   "optionsEn": [
+    "4/3 πr³",
+    "4πr²",
+    "⅓πr³",
+    "2πr³"
+   ],
+   "correct": 0,
+   "explanation": "4/3 πr³.",
+   "explanationEn": "4/3 πr³.",
+   "learningOutcome": "Find the volume of a sphere"
+  },
+  {
+   "key": "g11-ch05-q10",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පිරමිඩයක පරිමාව සඳහා සූත්‍රය කුමක්ද? (A = පාදමේ වර්ගඵලය)",
+   "promptEn": "What is the formula for the volume of a pyramid? (A = base area)",
+   "options": [
+    "⅓Ah",
+    "Ah",
+    "½Ah",
+    "3Ah"
+   ],
+   "optionsEn": [
+    "⅓Ah",
+    "Ah",
+    "½Ah",
+    "3Ah"
+   ],
+   "correct": 0,
+   "explanation": "⅓ × පාදම × උස.",
+   "explanationEn": "⅓ × base × height.",
+   "learningOutcome": "Find the volume of a pyramid"
+  },
+  {
+   "key": "g11-ch05-q11",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "ගෝලයක අරය දෙගුණ කළ විට පරිමාව කී ගුණයකින් වැඩි වේද?",
+   "promptEn": "If a sphere's radius is doubled, how many times larger is its volume?",
+   "options": [
+    "8",
+    "4",
+    "2",
+    "6"
+   ],
+   "optionsEn": [
+    "8",
+    "4",
+    "2",
+    "6"
+   ],
+   "correct": 0,
+   "explanation": "පරිමාව r³ ට සමානුපාතිකයි → 2³ = 8.",
+   "explanationEn": "Volume is proportional to r³: 2³ = 8.",
+   "learningOutcome": "Find the volume of a sphere"
+  },
+  {
+   "key": "g11-ch05-q12",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "එකම පාදම හා උස ඇති කේතු 3 ක පරිමාව සිලින්ඩරයක පරිමාවට සමාන වේ.",
+   "promptEn": "Three cones with the same base and height as a cylinder have the same volume as the cylinder.",
+   "correct": 0,
+   "explanation": "කේතුව = ⅓ සිලින්ඩරය.",
+   "explanationEn": "Each cone is a third of the cylinder.",
+   "learningOutcome": "Find the volume of a cone"
+  },
+  {
+   "key": "g11-ch05-q13",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "අර්ධගෝලයක පරිමාව ⅓πr³ වේ.",
+   "promptEn": "The volume of a hemisphere is ⅓πr³.",
+   "correct": 1,
+   "explanation": "එය 2/3 πr³ වේ.",
+   "explanationEn": "It is 2/3 πr³.",
+   "learningOutcome": "Find the volume of a hemisphere"
+  },
+  {
+   "key": "g11-ch05-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "අරය 3 cm වූ ගෝලයක පරිමාව සංඛ්‍යාත්මකව එහි පෘෂ්ඨ වර්ගඵලයට සමාන වේ.",
+   "promptEn": "For a sphere of radius 3 cm, the number for its volume equals the number for its surface area.",
+   "correct": 0,
+   "explanation": "36π = 36π.",
+   "explanationEn": "Both equal 36π.",
+   "learningOutcome": "Compare volume and surface area"
+  },
+  {
+   "key": "g11-ch05-q15",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "පාදම වර්ගඵලය 30 cm² හා උස 9 cm වූ පිරමිඩයක පරිමාව කීයද? (cm³)",
+   "promptEn": "A pyramid has base area 30 cm² and height 9 cm. Find its volume. (cm³)",
+   "answer": "90",
+   "explanation": "⅓ × 30 × 9 = 90.",
+   "explanationEn": "⅓ × 30 × 9 = 90.",
+   "learningOutcome": "Find the volume of a pyramid"
+  }
+ ]
+}

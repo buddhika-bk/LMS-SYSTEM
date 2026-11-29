@@ -1,0 +1,231 @@
+{
+ "number": 15,
+ "part": 2,
+ "title": "දත්ත නිරූපණය හා අර්ථකථනය",
+ "titleEn": "Data Representation and Interpretation",
+ "outcomes": [
+  "සංඛ්‍යාත ව්‍යාප්තියක පන්ති ප්‍රාන්තරවල සීමා හා මායිම්",
+  "ජාල රේඛය, සංඛ්‍යාත බහුඅස්‍රය හා සමුච්චිත සංඛ්‍යාත වක්‍රය ඇඳීම",
+  "සමුච්චිත සංඛ්‍යාත වක්‍රයෙන් අන්තඃචතුර්ථක පරාසය සෙවීම"
+ ],
+ "outcomesEn": [
+  "Find the limits and boundaries of class intervals",
+  "Draw the histogram, frequency polygon and cumulative frequency curve",
+  "Find the interquartile range from the cumulative frequency curve"
+ ],
+ "questions": [
+  {
+   "key": "g11-ch15-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "10 − 14 පන්ති ප්‍රාන්තරයේ (පූර්ණ සංඛ්‍යා දත්ත) පහළ මායිම කුමක්ද?",
+   "promptEn": "For whole-number data, what is the lower boundary of the class 10 − 14?",
+   "options": [
+    "9.5",
+    "10",
+    "10.5",
+    "9"
+   ],
+   "optionsEn": [
+    "9.5",
+    "10",
+    "10.5",
+    "9"
+   ],
+   "correct": 0,
+   "explanation": "10 − 0.5 = 9.5.",
+   "explanationEn": "10 − 0.5 = 9.5.",
+   "learningOutcome": "Find class boundaries"
+  },
+  {
+   "key": "g11-ch15-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "10 − 14 පන්ති ප්‍රාන්තරයේ (පූර්ණ සංඛ්‍යා දත්ත) ඉහළ මායිම කීයද?",
+   "promptEn": "For whole-number data, what is the upper boundary of the class 10 − 14?",
+   "answer": "14.5",
+   "explanation": "14 + 0.5 = 14.5.",
+   "explanationEn": "14 + 0.5 = 14.5.",
+   "learningOutcome": "Find class boundaries"
+  },
+  {
+   "key": "g11-ch15-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "10 − 14 පන්ති ප්‍රාන්තරයේ (පූර්ණ සංඛ්‍යා දත්ත) පන්ති පළල කීයද?",
+   "promptEn": "For whole-number data, what is the width of the class 10 − 14?",
+   "answer": "5",
+   "explanation": "14.5 − 9.5 = 5.",
+   "explanationEn": "14.5 − 9.5 = 5.",
+   "learningOutcome": "Find class widths"
+  },
+  {
+   "key": "g11-ch15-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "පන්ති 0 − 9, 10 − 19, 20 − 29 සංඛ්‍යාත 3, 7, 5 නම් 19.5 දක්වා සමුච්චිත සංඛ්‍යාතය කීයද?",
+   "promptEn": "Classes 0 − 9, 10 − 19, 20 − 29 have frequencies 3, 7, 5. What is the cumulative frequency up to 19.5?",
+   "answer": "10",
+   "explanation": "3 + 7 = 10.",
+   "explanationEn": "3 + 7 = 10.",
+   "learningOutcome": "Find cumulative frequencies"
+  },
+  {
+   "key": "g11-ch15-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "දත්ත 40 ක සමුච්චිත සංඛ්‍යාත වක්‍රයේ පළමු චතුර්ථකය සොයන්නේ කීවෙනි අගය අසලද?",
+   "promptEn": "For 40 data values, the first quartile is read at which position on the cumulative frequency curve?",
+   "answer": "10",
+   "explanation": "n/4 = 10.",
+   "explanationEn": "n/4 = 10.",
+   "learningOutcome": "Find quartiles"
+  },
+  {
+   "key": "g11-ch15-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "දත්ත 40 ක තුන්වන චතුර්ථකය සොයන්නේ කීවෙනි අගය අසලද?",
+   "promptEn": "For 40 data values, the third quartile is read at which position?",
+   "answer": "30",
+   "explanation": "3n/4 = 30.",
+   "explanationEn": "3n/4 = 30.",
+   "learningOutcome": "Find quartiles"
+  },
+  {
+   "key": "g11-ch15-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "Q₁ = 24 හා Q₃ = 41 නම් අන්තඃචතුර්ථක පරාසය කීයද?",
+   "promptEn": "Q₁ = 24 and Q₃ = 41. What is the interquartile range?",
+   "answer": "17",
+   "explanation": "41 − 24 = 17.",
+   "explanationEn": "41 − 24 = 17.",
+   "learningOutcome": "Find the interquartile range"
+  },
+  {
+   "key": "g11-ch15-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ජාල රේඛයක පළල 10 වූ පන්තියක සංඛ්‍යාතය 12 කි. සංඛ්‍යාත ඝනත්වය (සංඛ්‍යාතය ÷ පළල) කීයද?",
+   "promptEn": "In a histogram, a class of width 10 has frequency 12. What is its frequency density (frequency ÷ width)?",
+   "answer": "1.2",
+   "explanation": "12 ÷ 10 = 1.2.",
+   "explanationEn": "12 ÷ 10 = 1.2.",
+   "learningOutcome": "Draw histograms"
+  },
+  {
+   "key": "g11-ch15-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "සංඛ්‍යාත බහුඅස්‍රය අඳින්නේ ජාල රේඛයේ කුමන ලක්ෂ්‍ය යා කිරීමෙන්ද?",
+   "promptEn": "A frequency polygon joins which points of a histogram?",
+   "options": [
+    "තීරුවල මුදුන්වල මධ්‍ය ලක්ෂ්‍ය",
+    "තීරුවල කොන්",
+    "පහළ මායිම්",
+    "ඉහළ සීමා"
+   ],
+   "optionsEn": [
+    "The midpoints of the tops of the bars",
+    "The corners of the bars",
+    "The lower boundaries",
+    "The upper limits"
+   ],
+   "correct": 0,
+   "explanation": "පන්ති මධ්‍ය අගයන්හි සංඛ්‍යාත.",
+   "explanationEn": "Frequencies plotted at the class mid-values.",
+   "learningOutcome": "Draw frequency polygons"
+  },
+  {
+   "key": "g11-ch15-q10",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "සමුච්චිත සංඛ්‍යාත වක්‍රයක ලක්ෂ්‍ය සලකුණු කරන්නේ කුමන අගයට එරෙහිවද?",
+   "promptEn": "On a cumulative frequency curve, points are plotted against what?",
+   "options": [
+    "ඉහළ පන්ති මායිම්",
+    "පන්ති මධ්‍ය අගයන්",
+    "පහළ සීමා",
+    "පන්ති පළල"
+   ],
+   "optionsEn": [
+    "Upper class boundaries",
+    "Class mid-values",
+    "Lower limits",
+    "Class widths"
+   ],
+   "correct": 0,
+   "explanation": "එම මායිම දක්වා සමුච්චිත සංඛ්‍යාතය.",
+   "explanationEn": "Cumulative frequency up to that boundary.",
+   "learningOutcome": "Draw cumulative frequency curves"
+  },
+  {
+   "key": "g11-ch15-q11",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "සමුච්චිත සංඛ්‍යාත වක්‍රයෙන් මධ්‍යස්ථය සොයන්නේ කුමන ස්ථානයේදීද? (n = දත්ත ගණන)",
+   "promptEn": "Where is the median read on a cumulative frequency curve? (n = number of data)",
+   "options": [
+    "n/2",
+    "n/4",
+    "3n/4",
+    "n"
+   ],
+   "optionsEn": [
+    "n/2",
+    "n/4",
+    "3n/4",
+    "n"
+   ],
+   "correct": 0,
+   "explanation": "මධ්‍යස්ථය = දෙවන චතුර්ථකය.",
+   "explanationEn": "The median is the second quartile.",
+   "learningOutcome": "Find the median from the curve"
+  },
+  {
+   "key": "g11-ch15-q12",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "ජාල රේඛයක තීරු අතර පරතර නොමැත.",
+   "promptEn": "A histogram has no gaps between bars.",
+   "correct": 0,
+   "explanation": "දත්ත අඛණ්ඩයි.",
+   "explanationEn": "The data are continuous.",
+   "learningOutcome": "Draw histograms"
+  },
+  {
+   "key": "g11-ch15-q13",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "අන්තඃචතුර්ථක පරාසය = Q₃ + Q₁ වේ.",
+   "promptEn": "Interquartile range = Q₃ + Q₁.",
+   "correct": 1,
+   "explanation": "Q₃ − Q₁.",
+   "explanationEn": "It is Q₃ − Q₁.",
+   "learningOutcome": "Find the interquartile range"
+  },
+  {
+   "key": "g11-ch15-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "සමුච්චිත සංඛ්‍යාත වක්‍රය කිසිවිටෙක පහළට නොයයි.",
+   "promptEn": "A cumulative frequency curve never goes down.",
+   "correct": 0,
+   "explanation": "සමුච්චිත සංඛ්‍යාත අඩු නොවේ.",
+   "explanationEn": "Cumulative frequencies never decrease.",
+   "learningOutcome": "Draw cumulative frequency curves"
+  },
+  {
+   "key": "g11-ch15-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "පන්ති 0 − 9, 10 − 19, 20 − 29 සංඛ්‍යාත 3, 7, 5 නම් මුළු සමුච්චිත සංඛ්‍යාතය කීයද?",
+   "promptEn": "Classes 0 − 9, 10 − 19, 20 − 29 have frequencies 3, 7, 5. What is the final cumulative frequency?",
+   "answer": "15",
+   "explanation": "3 + 7 + 5 = 15.",
+   "explanationEn": "3 + 7 + 5 = 15.",
+   "learningOutcome": "Find cumulative frequencies"
+  }
+ ]
+}

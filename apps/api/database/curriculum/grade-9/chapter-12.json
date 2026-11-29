@@ -1,0 +1,255 @@
+{
+ "number": 12,
+ "part": 2,
+ "title": "දර්ශක",
+ "titleEn": "Indices",
+ "outcomes": [
+  "බලවල ගුණිතය, බලවල ලබ්ධිය හා බලයක බලය පිළිබඳ දර්ශක නීති හඳුනා ගැනීම",
+  "දර්ශක නීති භාවිතයෙන් වීජීය ප්‍රකාශන සුළු කිරීම",
+  "ශුන්‍ය දර්ශකය හා සෘණ දර්ශක හඳුනා ගැනීම හා සුළු කිරීම"
+ ],
+ "outcomesEn": [
+  "Identify the laws of indices for products, quotients and powers of powers",
+  "Simplify algebraic expressions using the laws of indices",
+  "Identify the zero index and negative indices and simplify"
+ ],
+ "questions": [
+  {
+   "key": "g9-ch12-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "a³ × a⁴ සුළු කළ විට කුමක්ද?",
+   "promptEn": "Simplify a³ × a⁴.",
+   "options": [
+    "a⁷",
+    "a¹²",
+    "a",
+    "2a⁷"
+   ],
+   "optionsEn": [
+    "a⁷",
+    "a¹²",
+    "a",
+    "2a⁷"
+   ],
+   "correct": 0,
+   "explanation": "ගුණ කිරීමේදී දර්ශක එකතු කරයි: 3 + 4 = 7.",
+   "explanationEn": "When multiplying, add the indices: 3 + 4 = 7.",
+   "learningOutcome": "Use the product law of indices"
+  },
+  {
+   "key": "g9-ch12-q02",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "x⁸ ÷ x³ සුළු කළ විට කුමක්ද?",
+   "promptEn": "Simplify x⁸ ÷ x³.",
+   "options": [
+    "x⁵",
+    "x¹¹",
+    "x²⁴",
+    "x^(8/3)"
+   ],
+   "optionsEn": [
+    "x⁵",
+    "x¹¹",
+    "x²⁴",
+    "x^(8/3)"
+   ],
+   "correct": 0,
+   "explanation": "බෙදීමේදී දර්ශක අඩු කරයි: 8 − 3 = 5.",
+   "explanationEn": "When dividing, subtract the indices: 8 − 3 = 5.",
+   "learningOutcome": "Use the quotient law of indices"
+  },
+  {
+   "key": "g9-ch12-q03",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "(y²)³ සුළු කළ විට කුමක්ද?",
+   "promptEn": "Simplify (y²)³.",
+   "options": [
+    "y⁶",
+    "y⁵",
+    "y⁸",
+    "3y²"
+   ],
+   "optionsEn": [
+    "y⁶",
+    "y⁵",
+    "y⁸",
+    "3y²"
+   ],
+   "correct": 0,
+   "explanation": "බලයක බලය: දර්ශක ගුණ කරයි 2 × 3 = 6.",
+   "explanationEn": "Power of a power: multiply the indices, 2 × 3 = 6.",
+   "learningOutcome": "Use the power-of-a-power law"
+  },
+  {
+   "key": "g9-ch12-q04",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "5⁰ හි අගය කීයද?",
+   "promptEn": "What is 5⁰?",
+   "answer": "1",
+   "explanation": "ශුන්‍ය නොවන ඕනෑම සංඛ්‍යාවක 0 බලය 1 වේ.",
+   "explanationEn": "Any non-zero number to the power 0 is 1.",
+   "learningOutcome": "Use the zero index"
+  },
+  {
+   "key": "g9-ch12-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "2⁻³ හි අගය භාගයක් ලෙස කීයද?",
+   "promptEn": "Write 2⁻³ as a fraction.",
+   "answer": "1/8",
+   "explanation": "2⁻³ = 1/2³ = 1/8.",
+   "explanationEn": "2⁻³ = 1/2³ = 1/8.",
+   "learningOutcome": "Use negative indices"
+  },
+  {
+   "key": "g9-ch12-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "10⁻² හි අගය දශමයක් ලෙස කීයද?",
+   "promptEn": "Write 10⁻² as a decimal.",
+   "answer": "0.01",
+   "explanation": "1/10² = 1/100 = 0.01.",
+   "explanationEn": "1/10² = 1/100 = 0.01.",
+   "learningOutcome": "Use negative indices"
+  },
+  {
+   "key": "g9-ch12-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "2⁵ × 2³ ÷ 2⁶ හි අගය කීයද?",
+   "promptEn": "Find 2⁵ × 2³ ÷ 2⁶.",
+   "answer": "4",
+   "explanation": "2⁵⁺³⁻⁶ = 2² = 4.",
+   "explanationEn": "2^(5 + 3 − 6) = 2² = 4.",
+   "learningOutcome": "Simplify using laws of indices"
+  },
+  {
+   "key": "g9-ch12-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "(3²)³ ÷ 3⁴ හි අගය කීයද?",
+   "promptEn": "Find (3²)³ ÷ 3⁴.",
+   "answer": "9",
+   "explanation": "3⁶ ÷ 3⁴ = 3² = 9.",
+   "explanationEn": "3⁶ ÷ 3⁴ = 3² = 9.",
+   "learningOutcome": "Simplify using laws of indices"
+  },
+  {
+   "key": "g9-ch12-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "2a² × 3a⁵ සුළු කළ විට කුමක්ද?",
+   "promptEn": "Simplify 2a² × 3a⁵.",
+   "options": [
+    "6a⁷",
+    "5a⁷",
+    "6a¹⁰",
+    "5a¹⁰"
+   ],
+   "optionsEn": [
+    "6a⁷",
+    "5a⁷",
+    "6a¹⁰",
+    "5a¹⁰"
+   ],
+   "correct": 0,
+   "explanation": "සංගුණක ගුණ කරයි 2 × 3 = 6, දර්ශක එකතු කරයි 2 + 5 = 7.",
+   "explanationEn": "Multiply coefficients 2 × 3 = 6 and add indices 2 + 5 = 7.",
+   "learningOutcome": "Simplify algebraic expressions using laws of indices"
+  },
+  {
+   "key": "g9-ch12-q10",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "12x⁶ ÷ 4x² සුළු කළ විට කුමක්ද?",
+   "promptEn": "Simplify 12x⁶ ÷ 4x².",
+   "options": [
+    "3x⁴",
+    "8x⁴",
+    "3x³",
+    "48x⁸"
+   ],
+   "optionsEn": [
+    "3x⁴",
+    "8x⁴",
+    "3x³",
+    "48x⁸"
+   ],
+   "correct": 0,
+   "explanation": "12 ÷ 4 = 3, x⁶⁻² = x⁴.",
+   "explanationEn": "12 ÷ 4 = 3 and x^(6 − 2) = x⁴.",
+   "learningOutcome": "Simplify algebraic expressions using laws of indices"
+  },
+  {
+   "key": "g9-ch12-q11",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "a⁻¹ = 1/a වේ.",
+   "promptEn": "a⁻¹ = 1/a.",
+   "correct": 0,
+   "explanation": "සෘණ දර්ශකය පරස්පරය දක්වයි.",
+   "explanationEn": "A negative index means the reciprocal.",
+   "learningOutcome": "Use negative indices"
+  },
+  {
+   "key": "g9-ch12-q12",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "x³ × x² = x⁶ වේ.",
+   "promptEn": "x³ × x² = x⁶.",
+   "correct": 1,
+   "explanation": "x³ × x² = x⁵ (දර්ශක එකතු කරයි).",
+   "explanationEn": "x³ × x² = x⁵ (add the indices).",
+   "learningOutcome": "Use the product law of indices"
+  },
+  {
+   "key": "g9-ch12-q13",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "(a²b)³ = a⁶b³ වේ.",
+   "promptEn": "(a²b)³ = a⁶b³.",
+   "correct": 0,
+   "explanation": "a² හි දර්ශකය 3 න් ගුණ වේ: a⁶, b³.",
+   "explanationEn": "Each index is multiplied by 3: a⁶ and b³.",
+   "learningOutcome": "Use the power-of-a-power law"
+  },
+  {
+   "key": "g9-ch12-q14",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "x = 2 නම් x⁻² × x⁵ හි අගය කීයද?",
+   "promptEn": "If x = 2, find x⁻² × x⁵.",
+   "answer": "8",
+   "explanation": "x³ = 2³ = 8.",
+   "explanationEn": "x³ = 2³ = 8.",
+   "learningOutcome": "Simplify using laws of indices"
+  },
+  {
+   "key": "g9-ch12-q15",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "m⁰ × m³ සුළු කළ විට කුමක්ද? (m ≠ 0)",
+   "promptEn": "Simplify m⁰ × m³ (m ≠ 0).",
+   "options": [
+    "m³",
+    "0",
+    "m⁰",
+    "3m"
+   ],
+   "optionsEn": [
+    "m³",
+    "0",
+    "m⁰",
+    "3m"
+   ],
+   "correct": 0,
+   "explanation": "m⁰ = 1, එබැවින් m³.",
+   "explanationEn": "m⁰ = 1, so the result is m³.",
+   "learningOutcome": "Use the zero index"
+  }
+ ]
+}

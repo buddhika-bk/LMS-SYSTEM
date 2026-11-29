@@ -1,0 +1,231 @@
+{
+ "number": 12,
+ "part": 2,
+ "title": "ප්‍රස්තාර",
+ "titleEn": "Graphs",
+ "outcomes": [
+  "සමගාමී සමීකරණ යුගලයක් ප්‍රස්තාරිකව විසඳීම",
+  "y = ax² + bx + c ආකාරයේ වර්ගජ ශ්‍රිතවල ප්‍රස්තාර ඇඳීම",
+  "ප්‍රස්තාරය සලකා ශ්‍රිතයක හැසිරීම විශ්ලේෂණය"
+ ],
+ "outcomesEn": [
+  "Solve a pair of simultaneous equations graphically",
+  "Sketch graphs of quadratic functions y = ax² + bx + c",
+  "Analyze the behaviour of a function from its graph"
+ ],
+ "questions": [
+  {
+   "key": "g11-ch12-q01",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "y = x + 1 හා y = 3 − x රේඛා ඡේදනය වන ලක්ෂ්‍යයේ x ඛණ්ඩාංකය කීයද?",
+   "promptEn": "At what x do the lines y = x + 1 and y = 3 − x meet?",
+   "answer": "1",
+   "explanation": "x + 1 = 3 − x → x = 1.",
+   "explanationEn": "x + 1 = 3 − x, so x = 1.",
+   "learningOutcome": "Solve simultaneous equations graphically"
+  },
+  {
+   "key": "g11-ch12-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "y = x + 1 හා y = 3 − x රේඛා ඡේදනය වන ලක්ෂ්‍යයේ y ඛණ්ඩාංකය කීයද?",
+   "promptEn": "At what y do the lines y = x + 1 and y = 3 − x meet?",
+   "answer": "2",
+   "explanation": "x = 1 → y = 2.",
+   "explanationEn": "x = 1, so y = 2.",
+   "learningOutcome": "Solve simultaneous equations graphically"
+  },
+  {
+   "key": "g11-ch12-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "y = x² − 4x + 3 ප්‍රස්තාරයේ සමමිති අක්ෂය x = ? (x අගය)",
+   "promptEn": "The axis of symmetry of y = x² − 4x + 3 is x = ?",
+   "answer": "2",
+   "explanation": "x = −b/2a = 4/2 = 2.",
+   "explanationEn": "x = −b/2a = 4/2 = 2.",
+   "learningOutcome": "Sketch quadratic graphs"
+  },
+  {
+   "key": "g11-ch12-q04",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "y = x² − 4x + 3 හි අවම අගය කීයද?",
+   "promptEn": "What is the minimum value of y = x² − 4x + 3?",
+   "answer": "-1",
+   "explanation": "x = 2 → 4 − 8 + 3 = −1.",
+   "explanationEn": "At x = 2: 4 − 8 + 3 = −1.",
+   "learningOutcome": "Analyze quadratic graphs"
+  },
+  {
+   "key": "g11-ch12-q05",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "y = x² − 4x + 3 ප්‍රස්තාරය x අක්ෂය ඡේදනය කරන විශාල x අගය කීයද?",
+   "promptEn": "At what larger x does y = x² − 4x + 3 cross the x-axis?",
+   "answer": "3",
+   "explanation": "(x − 1)(x − 3) = 0 → x = 1, 3.",
+   "explanationEn": "(x − 1)(x − 3) = 0 gives x = 1 or 3.",
+   "learningOutcome": "Analyze quadratic graphs"
+  },
+  {
+   "key": "g11-ch12-q06",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "y = x² − 4x + 3 ප්‍රස්තාරය y අක්ෂය ඡේදනය කරන y අගය කීයද?",
+   "promptEn": "At what y does y = x² − 4x + 3 cross the y-axis?",
+   "answer": "3",
+   "explanation": "x = 0 → y = 3.",
+   "explanationEn": "At x = 0, y = 3.",
+   "learningOutcome": "Sketch quadratic graphs"
+  },
+  {
+   "key": "g11-ch12-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "y = −x² + 2x + 8 හි උපරිම අගය කීයද?",
+   "promptEn": "What is the maximum value of y = −x² + 2x + 8?",
+   "answer": "9",
+   "explanation": "x = 1 → −1 + 2 + 8 = 9.",
+   "explanationEn": "At x = 1: −1 + 2 + 8 = 9.",
+   "learningOutcome": "Analyze quadratic graphs"
+  },
+  {
+   "key": "g11-ch12-q08",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "y = ax² + bx + c ප්‍රස්තාරය a > 0 විට කෙසේ පෙනේද?",
+   "promptEn": "What does the graph of y = ax² + bx + c look like when a > 0?",
+   "options": [
+    "ඉහළට විවෘත පරාවලයක් (අවමයක් සහිත)",
+    "පහළට විවෘත පරාවලයක්",
+    "සරල රේඛාවක්",
+    "වෘත්තයක්"
+   ],
+   "optionsEn": [
+    "A parabola opening upwards (with a minimum)",
+    "A parabola opening downwards",
+    "A straight line",
+    "A circle"
+   ],
+   "correct": 0,
+   "explanation": "a > 0 → අවම ලක්ෂ්‍යය.",
+   "explanationEn": "a > 0 gives a minimum point.",
+   "learningOutcome": "Sketch quadratic graphs"
+  },
+  {
+   "key": "g11-ch12-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "y = ax² + bx + c හි සමමිති අක්ෂයේ සමීකරණය කුමක්ද?",
+   "promptEn": "What is the equation of the axis of symmetry of y = ax² + bx + c?",
+   "options": [
+    "x = −b/(2a)",
+    "x = b/(2a)",
+    "y = −b/(2a)",
+    "x = −c/a"
+   ],
+   "optionsEn": [
+    "x = −b/(2a)",
+    "x = b/(2a)",
+    "y = −b/(2a)",
+    "x = −c/a"
+   ],
+   "correct": 0,
+   "explanation": "x = −b/(2a).",
+   "explanationEn": "x = −b/(2a).",
+   "learningOutcome": "Sketch quadratic graphs"
+  },
+  {
+   "key": "g11-ch12-q10",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "සමගාමී සමීකරණ දෙකක ප්‍රස්තාරික විසඳුම කුමක්ද?",
+   "promptEn": "What is the graphical solution of two simultaneous equations?",
+   "options": [
+    "ප්‍රස්තාර දෙක ඡේදනය වන ලක්ෂ්‍යය",
+    "y අක්ෂය ඡේදනය වන ලක්ෂ්‍යය",
+    "මූල ලක්ෂ්‍යය",
+    "අනුක්‍රමණය"
+   ],
+   "optionsEn": [
+    "The point where the two graphs meet",
+    "Where they cross the y-axis",
+    "The origin",
+    "The gradient"
+   ],
+   "correct": 0,
+   "explanation": "ඡේදන ලක්ෂ්‍යය සමීකරණ දෙකම තෘප්ත කරයි.",
+   "explanationEn": "The intersection satisfies both equations.",
+   "learningOutcome": "Solve simultaneous equations graphically"
+  },
+  {
+   "key": "g11-ch12-q11",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "y = x² − 4x + 3 හි y < 0 වන්නේ කුමන x අගය පරාසයේදීද?",
+   "promptEn": "For which x values is y = x² − 4x + 3 negative?",
+   "options": [
+    "1 < x < 3",
+    "x < 1",
+    "x > 3",
+    "x < 1 හෝ x > 3"
+   ],
+   "optionsEn": [
+    "1 < x < 3",
+    "x < 1",
+    "x > 3",
+    "x < 1 or x > 3"
+   ],
+   "correct": 0,
+   "explanation": "මූල දෙක අතර ප්‍රස්තාරය x අක්ෂයට පහළින්.",
+   "explanationEn": "Between the roots the graph is below the x-axis.",
+   "learningOutcome": "Analyze quadratic graphs"
+  },
+  {
+   "key": "g11-ch12-q12",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "සමාන්තර රේඛා දෙකකින් නිරූපණය වන සමගාමී සමීකරණවලට විසඳුමක් නැත.",
+   "promptEn": "Simultaneous equations shown by two parallel lines have no solution.",
+   "correct": 0,
+   "explanation": "සමාන්තර රේඛා ඡේදනය නොවේ.",
+   "explanationEn": "Parallel lines never meet.",
+   "learningOutcome": "Solve simultaneous equations graphically"
+  },
+  {
+   "key": "g11-ch12-q13",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "y = −2x² + 3 ප්‍රස්තාරයට අවම ලක්ෂ්‍යයක් ඇත.",
+   "promptEn": "The graph of y = −2x² + 3 has a minimum point.",
+   "correct": 1,
+   "explanation": "a < 0 නිසා උපරිම ලක්ෂ්‍යයක් ඇත.",
+   "explanationEn": "a < 0, so it has a maximum point.",
+   "learningOutcome": "Analyze quadratic graphs"
+  },
+  {
+   "key": "g11-ch12-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "y = x² − 4x + 3 ශ්‍රිතය x > 2 විට x වැඩි වන විට වැඩි වේ.",
+   "promptEn": "y = x² − 4x + 3 increases as x increases for x > 2.",
+   "correct": 0,
+   "explanation": "අවම ලක්ෂ්‍යයෙන් පසු ප්‍රස්තාරය ඉහළ යයි.",
+   "explanationEn": "After the minimum point the graph rises.",
+   "learningOutcome": "Analyze quadratic graphs"
+  },
+  {
+   "key": "g11-ch12-q15",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "y = (x − 2)² + 5 හි අවම අගය කීයද?",
+   "promptEn": "What is the minimum value of y = (x − 2)² + 5?",
+   "answer": "5",
+   "explanation": "(x − 2)² ≥ 0, x = 2 විට අවම 5.",
+   "explanationEn": "(x − 2)² ≥ 0, so the minimum is 5 at x = 2.",
+   "learningOutcome": "Analyze quadratic graphs"
+  }
+ ]
+}

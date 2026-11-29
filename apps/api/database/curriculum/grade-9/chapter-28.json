@@ -1,0 +1,231 @@
+{
+ "number": 28,
+ "part": 3,
+ "title": "දත්ත නිරූපණය හා අර්ථකථනය",
+ "titleEn": "Data Representation and Interpretation",
+ "outcomes": [
+  "අමු දත්තවලින් අසමූහිත සංඛ්‍යාත ව්‍යාප්තියක් ගොඩනැගීම",
+  "අසමූහිත සංඛ්‍යාත ව්‍යාප්තියක මාතය, මධ්‍යස්ථය හා මධ්‍යන්‍යය සෙවීම",
+  "සමූහිත සංඛ්‍යාත ව්‍යාප්තියක් ගොඩනැගීම හා මාත පන්තිය හා මධ්‍යස්ථ පන්තිය හඳුනා ගැනීම"
+ ],
+ "outcomesEn": [
+  "Construct an ungrouped frequency distribution from raw data",
+  "Find the mode, median and mean of an ungrouped frequency distribution",
+  "Construct a grouped frequency distribution and identify the modal and median classes"
+ ],
+ "questions": [
+  {
+   "key": "g9-ch28-q01",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ලකුණු: 2 (සංඛ්‍යාතය 3), 3 (සංඛ්‍යාතය 5), 4 (සංඛ්‍යාතය 2). මාතය කුමක්ද?",
+   "promptEn": "Marks: 2 (frequency 3), 3 (frequency 5), 4 (frequency 2). What is the mode?",
+   "answer": "3",
+   "explanation": "වැඩිම සංඛ්‍යාතය (5) ඇති අගය 3.",
+   "explanationEn": "The value with the highest frequency (5) is 3.",
+   "learningOutcome": "Find the mode of a frequency distribution"
+  },
+  {
+   "key": "g9-ch28-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ලකුණු: 2 (සංඛ්‍යාතය 3), 3 (සංඛ්‍යාතය 5), 4 (සංඛ්‍යාතය 2). මුළු සංඛ්‍යාතය කීයද?",
+   "promptEn": "Marks: 2 (frequency 3), 3 (frequency 5), 4 (frequency 2). What is the total frequency?",
+   "answer": "10",
+   "explanation": "3 + 5 + 2 = 10.",
+   "explanationEn": "3 + 5 + 2 = 10.",
+   "learningOutcome": "Construct a frequency distribution"
+  },
+  {
+   "key": "g9-ch28-q03",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ලකුණු: 2 (සංඛ්‍යාතය 3), 3 (සංඛ්‍යාතය 5), 4 (සංඛ්‍යාතය 2). මධ්‍යන්‍යය කීයද?",
+   "promptEn": "Marks: 2 (frequency 3), 3 (frequency 5), 4 (frequency 2). What is the mean?",
+   "answer": "2.9",
+   "explanation": "(6 + 15 + 8) ÷ 10 = 29 ÷ 10 = 2.9.",
+   "explanationEn": "(6 + 15 + 8) ÷ 10 = 29 ÷ 10 = 2.9.",
+   "learningOutcome": "Find the mean of a frequency distribution"
+  },
+  {
+   "key": "g9-ch28-q04",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ලකුණු: 1 (සංඛ්‍යාතය 2), 2 (සංඛ්‍යාතය 4), 3 (සංඛ්‍යාතය 3). මධ්‍යස්ථය කුමක්ද?",
+   "promptEn": "Marks: 1 (frequency 2), 2 (frequency 4), 3 (frequency 3). What is the median?",
+   "answer": "2",
+   "explanation": "අගයන් 9. 5 වන අගය: 1, 1, 2, 2, 2 → 2.",
+   "explanationEn": "There are 9 values; the 5th is 2 (1, 1, 2, 2, 2, ...).",
+   "learningOutcome": "Find the median of a frequency distribution"
+  },
+  {
+   "key": "g9-ch28-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ළමයින් 5 දෙනෙකුගේ වයස් 12, 13, 13, 14, 13 නම් මාතය කුමක්ද?",
+   "promptEn": "The ages of 5 children are 12, 13, 13, 14, 13. What is the mode?",
+   "answer": "13",
+   "explanation": "13 තුන් වරක් ඇත.",
+   "explanationEn": "13 appears three times.",
+   "learningOutcome": "Find the mode"
+  },
+  {
+   "key": "g9-ch28-q06",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "සංඛ්‍යාත ව්‍යාප්තියක \"සංඛ්‍යාතය\" යන්නෙන් අදහස් වන්නේ කුමක්ද?",
+   "promptEn": "In a frequency distribution, what does \"frequency\" mean?",
+   "options": [
+    "අගයක් ඇති වාර ගණන",
+    "අගයේ විශාලත්වය",
+    "සියලු අගයන්ගේ එකතුව",
+    "උපරිම අගය"
+   ],
+   "optionsEn": [
+    "How many times a value occurs",
+    "The size of the value",
+    "The sum of all values",
+    "The maximum value"
+   ],
+   "correct": 0,
+   "explanation": "සංඛ්‍යාතය යනු එක් එක් අගය හෝ පන්තිය ඇති වාර ගණනයි.",
+   "explanationEn": "Frequency is how often each value or class occurs.",
+   "learningOutcome": "Construct a frequency distribution"
+  },
+  {
+   "key": "g9-ch28-q07",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "සමූහිත සංඛ්‍යාත ව්‍යාප්තියක වැඩිම සංඛ්‍යාතය ඇති පන්තිය හඳුන්වන්නේ කෙසේද?",
+   "promptEn": "In a grouped frequency distribution, what is the class with the highest frequency called?",
+   "options": [
+    "මාත පන්තිය",
+    "මධ්‍යස්ථ පන්තිය",
+    "මධ්‍යන්‍ය පන්තිය",
+    "පරාසය"
+   ],
+   "optionsEn": [
+    "The modal class",
+    "The median class",
+    "The mean class",
+    "The range"
+   ],
+   "correct": 0,
+   "explanation": "වැඩිම සංඛ්‍යාතය ඇති පන්තිය මාත පන්තියයි.",
+   "explanationEn": "The class with the highest frequency is the modal class.",
+   "learningOutcome": "Identify the modal class"
+  },
+  {
+   "key": "g9-ch28-q08",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පන්ති: 0–9 (4), 10–19 (7), 20–29 (12), 30–39 (5). මාත පන්තිය කුමක්ද?",
+   "promptEn": "Classes: 0–9 (4), 10–19 (7), 20–29 (12), 30–39 (5). Which is the modal class?",
+   "options": [
+    "20–29",
+    "10–19",
+    "30–39",
+    "0–9"
+   ],
+   "optionsEn": [
+    "20–29",
+    "10–19",
+    "30–39",
+    "0–9"
+   ],
+   "correct": 0,
+   "explanation": "වැඩිම සංඛ්‍යාතය 12.",
+   "explanationEn": "The highest frequency is 12.",
+   "learningOutcome": "Identify the modal class"
+  },
+  {
+   "key": "g9-ch28-q09",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "පන්ති: 0–9 (4), 10–19 (7), 20–29 (12), 30–39 (5). මධ්‍යස්ථ පන්තිය කුමක්ද?",
+   "promptEn": "Classes: 0–9 (4), 10–19 (7), 20–29 (12), 30–39 (5). Which is the median class?",
+   "options": [
+    "20–29",
+    "10–19",
+    "30–39",
+    "0–9"
+   ],
+   "optionsEn": [
+    "20–29",
+    "10–19",
+    "30–39",
+    "0–9"
+   ],
+   "correct": 0,
+   "explanation": "මුළු 28. 14 වන හා 15 වන අගයන් සමුච්චිත සංඛ්‍යාත 4, 11, 23 අනුව 20–29 පන්තියේ ය.",
+   "explanationEn": "Total 28; the 14th–15th values fall in 20–29 (cumulative 4, 11, 23).",
+   "learningOutcome": "Identify the median class"
+  },
+  {
+   "key": "g9-ch28-q10",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "පන්ති: 0–9 (4), 10–19 (7), 20–29 (12), 30–39 (5). මුළු සංඛ්‍යාතය කීයද?",
+   "promptEn": "Classes: 0–9 (4), 10–19 (7), 20–29 (12), 30–39 (5). What is the total frequency?",
+   "answer": "28",
+   "explanation": "4 + 7 + 12 + 5 = 28.",
+   "explanationEn": "4 + 7 + 12 + 5 = 28.",
+   "learningOutcome": "Construct a grouped frequency distribution"
+  },
+  {
+   "key": "g9-ch28-q11",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "අසමූහිත සංඛ්‍යාත ව්‍යාප්තියක මධ්‍යන්‍යය = Σfx ÷ Σf වේ.",
+   "promptEn": "The mean of an ungrouped frequency distribution = Σfx ÷ Σf.",
+   "correct": 0,
+   "explanation": "සෑම අගයක්ම එහි සංඛ්‍යාතයෙන් ගුණ කර එකතු කර මුළු සංඛ්‍යාතයෙන් බෙදයි.",
+   "explanationEn": "Multiply each value by its frequency, add them, and divide by the total frequency.",
+   "learningOutcome": "Find the mean of a frequency distribution"
+  },
+  {
+   "key": "g9-ch28-q12",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "මාත පන්තිය සෑම විටම මධ්‍යස්ථ පන්තියම වේ.",
+   "promptEn": "The modal class is always the same as the median class.",
+   "correct": 1,
+   "explanation": "ඒවා වෙනස් විය හැක.",
+   "explanationEn": "They can be different.",
+   "learningOutcome": "Identify the modal and median classes"
+  },
+  {
+   "key": "g9-ch28-q13",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "10–14 පන්ති ප්‍රාන්තරයේ පළල (පන්ති ප්‍රමාණය) කීයද? (පූර්ණ සංඛ්‍යා දත්ත)",
+   "promptEn": "For whole-number data, what is the class width of the class 10–14?",
+   "answer": "5",
+   "explanation": "10, 11, 12, 13, 14 → 5.",
+   "explanationEn": "10, 11, 12, 13 and 14 make 5 values.",
+   "learningOutcome": "Construct a grouped frequency distribution"
+  },
+  {
+   "key": "g9-ch28-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "සංඛ්‍යාත ව්‍යාප්තියක සියලු සංඛ්‍යාතවල එකතුව දත්ත ගණනට සමාන වේ.",
+   "promptEn": "The sum of all frequencies in a frequency distribution equals the number of data values.",
+   "correct": 0,
+   "explanation": "සෑම දත්තයක්ම එක් වරක් ගණන් කරයි.",
+   "explanationEn": "Each data value is counted exactly once.",
+   "learningOutcome": "Construct a frequency distribution"
+  },
+  {
+   "key": "g9-ch28-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "අගයන්: 5 (f = 2), 6 (f = 3), 7 (f = 5). Σfx කීයද?",
+   "promptEn": "Values: 5 (f = 2), 6 (f = 3), 7 (f = 5). What is Σfx?",
+   "answer": "63",
+   "explanation": "10 + 18 + 35 = 63.",
+   "explanationEn": "10 + 18 + 35 = 63.",
+   "learningOutcome": "Find the mean of a frequency distribution"
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "number": 20,
+ "part": 2,
+ "title": "වර්ගඵලය",
+ "titleEn": "Area",
+ "outcomes": [
+  "ත්‍රිකෝණයක වර්ගඵලය සඳහා සූත්‍රය ලබා ගැනීම",
+  "ත්‍රිකෝණයක වර්ගඵලය ආශ්‍රිත ගැටලු විසඳීම",
+  "සංයුක්ත තල රූපවල වර්ගඵලය සෙවීම",
+  "ඝනකයක හා ඝනකාභයක පෘෂ්ඨ වර්ගඵලය සෙවීම"
+ ],
+ "outcomesEn": [
+  "Derive a formula for the area of a triangle",
+  "Solve problems on the area of a triangle",
+  "Find the area of composite plane figures",
+  "Find the surface area of a cube and a cuboid"
+ ],
+ "questions": [
+  {
+   "key": "g8-ch20-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "පාදම 10 cm හා උස 6 cm වන ත්‍රිකෝණයක වර්ගඵලය කීයද? (cm²)",
+   "promptEn": "Find the area of a triangle with base 10 cm and height 6 cm. (cm²)",
+   "answer": "30",
+   "explanation": "1/2 × 10 × 6 = 30 cm².",
+   "explanationEn": "1/2 × 10 × 6 = 30 cm².",
+   "learningOutcome": "Use the formula for the area of a triangle"
+  },
+  {
+   "key": "g8-ch20-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "පාදම 8 cm හා උස 5 cm වන ත්‍රිකෝණයක වර්ගඵලය කීයද? (cm²)",
+   "promptEn": "Find the area of a triangle with base 8 cm and height 5 cm. (cm²)",
+   "answer": "20",
+   "explanation": "1/2 × 8 × 5 = 20 cm².",
+   "explanationEn": "1/2 × 8 × 5 = 20 cm².",
+   "learningOutcome": "Use the formula for the area of a triangle"
+  },
+  {
+   "key": "g8-ch20-q03",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "ත්‍රිකෝණයක වර්ගඵලය සඳහා සූත්‍රය කුමක්ද? (b = පාදම, h = ලම්බ උස)",
+   "promptEn": "What is the formula for the area of a triangle? (b = base, h = perpendicular height)",
+   "options": [
+    "1/2 × b × h",
+    "b × h",
+    "2 × b × h",
+    "b + h"
+   ],
+   "optionsEn": [
+    "1/2 × b × h",
+    "b × h",
+    "2 × b × h",
+    "b + h"
+   ],
+   "correct": 0,
+   "explanation": "ත්‍රිකෝණයක් එම පාදම හා උස ඇති ඍජුකෝණාස්‍රයකින් අඩකි.",
+   "explanationEn": "A triangle is half of a rectangle with the same base and height.",
+   "learningOutcome": "Derive the formula for the area of a triangle"
+  },
+  {
+   "key": "g8-ch20-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "වර්ගඵලය 24 cm² වන ත්‍රිකෝණයක පාදම 8 cm නම් උස කීයද? (cm)",
+   "promptEn": "A triangle has area 24 cm² and base 8 cm. Find its height. (cm)",
+   "answer": "6",
+   "explanation": "1/2 × 8 × h = 24 → 4h = 24 → h = 6.",
+   "explanationEn": "1/2 × 8 × h = 24, so 4h = 24 and h = 6.",
+   "learningOutcome": "Solve problems on the area of a triangle"
+  },
+  {
+   "key": "g8-ch20-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ඍජුකෝණී ත්‍රිකෝණයක ඍජු කෝණය අඩංගු පාද 6 cm හා 8 cm නම් වර්ගඵලය කීයද? (cm²)",
+   "promptEn": "A right-angled triangle has the two sides at the right angle 6 cm and 8 cm. Find its area. (cm²)",
+   "answer": "24",
+   "explanation": "1/2 × 6 × 8 = 24 cm².",
+   "explanationEn": "1/2 × 6 × 8 = 24 cm².",
+   "learningOutcome": "Use the formula for the area of a triangle"
+  },
+  {
+   "key": "g8-ch20-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "10 cm × 6 cm ඍජුකෝණාස්‍රයක් හා පාදම 6 cm, උස 4 cm ත්‍රිකෝණයක් එකට තබා ඇති සංයුක්ත රූපයක වර්ගඵලය කීයද? (cm²)",
+   "promptEn": "A composite figure is a 10 cm × 6 cm rectangle plus a triangle with base 6 cm and height 4 cm. Find its total area. (cm²)",
+   "answer": "72",
+   "explanation": "60 + 1/2 × 6 × 4 = 60 + 12 = 72 cm².",
+   "explanationEn": "60 + 1/2 × 6 × 4 = 60 + 12 = 72 cm².",
+   "learningOutcome": "Find areas of composite figures"
+  },
+  {
+   "key": "g8-ch20-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "දාරය 3 cm වන ඝනකයක පෘෂ්ඨ වර්ගඵලය කීයද? (cm²)",
+   "promptEn": "Find the surface area of a cube with 3 cm edges. (cm²)",
+   "answer": "54",
+   "explanation": "මුහුණත් 6 × 3 × 3 = 54 cm².",
+   "explanationEn": "6 faces × 3 × 3 = 54 cm².",
+   "learningOutcome": "Find the surface area of a cube"
+  },
+  {
+   "key": "g8-ch20-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "5 cm × 4 cm × 3 cm ඝනකාභයක පෘෂ්ඨ වර්ගඵලය කීයද? (cm²)",
+   "promptEn": "Find the surface area of a 5 cm × 4 cm × 3 cm cuboid. (cm²)",
+   "answer": "94",
+   "explanation": "2(5 × 4 + 5 × 3 + 4 × 3) = 2(20 + 15 + 12) = 94 cm².",
+   "explanationEn": "2(5 × 4 + 5 × 3 + 4 × 3) = 2(20 + 15 + 12) = 94 cm².",
+   "learningOutcome": "Find the surface area of a cuboid"
+  },
+  {
+   "key": "g8-ch20-q09",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "එකම පාදම හා උස ඇති ත්‍රිකෝණයක වර්ගඵලය ඍජුකෝණාස්‍රයක වර්ගඵලයෙන් අඩකි.",
+   "promptEn": "A triangle has half the area of a rectangle with the same base and height.",
+   "correct": 0,
+   "explanation": "ඍජුකෝණාස්‍රය විකර්ණයකින් සමාන ත්‍රිකෝණ දෙකකට බෙදේ.",
+   "explanationEn": "A diagonal splits the rectangle into two equal triangles.",
+   "learningOutcome": "Derive the formula for the area of a triangle"
+  },
+  {
+   "key": "g8-ch20-q10",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "ඝනකයක පෘෂ්ඨ වර්ගඵලය = දාරය × දාරය × දාරය වේ.",
+   "promptEn": "The surface area of a cube = edge × edge × edge.",
+   "correct": 1,
+   "explanation": "එය පරිමාවයි. පෘෂ්ඨ වර්ගඵලය = 6 × දාරය × දාරය.",
+   "explanationEn": "That is the volume. Surface area = 6 × edge × edge.",
+   "learningOutcome": "Find the surface area of a cube"
+  },
+  {
+   "key": "g8-ch20-q11",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "12 m × 8 m බිමකින් පාදම 4 m, උස 3 m ත්‍රිකෝණාකාර කොටසක් ඉවත් කළේය. ඉතිරි වර්ගඵලය කීයද?",
+   "promptEn": "A triangle with base 4 m and height 3 m is cut from a 12 m × 8 m plot. What area remains?",
+   "options": [
+    "90 m²",
+    "84 m²",
+    "96 m²",
+    "102 m²"
+   ],
+   "optionsEn": [
+    "90 m²",
+    "84 m²",
+    "96 m²",
+    "102 m²"
+   ],
+   "correct": 0,
+   "explanation": "96 − 6 = 90 m².",
+   "explanationEn": "96 − 6 = 90 m².",
+   "learningOutcome": "Find areas of composite figures"
+  },
+  {
+   "key": "g8-ch20-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "පෘෂ්ඨ වර්ගඵලය 96 cm² වන ඝනකයක දාරයක දිග කීයද?",
+   "promptEn": "A cube has surface area 96 cm². How long is each edge?",
+   "options": [
+    "4 cm",
+    "16 cm",
+    "6 cm",
+    "8 cm"
+   ],
+   "optionsEn": [
+    "4 cm",
+    "16 cm",
+    "6 cm",
+    "8 cm"
+   ],
+   "correct": 0,
+   "explanation": "එක් මුහුණතක් 96 ÷ 6 = 16 cm². දාරය √16 = 4 cm.",
+   "explanationEn": "Each face is 96 ÷ 6 = 16 cm², so the edge is 4 cm.",
+   "learningOutcome": "Find the surface area of a cube"
+  },
+  {
+   "key": "g8-ch20-q13",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "මූඩියක් නැති 10 cm × 8 cm × 5 cm පෙට්ටියක පිටත පෘෂ්ඨ වර්ගඵලය කීයද? (cm²)",
+   "promptEn": "An open box (no lid) is 10 cm × 8 cm × 5 cm. What is its outer surface area? (cm²)",
+   "answer": "260",
+   "explanation": "පතුල 80 + දිග පැති 2 × 50 + කෙටි පැති 2 × 40 = 80 + 100 + 80 = 260.",
+   "explanationEn": "Base 80 + long sides 2 × 50 + short sides 2 × 40 = 260.",
+   "learningOutcome": "Find the surface area of a cuboid"
+  },
+  {
+   "key": "g8-ch20-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "ඝනකාභයක පෘෂ්ඨ වර්ගඵලය = 2(lb + lh + bh) වේ.",
+   "promptEn": "The surface area of a cuboid = 2(lb + lh + bh).",
+   "correct": 0,
+   "explanation": "සම්මුඛ මුහුණත් යුගල තුනක් ඇත.",
+   "explanationEn": "It has three pairs of equal opposite faces.",
+   "learningOutcome": "Find the surface area of a cuboid"
+  },
+  {
+   "key": "g8-ch20-q15",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "පාදම 12 cm හා උස 7 cm වන ත්‍රිකෝණයක වර්ගඵලය කීයද? (cm²)",
+   "promptEn": "Find the area of a triangle with base 12 cm and height 7 cm. (cm²)",
+   "answer": "42",
+   "explanation": "1/2 × 12 × 7 = 42 cm².",
+   "explanationEn": "1/2 × 12 × 7 = 42 cm².",
+   "learningOutcome": "Use the formula for the area of a triangle"
+  }
+ ]
+}

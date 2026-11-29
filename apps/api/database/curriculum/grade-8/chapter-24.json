@@ -1,0 +1,277 @@
+{
+ "number": 24,
+ "part": 2,
+ "title": "ස්ථානයක පිහිටීම",
+ "titleEn": "Location of a Place",
+ "outcomes": [
+  "දී ඇති ලක්ෂ්‍යයකට සාපේක්ෂව ස්ථානයක දිශාව උතුර හෝ දකුණ ඇසුරෙන් ප්‍රකාශ කිරීම",
+  "දිශාව හා දුර ඇසුරෙන් ස්ථානයක පිහිටීම දළ සටහනකින් දැක්වීම"
+ ],
+ "outcomesEn": [
+  "Express the direction of a place from a point based on north or south",
+  "Sketch the location of a place using its direction and distance from a point"
+ ],
+ "questions": [
+  {
+   "key": "g8-ch24-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "N 30° E යන්නෙන් අදහස් වන්නේ කුමක්ද?",
+   "promptEn": "What does N 30° E mean?",
+   "options": [
+    "උතුරේ සිට නැගෙනහිර දෙසට 30°",
+    "නැගෙනහිරේ සිට උතුරට 30°",
+    "දකුණේ සිට නැගෙනහිරට 30°",
+    "උතුරේ සිට බටහිරට 30°"
+   ],
+   "optionsEn": [
+    "30° from north towards east",
+    "30° from east towards north",
+    "30° from south towards east",
+    "30° from north towards west"
+   ],
+   "correct": 0,
+   "explanation": "උතුර දෙසින් ආරම්භ කර නැගෙනහිර දෙසට 30° ක් හැරේ.",
+   "explanationEn": "Start facing north and turn 30° towards east.",
+   "learningOutcome": "Express directions based on north or south"
+  },
+  {
+   "key": "g8-ch24-q02",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "S 45° W දිශාව අට දිශා අතරින් කුමකට සමානද?",
+   "promptEn": "Which of the eight directions is the same as S 45° W?",
+   "options": [
+    "නිරිත",
+    "ගිනිකොන",
+    "වයඹ",
+    "ඊසාන"
+   ],
+   "optionsEn": [
+    "South-west",
+    "South-east",
+    "North-west",
+    "North-east"
+   ],
+   "correct": 0,
+   "explanation": "දකුණ හා බටහිර අතර මැද (45°) නිරිත දිශාවයි.",
+   "explanationEn": "Halfway (45°) between south and west is south-west.",
+   "learningOutcome": "Express directions based on north or south"
+  },
+  {
+   "key": "g8-ch24-q03",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "N 45° E දිශාව අට දිශා අතරින් කුමකට සමානද?",
+   "promptEn": "Which of the eight directions is the same as N 45° E?",
+   "options": [
+    "ඊසාන",
+    "වයඹ",
+    "ගිනිකොන",
+    "නිරිත"
+   ],
+   "optionsEn": [
+    "North-east",
+    "North-west",
+    "South-east",
+    "South-west"
+   ],
+   "correct": 0,
+   "explanation": "උතුර හා නැගෙනහිර අතර මැද ඊසාන දිශාවයි.",
+   "explanationEn": "Halfway between north and east is north-east.",
+   "learningOutcome": "Express directions based on north or south"
+  },
+  {
+   "key": "g8-ch24-q04",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "A සිට B ඇත්තේ N 60° E දිශාවට නම් B සිට A ඇත්තේ කුමන දිශාවටද?",
+   "promptEn": "B is N 60° E of A. In which direction is A from B?",
+   "options": [
+    "S 60° W",
+    "N 60° W",
+    "S 60° E",
+    "N 30° E"
+   ],
+   "optionsEn": [
+    "S 60° W",
+    "N 60° W",
+    "S 60° E",
+    "N 30° E"
+   ],
+   "correct": 0,
+   "explanation": "ප්‍රතිවිරුද්ධ දිශාව: N ↔ S හා E ↔ W, කෝණය එලෙසම.",
+   "explanationEn": "Reverse the direction: N ↔ S and E ↔ W, keeping the angle.",
+   "learningOutcome": "Express directions based on north or south"
+  },
+  {
+   "key": "g8-ch24-q05",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "N 0° E (උතුරේ සිට 0°) යනු කුමන දිශාවද?",
+   "promptEn": "Which direction is N 0° E?",
+   "options": [
+    "උතුර",
+    "නැගෙනහිර",
+    "දකුණ",
+    "බටහිර"
+   ],
+   "optionsEn": [
+    "North",
+    "East",
+    "South",
+    "West"
+   ],
+   "correct": 0,
+   "explanation": "උතුරේ සිට කිසිසේත් නොහැරේ, එනම් උතුර.",
+   "explanationEn": "No turn from north, so it is north.",
+   "learningOutcome": "Express directions based on north or south"
+  },
+  {
+   "key": "g8-ch24-q06",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "N 90° E යනු කුමන දිශාවද?",
+   "promptEn": "Which direction is N 90° E?",
+   "options": [
+    "නැගෙනහිර",
+    "උතුර",
+    "ඊසාන",
+    "දකුණ"
+   ],
+   "optionsEn": [
+    "East",
+    "North",
+    "North-east",
+    "South"
+   ],
+   "correct": 0,
+   "explanation": "උතුරේ සිට 90° ක් නැගෙනහිරට හැරුණු විට නැගෙනහිර.",
+   "explanationEn": "Turning 90° from north towards east gives east.",
+   "learningOutcome": "Express directions based on north or south"
+  },
+  {
+   "key": "g8-ch24-q07",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "S 20° E දිශාව දකුණ හා නැගෙනහිර අතර පිහිටයි.",
+   "promptEn": "S 20° E lies between south and east.",
+   "correct": 0,
+   "explanation": "දකුණේ සිට නැගෙනහිර දෙසට 20° කි.",
+   "explanationEn": "It is 20° from south towards east.",
+   "learningOutcome": "Express directions based on north or south"
+  },
+  {
+   "key": "g8-ch24-q08",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "N 40° W දිශාව උතුර හා නැගෙනහිර අතර පිහිටයි.",
+   "promptEn": "N 40° W lies between north and east.",
+   "correct": 1,
+   "explanation": "එය උතුර හා බටහිර අතර පිහිටයි.",
+   "explanationEn": "It lies between north and west.",
+   "learningOutcome": "Express directions based on north or south"
+  },
+  {
+   "key": "g8-ch24-q09",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "N 70° E හා N 20° W දිශා අතර කෝණය අංශක කීයද?",
+   "promptEn": "What is the angle between the directions N 70° E and N 20° W, in degrees?",
+   "answer": "90",
+   "explanation": "උතුරෙන් දෙපැත්තට 70 + 20 = 90°.",
+   "explanationEn": "They are on opposite sides of north: 70 + 20 = 90°.",
+   "learningOutcome": "Compare directions"
+  },
+  {
+   "key": "g8-ch24-q10",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "N 30° E හා N 80° E දිශා අතර කෝණය අංශක කීයද?",
+   "promptEn": "What is the angle between N 30° E and N 80° E, in degrees?",
+   "answer": "50",
+   "explanation": "80 − 30 = 50°.",
+   "explanationEn": "80 − 30 = 50°.",
+   "learningOutcome": "Compare directions"
+  },
+  {
+   "key": "g8-ch24-q11",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "පරිමාණය 1 cm : 100 m ලෙස දළ සටහනක් අඳින විට, 650 m දුරක් සෙන්ටිමීටර කීයකින් දැක්විය යුතුද?",
+   "promptEn": "A sketch uses 1 cm : 100 m. How many centimetres show a distance of 650 m?",
+   "answer": "6.5",
+   "explanation": "650 ÷ 100 = 6.5 cm.",
+   "explanationEn": "650 ÷ 100 = 6.5 cm.",
+   "learningOutcome": "Sketch a location using distance and direction"
+  },
+  {
+   "key": "g8-ch24-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "පාසලේ සිට ගෙදර 2 km දුරින් N 50° E දිශාවේ ඇත. ගෙදර සිට පාසල ඇත්තේ කෙසේද?",
+   "promptEn": "Home is 2 km from school in the direction N 50° E. How is the school located from home?",
+   "options": [
+    "2 km, S 50° W",
+    "2 km, N 50° W",
+    "2 km, S 40° W",
+    "4 km, S 50° W"
+   ],
+   "optionsEn": [
+    "2 km, S 50° W",
+    "2 km, N 50° W",
+    "2 km, S 40° W",
+    "4 km, S 50° W"
+   ],
+   "correct": 0,
+   "explanation": "දුර එලෙසම, දිශාව ප්‍රතිවිරුද්ධ.",
+   "explanationEn": "Same distance, opposite direction.",
+   "learningOutcome": "Sketch a location using distance and direction"
+  },
+  {
+   "key": "g8-ch24-q13",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "S 90° W හා N 90° W යන දෙකම බටහිර දිශාව දක්වයි.",
+   "promptEn": "S 90° W and N 90° W both describe west.",
+   "correct": 0,
+   "explanation": "දකුණෙන් හෝ උතුරෙන් 90° ක් බටහිරට හැරුණු විට බටහිර ලැබේ.",
+   "explanationEn": "Turning 90° to the west from either south or north gives west.",
+   "learningOutcome": "Express directions based on north or south"
+  },
+  {
+   "key": "g8-ch24-q14",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "S 25° E හා S 25° W දිශා අතර කෝණය අංශක කීයද?",
+   "promptEn": "What is the angle between S 25° E and S 25° W, in degrees?",
+   "answer": "50",
+   "explanation": "දකුණෙන් දෙපැත්තට 25 + 25 = 50°.",
+   "explanationEn": "They are on either side of south: 25 + 25 = 50°.",
+   "learningOutcome": "Compare directions"
+  },
+  {
+   "key": "g8-ch24-q15",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "නැවක් N 35° W දිශාවට යයි. එය උතුරෙන් කුමන පැත්තට හැරී ඇත්ද?",
+   "promptEn": "A ship sails N 35° W. To which side of north has it turned?",
+   "options": [
+    "බටහිර පැත්තට 35°",
+    "නැගෙනහිර පැත්තට 35°",
+    "දකුණු පැත්තට 35°",
+    "බටහිර පැත්තට 55°"
+   ],
+   "optionsEn": [
+    "35° towards west",
+    "35° towards east",
+    "35° towards south",
+    "55° towards west"
+   ],
+   "correct": 0,
+   "explanation": "N 35° W යනු උතුරේ සිට බටහිරට 35°.",
+   "explanationEn": "N 35° W means 35° from north towards west.",
+   "learningOutcome": "Express directions based on north or south"
+  }
+ ]
+}

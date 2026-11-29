@@ -90,14 +90,28 @@ class GameManagementController
         $world = $game->worlds()->find($id) ?? abort(404);
         $levels = DB::table('game_levels')->where('world_id', $id)->orderBy('level_number')->get();
         $pools = GameProgress::poolSizes($levels->pluck('id'));
+        $bonus = DB::table('game_level_mini_games')
+            ->join('game_mini_games', 'game_mini_games.id', '=', 'game_level_mini_games.mini_game_id')
+            ->whereIn('level_id', $levels->pluck('id'))->where('game_level_mini_games.is_active', true)
+            ->get(['game_level_mini_games.level_id', 'game_mini_games.id', 'game_mini_games.title', 'game_level_mini_games.bonus_xp', 'game_level_mini_games.bonus_coins'])
+            ->keyBy('level_id');
 
         return [
+            'miniGames' => DB::table('game_mini_games')->where('min_grade', '<=', $world->grade)->where('max_grade', '>=', $world->grade)
+                ->orderBy('title')->get(['id', 'code', 'title', 'status'])
+                ->map(fn ($item) => ['id' => $item->id, 'code' => $item->code, 'title' => $item->title, 'playable' => $item->status === 'active']),
             'world' => [
                 'id' => $world->id, 'grade' => (int) $world->grade, 'name' => $world->name, 'slug' => $world->slug,
                 'curriculumVersion' => $world->curriculum_version, 'status' => $world->status,
                 'publishedAt' => $world->published_at,
             ],
-            'levels' => $levels->map(fn ($level) => self::level($level, $pools[$level->id] ?? 0))->values(),
+            'levels' => $levels->map(fn ($level) => [
+                ...self::level($level, $pools[$level->id] ?? 0),
+                'miniGame' => isset($bonus[$level->id]) ? [
+                    'id' => $bonus[$level->id]->id, 'title' => $bonus[$level->id]->title,
+                    'bonusXp' => (int) $bonus[$level->id]->bonus_xp, 'bonusCoins' => (int) $bonus[$level->id]->bonus_coins,
+                ] : null,
+            ])->values(),
         ];
     }
 
@@ -126,6 +140,9 @@ class GameManagementController
             }
             if ($status === 'published') {
                 abort_if($world->status === 'archived', 422, 'This world is archived.');
+                if ($level->published_at === null && config('learning.game_require_curriculum_signoff') && $level->mapping_status !== CurriculumController::APPROVED) {
+                    throw ValidationException::withMessages(['status' => ['A second teacher or an administrator must approve this level’s curriculum mapping before it is published.']]);
+                }
                 $pool = GameProgress::poolSizes(collect([$level->id]))[$level->id] ?? 0;
                 if ($pool < $questionCount) {
                     throw ValidationException::withMessages(['status' => [
@@ -152,6 +169,35 @@ class GameManagementController
         return ['level' => self::level($level, GameProgress::poolSizes(collect([$level->id]))[$level->id] ?? 0)];
     }
 
+    /** Assign (or remove) the level's optional bonus game. One active bonus game per level. */
+    public function updateMiniGame(Request $request, int $id): array
+    {
+        $game = GameAccess::for($request->user());
+        $game->access->requireRole('teacher', 'admin');
+        $data = $request->validate([
+            'miniGameId' => 'present|nullable|integer|min:1',
+            'bonusXp' => 'sometimes|integer|between:0,500',
+            'bonusCoins' => 'sometimes|integer|between:0,500',
+        ]);
+        DB::transaction(function () use ($game, $data, $id) {
+            $level = DB::table('game_levels')->where('institution_id', $game->user()->institution_id)->lockForUpdate()->find($id) ?? abort(404);
+            $world = $game->worlds()->find($level->world_id) ?? abort(404);
+            DB::table('game_level_mini_games')->where('level_id', $level->id)->update(['is_active' => false]);
+            if ($data['miniGameId'] !== null) {
+                $miniGame = DB::table('game_mini_games')->where('status', 'active')
+                    ->where('min_grade', '<=', $world->grade)->where('max_grade', '>=', $world->grade)
+                    ->find($data['miniGameId']) ?? throw ValidationException::withMessages(['miniGameId' => ['Choose a playable bonus game for this grade.']]);
+                DB::table('game_level_mini_games')->updateOrInsert(
+                    ['level_id' => $level->id, 'mini_game_id' => $miniGame->id],
+                    ['is_active' => true, 'bonus_xp' => $data['bonusXp'] ?? 20, 'bonus_coins' => $data['bonusCoins'] ?? 10],
+                );
+            }
+            $game->access->audit('game.level.mini_game_updated', 'game_level:'.$level->id);
+        });
+
+        return $this->world($request, DB::table('game_levels')->where('id', $id)->value('world_id'));
+    }
+
     private static function level(object $level, int $pool): array
     {
         return [
@@ -159,6 +205,7 @@ class GameManagementController
             'topicSummary' => $level->topic_summary, 'questionCount' => $level->question_count,
             'passPercentage' => $level->pass_percentage, 'xpReward' => $level->xp_reward,
             'maxAttempts' => $level->max_attempts, 'status' => $level->status,
+            'mappingStatus' => $level->mapping_status ?? CurriculumController::DRAFT,
             'poolSize' => $pool, 'poolTarget' => $level->question_count * 2,
             'canPublish' => $pool >= $level->question_count,
         ];

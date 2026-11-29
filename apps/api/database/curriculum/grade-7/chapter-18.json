@@ -1,0 +1,267 @@
+{
+ "number": 18,
+ "part": 2,
+ "title": "වෘත්ත",
+ "titleEn": "Circles",
+ "outcomes": [
+  "කවකටුවක් නිවැරදිව හසුරුවා වෘත්ත ඇඳීම",
+  "වෘත්තයක කේන්ද්‍රය, අරය හා විෂ්කම්භය හඳුනා ගැනීම",
+  "කවකටුවක් භාවිතයෙන් වෘත්ත මෝස්තර නිර්මාණය කිරීම"
+ ],
+ "outcomesEn": [
+  "Draw circles by handling a pair of compasses accurately",
+  "Identify the centre, radius and diameter of a circle",
+  "Create circle designs using a pair of compasses"
+ ],
+ "questions": [
+  {
+   "key": "g7-ch18-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "වෘත්තයක් ඇඳීමට භාවිත කරන උපකරණය කුමක්ද?",
+   "promptEn": "Which instrument is used to draw a circle?",
+   "options": [
+    "කවකටුව",
+    "කෝණමානය",
+    "විහිත චතුරස්‍රය",
+    "රූලය පමණක්"
+   ],
+   "optionsEn": [
+    "Pair of compasses",
+    "Protractor",
+    "Set square",
+    "Only a ruler"
+   ],
+   "correct": 0,
+   "explanation": "කවකටුවේ තුඩ කේන්ද්‍රයේ තබා පැන්සල කරකවා වෘත්තයක් අඳී.",
+   "explanationEn": "Put the compass point at the centre and turn the pencil to draw a circle.",
+   "learningOutcome": "Draw circles with compasses"
+  },
+  {
+   "key": "g7-ch18-q02",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "වෘත්තයක මැද පිහිටි, වෘත්තය මත ඕනෑම ලක්ෂ්‍යයකට සමාන දුරින් ඇති ලක්ෂ්‍යය හඳුන්වන්නේ කෙසේද?",
+   "promptEn": "What is the point in the middle of a circle, equally distant from every point on it, called?",
+   "options": [
+    "කේන්ද්‍රය",
+    "අරය",
+    "විෂ්කම්භය",
+    "පරිධිය"
+   ],
+   "optionsEn": [
+    "Centre",
+    "Radius",
+    "Diameter",
+    "Circumference"
+   ],
+   "correct": 0,
+   "explanation": "වෘත්තය මත සියලු ලක්ෂ්‍ය කේන්ද්‍රයේ සිට සමාන දුරින් පිහිටයි.",
+   "explanationEn": "Every point on the circle is the same distance from the centre.",
+   "learningOutcome": "Identify the centre of a circle"
+  },
+  {
+   "key": "g7-ch18-q03",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "කේන්ද්‍රයේ සිට වෘත්තය මත ලක්ෂ්‍යයකට ඇති සරල රේඛා ඛණ්ඩය හඳුන්වන්නේ කෙසේද?",
+   "promptEn": "What is the line segment from the centre to a point on the circle called?",
+   "options": [
+    "අරය",
+    "විෂ්කම්භය",
+    "ජ්‍යාය",
+    "කේන්ද්‍රය"
+   ],
+   "optionsEn": [
+    "Radius",
+    "Diameter",
+    "Chord",
+    "Centre"
+   ],
+   "correct": 0,
+   "explanation": "කේන්ද්‍රයේ සිට වෘත්තයට ඇති දුර අරයයි.",
+   "explanationEn": "The distance from the centre to the circle is the radius.",
+   "learningOutcome": "Identify the radius"
+  },
+  {
+   "key": "g7-ch18-q04",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "කේන්ද්‍රය හරහා ගොස් වෘත්තය මත ලක්ෂ්‍ය දෙකක් යා කරන සරල රේඛා ඛණ්ඩය හඳුන්වන්නේ කෙසේද?",
+   "promptEn": "What is a line segment through the centre joining two points on the circle called?",
+   "options": [
+    "විෂ්කම්භය",
+    "අරය",
+    "කේන්ද්‍රය",
+    "ස්පර්ශකය"
+   ],
+   "optionsEn": [
+    "Diameter",
+    "Radius",
+    "Centre",
+    "Tangent"
+   ],
+   "correct": 0,
+   "explanation": "කේන්ද්‍රය හරහා යන ජ්‍යාය විෂ්කම්භයයි.",
+   "explanationEn": "A chord through the centre is a diameter.",
+   "learningOutcome": "Identify the diameter"
+  },
+  {
+   "key": "g7-ch18-q05",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "වෘත්තයක අරය 5 cm නම් විෂ්කම්භය කීයද? (cm වලින්)",
+   "promptEn": "A circle has a radius of 5 cm. What is its diameter in cm?",
+   "answer": "10",
+   "explanation": "විෂ්කම්භය = 2 × අරය = 10 cm.",
+   "explanationEn": "Diameter = 2 × radius = 10 cm.",
+   "learningOutcome": "Relate radius and diameter"
+  },
+  {
+   "key": "g7-ch18-q06",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "වෘත්තයක විෂ්කම්භය 14 cm නම් අරය කීයද? (cm වලින්)",
+   "promptEn": "A circle has a diameter of 14 cm. What is its radius in cm?",
+   "answer": "7",
+   "explanation": "අරය = විෂ්කම්භය ÷ 2 = 7 cm.",
+   "explanationEn": "Radius = diameter ÷ 2 = 7 cm.",
+   "learningOutcome": "Relate radius and diameter"
+  },
+  {
+   "key": "g7-ch18-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "අරය 4.5 cm වන වෘත්තයක විෂ්කම්භය කීයද? (cm වලින්)",
+   "promptEn": "What is the diameter of a circle with radius 4.5 cm, in cm?",
+   "answer": "9",
+   "explanation": "2 × 4.5 = 9 cm.",
+   "explanationEn": "2 × 4.5 = 9 cm.",
+   "learningOutcome": "Relate radius and diameter"
+  },
+  {
+   "key": "g7-ch18-q08",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "අරය 3 cm වූ වෘත්තයක් ඇඳීමට කවකටුවේ තුඩ හා පැන්සල් තුඩ අතර දුර කීයක් තැබිය යුතුද?",
+   "promptEn": "To draw a circle of radius 3 cm, how far apart should the compass point and pencil tip be?",
+   "options": [
+    "3 cm",
+    "6 cm",
+    "1.5 cm",
+    "9 cm"
+   ],
+   "optionsEn": [
+    "3 cm",
+    "6 cm",
+    "1.5 cm",
+    "9 cm"
+   ],
+   "correct": 0,
+   "explanation": "කවකටුවේ විවරය වෘත්තයේ අරයට සමාන විය යුතුය.",
+   "explanationEn": "The compass opening equals the radius.",
+   "learningOutcome": "Draw circles with compasses"
+  },
+  {
+   "key": "g7-ch18-q09",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "එකම වෘත්තයක සියලු අරයන් දිගින් සමාන වේ.",
+   "promptEn": "All radii of the same circle are equal in length.",
+   "correct": 0,
+   "explanation": "වෘත්තය මත සියලු ලක්ෂ්‍ය කේන්ද්‍රයේ සිට සමාන දුරින් පිහිටයි.",
+   "explanationEn": "Every point on the circle is the same distance from the centre.",
+   "learningOutcome": "Identify the radius"
+  },
+  {
+   "key": "g7-ch18-q10",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "වෘත්තයක විෂ්කම්භය අරයට වඩා කෙටි වේ.",
+   "promptEn": "The diameter of a circle is shorter than its radius.",
+   "correct": 1,
+   "explanation": "විෂ්කම්භය අරය මෙන් දෙගුණයකි.",
+   "explanationEn": "The diameter is twice the radius.",
+   "learningOutcome": "Relate radius and diameter"
+  },
+  {
+   "key": "g7-ch18-q11",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "එකම කේන්ද්‍රයක් සහිත වෘත්ත දෙකක අරයන් 3 cm හා 5 cm වේ. වෘත්ත දෙක අතර පරතරය (පළල) කීයද? (cm වලින්)",
+   "promptEn": "Two circles with the same centre have radii 3 cm and 5 cm. How wide is the gap between them, in cm?",
+   "answer": "2",
+   "explanation": "5 − 3 = 2 cm.",
+   "explanationEn": "5 − 3 = 2 cm.",
+   "learningOutcome": "Create circle designs"
+  },
+  {
+   "key": "g7-ch18-q12",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "එකම කේන්ද්‍රයක් සහිත වෘත්ත හඳුන්වන්නේ කෙසේද?",
+   "promptEn": "What are circles that share the same centre called?",
+   "options": [
+    "ඒක කේන්ද්‍රීය වෘත්ත",
+    "සමාන්තර වෘත්ත",
+    "ඡේදනය වන වෘත්ත",
+    "අර්ධ වෘත්ත"
+   ],
+   "optionsEn": [
+    "Concentric circles",
+    "Parallel circles",
+    "Intersecting circles",
+    "Semicircles"
+   ],
+   "correct": 0,
+   "explanation": "එකම කේන්ද්‍රයක් සහිත වෘත්ත ඒක කේන්ද්‍රීය වෘත්ත වේ. ඉලක්ක පුවරුවක් උදාහරණයකි.",
+   "explanationEn": "Circles with the same centre are concentric, like a target board.",
+   "learningOutcome": "Create circle designs"
+  },
+  {
+   "key": "g7-ch18-q13",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "විෂ්කම්භය 6 cm වූ සමාන වෘත්ත 4 ක් සරල රේඛාවක් දිගේ එකිනෙක ස්පර්ශ වන සේ ඇඳ ඇත. පේළියේ මුළු දිග කීයද? (cm වලින්)",
+   "promptEn": "Four equal circles of diameter 6 cm are drawn touching each other in a straight row. How long is the row, in cm?",
+   "answer": "24",
+   "explanation": "4 × 6 = 24 cm.",
+   "explanationEn": "4 × 6 = 24 cm.",
+   "learningOutcome": "Create circle designs"
+  },
+  {
+   "key": "g7-ch18-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "වෘත්තයක දිගම ජ්‍යාය විෂ්කම්භයයි.",
+   "promptEn": "The longest chord of a circle is a diameter.",
+   "correct": 0,
+   "explanation": "කේන්ද්‍රය හරහා යන ජ්‍යාය (විෂ්කම්භය) දිගම ජ්‍යායයි.",
+   "explanationEn": "The chord through the centre, the diameter, is the longest chord.",
+   "learningOutcome": "Identify the diameter"
+  },
+  {
+   "key": "g7-ch18-q15",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "වෘත්තයක කේන්ද්‍රයේ සිට ලක්ෂ්‍යයකට ඇති දුර අරයට වඩා අඩු නම් එම ලක්ෂ්‍යය පිහිටන්නේ කොහේද?",
+   "promptEn": "If a point is closer to the centre than the radius, where is the point?",
+   "options": [
+    "වෘත්තය ඇතුළත",
+    "වෘත්තය මත",
+    "වෘත්තයෙන් පිටත",
+    "කේන්ද්‍රය මත පමණි"
+   ],
+   "optionsEn": [
+    "Inside the circle",
+    "On the circle",
+    "Outside the circle",
+    "Only at the centre"
+   ],
+   "correct": 0,
+   "explanation": "වෘත්තය මත ලක්ෂ්‍ය අරයට සමාන දුරින් ය. ඊට වඩා ළඟ ලක්ෂ්‍ය වෘත්තය ඇතුළත ය.",
+   "explanationEn": "Points on the circle are exactly one radius away; closer points are inside.",
+   "learningOutcome": "Identify the centre and radius"
+  }
+ ]
+}

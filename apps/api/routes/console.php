@@ -65,3 +65,5 @@ Artisan::command('learning:weekly-digests', function () {
 })->purpose('Send in-app weekly progress digests to linked guardians');
 
 Schedule::command('learning:weekly-digests')->weeklyOn(1, '07:00')->timezone('Asia/Colombo');
+
+require __DIR__.'/game-console.php';

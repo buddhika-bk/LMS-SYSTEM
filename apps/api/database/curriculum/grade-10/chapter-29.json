@@ -1,0 +1,229 @@
+{
+ "number": 29,
+ "part": 2,
+ "title": "පෘෂ්ඨ වර්ගඵලය හා පරිමාව",
+ "titleEn": "Surface Area and Volume",
+ "outcomes": [
+  "සෘජු වෘත්තාකාර සිලින්ඩරයක පෘෂ්ඨ වර්ගඵලය හා පරිමාව සෙවීම",
+  "සෘජු ත්‍රිකෝණාකාර ප්‍රිස්මයක පෘෂ්ඨ වර්ගඵලය හා පරිමාව සෙවීම"
+ ],
+ "outcomesEn": [
+  "Find the surface area and volume of a right circular cylinder",
+  "Find the surface area and volume of a right triangular prism"
+ ],
+ "questions": [
+  {
+   "key": "g10-ch29-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "අරය 7 cm හා උස 10 cm වූ සිලින්ඩරයක පරිමාව කීයද? (cm³, π = 22/7)",
+   "promptEn": "Find the volume of a cylinder with radius 7 cm and height 10 cm. (cm³, π = 22/7)",
+   "answer": "1540",
+   "explanation": "πr²h = 22/7 × 49 × 10 = 1540.",
+   "explanationEn": "πr²h = 22/7 × 49 × 10 = 1540.",
+   "learningOutcome": "Find the volume of a cylinder"
+  },
+  {
+   "key": "g10-ch29-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "අරය 7 cm හා උස 10 cm වූ සිලින්ඩරයක වක්‍ර පෘෂ්ඨයේ වර්ගඵලය කීයද? (cm², π = 22/7)",
+   "promptEn": "Find the curved surface area of a cylinder with radius 7 cm and height 10 cm. (cm², π = 22/7)",
+   "answer": "440",
+   "explanation": "2πrh = 2 × 22/7 × 7 × 10 = 440.",
+   "explanationEn": "2πrh = 2 × 22/7 × 7 × 10 = 440.",
+   "learningOutcome": "Find the surface area of a cylinder"
+  },
+  {
+   "key": "g10-ch29-q03",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "අරය 7 cm හා උස 10 cm වූ සංවෘත සිලින්ඩරයක මුළු පෘෂ්ඨ වර්ගඵලය කීයද? (cm², π = 22/7)",
+   "promptEn": "Find the total surface area of a closed cylinder with radius 7 cm and height 10 cm. (cm², π = 22/7)",
+   "answer": "748",
+   "explanation": "2πrh + 2πr² = 440 + 308 = 748.",
+   "explanationEn": "2πrh + 2πr² = 440 + 308 = 748.",
+   "learningOutcome": "Find the surface area of a cylinder"
+  },
+  {
+   "key": "g10-ch29-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "අරය 14 cm හා උස 5 cm වූ සිලින්ඩරයක පරිමාව කීයද? (cm³, π = 22/7)",
+   "promptEn": "Find the volume of a cylinder with radius 14 cm and height 5 cm. (cm³, π = 22/7)",
+   "answer": "3080",
+   "explanation": "22/7 × 196 × 5 = 3080.",
+   "explanationEn": "22/7 × 196 × 5 = 3080.",
+   "learningOutcome": "Find the volume of a cylinder"
+  },
+  {
+   "key": "g10-ch29-q05",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "ත්‍රිකෝණාකාර හරස්කඩ වර්ගඵලය 12 cm² හා දිග 10 cm වූ ප්‍රිස්මයක පරිමාව කීයද? (cm³)",
+   "promptEn": "A prism has a triangular cross-section of 12 cm² and length 10 cm. What is its volume? (cm³)",
+   "answer": "120",
+   "explanation": "හරස්කඩ වර්ගඵලය × දිග = 120.",
+   "explanationEn": "Cross-section area × length = 120.",
+   "learningOutcome": "Find the volume of a triangular prism"
+  },
+  {
+   "key": "g10-ch29-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ත්‍රිකෝණාකාර ප්‍රිස්මයක හරස්කඩ ආධාරකය 6 cm හා උස 4 cm වූ ත්‍රිකෝණයකි. ප්‍රිස්මයේ දිග 15 cm නම් පරිමාව කීයද? (cm³)",
+   "promptEn": "A prism's cross-section is a triangle with base 6 cm and height 4 cm. The prism is 15 cm long. Find its volume. (cm³)",
+   "answer": "180",
+   "explanation": "½ × 6 × 4 = 12; 12 × 15 = 180.",
+   "explanationEn": "½ × 6 × 4 = 12; 12 × 15 = 180.",
+   "learningOutcome": "Find the volume of a triangular prism"
+  },
+  {
+   "key": "g10-ch29-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "සෘජුකෝණී ත්‍රිකෝණාකාර ප්‍රිස්මයක හරස්කඩ පාද 3 cm, 4 cm, 5 cm වේ. දිග 10 cm නම් මුළු පෘෂ්ඨ වර්ගඵලය කීයද? (cm²)",
+   "promptEn": "A right triangular prism has cross-section sides 3 cm, 4 cm and 5 cm, and length 10 cm. Find its total surface area. (cm²)",
+   "answer": "132",
+   "explanation": "ත්‍රිකෝණ 2 × 6 = 12; සෘජුකෝණාස්‍ර (3 + 4 + 5) × 10 = 120; එකතුව 132.",
+   "explanationEn": "Two triangles 2 × 6 = 12; rectangles (3 + 4 + 5) × 10 = 120; total 132.",
+   "learningOutcome": "Find the surface area of a triangular prism"
+  },
+  {
+   "key": "g10-ch29-q08",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "සිලින්ඩරයක පරිමාව සඳහා සූත්‍රය කුමක්ද?",
+   "promptEn": "What is the formula for the volume of a cylinder?",
+   "options": [
+    "πr²h",
+    "2πrh",
+    "πr²",
+    "2πr(r + h)"
+   ],
+   "optionsEn": [
+    "πr²h",
+    "2πrh",
+    "πr²",
+    "2πr(r + h)"
+   ],
+   "correct": 0,
+   "explanation": "ආධාරක වර්ගඵලය × උස.",
+   "explanationEn": "Base area × height.",
+   "learningOutcome": "Find the volume of a cylinder"
+  },
+  {
+   "key": "g10-ch29-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "සංවෘත සිලින්ඩරයක මුළු පෘෂ්ඨ වර්ගඵලය සඳහා සූත්‍රය කුමක්ද?",
+   "promptEn": "What is the formula for the total surface area of a closed cylinder?",
+   "options": [
+    "2πr(r + h)",
+    "πr²h",
+    "2πrh",
+    "πr(r + h)"
+   ],
+   "optionsEn": [
+    "2πr(r + h)",
+    "πr²h",
+    "2πrh",
+    "πr(r + h)"
+   ],
+   "correct": 0,
+   "explanation": "2πrh + 2πr² = 2πr(r + h).",
+   "explanationEn": "2πrh + 2πr² = 2πr(r + h).",
+   "learningOutcome": "Find the surface area of a cylinder"
+  },
+  {
+   "key": "g10-ch29-q10",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "ත්‍රිකෝණාකාර ප්‍රිස්මයකට මුහුණත් කීයක් තිබේද?",
+   "promptEn": "How many faces does a triangular prism have?",
+   "options": [
+    "5",
+    "6",
+    "4",
+    "9"
+   ],
+   "optionsEn": [
+    "5",
+    "6",
+    "4",
+    "9"
+   ],
+   "correct": 0,
+   "explanation": "ත්‍රිකෝණ 2 + සෘජුකෝණාස්‍ර 3 = 5.",
+   "explanationEn": "2 triangles + 3 rectangles = 5.",
+   "learningOutcome": "Recognize triangular prisms"
+  },
+  {
+   "key": "g10-ch29-q11",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "ප්‍රිස්මයක පරිමාව = හරස්කඩ වර්ගඵලය × දිග වේ.",
+   "promptEn": "The volume of a prism is cross-section area × length.",
+   "correct": 0,
+   "explanation": "ඒකාකාර හරස්කඩ ඇති ඝන වස්තු සඳහා.",
+   "explanationEn": "For solids with a uniform cross-section.",
+   "learningOutcome": "Find the volume of a prism"
+  },
+  {
+   "key": "g10-ch29-q12",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "සිලින්ඩරයක අරය දෙගුණ කළ විට පරිමාව ද දෙගුණ වේ.",
+   "promptEn": "Doubling the radius of a cylinder doubles its volume.",
+   "correct": 1,
+   "explanation": "පරිමාව r² ට සමානුපාතික නිසා හතර ගුණ වේ.",
+   "explanationEn": "Volume depends on r², so it becomes four times as large.",
+   "learningOutcome": "Find the volume of a cylinder"
+  },
+  {
+   "key": "g10-ch29-q13",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "අරය 3.5 cm හා උස 20 cm වූ සිලින්ඩරාකාර බඳුනක ධාරිතාව ලීටර කීයද? (π = 22/7, 1 l = 1000 cm³)",
+   "promptEn": "A cylindrical can has radius 3.5 cm and height 20 cm. What is its capacity in litres? (π = 22/7, 1 l = 1000 cm³)",
+   "options": [
+    "0.77 l",
+    "7.7 l",
+    "77 l",
+    "0.077 l"
+   ],
+   "optionsEn": [
+    "0.77 l",
+    "7.7 l",
+    "77 l",
+    "0.077 l"
+   ],
+   "correct": 0,
+   "explanation": "22/7 × 12.25 × 20 = 770 cm³ = 0.77 l.",
+   "explanationEn": "22/7 × 12.25 × 20 = 770 cm³ = 0.77 l.",
+   "learningOutcome": "Find the volume of a cylinder"
+  },
+  {
+   "key": "g10-ch29-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "විවෘත සිලින්ඩරාකාර බඳුනක (පියන නැති) පෘෂ්ඨ වර්ගඵලය 2πrh + πr² වේ.",
+   "promptEn": "An open cylindrical can (no lid) has surface area 2πrh + πr².",
+   "correct": 0,
+   "explanation": "වක්‍ර පෘෂ්ඨය + එක් වෘත්තාකාර පතුල.",
+   "explanationEn": "Curved surface plus one circular base.",
+   "learningOutcome": "Find the surface area of a cylinder"
+  },
+  {
+   "key": "g10-ch29-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "පරිමාව 616 cm³ හා අරය 7 cm වූ සිලින්ඩරයක උස කීයද? (cm, π = 22/7)",
+   "promptEn": "A cylinder has volume 616 cm³ and radius 7 cm. What is its height? (cm, π = 22/7)",
+   "answer": "4",
+   "explanation": "616 ÷ (22/7 × 49) = 616 ÷ 154 = 4.",
+   "explanationEn": "616 ÷ (22/7 × 49) = 616 ÷ 154 = 4.",
+   "learningOutcome": "Find the volume of a cylinder"
+  }
+ ]
+}

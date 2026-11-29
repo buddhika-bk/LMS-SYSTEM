@@ -1,0 +1,287 @@
+{
+ "number": 12,
+ "part": 1,
+ "title": "වීජීය ප්‍රකාශනවල කුඩා ම පොදු ගුණාකාරය",
+ "titleEn": "Least Common Multiple of Algebraic Expressions",
+ "outcomes": [
+  "වීජීය ප්‍රකාශන කිහිපයක කුඩාම පොදු ගුණාකාරය සෙවීම"
+ ],
+ "outcomesEn": [
+  "Find the least common multiple of several algebraic expressions"
+ ],
+ "questions": [
+  {
+   "key": "g10-ch12-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "4x හා 6x හි කුඩාම පොදු ගුණාකාරය කුමක්ද?",
+   "promptEn": "What is the LCM of 4x and 6x?",
+   "options": [
+    "12x",
+    "24x",
+    "2x",
+    "24x²"
+   ],
+   "optionsEn": [
+    "12x",
+    "24x",
+    "2x",
+    "24x²"
+   ],
+   "correct": 0,
+   "explanation": "4 හා 6 හි කු.පො.ගු. 12, x පොදු: 12x.",
+   "explanationEn": "The LCM of 4 and 6 is 12, and x is common: 12x.",
+   "learningOutcome": "Find the LCM of algebraic terms"
+  },
+  {
+   "key": "g10-ch12-q02",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "3a² හා 2ab හි කුඩාම පොදු ගුණාකාරය කුමක්ද?",
+   "promptEn": "What is the LCM of 3a² and 2ab?",
+   "options": [
+    "6a²b",
+    "6ab",
+    "6a³b",
+    "5a²b"
+   ],
+   "optionsEn": [
+    "6a²b",
+    "6ab",
+    "6a³b",
+    "5a²b"
+   ],
+   "correct": 0,
+   "explanation": "සංඛ්‍යා 6, a හි ඉහළම බලය a², b: 6a²b.",
+   "explanationEn": "Numbers give 6, highest power of a is a², and b: 6a²b.",
+   "learningOutcome": "Find the LCM of algebraic terms"
+  },
+  {
+   "key": "g10-ch12-q03",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "2x, 3y හා 4xy හි කුඩාම පොදු ගුණාකාරය කුමක්ද?",
+   "promptEn": "What is the LCM of 2x, 3y and 4xy?",
+   "options": [
+    "12xy",
+    "24xy",
+    "6xy",
+    "12x²y²"
+   ],
+   "optionsEn": [
+    "12xy",
+    "24xy",
+    "6xy",
+    "12x²y²"
+   ],
+   "correct": 0,
+   "explanation": "2, 3, 4 හි කු.පො.ගු. 12, x හා y: 12xy.",
+   "explanationEn": "The LCM of 2, 3 and 4 is 12, with x and y: 12xy.",
+   "learningOutcome": "Find the LCM of algebraic terms"
+  },
+  {
+   "key": "g10-ch12-q04",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "(x + 2) හා (x − 3) හි කුඩාම පොදු ගුණාකාරය කුමක්ද?",
+   "promptEn": "What is the LCM of (x + 2) and (x − 3)?",
+   "options": [
+    "(x + 2)(x − 3)",
+    "x + 2",
+    "2x − 1",
+    "(x + 2) + (x − 3)"
+   ],
+   "optionsEn": [
+    "(x + 2)(x − 3)",
+    "x + 2",
+    "2x − 1",
+    "(x + 2) + (x − 3)"
+   ],
+   "correct": 0,
+   "explanation": "පොදු සාධක නැති නිසා ගුණිතයම කු.පො.ගු. වේ.",
+   "explanationEn": "They share no factor, so the LCM is their product.",
+   "learningOutcome": "Find the LCM of algebraic expressions"
+  },
+  {
+   "key": "g10-ch12-q05",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "(x² − 4) හා (x + 2) හි කුඩාම පොදු ගුණාකාරය කුමක්ද?",
+   "promptEn": "What is the LCM of (x² − 4) and (x + 2)?",
+   "options": [
+    "(x + 2)(x − 2)",
+    "(x² − 4)(x + 2)",
+    "(x + 2)²",
+    "x − 2"
+   ],
+   "optionsEn": [
+    "(x + 2)(x − 2)",
+    "(x² − 4)(x + 2)",
+    "(x + 2)²",
+    "x − 2"
+   ],
+   "correct": 0,
+   "explanation": "x² − 4 = (x + 2)(x − 2). (x + 2) දැනටමත් ඇතුළත්.",
+   "explanationEn": "x² − 4 = (x + 2)(x − 2), which already contains (x + 2).",
+   "learningOutcome": "Find the LCM of algebraic expressions"
+  },
+  {
+   "key": "g10-ch12-q06",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "(2x + 4) හා (3x + 6) හි කුඩාම පොදු ගුණාකාරය කුමක්ද?",
+   "promptEn": "What is the LCM of (2x + 4) and (3x + 6)?",
+   "options": [
+    "6(x + 2)",
+    "(2x + 4)(3x + 6)",
+    "(x + 2)",
+    "5(x + 2)"
+   ],
+   "optionsEn": [
+    "6(x + 2)",
+    "(2x + 4)(3x + 6)",
+    "(x + 2)",
+    "5(x + 2)"
+   ],
+   "correct": 0,
+   "explanation": "2(x + 2) හා 3(x + 2). කු.පො.ගු. = 6(x + 2).",
+   "explanationEn": "2(x + 2) and 3(x + 2), so the LCM is 6(x + 2).",
+   "learningOutcome": "Find the LCM of algebraic expressions"
+  },
+  {
+   "key": "g10-ch12-q07",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "x² − x − 6 හා x² − 9 හි කුඩාම පොදු ගුණාකාරය කුමක්ද?",
+   "promptEn": "What is the LCM of x² − x − 6 and x² − 9?",
+   "options": [
+    "(x − 3)(x + 2)(x + 3)",
+    "(x − 3)²(x + 2)(x + 3)",
+    "(x − 3)",
+    "(x + 2)(x + 3)"
+   ],
+   "optionsEn": [
+    "(x − 3)(x + 2)(x + 3)",
+    "(x − 3)²(x + 2)(x + 3)",
+    "(x − 3)",
+    "(x + 2)(x + 3)"
+   ],
+   "correct": 0,
+   "explanation": "(x − 3)(x + 2) හා (x − 3)(x + 3). පොදු (x − 3) එක් වරක්.",
+   "explanationEn": "(x − 3)(x + 2) and (x − 3)(x + 3); take the common (x − 3) once.",
+   "learningOutcome": "Find the LCM of algebraic expressions"
+  },
+  {
+   "key": "g10-ch12-q08",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "8 හා 12 හි කුඩාම පොදු ගුණාකාරය කීයද?",
+   "promptEn": "What is the LCM of 8 and 12?",
+   "answer": "24",
+   "explanation": "8 = 2³, 12 = 2² × 3. කු.පො.ගු. = 2³ × 3 = 24.",
+   "explanationEn": "8 = 2³ and 12 = 2² × 3, so the LCM is 2³ × 3 = 24.",
+   "learningOutcome": "Find the LCM of numbers"
+  },
+  {
+   "key": "g10-ch12-q09",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "x = 2 නම් 6x² හා 4x හි කු.පො.ගු. (12x²) හි අගය කීයද?",
+   "promptEn": "The LCM of 6x² and 4x is 12x². What is its value when x = 2?",
+   "answer": "48",
+   "explanation": "12 × 4 = 48.",
+   "explanationEn": "12 × 4 = 48.",
+   "learningOutcome": "Find the LCM of algebraic terms"
+  },
+  {
+   "key": "g10-ch12-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "a හා b හි (පොදු සාධක නැති) කු.පො.ගු. ab වේ.",
+   "promptEn": "The LCM of a and b (with no common factor) is ab.",
+   "correct": 0,
+   "explanation": "පොදු සාධක නැති විට ගුණිතය කු.පො.ගු. වේ.",
+   "explanationEn": "With no common factor, the LCM is the product.",
+   "learningOutcome": "Find the LCM of algebraic terms"
+  },
+  {
+   "key": "g10-ch12-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "x² හා x³ හි කු.පො.ගු. x⁵ වේ.",
+   "promptEn": "The LCM of x² and x³ is x⁵.",
+   "correct": 1,
+   "explanation": "කු.පො.ගු. = ඉහළම බලය x³.",
+   "explanationEn": "The LCM is the highest power, x³.",
+   "learningOutcome": "Find the LCM of algebraic terms"
+  },
+  {
+   "key": "g10-ch12-q12",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "10, 15 හා 20 හි කුඩාම පොදු ගුණාකාරය කීයද?",
+   "promptEn": "What is the LCM of 10, 15 and 20?",
+   "answer": "60",
+   "explanation": "2² × 3 × 5 = 60.",
+   "explanationEn": "2² × 3 × 5 = 60.",
+   "learningOutcome": "Find the LCM of numbers"
+  },
+  {
+   "key": "g10-ch12-q13",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "(x + 1) හා (x + 1)² හි කු.පො.ගු. (x + 1)² වේ.",
+   "promptEn": "The LCM of (x + 1) and (x + 1)² is (x + 1)².",
+   "correct": 0,
+   "explanation": "ඉහළම බලය (x + 1)².",
+   "explanationEn": "Take the highest power, (x + 1)².",
+   "learningOutcome": "Find the LCM of algebraic expressions"
+  },
+  {
+   "key": "g10-ch12-q14",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "වීජීය භාග එකතු කිරීමේදී කු.පො.ගු. වැදගත් වන්නේ ඇයි?",
+   "promptEn": "Why is the LCM useful when adding algebraic fractions?",
+   "options": [
+    "පොදු හරය සෙවීමට",
+    "ලව සරල කිරීමට",
+    "භාග ගුණ කිරීමට",
+    "වර්ගමූල සෙවීමට"
+   ],
+   "optionsEn": [
+    "To find a common denominator",
+    "To simplify numerators",
+    "To multiply fractions",
+    "To find square roots"
+   ],
+   "correct": 0,
+   "explanation": "හරවල කු.පො.ගු. පොදු හරය ලෙස භාවිත කරයි.",
+   "explanationEn": "The LCM of the denominators is used as the common denominator.",
+   "learningOutcome": "Find the LCM of algebraic expressions"
+  },
+  {
+   "key": "g10-ch12-q15",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "5p, 10p² හා 2q හි කුඩාම පොදු ගුණාකාරය කුමක්ද?",
+   "promptEn": "What is the LCM of 5p, 10p² and 2q?",
+   "options": [
+    "10p²q",
+    "20p²q",
+    "10pq",
+    "100p³q"
+   ],
+   "optionsEn": [
+    "10p²q",
+    "20p²q",
+    "10pq",
+    "100p³q"
+   ],
+   "correct": 0,
+   "explanation": "සංඛ්‍යා 10, p², q: 10p²q.",
+   "explanationEn": "Numbers give 10, then p² and q: 10p²q.",
+   "learningOutcome": "Find the LCM of algebraic terms"
+  }
+ ]
+}

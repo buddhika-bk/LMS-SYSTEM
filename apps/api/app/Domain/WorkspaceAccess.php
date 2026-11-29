@@ -43,7 +43,8 @@ class WorkspaceAccess
     {
         $query = $this->tenantQuery('topics')->where('approved', true);
         if ($this->user->role === 'student') {
-            $query->whereIn('grade', $this->classes()->select('classes.grade'));
+            // Game-only textbook chapters organise the game question bank; they are not reading lessons.
+            $query->whereIn('grade', $this->classes()->select('classes.grade'))->where('game_only', false);
         }
 
         return $query;

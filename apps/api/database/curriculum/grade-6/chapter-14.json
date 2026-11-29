@@ -1,0 +1,253 @@
+{
+ "number": 14,
+ "part": 2,
+ "title": "සංඛ්‍යා වර්ග හා සංඛ්‍යා රටා",
+ "titleEn": "Types of Numbers and Number Patterns",
+ "outcomes": [
+  "පූර්ණ සංඛ්‍යා අතරින් ඔත්තේ, ඉරට්ටේ, ප්‍රථමක, සංයුක්ත, සමචතුරස්‍ර හා ත්‍රිකෝණ සංඛ්‍යා හඳුනා ගැනීම",
+  "ඉහත සංඛ්‍යා වර්ගවලින් සෑදෙන සංඛ්‍යා රටා හඳුනා ගැනීම"
+ ],
+ "outcomesEn": [
+  "Identify odd numbers, even numbers, prime numbers, composite numbers, square numbers and triangular numbers among the whole numbers",
+  "Identify number patterns formed by the above types of numbers"
+ ],
+ "questions": [
+  {
+   "key": "g6-ch14-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "පහත දැක්වෙන ඒවා අතරින් ඔත්තේ සංඛ්‍යාව කුමක්ද?",
+   "promptEn": "Which of the following is an odd number?",
+   "options": [
+    "27",
+    "34",
+    "50",
+    "18"
+   ],
+   "optionsEn": [
+    "27",
+    "34",
+    "50",
+    "18"
+   ],
+   "correct": 0,
+   "explanation": "27 ÷ 2 = 13 ශේෂය 1. ඒකක ඉලක්කම 7 ඔත්තේ නිසා 27 ඔත්තේ සංඛ්‍යාවකි.",
+   "explanationEn": "27 ÷ 2 leaves remainder 1; its ones digit 7 is odd, so 27 is odd.",
+   "learningOutcome": "Identify odd numbers"
+  },
+  {
+   "key": "g6-ch14-q02",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "පහත දැක්වෙන ඒවා අතරින් ප්‍රථමක සංඛ්‍යාව කුමක්ද?",
+   "promptEn": "Which of the following is a prime number?",
+   "options": [
+    "13",
+    "15",
+    "21",
+    "9"
+   ],
+   "optionsEn": [
+    "13",
+    "15",
+    "21",
+    "9"
+   ],
+   "correct": 0,
+   "explanation": "13 හි සාධක 1 හා 13 පමණි. 15 = 3 × 5, 21 = 3 × 7, 9 = 3 × 3.",
+   "explanationEn": "13 has only the factors 1 and 13. 15 = 3 × 5, 21 = 3 × 7 and 9 = 3 × 3.",
+   "learningOutcome": "Identify prime numbers"
+  },
+  {
+   "key": "g6-ch14-q03",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පහත දැක්වෙන ඒවා අතරින් සංයුක්ත සංඛ්‍යාව කුමක්ද?",
+   "promptEn": "Which of the following is a composite number?",
+   "options": [
+    "21",
+    "2",
+    "17",
+    "11"
+   ],
+   "optionsEn": [
+    "21",
+    "2",
+    "17",
+    "11"
+   ],
+   "correct": 0,
+   "explanation": "21 = 3 × 7. එයට 1 හා 21 ට අමතරව සාධක ඇත.",
+   "explanationEn": "21 = 3 × 7, so it has factors other than 1 and itself.",
+   "learningOutcome": "Identify composite numbers"
+  },
+  {
+   "key": "g6-ch14-q04",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "කුඩාම ප්‍රථමක සංඛ්‍යාව කුමක්ද?",
+   "promptEn": "What is the smallest prime number?",
+   "answer": "2",
+   "explanation": "2 හි සාධක 1 හා 2 පමණි. එය ඉරට්ටේ එකම ප්‍රථමක සංඛ්‍යාවයි.",
+   "explanationEn": "2 has only the factors 1 and 2. It is the only even prime number.",
+   "learningOutcome": "Identify prime numbers"
+  },
+  {
+   "key": "g6-ch14-q05",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "1 ප්‍රථමක සංඛ්‍යාවකි.",
+   "promptEn": "1 is a prime number.",
+   "correct": 1,
+   "explanation": "ප්‍රථමක සංඛ්‍යාවකට වෙනස් සාධක දෙකක් තිබිය යුතුය. 1 ට ඇත්තේ එක් සාධකයක් පමණි.",
+   "explanationEn": "A prime number has exactly two different factors. 1 has only one factor.",
+   "learningOutcome": "Identify prime numbers"
+  },
+  {
+   "key": "g6-ch14-q06",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "පහත දැක්වෙන ඒවා අතරින් සමචතුරස්‍ර සංඛ්‍යාව කුමක්ද?",
+   "promptEn": "Which of the following is a square number?",
+   "options": [
+    "36",
+    "24",
+    "18",
+    "40"
+   ],
+   "optionsEn": [
+    "36",
+    "24",
+    "18",
+    "40"
+   ],
+   "correct": 0,
+   "explanation": "36 = 6 × 6.",
+   "explanationEn": "36 = 6 × 6.",
+   "learningOutcome": "Identify square numbers"
+  },
+  {
+   "key": "g6-ch14-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "1, 4, 9, 16, 25, ... සංඛ්‍යා රටාවේ ඊළඟ සංඛ්‍යාව කුමක්ද?",
+   "promptEn": "What is the next number in the pattern 1, 4, 9, 16, 25, ...?",
+   "answer": "36",
+   "explanation": "මේවා සමචතුරස්‍ර සංඛ්‍යා ය: 1², 2², 3², 4², 5². ඊළඟට 6² = 36.",
+   "explanationEn": "These are square numbers 1², 2², 3², 4², 5². Next is 6² = 36.",
+   "learningOutcome": "Identify number patterns of square numbers"
+  },
+  {
+   "key": "g6-ch14-q08",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "1, 3, 6, 10, 15, ... සංඛ්‍යා රටාවේ ඊළඟ සංඛ්‍යාව කුමක්ද?",
+   "promptEn": "What is the next number in the pattern 1, 3, 6, 10, 15, ...?",
+   "answer": "21",
+   "explanation": "මේවා ත්‍රිකෝණ සංඛ්‍යා ය. වෙනස 2, 3, 4, 5 ලෙස වැඩි වේ. ඊළඟට 15 + 6 = 21.",
+   "explanationEn": "These are triangular numbers; the differences grow 2, 3, 4, 5. Next is 15 + 6 = 21.",
+   "learningOutcome": "Identify number patterns of triangular numbers"
+  },
+  {
+   "key": "g6-ch14-q09",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "5, 7, 9, 11, ... ඔත්තේ සංඛ්‍යා රටාවේ ඊළඟ සංඛ්‍යාව කුමක්ද?",
+   "promptEn": "What is the next number in the odd number pattern 5, 7, 9, 11, ...?",
+   "answer": "13",
+   "explanation": "සෑම පදයකටම 2 බැගින් එකතු වේ: 11 + 2 = 13.",
+   "explanationEn": "Each term increases by 2: 11 + 2 = 13.",
+   "learningOutcome": "Identify number patterns of odd numbers"
+  },
+  {
+   "key": "g6-ch14-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "සෑම ඉරට්ටේ සංඛ්‍යාවක්ම 2 න් ඉතිරි නැතිව බෙදේ.",
+   "promptEn": "Every even number is divisible by 2.",
+   "correct": 0,
+   "explanation": "ඉරට්ටේ සංඛ්‍යාවක් යනු 2 න් ඉතිරි නැතිව බෙදෙන සංඛ්‍යාවකි.",
+   "explanationEn": "An even number is one that divides exactly by 2.",
+   "learningOutcome": "Identify even numbers"
+  },
+  {
+   "key": "g6-ch14-q11",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "10 ට අඩු ප්‍රථමක සංඛ්‍යා සියල්ල මොනවාද?",
+   "promptEn": "What are all the prime numbers less than 10?",
+   "options": [
+    "2, 3, 5, 7",
+    "1, 3, 5, 7, 9",
+    "2, 3, 5, 7, 9",
+    "3, 5, 7"
+   ],
+   "optionsEn": [
+    "2, 3, 5, 7",
+    "1, 3, 5, 7, 9",
+    "2, 3, 5, 7, 9",
+    "3, 5, 7"
+   ],
+   "correct": 0,
+   "explanation": "2, 3, 5, 7 යන සංඛ්‍යාවලට සාධක දෙකක් පමණි. 1 හා 9 ප්‍රථමක නොවේ.",
+   "explanationEn": "2, 3, 5 and 7 have exactly two factors. 1 and 9 are not prime.",
+   "learningOutcome": "Identify prime numbers"
+  },
+  {
+   "key": "g6-ch14-q12",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පහත දැක්වෙන ඒවා අතරින් ත්‍රිකෝණ සංඛ්‍යාව කුමක්ද?",
+   "promptEn": "Which of the following is a triangular number?",
+   "options": [
+    "10",
+    "8",
+    "12",
+    "14"
+   ],
+   "optionsEn": [
+    "10",
+    "8",
+    "12",
+    "14"
+   ],
+   "correct": 0,
+   "explanation": "ත්‍රිකෝණ සංඛ්‍යා: 1, 3, 6, 10, 15, ... 10 = 1 + 2 + 3 + 4.",
+   "explanationEn": "Triangular numbers are 1, 3, 6, 10, 15, ... and 10 = 1 + 2 + 3 + 4.",
+   "learningOutcome": "Identify triangular numbers"
+  },
+  {
+   "key": "g6-ch14-q13",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "පළමු ඔත්තේ සංඛ්‍යා 4 හි එකතුව (1 + 3 + 5 + 7) කීයද?",
+   "promptEn": "What is the sum of the first four odd numbers (1 + 3 + 5 + 7)?",
+   "answer": "16",
+   "explanation": "1 + 3 + 5 + 7 = 16 = 4². පළමු ඔත්තේ සංඛ්‍යා n හි එකතුව සමචතුරස්‍ර සංඛ්‍යාවකි.",
+   "explanationEn": "1 + 3 + 5 + 7 = 16 = 4². The sum of the first n odd numbers is a square number.",
+   "learningOutcome": "Identify number patterns"
+  },
+  {
+   "key": "g6-ch14-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "2 හැර අනෙක් සියලු ප්‍රථමක සංඛ්‍යා ඔත්තේ වේ.",
+   "promptEn": "Apart from 2, all prime numbers are odd.",
+   "correct": 0,
+   "explanation": "2 ට වඩා විශාල ඉරට්ටේ සංඛ්‍යා සියල්ලම 2 න් බෙදෙන නිසා ප්‍රථමක නොවේ.",
+   "explanationEn": "Every even number greater than 2 divides by 2, so it is not prime.",
+   "learningOutcome": "Identify prime numbers"
+  },
+  {
+   "key": "g6-ch14-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "20 හා 30 අතර ඇති ප්‍රථමක සංඛ්‍යා කීයක් තිබේද?",
+   "promptEn": "How many prime numbers are there between 20 and 30?",
+   "answer": "2",
+   "explanation": "20 හා 30 අතර ප්‍රථමක සංඛ්‍යා 23 හා 29 පමණි.",
+   "explanationEn": "The only primes between 20 and 30 are 23 and 29.",
+   "learningOutcome": "Identify prime numbers"
+  }
+ ]
+}

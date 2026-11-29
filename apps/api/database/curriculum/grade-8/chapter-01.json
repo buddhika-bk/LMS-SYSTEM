@@ -1,0 +1,241 @@
+{
+ "number": 1,
+ "part": 1,
+ "title": "සංඛ්‍යා රටා",
+ "titleEn": "Number Patterns",
+ "outcomes": [
+  "දී ඇති සංඛ්‍යා රටාවක n වන පදය හඳුනා ගැනීම",
+  "n වන පදය දී ඇති විට සංඛ්‍යා රටාවක ඕනෑම පදයක් සෙවීම"
+ ],
+ "outcomesEn": [
+  "Identify the nth term of a given number pattern",
+  "Find any term of a number pattern when the nth term is given"
+ ],
+ "questions": [
+  {
+   "key": "g8-ch01-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "3, 5, 7, 9, 11, ... රටාවේ ඊළඟ පදය කුමක්ද?",
+   "promptEn": "What is the next term of 3, 5, 7, 9, 11, ...?",
+   "answer": "13",
+   "explanation": "සෑම පදයකටම 2 බැගින් එකතු වේ: 11 + 2 = 13.",
+   "explanationEn": "Each term increases by 2: 11 + 2 = 13.",
+   "learningOutcome": "Continue a number pattern"
+  },
+  {
+   "key": "g8-ch01-q02",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "2, 4, 6, 8, ... රටාවේ n වන පදය කුමක්ද?",
+   "promptEn": "What is the nth term of 2, 4, 6, 8, ...?",
+   "options": [
+    "2n",
+    "n + 2",
+    "2n + 1",
+    "n²"
+   ],
+   "optionsEn": [
+    "2n",
+    "n + 2",
+    "2n + 1",
+    "n²"
+   ],
+   "correct": 0,
+   "explanation": "1 වන පදය 2 × 1, 2 වන පදය 2 × 2 ... n වන පදය 2n.",
+   "explanationEn": "Term 1 is 2 × 1, term 2 is 2 × 2, so term n is 2n.",
+   "learningOutcome": "Identify the nth term"
+  },
+  {
+   "key": "g8-ch01-q03",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "3, 5, 7, 9, ... රටාවේ n වන පදය කුමක්ද?",
+   "promptEn": "What is the nth term of 3, 5, 7, 9, ...?",
+   "options": [
+    "2n + 1",
+    "2n − 1",
+    "n + 2",
+    "3n"
+   ],
+   "optionsEn": [
+    "2n + 1",
+    "2n − 1",
+    "n + 2",
+    "3n"
+   ],
+   "correct": 0,
+   "explanation": "වෙනස 2 නිසා 2n ආකාරයයි. n = 1 විට 3 ලැබීමට 1 එකතු කරයි: 2n + 1.",
+   "explanationEn": "The difference is 2, so it is 2n + something. For n = 1 to give 3, add 1: 2n + 1.",
+   "learningOutcome": "Identify the nth term"
+  },
+  {
+   "key": "g8-ch01-q04",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "5, 10, 15, 20, ... රටාවේ n වන පදය කුමක්ද?",
+   "promptEn": "What is the nth term of 5, 10, 15, 20, ...?",
+   "options": [
+    "5n",
+    "n + 5",
+    "5n + 5",
+    "10n"
+   ],
+   "optionsEn": [
+    "5n",
+    "n + 5",
+    "5n + 5",
+    "10n"
+   ],
+   "correct": 0,
+   "explanation": "මේවා 5 හි ගුණාකාර: 5 × n.",
+   "explanationEn": "These are multiples of 5: 5 × n.",
+   "learningOutcome": "Identify the nth term"
+  },
+  {
+   "key": "g8-ch01-q05",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "n වන පදය 3n වන රටාවේ 10 වන පදය කුමක්ද?",
+   "promptEn": "A pattern has nth term 3n. What is the 10th term?",
+   "answer": "30",
+   "explanation": "3 × 10 = 30.",
+   "explanationEn": "3 × 10 = 30.",
+   "learningOutcome": "Find a term from the nth term"
+  },
+  {
+   "key": "g8-ch01-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "n වන පදය 2n + 3 වන රටාවේ 7 වන පදය කුමක්ද?",
+   "promptEn": "A pattern has nth term 2n + 3. What is the 7th term?",
+   "answer": "17",
+   "explanation": "2 × 7 + 3 = 17.",
+   "explanationEn": "2 × 7 + 3 = 17.",
+   "learningOutcome": "Find a term from the nth term"
+  },
+  {
+   "key": "g8-ch01-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "n වන පදය 4n − 1 වන රටාවේ 5 වන පදය කුමක්ද?",
+   "promptEn": "A pattern has nth term 4n − 1. What is the 5th term?",
+   "answer": "19",
+   "explanation": "4 × 5 − 1 = 19.",
+   "explanationEn": "4 × 5 − 1 = 19.",
+   "learningOutcome": "Find a term from the nth term"
+  },
+  {
+   "key": "g8-ch01-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "n වන පදය 3n + 2 වන රටාවේ කුමන පදය 32 ද? (n හි අගය)",
+   "promptEn": "In the pattern with nth term 3n + 2, which term equals 32? (Give n)",
+   "answer": "10",
+   "explanation": "3n + 2 = 32 → 3n = 30 → n = 10.",
+   "explanationEn": "3n + 2 = 32, so 3n = 30 and n = 10.",
+   "learningOutcome": "Find the position of a term"
+  },
+  {
+   "key": "g8-ch01-q09",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "1, 4, 9, 16, ... රටාවේ n වන පදය n² වේ.",
+   "promptEn": "The nth term of 1, 4, 9, 16, ... is n².",
+   "correct": 0,
+   "explanation": "1², 2², 3², 4² ... → n².",
+   "explanationEn": "1², 2², 3², 4², ... gives n².",
+   "learningOutcome": "Identify the nth term"
+  },
+  {
+   "key": "g8-ch01-q10",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "n වන පදය 2n − 1 වන රටාවේ පළමු පදය 2 වේ.",
+   "promptEn": "The first term of the pattern with nth term 2n − 1 is 2.",
+   "correct": 1,
+   "explanation": "n = 1: 2 × 1 − 1 = 1.",
+   "explanationEn": "For n = 1: 2 × 1 − 1 = 1.",
+   "learningOutcome": "Find a term from the nth term"
+  },
+  {
+   "key": "g8-ch01-q11",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "4, 7, 10, 13, ... රටාවේ n වන පදය කුමක්ද?",
+   "promptEn": "What is the nth term of 4, 7, 10, 13, ...?",
+   "options": [
+    "3n + 1",
+    "3n + 4",
+    "4n",
+    "n + 3"
+   ],
+   "optionsEn": [
+    "3n + 1",
+    "3n + 4",
+    "4n",
+    "n + 3"
+   ],
+   "correct": 0,
+   "explanation": "වෙනස 3 නිසා 3n. n = 1 විට 4 ලැබීමට 1 එකතු: 3n + 1.",
+   "explanationEn": "The difference is 3, so 3n; for n = 1 to give 4, add 1: 3n + 1.",
+   "learningOutcome": "Identify the nth term"
+  },
+  {
+   "key": "g8-ch01-q12",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "4, 7, 10, 13, ... රටාවේ 20 වන පදය කුමක්ද?",
+   "promptEn": "What is the 20th term of 4, 7, 10, 13, ...?",
+   "answer": "61",
+   "explanation": "n වන පදය 3n + 1. 3 × 20 + 1 = 61.",
+   "explanationEn": "The nth term is 3n + 1, so 3 × 20 + 1 = 61.",
+   "learningOutcome": "Find a term from the nth term"
+  },
+  {
+   "key": "g8-ch01-q13",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "20, 17, 14, 11, ... රටාවේ n වන පදය කුමක්ද?",
+   "promptEn": "What is the nth term of 20, 17, 14, 11, ...?",
+   "options": [
+    "23 − 3n",
+    "3n + 17",
+    "20 − 3n",
+    "17 − 3n"
+   ],
+   "optionsEn": [
+    "23 − 3n",
+    "3n + 17",
+    "20 − 3n",
+    "17 − 3n"
+   ],
+   "correct": 0,
+   "explanation": "පද 3 බැගින් අඩු වේ: −3n. n = 1 විට 20 ලැබීමට 23 − 3n.",
+   "explanationEn": "Terms fall by 3, so −3n; for n = 1 to give 20, use 23 − 3n.",
+   "learningOutcome": "Identify the nth term"
+  },
+  {
+   "key": "g8-ch01-q14",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "1, 3, 6, 10, 15, ... රටාවේ ඊළඟ පදය කුමක්ද?",
+   "promptEn": "What is the next term of 1, 3, 6, 10, 15, ...?",
+   "answer": "21",
+   "explanation": "වෙනස 2, 3, 4, 5, ඊළඟට 6: 15 + 6 = 21.",
+   "explanationEn": "The differences are 2, 3, 4, 5 and next 6: 15 + 6 = 21.",
+   "learningOutcome": "Continue a number pattern"
+  },
+  {
+   "key": "g8-ch01-q15",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "n වන පදය 5n − 2 වන රටාවේ සියලු පද 3 න් ආරම්භ වී 5 බැගින් වැඩි වේ.",
+   "promptEn": "In the pattern with nth term 5n − 2, the terms start at 3 and increase by 5.",
+   "correct": 0,
+   "explanation": "n = 1: 3, n = 2: 8, n = 3: 13. වෙනස 5.",
+   "explanationEn": "n = 1 gives 3, n = 2 gives 8, n = 3 gives 13; the difference is 5.",
+   "learningOutcome": "Find terms from the nth term"
+  }
+ ]
+}

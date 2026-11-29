@@ -12,6 +12,9 @@ final class GameDefaults
 
     public const PASS_PERCENTAGE = 60;
 
+    /** Coins for passing a level's quiz the first time (XP comes from the level's xp_reward). */
+    public const LEVEL_PASS_COINS = 10;
+
     /** Question count for levels 1–20. */
     public const LEVEL_QUESTION_COUNTS = [
         10, 11, 12, 13, 14,

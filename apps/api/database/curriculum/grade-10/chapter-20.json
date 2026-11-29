@@ -1,0 +1,265 @@
+{
+ "number": 20,
+ "part": 2,
+ "title": "ලඝුගණක II",
+ "titleEn": "Logarithms II",
+ "outcomes": [
+  "ලඝුගණක වගුව භාවිතයෙන් 1 ට වඩා විශාල සංඛ්‍යාවල ගුණිත හා ලබ්ධි ඇතුළත් ප්‍රකාශන සුළු කිරීම",
+  "ගණක යන්ත්‍රයේ +, −, ×, ÷, =, ( හා ) යතුරු හඳුනා ගැනීම"
+ ],
+ "outcomesEn": [
+  "Simplify products and quotients of numbers greater than 1 using the logarithm table",
+  "Identify the calculator keys +, −, ×, ÷, =, ( and )"
+ ],
+ "questions": [
+  {
+   "key": "g10-ch20-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "lg 352 හි පූර්ණාංශය (characteristic) කුමක්ද?",
+   "promptEn": "What is the characteristic of lg 352?",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "0"
+   ],
+   "optionsEn": [
+    "2",
+    "3",
+    "1",
+    "0"
+   ],
+   "correct": 0,
+   "explanation": "352 = 3.52 × 10². පූර්ණාංශය 2.",
+   "explanationEn": "352 = 3.52 × 10², so the characteristic is 2.",
+   "learningOutcome": "Use the logarithm table"
+  },
+  {
+   "key": "g10-ch20-q02",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "lg 45.6 හි පූර්ණාංශය කුමක්ද?",
+   "promptEn": "What is the characteristic of lg 45.6?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "0"
+   ],
+   "optionsEn": [
+    "1",
+    "2",
+    "4",
+    "0"
+   ],
+   "correct": 0,
+   "explanation": "45.6 = 4.56 × 10¹.",
+   "explanationEn": "45.6 = 4.56 × 10¹.",
+   "learningOutcome": "Use the logarithm table"
+  },
+  {
+   "key": "g10-ch20-q03",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "lg 7.24 හි පූර්ණාංශය කුමක්ද?",
+   "promptEn": "What is the characteristic of lg 7.24?",
+   "options": [
+    "0",
+    "1",
+    "7",
+    "−1"
+   ],
+   "optionsEn": [
+    "0",
+    "1",
+    "7",
+    "−1"
+   ],
+   "correct": 0,
+   "explanation": "7.24 = 7.24 × 10⁰.",
+   "explanationEn": "7.24 = 7.24 × 10⁰.",
+   "learningOutcome": "Use the logarithm table"
+  },
+  {
+   "key": "g10-ch20-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "lg x = 2.5 නම් x පිහිටන්නේ 100 හා කුමන සංඛ්‍යාව අතරද? (10 හි බලයක්)",
+   "promptEn": "If lg x = 2.5, x lies between 100 and which power of 10?",
+   "answer": "1000",
+   "explanation": "2 < 2.5 < 3 → 10² < x < 10³.",
+   "explanationEn": "2 < 2.5 < 3, so 10² < x < 10³.",
+   "learningOutcome": "Use the logarithm table"
+  },
+  {
+   "key": "g10-ch20-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "lg 2 = 0.3010 හා lg 3 = 0.4771 නම් lg 6 හි අගය කීයද?",
+   "promptEn": "If lg 2 = 0.3010 and lg 3 = 0.4771, find lg 6.",
+   "answer": "0.7781",
+   "explanation": "lg 6 = lg 2 + lg 3 = 0.7781.",
+   "explanationEn": "lg 6 = lg 2 + lg 3 = 0.7781.",
+   "learningOutcome": "Simplify using logarithms"
+  },
+  {
+   "key": "g10-ch20-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "lg 2 = 0.3010 නම් lg 20 හි අගය කීයද?",
+   "promptEn": "If lg 2 = 0.3010, find lg 20.",
+   "answer": "1.301",
+   "explanation": "lg 20 = lg 2 + lg 10 = 1.3010.",
+   "explanationEn": "lg 20 = lg 2 + lg 10 = 1.3010.",
+   "learningOutcome": "Simplify using logarithms"
+  },
+  {
+   "key": "g10-ch20-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "lg 3 = 0.4771 නම් lg 900 හි අගය කීයද?",
+   "promptEn": "If lg 3 = 0.4771, find lg 900.",
+   "answer": "2.9542",
+   "explanation": "lg 900 = 2 lg 3 + lg 100 = 0.9542 + 2 = 2.9542.",
+   "explanationEn": "lg 900 = 2 lg 3 + lg 100 = 0.9542 + 2 = 2.9542.",
+   "learningOutcome": "Simplify using logarithms"
+  },
+  {
+   "key": "g10-ch20-q08",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "ලඝුගණක භාවිතයෙන් 23.4 × 5.6 ගණනය කිරීමේදී කළ යුත්තේ කුමක්ද?",
+   "promptEn": "To work out 23.4 × 5.6 with logarithms, what do you do?",
+   "options": [
+    "lg 23.4 හා lg 5.6 එකතු කර ප්‍රතිලඝුගණකය සෙවීම",
+    "lg අගයන් ගුණ කිරීම",
+    "lg අගයන් අඩු කිරීම",
+    "lg අගයන් බෙදීම"
+   ],
+   "optionsEn": [
+    "Add lg 23.4 and lg 5.6, then find the antilog",
+    "Multiply the logs",
+    "Subtract the logs",
+    "Divide the logs"
+   ],
+   "correct": 0,
+   "explanation": "ගුණ කිරීම ලඝුගණක එකතු කිරීම බවට පත් වේ.",
+   "explanationEn": "Multiplication becomes adding logarithms.",
+   "learningOutcome": "Simplify products using logarithms"
+  },
+  {
+   "key": "g10-ch20-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "ලඝුගණක භාවිතයෙන් 84.5 ÷ 3.2 ගණනය කිරීමේදී කළ යුත්තේ කුමක්ද?",
+   "promptEn": "To work out 84.5 ÷ 3.2 with logarithms, what do you do?",
+   "options": [
+    "lg 84.5 න් lg 3.2 අඩු කර ප්‍රතිලඝුගණකය සෙවීම",
+    "lg අගයන් එකතු කිරීම",
+    "lg අගයන් ගුණ කිරීම",
+    "lg අගයන් බෙදීම"
+   ],
+   "optionsEn": [
+    "Subtract lg 3.2 from lg 84.5, then find the antilog",
+    "Add the logs",
+    "Multiply the logs",
+    "Divide the logs"
+   ],
+   "correct": 0,
+   "explanation": "බෙදීම ලඝුගණක අඩු කිරීම බවට පත් වේ.",
+   "explanationEn": "Division becomes subtracting logarithms.",
+   "learningOutcome": "Simplify quotients using logarithms"
+  },
+  {
+   "key": "g10-ch20-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "lg x = 1.3010 නම් x = 20 වේ (lg 2 = 0.3010).",
+   "promptEn": "If lg x = 1.3010, then x = 20 (given lg 2 = 0.3010).",
+   "correct": 0,
+   "explanation": "1.3010 = 1 + 0.3010 = lg 10 + lg 2 = lg 20.",
+   "explanationEn": "1.3010 = 1 + 0.3010 = lg 10 + lg 2 = lg 20.",
+   "learningOutcome": "Use antilogarithms"
+  },
+  {
+   "key": "g10-ch20-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "lg 5000 හි පූර්ණාංශය 4 වේ.",
+   "promptEn": "The characteristic of lg 5000 is 4.",
+   "correct": 1,
+   "explanation": "5000 = 5 × 10³. පූර්ණාංශය 3.",
+   "explanationEn": "5000 = 5 × 10³, so the characteristic is 3.",
+   "learningOutcome": "Use the logarithm table"
+  },
+  {
+   "key": "g10-ch20-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "lg 2 = 0.3010 හා lg 3 = 0.4771 නම් lg 1.5 හි අගය කීයද?",
+   "promptEn": "If lg 2 = 0.3010 and lg 3 = 0.4771, find lg 1.5.",
+   "options": [
+    "0.1761",
+    "0.7781",
+    "0.1590",
+    "1.5000"
+   ],
+   "optionsEn": [
+    "0.1761",
+    "0.7781",
+    "0.1590",
+    "1.5000"
+   ],
+   "correct": 0,
+   "explanation": "lg 1.5 = lg 3 − lg 2 = 0.1761.",
+   "explanationEn": "lg 1.5 = lg 3 − lg 2 = 0.1761.",
+   "learningOutcome": "Simplify quotients using logarithms"
+  },
+  {
+   "key": "g10-ch20-q13",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "ලඝුගණක වගුවෙන් ලැබෙන්නේ ලඝුගණකයක දශම කොටස (mantissa) යි.",
+   "promptEn": "The logarithm table gives the decimal part (mantissa) of a logarithm.",
+   "correct": 0,
+   "explanation": "පූර්ණාංශය සංඛ්‍යාවේ විශාලත්වයෙන් තීරණය කරයි.",
+   "explanationEn": "The characteristic comes from the size of the number.",
+   "learningOutcome": "Use the logarithm table"
+  },
+  {
+   "key": "g10-ch20-q14",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "ගණක යන්ත්‍රයක ගණනය කිරීමක පිළිතුර ලබා ගැනීමට එබිය යුතු යතුර කුමක්ද?",
+   "promptEn": "Which calculator key gives the result of a calculation?",
+   "options": [
+    "=",
+    "+",
+    "(",
+    "×"
+   ],
+   "optionsEn": [
+    "=",
+    "+",
+    "(",
+    "×"
+   ],
+   "correct": 0,
+   "explanation": "= යතුර ප්‍රතිඵලය පෙන්වයි.",
+   "explanationEn": "The = key shows the result.",
+   "learningOutcome": "Identify calculator keys"
+  },
+  {
+   "key": "g10-ch20-q15",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ගණක යන්ත්‍රයෙන් (12 + 8) × 3 ගණනය කරන්න.",
+   "promptEn": "Use a calculator to work out (12 + 8) × 3.",
+   "answer": "60",
+   "explanation": "( 12 + 8 ) × 3 = 60.",
+   "explanationEn": "( 12 + 8 ) × 3 = 60.",
+   "learningOutcome": "Identify calculator keys"
+  }
+ ]
+}

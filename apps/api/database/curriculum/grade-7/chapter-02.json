@@ -1,0 +1,271 @@
+{
+ "number": 2,
+ "part": 1,
+ "title": "කුලක",
+ "titleEn": "Sets",
+ "outcomes": [
+  "කුලක හඳුනා ගැනීම",
+  "කුලකයක අවයව හඳුනා ගැනීම",
+  "කුලකයකට අයත් අවයව ලැයිස්තුගත කර කුලකය ලිවීම",
+  "අවයවවල පොදු ලක්ෂණයක් ඇසුරෙන් කුලකයක් ලිවීම",
+  "කුලකයක් වෙන් රූප සටහනකින් නිරූපණය කිරීම"
+ ],
+ "outcomesEn": [
+  "Identify sets",
+  "Identify the elements of a set",
+  "Write a set by listing the elements that belong to the set",
+  "Write a set in terms of a common property of its elements",
+  "Represent a set by a Venn diagram"
+ ],
+ "questions": [
+  {
+   "key": "g7-ch02-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "පහත දැක්වෙන ඒවා අතරින් කුලකයක් ලෙස පැහැදිලිව හඳුනා ගත හැක්කේ කුමක්ද?",
+   "promptEn": "Which of the following is clearly a set?",
+   "options": [
+    "සතියේ දින",
+    "ලස්සන මල්",
+    "උස ළමයින්",
+    "රසවත් ආහාර"
+   ],
+   "optionsEn": [
+    "The days of the week",
+    "Beautiful flowers",
+    "Tall children",
+    "Tasty foods"
+   ],
+   "correct": 0,
+   "explanation": "කුලකයක අවයව පැහැදිලිව හඳුනා ගත හැකි විය යුතුය. \"ලස්සන\", \"උස\", \"රසවත්\" පුද්ගලයාගෙන් පුද්ගලයාට වෙනස් වේ.",
+   "explanationEn": "A set's elements must be clearly identifiable. \"Beautiful\", \"tall\" and \"tasty\" depend on opinion.",
+   "learningOutcome": "Identify sets"
+  },
+  {
+   "key": "g7-ch02-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "A = {2, 4, 6, 8, 10} කුලකයේ අවයව කීයක් තිබේද?",
+   "promptEn": "How many elements are in the set A = {2, 4, 6, 8, 10}?",
+   "answer": "5",
+   "explanation": "අවයව 2, 4, 6, 8, 10 → 5 කි.",
+   "explanationEn": "The elements are 2, 4, 6, 8 and 10, so there are 5.",
+   "learningOutcome": "Identify the elements of a set"
+  },
+  {
+   "key": "g7-ch02-q03",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "\"10 ට අඩු ඔත්තේ සංඛ්‍යා\" කුලකය අවයව ලැයිස්තුගත කර ලියූ විට කුමක්ද?",
+   "promptEn": "Write the set \"odd numbers less than 10\" by listing its elements.",
+   "options": [
+    "{1, 3, 5, 7, 9}",
+    "{3, 5, 7, 9}",
+    "{1, 3, 5, 7, 9, 11}",
+    "{2, 4, 6, 8}"
+   ],
+   "optionsEn": [
+    "{1, 3, 5, 7, 9}",
+    "{3, 5, 7, 9}",
+    "{1, 3, 5, 7, 9, 11}",
+    "{2, 4, 6, 8}"
+   ],
+   "correct": 0,
+   "explanation": "10 ට අඩු ඔත්තේ සංඛ්‍යා 1, 3, 5, 7, 9 වේ.",
+   "explanationEn": "The odd numbers less than 10 are 1, 3, 5, 7 and 9.",
+   "learningOutcome": "Write a set by listing its elements"
+  },
+  {
+   "key": "g7-ch02-q04",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "B = {a, e, i, o, u} නම් e යනු B හි අවයවයකි.",
+   "promptEn": "If B = {a, e, i, o, u}, then e is an element of B.",
+   "correct": 0,
+   "explanation": "e, සඟල වරහන් තුළ ලැයිස්තුගත කර ඇත.",
+   "explanationEn": "e is listed inside the braces.",
+   "learningOutcome": "Identify the elements of a set"
+  },
+  {
+   "key": "g7-ch02-q05",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "{1, 2, 3} හා {3, 2, 1} යනු එකම කුලකයයි.",
+   "promptEn": "{1, 2, 3} and {3, 2, 1} are the same set.",
+   "correct": 0,
+   "explanation": "කුලකයක අවයවවල පිළිවෙළ වැදගත් නොවේ. අවයව එකමයි.",
+   "explanationEn": "The order of elements in a set does not matter; the elements are the same.",
+   "learningOutcome": "Write a set by listing its elements"
+  },
+  {
+   "key": "g7-ch02-q06",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "{5, 10, 15, 20, 25} කුලකය පොදු ලක්ෂණයකින් ලියූ විට වඩාත් නිවැරදි වන්නේ කුමක්ද?",
+   "promptEn": "Which describes {5, 10, 15, 20, 25} by a common property?",
+   "options": [
+    "30 ට අඩු 5 හි ගුණාකාර (0 හැර)",
+    "25 ට අඩු ඔත්තේ සංඛ්‍යා",
+    "5 හි සාධක",
+    "ඉරට්ටේ සංඛ්‍යා"
+   ],
+   "optionsEn": [
+    "Multiples of 5 less than 30 (excluding 0)",
+    "Odd numbers less than 25",
+    "Factors of 5",
+    "Even numbers"
+   ],
+   "correct": 0,
+   "explanation": "5, 10, 15, 20, 25 යනු 30 ට අඩු 5 හි ගුණාකාර වේ.",
+   "explanationEn": "5, 10, 15, 20 and 25 are the multiples of 5 less than 30.",
+   "learningOutcome": "Write a set by a common property"
+  },
+  {
+   "key": "g7-ch02-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "\"12 හි සාධක\" කුලකයේ අවයව කීයක් තිබේද?",
+   "promptEn": "How many elements does the set \"factors of 12\" have?",
+   "answer": "6",
+   "explanation": "{1, 2, 3, 4, 6, 12} → අවයව 6.",
+   "explanationEn": "{1, 2, 3, 4, 6, 12} has 6 elements.",
+   "learningOutcome": "Write a set by listing its elements"
+  },
+  {
+   "key": "g7-ch02-q08",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "කුලකයක් නිරූපණය කිරීමට, සංවෘත වක්‍රයක් තුළ අවයව ලියන රූපය හඳුන්වන්නේ කෙසේද?",
+   "promptEn": "What is the diagram called in which a set's elements are written inside a closed curve?",
+   "options": [
+    "වෙන් රූප සටහන",
+    "තීරු ප්‍රස්තාරය",
+    "සංඛ්‍යා රේඛාව",
+    "චිත්‍ර ප්‍රස්තාරය"
+   ],
+   "optionsEn": [
+    "Venn diagram",
+    "Column graph",
+    "Number line",
+    "Picture graph"
+   ],
+   "correct": 0,
+   "explanation": "කුලකයක් සංවෘත වක්‍රයකින් නිරූපණය කරන රූපය වෙන් රූප සටහනයි.",
+   "explanationEn": "A diagram showing a set inside a closed curve is a Venn diagram.",
+   "learningOutcome": "Represent a set by a Venn diagram"
+  },
+  {
+   "key": "g7-ch02-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "\"වසරේ හරියටම දින 30 ක් ඇති මාස\" කුලකය කුමක්ද?",
+   "promptEn": "Which is the set \"months of the year with exactly 30 days\"?",
+   "options": [
+    "{අප්‍රේල්, ජූනි, සැප්තැම්බර්, නොවැම්බර්}",
+    "{ජනවාරි, මාර්තු, මැයි, ජූලි}",
+    "{පෙබරවාරි, අප්‍රේල්, ජූනි}",
+    "{ජූනි, ජූලි, අගෝස්තු}"
+   ],
+   "optionsEn": [
+    "{April, June, September, November}",
+    "{January, March, May, July}",
+    "{February, April, June}",
+    "{June, July, August}"
+   ],
+   "correct": 0,
+   "explanation": "දින 30 ක් ඇති මාස: අප්‍රේල්, ජූනි, සැප්තැම්බර්, නොවැම්බර්.",
+   "explanationEn": "The months with 30 days are April, June, September and November.",
+   "learningOutcome": "Write a set by a common property"
+  },
+  {
+   "key": "g7-ch02-q10",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "{2, 4, 6} කුලකයට 7 අවයවයක් ලෙස අයත් වේ.",
+   "promptEn": "7 is an element of the set {2, 4, 6}.",
+   "correct": 1,
+   "explanation": "7, සඟල වරහන් තුළ නැත.",
+   "explanationEn": "7 is not listed in the braces.",
+   "learningOutcome": "Identify the elements of a set"
+  },
+  {
+   "key": "g7-ch02-q11",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "\"20 ට අඩු ප්‍රථමක සංඛ්‍යා\" කුලකයේ අවයව කීයක් තිබේද?",
+   "promptEn": "How many elements does the set \"prime numbers less than 20\" have?",
+   "answer": "8",
+   "explanation": "{2, 3, 5, 7, 11, 13, 17, 19} → 8.",
+   "explanationEn": "{2, 3, 5, 7, 11, 13, 17, 19} has 8 elements.",
+   "learningOutcome": "Write a set by listing its elements"
+  },
+  {
+   "key": "g7-ch02-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "P = {1, 2, 3, 4, 5, 6} වෙන් රූප සටහනක නිරූපණය කර ඇත. \"P හි ඉරට්ටේ සංඛ්‍යා\" කුලකය කුමක්ද?",
+   "promptEn": "P = {1, 2, 3, 4, 5, 6} is shown in a Venn diagram. What is the set of even numbers in P?",
+   "options": [
+    "{2, 4, 6}",
+    "{1, 3, 5}",
+    "{2, 4}",
+    "{4, 6}"
+   ],
+   "optionsEn": [
+    "{2, 4, 6}",
+    "{1, 3, 5}",
+    "{2, 4}",
+    "{4, 6}"
+   ],
+   "correct": 0,
+   "explanation": "P හි ඉරට්ටේ සංඛ්‍යා 2, 4, 6 වේ.",
+   "explanationEn": "The even numbers in P are 2, 4 and 6.",
+   "learningOutcome": "Represent a set by a Venn diagram"
+  },
+  {
+   "key": "g7-ch02-q13",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "{1, 1, 2, 3} කුලකයේ වෙනස් අවයව 3 ක් පමණක් ඇත.",
+   "promptEn": "The set {1, 1, 2, 3} has only 3 different elements.",
+   "correct": 0,
+   "explanation": "කුලකයක එකම අවයවය කිහිප වරක් ලියුවද එය එක් අවයවයක් ලෙස ගැනේ: {1, 2, 3}.",
+   "explanationEn": "Repeating an element does not add a new one, so the set is {1, 2, 3}.",
+   "learningOutcome": "Identify the elements of a set"
+  },
+  {
+   "key": "g7-ch02-q14",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "\"MATHEMATICS\" යන ඉංග්‍රීසි වචනයේ අකුරු කුලකයේ වෙනස් අවයව කීයක් තිබේද?",
+   "promptEn": "How many different elements are in the set of letters of the word \"MATHEMATICS\"?",
+   "answer": "8",
+   "explanation": "M, A, T, H, E, I, C, S → වෙනස් අකුරු 8.",
+   "explanationEn": "The different letters are M, A, T, H, E, I, C and S, so 8.",
+   "learningOutcome": "Identify the elements of a set"
+  },
+  {
+   "key": "g7-ch02-q15",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "පහත දැක්වෙන ඒවා අතරින් අවයව නොමැති කුලකයක් කුමක්ද?",
+   "promptEn": "Which of the following sets has no elements?",
+   "options": [
+    "1 හා 2 අතර පූර්ණ සංඛ්‍යා",
+    "10 ට අඩු ඉරට්ටේ සංඛ්‍යා",
+    "සතියේ දින",
+    "5 හි සාධක"
+   ],
+   "optionsEn": [
+    "Whole numbers between 1 and 2",
+    "Even numbers less than 10",
+    "Days of the week",
+    "Factors of 5"
+   ],
+   "correct": 0,
+   "explanation": "1 හා 2 අතර පූර්ණ සංඛ්‍යාවක් නැත.",
+   "explanationEn": "There is no whole number between 1 and 2.",
+   "learningOutcome": "Identify sets"
+  }
+ ]
+}

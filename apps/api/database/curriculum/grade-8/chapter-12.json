@@ -1,0 +1,207 @@
+{
+ "number": 12,
+ "part": 1,
+ "title": "ත්‍රිකෝණ",
+ "titleEn": "Triangles and Quadrilaterals",
+ "outcomes": [
+  "ත්‍රිකෝණයක හා චතුරස්‍රයක අභ්‍යන්තර කෝණවල එකතුව ලබා ගැනීම",
+  "ත්‍රිකෝණයක හා චතුරස්‍රයක බාහිර කෝණවල එකතුව 360° බව පෙන්වීම",
+  "ත්‍රිකෝණ හා චතුරස්‍රවල කෝණ ආශ්‍රිත ගණනය කිරීම්"
+ ],
+ "outcomesEn": [
+  "Obtain the sum of the interior angles of a triangle and of a quadrilateral",
+  "Show that the sum of the exterior angles of a triangle and of a quadrilateral is 360°",
+  "Perform calculations with angles of triangles and quadrilaterals"
+ ],
+ "questions": [
+  {
+   "key": "g8-ch12-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "ත්‍රිකෝණයක අභ්‍යන්තර කෝණවල එකතුව අංශක කීයද?",
+   "promptEn": "What is the sum of the interior angles of a triangle, in degrees?",
+   "answer": "180",
+   "explanation": "ත්‍රිකෝණයක කෝණ තුනේ එකතුව 180°.",
+   "explanationEn": "The three angles of a triangle add to 180°.",
+   "learningOutcome": "Sum of the interior angles of a triangle"
+  },
+  {
+   "key": "g8-ch12-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "චතුරස්‍රයක අභ්‍යන්තර කෝණවල එකතුව අංශක කීයද?",
+   "promptEn": "What is the sum of the interior angles of a quadrilateral, in degrees?",
+   "answer": "360",
+   "explanation": "විකර්ණයකින් ත්‍රිකෝණ දෙකකට බෙදේ: 2 × 180 = 360°.",
+   "explanationEn": "A diagonal splits it into two triangles: 2 × 180 = 360°.",
+   "learningOutcome": "Sum of the interior angles of a quadrilateral"
+  },
+  {
+   "key": "g8-ch12-q03",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "ත්‍රිකෝණයක කෝණ දෙකක් 50° හා 70° නම් තුන්වන කෝණය අංශක කීයද?",
+   "promptEn": "Two angles of a triangle are 50° and 70°. Find the third angle.",
+   "answer": "60",
+   "explanation": "180 − 50 − 70 = 60°.",
+   "explanationEn": "180 − 50 − 70 = 60°.",
+   "learningOutcome": "Calculate angles of a triangle"
+  },
+  {
+   "key": "g8-ch12-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ඍජුකෝණී ත්‍රිකෝණයක එක් සුළු කෝණයක් 35° නම් අනෙක් සුළු කෝණය අංශක කීයද?",
+   "promptEn": "In a right-angled triangle one acute angle is 35°. Find the other acute angle.",
+   "answer": "55",
+   "explanation": "180 − 90 − 35 = 55°.",
+   "explanationEn": "180 − 90 − 35 = 55°.",
+   "learningOutcome": "Calculate angles of a triangle"
+  },
+  {
+   "key": "g8-ch12-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "චතුරස්‍රයක කෝණ තුනක් 80°, 95° හා 110° නම් සිව්වන කෝණය අංශක කීයද?",
+   "promptEn": "Three angles of a quadrilateral are 80°, 95° and 110°. Find the fourth.",
+   "answer": "75",
+   "explanation": "360 − 80 − 95 − 110 = 75°.",
+   "explanationEn": "360 − 80 − 95 − 110 = 75°.",
+   "learningOutcome": "Calculate angles of a quadrilateral"
+  },
+  {
+   "key": "g8-ch12-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "සමද්විපාද ත්‍රිකෝණයක ශීර්ෂ කෝණය 40° නම් පාදම කෝණයක් අංශක කීයද?",
+   "promptEn": "An isosceles triangle has apex angle 40°. Find one base angle.",
+   "answer": "70",
+   "explanation": "(180 − 40) ÷ 2 = 70°.",
+   "explanationEn": "(180 − 40) ÷ 2 = 70°.",
+   "learningOutcome": "Calculate angles of a triangle"
+  },
+  {
+   "key": "g8-ch12-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ත්‍රිකෝණයක බාහිර කෝණවල එකතුව අංශක කීයද?",
+   "promptEn": "What is the sum of the exterior angles of a triangle, in degrees?",
+   "answer": "360",
+   "explanation": "ඕනෑම ත්‍රිකෝණයක හෝ චතුරස්‍රයක බාහිර කෝණවල එකතුව 360°.",
+   "explanationEn": "The exterior angles of any triangle or quadrilateral add to 360°.",
+   "learningOutcome": "Sum of exterior angles"
+  },
+  {
+   "key": "g8-ch12-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ත්‍රිකෝණයක අභ්‍යන්තර කෝණයක් 65° නම් එයට අනුරූප බාහිර කෝණය අංශක කීයද?",
+   "promptEn": "An interior angle of a triangle is 65°. Find the corresponding exterior angle.",
+   "answer": "115",
+   "explanation": "අභ්‍යන්තර + බාහිර = 180°. 180 − 65 = 115°.",
+   "explanationEn": "Interior + exterior = 180°: 180 − 65 = 115°.",
+   "learningOutcome": "Calculate exterior angles"
+  },
+  {
+   "key": "g8-ch12-q09",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ත්‍රිකෝණයක කෝණ x, 2x හා 3x වේ. විශාලතම කෝණය අංශක කීයද?",
+   "promptEn": "The angles of a triangle are x, 2x and 3x. Find the largest angle.",
+   "answer": "90",
+   "explanation": "6x = 180 → x = 30. 3x = 90°.",
+   "explanationEn": "6x = 180 so x = 30, and 3x = 90°.",
+   "learningOutcome": "Calculate angles of a triangle"
+  },
+  {
+   "key": "g8-ch12-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "සමපාද ත්‍රිකෝණයක එක් කෝණයක් 60° වේ.",
+   "promptEn": "Each angle of an equilateral triangle is 60°.",
+   "correct": 0,
+   "explanation": "180 ÷ 3 = 60°.",
+   "explanationEn": "180 ÷ 3 = 60°.",
+   "learningOutcome": "Calculate angles of a triangle"
+  },
+  {
+   "key": "g8-ch12-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "ත්‍රිකෝණයක කෝණ 90°, 60° හා 40° විය හැක.",
+   "promptEn": "A triangle can have angles 90°, 60° and 40°.",
+   "correct": 1,
+   "explanation": "90 + 60 + 40 = 190°, 180° නොවේ.",
+   "explanationEn": "90 + 60 + 40 = 190°, not 180°.",
+   "learningOutcome": "Sum of the interior angles of a triangle"
+  },
+  {
+   "key": "g8-ch12-q12",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "ත්‍රිකෝණයක බාහිර කෝණයක් 120° වන අතර සම්මුඛ අභ්‍යන්තර කෝණ දෙකෙන් එකක් 50° වේ. අනෙක් සම්මුඛ අභ්‍යන්තර කෝණය කීයද?",
+   "promptEn": "An exterior angle of a triangle is 120° and one interior opposite angle is 50°. Find the other interior opposite angle.",
+   "options": [
+    "70°",
+    "60°",
+    "130°",
+    "50°"
+   ],
+   "optionsEn": [
+    "70°",
+    "60°",
+    "130°",
+    "50°"
+   ],
+   "correct": 0,
+   "explanation": "බාහිර කෝණය = සම්මුඛ අභ්‍යන්තර කෝණ දෙකේ එකතුව. 120 − 50 = 70°.",
+   "explanationEn": "An exterior angle equals the sum of the two interior opposite angles: 120 − 50 = 70°.",
+   "learningOutcome": "Calculate exterior angles"
+  },
+  {
+   "key": "g8-ch12-q13",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "ඍජුකෝණාස්‍රයක සෑම කෝණයක්ම 90° වේ. මෙය චතුරස්‍රයක කෝණ එකතුව සමඟ ගැළපෙන්නේ කෙසේද?",
+   "promptEn": "Each angle of a rectangle is 90°. How does this fit the quadrilateral angle sum?",
+   "options": [
+    "4 × 90° = 360°",
+    "4 × 90° = 180°",
+    "2 × 90° = 360°",
+    "3 × 90° = 360°"
+   ],
+   "optionsEn": [
+    "4 × 90° = 360°",
+    "4 × 90° = 180°",
+    "2 × 90° = 360°",
+    "3 × 90° = 360°"
+   ],
+   "correct": 0,
+   "explanation": "කෝණ හතරම 90° නිසා එකතුව 360°.",
+   "explanationEn": "Four angles of 90° add to 360°.",
+   "learningOutcome": "Sum of the interior angles of a quadrilateral"
+  },
+  {
+   "key": "g8-ch12-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "චතුරස්‍රයක බාහිර කෝණවල එකතුව 360° වේ.",
+   "promptEn": "The exterior angles of a quadrilateral add to 360°.",
+   "correct": 0,
+   "explanation": "එක් එක් ශීර්ෂයේ බාහිර කෝණ එකතුව 4 × 180 − 360 = 360°.",
+   "explanationEn": "4 × 180 − 360 = 360°.",
+   "learningOutcome": "Sum of exterior angles"
+  },
+  {
+   "key": "g8-ch12-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "චතුරස්‍රයක කෝණ x, x, 2x හා 2x වේ. x කීයද? (අංශක)",
+   "promptEn": "The angles of a quadrilateral are x, x, 2x and 2x. Find x in degrees.",
+   "answer": "60",
+   "explanation": "6x = 360 → x = 60.",
+   "explanationEn": "6x = 360, so x = 60.",
+   "learningOutcome": "Calculate angles of a quadrilateral"
+  }
+ ]
+}

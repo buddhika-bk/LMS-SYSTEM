@@ -1,0 +1,243 @@
+{
+ "number": 24,
+ "part": 3,
+ "title": "සම්භාවිතාව",
+ "titleEn": "Probability",
+ "outcomes": [
+  "සසම්භාවී පරීක්ෂණ හඳුනා ගැනීම",
+  "සසම්භාවී පරීක්ෂණයක නියැදි අවකාශය ලිවීම",
+  "සම සම්භාව්‍ය ප්‍රතිඵල හඳුනා ගැනීම හා සිද්ධියක සම්භාවිතාව සෙවීම"
+ ],
+ "outcomesEn": [
+  "Identify random experiments",
+  "Write the sample space of a random experiment",
+  "Identify equally likely outcomes and find the probability of an event"
+ ],
+ "questions": [
+  {
+   "key": "g9-ch24-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "කාසියක් උඩ දැමීමේ පරීක්ෂණයේ නියැදි අවකාශය කුමක්ද?",
+   "promptEn": "What is the sample space for tossing a coin?",
+   "options": [
+    "{සිරස, අගය}",
+    "{සිරස}",
+    "{1, 2}",
+    "{සිරස, අගය, දාරය}"
+   ],
+   "optionsEn": [
+    "{heads, tails}",
+    "{heads}",
+    "{1, 2}",
+    "{heads, tails, edge}"
+   ],
+   "correct": 0,
+   "explanation": "හැකි ප්‍රතිඵල සියල්ල ඇතුළත් කුලකය නියැදි අවකාශයයි.",
+   "explanationEn": "The sample space is the set of all possible outcomes.",
+   "learningOutcome": "Write the sample space"
+  },
+  {
+   "key": "g9-ch24-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "දාදු කැටයක් දැමීමේ නියැදි අවකාශයේ අවයව කීයක් තිබේද?",
+   "promptEn": "How many elements are in the sample space for rolling a die?",
+   "answer": "6",
+   "explanation": "{1, 2, 3, 4, 5, 6}.",
+   "explanationEn": "{1, 2, 3, 4, 5, 6}.",
+   "learningOutcome": "Write the sample space"
+  },
+  {
+   "key": "g9-ch24-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "කාසි දෙකක් එකවර උඩ දැමීමේ නියැදි අවකාශයේ අවයව කීයක් තිබේද?",
+   "promptEn": "How many elements are in the sample space for tossing two coins?",
+   "answer": "4",
+   "explanation": "{සිසි, සිඅ, අසි, අඅ}.",
+   "explanationEn": "{HH, HT, TH, TT}.",
+   "learningOutcome": "Write the sample space"
+  },
+  {
+   "key": "g9-ch24-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "දාදු කැටයක් දැමූ විට ප්‍රථමක සංඛ්‍යාවක් ලැබීමේ සම්භාවිතාව කීයද?",
+   "promptEn": "What is the probability of rolling a prime number on a die?",
+   "answer": "1/2",
+   "explanation": "2, 3, 5 → 3/6 = 1/2.",
+   "explanationEn": "2, 3 and 5 give 3/6 = 1/2.",
+   "learningOutcome": "Find the probability of an event"
+  },
+  {
+   "key": "g9-ch24-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "කාසි දෙකක් උඩ දැමූ විට සිරස දෙකම ලැබීමේ සම්භාවිතාව කීයද?",
+   "promptEn": "When two coins are tossed, what is the probability of two heads?",
+   "answer": "1/4",
+   "explanation": "{සිසි} → 1/4.",
+   "explanationEn": "Only HH: 1/4.",
+   "learningOutcome": "Find the probability of an event"
+  },
+  {
+   "key": "g9-ch24-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "කාසි දෙකක් උඩ දැමූ විට අවම වශයෙන් එක් සිරසක් ලැබීමේ සම්භාවිතාව කීයද?",
+   "promptEn": "When two coins are tossed, what is the probability of at least one head?",
+   "answer": "3/4",
+   "explanation": "සිසි, සිඅ, අසි → 3/4.",
+   "explanationEn": "HH, HT and TH give 3/4.",
+   "learningOutcome": "Find the probability of an event"
+  },
+  {
+   "key": "g9-ch24-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "1 සිට 20 දක්වා අංක ඇති කාඩ්පත්වලින් එකක් ගත් විට 4 හි ගුණාකාරයක් ලැබීමේ සම්භාවිතාව සරලම ආකාරයෙන් කීයද?",
+   "promptEn": "A card is picked from cards numbered 1 to 20. What is the probability of a multiple of 4, in simplest form?",
+   "answer": "1/4",
+   "explanation": "4, 8, 12, 16, 20 → 5/20 = 1/4.",
+   "explanationEn": "4, 8, 12, 16 and 20 give 5/20 = 1/4.",
+   "learningOutcome": "Find the probability of an event"
+  },
+  {
+   "key": "g9-ch24-q08",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "සසම්භාවී පරීක්ෂණයක් යනු කුමක්ද?",
+   "promptEn": "What is a random experiment?",
+   "options": [
+    "ප්‍රතිඵලය කලින් නිශ්චිතව කිව නොහැකි පරීක්ෂණයක්",
+    "සෑම විටම එකම ප්‍රතිඵලය දෙන පරීක්ෂණයක්",
+    "ප්‍රතිඵල නැති පරීක්ෂණයක්",
+    "ප්‍රතිඵල එකක් පමණක් ඇති පරීක්ෂණයක්"
+   ],
+   "optionsEn": [
+    "An experiment whose result cannot be known in advance",
+    "An experiment with always the same result",
+    "An experiment with no results",
+    "An experiment with only one outcome"
+   ],
+   "correct": 0,
+   "explanation": "කාසියක් දැමීම, දාදු කැටයක් දැමීම වැනි දෑ සසම්භාවී පරීක්ෂණ ය.",
+   "explanationEn": "Tossing a coin or rolling a die are random experiments.",
+   "learningOutcome": "Identify random experiments"
+  },
+  {
+   "key": "g9-ch24-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "සම සම්භාව්‍ය ප්‍රතිඵල යනු මොනවාද?",
+   "promptEn": "What are equally likely outcomes?",
+   "options": [
+    "සිදුවීමට සමාන අවස්ථා ඇති ප්‍රතිඵල",
+    "එකම ප්‍රතිඵලය",
+    "සිදු විය නොහැකි ප්‍රතිඵල",
+    "නියත ප්‍රතිඵල"
+   ],
+   "optionsEn": [
+    "Outcomes with the same chance of happening",
+    "The same outcome",
+    "Impossible outcomes",
+    "Certain outcomes"
+   ],
+   "correct": 0,
+   "explanation": "සාධාරණ දාදු කැටයක 1 සිට 6 දක්වා සෑම මුහුණතකටම එකම අවස්ථාවක් ඇත.",
+   "explanationEn": "On a fair die, each face 1 to 6 has the same chance.",
+   "learningOutcome": "Identify equally likely outcomes"
+  },
+  {
+   "key": "g9-ch24-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "සම සම්භාව්‍ය ප්‍රතිඵල ඇති විට සම්භාවිතාව = අනුකූල ප්‍රතිඵල ගණන ÷ මුළු ප්‍රතිඵල ගණන.",
+   "promptEn": "With equally likely outcomes, probability = favourable outcomes ÷ total outcomes.",
+   "correct": 0,
+   "explanation": "උදා: දාදු කැටයේ 6 ලැබීම = 1/6.",
+   "explanationEn": "For example, rolling a 6 has probability 1/6.",
+   "learningOutcome": "Find the probability of an event"
+  },
+  {
+   "key": "g9-ch24-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "දාදු කැටයක් දැමූ විට 3 ට අඩු සංඛ්‍යාවක් ලැබීමේ සම්භාවිතාව 1/2 වේ.",
+   "promptEn": "The probability of rolling a number less than 3 on a die is 1/2.",
+   "correct": 1,
+   "explanation": "1, 2 → 2/6 = 1/3.",
+   "explanationEn": "1 and 2 give 2/6 = 1/3.",
+   "learningOutcome": "Find the probability of an event"
+  },
+  {
+   "key": "g9-ch24-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "රතු බෝල 4 ක්, නිල් බෝල 3 ක් හා කොළ බෝල 5 ක් ඇති මල්ලකින් බෝලයක් ගත් විට රතු නොවන බෝලයක් ලැබීමේ සම්භාවිතාව කීයද?",
+   "promptEn": "A bag has 4 red, 3 blue and 5 green balls. What is the probability of picking a ball that is not red?",
+   "options": [
+    "2/3",
+    "1/3",
+    "4/12",
+    "5/12"
+   ],
+   "optionsEn": [
+    "2/3",
+    "1/3",
+    "4/12",
+    "5/12"
+   ],
+   "correct": 0,
+   "explanation": "රතු නොවන 8 ක්. 8/12 = 2/3.",
+   "explanationEn": "8 balls are not red: 8/12 = 2/3.",
+   "learningOutcome": "Find the probability of an event"
+  },
+  {
+   "key": "g9-ch24-q13",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "සිද්ධියක් සිදුවීමේ හා සිදු නොවීමේ සම්භාවිතාවල එකතුව 1 වේ.",
+   "promptEn": "The probabilities of an event happening and not happening add to 1.",
+   "correct": 0,
+   "explanation": "P(A) + P(A') = 1.",
+   "explanationEn": "P(A) + P(A') = 1.",
+   "learningOutcome": "Find the probability of an event"
+  },
+  {
+   "key": "g9-ch24-q14",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "\"SCHOOL\" වචනයේ අකුරු 6 කාඩ්පත්වල ලියා එකක් අහඹු ලෙස ගත් විට O අකුර ලැබීමේ සම්භාවිතාව සරලම ආකාරයෙන් කීයද?",
+   "promptEn": "The 6 letters of \"SCHOOL\" are written on cards and one is picked at random. What is the probability of an O, in simplest form?",
+   "answer": "1/3",
+   "explanation": "O අකුරු 2 ක්. 2/6 = 1/3.",
+   "explanationEn": "There are 2 O's: 2/6 = 1/3.",
+   "learningOutcome": "Find the probability of an event"
+  },
+  {
+   "key": "g9-ch24-q15",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "දාදු කැටයක් හා කාසියක් එකවර දැමූ විට නියැදි අවකාශයේ ප්‍රතිඵල කීයක් තිබේද?",
+   "promptEn": "A die and a coin are thrown together. How many outcomes are in the sample space?",
+   "options": [
+    "12",
+    "8",
+    "6",
+    "2"
+   ],
+   "optionsEn": [
+    "12",
+    "8",
+    "6",
+    "2"
+   ],
+   "correct": 0,
+   "explanation": "6 × 2 = 12.",
+   "explanationEn": "6 × 2 = 12.",
+   "learningOutcome": "Write the sample space"
+  }
+ ]
+}

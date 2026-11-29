@@ -1,0 +1,243 @@
+{
+ "number": 19,
+ "part": 2,
+ "title": "පරිමාව",
+ "titleEn": "Volume",
+ "outcomes": [
+  "පරිමාව යනු කුමක්දැයි හඳුනා ගැනීම",
+  "පරිමාව මැනීමට භාවිත කරන විවිධ ඒකක හඳුනා ගැනීම",
+  "ඝනකයක හා ඝනකාභයක පරිමාව සෙවීම"
+ ],
+ "outcomesEn": [
+  "Identify what volume means",
+  "Identify the different units used to measure volume",
+  "Find the volume of a cube and a cuboid"
+ ],
+ "questions": [
+  {
+   "key": "g7-ch19-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "වස්තුවක් අවකාශයේ වසා ගන්නා ඉඩ ප්‍රමාණය හඳුන්වන්නේ කෙසේද?",
+   "promptEn": "What is the amount of space an object takes up called?",
+   "options": [
+    "පරිමාව",
+    "වර්ගඵලය",
+    "පරිමිතිය",
+    "ස්කන්ධය"
+   ],
+   "optionsEn": [
+    "Volume",
+    "Area",
+    "Perimeter",
+    "Mass"
+   ],
+   "correct": 0,
+   "explanation": "ඝන වස්තුවක් වසා ගන්නා ඉඩ ප්‍රමාණය එහි පරිමාවයි.",
+   "explanationEn": "The space a solid object occupies is its volume.",
+   "learningOutcome": "Identify what volume means"
+  },
+  {
+   "key": "g7-ch19-q02",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "පරිමාව මනින ඒකකයක් කුමක්ද?",
+   "promptEn": "Which is a unit of volume?",
+   "options": [
+    "cm³",
+    "cm²",
+    "cm",
+    "kg"
+   ],
+   "optionsEn": [
+    "cm³",
+    "cm²",
+    "cm",
+    "kg"
+   ],
+   "correct": 0,
+   "explanation": "cm³ (ඝන සෙන්ටිමීටරය) පරිමාව මනින ඒකකයකි.",
+   "explanationEn": "cm³ (cubic centimetre) is a unit of volume.",
+   "learningOutcome": "Identify units of volume"
+  },
+  {
+   "key": "g7-ch19-q03",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "දිග 5 cm, පළල 3 cm හා උස 2 cm වන ඝනකාභයක පරිමාව කීයද? (cm³ වලින්)",
+   "promptEn": "Find the volume of a cuboid 5 cm long, 3 cm wide and 2 cm high, in cm³.",
+   "answer": "30",
+   "explanation": "පරිමාව = දිග × පළල × උස = 5 × 3 × 2 = 30 cm³.",
+   "explanationEn": "Volume = length × breadth × height = 5 × 3 × 2 = 30 cm³.",
+   "learningOutcome": "Find the volume of a cuboid"
+  },
+  {
+   "key": "g7-ch19-q04",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "දාරයක දිග 4 cm වන ඝනකයක පරිමාව කීයද? (cm³ වලින්)",
+   "promptEn": "Find the volume of a cube with 4 cm edges, in cm³.",
+   "answer": "64",
+   "explanation": "4 × 4 × 4 = 64 cm³.",
+   "explanationEn": "4 × 4 × 4 = 64 cm³.",
+   "learningOutcome": "Find the volume of a cube"
+  },
+  {
+   "key": "g7-ch19-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "දාරයක දිග 10 cm වන ඝනකයක පරිමාව කීයද? (cm³ වලින්)",
+   "promptEn": "Find the volume of a cube with 10 cm edges, in cm³.",
+   "answer": "1000",
+   "explanation": "10 × 10 × 10 = 1000 cm³.",
+   "explanationEn": "10 × 10 × 10 = 1000 cm³.",
+   "learningOutcome": "Find the volume of a cube"
+  },
+  {
+   "key": "g7-ch19-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "පරිමාව 60 cm³ වන ඝනකාභයක දිග 5 cm හා පළල 4 cm නම් උස කීයද? (cm වලින්)",
+   "promptEn": "A cuboid has volume 60 cm³, length 5 cm and breadth 4 cm. What is its height in cm?",
+   "answer": "3",
+   "explanation": "උස = 60 ÷ (5 × 4) = 60 ÷ 20 = 3 cm.",
+   "explanationEn": "Height = 60 ÷ (5 × 4) = 60 ÷ 20 = 3 cm.",
+   "learningOutcome": "Solve problems on volume"
+  },
+  {
+   "key": "g7-ch19-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "1 cm³ ඝනක කීයකින් 3 cm × 3 cm × 3 cm ඝනකයක් සෑදිය හැකිද?",
+   "promptEn": "How many 1 cm³ cubes make a 3 cm × 3 cm × 3 cm cube?",
+   "answer": "27",
+   "explanation": "3 × 3 × 3 = 27.",
+   "explanationEn": "3 × 3 × 3 = 27.",
+   "learningOutcome": "Find the volume of a cube"
+  },
+  {
+   "key": "g7-ch19-q08",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "ඝනකාභයක පරිමාව = දිග × පළල × උස වේ.",
+   "promptEn": "The volume of a cuboid = length × breadth × height.",
+   "correct": 0,
+   "explanation": "මෙය ඝනකාභයක පරිමා සූත්‍රයයි.",
+   "explanationEn": "This is the volume formula for a cuboid.",
+   "learningOutcome": "Find the volume of a cuboid"
+  },
+  {
+   "key": "g7-ch19-q09",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "1 m³ = 100 cm³ වේ.",
+   "promptEn": "1 m³ = 100 cm³.",
+   "correct": 1,
+   "explanation": "1 m = 100 cm. 1 m³ = 100 × 100 × 100 = 1 000 000 cm³.",
+   "explanationEn": "1 m = 100 cm, so 1 m³ = 100 × 100 × 100 = 1 000 000 cm³.",
+   "learningOutcome": "Identify units of volume"
+  },
+  {
+   "key": "g7-ch19-q10",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "කාමරයක ඇති වාතයේ පරිමාව මැනීමට වඩාත් සුදුසු ඒකකය කුමක්ද?",
+   "promptEn": "Which unit is most suitable for measuring the volume of air in a room?",
+   "options": [
+    "m³",
+    "cm³",
+    "mm³",
+    "m²"
+   ],
+   "optionsEn": [
+    "m³",
+    "cm³",
+    "mm³",
+    "m²"
+   ],
+   "correct": 0,
+   "explanation": "විශාල පරිමා ඝන මීටරවලින් (m³) මනී.",
+   "explanationEn": "Large volumes are measured in cubic metres (m³).",
+   "learningOutcome": "Identify units of volume"
+  },
+  {
+   "key": "g7-ch19-q11",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "20 cm × 10 cm × 5 cm පෙට්ටියකට 1 cm³ ඝනක කීයක් ඇසිරිය හැකිද?",
+   "promptEn": "How many 1 cm³ cubes fit in a box 20 cm × 10 cm × 5 cm?",
+   "answer": "1000",
+   "explanation": "20 × 10 × 5 = 1000.",
+   "explanationEn": "20 × 10 × 5 = 1000.",
+   "learningOutcome": "Find the volume of a cuboid"
+  },
+  {
+   "key": "g7-ch19-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "ඝනකයක දාරයක දිග දෙගුණ කළ විට එහි පරිමාව කී ගුණයකින් වැඩි වේද?",
+   "promptEn": "If the edge of a cube is doubled, how many times larger does its volume become?",
+   "options": [
+    "8 ගුණයක්",
+    "2 ගුණයක්",
+    "4 ගුණයක්",
+    "6 ගුණයක්"
+   ],
+   "optionsEn": [
+    "8 times",
+    "2 times",
+    "4 times",
+    "6 times"
+   ],
+   "correct": 0,
+   "explanation": "දාරය 1 නම් පරිමාව 1, දාරය 2 නම් පරිමාව 2 × 2 × 2 = 8.",
+   "explanationEn": "Edge 1 gives volume 1; edge 2 gives 2 × 2 × 2 = 8.",
+   "learningOutcome": "Find the volume of a cube"
+  },
+  {
+   "key": "g7-ch19-q13",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "දිග 6 cm, පළල 5 cm හා උස 4 cm වන ඝනකාභ දෙකක මුළු පරිමාව කීයද? (cm³ වලින්)",
+   "promptEn": "What is the total volume of two cuboids, each 6 cm × 5 cm × 4 cm, in cm³?",
+   "answer": "240",
+   "explanation": "එකක් 6 × 5 × 4 = 120 cm³. දෙකක් 240 cm³.",
+   "explanationEn": "One is 6 × 5 × 4 = 120 cm³, so two are 240 cm³.",
+   "learningOutcome": "Find the volume of a cuboid"
+  },
+  {
+   "key": "g7-ch19-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "පරිමාව 8 cm³ වන ඝනකයක දාරයක දිග 2 cm වේ.",
+   "promptEn": "A cube with volume 8 cm³ has edges of 2 cm.",
+   "correct": 0,
+   "explanation": "2 × 2 × 2 = 8.",
+   "explanationEn": "2 × 2 × 2 = 8.",
+   "learningOutcome": "Solve problems on volume"
+  },
+  {
+   "key": "g7-ch19-q15",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පහත දැක්වෙන ඒවා අතරින් පරිමාව පිළිබඳ ප්‍රශ්නයක් කුමක්ද?",
+   "promptEn": "Which of these is a question about volume?",
+   "options": [
+    "පෙට්ටියක කොපමණ වැලි දැමිය හැකිද?",
+    "බිත්තියක් තීන්ත ගැමට කොපමණ ඉඩද?",
+    "මේසයක දාර වටා දිග කීයද?",
+    "ගසක උස කීයද?"
+   ],
+   "optionsEn": [
+    "How much sand fits in a box?",
+    "How much space must be painted on a wall?",
+    "How long is the edge around a table?",
+    "How tall is a tree?"
+   ],
+   "correct": 0,
+   "explanation": "පෙට්ටියකට දැමිය හැකි වැලි ප්‍රමාණය පෙට්ටියේ ඇතුළත ඉඩ, එනම් පරිමාවයි.",
+   "explanationEn": "The sand a box holds depends on the space inside it, its volume.",
+   "learningOutcome": "Identify what volume means"
+  }
+ ]
+}

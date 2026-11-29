@@ -1,0 +1,279 @@
+{
+ "number": 26,
+ "part": 3,
+ "title": "වීජීය භාග",
+ "titleEn": "Algebraic Fractions",
+ "outcomes": [
+  "වීජීය භාග හඳුනා ගැනීම",
+  "නිඛිල හර ඇති (සමාන / අසමාන) වීජීය භාග එකතු කිරීම හා අඩු කිරීම",
+  "සමාන වීජීය හර ඇති වීජීය භාග එකතු කිරීම හා අඩු කිරීම"
+ ],
+ "outcomesEn": [
+  "Identify algebraic fractions",
+  "Add and subtract algebraic fractions with integral denominators",
+  "Add and subtract algebraic fractions with equal algebraic denominators"
+ ],
+ "questions": [
+  {
+   "key": "g9-ch26-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "x/5 + 2x/5 සුළු කළ විට කුමක්ද?",
+   "promptEn": "Simplify x/5 + 2x/5.",
+   "options": [
+    "3x/5",
+    "3x/10",
+    "2x²/5",
+    "x/5"
+   ],
+   "optionsEn": [
+    "3x/5",
+    "3x/10",
+    "2x²/5",
+    "x/5"
+   ],
+   "correct": 0,
+   "explanation": "හර සමාන නිසා ලව එකතු කරයි.",
+   "explanationEn": "The denominators are equal, so add the numerators.",
+   "learningOutcome": "Add fractions with equal denominators"
+  },
+  {
+   "key": "g9-ch26-q02",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "x/2 + x/3 සුළු කළ විට කුමක්ද?",
+   "promptEn": "Simplify x/2 + x/3.",
+   "options": [
+    "5x/6",
+    "2x/5",
+    "x/6",
+    "2x/6"
+   ],
+   "optionsEn": [
+    "5x/6",
+    "2x/5",
+    "x/6",
+    "2x/6"
+   ],
+   "correct": 0,
+   "explanation": "3x/6 + 2x/6 = 5x/6.",
+   "explanationEn": "3x/6 + 2x/6 = 5x/6.",
+   "learningOutcome": "Add fractions with unequal denominators"
+  },
+  {
+   "key": "g9-ch26-q03",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "a/4 − a/6 සුළු කළ විට කුමක්ද?",
+   "promptEn": "Simplify a/4 − a/6.",
+   "options": [
+    "a/12",
+    "a/2",
+    "5a/12",
+    "0"
+   ],
+   "optionsEn": [
+    "a/12",
+    "a/2",
+    "5a/12",
+    "0"
+   ],
+   "correct": 0,
+   "explanation": "3a/12 − 2a/12 = a/12.",
+   "explanationEn": "3a/12 − 2a/12 = a/12.",
+   "learningOutcome": "Subtract fractions with unequal denominators"
+  },
+  {
+   "key": "g9-ch26-q04",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "3/x + 5/x සුළු කළ විට කුමක්ද?",
+   "promptEn": "Simplify 3/x + 5/x.",
+   "options": [
+    "8/x",
+    "8/2x",
+    "15/x",
+    "8/x²"
+   ],
+   "optionsEn": [
+    "8/x",
+    "8/2x",
+    "15/x",
+    "8/x²"
+   ],
+   "correct": 0,
+   "explanation": "වීජීය හර සමාන නිසා ලව එකතු කරයි.",
+   "explanationEn": "The algebraic denominators match, so add the numerators.",
+   "learningOutcome": "Add fractions with equal algebraic denominators"
+  },
+  {
+   "key": "g9-ch26-q05",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "(x + 1)/3 + (x − 2)/4 සුළු කළ විට කුමක්ද?",
+   "promptEn": "Simplify (x + 1)/3 + (x − 2)/4.",
+   "options": [
+    "(7x − 2)/12",
+    "(2x − 1)/7",
+    "(7x + 2)/12",
+    "(7x − 10)/12"
+   ],
+   "optionsEn": [
+    "(7x − 2)/12",
+    "(2x − 1)/7",
+    "(7x + 2)/12",
+    "(7x − 10)/12"
+   ],
+   "correct": 0,
+   "explanation": "(4x + 4 + 3x − 6)/12 = (7x − 2)/12.",
+   "explanationEn": "(4x + 4 + 3x − 6)/12 = (7x − 2)/12.",
+   "learningOutcome": "Add fractions with unequal denominators"
+  },
+  {
+   "key": "g9-ch26-q06",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "(2x + 3)/5 − (x − 1)/5 සුළු කළ විට කුමක්ද?",
+   "promptEn": "Simplify (2x + 3)/5 − (x − 1)/5.",
+   "options": [
+    "(x + 4)/5",
+    "(x + 2)/5",
+    "(3x + 2)/5",
+    "(x + 4)/10"
+   ],
+   "optionsEn": [
+    "(x + 4)/5",
+    "(x + 2)/5",
+    "(3x + 2)/5",
+    "(x + 4)/10"
+   ],
+   "correct": 0,
+   "explanation": "(2x + 3 − x + 1)/5 = (x + 4)/5. සෘණ ලකුණ වරහනටම යෙදේ.",
+   "explanationEn": "(2x + 3 − x + 1)/5 = (x + 4)/5. The minus sign applies to the whole bracket.",
+   "learningOutcome": "Subtract fractions with equal denominators"
+  },
+  {
+   "key": "g9-ch26-q07",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "7/(x + 2) − 3/(x + 2) සුළු කළ විට කුමක්ද?",
+   "promptEn": "Simplify 7/(x + 2) − 3/(x + 2).",
+   "options": [
+    "4/(x + 2)",
+    "4/(2x + 4)",
+    "10/(x + 2)",
+    "4"
+   ],
+   "optionsEn": [
+    "4/(x + 2)",
+    "4/(2x + 4)",
+    "10/(x + 2)",
+    "4"
+   ],
+   "correct": 0,
+   "explanation": "හර සමාන නිසා 7 − 3 = 4.",
+   "explanationEn": "The denominators match, so 7 − 3 = 4.",
+   "learningOutcome": "Subtract fractions with equal algebraic denominators"
+  },
+  {
+   "key": "g9-ch26-q08",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "x = 6 නම් x/2 + x/3 හි අගය කීයද?",
+   "promptEn": "If x = 6, find x/2 + x/3.",
+   "answer": "5",
+   "explanation": "3 + 2 = 5 (හෝ 5x/6 = 5).",
+   "explanationEn": "3 + 2 = 5 (or 5x/6 = 5).",
+   "learningOutcome": "Evaluate algebraic fractions"
+  },
+  {
+   "key": "g9-ch26-q09",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "a = 12 නම් a/4 − a/6 හි අගය කීයද?",
+   "promptEn": "If a = 12, find a/4 − a/6.",
+   "answer": "1",
+   "explanation": "3 − 2 = 1 (හෝ a/12 = 1).",
+   "explanationEn": "3 − 2 = 1 (or a/12 = 1).",
+   "learningOutcome": "Evaluate algebraic fractions"
+  },
+  {
+   "key": "g9-ch26-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "2/x යනු වීජීය භාගයකි.",
+   "promptEn": "2/x is an algebraic fraction.",
+   "correct": 0,
+   "explanation": "හරයේ හෝ ලවයේ වීජීය පදයක් ඇති භාග වීජීය භාග වේ.",
+   "explanationEn": "A fraction with an algebraic term in it is an algebraic fraction.",
+   "learningOutcome": "Identify algebraic fractions"
+  },
+  {
+   "key": "g9-ch26-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "x/3 + x/4 = 2x/7 වේ.",
+   "promptEn": "x/3 + x/4 = 2x/7.",
+   "correct": 1,
+   "explanation": "4x/12 + 3x/12 = 7x/12. හර එකතු නොකරයි.",
+   "explanationEn": "4x/12 + 3x/12 = 7x/12; denominators are not added.",
+   "learningOutcome": "Add fractions with unequal denominators"
+  },
+  {
+   "key": "g9-ch26-q12",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "x = 2 නම් (x + 1)/3 + (x − 2)/4 හි අගය කීයද?",
+   "promptEn": "If x = 2, find (x + 1)/3 + (x − 2)/4.",
+   "answer": "1",
+   "explanation": "3/3 + 0/4 = 1.",
+   "explanationEn": "3/3 + 0/4 = 1.",
+   "learningOutcome": "Evaluate algebraic fractions"
+  },
+  {
+   "key": "g9-ch26-q13",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "5/(2x) + 3/(2x) = 4/x වේ.",
+   "promptEn": "5/(2x) + 3/(2x) = 4/x.",
+   "correct": 0,
+   "explanation": "8/(2x) = 4/x.",
+   "explanationEn": "8/(2x) = 4/x.",
+   "learningOutcome": "Add fractions with equal algebraic denominators"
+  },
+  {
+   "key": "g9-ch26-q14",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "2y/3 − y/6 සුළු කළ විට කුමක්ද?",
+   "promptEn": "Simplify 2y/3 − y/6.",
+   "options": [
+    "y/2",
+    "y/3",
+    "5y/6",
+    "y/6"
+   ],
+   "optionsEn": [
+    "y/2",
+    "y/3",
+    "5y/6",
+    "y/6"
+   ],
+   "correct": 0,
+   "explanation": "4y/6 − y/6 = 3y/6 = y/2.",
+   "explanationEn": "4y/6 − y/6 = 3y/6 = y/2.",
+   "learningOutcome": "Subtract fractions with unequal denominators"
+  },
+  {
+   "key": "g9-ch26-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "m = 10 නම් 3/m + 7/m හි අගය කීයද?",
+   "promptEn": "If m = 10, find 3/m + 7/m.",
+   "answer": "1",
+   "explanation": "10/m = 10/10 = 1.",
+   "explanationEn": "10/m = 10/10 = 1.",
+   "learningOutcome": "Evaluate algebraic fractions"
+  }
+ ]
+}

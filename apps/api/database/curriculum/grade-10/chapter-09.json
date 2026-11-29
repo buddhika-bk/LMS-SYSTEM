@@ -1,0 +1,227 @@
+{
+ "number": 9,
+ "part": 1,
+ "title": "ත්‍රිකෝණ II",
+ "titleEn": "Triangles II",
+ "outcomes": [
+  "සමද්විපාද ත්‍රිකෝණ පිළිබඳ ප්‍රමේයය හා එහි විලෝමය යොදා ගැටලු විසඳීම"
+ ],
+ "outcomesEn": [
+  "Solve problems using the isosceles triangle theorem and its converse"
+ ],
+ "questions": [
+  {
+   "key": "g10-ch09-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "ත්‍රිකෝණයක පාද දෙකක් සමාන නම් ඒවාට සම්මුඛ කෝණ ගැන කුමක් සත්‍යද?",
+   "promptEn": "If two sides of a triangle are equal, what is true about the angles opposite them?",
+   "options": [
+    "ඒවා සමාන වේ",
+    "එකතුව 90°",
+    "එකක් අනෙකේ දෙගුණයකි",
+    "ඒවා ඍජු කෝණ ය"
+   ],
+   "optionsEn": [
+    "They are equal",
+    "They add to 90°",
+    "One is double the other",
+    "They are right angles"
+   ],
+   "correct": 0,
+   "explanation": "සමද්විපාද ත්‍රිකෝණ ප්‍රමේයය.",
+   "explanationEn": "The isosceles triangle theorem.",
+   "learningOutcome": "Use the isosceles triangle theorem"
+  },
+  {
+   "key": "g10-ch09-q02",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "ත්‍රිකෝණයක කෝණ දෙකක් සමාන නම් ඒවාට සම්මුඛ පාද ගැන කුමක් සත්‍යද?",
+   "promptEn": "If two angles of a triangle are equal, what is true about the sides opposite them?",
+   "options": [
+    "ඒවා සමාන වේ",
+    "ඒවා සමාන්තර වේ",
+    "ඒවා ලම්බ වේ",
+    "එකක් අනෙකේ දෙගුණයකි"
+   ],
+   "optionsEn": [
+    "They are equal",
+    "They are parallel",
+    "They are perpendicular",
+    "One is double the other"
+   ],
+   "correct": 0,
+   "explanation": "සමද්විපාද ත්‍රිකෝණ ප්‍රමේයයේ විලෝමය.",
+   "explanationEn": "The converse of the isosceles triangle theorem.",
+   "learningOutcome": "Use the converse"
+  },
+  {
+   "key": "g10-ch09-q03",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "AB = AC වන ABC ත්‍රිකෝණයේ ∠B = 65° නම් ∠C අංශක කීයද?",
+   "promptEn": "In triangle ABC with AB = AC, ∠B = 65°. Find ∠C.",
+   "answer": "65",
+   "explanation": "සමාන පාදවලට සම්මුඛ කෝණ සමාන වේ.",
+   "explanationEn": "Angles opposite equal sides are equal.",
+   "learningOutcome": "Use the isosceles triangle theorem"
+  },
+  {
+   "key": "g10-ch09-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "AB = AC වන ABC ත්‍රිකෝණයේ ∠B = 65° නම් ∠A අංශක කීයද?",
+   "promptEn": "In triangle ABC with AB = AC, ∠B = 65°. Find ∠A.",
+   "answer": "50",
+   "explanation": "180 − 2 × 65 = 50°.",
+   "explanationEn": "180 − 2 × 65 = 50°.",
+   "learningOutcome": "Use the isosceles triangle theorem"
+  },
+  {
+   "key": "g10-ch09-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "PQ = PR වන PQR ත්‍රිකෝණයේ ∠P = 36° නම් ∠Q අංශක කීයද?",
+   "promptEn": "In triangle PQR with PQ = PR, ∠P = 36°. Find ∠Q.",
+   "answer": "72",
+   "explanation": "(180 − 36) ÷ 2 = 72°.",
+   "explanationEn": "(180 − 36) ÷ 2 = 72°.",
+   "learningOutcome": "Use the isosceles triangle theorem"
+  },
+  {
+   "key": "g10-ch09-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ABC ත්‍රිකෝණයේ ∠B = ∠C = 55° හා AB = 8 cm නම් AC කීයද? (cm)",
+   "promptEn": "In triangle ABC, ∠B = ∠C = 55° and AB = 8 cm. Find AC. (cm)",
+   "answer": "8",
+   "explanation": "සමාන කෝණවලට සම්මුඛ පාද සමාන වේ.",
+   "explanationEn": "Sides opposite equal angles are equal.",
+   "learningOutcome": "Use the converse"
+  },
+  {
+   "key": "g10-ch09-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "AB = AC වන ABC ත්‍රිකෝණයේ BC පාදය D දක්වා දික් කර ඇත. ∠ACD = 110° නම් ∠A අංශක කීයද?",
+   "promptEn": "In triangle ABC with AB = AC, BC is extended to D and ∠ACD = 110°. Find ∠A.",
+   "answer": "40",
+   "explanation": "∠ACB = 70 = ∠B. ∠A = 180 − 140 = 40°.",
+   "explanationEn": "∠ACB = 70 = ∠B, so ∠A = 180 − 140 = 40°.",
+   "learningOutcome": "Solve problems on isosceles triangles"
+  },
+  {
+   "key": "g10-ch09-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "සමද්විපාද ත්‍රිකෝණයක පාදම කෝණයක් ශීර්ෂ කෝණය මෙන් දෙගුණයකි. ශීර්ෂ කෝණය අංශක කීයද?",
+   "promptEn": "Each base angle of an isosceles triangle is twice the apex angle. Find the apex angle.",
+   "answer": "36",
+   "explanation": "x + 2x + 2x = 180 → x = 36°.",
+   "explanationEn": "x + 2x + 2x = 180, so x = 36°.",
+   "learningOutcome": "Solve problems on isosceles triangles"
+  },
+  {
+   "key": "g10-ch09-q09",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "සමපාද ත්‍රිකෝණයක් සමද්විපාද ත්‍රිකෝණයක විශේෂ අවස්ථාවකි.",
+   "promptEn": "An equilateral triangle is a special isosceles triangle.",
+   "correct": 0,
+   "explanation": "එහි අවම වශයෙන් පාද දෙකක් සමාන ය (ඇත්ත වශයෙන් තුනම).",
+   "explanationEn": "It has at least two equal sides (in fact all three).",
+   "learningOutcome": "Use the isosceles triangle theorem"
+  },
+  {
+   "key": "g10-ch09-q10",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "සමද්විපාද ත්‍රිකෝණයක පාදම කෝණ දෙකම මහා කෝණ විය හැක.",
+   "promptEn": "Both base angles of an isosceles triangle can be obtuse.",
+   "correct": 1,
+   "explanation": "මහා කෝණ දෙකක එකතුව 180° ඉක්මවයි.",
+   "explanationEn": "Two obtuse angles would add to more than 180°.",
+   "learningOutcome": "Solve problems on isosceles triangles"
+  },
+  {
+   "key": "g10-ch09-q11",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "සමද්විපාද ත්‍රිකෝණයක ශීර්ෂ කෝණය 90° නම් පාදම කෝණ කීයද?",
+   "promptEn": "An isosceles triangle has a 90° apex angle. What are its base angles?",
+   "options": [
+    "45° බැගින්",
+    "90° බැගින්",
+    "60° බැගින්",
+    "30° බැගින්"
+   ],
+   "optionsEn": [
+    "45° each",
+    "90° each",
+    "60° each",
+    "30° each"
+   ],
+   "correct": 0,
+   "explanation": "(180 − 90) ÷ 2 = 45°.",
+   "explanationEn": "(180 − 90) ÷ 2 = 45°.",
+   "learningOutcome": "Use the isosceles triangle theorem"
+  },
+  {
+   "key": "g10-ch09-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "AB = AC වන ABC ත්‍රිකෝණයේ A සිට BC ට ඇඳි ලම්බය AD නම් BD හා DC ගැන කුමක් සත්‍යද?",
+   "promptEn": "In triangle ABC with AB = AC, AD is perpendicular from A to BC. What is true about BD and DC?",
+   "options": [
+    "BD = DC",
+    "BD > DC",
+    "BD < DC",
+    "BD = 2DC"
+   ],
+   "optionsEn": [
+    "BD = DC",
+    "BD > DC",
+    "BD < DC",
+    "BD = 2DC"
+   ],
+   "correct": 0,
+   "explanation": "△ABD ≡ △ACD (ක.පා.), එබැවින් BD = DC.",
+   "explanationEn": "△ABD ≡ △ACD by RHS, so BD = DC.",
+   "learningOutcome": "Prove riders using isosceles triangles"
+  },
+  {
+   "key": "g10-ch09-q13",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "ත්‍රිකෝණයක කෝණ 50°, 50° හා 80° නම් එය සමද්විපාද ත්‍රිකෝණයකි.",
+   "promptEn": "A triangle with angles 50°, 50° and 80° is isosceles.",
+   "correct": 0,
+   "explanation": "සමාන කෝණ දෙකක් ඇති නිසා සමාන පාද දෙකක් ඇත.",
+   "explanationEn": "It has two equal angles, so two equal sides.",
+   "learningOutcome": "Use the converse"
+  },
+  {
+   "key": "g10-ch09-q14",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "සමද්විපාද ත්‍රිකෝණයක ශීර්ෂ කෝණය 100° නම් එක් පාදම කෝණයක් අංශක කීයද?",
+   "promptEn": "An isosceles triangle has apex angle 100°. Find one base angle.",
+   "answer": "40",
+   "explanation": "(180 − 100) ÷ 2 = 40°.",
+   "explanationEn": "(180 − 100) ÷ 2 = 40°.",
+   "learningOutcome": "Use the isosceles triangle theorem"
+  },
+  {
+   "key": "g10-ch09-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "XY = XZ වන XYZ ත්‍රිකෝණයේ ∠Y = (2a + 10)° හා ∠Z = (3a − 15)° නම් a කීයද?",
+   "promptEn": "In triangle XYZ with XY = XZ, ∠Y = (2a + 10)° and ∠Z = (3a − 15)°. Find a.",
+   "answer": "25",
+   "explanation": "2a + 10 = 3a − 15 → a = 25.",
+   "explanationEn": "2a + 10 = 3a − 15, so a = 25.",
+   "learningOutcome": "Solve problems on isosceles triangles"
+  }
+ ]
+}

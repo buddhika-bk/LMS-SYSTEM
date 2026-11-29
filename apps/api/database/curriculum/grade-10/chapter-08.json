@@ -1,0 +1,227 @@
+{
+ "number": 8,
+ "part": 1,
+ "title": "ත්‍රිකෝණ I",
+ "titleEn": "Triangles I",
+ "outcomes": [
+  "ත්‍රිකෝණයක කෝණ ආශ්‍රිත ප්‍රමේය භාවිතයෙන් අනුමේය සාධනය කිරීම"
+ ],
+ "outcomesEn": [
+  "Prove riders using the theorems on the angles of a triangle"
+ ],
+ "questions": [
+  {
+   "key": "g10-ch08-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "ත්‍රිකෝණයක කෝණ දෙකක් 58° හා 72° නම් තුන්වන කෝණය අංශක කීයද?",
+   "promptEn": "Two angles of a triangle are 58° and 72°. Find the third.",
+   "answer": "50",
+   "explanation": "180 − 130 = 50°.",
+   "explanationEn": "180 − 130 = 50°.",
+   "learningOutcome": "Use the angle sum theorem"
+  },
+  {
+   "key": "g10-ch08-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ත්‍රිකෝණයක බාහිර කෝණයක් 125° ද අභ්‍යන්තර සම්මුඛ කෝණයක් 48° ද නම් අනෙක් අභ්‍යන්තර සම්මුඛ කෝණය අංශක කීයද?",
+   "promptEn": "An exterior angle of a triangle is 125° and one interior opposite angle is 48°. Find the other.",
+   "answer": "77",
+   "explanation": "125 − 48 = 77°.",
+   "explanationEn": "125 − 48 = 77°.",
+   "learningOutcome": "Use the exterior angle theorem"
+  },
+  {
+   "key": "g10-ch08-q03",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ABC ත්‍රිකෝණයේ ∠A : ∠B : ∠C = 1 : 2 : 3 නම් ∠C අංශක කීයද?",
+   "promptEn": "In triangle ABC, ∠A : ∠B : ∠C = 1 : 2 : 3. Find ∠C.",
+   "answer": "90",
+   "explanation": "180 ÷ 6 = 30. ∠C = 90°.",
+   "explanationEn": "180 ÷ 6 = 30, so ∠C = 90°.",
+   "learningOutcome": "Use the angle sum theorem"
+  },
+  {
+   "key": "g10-ch08-q04",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ත්‍රිකෝණයක එක් කෝණයක් අනෙක් කෝණ දෙකේ එකතුවට සමාන නම් එම කෝණය අංශක කීයද?",
+   "promptEn": "One angle of a triangle equals the sum of the other two. How big is that angle?",
+   "answer": "90",
+   "explanation": "x + x = 180 → x = 90°.",
+   "explanationEn": "x + x = 180, so x = 90°.",
+   "learningOutcome": "Prove riders using the angle sum"
+  },
+  {
+   "key": "g10-ch08-q05",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "ත්‍රිකෝණයක බාහිර කෝණය ගැන නිවැරදි ප්‍රමේයය කුමක්ද?",
+   "promptEn": "Which theorem about an exterior angle of a triangle is correct?",
+   "options": [
+    "එය අභ්‍යන්තර සම්මුඛ කෝණ දෙකේ එකතුවට සමාන වේ",
+    "එය 180° කි",
+    "එය බද්ධ අභ්‍යන්තර කෝණයට සමාන වේ",
+    "එය සෑම විටම සුළු කෝණයකි"
+   ],
+   "optionsEn": [
+    "It equals the sum of the two interior opposite angles",
+    "It is 180°",
+    "It equals the adjacent interior angle",
+    "It is always acute"
+   ],
+   "correct": 0,
+   "explanation": "බාහිර කෝණ ප්‍රමේයය.",
+   "explanationEn": "The exterior angle theorem.",
+   "learningOutcome": "Use the exterior angle theorem"
+  },
+  {
+   "key": "g10-ch08-q06",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "ත්‍රිකෝණයක බාහිර කෝණ තුනේ එකතුව කීයද?",
+   "promptEn": "What do the three exterior angles of a triangle add to?",
+   "options": [
+    "360°",
+    "180°",
+    "270°",
+    "540°"
+   ],
+   "optionsEn": [
+    "360°",
+    "180°",
+    "270°",
+    "540°"
+   ],
+   "correct": 0,
+   "explanation": "3 × 180 − 180 = 360°.",
+   "explanationEn": "3 × 180 − 180 = 360°.",
+   "learningOutcome": "Use the exterior angle theorem"
+  },
+  {
+   "key": "g10-ch08-q07",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "ත්‍රිකෝණයක එක් කෝණයක් පමණක් මහා කෝණයක් විය හැක.",
+   "promptEn": "A triangle can have at most one obtuse angle.",
+   "correct": 0,
+   "explanation": "මහා කෝණ දෙකක එකතුව 180° ඉක්මවයි.",
+   "explanationEn": "Two obtuse angles would add to more than 180°.",
+   "learningOutcome": "Prove riders using the angle sum"
+  },
+  {
+   "key": "g10-ch08-q08",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "ඍජුකෝණී ත්‍රිකෝණයක අනෙක් කෝණ දෙකම මහා කෝණ විය හැක.",
+   "promptEn": "In a right-angled triangle, the other two angles can both be obtuse.",
+   "correct": 1,
+   "explanation": "ඒවායේ එකතුව 90° නිසා දෙකම සුළු කෝණ ය.",
+   "explanationEn": "They add to 90°, so both are acute.",
+   "learningOutcome": "Prove riders using the angle sum"
+  },
+  {
+   "key": "g10-ch08-q09",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ත්‍රිකෝණයක කෝණ (2x)°, (3x)° හා (4x)° වේ. x කීයද?",
+   "promptEn": "The angles of a triangle are 2x°, 3x° and 4x°. Find x.",
+   "answer": "20",
+   "explanation": "9x = 180 → x = 20.",
+   "explanationEn": "9x = 180, so x = 20.",
+   "learningOutcome": "Use the angle sum theorem"
+  },
+  {
+   "key": "g10-ch08-q10",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ABC ත්‍රිකෝණයේ BC පාදය D දක්වා දික් කර ඇත. ∠ACD = 3x°, ∠A = x° + 20° හා ∠B = 40° නම් x කීයද?",
+   "promptEn": "In triangle ABC, BC is extended to D. ∠ACD = 3x°, ∠A = x° + 20° and ∠B = 40°. Find x.",
+   "answer": "30",
+   "explanation": "3x = x + 20 + 40 → 2x = 60 → x = 30.",
+   "explanationEn": "3x = x + 20 + 40, so 2x = 60 and x = 30.",
+   "learningOutcome": "Use the exterior angle theorem"
+  },
+  {
+   "key": "g10-ch08-q11",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "ත්‍රිකෝණයක බාහිර කෝණයක් එහි ඕනෑම අභ්‍යන්තර සම්මුඛ කෝණයකට වඩා විශාල වන්නේ ඇයි?",
+   "promptEn": "Why is an exterior angle of a triangle larger than either interior opposite angle?",
+   "options": [
+    "එය ධන කෝණ දෙකක එකතුව නිසා",
+    "එය 180° නිසා",
+    "එය ඍජු කෝණයක් නිසා",
+    "එය අනුපූරක නිසා"
+   ],
+   "optionsEn": [
+    "It is the sum of two positive angles",
+    "It is 180°",
+    "It is a right angle",
+    "It is complementary"
+   ],
+   "correct": 0,
+   "explanation": "බාහිර කෝණය = අභ්‍යන්තර සම්මුඛ කෝණ දෙකේ එකතුව.",
+   "explanationEn": "The exterior angle is the sum of both interior opposite angles.",
+   "learningOutcome": "Prove riders using the exterior angle theorem"
+  },
+  {
+   "key": "g10-ch08-q12",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "ත්‍රිකෝණයක එක් බාහිර කෝණයක් 90° නම් ත්‍රිකෝණය ඍජුකෝණී වේ.",
+   "promptEn": "If one exterior angle of a triangle is 90°, the triangle is right-angled.",
+   "correct": 0,
+   "explanation": "බද්ධ අභ්‍යන්තර කෝණය 180 − 90 = 90°.",
+   "explanationEn": "The adjacent interior angle is 180 − 90 = 90°.",
+   "learningOutcome": "Prove riders using the angle sum"
+  },
+  {
+   "key": "g10-ch08-q13",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "සමපාද ත්‍රිකෝණයක බාහිර කෝණ තුනේ එකතුව අංශක කීයද?",
+   "promptEn": "What is the sum of the three exterior angles of an equilateral triangle, in degrees?",
+   "answer": "360",
+   "explanation": "3 × 120 = 360°.",
+   "explanationEn": "3 × 120 = 360°.",
+   "learningOutcome": "Use the exterior angle theorem"
+  },
+  {
+   "key": "g10-ch08-q14",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "ත්‍රිකෝණයක කෝණ 40°, 60° හා 80° නම් විශාලතම බාහිර කෝණය කීයද?",
+   "promptEn": "A triangle has angles 40°, 60° and 80°. What is its largest exterior angle?",
+   "options": [
+    "140°",
+    "100°",
+    "120°",
+    "180°"
+   ],
+   "optionsEn": [
+    "140°",
+    "100°",
+    "120°",
+    "180°"
+   ],
+   "correct": 0,
+   "explanation": "කුඩාම අභ්‍යන්තර කෝණයට (40°) බද්ධ බාහිර කෝණය 140° විශාලතම වේ.",
+   "explanationEn": "The exterior angle next to the smallest angle (40°) is the largest: 140°.",
+   "learningOutcome": "Use the exterior angle theorem"
+  },
+  {
+   "key": "g10-ch08-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ABC ත්‍රිකෝණයේ ∠B = ∠C හා බාහිර කෝණය ∠ACD = 115° නම් ∠A අංශක කීයද?",
+   "promptEn": "In triangle ABC, ∠B = ∠C and the exterior angle ∠ACD = 115°. Find ∠A.",
+   "answer": "50",
+   "explanation": "∠C = 180 − 115 = 65 = ∠B. ∠A = 115 − 65 = 50°.",
+   "explanationEn": "∠C = 65 = ∠B, so ∠A = 115 − 65 = 50°.",
+   "learningOutcome": "Prove riders using the exterior angle theorem"
+  }
+ ]
+}

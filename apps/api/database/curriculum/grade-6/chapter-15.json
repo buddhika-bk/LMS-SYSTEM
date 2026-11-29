@@ -1,0 +1,219 @@
+{
+ "number": 15,
+ "part": 2,
+ "title": "දිග",
+ "titleEn": "Length",
+ "outcomes": [
+  "දිග මැනීමට භාවිත කරන ඒකක හඳුනා ගැනීම",
+  "දිග මනින විවිධ ඒකක අතර සම්බන්ධය හඳුනා ගැනීම",
+  "සරල රේඛීය තල රූපයක පරිමිතිය සෙවීම"
+ ],
+ "outcomesEn": [
+  "Identify the units that are used to measure length",
+  "Identify the relationship between the different units of measuring length",
+  "Find the perimeter of a rectilinear plane figure"
+ ],
+ "questions": [
+  {
+   "key": "g6-ch15-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "මීටරයක සෙන්ටිමීටර කීයක් තිබේද?",
+   "promptEn": "How many centimetres are there in one metre?",
+   "answer": "100",
+   "explanation": "1 m = 100 cm.",
+   "explanationEn": "1 m = 100 cm.",
+   "learningOutcome": "Know relationships between units of length"
+  },
+  {
+   "key": "g6-ch15-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "සෙන්ටිමීටරයක මිලිමීටර කීයක් තිබේද?",
+   "promptEn": "How many millimetres are there in one centimetre?",
+   "answer": "10",
+   "explanation": "1 cm = 10 mm.",
+   "explanationEn": "1 cm = 10 mm.",
+   "learningOutcome": "Know relationships between units of length"
+  },
+  {
+   "key": "g6-ch15-q03",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "කිලෝමීටරයක මීටර කීයක් තිබේද?",
+   "promptEn": "How many metres are there in one kilometre?",
+   "answer": "1000",
+   "explanation": "1 km = 1000 m.",
+   "explanationEn": "1 km = 1000 m.",
+   "learningOutcome": "Know relationships between units of length"
+  },
+  {
+   "key": "g6-ch15-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "3 m 25 cm සෙන්ටිමීටරවලින් කීයද?",
+   "promptEn": "How many centimetres is 3 m 25 cm?",
+   "answer": "325",
+   "explanation": "3 m = 300 cm. 300 + 25 = 325 cm.",
+   "explanationEn": "3 m = 300 cm, and 300 + 25 = 325 cm.",
+   "learningOutcome": "Convert between units of length"
+  },
+  {
+   "key": "g6-ch15-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "45 mm සෙන්ටිමීටරවලින් කීයද?",
+   "promptEn": "How many centimetres is 45 mm?",
+   "answer": "4.5",
+   "explanation": "10 mm = 1 cm. 45 ÷ 10 = 4.5 cm.",
+   "explanationEn": "10 mm = 1 cm, so 45 ÷ 10 = 4.5 cm.",
+   "learningOutcome": "Convert between units of length"
+  },
+  {
+   "key": "g6-ch15-q06",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "ගම් දෙකක් අතර දුර මැනීමට වඩාත් සුදුසු ඒකකය කුමක්ද?",
+   "promptEn": "Which unit is most suitable for measuring the distance between two villages?",
+   "options": [
+    "කිලෝමීටර",
+    "සෙන්ටිමීටර",
+    "මිලිමීටර",
+    "මීටර"
+   ],
+   "optionsEn": [
+    "Kilometres",
+    "Centimetres",
+    "Millimetres",
+    "Metres"
+   ],
+   "correct": 0,
+   "explanation": "විශාල දුර මැනීමට කිලෝමීටර භාවිත කරයි.",
+   "explanationEn": "Large distances are measured in kilometres.",
+   "learningOutcome": "Choose suitable units of length"
+  },
+  {
+   "key": "g6-ch15-q07",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "පැන්සලක දිග මැනීමට වඩාත් සුදුසු ඒකකය කුමක්ද?",
+   "promptEn": "Which unit is most suitable for measuring the length of a pencil?",
+   "options": [
+    "සෙන්ටිමීටර",
+    "කිලෝමීටර",
+    "මීටර",
+    "ලීටර"
+   ],
+   "optionsEn": [
+    "Centimetres",
+    "Kilometres",
+    "Metres",
+    "Litres"
+   ],
+   "correct": 0,
+   "explanation": "පැන්සලක් වැනි කුඩා දිගක් සෙන්ටිමීටරවලින් මනී.",
+   "explanationEn": "A short length like a pencil is measured in centimetres.",
+   "learningOutcome": "Choose suitable units of length"
+  },
+  {
+   "key": "g6-ch15-q08",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "දිග 7 cm හා පළල 4 cm වන ඍජුකෝණාස්‍රයක පරිමිතිය කීයද? (cm වලින්)",
+   "promptEn": "What is the perimeter of a rectangle 7 cm long and 4 cm wide, in cm?",
+   "answer": "22",
+   "explanation": "පරිමිතිය = 7 + 4 + 7 + 4 = 22 cm.",
+   "explanationEn": "Perimeter = 7 + 4 + 7 + 4 = 22 cm.",
+   "learningOutcome": "Find the perimeter of a rectangle"
+  },
+  {
+   "key": "g6-ch15-q09",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "පාදයක දිග 9 cm වන සමචතුරස්‍රයක පරිමිතිය කීයද? (cm වලින්)",
+   "promptEn": "What is the perimeter of a square with sides of 9 cm, in cm?",
+   "answer": "36",
+   "explanation": "පරිමිතිය = 4 × 9 = 36 cm.",
+   "explanationEn": "Perimeter = 4 × 9 = 36 cm.",
+   "learningOutcome": "Find the perimeter of a square"
+  },
+  {
+   "key": "g6-ch15-q10",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "පාද 5 cm, 6 cm හා 8 cm වන ත්‍රිකෝණයක පරිමිතිය කීයද? (cm වලින්)",
+   "promptEn": "A triangle has sides of 5 cm, 6 cm and 8 cm. What is its perimeter in cm?",
+   "answer": "19",
+   "explanation": "පරිමිතිය = 5 + 6 + 8 = 19 cm.",
+   "explanationEn": "Perimeter = 5 + 6 + 8 = 19 cm.",
+   "learningOutcome": "Find the perimeter of a rectilinear figure"
+  },
+  {
+   "key": "g6-ch15-q11",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "2 km = 2000 m වේ.",
+   "promptEn": "2 km = 2000 m.",
+   "correct": 0,
+   "explanation": "1 km = 1000 m නිසා 2 km = 2000 m.",
+   "explanationEn": "1 km = 1000 m, so 2 km = 2000 m.",
+   "learningOutcome": "Convert between units of length"
+  },
+  {
+   "key": "g6-ch15-q12",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "1 m 5 cm = 150 cm වේ.",
+   "promptEn": "1 m 5 cm = 150 cm.",
+   "correct": 1,
+   "explanation": "1 m 5 cm = 100 cm + 5 cm = 105 cm.",
+   "explanationEn": "1 m 5 cm = 100 cm + 5 cm = 105 cm.",
+   "learningOutcome": "Convert between units of length"
+  },
+  {
+   "key": "g6-ch15-q13",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පරිමිතිය යනු කුමක්ද?",
+   "promptEn": "What is perimeter?",
+   "options": [
+    "තල රූපයක මායිම වටා ඇති මුළු දිග",
+    "තල රූපයක් ආවරණය කරන ඉඩ",
+    "රූපයක පාද ගණන",
+    "රූපයක උස"
+   ],
+   "optionsEn": [
+    "The total length around the boundary of a plane figure",
+    "The space a plane figure covers",
+    "The number of sides of a figure",
+    "The height of a figure"
+   ],
+   "correct": 0,
+   "explanation": "පරිමිතිය යනු මායිම වටා ඇති සියලු පාදවල දිගවල එකතුවයි.",
+   "explanationEn": "Perimeter is the sum of the lengths of all sides around the boundary.",
+   "learningOutcome": "Understand perimeter"
+  },
+  {
+   "key": "g6-ch15-q14",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "දිග 12 m හා පළල 8 m වන ඍජුකෝණාස්‍රාකාර බිම් කැබැල්ලක් වටා එක් වටයක් වැටක් ගැසීමට අවශ්‍ය කම්බි දිග කීයද? (m වලින්)",
+   "promptEn": "A rectangular plot is 12 m long and 8 m wide. How many metres of wire are needed to go once around it?",
+   "answer": "40",
+   "explanation": "පරිමිතිය = 12 + 8 + 12 + 8 = 40 m.",
+   "explanationEn": "Perimeter = 12 + 8 + 12 + 8 = 40 m.",
+   "learningOutcome": "Solve problems using perimeter"
+  },
+  {
+   "key": "g6-ch15-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "පරිමිතිය 28 cm වන සමචතුරස්‍රයක එක් පාදයක දිග කීයද? (cm වලින්)",
+   "promptEn": "A square has a perimeter of 28 cm. How long is one side in cm?",
+   "answer": "7",
+   "explanation": "පාද හතර සමාන නිසා 28 ÷ 4 = 7 cm.",
+   "explanationEn": "The four sides are equal, so 28 ÷ 4 = 7 cm.",
+   "learningOutcome": "Solve problems using perimeter"
+  }
+ ]
+}

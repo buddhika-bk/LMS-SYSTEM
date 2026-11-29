@@ -1,0 +1,229 @@
+{
+ "number": 2,
+ "part": 1,
+ "title": "දර්ශක හා ලඝුගණක I",
+ "titleEn": "Indices and Logarithms I",
+ "outcomes": [
+  "දර්ශක හා ලඝුගණක නීති භාවිතයෙන් බල හා මූල ඇතුළත් ප්‍රකාශන සුළු කිරීම",
+  "දර්ශක හා ලඝුගණක ආශ්‍රිත සමීකරණ විසඳීම"
+ ],
+ "outcomesEn": [
+  "Simplify expressions with powers and roots using the laws of indices and logarithms",
+  "Solve equations involving indices and logarithms"
+ ],
+ "questions": [
+  {
+   "key": "g11-ch02-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "2⁵ හි අගය කීයද?",
+   "promptEn": "What is 2⁵?",
+   "answer": "32",
+   "explanation": "2 × 2 × 2 × 2 × 2 = 32.",
+   "explanationEn": "2 × 2 × 2 × 2 × 2 = 32.",
+   "learningOutcome": "Use indices"
+  },
+  {
+   "key": "g11-ch02-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "16^(1/2) හි අගය කීයද?",
+   "promptEn": "What is 16^(1/2)?",
+   "answer": "4",
+   "explanation": "√16 = 4.",
+   "explanationEn": "√16 = 4.",
+   "learningOutcome": "Use fractional indices"
+  },
+  {
+   "key": "g11-ch02-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "8^(2/3) හි අගය කීයද?",
+   "promptEn": "What is 8^(2/3)?",
+   "answer": "4",
+   "explanation": "(∛8)² = 2² = 4.",
+   "explanationEn": "(∛8)² = 2² = 4.",
+   "learningOutcome": "Use fractional indices"
+  },
+  {
+   "key": "g11-ch02-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "27^(−1/3) හි අගය භාගයක් ලෙස කුමක්ද?",
+   "promptEn": "What is 27^(−1/3) as a fraction?",
+   "answer": "1/3",
+   "explanation": "1 ÷ ∛27 = 1/3.",
+   "explanationEn": "1 ÷ ∛27 = 1/3.",
+   "learningOutcome": "Use negative indices"
+  },
+  {
+   "key": "g11-ch02-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "2ˣ = 64 නම් x කීයද?",
+   "promptEn": "If 2ˣ = 64, find x.",
+   "answer": "6",
+   "explanation": "2⁶ = 64.",
+   "explanationEn": "2⁶ = 64.",
+   "learningOutcome": "Solve index equations"
+  },
+  {
+   "key": "g11-ch02-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "3^(x + 1) = 81 නම් x කීයද?",
+   "promptEn": "If 3^(x + 1) = 81, find x.",
+   "answer": "3",
+   "explanation": "81 = 3⁴ → x + 1 = 4.",
+   "explanationEn": "81 = 3⁴, so x + 1 = 4.",
+   "learningOutcome": "Solve index equations"
+  },
+  {
+   "key": "g11-ch02-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "log₂ x = 5 නම් x කීයද?",
+   "promptEn": "If log₂ x = 5, find x.",
+   "answer": "32",
+   "explanation": "x = 2⁵.",
+   "explanationEn": "x = 2⁵.",
+   "learningOutcome": "Solve log equations"
+  },
+  {
+   "key": "g11-ch02-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "lg x + lg 4 = 2 නම් x කීයද?",
+   "promptEn": "If lg x + lg 4 = 2, find x.",
+   "answer": "25",
+   "explanation": "lg 4x = 2 → 4x = 100 → x = 25.",
+   "explanationEn": "lg 4x = 2, so 4x = 100 and x = 25.",
+   "learningOutcome": "Solve log equations"
+  },
+  {
+   "key": "g11-ch02-q09",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "a³ × a⁴ සුළු කළ විට කුමක්ද?",
+   "promptEn": "Simplify a³ × a⁴.",
+   "options": [
+    "a⁷",
+    "a¹²",
+    "a",
+    "2a⁷"
+   ],
+   "optionsEn": [
+    "a⁷",
+    "a¹²",
+    "a",
+    "2a⁷"
+   ],
+   "correct": 0,
+   "explanation": "දර්ශක එකතු කරයි.",
+   "explanationEn": "Add the indices.",
+   "learningOutcome": "Use the laws of indices"
+  },
+  {
+   "key": "g11-ch02-q10",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "(a²)³ සුළු කළ විට කුමක්ද?",
+   "promptEn": "Simplify (a²)³.",
+   "options": [
+    "a⁶",
+    "a⁵",
+    "a⁸",
+    "3a²"
+   ],
+   "optionsEn": [
+    "a⁶",
+    "a⁵",
+    "a⁸",
+    "3a²"
+   ],
+   "correct": 0,
+   "explanation": "දර්ශක ගුණ කරයි.",
+   "explanationEn": "Multiply the indices.",
+   "learningOutcome": "Use the laws of indices"
+  },
+  {
+   "key": "g11-ch02-q11",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "log₃ 81 හි අගය කීයද?",
+   "promptEn": "What is log₃ 81?",
+   "options": [
+    "4",
+    "3",
+    "27",
+    "9"
+   ],
+   "optionsEn": [
+    "4",
+    "3",
+    "27",
+    "9"
+   ],
+   "correct": 0,
+   "explanation": "3⁴ = 81.",
+   "explanationEn": "3⁴ = 81.",
+   "learningOutcome": "Find logarithms"
+  },
+  {
+   "key": "g11-ch02-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "logₐ a හි අගය කීයද? (a > 0, a ≠ 1)",
+   "promptEn": "What is logₐ a? (a > 0, a ≠ 1)",
+   "options": [
+    "1",
+    "0",
+    "a",
+    "ලබා ගත නොහැක"
+   ],
+   "optionsEn": [
+    "1",
+    "0",
+    "a",
+    "It cannot be found"
+   ],
+   "correct": 0,
+   "explanation": "a¹ = a.",
+   "explanationEn": "a¹ = a.",
+   "learningOutcome": "Find logarithms"
+  },
+  {
+   "key": "g11-ch02-q13",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "a⁰ = 1 වේ (a ≠ 0).",
+   "promptEn": "a⁰ = 1 (a ≠ 0).",
+   "correct": 0,
+   "explanation": "ශුන්‍ය දර්ශකය.",
+   "explanationEn": "The zero index law.",
+   "learningOutcome": "Use the laws of indices"
+  },
+  {
+   "key": "g11-ch02-q14",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "a⁻² = −a² වේ.",
+   "promptEn": "a⁻² = −a².",
+   "correct": 1,
+   "explanation": "a⁻² = 1/a².",
+   "explanationEn": "a⁻² = 1/a².",
+   "learningOutcome": "Use negative indices"
+  },
+  {
+   "key": "g11-ch02-q15",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "log₂ 8 + log₂ 4 = log₂ 32 වේ.",
+   "promptEn": "log₂ 8 + log₂ 4 = log₂ 32.",
+   "correct": 0,
+   "explanation": "3 + 2 = 5 = log₂ 32.",
+   "explanationEn": "3 + 2 = 5 = log₂ 32.",
+   "learningOutcome": "Use the laws of logarithms"
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "number": 14,
+ "part": 1,
+ "title": "භාග II",
+ "titleEn": "Fractions II",
+ "outcomes": [
+  "පූර්ණ සංඛ්‍යාවක හා භාගයක පරස්පරය ලිවීම",
+  "භාගයක් පූර්ණ සංඛ්‍යාවකින් හා පූර්ණ සංඛ්‍යාවක් භාගයකින් බෙදීම",
+  "භාගයක් භාගයකින් හා මිශ්‍ර සංඛ්‍යා ඇතුළත් බෙදීම්"
+ ],
+ "outcomesEn": [
+  "Write the reciprocal of a whole number and of a fraction",
+  "Divide a fraction by a whole number and a whole number by a fraction",
+  "Divide fractions, including mixed numbers"
+ ],
+ "questions": [
+  {
+   "key": "g8-ch14-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "3/7 හි පරස්පරය කුමක්ද?",
+   "promptEn": "What is the reciprocal of 3/7?",
+   "options": [
+    "7/3",
+    "3/7",
+    "−3/7",
+    "1/7"
+   ],
+   "optionsEn": [
+    "7/3",
+    "3/7",
+    "−3/7",
+    "1/7"
+   ],
+   "correct": 0,
+   "explanation": "ලවය හා හරය මාරු කරයි: 7/3.",
+   "explanationEn": "Swap the numerator and denominator: 7/3.",
+   "learningOutcome": "Write reciprocals"
+  },
+  {
+   "key": "g8-ch14-q02",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "5 හි පරස්පරය කුමක්ද?",
+   "promptEn": "What is the reciprocal of 5?",
+   "options": [
+    "1/5",
+    "5",
+    "−5",
+    "5/5"
+   ],
+   "optionsEn": [
+    "1/5",
+    "5",
+    "−5",
+    "5/5"
+   ],
+   "correct": 0,
+   "explanation": "5 = 5/1 → පරස්පරය 1/5.",
+   "explanationEn": "5 = 5/1, so its reciprocal is 1/5.",
+   "learningOutcome": "Write reciprocals"
+  },
+  {
+   "key": "g8-ch14-q03",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "3/4 ÷ 3 හි අගය සොයන්න.",
+   "promptEn": "Find 3/4 ÷ 3.",
+   "answer": "1/4",
+   "explanation": "3/4 × 1/3 = 1/4.",
+   "explanationEn": "3/4 × 1/3 = 1/4.",
+   "learningOutcome": "Divide a fraction by a whole number"
+  },
+  {
+   "key": "g8-ch14-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "6 ÷ 2/3 හි අගය සොයන්න.",
+   "promptEn": "Find 6 ÷ 2/3.",
+   "answer": "9",
+   "explanation": "6 × 3/2 = 9.",
+   "explanationEn": "6 × 3/2 = 9.",
+   "learningOutcome": "Divide a whole number by a fraction"
+  },
+  {
+   "key": "g8-ch14-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "2/5 ÷ 4/15 හි අගය සොයන්න.",
+   "promptEn": "Find 2/5 ÷ 4/15.",
+   "answer": "3/2",
+   "explanation": "2/5 × 15/4 = 30/20 = 3/2.",
+   "explanationEn": "2/5 × 15/4 = 30/20 = 3/2.",
+   "learningOutcome": "Divide a fraction by a fraction"
+  },
+  {
+   "key": "g8-ch14-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "5/6 ÷ 5/12 හි අගය සොයන්න.",
+   "promptEn": "Find 5/6 ÷ 5/12.",
+   "answer": "2",
+   "explanation": "5/6 × 12/5 = 2.",
+   "explanationEn": "5/6 × 12/5 = 2.",
+   "learningOutcome": "Divide a fraction by a fraction"
+  },
+  {
+   "key": "g8-ch14-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "4 ÷ 1 1/3 හි අගය සොයන්න.",
+   "promptEn": "Find 4 ÷ 1 1/3.",
+   "answer": "3",
+   "explanation": "4 ÷ 4/3 = 4 × 3/4 = 3.",
+   "explanationEn": "4 ÷ 4/3 = 4 × 3/4 = 3.",
+   "learningOutcome": "Divide a whole number by a mixed number"
+  },
+  {
+   "key": "g8-ch14-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "2 1/2 ÷ 1 1/4 හි අගය සොයන්න.",
+   "promptEn": "Find 2 1/2 ÷ 1 1/4.",
+   "answer": "2",
+   "explanation": "5/2 ÷ 5/4 = 5/2 × 4/5 = 2.",
+   "explanationEn": "5/2 ÷ 5/4 = 5/2 × 4/5 = 2.",
+   "learningOutcome": "Divide a mixed number by a mixed number"
+  },
+  {
+   "key": "g8-ch14-q09",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "සංඛ්‍යාවක් හා එහි පරස්පරයේ ගුණිතය 1 වේ.",
+   "promptEn": "A number multiplied by its reciprocal gives 1.",
+   "correct": 0,
+   "explanation": "උදා: 3/7 × 7/3 = 1.",
+   "explanationEn": "For example 3/7 × 7/3 = 1.",
+   "learningOutcome": "Write reciprocals"
+  },
+  {
+   "key": "g8-ch14-q10",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "1/2 ÷ 1/4 = 1/8 වේ.",
+   "promptEn": "1/2 ÷ 1/4 = 1/8.",
+   "correct": 1,
+   "explanation": "1/2 × 4/1 = 2.",
+   "explanationEn": "1/2 × 4/1 = 2.",
+   "learningOutcome": "Divide a fraction by a fraction"
+  },
+  {
+   "key": "g8-ch14-q11",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ලීටර 6 ක ජූස්, 3/4 l බෝතල්වලට පිරවූ විට බෝතල් කීයක් අවශ්‍යද?",
+   "promptEn": "6 litres of juice is poured into bottles of 3/4 l. How many bottles are needed?",
+   "answer": "8",
+   "explanation": "6 ÷ 3/4 = 6 × 4/3 = 8.",
+   "explanationEn": "6 ÷ 3/4 = 6 × 4/3 = 8.",
+   "learningOutcome": "Divide a whole number by a fraction"
+  },
+  {
+   "key": "g8-ch14-q12",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "3 1/3 ÷ 5 හි අගය කුමක්ද?",
+   "promptEn": "What is 3 1/3 ÷ 5?",
+   "options": [
+    "2/3",
+    "16 2/3",
+    "1/3",
+    "3/5"
+   ],
+   "optionsEn": [
+    "2/3",
+    "16 2/3",
+    "1/3",
+    "3/5"
+   ],
+   "correct": 0,
+   "explanation": "10/3 × 1/5 = 10/15 = 2/3.",
+   "explanationEn": "10/3 × 1/5 = 10/15 = 2/3.",
+   "learningOutcome": "Divide a mixed number by a whole number"
+  },
+  {
+   "key": "g8-ch14-q13",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "3/4 ÷ 1 1/2 හි අගය කුමක්ද?",
+   "promptEn": "What is 3/4 ÷ 1 1/2?",
+   "options": [
+    "1/2",
+    "9/8",
+    "2",
+    "3/8"
+   ],
+   "optionsEn": [
+    "1/2",
+    "9/8",
+    "2",
+    "3/8"
+   ],
+   "correct": 0,
+   "explanation": "3/4 × 2/3 = 6/12 = 1/2.",
+   "explanationEn": "3/4 × 2/3 = 6/12 = 1/2.",
+   "learningOutcome": "Divide a fraction by a mixed number"
+  },
+  {
+   "key": "g8-ch14-q14",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "රිබන් 7 1/2 m ක් 1 1/4 m බැගින් කැබලිවලට කැපූ විට කැබලි කීයක් ලැබේද?",
+   "promptEn": "A 7 1/2 m ribbon is cut into pieces of 1 1/4 m. How many pieces are there?",
+   "answer": "6",
+   "explanation": "15/2 ÷ 5/4 = 15/2 × 4/5 = 6.",
+   "explanationEn": "15/2 ÷ 5/4 = 15/2 × 4/5 = 6.",
+   "learningOutcome": "Divide mixed numbers"
+  },
+  {
+   "key": "g8-ch14-q15",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "සංඛ්‍යාවක් 1 ට අඩු භාගයකින් බෙදූ විට පිළිතුර එම සංඛ්‍යාවට වඩා විශාල වේ.",
+   "promptEn": "Dividing a number by a fraction less than 1 gives an answer larger than the number.",
+   "correct": 0,
+   "explanation": "උදා: 6 ÷ 1/2 = 12.",
+   "explanationEn": "For example 6 ÷ 1/2 = 12.",
+   "learningOutcome": "Divide by a fraction"
+  }
+ ]
+}

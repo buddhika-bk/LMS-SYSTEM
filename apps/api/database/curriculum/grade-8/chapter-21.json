@@ -1,0 +1,243 @@
+{
+ "number": 21,
+ "part": 2,
+ "title": "කාලය",
+ "titleEn": "Time",
+ "outcomes": [
+  "පෘථිවියේ විවිධ ස්ථානවල එකම මොහොතේ වේලාව වෙනස් වීමට හේතුව අවබෝධ කර ගැනීම",
+  "කාල කලාප භාවිතයෙන් ස්ථානයක සම්මත වේලාව ගණනය කිරීම",
+  "ජාත්‍යන්තර දින රේඛාව හා එය හරහා දිනය වෙනස් වීම හඳුනා ගැනීම"
+ ],
+ "outcomesEn": [
+  "Understand why the time differs at two places on earth at the same instant",
+  "Calculate the standard time at a location using time zones",
+  "Identify the International Date Line and the change of date across it"
+ ],
+ "questions": [
+  {
+   "key": "g8-ch21-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "පෘථිවිය තම අක්ෂය වටා එක් වරක් භ්‍රමණය වීමට පැය කීයක් ගනීද?",
+   "promptEn": "How many hours does the earth take to rotate once on its axis?",
+   "answer": "24",
+   "explanation": "පෘථිවිය පැය 24 කින් 360° ක් භ්‍රමණය වේ.",
+   "explanationEn": "The earth turns 360° in 24 hours.",
+   "learningOutcome": "Understand differences in time"
+  },
+  {
+   "key": "g8-ch21-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "පෘථිවිය පැයකට අංශක කීයක් භ්‍රමණය වේද?",
+   "promptEn": "Through how many degrees does the earth rotate in one hour?",
+   "answer": "15",
+   "explanation": "360° ÷ 24 = 15°.",
+   "explanationEn": "360° ÷ 24 = 15°.",
+   "learningOutcome": "Understand time zones"
+  },
+  {
+   "key": "g8-ch21-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "දේශාංශ 1° ක වෙනසකට අනුරූප කාල වෙනස මිනිත්තු කීයද?",
+   "promptEn": "How many minutes of time difference correspond to 1° of longitude?",
+   "answer": "4",
+   "explanation": "15° = මිනිත්තු 60. 1° = මිනිත්තු 4.",
+   "explanationEn": "15° = 60 minutes, so 1° = 4 minutes.",
+   "learningOutcome": "Understand time zones"
+  },
+  {
+   "key": "g8-ch21-q04",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "පෘථිවිය බටහිර සිට නැගෙනහිරට භ්‍රමණය වන නිසා හිරු මුලින්ම උදා වන්නේ කුමන දිශාවේ රටවලටද?",
+   "promptEn": "Since the earth rotates from west to east, in which direction's countries does the sun rise first?",
+   "options": [
+    "නැගෙනහිර",
+    "බටහිර",
+    "උතුර",
+    "දකුණ"
+   ],
+   "optionsEn": [
+    "East",
+    "West",
+    "North",
+    "South"
+   ],
+   "correct": 0,
+   "explanation": "නැගෙනහිරින් ඇති ස්ථාන මුලින්ම හිරු දකී. එබැවින් ඒවායේ වේලාව ඉදිරියෙන් ඇත.",
+   "explanationEn": "Places further east see the sun first, so their clocks are ahead.",
+   "learningOutcome": "Understand differences in time"
+  },
+  {
+   "key": "g8-ch21-q05",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "ශ්‍රී ලංකාවේ සම්මත වේලාව ග්‍රිනිච් මධ්‍යම වේලාවට (GMT) වඩා කොපමණ ඉදිරියෙන්ද?",
+   "promptEn": "How far ahead of Greenwich Mean Time (GMT) is Sri Lanka's standard time?",
+   "options": [
+    "පැය 5 මිනිත්තු 30",
+    "පැය 5",
+    "පැය 6",
+    "පැය 4 මිනිත්තු 30"
+   ],
+   "optionsEn": [
+    "5 hours 30 minutes",
+    "5 hours",
+    "6 hours",
+    "4 hours 30 minutes"
+   ],
+   "correct": 0,
+   "explanation": "ශ්‍රී ලංකාව GMT + 5:30 කාල කලාපයේ ඇත.",
+   "explanationEn": "Sri Lanka is in the GMT + 5:30 time zone.",
+   "learningOutcome": "Calculate standard time using time zones"
+  },
+  {
+   "key": "g8-ch21-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ලන්ඩනයේ (GMT) වේලාව 06:00 වන විට ශ්‍රී ලංකාවේ (GMT + 5:30) වේලාව පැයවලින් කීයද? (උදා: 11:30 → 11.5)",
+   "promptEn": "When it is 06:00 in London (GMT), what time is it in Sri Lanka (GMT + 5:30)? Give hours as a decimal (e.g. 11:30 → 11.5).",
+   "answer": "11.5",
+   "explanation": "06:00 + 5:30 = 11:30 = 11.5 පැය.",
+   "explanationEn": "06:00 + 5:30 = 11:30, that is 11.5 hours.",
+   "learningOutcome": "Calculate standard time using time zones"
+  },
+  {
+   "key": "g8-ch21-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "GMT + 3 කාල කලාපයේ ස්ථානයක වේලාව 14:00 නම්, GMT + 8 කාල කලාපයේ ස්ථානයක වේලාව පැයවලින් කීයද?",
+   "promptEn": "It is 14:00 in a place at GMT + 3. What hour is it in a place at GMT + 8?",
+   "answer": "19",
+   "explanation": "වෙනස පැය 5 යි. 14 + 5 = 19:00.",
+   "explanationEn": "The difference is 5 hours: 14 + 5 = 19:00.",
+   "learningOutcome": "Calculate standard time using time zones"
+  },
+  {
+   "key": "g8-ch21-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "GMT + 5:30 (ශ්‍රී ලංකාව) වේලාව 20:00 නම් GMT වේලාව පැයවලින් කීයද? (දශමයක් ලෙස)",
+   "promptEn": "It is 20:00 in Sri Lanka (GMT + 5:30). What is the GMT time in hours, as a decimal?",
+   "answer": "14.5",
+   "explanation": "20:00 − 5:30 = 14:30 = 14.5.",
+   "explanationEn": "20:00 − 5:30 = 14:30 = 14.5.",
+   "learningOutcome": "Calculate standard time using time zones"
+  },
+  {
+   "key": "g8-ch21-q09",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "එක් කාල කලාපයක් දේශාංශ 15° කින් වට වේ.",
+   "promptEn": "One time zone is bounded by lines of longitude 15° apart.",
+   "correct": 0,
+   "explanation": "පැයකට 15° නිසා කාල කලාපයක පළල 15° කි.",
+   "explanationEn": "The earth turns 15° per hour, so a time zone is 15° wide.",
+   "learningOutcome": "Understand time zones"
+  },
+  {
+   "key": "g8-ch21-q10",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "ස්ථානයක් බටහිරට යන විට එහි වේලාව ඉදිරියට යයි.",
+   "promptEn": "As you go west, the local time gets later.",
+   "correct": 1,
+   "explanation": "බටහිරට යන විට වේලාව පසුපසට (කලින්) යයි. නැගෙනහිරට යන විට ඉදිරියට යයි.",
+   "explanationEn": "Going west the time gets earlier; going east it gets later.",
+   "learningOutcome": "Understand differences in time"
+  },
+  {
+   "key": "g8-ch21-q11",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "ජාත්‍යන්තර දින රේඛාව පිහිටා ඇත්තේ ආසන්න වශයෙන් කුමන දේශාංශය දිගේද?",
+   "promptEn": "Along which line of longitude does the International Date Line roughly run?",
+   "options": [
+    "180°",
+    "0°",
+    "90°",
+    "45°"
+   ],
+   "optionsEn": [
+    "180°",
+    "0°",
+    "90°",
+    "45°"
+   ],
+   "correct": 0,
+   "explanation": "දින රේඛාව 180° දේශාංශය ආසන්නයේ පිහිටයි. 0° ග්‍රිනිච් ප්‍රධාන මධ්‍යාහ්න රේඛාවයි.",
+   "explanationEn": "The Date Line is near 180°; 0° is the Greenwich prime meridian.",
+   "learningOutcome": "Identify the International Date Line"
+  },
+  {
+   "key": "g8-ch21-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "ජාත්‍යන්තර දින රේඛාව බටහිර සිට නැගෙනහිරට (ආසියාව සිට ඇමරිකාව දෙසට) තරණය කළ විට දිනයට කුමක් සිදු වේද?",
+   "promptEn": "Crossing the International Date Line from west to east (Asia towards America), what happens to the date?",
+   "options": [
+    "දිනයක් අඩු වේ (පසුපසට යයි)",
+    "දිනයක් වැඩි වේ",
+    "වෙනසක් නැත",
+    "පැයක් පමණක් වෙනස් වේ"
+   ],
+   "optionsEn": [
+    "The date goes back one day",
+    "The date goes forward one day",
+    "No change",
+    "Only one hour changes"
+   ],
+   "correct": 0,
+   "explanation": "බටහිර සිට නැගෙනහිරට තරණය කළ විට දිනය එක් දිනයකින් පසුපසට යයි.",
+   "explanationEn": "Crossing west to east, the date goes back by one day.",
+   "learningOutcome": "Identify the change of date across the Date Line"
+  },
+  {
+   "key": "g8-ch21-q13",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "ජාත්‍යන්තර දින රේඛාව නැගෙනහිර සිට බටහිරට තරණය කළ විට දිනයක් ඉදිරියට යයි.",
+   "promptEn": "Crossing the International Date Line from east to west moves the date forward one day.",
+   "correct": 0,
+   "explanation": "නැගෙනහිර සිට බටහිරට තරණය කළ විට දිනයට දිනයක් එකතු වේ.",
+   "explanationEn": "Crossing east to west adds a day.",
+   "learningOutcome": "Identify the change of date across the Date Line"
+  },
+  {
+   "key": "g8-ch21-q14",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "දේශාංශ 30° කින් වෙන් වූ ස්ථාන දෙකක් අතර කාල වෙනස පැය කීයද?",
+   "promptEn": "How many hours of time difference are there between two places 30° of longitude apart?",
+   "answer": "2",
+   "explanation": "30 ÷ 15 = 2.",
+   "explanationEn": "30 ÷ 15 = 2.",
+   "learningOutcome": "Understand time zones"
+  },
+  {
+   "key": "g8-ch21-q15",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "ග්‍රිනිච් මධ්‍යම වේලාව (GMT) මනින්නේ කුමන දේශාංශය ඇසුරෙන්ද?",
+   "promptEn": "Greenwich Mean Time (GMT) is based on which line of longitude?",
+   "options": [
+    "0° (ප්‍රධාන මධ්‍යාහ්න රේඛාව)",
+    "180°",
+    "90° නැගෙනහිර",
+    "90° බටහිර"
+   ],
+   "optionsEn": [
+    "0° (the prime meridian)",
+    "180°",
+    "90° East",
+    "90° West"
+   ],
+   "correct": 0,
+   "explanation": "ග්‍රිනිච් හරහා යන 0° දේශාංශය ප්‍රධාන මධ්‍යාහ්න රේඛාවයි.",
+   "explanationEn": "The 0° line through Greenwich is the prime meridian.",
+   "learningOutcome": "Understand time zones"
+  }
+ ]
+}

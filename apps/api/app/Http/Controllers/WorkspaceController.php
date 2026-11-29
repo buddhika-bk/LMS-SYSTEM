@@ -102,7 +102,7 @@ class WorkspaceController
                 ]) : [],
             'preferences' => ['inApp' => (bool) ($preferences?->in_app ?? true), 'email' => (bool) ($preferences?->email ?? false)],
             'notifications' => Notifications::recent($user->id),
-            'features' => ['game' => (bool) config('learning.game_enabled') && ! $parent],
+            'features' => ['game' => \App\Domain\Game\GameRollout::enabledFor($user->institution_id) && ! $parent],
             'stats' => [
                 ...Progress::summary($final), 'assigned' => $assignments->count(),
                 'streak' => self::streak($final), 'studyMinutes' => null,

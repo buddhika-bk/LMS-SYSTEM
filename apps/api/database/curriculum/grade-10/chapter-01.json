@@ -1,0 +1,229 @@
+{
+ "number": 1,
+ "part": 1,
+ "title": "පරිමිතිය",
+ "titleEn": "Perimeter",
+ "outcomes": [
+  "වෘත්තයක කේන්ද්‍රික ඛණ්ඩයක පරිමිතිය සෙවීම",
+  "කේන්ද්‍රික ඛණ්ඩ අඩංගු තල රූපවල පරිමිතිය ආශ්‍රිත ගැටලු විසඳීම"
+ ],
+ "outcomesEn": [
+  "Find the perimeter of a sector of a circle",
+  "Solve problems on the perimeter of plane figures containing sectors"
+ ],
+ "questions": [
+  {
+   "key": "g10-ch01-q01",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "අරය 7 cm හා කේන්ද්‍ර කෝණය 90° වන කේන්ද්‍රික ඛණ්ඩයක චාප දිග කීයද? (π = 22/7, cm)",
+   "promptEn": "A sector has radius 7 cm and centre angle 90°. Find its arc length. (π = 22/7, cm)",
+   "answer": "11",
+   "explanation": "90/360 × 2 × 22/7 × 7 = 11 cm.",
+   "explanationEn": "90/360 × 2 × 22/7 × 7 = 11 cm.",
+   "learningOutcome": "Find the arc length of a sector"
+  },
+  {
+   "key": "g10-ch01-q02",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "අරය 7 cm හා කේන්ද්‍ර කෝණය 90° වන කේන්ද්‍රික ඛණ්ඩයක පරිමිතිය කීයද? (π = 22/7, cm)",
+   "promptEn": "A sector has radius 7 cm and centre angle 90°. Find its perimeter. (π = 22/7, cm)",
+   "answer": "25",
+   "explanation": "චාපය 11 + අරයන් 2 × 7 = 25 cm.",
+   "explanationEn": "Arc 11 + two radii 2 × 7 = 25 cm.",
+   "learningOutcome": "Find the perimeter of a sector"
+  },
+  {
+   "key": "g10-ch01-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "අරය 14 cm හා කේන්ද්‍ර කෝණය 180° වන කේන්ද්‍රික ඛණ්ඩයක චාප දිග කීයද? (π = 22/7, cm)",
+   "promptEn": "A sector has radius 14 cm and centre angle 180°. Find its arc length. (π = 22/7, cm)",
+   "answer": "44",
+   "explanation": "1/2 × 2 × 22/7 × 14 = 44 cm.",
+   "explanationEn": "1/2 × 2 × 22/7 × 14 = 44 cm.",
+   "learningOutcome": "Find the arc length of a sector"
+  },
+  {
+   "key": "g10-ch01-q04",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "අරය 21 cm හා කේන්ද්‍ර කෝණය 60° වන කේන්ද්‍රික ඛණ්ඩයක පරිමිතිය කීයද? (π = 22/7, cm)",
+   "promptEn": "A sector has radius 21 cm and centre angle 60°. Find its perimeter. (π = 22/7, cm)",
+   "answer": "64",
+   "explanation": "චාපය 60/360 × 132 = 22. පරිමිතිය 22 + 42 = 64 cm.",
+   "explanationEn": "Arc = 60/360 × 132 = 22, so perimeter = 22 + 42 = 64 cm.",
+   "learningOutcome": "Find the perimeter of a sector"
+  },
+  {
+   "key": "g10-ch01-q05",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "අරය 14 cm හා කේන්ද්‍ර කෝණය 45° වන කේන්ද්‍රික ඛණ්ඩයක චාප දිග කීයද? (π = 22/7, cm)",
+   "promptEn": "A sector has radius 14 cm and centre angle 45°. Find its arc length. (π = 22/7, cm)",
+   "answer": "11",
+   "explanation": "45/360 × 88 = 11 cm.",
+   "explanationEn": "45/360 × 88 = 11 cm.",
+   "learningOutcome": "Find the arc length of a sector"
+  },
+  {
+   "key": "g10-ch01-q06",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "කේන්ද්‍ර කෝණය θ හා අරය r වන කේන්ද්‍රික ඛණ්ඩයක චාප දිග සඳහා සූත්‍රය කුමක්ද?",
+   "promptEn": "What is the formula for the arc length of a sector with centre angle θ and radius r?",
+   "options": [
+    "θ/360 × 2πr",
+    "θ/360 × πr²",
+    "θ × r",
+    "2πr/θ"
+   ],
+   "optionsEn": [
+    "θ/360 × 2πr",
+    "θ/360 × πr²",
+    "θ × r",
+    "2πr/θ"
+   ],
+   "correct": 0,
+   "explanation": "චාපය පරිධියේ θ/360 භාගයකි.",
+   "explanationEn": "The arc is θ/360 of the circumference.",
+   "learningOutcome": "Find the arc length of a sector"
+  },
+  {
+   "key": "g10-ch01-q07",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "කේන්ද්‍රික ඛණ්ඩයක පරිමිතිය සෙවීමට චාප දිගට එකතු කළ යුත්තේ කුමක්ද?",
+   "promptEn": "To find a sector's perimeter, what must be added to the arc length?",
+   "options": [
+    "අරයන් දෙක",
+    "විෂ්කම්භය පමණක්",
+    "එක් අරයක්",
+    "කිසිවක් නැත"
+   ],
+   "optionsEn": [
+    "Two radii",
+    "Only the diameter",
+    "One radius",
+    "Nothing"
+   ],
+   "correct": 0,
+   "explanation": "කේන්ද්‍රික ඛණ්ඩය අරයන් දෙකකින් හා චාපයකින් වට වේ.",
+   "explanationEn": "A sector is bounded by two radii and an arc.",
+   "learningOutcome": "Find the perimeter of a sector"
+  },
+  {
+   "key": "g10-ch01-q08",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "අර්ධ වෘත්තයක් යනු කේන්ද්‍ර කෝණය 180° වන කේන්ද්‍රික ඛණ්ඩයකි.",
+   "promptEn": "A semicircle is a sector with centre angle 180°.",
+   "correct": 0,
+   "explanation": "විෂ්කම්භයෙන් වෘත්තය දෙකට බෙදේ.",
+   "explanationEn": "A diameter splits the circle in two.",
+   "learningOutcome": "Find the perimeter of a sector"
+  },
+  {
+   "key": "g10-ch01-q09",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "අරය 7 cm වන වෘත්ත හතරෙන් එකක (කේන්ද්‍ර කෝණය 90°) පරිමිතිය 11 cm වේ.",
+   "promptEn": "The perimeter of a quarter circle of radius 7 cm is 11 cm.",
+   "correct": 1,
+   "explanation": "11 cm චාප දිග පමණි. පරිමිතිය 11 + 14 = 25 cm.",
+   "explanationEn": "11 cm is only the arc; the perimeter is 11 + 14 = 25 cm.",
+   "learningOutcome": "Find the perimeter of a sector"
+  },
+  {
+   "key": "g10-ch01-q10",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "14 cm × 14 cm සමචතුරස්‍රයක එක් පාදයක් මත (පිටතට) අර්ධ වෘත්තයක් ඇඳ ඇත. සංයුක්ත රූපයේ පරිමිතිය කීයද? (π = 22/7, cm)",
+   "promptEn": "A semicircle is drawn outward on one side of a 14 cm × 14 cm square. Find the perimeter of the figure. (π = 22/7, cm)",
+   "answer": "64",
+   "explanation": "සමචතුරස්‍ර පාද 3 × 14 = 42 + අර්ධ චාපය 22 = 64 cm.",
+   "explanationEn": "Three square sides 42 + semicircular arc 22 = 64 cm.",
+   "learningOutcome": "Solve problems on perimeters with sectors"
+  },
+  {
+   "key": "g10-ch01-q11",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "චාප දිග 22 cm හා අරය 21 cm වන කේන්ද්‍රික ඛණ්ඩයක කේන්ද්‍ර කෝණය කීයද? (π = 22/7)",
+   "promptEn": "A sector has arc length 22 cm and radius 21 cm. What is its centre angle? (π = 22/7)",
+   "options": [
+    "60°",
+    "90°",
+    "30°",
+    "120°"
+   ],
+   "optionsEn": [
+    "60°",
+    "90°",
+    "30°",
+    "120°"
+   ],
+   "correct": 0,
+   "explanation": "පරිධිය 132. 22/132 × 360 = 60°.",
+   "explanationEn": "Circumference 132, so 22/132 × 360 = 60°.",
+   "learningOutcome": "Solve problems on perimeters with sectors"
+  },
+  {
+   "key": "g10-ch01-q12",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "අරය 35 cm හා කේන්ද්‍ර කෝණය 72° වන කේන්ද්‍රික ඛණ්ඩයක චාප දිග කීයද? (π = 22/7, cm)",
+   "promptEn": "A sector has radius 35 cm and centre angle 72°. Find its arc length. (π = 22/7, cm)",
+   "answer": "44",
+   "explanation": "72/360 × 220 = 44 cm.",
+   "explanationEn": "72/360 × 220 = 44 cm.",
+   "learningOutcome": "Find the arc length of a sector"
+  },
+  {
+   "key": "g10-ch01-q13",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "කේන්ද්‍ර කෝණය දෙගුණ කළ විට (අරය එලෙසම) චාප දිග ද දෙගුණ වේ.",
+   "promptEn": "Doubling the centre angle (same radius) doubles the arc length.",
+   "correct": 0,
+   "explanation": "චාප දිග θ ට අනුලෝමව සමානුපාතිකයි.",
+   "explanationEn": "Arc length is directly proportional to θ.",
+   "learningOutcome": "Find the arc length of a sector"
+  },
+  {
+   "key": "g10-ch01-q14",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "අරය 7 cm වන වෘත්ත කාල හතරක් (එක් එක් 90°) එකට තබා සම්පූර්ණ වෘත්තයක් සෑදූ විට පරිධිය කීයද? (π = 22/7, cm)",
+   "promptEn": "Four quarter circles of radius 7 cm are put together to make a full circle. What is the circumference? (π = 22/7, cm)",
+   "answer": "44",
+   "explanation": "4 × 11 = 44 cm.",
+   "explanationEn": "4 × 11 = 44 cm.",
+   "learningOutcome": "Find the arc length of a sector"
+  },
+  {
+   "key": "g10-ch01-q15",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "කේන්ද්‍රික ඛණ්ඩයක් වට කරන රේඛා මොනවාද?",
+   "promptEn": "Which lines bound a sector?",
+   "options": [
+    "අරයන් දෙකක් හා චාපයක්",
+    "ජ්‍යායක් හා චාපයක්",
+    "විෂ්කම්භ දෙකක්",
+    "ස්පර්ශක දෙකක්"
+   ],
+   "optionsEn": [
+    "Two radii and an arc",
+    "A chord and an arc",
+    "Two diameters",
+    "Two tangents"
+   ],
+   "correct": 0,
+   "explanation": "ජ්‍යායක් හා චාපයකින් වට වන්නේ වෘත්ත ඛණ්ඩයයි.",
+   "explanationEn": "A chord and an arc bound a segment, not a sector.",
+   "learningOutcome": "Find the perimeter of a sector"
+  }
+ ]
+}

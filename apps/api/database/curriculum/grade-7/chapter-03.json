@@ -1,0 +1,217 @@
+{
+ "number": 3,
+ "part": 1,
+ "title": "පූර්ණ සංඛ්‍යා මත ගණිත කර්ම",
+ "titleEn": "Operations on Whole Numbers",
+ "outcomes": [
+  "සංඛ්‍යාත්මක ප්‍රකාශන සුළු කිරීමේදී භාවිත කරන සම්මුතිය හඳුනා ගැනීම",
+  "පූර්ණ සංඛ්‍යා ඇතුළත් සංඛ්‍යාත්මක ප්‍රකාශන සුළු කිරීම"
+ ],
+ "outcomesEn": [
+  "Identify the convention used in simplifying numerical expressions",
+  "Simplify numerical expressions consisting of whole numbers"
+ ],
+ "questions": [
+  {
+   "key": "g7-ch03-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "8 + 4 × 3 හි අගය සොයන්න.",
+   "promptEn": "Find the value of 8 + 4 × 3.",
+   "answer": "20",
+   "explanation": "පළමුව ගුණ කිරීම: 4 × 3 = 12. ඉන්පසු 8 + 12 = 20.",
+   "explanationEn": "Multiply first: 4 × 3 = 12. Then 8 + 12 = 20.",
+   "learningOutcome": "Simplify numerical expressions"
+  },
+  {
+   "key": "g7-ch03-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "20 − 12 ÷ 4 හි අගය සොයන්න.",
+   "promptEn": "Find the value of 20 − 12 ÷ 4.",
+   "answer": "17",
+   "explanation": "පළමුව බෙදීම: 12 ÷ 4 = 3. ඉන්පසු 20 − 3 = 17.",
+   "explanationEn": "Divide first: 12 ÷ 4 = 3. Then 20 − 3 = 17.",
+   "learningOutcome": "Simplify numerical expressions"
+  },
+  {
+   "key": "g7-ch03-q03",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "(8 + 4) × 3 හි අගය සොයන්න.",
+   "promptEn": "Find the value of (8 + 4) × 3.",
+   "answer": "36",
+   "explanation": "වරහන් තුළ ඇති දේ මුලින්: 8 + 4 = 12. 12 × 3 = 36.",
+   "explanationEn": "Brackets first: 8 + 4 = 12. 12 × 3 = 36.",
+   "learningOutcome": "Simplify expressions with brackets"
+  },
+  {
+   "key": "g7-ch03-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "30 − 10 + 5 හි අගය සොයන්න.",
+   "promptEn": "Find the value of 30 − 10 + 5.",
+   "answer": "25",
+   "explanation": "එකතු කිරීම හා අඩු කිරීම පමණක් ඇති විට වමේ සිට දකුණට: 30 − 10 = 20, 20 + 5 = 25.",
+   "explanationEn": "With only addition and subtraction, work left to right: 30 − 10 = 20, then 20 + 5 = 25.",
+   "learningOutcome": "Use the convention for simplifying"
+  },
+  {
+   "key": "g7-ch03-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "48 ÷ 6 × 2 හි අගය සොයන්න.",
+   "promptEn": "Find the value of 48 ÷ 6 × 2.",
+   "answer": "16",
+   "explanation": "ගුණ කිරීම හා බෙදීම පමණක් ඇති විට වමේ සිට දකුණට: 48 ÷ 6 = 8, 8 × 2 = 16.",
+   "explanationEn": "With only multiplication and division, work left to right: 48 ÷ 6 = 8, then 8 × 2 = 16.",
+   "learningOutcome": "Use the convention for simplifying"
+  },
+  {
+   "key": "g7-ch03-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "5 × 6 − 4 × 3 හි අගය සොයන්න.",
+   "promptEn": "Find the value of 5 × 6 − 4 × 3.",
+   "answer": "18",
+   "explanation": "5 × 6 = 30, 4 × 3 = 12. 30 − 12 = 18.",
+   "explanationEn": "5 × 6 = 30 and 4 × 3 = 12, so 30 − 12 = 18.",
+   "learningOutcome": "Simplify numerical expressions"
+  },
+  {
+   "key": "g7-ch03-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "50 − (6 + 4) × 3 හි අගය සොයන්න.",
+   "promptEn": "Find the value of 50 − (6 + 4) × 3.",
+   "answer": "20",
+   "explanation": "වරහන: 6 + 4 = 10. ගුණ කිරීම: 10 × 3 = 30. 50 − 30 = 20.",
+   "explanationEn": "Brackets: 6 + 4 = 10. Multiply: 10 × 3 = 30. Then 50 − 30 = 20.",
+   "learningOutcome": "Simplify expressions with brackets"
+  },
+  {
+   "key": "g7-ch03-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "36 ÷ (3 + 6) + 7 හි අගය සොයන්න.",
+   "promptEn": "Find the value of 36 ÷ (3 + 6) + 7.",
+   "answer": "11",
+   "explanation": "වරහන: 3 + 6 = 9. 36 ÷ 9 = 4. 4 + 7 = 11.",
+   "explanationEn": "Brackets: 3 + 6 = 9. 36 ÷ 9 = 4. 4 + 7 = 11.",
+   "learningOutcome": "Simplify expressions with brackets"
+  },
+  {
+   "key": "g7-ch03-q09",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "6 + 2 × 5 සුළු කිරීමේදී මුලින්ම කළ යුත්තේ කුමක්ද?",
+   "promptEn": "In 6 + 2 × 5, which operation is done first?",
+   "options": [
+    "2 × 5",
+    "6 + 2",
+    "6 × 5",
+    "6 + 5"
+   ],
+   "optionsEn": [
+    "2 × 5",
+    "6 + 2",
+    "6 × 5",
+    "6 + 5"
+   ],
+   "correct": 0,
+   "explanation": "ගුණ කිරීම හා බෙදීම, එකතු කිරීමට හා අඩු කිරීමට පෙර කරයි.",
+   "explanationEn": "Multiplication and division are done before addition and subtraction.",
+   "learningOutcome": "Identify the convention for simplifying"
+  },
+  {
+   "key": "g7-ch03-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "10 − 2 × 3 = 24 වේ.",
+   "promptEn": "10 − 2 × 3 = 24.",
+   "correct": 1,
+   "explanation": "2 × 3 = 6 මුලින් කළ යුතුය. 10 − 6 = 4. (10 − 2) × 3 = 24 වන්නේ වරහන් ඇත්නම් පමණි.",
+   "explanationEn": "Do 2 × 3 = 6 first, so 10 − 6 = 4. The answer 24 needs brackets: (10 − 2) × 3.",
+   "learningOutcome": "Use the convention for simplifying"
+  },
+  {
+   "key": "g7-ch03-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "24 ÷ 4 ÷ 2 = 3 වේ.",
+   "promptEn": "24 ÷ 4 ÷ 2 = 3.",
+   "correct": 0,
+   "explanation": "වමේ සිට දකුණට: 24 ÷ 4 = 6, 6 ÷ 2 = 3.",
+   "explanationEn": "Left to right: 24 ÷ 4 = 6, then 6 ÷ 2 = 3.",
+   "learningOutcome": "Use the convention for simplifying"
+  },
+  {
+   "key": "g7-ch03-q12",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "7 + 3 × (5 − 2) හි අගය කීයද?",
+   "promptEn": "What is the value of 7 + 3 × (5 − 2)?",
+   "options": [
+    "16",
+    "30",
+    "20",
+    "12"
+   ],
+   "optionsEn": [
+    "16",
+    "30",
+    "20",
+    "12"
+   ],
+   "correct": 0,
+   "explanation": "වරහන 3, ගුණ කිරීම 3 × 3 = 9, 7 + 9 = 16.",
+   "explanationEn": "Brackets 3, multiply 3 × 3 = 9, then 7 + 9 = 16.",
+   "learningOutcome": "Simplify expressions with brackets"
+  },
+  {
+   "key": "g7-ch03-q13",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "අම්මා රුපියල් 40 බැගින් වූ පොත් 3 ක් ද රුපියල් 15 බැගින් වූ පෑන් 2 ක් ද මිල දී ගත්තාය. ඇය වියදම් කළ මුළු මුදල කීයද? (40 × 3 + 15 × 2)",
+   "promptEn": "Mother bought 3 books at Rs. 40 each and 2 pens at Rs. 15 each. How much did she spend? (40 × 3 + 15 × 2)",
+   "answer": "150",
+   "explanation": "40 × 3 = 120, 15 × 2 = 30. 120 + 30 = 150.",
+   "explanationEn": "40 × 3 = 120 and 15 × 2 = 30, so 120 + 30 = 150.",
+   "learningOutcome": "Simplify numerical expressions"
+  },
+  {
+   "key": "g7-ch03-q14",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "12 − 4 + 2 හි අගය කීයද?",
+   "promptEn": "What is the value of 12 − 4 + 2?",
+   "options": [
+    "10",
+    "6",
+    "14",
+    "8"
+   ],
+   "optionsEn": [
+    "10",
+    "6",
+    "14",
+    "8"
+   ],
+   "correct": 0,
+   "explanation": "වමේ සිට දකුණට: 12 − 4 = 8, 8 + 2 = 10. (4 + 2 මුලින් කළොත් ලැබෙන 6 වැරදියි.)",
+   "explanationEn": "Left to right: 12 − 4 = 8, then 8 + 2 = 10. (Doing 4 + 2 first to get 6 is wrong.)",
+   "learningOutcome": "Use the convention for simplifying"
+  },
+  {
+   "key": "g7-ch03-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "(15 − 3) ÷ 4 × (2 + 1) හි අගය සොයන්න.",
+   "promptEn": "Find the value of (15 − 3) ÷ 4 × (2 + 1).",
+   "answer": "9",
+   "explanation": "වරහන්: 12 හා 3. 12 ÷ 4 = 3, 3 × 3 = 9.",
+   "explanationEn": "Brackets give 12 and 3. 12 ÷ 4 = 3, then 3 × 3 = 9.",
+   "learningOutcome": "Simplify expressions with brackets"
+  }
+ ]
+}

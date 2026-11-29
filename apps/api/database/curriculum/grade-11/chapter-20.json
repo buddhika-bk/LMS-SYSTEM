@@ -1,0 +1,253 @@
+{
+ "number": 20,
+ "part": 3,
+ "title": "අසමානතා",
+ "titleEn": "Inequalities",
+ "outcomes": [
+  "ax + b ≥ cx + d ආකාරයේ අසමානතා විසඳා විසඳුම් සංඛ්‍යා රේඛාවක නිරූපණය",
+  "එදිනෙදා ගැටලු අසමානතා ලෙස ප්‍රකාශ කර විසඳීම"
+ ],
+ "outcomesEn": [
+  "Solve inequalities of the form ax + b ≥ cx + d and show the solutions on a number line",
+  "Express everyday problems as inequalities and solve them"
+ ],
+ "questions": [
+  {
+   "key": "g11-ch20-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "3x + 2 > x + 8 විසඳූ විට කුමක්ද?",
+   "promptEn": "Solve 3x + 2 > x + 8.",
+   "options": [
+    "x > 3",
+    "x > 5",
+    "x < 3",
+    "x > 2"
+   ],
+   "optionsEn": [
+    "x > 3",
+    "x > 5",
+    "x < 3",
+    "x > 2"
+   ],
+   "correct": 0,
+   "explanation": "2x > 6 → x > 3.",
+   "explanationEn": "2x > 6, so x > 3.",
+   "learningOutcome": "Solve linear inequalities"
+  },
+  {
+   "key": "g11-ch20-q02",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "5x − 4 ≤ 2x + 5 විසඳූ විට කුමක්ද?",
+   "promptEn": "Solve 5x − 4 ≤ 2x + 5.",
+   "options": [
+    "x ≤ 3",
+    "x ≥ 3",
+    "x ≤ 1/3",
+    "x ≤ 9"
+   ],
+   "optionsEn": [
+    "x ≤ 3",
+    "x ≥ 3",
+    "x ≤ 1/3",
+    "x ≤ 9"
+   ],
+   "correct": 0,
+   "explanation": "3x ≤ 9 → x ≤ 3.",
+   "explanationEn": "3x ≤ 9, so x ≤ 3.",
+   "learningOutcome": "Solve linear inequalities"
+  },
+  {
+   "key": "g11-ch20-q03",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "2x + 7 ≥ 5x − 2 විසඳූ විට කුමක්ද?",
+   "promptEn": "Solve 2x + 7 ≥ 5x − 2.",
+   "options": [
+    "x ≤ 3",
+    "x ≥ 3",
+    "x ≤ −3",
+    "x ≥ −3"
+   ],
+   "optionsEn": [
+    "x ≤ 3",
+    "x ≥ 3",
+    "x ≤ −3",
+    "x ≥ −3"
+   ],
+   "correct": 0,
+   "explanation": "9 ≥ 3x → x ≤ 3.",
+   "explanationEn": "9 ≥ 3x, so x ≤ 3.",
+   "learningOutcome": "Solve linear inequalities"
+  },
+  {
+   "key": "g11-ch20-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "4x − 1 < 2x + 9 තෘප්ත කරන විශාලතම නිඛිලය කුමක්ද?",
+   "promptEn": "What is the largest integer satisfying 4x − 1 < 2x + 9?",
+   "answer": "4",
+   "explanation": "2x < 10 → x < 5.",
+   "explanationEn": "2x < 10, so x < 5.",
+   "learningOutcome": "Find integer solutions"
+  },
+  {
+   "key": "g11-ch20-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "3(x − 2) ≥ x + 4 තෘප්ත කරන කුඩාම නිඛිලය කුමක්ද?",
+   "promptEn": "What is the smallest integer satisfying 3(x − 2) ≥ x + 4?",
+   "answer": "5",
+   "explanation": "3x − 6 ≥ x + 4 → 2x ≥ 10 → x ≥ 5.",
+   "explanationEn": "3x − 6 ≥ x + 4, so 2x ≥ 10 and x ≥ 5.",
+   "learningOutcome": "Find integer solutions"
+  },
+  {
+   "key": "g11-ch20-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "x + 3 < 3x − 5 තෘප්ත කරන කුඩාම නිඛිලය කුමක්ද?",
+   "promptEn": "What is the smallest integer satisfying x + 3 < 3x − 5?",
+   "answer": "5",
+   "explanation": "8 < 2x → x > 4.",
+   "explanationEn": "8 < 2x, so x > 4.",
+   "learningOutcome": "Find integer solutions"
+  },
+  {
+   "key": "g11-ch20-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "පොතක මිල රු. 120 කි. රු. 1 000 ට නොවැඩි මුදලකින් මිලදී ගත හැකි උපරිම පොත් ගණන කීයද?",
+   "promptEn": "A book costs Rs. 120. What is the most books you can buy with no more than Rs. 1 000?",
+   "answer": "8",
+   "explanation": "120x ≤ 1000 → x ≤ 8.33 → 8.",
+   "explanationEn": "120x ≤ 1000, so x ≤ 8.33, giving 8.",
+   "learningOutcome": "Solve everyday problems with inequalities"
+  },
+  {
+   "key": "g11-ch20-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "බසයක ආසන 45 කි. ළමුන් 200 ක් රැගෙන යාමට අවම බස් ගණන කීයද?",
+   "promptEn": "A bus seats 45. What is the least number of buses needed for 200 children?",
+   "answer": "5",
+   "explanation": "45n ≥ 200 → n ≥ 4.44 → 5.",
+   "explanationEn": "45n ≥ 200, so n ≥ 4.44, giving 5.",
+   "learningOutcome": "Solve everyday problems with inequalities"
+  },
+  {
+   "key": "g11-ch20-q09",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "2 − x > −3 තෘප්ත කරන විශාලතම නිඛිලය කුමක්ද?",
+   "promptEn": "What is the largest integer satisfying 2 − x > −3?",
+   "answer": "4",
+   "explanation": "−x > −5 → x < 5.",
+   "explanationEn": "−x > −5, so x < 5.",
+   "learningOutcome": "Find integer solutions"
+  },
+  {
+   "key": "g11-ch20-q10",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "x > 2 සංඛ්‍යා රේඛාවේ නිරූපණය කිරීමේදී 2 හි යොදන්නේ කුමක්ද?",
+   "promptEn": "When showing x > 2 on a number line, what is drawn at 2?",
+   "options": [
+    "හිස් කවයක්",
+    "පිරුණු කවයක්",
+    "ඊතලයක් පමණි",
+    "කිසිවක් නැත"
+   ],
+   "optionsEn": [
+    "An open circle",
+    "A filled circle",
+    "Only an arrow",
+    "Nothing"
+   ],
+   "correct": 0,
+   "explanation": "2 ඇතුළත් නොවන නිසා හිස් කවයක්.",
+   "explanationEn": "2 is not included, so an open circle.",
+   "learningOutcome": "Show solutions on a number line"
+  },
+  {
+   "key": "g11-ch20-q11",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "\"x ට 5 ක් එකතු කළ විට 12 ට වඩා අඩු වේ\" යන්න අසමානතාවක් ලෙස කුමක්ද?",
+   "promptEn": "Write \"5 added to x is less than 12\" as an inequality.",
+   "options": [
+    "x + 5 < 12",
+    "x + 5 > 12",
+    "5x < 12",
+    "x − 5 < 12"
+   ],
+   "optionsEn": [
+    "x + 5 < 12",
+    "x + 5 > 12",
+    "5x < 12",
+    "x − 5 < 12"
+   ],
+   "correct": 0,
+   "explanation": "\"අඩු\" → <.",
+   "explanationEn": "\"Less than\" means <.",
+   "learningOutcome": "Express problems as inequalities"
+  },
+  {
+   "key": "g11-ch20-q12",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "අසමානතාවක දෙපැත්තටම එකම සංඛ්‍යාවක් එකතු කළ විට ලකුණ වෙනස් නොවේ.",
+   "promptEn": "Adding the same number to both sides of an inequality keeps the sign.",
+   "correct": 0,
+   "explanation": "එකතු කිරීම ලකුණට බලපාන්නේ නැත.",
+   "explanationEn": "Adding does not affect the sign.",
+   "learningOutcome": "Solve linear inequalities"
+  },
+  {
+   "key": "g11-ch20-q13",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "අසමානතාවක දෙපැත්තම සෘණ සංඛ්‍යාවකින් ගුණ කළ විට ලකුණ වෙනස් නොවේ.",
+   "promptEn": "Multiplying both sides of an inequality by a negative number keeps the sign.",
+   "correct": 1,
+   "explanation": "ලකුණ මාරු වේ.",
+   "explanationEn": "The sign reverses.",
+   "learningOutcome": "Solve linear inequalities"
+  },
+  {
+   "key": "g11-ch20-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "x = 3 යන්න 2x + 1 ≥ 7 අසමානතාව තෘප්ත කරයි.",
+   "promptEn": "x = 3 satisfies 2x + 1 ≥ 7.",
+   "correct": 0,
+   "explanation": "7 ≥ 7.",
+   "explanationEn": "7 ≥ 7.",
+   "learningOutcome": "Solve linear inequalities"
+  },
+  {
+   "key": "g11-ch20-q15",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "x ≤ −1 සංඛ්‍යා රේඛාවේ ඊතලය යොමු වන්නේ කුමන පැත්තටද?",
+   "promptEn": "On a number line, which way does the arrow point for x ≤ −1?",
+   "options": [
+    "වමට, −1 හි පිරුණු කවයකින්",
+    "දකුණට, −1 හි පිරුණු කවයකින්",
+    "වමට, හිස් කවයකින්",
+    "දකුණට, හිස් කවයකින්"
+   ],
+   "optionsEn": [
+    "Left, with a filled circle at −1",
+    "Right, with a filled circle at −1",
+    "Left, with an open circle",
+    "Right, with an open circle"
+   ],
+   "correct": 0,
+   "explanation": "≤ නිසා −1 ඇතුළත්; කුඩා අගයන් වමට.",
+   "explanationEn": "≤ includes −1, and smaller values lie to the left.",
+   "learningOutcome": "Show solutions on a number line"
+  }
+ ]
+}

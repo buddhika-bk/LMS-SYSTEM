@@ -1,0 +1,267 @@
+{
+ "number": 28,
+ "part": 2,
+ "title": "ටෙසලාකරණය",
+ "titleEn": "Tessellation",
+ "outcomes": [
+  "ටෙසලාකරණය යනු කුමක්දැයි අවබෝධ කර ගැනීම",
+  "ශුද්ධ ටෙසලාකරණ හා අර්ධ ශුද්ධ ටෙසලාකරණ හඳුනා ගැනීම",
+  "ටෙසලාකරණ නිර්මාණය කිරීම"
+ ],
+ "outcomesEn": [
+  "Understand what tessellation is",
+  "Identify pure tessellations and semi-pure tessellations",
+  "Create tessellations"
+ ],
+ "questions": [
+  {
+   "key": "g7-ch28-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "තල රූප හිඩැස් හෝ අතිච්ඡාදන නොමැතිව පෘෂ්ඨයක් පුරා නැවත නැවත යෙදීම හඳුන්වන්නේ කෙසේද?",
+   "promptEn": "What is covering a surface with repeated plane figures, with no gaps or overlaps, called?",
+   "options": [
+    "ටෙසලාකරණය",
+    "සමමිතිය",
+    "පරිමාණ රූපය",
+    "ජාලය"
+   ],
+   "optionsEn": [
+    "Tessellation",
+    "Symmetry",
+    "Scale diagram",
+    "Net"
+   ],
+   "correct": 0,
+   "explanation": "හිඩැස් හා අතිච්ඡාදන නැතිව රූප යෙදීම ටෙසලාකරණයයි.",
+   "explanationEn": "Fitting shapes together with no gaps or overlaps is tessellation.",
+   "learningOutcome": "Understand what tessellation is"
+  },
+  {
+   "key": "g7-ch28-q02",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "එක් වර්ගයක සවිධි බහුඅස්‍රයක් පමණක් භාවිත කර සාදන ටෙසලාකරණයක් හඳුන්වන්නේ කෙසේද?",
+   "promptEn": "What is a tessellation made with only one kind of regular polygon called?",
+   "options": [
+    "ශුද්ධ ටෙසලාකරණය",
+    "අර්ධ ශුද්ධ ටෙසලාකරණය",
+    "අවතල ටෙසලාකරණය",
+    "ජාලය"
+   ],
+   "optionsEn": [
+    "Pure tessellation",
+    "Semi-pure tessellation",
+    "Concave tessellation",
+    "Net"
+   ],
+   "correct": 0,
+   "explanation": "එක් සවිධි බහුඅස්‍රයක් පමණක් ඇති ටෙසලාකරණය ශුද්ධ වේ.",
+   "explanationEn": "A tessellation using a single regular polygon is pure.",
+   "learningOutcome": "Identify pure tessellations"
+  },
+  {
+   "key": "g7-ch28-q03",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "සවිධි බහුඅස්‍ර වර්ග දෙකක් හෝ වැඩි ගණනක් භාවිත කර සාදන ටෙසලාකරණයක් හඳුන්වන්නේ කෙසේද?",
+   "promptEn": "What is a tessellation made with two or more kinds of regular polygons called?",
+   "options": [
+    "අර්ධ ශුද්ධ ටෙසලාකරණය",
+    "ශුද්ධ ටෙසලාකරණය",
+    "සමමිතික රූපය",
+    "පරිමාණ රූපය"
+   ],
+   "optionsEn": [
+    "Semi-pure tessellation",
+    "Pure tessellation",
+    "Symmetric figure",
+    "Scale diagram"
+   ],
+   "correct": 0,
+   "explanation": "සවිධි බහුඅස්‍ර වර්ග කිහිපයක් ඇති ටෙසලාකරණය අර්ධ ශුද්ධ වේ.",
+   "explanationEn": "A tessellation using several kinds of regular polygons is semi-pure.",
+   "learningOutcome": "Identify semi-pure tessellations"
+  },
+  {
+   "key": "g7-ch28-q04",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පහත දැක්වෙන සවිධි බහුඅස්‍ර අතරින් තනිවම ශුද්ධ ටෙසලාකරණයක් සෑදිය නොහැක්කේ කුමකටද?",
+   "promptEn": "Which regular polygon cannot make a pure tessellation on its own?",
+   "options": [
+    "සවිධි පංචාස්‍රය",
+    "සමපාද ත්‍රිකෝණය",
+    "සමචතුරස්‍රය",
+    "සවිධි ෂඩස්‍රය"
+   ],
+   "optionsEn": [
+    "Regular pentagon",
+    "Equilateral triangle",
+    "Square",
+    "Regular hexagon"
+   ],
+   "correct": 0,
+   "explanation": "සවිධි පංචාස්‍රයක කෝණය 108° කි. 360° ට 108° හරියටම නොබෙදෙන නිසා හිඩැස් ඇතිවේ.",
+   "explanationEn": "Each angle of a regular pentagon is 108°, which does not divide 360° exactly, so gaps appear.",
+   "learningOutcome": "Identify pure tessellations"
+  },
+  {
+   "key": "g7-ch28-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "සමපාද ත්‍රිකෝණ පමණක් ඇති ශුද්ධ ටෙසලාකරණයක එක් ශීර්ෂයක් වටා හමු වන ත්‍රිකෝණ කීයද?",
+   "promptEn": "In a pure tessellation of equilateral triangles, how many triangles meet at each vertex?",
+   "answer": "6",
+   "explanation": "360° ÷ 60° = 6.",
+   "explanationEn": "360° ÷ 60° = 6.",
+   "learningOutcome": "Identify pure tessellations"
+  },
+  {
+   "key": "g7-ch28-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "සමචතුරස්‍ර පමණක් ඇති ශුද්ධ ටෙසලාකරණයක එක් ශීර්ෂයක් වටා හමු වන සමචතුරස්‍ර කීයද?",
+   "promptEn": "In a pure tessellation of squares, how many squares meet at each vertex?",
+   "answer": "4",
+   "explanation": "360° ÷ 90° = 4.",
+   "explanationEn": "360° ÷ 90° = 4.",
+   "learningOutcome": "Identify pure tessellations"
+  },
+  {
+   "key": "g7-ch28-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "සවිධි ෂඩස්‍ර පමණක් ඇති ශුද්ධ ටෙසලාකරණයක එක් ශීර්ෂයක් වටා හමු වන ෂඩස්‍ර කීයද? (සවිධි ෂඩස්‍රයක කෝණය 120°)",
+   "promptEn": "In a pure tessellation of regular hexagons, how many hexagons meet at each vertex? (Each angle is 120°.)",
+   "answer": "3",
+   "explanation": "360° ÷ 120° = 3.",
+   "explanationEn": "360° ÷ 120° = 3.",
+   "learningOutcome": "Identify pure tessellations"
+  },
+  {
+   "key": "g7-ch28-q08",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "ටෙසලාකරණයක රූප අතර හිඩැස් නොතිබිය යුතුය.",
+   "promptEn": "A tessellation must have no gaps between the shapes.",
+   "correct": 0,
+   "explanation": "හිඩැස් හෝ අතිච්ඡාදන නොමැතිවීම ටෙසලාකරණයක ලක්ෂණයයි.",
+   "explanationEn": "Having no gaps or overlaps is what makes a tessellation.",
+   "learningOutcome": "Understand what tessellation is"
+  },
+  {
+   "key": "g7-ch28-q09",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "වෘත්ත පමණක් භාවිතයෙන් හිඩැස් නැති ටෙසලාකරණයක් සෑදිය හැක.",
+   "promptEn": "A tessellation with no gaps can be made using circles only.",
+   "correct": 1,
+   "explanation": "වෘත්ත එකට තැබූ විට ඒවා අතර හිඩැස් ඉතිරි වේ.",
+   "explanationEn": "Circles placed together always leave gaps between them.",
+   "learningOutcome": "Understand what tessellation is"
+  },
+  {
+   "key": "g7-ch28-q10",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "බිත්ති ටයිල් හෝ මී වදයක සෛල ටෙසලාකරණයට උදාහරණ වේ. මී වදයක සෛලවල හැඩය කුමක්ද?",
+   "promptEn": "Wall tiles and honeycombs are examples of tessellation. What shape are honeycomb cells?",
+   "options": [
+    "සවිධි ෂඩස්‍රය",
+    "සමචතුරස්‍රය",
+    "වෘත්තය",
+    "සවිධි පංචාස්‍රය"
+   ],
+   "optionsEn": [
+    "Regular hexagon",
+    "Square",
+    "Circle",
+    "Regular pentagon"
+   ],
+   "correct": 0,
+   "explanation": "මී වදයක සෛල ෂඩස්‍රාකාර වන අතර හිඩැස් නොමැතිව එකට ගැළපේ.",
+   "explanationEn": "Honeycomb cells are hexagons that fit together without gaps.",
+   "learningOutcome": "Identify tessellations in the environment"
+  },
+  {
+   "key": "g7-ch28-q11",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "සමචතුරස්‍ර හා සමපාද ත්‍රිකෝණ එකට භාවිත කර සාදන ටෙසලාකරණයක් කුමන වර්ගයේද?",
+   "promptEn": "A tessellation made with both squares and equilateral triangles is which type?",
+   "options": [
+    "අර්ධ ශුද්ධ",
+    "ශුද්ධ",
+    "ටෙසලාකරණයක් නොවේ",
+    "අවතල"
+   ],
+   "optionsEn": [
+    "Semi-pure",
+    "Pure",
+    "Not a tessellation",
+    "Concave"
+   ],
+   "correct": 0,
+   "explanation": "සවිධි බහුඅස්‍ර වර්ග දෙකක් ඇති නිසා අර්ධ ශුද්ධ ටෙසලාකරණයකි.",
+   "explanationEn": "It uses two kinds of regular polygons, so it is semi-pure.",
+   "learningOutcome": "Identify semi-pure tessellations"
+  },
+  {
+   "key": "g7-ch28-q12",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "ටෙසලාකරණයක එක් ශීර්ෂයක් වටා හමු වන කෝණවල එකතුව 360° විය යුතුය.",
+   "promptEn": "The angles meeting at a vertex of a tessellation must add up to 360°.",
+   "correct": 0,
+   "explanation": "ශීර්ෂයක් වටා සම්පූර්ණ භ්‍රමණයක් 360° නිසා හිඩැස් නොවීමට කෝණ එකතුව 360° විය යුතුය.",
+   "explanationEn": "A full turn around a vertex is 360°, so the angles must total 360° to leave no gap.",
+   "learningOutcome": "Understand what tessellation is"
+  },
+  {
+   "key": "g7-ch28-q13",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "සමචතුරස්‍ර 2 ක් හා සමපාද ත්‍රිකෝණ කීයක් එක් ශීර්ෂයක් වටා හමු වුවහොත් කෝණ එකතුව 360° වේද?",
+   "promptEn": "If 2 squares meet at a vertex, how many equilateral triangles are needed there to make 360°?",
+   "answer": "3",
+   "explanation": "2 × 90° = 180°. ඉතිරි 180° ÷ 60° = 3.",
+   "explanationEn": "2 × 90° = 180°, and the remaining 180° ÷ 60° = 3.",
+   "learningOutcome": "Create tessellations"
+  },
+  {
+   "key": "g7-ch28-q14",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "පහත දැක්වෙන ඒවා අතරින් ටෙසලාකරණයක් දැකිය හැක්කේ කුමක් මතද?",
+   "promptEn": "Where can you see a tessellation?",
+   "options": [
+    "ටයිල් එළූ බිමක",
+    "වලාකුළක",
+    "ගලක් මත",
+    "ගංගාවක"
+   ],
+   "optionsEn": [
+    "A tiled floor",
+    "A cloud",
+    "A stone",
+    "A river"
+   ],
+   "correct": 0,
+   "explanation": "ටයිල් එළූ බිමක ටයිල් හිඩැස් නැතිව නැවත නැවත යෙදී ඇත.",
+   "explanationEn": "On a tiled floor the tiles repeat with no gaps.",
+   "learningOutcome": "Identify tessellations in the environment"
+  },
+  {
+   "key": "g7-ch28-q15",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "සමචතුරස්‍ර පමණක් භාවිතයෙන් සාදන ටෙසලාකරණයක් ශුද්ධ ටෙසලාකරණයකි.",
+   "promptEn": "A tessellation made using only squares is a pure tessellation.",
+   "correct": 0,
+   "explanation": "එක් සවිධි බහුඅස්‍ර වර්ගයක් පමණක් ඇත.",
+   "explanationEn": "It uses only one kind of regular polygon.",
+   "learningOutcome": "Identify pure tessellations"
+  }
+ ]
+}

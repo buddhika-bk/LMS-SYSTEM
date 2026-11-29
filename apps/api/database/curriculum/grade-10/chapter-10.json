@@ -1,0 +1,227 @@
+{
+ "number": 10,
+ "part": 1,
+ "title": "ප්‍රතිලෝම සමානුපාත",
+ "titleEn": "Inverse Proportions",
+ "outcomes": [
+  "ප්‍රතිලෝම සමානුපාත ආශ්‍රිත ගැටලු විසඳීම"
+ ],
+ "outcomesEn": [
+  "Solve problems related to inverse proportions"
+ ],
+ "questions": [
+  {
+   "key": "g10-ch10-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "කම්කරුවන් 6 දෙනෙකුට වැඩක් දින 10 කින් කළ හැක. කම්කරුවන් 12 දෙනෙකුට එම වැඩය දින කීයකින් කළ හැකිද?",
+   "promptEn": "6 workers can do a job in 10 days. How many days would 12 workers take?",
+   "answer": "5",
+   "explanation": "6 × 10 = 60 දින-ශ්‍රම. 60 ÷ 12 = 5.",
+   "explanationEn": "6 × 10 = 60 worker-days; 60 ÷ 12 = 5.",
+   "learningOutcome": "Solve inverse proportion problems"
+  },
+  {
+   "key": "g10-ch10-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "කම්කරුවන් 8 දෙනෙකුට වැඩක් දින 15 කින් කළ හැක. දින 10 කින් අවසන් කිරීමට කම්කරුවන් කී දෙනෙක් අවශ්‍යද?",
+   "promptEn": "8 workers can do a job in 15 days. How many workers are needed to finish it in 10 days?",
+   "answer": "12",
+   "explanation": "8 × 15 = 120. 120 ÷ 10 = 12.",
+   "explanationEn": "8 × 15 = 120, and 120 ÷ 10 = 12.",
+   "learningOutcome": "Solve inverse proportion problems"
+  },
+  {
+   "key": "g10-ch10-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "60 km/h වේගයෙන් ගමනකට පැය 4 ක් ගත වේ. 80 km/h වේගයෙන් පැය කීයක් ගත වේද?",
+   "promptEn": "A journey takes 4 hours at 60 km/h. How long at 80 km/h? (hours)",
+   "answer": "3",
+   "explanation": "දුර 240 km. 240 ÷ 80 = 3.",
+   "explanationEn": "The distance is 240 km; 240 ÷ 80 = 3.",
+   "learningOutcome": "Solve inverse proportion problems"
+  },
+  {
+   "key": "g10-ch10-q04",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ආහාර තොගයක් ළමයින් 30 ක් සඳහා දින 12 කට ප්‍රමාණවත්ය. ළමයින් 40 ක් සඳහා එය දින කීයකට ප්‍රමාණවත්ද?",
+   "promptEn": "A food supply lasts 30 children 12 days. How many days will it last 40 children?",
+   "answer": "9",
+   "explanation": "30 × 12 = 360. 360 ÷ 40 = 9.",
+   "explanationEn": "30 × 12 = 360, and 360 ÷ 40 = 9.",
+   "learningOutcome": "Solve inverse proportion problems"
+  },
+  {
+   "key": "g10-ch10-q05",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "නළ 3 ක් ටැංකියක් පැය 8 කින් පුරවයි. එවැනිම නළ 4 කින් පැය කීයකින් පිරේද?",
+   "promptEn": "3 pipes fill a tank in 8 hours. How long would 4 such pipes take? (hours)",
+   "answer": "6",
+   "explanation": "3 × 8 = 24. 24 ÷ 4 = 6.",
+   "explanationEn": "3 × 8 = 24, and 24 ÷ 4 = 6.",
+   "learningOutcome": "Solve inverse proportion problems"
+  },
+  {
+   "key": "g10-ch10-q06",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "පහත දැක්වෙන ඒවා අතරින් ප්‍රතිලෝම සමානුපාතයක් කුමක්ද?",
+   "promptEn": "Which of these is an inverse proportion?",
+   "options": [
+    "කම්කරුවන් ගණන හා වැඩය අවසන් වීමට ගතවන දින",
+    "ගන්නා භාණ්ඩ ගණන හා මුළු මිල",
+    "කාලය හා ගමන් කළ දුර (නියත වේගයෙන්)",
+    "වයස හා උස"
+   ],
+   "optionsEn": [
+    "Number of workers and days to finish a job",
+    "Number of items and total cost",
+    "Time and distance at constant speed",
+    "Age and height"
+   ],
+   "correct": 0,
+   "explanation": "කම්කරුවන් වැඩි වන විට දින ගණන අඩු වේ.",
+   "explanationEn": "More workers means fewer days.",
+   "learningOutcome": "Identify inverse proportions"
+  },
+  {
+   "key": "g10-ch10-q07",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "x හා y ප්‍රතිලෝමව සමානුපාතික නම් ඒවා අතර සම්බන්ධය කුමක්ද?",
+   "promptEn": "If x and y are inversely proportional, what is their relationship?",
+   "options": [
+    "xy = k (නියතයක්)",
+    "y = kx",
+    "x + y = k",
+    "x − y = k"
+   ],
+   "optionsEn": [
+    "xy = k (a constant)",
+    "y = kx",
+    "x + y = k",
+    "x − y = k"
+   ],
+   "correct": 0,
+   "explanation": "ප්‍රතිලෝම සමානුපාතයේ ගුණිතය නියතයකි.",
+   "explanationEn": "In inverse proportion the product is constant.",
+   "learningOutcome": "Identify inverse proportions"
+  },
+  {
+   "key": "g10-ch10-q08",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "x හා y ප්‍රතිලෝමව සමානුපාතික වේ. x = 4 විට y = 15 නම් x = 6 විට y කීයද?",
+   "promptEn": "x and y are inversely proportional. y = 15 when x = 4. Find y when x = 6.",
+   "answer": "10",
+   "explanation": "xy = 60. y = 60 ÷ 6 = 10.",
+   "explanationEn": "xy = 60, so y = 60 ÷ 6 = 10.",
+   "learningOutcome": "Solve inverse proportion problems"
+  },
+  {
+   "key": "g10-ch10-q09",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "ප්‍රතිලෝම සමානුපාතයකදී එක් රාශියක් දෙගුණ වන විට අනෙක අඩක් වේ.",
+   "promptEn": "In an inverse proportion, when one quantity doubles, the other halves.",
+   "correct": 0,
+   "explanation": "xy = k නිසා x දෙගුණ වූ විට y අඩක් විය යුතුය.",
+   "explanationEn": "Since xy = k, doubling x halves y.",
+   "learningOutcome": "Identify inverse proportions"
+  },
+  {
+   "key": "g10-ch10-q10",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "වේගය හා නියත දුරක් යාමට ගතවන කාලය අනුලෝමව සමානුපාතික වේ.",
+   "promptEn": "Speed and the time to travel a fixed distance are directly proportional.",
+   "correct": 1,
+   "explanation": "වේගය වැඩි වන විට කාලය අඩු වේ: ප්‍රතිලෝම සමානුපාතයකි.",
+   "explanationEn": "Higher speed means less time: an inverse proportion.",
+   "learningOutcome": "Identify inverse proportions"
+  },
+  {
+   "key": "g10-ch10-q11",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "කම්කරුවන් 10 දෙනෙකු දිනකට පැය 8 බැගින් වැඩ කර වැඩක් දින 6 කින් අවසන් කරයි. කම්කරුවන් 12 දෙනෙකු දිනකට පැය 5 බැගින් වැඩ කළහොත් දින කීයක් ගත වේද?",
+   "promptEn": "10 workers working 8 hours a day finish a job in 6 days. How many days for 12 workers working 5 hours a day?",
+   "options": [
+    "8",
+    "6",
+    "10",
+    "12"
+   ],
+   "optionsEn": [
+    "8",
+    "6",
+    "10",
+    "12"
+   ],
+   "correct": 0,
+   "explanation": "10 × 8 × 6 = 480 පැය-ශ්‍රම. 480 ÷ (12 × 5) = 8.",
+   "explanationEn": "10 × 8 × 6 = 480 worker-hours; 480 ÷ (12 × 5) = 8.",
+   "learningOutcome": "Solve inverse proportion problems"
+  },
+  {
+   "key": "g10-ch10-q12",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "වාහනයක් 50 km/h වේගයෙන් පැය 6 ක් ගමන් කරයි. එම දුර පැය 5 කින් යාමට අවශ්‍ය වේගය km/h කීයද?",
+   "promptEn": "A vehicle travels for 6 hours at 50 km/h. What speed would cover the same distance in 5 hours? (km/h)",
+   "answer": "60",
+   "explanation": "300 ÷ 5 = 60.",
+   "explanationEn": "300 ÷ 5 = 60.",
+   "learningOutcome": "Solve inverse proportion problems"
+  },
+  {
+   "key": "g10-ch10-q13",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "x හා y ප්‍රතිලෝමව සමානුපාතික නම් y හා 1/x අනුලෝමව සමානුපාතික වේ.",
+   "promptEn": "If x and y are inversely proportional, then y is directly proportional to 1/x.",
+   "correct": 0,
+   "explanation": "y = k/x = k × (1/x).",
+   "explanationEn": "y = k/x = k × (1/x).",
+   "learningOutcome": "Identify inverse proportions"
+  },
+  {
+   "key": "g10-ch10-q14",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "පොත් 120 ක් පෙට්ටි 8 කට සමානව අසුරයි. පෙට්ටි 10 කට සමානව ඇසුරුවොත් එක් පෙට්ටියක පොත් කීයද?",
+   "promptEn": "120 books fill 8 boxes equally. If packed equally into 10 boxes, how many books per box?",
+   "answer": "12",
+   "explanation": "120 ÷ 10 = 12.",
+   "explanationEn": "120 ÷ 10 = 12.",
+   "learningOutcome": "Solve inverse proportion problems"
+  },
+  {
+   "key": "g10-ch10-q15",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "xy = 36 නම් x = 9 විට y කීයද?",
+   "promptEn": "If xy = 36, what is y when x = 9?",
+   "options": [
+    "4",
+    "27",
+    "45",
+    "324"
+   ],
+   "optionsEn": [
+    "4",
+    "27",
+    "45",
+    "324"
+   ],
+   "correct": 0,
+   "explanation": "36 ÷ 9 = 4.",
+   "explanationEn": "36 ÷ 9 = 4.",
+   "learningOutcome": "Solve inverse proportion problems"
+  }
+ ]
+}

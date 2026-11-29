@@ -1,0 +1,243 @@
+{
+ "number": 29,
+ "part": 2,
+ "title": "සම්භාවිතාව",
+ "titleEn": "Probability",
+ "outcomes": [
+  "සසම්භාවී පරීක්ෂණයක ප්‍රතිඵලයක සාර්ථකත්ව භාගය හඳුනා ගැනීම",
+  "සිද්ධියක පරීක්ෂණාත්මක සම්භාවිතාව හඳුනා ගැනීම",
+  "සිද්ධියක න්‍යායික සම්භාවිතාව හඳුනා ගැනීම"
+ ],
+ "outcomesEn": [
+  "Identify the fraction of success of an outcome of a random experiment",
+  "Identify the experimental probability of an event",
+  "Identify the theoretical probability of an event"
+ ],
+ "questions": [
+  {
+   "key": "g8-ch29-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "කාසියක් උඩ දැමූ විට සිරස ලැබීමේ න්‍යායික සම්භාවිතාව කීයද?",
+   "promptEn": "What is the theoretical probability of getting heads when a coin is tossed?",
+   "answer": "1/2",
+   "explanation": "ප්‍රතිඵල 2 න් 1 ක්: 1/2.",
+   "explanationEn": "1 of 2 equally likely outcomes: 1/2.",
+   "learningOutcome": "Find theoretical probability"
+  },
+  {
+   "key": "g8-ch29-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "දාදු කැටයක් දැමූ විට 3 ලැබීමේ න්‍යායික සම්භාවිතාව කීයද?",
+   "promptEn": "What is the theoretical probability of rolling a 3 on a die?",
+   "answer": "1/6",
+   "explanation": "ප්‍රතිඵල 6 න් 1 ක්: 1/6.",
+   "explanationEn": "1 of 6 outcomes: 1/6.",
+   "learningOutcome": "Find theoretical probability"
+  },
+  {
+   "key": "g8-ch29-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "දාදු කැටයක් දැමූ විට ඉරට්ටේ සංඛ්‍යාවක් ලැබීමේ සම්භාවිතාව කීයද?",
+   "promptEn": "What is the probability of rolling an even number on a die?",
+   "answer": "1/2",
+   "explanation": "2, 4, 6 → 3/6 = 1/2.",
+   "explanationEn": "2, 4, 6 gives 3/6 = 1/2.",
+   "learningOutcome": "Find theoretical probability"
+  },
+  {
+   "key": "g8-ch29-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "රතු බෝල 3 ක් හා නිල් බෝල 5 ක් ඇති මල්ලකින් නොබලා බෝලයක් ගත් විට රතු බෝලයක් ලැබීමේ සම්භාවිතාව කීයද?",
+   "promptEn": "A bag holds 3 red and 5 blue balls. What is the probability of picking a red ball without looking?",
+   "answer": "3/8",
+   "explanation": "රතු 3, මුළු 8: 3/8.",
+   "explanationEn": "3 red out of 8: 3/8.",
+   "learningOutcome": "Find theoretical probability"
+  },
+  {
+   "key": "g8-ch29-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "කාසියක් 50 වරක් උඩ දැමූ විට සිරස 23 වරක් ලැබුණි. සිරස ලැබීමේ පරීක්ෂණාත්මක සම්භාවිතාව කීයද?",
+   "promptEn": "A coin was tossed 50 times and gave heads 23 times. What is the experimental probability of heads?",
+   "answer": "23/50",
+   "explanation": "සිරස වාර 23 ÷ මුළු වාර 50 = 23/50.",
+   "explanationEn": "23 heads ÷ 50 tosses = 23/50.",
+   "learningOutcome": "Find experimental probability"
+  },
+  {
+   "key": "g8-ch29-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "දාදු කැටයක් 60 වරක් දැමූ විට 6 ලැබුණේ 12 වරකි. 6 ලැබීමේ පරීක්ෂණාත්මක සම්භාවිතාව සරලම ආකාරයෙන් කීයද?",
+   "promptEn": "A die was rolled 60 times and showed 6 twelve times. What is the experimental probability of a 6, in simplest form?",
+   "answer": "1/5",
+   "explanation": "12/60 = 1/5.",
+   "explanationEn": "12/60 = 1/5.",
+   "learningOutcome": "Find experimental probability"
+  },
+  {
+   "key": "g8-ch29-q07",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "නියත වශයෙන්ම සිදුවන සිද්ධියක සම්භාවිතාව කීයද?",
+   "promptEn": "What is the probability of an event that is certain to happen?",
+   "options": [
+    "1",
+    "0",
+    "1/2",
+    "100"
+   ],
+   "optionsEn": [
+    "1",
+    "0",
+    "1/2",
+    "100"
+   ],
+   "correct": 0,
+   "explanation": "නියත සිද්ධියක සම්භාවිතාව 1, සිදුවිය නොහැකි සිද්ධියක 0.",
+   "explanationEn": "A certain event has probability 1; an impossible one has 0.",
+   "learningOutcome": "Understand probability"
+  },
+  {
+   "key": "g8-ch29-q08",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "දාදු කැටයක් දැමූ විට 7 ලැබීමේ සම්භාවිතාව කීයද?",
+   "promptEn": "What is the probability of rolling a 7 on a normal die?",
+   "options": [
+    "0",
+    "1/7",
+    "1/6",
+    "1"
+   ],
+   "optionsEn": [
+    "0",
+    "1/7",
+    "1/6",
+    "1"
+   ],
+   "correct": 0,
+   "explanation": "දාදු කැටයේ 7 නැති නිසා එය සිදුවිය නොහැක.",
+   "explanationEn": "There is no 7 on a die, so it is impossible.",
+   "learningOutcome": "Understand probability"
+  },
+  {
+   "key": "g8-ch29-q09",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "සම්භාවිතාවක අගය 0 හා 1 අතර (දෙකම ඇතුළුව) පිහිටයි.",
+   "promptEn": "A probability lies between 0 and 1 inclusive.",
+   "correct": 0,
+   "explanation": "0 = සිදුවිය නොහැකි, 1 = නියත.",
+   "explanationEn": "0 means impossible and 1 means certain.",
+   "learningOutcome": "Understand probability"
+  },
+  {
+   "key": "g8-ch29-q10",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "කාසියක් 10 වරක් උඩ දැමූ විට සෑම විටම සිරස හරියටම 5 වරක් ලැබේ.",
+   "promptEn": "Tossing a coin 10 times always gives exactly 5 heads.",
+   "correct": 1,
+   "explanation": "න්‍යායික සම්භාවිතාව 1/2 වුවද, පරීක්ෂණාත්මක ප්‍රතිඵල වෙනස් විය හැක.",
+   "explanationEn": "The theoretical probability is 1/2, but actual results vary.",
+   "learningOutcome": "Compare experimental and theoretical probability"
+  },
+  {
+   "key": "g8-ch29-q11",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "1 සිට 10 දක්වා අංක ලියූ කාඩ්පත් 10 කින් එකක් ගත් විට 3 හි ගුණාකාරයක් ලැබීමේ සම්භාවිතාව කීයද?",
+   "promptEn": "A card is picked from cards numbered 1 to 10. What is the probability of a multiple of 3?",
+   "options": [
+    "3/10",
+    "1/3",
+    "3/7",
+    "1/10"
+   ],
+   "optionsEn": [
+    "3/10",
+    "1/3",
+    "3/7",
+    "1/10"
+   ],
+   "correct": 0,
+   "explanation": "3, 6, 9 → 3/10.",
+   "explanationEn": "3, 6 and 9 give 3/10.",
+   "learningOutcome": "Find theoretical probability"
+  },
+  {
+   "key": "g8-ch29-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "කාසියක් ඉතා විශාල වාර ගණනක් උඩ දැමූ විට සිරස ලැබීමේ පරීක්ෂණාත්මක සම්භාවිතාව කුමන අගයකට ළං වේද?",
+   "promptEn": "If a coin is tossed a very large number of times, the experimental probability of heads gets close to which value?",
+   "options": [
+    "1/2",
+    "0",
+    "1",
+    "1/4"
+   ],
+   "optionsEn": [
+    "1/2",
+    "0",
+    "1",
+    "1/4"
+   ],
+   "correct": 0,
+   "explanation": "පරීක්ෂණ වාර වැඩි වන විට පරීක්ෂණාත්මක සම්භාවිතාව න්‍යායික සම්භාවිතාවට ළං වේ.",
+   "explanationEn": "With more trials, experimental probability approaches the theoretical value.",
+   "learningOutcome": "Compare experimental and theoretical probability"
+  },
+  {
+   "key": "g8-ch29-q13",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "දාදු කැටයක් දැමූ විට 4 ට වඩා විශාල සංඛ්‍යාවක් ලැබීමේ සම්භාවිතාව සරලම ආකාරයෙන් කීයද?",
+   "promptEn": "What is the probability, in simplest form, of rolling a number greater than 4 on a die?",
+   "answer": "1/3",
+   "explanation": "5, 6 → 2/6 = 1/3.",
+   "explanationEn": "5 and 6 give 2/6 = 1/3.",
+   "learningOutcome": "Find theoretical probability"
+  },
+  {
+   "key": "g8-ch29-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "සිද්ධියක් සිදුවීමේ සම්භාවිතාව 2/5 නම් එය සිදු නොවීමේ සම්භාවිතාව 3/5 වේ.",
+   "promptEn": "If the probability of an event is 2/5, the probability that it does not happen is 3/5.",
+   "correct": 0,
+   "explanation": "1 − 2/5 = 3/5.",
+   "explanationEn": "1 − 2/5 = 3/5.",
+   "learningOutcome": "Understand probability"
+  },
+  {
+   "key": "g8-ch29-q15",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "සතියේ දින 7 න් අහඹු ලෙස දිනයක් තෝරා ගත් විට එය සති අන්තයේ දිනයක් (සෙනසුරාදා හෝ ඉරිදා) වීමේ සම්භාවිතාව කීයද?",
+   "promptEn": "A day of the week is chosen at random. What is the probability it is a weekend day (Saturday or Sunday)?",
+   "options": [
+    "2/7",
+    "1/7",
+    "5/7",
+    "1/2"
+   ],
+   "optionsEn": [
+    "2/7",
+    "1/7",
+    "5/7",
+    "1/2"
+   ],
+   "correct": 0,
+   "explanation": "දින 7 න් 2 ක්: 2/7.",
+   "explanationEn": "2 of 7 days: 2/7.",
+   "learningOutcome": "Find theoretical probability"
+  }
+ ]
+}

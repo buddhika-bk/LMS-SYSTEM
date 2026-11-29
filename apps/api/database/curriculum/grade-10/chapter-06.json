@@ -1,0 +1,229 @@
+{
+ "number": 6,
+ "part": 1,
+ "title": "වර්ගඵලය",
+ "titleEn": "Area",
+ "outcomes": [
+  "වෘත්තවල කේන්ද්‍රික ඛණ්ඩවල වර්ගඵල සෙවීම",
+  "කේන්ද්‍රික ඛණ්ඩ අඩංගු තල රූපවල වර්ගඵලය ආශ්‍රිත ගැටලු විසඳීම"
+ ],
+ "outcomesEn": [
+  "Find the areas of sectors of circles",
+  "Solve problems on the areas of plane figures containing sectors"
+ ],
+ "questions": [
+  {
+   "key": "g10-ch06-q01",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "අරය 14 cm හා කේන්ද්‍ර කෝණය 90° වන කේන්ද්‍රික ඛණ්ඩයක වර්ගඵලය කීයද? (π = 22/7, cm²)",
+   "promptEn": "Find the area of a sector with radius 14 cm and centre angle 90°. (π = 22/7, cm²)",
+   "answer": "154",
+   "explanation": "1/4 × 22/7 × 196 = 154 cm².",
+   "explanationEn": "1/4 × 22/7 × 196 = 154 cm².",
+   "learningOutcome": "Find the area of a sector"
+  },
+  {
+   "key": "g10-ch06-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "අරය 7 cm හා කේන්ද්‍ර කෝණය 180° වන කේන්ද්‍රික ඛණ්ඩයක වර්ගඵලය කීයද? (π = 22/7, cm²)",
+   "promptEn": "Find the area of a sector with radius 7 cm and centre angle 180°. (π = 22/7, cm²)",
+   "answer": "77",
+   "explanation": "1/2 × 154 = 77 cm².",
+   "explanationEn": "1/2 × 154 = 77 cm².",
+   "learningOutcome": "Find the area of a sector"
+  },
+  {
+   "key": "g10-ch06-q03",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "අරය 21 cm හා කේන්ද්‍ර කෝණය 60° වන කේන්ද්‍රික ඛණ්ඩයක වර්ගඵලය කීයද? (π = 22/7, cm²)",
+   "promptEn": "Find the area of a sector with radius 21 cm and centre angle 60°. (π = 22/7, cm²)",
+   "answer": "231",
+   "explanation": "60/360 × 22/7 × 441 = 231 cm².",
+   "explanationEn": "60/360 × 22/7 × 441 = 231 cm².",
+   "learningOutcome": "Find the area of a sector"
+  },
+  {
+   "key": "g10-ch06-q04",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "අරය 14 cm හා කේන්ද්‍ර කෝණය 45° වන කේන්ද්‍රික ඛණ්ඩයක වර්ගඵලය කීයද? (π = 22/7, cm²)",
+   "promptEn": "Find the area of a sector with radius 14 cm and centre angle 45°. (π = 22/7, cm²)",
+   "answer": "77",
+   "explanation": "45/360 × 616 = 77 cm².",
+   "explanationEn": "45/360 × 616 = 77 cm².",
+   "learningOutcome": "Find the area of a sector"
+  },
+  {
+   "key": "g10-ch06-q05",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "කේන්ද්‍ර කෝණය θ හා අරය r වන කේන්ද්‍රික ඛණ්ඩයක වර්ගඵලය සඳහා සූත්‍රය කුමක්ද?",
+   "promptEn": "What is the formula for the area of a sector with centre angle θ and radius r?",
+   "options": [
+    "θ/360 × πr²",
+    "θ/360 × 2πr",
+    "θr²",
+    "πr²/θ"
+   ],
+   "optionsEn": [
+    "θ/360 × πr²",
+    "θ/360 × 2πr",
+    "θr²",
+    "πr²/θ"
+   ],
+   "correct": 0,
+   "explanation": "කේන්ද්‍රික ඛණ්ඩය වෘත්තයේ θ/360 භාගයකි.",
+   "explanationEn": "A sector is θ/360 of the circle.",
+   "learningOutcome": "Find the area of a sector"
+  },
+  {
+   "key": "g10-ch06-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "14 cm × 14 cm සමචතුරස්‍රයක එක් කොනක කේන්ද්‍රය ඇති අරය 14 cm වෘත්ත කාලක් ඇඳ ඇත. සමචතුරස්‍රයේ ඉතිරි වර්ගඵලය කීයද? (π = 22/7, cm²)",
+   "promptEn": "A quarter circle of radius 14 cm is drawn with its centre at one corner of a 14 cm square. What area of the square is left? (π = 22/7, cm²)",
+   "answer": "42",
+   "explanation": "196 − 154 = 42 cm².",
+   "explanationEn": "196 − 154 = 42 cm².",
+   "learningOutcome": "Solve problems on areas with sectors"
+  },
+  {
+   "key": "g10-ch06-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "අරය 7 cm වන වෘත්තයකින් කේන්ද්‍ර කෝණය 90° වන කේන්ද්‍රික ඛණ්ඩයක් ඉවත් කළ විට ඉතිරි වර්ගඵලය කීයද? (π = 22/7, cm²)",
+   "promptEn": "A 90° sector is removed from a circle of radius 7 cm. What area remains? (π = 22/7, cm²)",
+   "answer": "115.5",
+   "explanation": "3/4 × 154 = 115.5 cm².",
+   "explanationEn": "3/4 × 154 = 115.5 cm².",
+   "learningOutcome": "Solve problems on areas with sectors"
+  },
+  {
+   "key": "g10-ch06-q08",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "කේන්ද්‍ර කෝණය 90° වන කේන්ද්‍රික ඛණ්ඩයක වර්ගඵලය වෘත්තයේ වර්ගඵලයෙන් 1/4 කි.",
+   "promptEn": "A 90° sector has 1/4 of the area of the circle.",
+   "correct": 0,
+   "explanation": "90/360 = 1/4.",
+   "explanationEn": "90/360 = 1/4.",
+   "learningOutcome": "Find the area of a sector"
+  },
+  {
+   "key": "g10-ch06-q09",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "අරය දෙගුණ කළ විට කේන්ද්‍රික ඛණ්ඩයක වර්ගඵලය ද දෙගුණ වේ (කෝණය එලෙසම).",
+   "promptEn": "Doubling the radius doubles the area of a sector (same angle).",
+   "correct": 1,
+   "explanation": "වර්ගඵලය r² ට සමානුපාතිකයි. හතර ගුණ වේ.",
+   "explanationEn": "Area is proportional to r², so it becomes four times larger.",
+   "learningOutcome": "Find the area of a sector"
+  },
+  {
+   "key": "g10-ch06-q10",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "වර්ගඵලය 77 cm² හා අරය 7 cm වන කේන්ද්‍රික ඛණ්ඩයක කේන්ද්‍ර කෝණය කීයද? (π = 22/7)",
+   "promptEn": "A sector of radius 7 cm has area 77 cm². What is its centre angle? (π = 22/7)",
+   "options": [
+    "180°",
+    "90°",
+    "60°",
+    "120°"
+   ],
+   "optionsEn": [
+    "180°",
+    "90°",
+    "60°",
+    "120°"
+   ],
+   "correct": 0,
+   "explanation": "77/154 × 360 = 180°.",
+   "explanationEn": "77/154 × 360 = 180°.",
+   "learningOutcome": "Solve problems on areas with sectors"
+  },
+  {
+   "key": "g10-ch06-q11",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "අරය 14 cm කේන්ද්‍රික ඛණ්ඩයක වර්ගඵලය 308 cm² නම් කේන්ද්‍ර කෝණය කීයද? (π = 22/7)",
+   "promptEn": "A sector of radius 14 cm has area 308 cm². What is its centre angle? (π = 22/7)",
+   "options": [
+    "180°",
+    "90°",
+    "270°",
+    "120°"
+   ],
+   "optionsEn": [
+    "180°",
+    "90°",
+    "270°",
+    "120°"
+   ],
+   "correct": 0,
+   "explanation": "වෘත්තය 616. 308/616 × 360 = 180°.",
+   "explanationEn": "The circle is 616, so 308/616 × 360 = 180°.",
+   "learningOutcome": "Solve problems on areas with sectors"
+  },
+  {
+   "key": "g10-ch06-q12",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "අරය 7 cm වන වෘත්තයක වර්ගඵලය කීයද? (π = 22/7, cm²)",
+   "promptEn": "Find the area of a circle of radius 7 cm. (π = 22/7, cm²)",
+   "answer": "154",
+   "explanation": "22/7 × 49 = 154 cm².",
+   "explanationEn": "22/7 × 49 = 154 cm².",
+   "learningOutcome": "Find the area of a circle"
+  },
+  {
+   "key": "g10-ch06-q13",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "එකම අරය ඇති කේන්ද්‍රික ඛණ්ඩ දෙකකින් කේන්ද්‍ර කෝණය 120° එකේ වර්ගඵලය 60° එකේ වර්ගඵලය මෙන් දෙගුණයකි.",
+   "promptEn": "Of two sectors with the same radius, the 120° one has twice the area of the 60° one.",
+   "correct": 0,
+   "explanation": "වර්ගඵලය θ ට අනුලෝමව සමානුපාතිකයි.",
+   "explanationEn": "Area is directly proportional to θ.",
+   "learningOutcome": "Find the area of a sector"
+  },
+  {
+   "key": "g10-ch06-q14",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "අරය 14 cm අර්ධ වෘත්තයක් හා පාදම 28 cm, උස 14 cm ත්‍රිකෝණයක් එකම විෂ්කම්භය මත ඇත. මුළු වර්ගඵලය කීයද? (π = 22/7, cm²)",
+   "promptEn": "A semicircle of radius 14 cm and a triangle with base 28 cm and height 14 cm share the same diameter. Find the total area. (π = 22/7, cm²)",
+   "answer": "504",
+   "explanation": "අර්ධ වෘත්තය 308 + ත්‍රිකෝණය 196 = 504 cm².",
+   "explanationEn": "Semicircle 308 + triangle 196 = 504 cm².",
+   "learningOutcome": "Solve problems on areas with sectors"
+  },
+  {
+   "key": "g10-ch06-q15",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "පීසා එකක් සමාන කැබලි 8 කට කපා ඇත. එක් කැබැල්ලක කේන්ද්‍ර කෝණය කීයද?",
+   "promptEn": "A pizza is cut into 8 equal slices. What is the centre angle of one slice?",
+   "options": [
+    "45°",
+    "60°",
+    "30°",
+    "90°"
+   ],
+   "optionsEn": [
+    "45°",
+    "60°",
+    "30°",
+    "90°"
+   ],
+   "correct": 0,
+   "explanation": "360 ÷ 8 = 45°.",
+   "explanationEn": "360 ÷ 8 = 45°.",
+   "learningOutcome": "Find the area of a sector"
+  }
+ ]
+}

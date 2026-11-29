@@ -1,0 +1,269 @@
+{
+ "number": 2,
+ "part": 1,
+ "title": "ද්වීමය සංඛ්‍යා",
+ "titleEn": "Binary Numbers",
+ "outcomes": [
+  "ද්වීමය සංඛ්‍යා හඳුනා ගැනීම",
+  "දශමය සංඛ්‍යාවක් ද්වීමය සංඛ්‍යාවකට හා ද්වීමය සංඛ්‍යාවක් දශමය සංඛ්‍යාවකට පරිවර්තනය කිරීම",
+  "ද්වීමය සංඛ්‍යා එකතු කිරීම හා අඩු කිරීම",
+  "ද්වීමය සංඛ්‍යා භාවිත වන අවස්ථා හඳුනා ගැනීම"
+ ],
+ "outcomesEn": [
+  "Identify binary numbers",
+  "Convert between decimal and binary numbers",
+  "Add and subtract binary numbers",
+  "Identify where binary numbers are used"
+ ],
+ "questions": [
+  {
+   "key": "g9-ch02-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "ද්වීමය සංඛ්‍යා ලිවීමට භාවිත කරන ඉලක්කම් මොනවාද?",
+   "promptEn": "Which digits are used to write binary numbers?",
+   "options": [
+    "0 හා 1",
+    "0 සිට 9",
+    "1 හා 2",
+    "0, 1 හා 2"
+   ],
+   "optionsEn": [
+    "0 and 1",
+    "0 to 9",
+    "1 and 2",
+    "0, 1 and 2"
+   ],
+   "correct": 0,
+   "explanation": "ද්වීමය ක්‍රමයේ පාදය 2 නිසා ඉලක්කම් 0 හා 1 පමණි.",
+   "explanationEn": "Binary has base 2, so only the digits 0 and 1.",
+   "learningOutcome": "Identify binary numbers"
+  },
+  {
+   "key": "g9-ch02-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "101₂ දශමය සංඛ්‍යාවක් ලෙස කීයද?",
+   "promptEn": "What is 101₂ as a decimal number?",
+   "answer": "5",
+   "explanation": "1 × 4 + 0 × 2 + 1 × 1 = 5.",
+   "explanationEn": "1 × 4 + 0 × 2 + 1 × 1 = 5.",
+   "learningOutcome": "Convert binary to decimal"
+  },
+  {
+   "key": "g9-ch02-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "1101₂ දශමය සංඛ්‍යාවක් ලෙස කීයද?",
+   "promptEn": "What is 1101₂ as a decimal number?",
+   "answer": "13",
+   "explanation": "8 + 4 + 0 + 1 = 13.",
+   "explanationEn": "8 + 4 + 0 + 1 = 13.",
+   "learningOutcome": "Convert binary to decimal"
+  },
+  {
+   "key": "g9-ch02-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "10110₂ දශමය සංඛ්‍යාවක් ලෙස කීයද?",
+   "promptEn": "What is 10110₂ as a decimal number?",
+   "answer": "22",
+   "explanation": "16 + 0 + 4 + 2 + 0 = 22.",
+   "explanationEn": "16 + 0 + 4 + 2 + 0 = 22.",
+   "learningOutcome": "Convert binary to decimal"
+  },
+  {
+   "key": "g9-ch02-q05",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "6 ද්වීමය සංඛ්‍යාවක් ලෙස කුමක්ද?",
+   "promptEn": "What is 6 in binary?",
+   "options": [
+    "110₂",
+    "101₂",
+    "111₂",
+    "100₂"
+   ],
+   "optionsEn": [
+    "110₂",
+    "101₂",
+    "111₂",
+    "100₂"
+   ],
+   "correct": 0,
+   "explanation": "6 = 4 + 2 → 110₂.",
+   "explanationEn": "6 = 4 + 2, so 110₂.",
+   "learningOutcome": "Convert decimal to binary"
+  },
+  {
+   "key": "g9-ch02-q06",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "19 ද්වීමය සංඛ්‍යාවක් ලෙස කුමක්ද?",
+   "promptEn": "What is 19 in binary?",
+   "options": [
+    "10011₂",
+    "10101₂",
+    "11001₂",
+    "10010₂"
+   ],
+   "optionsEn": [
+    "10011₂",
+    "10101₂",
+    "11001₂",
+    "10010₂"
+   ],
+   "correct": 0,
+   "explanation": "19 = 16 + 2 + 1 → 10011₂.",
+   "explanationEn": "19 = 16 + 2 + 1, so 10011₂.",
+   "learningOutcome": "Convert decimal to binary"
+  },
+  {
+   "key": "g9-ch02-q07",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "101₂ + 11₂ හි අගය කුමක්ද?",
+   "promptEn": "What is 101₂ + 11₂?",
+   "options": [
+    "1000₂",
+    "112₂",
+    "110₂",
+    "1001₂"
+   ],
+   "optionsEn": [
+    "1000₂",
+    "112₂",
+    "110₂",
+    "1001₂"
+   ],
+   "correct": 0,
+   "explanation": "5 + 3 = 8 = 1000₂.",
+   "explanationEn": "5 + 3 = 8 = 1000₂.",
+   "learningOutcome": "Add binary numbers"
+  },
+  {
+   "key": "g9-ch02-q08",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "1100₂ − 101₂ හි අගය කුමක්ද?",
+   "promptEn": "What is 1100₂ − 101₂?",
+   "options": [
+    "111₂",
+    "1001₂",
+    "101₂",
+    "110₂"
+   ],
+   "optionsEn": [
+    "111₂",
+    "1001₂",
+    "101₂",
+    "110₂"
+   ],
+   "correct": 0,
+   "explanation": "12 − 5 = 7 = 111₂.",
+   "explanationEn": "12 − 5 = 7 = 111₂.",
+   "learningOutcome": "Subtract binary numbers"
+  },
+  {
+   "key": "g9-ch02-q09",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "2 ද්වීමය ක්‍රමයේ 10₂ ලෙස ලියයි.",
+   "promptEn": "2 is written as 10₂ in binary.",
+   "correct": 0,
+   "explanation": "1 × 2 + 0 × 1 = 2.",
+   "explanationEn": "1 × 2 + 0 × 1 = 2.",
+   "learningOutcome": "Convert decimal to binary"
+  },
+  {
+   "key": "g9-ch02-q10",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "1 + 1 = 2₂ වේ.",
+   "promptEn": "1 + 1 = 2₂.",
+   "correct": 1,
+   "explanation": "ද්වීමය ක්‍රමයේ 2 ඉලක්කම නැත. 1₂ + 1₂ = 10₂.",
+   "explanationEn": "There is no digit 2 in binary: 1₂ + 1₂ = 10₂.",
+   "learningOutcome": "Add binary numbers"
+  },
+  {
+   "key": "g9-ch02-q11",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පරිගණක ද්වීමය සංඛ්‍යා භාවිත කරන්නේ ඇයි?",
+   "promptEn": "Why do computers use binary numbers?",
+   "options": [
+    "විදුලි පරිපථවල ක්‍රියාත්මක (1) හා අක්‍රියාත්මක (0) අවස්ථා දෙකක් පමණක් ඇති නිසා",
+    "ඉලක්කම් 10 ක් ඇති නිසා",
+    "ද්වීමය සංඛ්‍යා දශමයට වඩා කෙටි නිසා",
+    "ගණනය කිරීම් නොකරන නිසා"
+   ],
+   "optionsEn": [
+    "Electric circuits have just two states, on (1) and off (0)",
+    "Because there are 10 digits",
+    "Binary numbers are shorter than decimal",
+    "Because they do not calculate"
+   ],
+   "correct": 0,
+   "explanation": "පරිපථයක ධාරාව ගලන (1) හෝ නොගලන (0) අවස්ථා දෙක ද්වීමය ඉලක්කම්වලට ගැළපේ.",
+   "explanationEn": "Current flowing (1) or not (0) matches the two binary digits.",
+   "learningOutcome": "Identify where binary numbers are used"
+  },
+  {
+   "key": "g9-ch02-q12",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "11111₂ දශමය සංඛ්‍යාවක් ලෙස කීයද?",
+   "promptEn": "What is 11111₂ as a decimal number?",
+   "answer": "31",
+   "explanation": "16 + 8 + 4 + 2 + 1 = 31.",
+   "explanationEn": "16 + 8 + 4 + 2 + 1 = 31.",
+   "learningOutcome": "Convert binary to decimal"
+  },
+  {
+   "key": "g9-ch02-q13",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "1000000₂ දශමය සංඛ්‍යාවක් ලෙස කීයද?",
+   "promptEn": "What is 1000000₂ as a decimal number?",
+   "answer": "64",
+   "explanation": "2⁶ = 64.",
+   "explanationEn": "2⁶ = 64.",
+   "learningOutcome": "Convert binary to decimal"
+  },
+  {
+   "key": "g9-ch02-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "ඕනෑම ඉරට්ටේ සංඛ්‍යාවක ද්වීමය ආකාරයේ අවසාන ඉලක්කම 0 වේ.",
+   "promptEn": "The last binary digit of any even number is 0.",
+   "correct": 0,
+   "explanation": "ඉරට්ටේ සංඛ්‍යා 2 න් බෙදේ, එබැවින් ඒකක ස්ථානයේ (2⁰) ඉලක්කම 0.",
+   "explanationEn": "Even numbers divide by 2, so the 2⁰ place digit is 0.",
+   "learningOutcome": "Identify binary numbers"
+  },
+  {
+   "key": "g9-ch02-q15",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "ද්වීමය සංඛ්‍යා ක්‍රමයේ පාදය කුමක්ද?",
+   "promptEn": "What is the base of the binary number system?",
+   "options": [
+    "2",
+    "10",
+    "1",
+    "8"
+   ],
+   "optionsEn": [
+    "2",
+    "10",
+    "1",
+    "8"
+   ],
+   "correct": 0,
+   "explanation": "ද්වීමය ක්‍රමය 2 පාදයෙන් යුක්තයි.",
+   "explanationEn": "The binary system is base 2.",
+   "learningOutcome": "Identify binary numbers"
+  }
+ ]
+}

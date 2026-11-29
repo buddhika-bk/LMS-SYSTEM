@@ -1,0 +1,253 @@
+{
+ "number": 7,
+ "part": 1,
+ "title": "ප්‍රත්‍යක්ෂ",
+ "titleEn": "Axioms",
+ "outcomes": [
+  "ගණිතයේ මූලික ප්‍රත්‍යක්ෂ පහ හඳුනා ගැනීම",
+  "මූලික ප්‍රත්‍යක්ෂ පහ භාවිතයෙන් ජ්‍යාමිතික සම්බන්ධතා ගොඩනැගීම හා ගණනය කිරීම් ඇතුළත් ගැටලු විසඳීම"
+ ],
+ "outcomesEn": [
+  "Identify five fundamental axioms of mathematics",
+  "Develop geometrical relationships and solve problems using the five axioms"
+ ],
+ "questions": [
+  {
+   "key": "g9-ch07-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "a = b හා b = c නම් ප්‍රත්‍යක්ෂයක් අනුව කුමක් සත්‍යද?",
+   "promptEn": "If a = b and b = c, which is true by an axiom?",
+   "options": [
+    "a = c",
+    "a > c",
+    "a < c",
+    "a + c = b"
+   ],
+   "optionsEn": [
+    "a = c",
+    "a > c",
+    "a < c",
+    "a + c = b"
+   ],
+   "correct": 0,
+   "explanation": "එකම රාශියකට සමාන රාශි එකිනෙකට සමාන වේ.",
+   "explanationEn": "Quantities equal to the same quantity are equal to each other.",
+   "learningOutcome": "Identify the fundamental axioms"
+  },
+  {
+   "key": "g9-ch07-q02",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "x = y නම් x + 5 හා y + 5 ගැන කුමක් සත්‍යද?",
+   "promptEn": "If x = y, what is true about x + 5 and y + 5?",
+   "options": [
+    "x + 5 = y + 5",
+    "x + 5 > y + 5",
+    "x + 5 < y + 5",
+    "කිව නොහැක"
+   ],
+   "optionsEn": [
+    "x + 5 = y + 5",
+    "x + 5 > y + 5",
+    "x + 5 < y + 5",
+    "Cannot tell"
+   ],
+   "correct": 0,
+   "explanation": "සමාන රාශිවලට සමාන රාශි එකතු කළ විට ලැබෙන රාශි සමාන වේ.",
+   "explanationEn": "If equals are added to equals, the results are equal.",
+   "learningOutcome": "Identify the fundamental axioms"
+  },
+  {
+   "key": "g9-ch07-q03",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "p = q නම් p − 3 හා q − 3 ගැන කුමක් සත්‍යද?",
+   "promptEn": "If p = q, what is true about p − 3 and q − 3?",
+   "options": [
+    "p − 3 = q − 3",
+    "p − 3 > q − 3",
+    "p − 3 < q − 3",
+    "p − 3 = q + 3"
+   ],
+   "optionsEn": [
+    "p − 3 = q − 3",
+    "p − 3 > q − 3",
+    "p − 3 < q − 3",
+    "p − 3 = q + 3"
+   ],
+   "correct": 0,
+   "explanation": "සමාන රාශිවලින් සමාන රාශි අඩු කළ විට ඉතිරි සමාන වේ.",
+   "explanationEn": "If equals are subtracted from equals, the remainders are equal.",
+   "learningOutcome": "Identify the fundamental axioms"
+  },
+  {
+   "key": "g9-ch07-q04",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "a = b නම් 4a හා 4b ගැන කුමක් සත්‍යද?",
+   "promptEn": "If a = b, what is true about 4a and 4b?",
+   "options": [
+    "4a = 4b",
+    "4a > 4b",
+    "4a < 4b",
+    "4a = b"
+   ],
+   "optionsEn": [
+    "4a = 4b",
+    "4a > 4b",
+    "4a < 4b",
+    "4a = b"
+   ],
+   "correct": 0,
+   "explanation": "සමාන රාශි එකම සංඛ්‍යාවකින් ගුණ කළ විට ලැබෙන රාශි සමාන වේ.",
+   "explanationEn": "Equals multiplied by the same number give equal results.",
+   "learningOutcome": "Identify the fundamental axioms"
+  },
+  {
+   "key": "g9-ch07-q05",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "\"සමස්තය එහි ඕනෑම කොටසකට වඩා විශාල ය\" යන ප්‍රත්‍යක්ෂයට අනුව, AB රේඛා ඛණ්ඩය මත C ලක්ෂ්‍යයක් ඇත්නම් කුමක් සත්‍යද?",
+   "promptEn": "By the axiom \"the whole is greater than any of its parts\", if C lies on segment AB, which is true?",
+   "options": [
+    "AB > AC",
+    "AB < AC",
+    "AB = AC",
+    "AC > AB"
+   ],
+   "optionsEn": [
+    "AB > AC",
+    "AB < AC",
+    "AB = AC",
+    "AC > AB"
+   ],
+   "correct": 0,
+   "explanation": "AC යනු AB හි කොටසකි.",
+   "explanationEn": "AC is part of AB.",
+   "learningOutcome": "Identify the fundamental axioms"
+  },
+  {
+   "key": "g9-ch07-q06",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "x = y හා y = 12 නම් x හි අගය කීයද?",
+   "promptEn": "If x = y and y = 12, what is x?",
+   "answer": "12",
+   "explanation": "එකම රාශියකට සමාන රාශි සමාන වේ.",
+   "explanationEn": "Quantities equal to the same quantity are equal.",
+   "learningOutcome": "Use axioms in calculations"
+  },
+  {
+   "key": "g9-ch07-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "AB රේඛා ඛණ්ඩය මත C ඇත. AC = 5 cm හා CB = 7 cm නම් AB කීයද? (cm)",
+   "promptEn": "C lies on AB. AC = 5 cm and CB = 7 cm. Find AB. (cm)",
+   "answer": "12",
+   "explanation": "සමස්තය කොටස්වල එකතුවට සමාන වේ: 5 + 7 = 12.",
+   "explanationEn": "The whole equals the sum of its parts: 5 + 7 = 12.",
+   "learningOutcome": "Use axioms in calculations"
+  },
+  {
+   "key": "g9-ch07-q08",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "a + 4 = b + 4 හා b = 9 නම් a කීයද?",
+   "promptEn": "If a + 4 = b + 4 and b = 9, find a.",
+   "answer": "9",
+   "explanation": "දෙපැත්තෙන්ම 4 අඩු කළ විට a = b = 9.",
+   "explanationEn": "Subtracting 4 from both sides gives a = b = 9.",
+   "learningOutcome": "Use axioms in calculations"
+  },
+  {
+   "key": "g9-ch07-q09",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "AB = CD වන අතර AB හා CD මත පිහිටි E හා F සඳහා AE = CF = 3 cm වේ. AB = 10 cm නම් FD කීයද? (cm)",
+   "promptEn": "AB = CD, with E on AB and F on CD such that AE = CF = 3 cm. If AB = 10 cm, find FD. (cm)",
+   "answer": "7",
+   "explanation": "සමාන රාශිවලින් සමාන රාශි අඩු කළ විට: EB = FD = 10 − 3 = 7.",
+   "explanationEn": "Equals subtracted from equals: EB = FD = 10 − 3 = 7.",
+   "learningOutcome": "Use axioms in calculations"
+  },
+  {
+   "key": "g9-ch07-q10",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "∠ABC = ∠DEF = 70° ද ∠ABC = ∠PQR ද නම් ∠PQR අංශක කීයද?",
+   "promptEn": "∠ABC = ∠DEF = 70°, and ∠ABC = ∠PQR. Find ∠PQR in degrees.",
+   "answer": "70",
+   "explanation": "∠PQR = ∠ABC = 70°.",
+   "explanationEn": "∠PQR = ∠ABC = 70°.",
+   "learningOutcome": "Use axioms in calculations"
+  },
+  {
+   "key": "g9-ch07-q11",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "ප්‍රත්‍යක්ෂයක් යනු සාධනයකින් තොරව සත්‍ය ලෙස පිළිගන්නා ප්‍රකාශයකි.",
+   "promptEn": "An axiom is a statement accepted as true without proof.",
+   "correct": 0,
+   "explanation": "ප්‍රත්‍යක්ෂ ගණිතමය තර්කනයේ ආරම්භක පදනම වේ.",
+   "explanationEn": "Axioms are the starting points of mathematical reasoning.",
+   "learningOutcome": "Identify the fundamental axioms"
+  },
+  {
+   "key": "g9-ch07-q12",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "a = b නම් a ÷ 2 > b ÷ 2 වේ.",
+   "promptEn": "If a = b, then a ÷ 2 > b ÷ 2.",
+   "correct": 1,
+   "explanation": "සමාන රාශි එකම සංඛ්‍යාවකින් බෙදූ විට ලැබෙන රාශි සමාන වේ.",
+   "explanationEn": "Equals divided by the same number give equal results.",
+   "learningOutcome": "Identify the fundamental axioms"
+  },
+  {
+   "key": "g9-ch07-q13",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "∠ABC = ∠PQR හා ∠CBD = ∠RQS (බද්ධ කෝණ) නම් ∠ABD හා ∠PQS ගැන කුමක් සත්‍යද?",
+   "promptEn": "If ∠ABC = ∠PQR and the adjacent angles ∠CBD = ∠RQS, what is true about ∠ABD and ∠PQS?",
+   "options": [
+    "∠ABD = ∠PQS",
+    "∠ABD > ∠PQS",
+    "∠ABD < ∠PQS",
+    "කිව නොහැක"
+   ],
+   "optionsEn": [
+    "∠ABD = ∠PQS",
+    "∠ABD > ∠PQS",
+    "∠ABD < ∠PQS",
+    "Cannot tell"
+   ],
+   "correct": 0,
+   "explanation": "සමාන රාශිවලට සමාන රාශි එකතු කළ විට ලැබෙන එකතු සමාන වේ.",
+   "explanationEn": "Equals added to equals give equal totals.",
+   "learningOutcome": "Develop geometrical relationships using axioms"
+  },
+  {
+   "key": "g9-ch07-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "2x = 2y නම් x = y වේ.",
+   "promptEn": "If 2x = 2y, then x = y.",
+   "correct": 0,
+   "explanation": "සමාන රාශි 2 න් බෙදූ විට ලැබෙන රාශි සමාන වේ.",
+   "explanationEn": "Dividing equals by 2 gives equal results.",
+   "learningOutcome": "Use axioms in calculations"
+  },
+  {
+   "key": "g9-ch07-q15",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "x − 6 = y − 6 හා x = 15 නම් y කීයද?",
+   "promptEn": "If x − 6 = y − 6 and x = 15, find y.",
+   "answer": "15",
+   "explanation": "දෙපැත්තටම 6 එකතු කළ විට x = y.",
+   "explanationEn": "Adding 6 to both sides gives x = y.",
+   "learningOutcome": "Use axioms in calculations"
+  }
+ ]
+}

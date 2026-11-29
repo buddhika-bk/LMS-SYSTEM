@@ -1,0 +1,209 @@
+{
+ "number": 3,
+ "part": 1,
+ "title": "පූර්ණ සංඛ්‍යා මත ගණිත කර්ම",
+ "titleEn": "Mathematical Operations on Whole Numbers",
+ "outcomes": [
+  "පූර්ණ සංඛ්‍යා එකතු කිරීම",
+  "විශාල පූර්ණ සංඛ්‍යාවකින් පූර්ණ සංඛ්‍යාවක් අඩු කිරීම",
+  "පූර්ණ සංඛ්‍යා ගුණ කිරීම",
+  "පූර්ණ සංඛ්‍යාවක් පූර්ණ සංඛ්‍යාවකින් බෙදීම"
+ ],
+ "outcomesEn": [
+  "Add whole numbers",
+  "Subtract a whole number from a larger whole number",
+  "Multiply whole numbers",
+  "Divide a whole number by a whole number"
+ ],
+ "questions": [
+  {
+   "key": "g6-ch03-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "3 456 + 2 318 හි අගය සොයන්න.",
+   "promptEn": "Find the value of 3 456 + 2 318.",
+   "answer": "5774",
+   "explanation": "ඒකක: 6 + 8 = 14 (4 තබා 1 රැගෙන යන්න), දහය: 5 + 1 + 1 = 7, සියය: 4 + 3 = 7, දහස්: 3 + 2 = 5 → 5774.",
+   "explanationEn": "Ones 6 + 8 = 14 (write 4, carry 1), tens 5 + 1 + 1 = 7, hundreds 4 + 3 = 7, thousands 3 + 2 = 5 → 5774.",
+   "learningOutcome": "Add whole numbers"
+  },
+  {
+   "key": "g6-ch03-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "8 000 − 2 745 හි අගය සොයන්න.",
+   "promptEn": "Find the value of 8 000 − 2 745.",
+   "answer": "5255",
+   "explanation": "8000 − 2745 = 5255. පරීක්ෂාව: 5255 + 2745 = 8000.",
+   "explanationEn": "8000 − 2745 = 5255. Check: 5255 + 2745 = 8000.",
+   "learningOutcome": "Subtract whole numbers"
+  },
+  {
+   "key": "g6-ch03-q03",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "46 × 7 හි අගය සොයන්න.",
+   "promptEn": "Find the value of 46 × 7.",
+   "answer": "322",
+   "explanation": "40 × 7 = 280, 6 × 7 = 42, 280 + 42 = 322.",
+   "explanationEn": "40 × 7 = 280 and 6 × 7 = 42, so 280 + 42 = 322.",
+   "learningOutcome": "Multiply whole numbers"
+  },
+  {
+   "key": "g6-ch03-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "125 × 24 හි අගය සොයන්න.",
+   "promptEn": "Find the value of 125 × 24.",
+   "answer": "3000",
+   "explanation": "125 × 24 = 125 × 4 × 6 = 500 × 6 = 3000.",
+   "explanationEn": "125 × 24 = 125 × 4 × 6 = 500 × 6 = 3000.",
+   "learningOutcome": "Multiply whole numbers"
+  },
+  {
+   "key": "g6-ch03-q05",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "936 ÷ 4 හි අගය සොයන්න.",
+   "promptEn": "Find the value of 936 ÷ 4.",
+   "answer": "234",
+   "explanation": "936 ÷ 4 = 234. පරීක්ෂාව: 234 × 4 = 936.",
+   "explanationEn": "936 ÷ 4 = 234. Check: 234 × 4 = 936.",
+   "learningOutcome": "Divide whole numbers"
+  },
+  {
+   "key": "g6-ch03-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "පාසලක සිසුන් 1 248 ක් සිටී. ඔවුන් පන්ති 32 කට සමානව බෙදූ විට එක් පන්තියක සිසුන් කී දෙනෙක් සිටීද?",
+   "promptEn": "A school has 1 248 students. If they are shared equally among 32 classes, how many students are in each class?",
+   "answer": "39",
+   "explanation": "1248 ÷ 32 = 39. පරීක්ෂාව: 39 × 32 = 1248.",
+   "explanationEn": "1248 ÷ 32 = 39. Check: 39 × 32 = 1248.",
+   "learningOutcome": "Solve problems by dividing whole numbers"
+  },
+  {
+   "key": "g6-ch03-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "එක් පොතක මිල රුපියල් 85 කි. එවැනි පොත් 12 ක මිල කීයද? (රුපියල්වලින්)",
+   "promptEn": "One book costs Rs. 85. What is the cost of 12 such books in rupees?",
+   "answer": "1020",
+   "explanation": "85 × 12 = 85 × 10 + 85 × 2 = 850 + 170 = 1020.",
+   "explanationEn": "85 × 12 = 85 × 10 + 85 × 2 = 850 + 170 = 1020.",
+   "learningOutcome": "Solve problems by multiplying whole numbers"
+  },
+  {
+   "key": "g6-ch03-q08",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ගොවියෙකු පළමු දිනයේ පොල් ගෙඩි 2 350 ක් ද දෙවන දිනයේ 1 875 ක් ද කැඩීය. ඔහු දින දෙකේදී කැඩූ පොල් ගෙඩි ගණන කීයද?",
+   "promptEn": "A farmer picked 2 350 coconuts on the first day and 1 875 on the second day. How many coconuts did he pick altogether?",
+   "answer": "4225",
+   "explanation": "2350 + 1875 = 4225.",
+   "explanationEn": "2350 + 1875 = 4225.",
+   "learningOutcome": "Solve problems by adding whole numbers"
+  },
+  {
+   "key": "g6-ch03-q09",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "රුපියල් 5 000 ක් රැගෙන ගිය අම්මා රුපියල් 3 260 ක බඩු මිල දී ගත්තාය. ඉතිරි මුදල කීයද? (රුපියල්වලින්)",
+   "promptEn": "Mother took Rs. 5 000 and bought goods worth Rs. 3 260. How much money is left in rupees?",
+   "answer": "1740",
+   "explanation": "5000 − 3260 = 1740.",
+   "explanationEn": "5000 − 3260 = 1740.",
+   "learningOutcome": "Solve problems by subtracting whole numbers"
+  },
+  {
+   "key": "g6-ch03-q10",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "ඕනෑම පූර්ණ සංඛ්‍යාවක් 1 න් ගුණ කළ විට ලැබෙන්නේ කුමක්ද?",
+   "promptEn": "What do you get when any whole number is multiplied by 1?",
+   "options": [
+    "එම සංඛ්‍යාව ම",
+    "0",
+    "1",
+    "සංඛ්‍යාවේ දෙගුණය"
+   ],
+   "optionsEn": [
+    "The same number",
+    "0",
+    "1",
+    "Double the number"
+   ],
+   "correct": 0,
+   "explanation": "උදාහරණය: 57 × 1 = 57.",
+   "explanationEn": "For example, 57 × 1 = 57.",
+   "learningOutcome": "Know properties of multiplication"
+  },
+  {
+   "key": "g6-ch03-q11",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "ඕනෑම පූර්ණ සංඛ්‍යාවක් 0 න් ගුණ කළ විට පිළිතුර 0 වේ.",
+   "promptEn": "Any whole number multiplied by 0 gives 0.",
+   "correct": 0,
+   "explanation": "උදාහරණය: 345 × 0 = 0.",
+   "explanationEn": "For example, 345 × 0 = 0.",
+   "learningOutcome": "Know properties of multiplication"
+  },
+  {
+   "key": "g6-ch03-q12",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "36 + 47 = 47 + 36 වේ.",
+   "promptEn": "36 + 47 = 47 + 36.",
+   "correct": 0,
+   "explanation": "එකතු කිරීමේදී සංඛ්‍යා මාරු කළත් පිළිතුර වෙනස් නොවේ. දෙපැත්තම 83 යි.",
+   "explanationEn": "Changing the order of numbers in addition does not change the answer. Both sides equal 83.",
+   "learningOutcome": "Know properties of addition"
+  },
+  {
+   "key": "g6-ch03-q13",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "50 − 20 = 20 − 50 වේ.",
+   "promptEn": "50 − 20 = 20 − 50.",
+   "correct": 1,
+   "explanation": "අඩු කිරීමේදී පිළිවෙළ වැදගත්ය. 50 − 20 = 30, නමුත් 20 න් 50 අඩු කිරීම පූර්ණ සංඛ්‍යාවලින් කළ නොහැක.",
+   "explanationEn": "Order matters in subtraction. 50 − 20 = 30, but 50 cannot be taken from 20 within whole numbers.",
+   "learningOutcome": "Know properties of subtraction"
+  },
+  {
+   "key": "g6-ch03-q14",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "75 ÷ 6 බෙදූ විට ලබ්ධිය හා ශේෂය කුමක්ද?",
+   "promptEn": "When 75 is divided by 6, what are the quotient and the remainder?",
+   "options": [
+    "ලබ්ධිය 12, ශේෂය 3",
+    "ලබ්ධිය 12, ශේෂය 0",
+    "ලබ්ධිය 13, ශේෂය 3",
+    "ලබ්ධිය 11, ශේෂය 9"
+   ],
+   "optionsEn": [
+    "Quotient 12, remainder 3",
+    "Quotient 12, remainder 0",
+    "Quotient 13, remainder 3",
+    "Quotient 11, remainder 9"
+   ],
+   "correct": 0,
+   "explanation": "6 × 12 = 72, 75 − 72 = 3. එබැවින් ලබ්ධිය 12 ද ශේෂය 3 ද වේ.",
+   "explanationEn": "6 × 12 = 72 and 75 − 72 = 3, so the quotient is 12 and the remainder is 3.",
+   "learningOutcome": "Divide with a remainder"
+  },
+  {
+   "key": "g6-ch03-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "බස් රථයක ආසන 45 ක් ඇත. සිසුන් 300 ක් චාරිකාවක් යාමට අවශ්‍ය අවම බස් රථ ගණන කීයද?",
+   "promptEn": "A bus has 45 seats. What is the least number of buses needed to take 300 students on a trip?",
+   "answer": "7",
+   "explanation": "300 ÷ 45 = 6 ශේෂය 30. ඉතිරි සිසුන් 30 සඳහා තවත් බසයක් අවශ්‍ය නිසා බස් 7 කි.",
+   "explanationEn": "300 ÷ 45 = 6 remainder 30. The remaining 30 students need one more bus, so 7 buses.",
+   "learningOutcome": "Solve problems by dividing whole numbers"
+  }
+ ]
+}

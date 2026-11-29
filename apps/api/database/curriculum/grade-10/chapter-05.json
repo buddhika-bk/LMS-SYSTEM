@@ -1,0 +1,255 @@
+{
+ "number": 5,
+ "part": 1,
+ "title": "ත්‍රිකෝණ අංගසාම්‍යය",
+ "titleEn": "Congruence of Triangles",
+ "outcomes": [
+  "තල රූප දෙකක අංගසාම්‍යය හඳුනා ගැනීම",
+  "ත්‍රිකෝණ දෙකක් අංගසම වීමට අවශ්‍ය අවස්ථා හඳුනා ගැනීම",
+  "ත්‍රිකෝණ අංගසාම්‍යය භාවිතයෙන් අනුමේය සාධනය කිරීම"
+ ],
+ "outcomesEn": [
+  "Recognize the congruence of two plane figures",
+  "Identify the conditions for two triangles to be congruent",
+  "Prove riders using the congruence of triangles"
+ ],
+ "questions": [
+  {
+   "key": "g10-ch05-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "හැඩයෙන් හා ප්‍රමාණයෙන් සර්වසම තල රූප දෙකක් හඳුන්වන්නේ කෙසේද?",
+   "promptEn": "What are two plane figures identical in shape and size called?",
+   "options": [
+    "අංගසම රූප",
+    "සමරූපී රූප පමණි",
+    "සමාන්තර රූප",
+    "සමමිතික රූප"
+   ],
+   "optionsEn": [
+    "Congruent figures",
+    "Only similar figures",
+    "Parallel figures",
+    "Symmetric figures"
+   ],
+   "correct": 0,
+   "explanation": "එකක් අනෙක මත හරියටම සමපාත වන රූප අංගසම වේ.",
+   "explanationEn": "Figures that fit exactly on each other are congruent.",
+   "learningOutcome": "Recognize congruence"
+  },
+  {
+   "key": "g10-ch05-q02",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "ත්‍රිකෝණ දෙකක පාද තුනම අනුරූපව සමාන නම් ඒවා අංගසම වන අවස්ථාව කුමක්ද?",
+   "promptEn": "If all three sides of two triangles are equal in pairs, which congruence case applies?",
+   "options": [
+    "පා.පා.පා. (SSS)",
+    "කෝ.කෝ.කෝ. (AAA)",
+    "පා.කෝ.පා. (SAS)",
+    "ක.පා. (RHS)"
+   ],
+   "optionsEn": [
+    "SSS",
+    "AAA",
+    "SAS",
+    "RHS"
+   ],
+   "correct": 0,
+   "explanation": "පාද තුන අනුරූපව සමාන නම් පා.පා.පා. අවස්ථාව අනුව අංගසම වේ.",
+   "explanationEn": "Three pairs of equal sides give congruence by SSS.",
+   "learningOutcome": "Identify conditions for congruence"
+  },
+  {
+   "key": "g10-ch05-q03",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "ත්‍රිකෝණ දෙකක පාද දෙකක් හා ඒවා අතර කෝණය අනුරූපව සමාන නම් අංගසම වන අවස්ථාව කුමක්ද?",
+   "promptEn": "If two sides and the included angle of two triangles are equal, which case applies?",
+   "options": [
+    "පා.කෝ.පා. (SAS)",
+    "පා.පා.පා. (SSS)",
+    "කෝ.කෝ.පා. (AAS)",
+    "කෝ.කෝ.කෝ. (AAA)"
+   ],
+   "optionsEn": [
+    "SAS",
+    "SSS",
+    "AAS",
+    "AAA"
+   ],
+   "correct": 0,
+   "explanation": "පාද දෙකක් හා අන්තර්ගත කෝණය → පා.කෝ.පා.",
+   "explanationEn": "Two sides and the included angle give SAS.",
+   "learningOutcome": "Identify conditions for congruence"
+  },
+  {
+   "key": "g10-ch05-q04",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "ඍජුකෝණී ත්‍රිකෝණ දෙකක කර්ණ හා තවත් පාදයක් අනුරූපව සමාන නම් අංගසම වන අවස්ථාව කුමක්ද?",
+   "promptEn": "If two right-angled triangles have equal hypotenuses and one other equal side, which case applies?",
+   "options": [
+    "ක.පා. (RHS)",
+    "පා.පා.පා. (SSS)",
+    "කෝ.කෝ.කෝ. (AAA)",
+    "පා.කෝ.පා. (SAS)"
+   ],
+   "optionsEn": [
+    "RHS",
+    "SSS",
+    "AAA",
+    "SAS"
+   ],
+   "correct": 0,
+   "explanation": "ඍජු කෝණය, කර්ණය හා පාදයක් → ක.පා. අවස්ථාව.",
+   "explanationEn": "Right angle, hypotenuse and a side give RHS.",
+   "learningOutcome": "Identify conditions for congruence"
+  },
+  {
+   "key": "g10-ch05-q05",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "කෝණ තුනම අනුරූපව සමාන ත්‍රිකෝණ දෙකක් සෑම විටම අංගසම වේ.",
+   "promptEn": "Two triangles with all three angles equal are always congruent.",
+   "correct": 1,
+   "explanation": "කෝ.කෝ.කෝ. අංගසාම්‍යයක් නොවේ. ත්‍රිකෝණ එකම හැඩයෙන් වුවද ප්‍රමාණය වෙනස් විය හැක.",
+   "explanationEn": "AAA is not a congruence case; the triangles can be the same shape but different sizes.",
+   "learningOutcome": "Identify conditions for congruence"
+  },
+  {
+   "key": "g10-ch05-q06",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "අංගසම ත්‍රිකෝණවල අනුරූප කෝණ සමාන වේ.",
+   "promptEn": "Corresponding angles of congruent triangles are equal.",
+   "correct": 0,
+   "explanation": "අංගසම ත්‍රිකෝණවල සියලු අනුරූප අංග සමාන වේ.",
+   "explanationEn": "All corresponding parts of congruent triangles are equal.",
+   "learningOutcome": "Recognize congruence"
+  },
+  {
+   "key": "g10-ch05-q07",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "△ABC ≡ △PQR හා AB = 6 cm නම් PQ කීයද? (cm)",
+   "promptEn": "△ABC ≡ △PQR and AB = 6 cm. Find PQ. (cm)",
+   "answer": "6",
+   "explanation": "අංගසම ත්‍රිකෝණවල අනුරූප පාද සමාන වේ.",
+   "explanationEn": "Corresponding sides of congruent triangles are equal.",
+   "learningOutcome": "Use congruence"
+  },
+  {
+   "key": "g10-ch05-q08",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "△ABC ≡ △PQR හා ∠B = 70° නම් ∠Q අංශක කීයද?",
+   "promptEn": "△ABC ≡ △PQR and ∠B = 70°. Find ∠Q.",
+   "answer": "70",
+   "explanation": "∠B හා ∠Q අනුරූප කෝණ ය.",
+   "explanationEn": "∠B and ∠Q are corresponding angles.",
+   "learningOutcome": "Use congruence"
+  },
+  {
+   "key": "g10-ch05-q09",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "△ABC ≡ △DEF, ∠A = 50° හා ∠B = 60° නම් ∠F අංශක කීයද?",
+   "promptEn": "△ABC ≡ △DEF, ∠A = 50° and ∠B = 60°. Find ∠F.",
+   "answer": "70",
+   "explanation": "∠C = 180 − 110 = 70°. ∠F = ∠C.",
+   "explanationEn": "∠C = 180 − 110 = 70° and ∠F = ∠C.",
+   "learningOutcome": "Use congruence"
+  },
+  {
+   "key": "g10-ch05-q10",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "ත්‍රිකෝණ දෙකක කෝණ දෙකක් හා එක් අනුරූප පාදයක් සමාන නම් අංගසම වන අවස්ථාව කුමක්ද?",
+   "promptEn": "If two angles and one corresponding side of two triangles are equal, which case applies?",
+   "options": [
+    "කෝ.කෝ.පා. (AAS)",
+    "පා.පා.පා. (SSS)",
+    "පා.කෝ.පා. (SAS)",
+    "ක.පා. (RHS)"
+   ],
+   "optionsEn": [
+    "AAS",
+    "SSS",
+    "SAS",
+    "RHS"
+   ],
+   "correct": 0,
+   "explanation": "කෝණ දෙකක් හා අනුරූප පාදයක් → කෝ.කෝ.පා.",
+   "explanationEn": "Two angles and a corresponding side give AAS.",
+   "learningOutcome": "Identify conditions for congruence"
+  },
+  {
+   "key": "g10-ch05-q11",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "පා.පා.කෝ. (පාද දෙකක් හා අන්තර්ගත නොවන කෝණයක්) සෑම විටම අංගසාම්‍යය සහතික කරයි.",
+   "promptEn": "SSA (two sides and a non-included angle) always guarantees congruence.",
+   "correct": 1,
+   "explanation": "පා.පා.කෝ. අංගසාම්‍ය අවස්ථාවක් නොවේ (ඍජුකෝණී ත්‍රිකෝණ හැර).",
+   "explanationEn": "SSA is not a congruence case (except the right-angle RHS case).",
+   "learningOutcome": "Identify conditions for congruence"
+  },
+  {
+   "key": "g10-ch05-q12",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ABCD සමාන්තරාස්‍රයේ විකර්ණය AC මඟින් △ABC හා △CDA සෑදේ. AB = 8 cm නම් CD කීයද? (cm)",
+   "promptEn": "Diagonal AC of parallelogram ABCD forms triangles ABC and CDA. If AB = 8 cm, find CD. (cm)",
+   "answer": "8",
+   "explanation": "△ABC ≡ △CDA (පා.පා.පා. / කෝ.පා.කෝ.), එබැවින් CD = AB.",
+   "explanationEn": "△ABC ≡ △CDA, so CD = AB.",
+   "learningOutcome": "Prove riders using congruence"
+  },
+  {
+   "key": "g10-ch05-q13",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "AB = AC වන ABC ත්‍රිකෝණයේ, A සිට BC හි මධ්‍ය ලක්ෂ්‍යය D ට ඇඳි රේඛාවෙන් සෑදෙන △ABD හා △ACD අංගසම වන්නේ කුමන අවස්ථාවෙන්ද?",
+   "promptEn": "In triangle ABC with AB = AC, D is the midpoint of BC. Triangles ABD and ACD are congruent by which case?",
+   "options": [
+    "පා.පා.පා. (SSS)",
+    "කෝ.කෝ.කෝ. (AAA)",
+    "ක.පා. පමණි",
+    "අංගසම නොවේ"
+   ],
+   "optionsEn": [
+    "SSS",
+    "AAA",
+    "Only RHS",
+    "Not congruent"
+   ],
+   "correct": 0,
+   "explanation": "AB = AC, BD = DC, AD පොදුයි → පා.පා.පා.",
+   "explanationEn": "AB = AC, BD = DC and AD is common: SSS.",
+   "learningOutcome": "Prove riders using congruence"
+  },
+  {
+   "key": "g10-ch05-q14",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "ත්‍රිකෝණ දෙකක් අංගසම නම් ඒවායේ වර්ගඵල සමාන වේ.",
+   "promptEn": "If two triangles are congruent, their areas are equal.",
+   "correct": 0,
+   "explanation": "හැඩය හා ප්‍රමාණය සමාන නිසා වර්ගඵලය ද සමාන ය.",
+   "explanationEn": "Same shape and size means the same area.",
+   "learningOutcome": "Recognize congruence"
+  },
+  {
+   "key": "g10-ch05-q15",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "△XYZ ≡ △LMN හා YZ = 9 cm නම් MN කීයද? (cm)",
+   "promptEn": "△XYZ ≡ △LMN and YZ = 9 cm. Find MN. (cm)",
+   "answer": "9",
+   "explanation": "YZ හා MN අනුරූප පාද ය.",
+   "explanationEn": "YZ and MN are corresponding sides.",
+   "learningOutcome": "Use congruence"
+  }
+ ]
+}

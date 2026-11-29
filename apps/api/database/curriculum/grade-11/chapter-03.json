@@ -1,0 +1,239 @@
+{
+ "number": 3,
+ "part": 1,
+ "title": "දර්ශක හා ලඝුගණක II",
+ "titleEn": "Indices and Logarithms II",
+ "outcomes": [
+  "0 හා 1 අතර සංඛ්‍යාවල බල හා මූල ඇතුළත් ගුණිත හා ලබ්ධි ලඝුගණක වගුවෙන් සුළු කිරීම"
+ ],
+ "outcomesEn": [
+  "Use the log table to simplify products and quotients of powers and roots of numbers between 0 and 1"
+ ],
+ "questions": [
+  {
+   "key": "g11-ch03-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "lg 0.5 හි පූර්ණාංශය කුමක්ද?",
+   "promptEn": "What is the characteristic of lg 0.5?",
+   "options": [
+    "1̄",
+    "0",
+    "1",
+    "2̄"
+   ],
+   "optionsEn": [
+    "1̄",
+    "0",
+    "1",
+    "2̄"
+   ],
+   "correct": 0,
+   "explanation": "0.5 = 5 × 10⁻¹ → පූර්ණාංශය −1 (1̄).",
+   "explanationEn": "0.5 = 5 × 10⁻¹, so the characteristic is −1 (1̄).",
+   "learningOutcome": "Find characteristics of small numbers"
+  },
+  {
+   "key": "g11-ch03-q02",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "lg 0.032 හි පූර්ණාංශය කුමක්ද?",
+   "promptEn": "What is the characteristic of lg 0.032?",
+   "options": [
+    "2̄",
+    "1̄",
+    "3̄",
+    "2"
+   ],
+   "optionsEn": [
+    "2̄",
+    "1̄",
+    "3̄",
+    "2"
+   ],
+   "correct": 0,
+   "explanation": "0.032 = 3.2 × 10⁻².",
+   "explanationEn": "0.032 = 3.2 × 10⁻².",
+   "learningOutcome": "Find characteristics of small numbers"
+  },
+  {
+   "key": "g11-ch03-q03",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "lg 0.0071 හි පූර්ණාංශය කුමක්ද?",
+   "promptEn": "What is the characteristic of lg 0.0071?",
+   "options": [
+    "3̄",
+    "2̄",
+    "4̄",
+    "3"
+   ],
+   "optionsEn": [
+    "3̄",
+    "2̄",
+    "4̄",
+    "3"
+   ],
+   "correct": 0,
+   "explanation": "0.0071 = 7.1 × 10⁻³.",
+   "explanationEn": "0.0071 = 7.1 × 10⁻³.",
+   "learningOutcome": "Find characteristics of small numbers"
+  },
+  {
+   "key": "g11-ch03-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "lg 2 = 0.3010 නම් lg 0.2 = 1̄.3010 වේ. මෙය දශම සංඛ්‍යාවක් ලෙස කීයද?",
+   "promptEn": "Given lg 2 = 0.3010, lg 0.2 = 1̄.3010. Write this as an ordinary decimal.",
+   "answer": "-0.699",
+   "explanation": "−1 + 0.3010 = −0.6990.",
+   "explanationEn": "−1 + 0.3010 = −0.6990.",
+   "learningOutcome": "Interpret bar notation"
+  },
+  {
+   "key": "g11-ch03-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "2̄.5 + 1̄.7 හි පූර්ණාංශය (බාර් ආකාරයෙන් ලියූ විට එහි සංඛ්‍යාව) සෘණ සංඛ්‍යාවක් ලෙස කීයද?",
+   "promptEn": "Add 2̄.5 + 1̄.7. What is the characteristic of the result, as a negative integer?",
+   "answer": "-2",
+   "explanation": "−2 − 1 + 1.2 = −2 + 0.2 → 2̄.2.",
+   "explanationEn": "−2 − 1 + 1.2 = −2 + 0.2, which is 2̄.2.",
+   "learningOutcome": "Add logarithms with bars"
+  },
+  {
+   "key": "g11-ch03-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "lg 2 = 0.3010 නම් lg 0.04 හි අගය දශම සංඛ්‍යාවක් ලෙස කීයද?",
+   "promptEn": "Given lg 2 = 0.3010, find lg 0.04 as an ordinary decimal.",
+   "answer": "-1.398",
+   "explanation": "lg 4 − 2 = 0.6020 − 2 = −1.3980.",
+   "explanationEn": "lg 4 − 2 = 0.6020 − 2 = −1.3980.",
+   "learningOutcome": "Use logs of small numbers"
+  },
+  {
+   "key": "g11-ch03-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "lg x = 1̄.3010 හා lg 2 = 0.3010 නම් x කීයද?",
+   "promptEn": "If lg x = 1̄.3010 and lg 2 = 0.3010, find x.",
+   "answer": "0.2",
+   "explanation": "x = 2 × 10⁻¹ = 0.2.",
+   "explanationEn": "x = 2 × 10⁻¹ = 0.2.",
+   "learningOutcome": "Find antilogarithms"
+  },
+  {
+   "key": "g11-ch03-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "lg x = 2̄.4771 හා lg 3 = 0.4771 නම් x කීයද?",
+   "promptEn": "If lg x = 2̄.4771 and lg 3 = 0.4771, find x.",
+   "answer": "0.03",
+   "explanation": "x = 3 × 10⁻² = 0.03.",
+   "explanationEn": "x = 3 × 10⁻² = 0.03.",
+   "learningOutcome": "Find antilogarithms"
+  },
+  {
+   "key": "g11-ch03-q09",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "1̄.6 × 2 හි අගය කුමක්ද?",
+   "promptEn": "What is 1̄.6 × 2?",
+   "options": [
+    "1̄.2",
+    "2̄.2",
+    "2̄.12",
+    "1̄.12"
+   ],
+   "optionsEn": [
+    "1̄.2",
+    "2̄.2",
+    "2̄.12",
+    "1̄.12"
+   ],
+   "correct": 0,
+   "explanation": "(−1 + 0.6) × 2 = −2 + 1.2 = −1 + 0.2 → 1̄.2.",
+   "explanationEn": "(−1 + 0.6) × 2 = −2 + 1.2 = −1 + 0.2, which is 1̄.2.",
+   "learningOutcome": "Multiply logarithms with bars"
+  },
+  {
+   "key": "g11-ch03-q10",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "√0.49 ගණනයේදී ලඝුගණක ක්‍රමයේ කළ යුත්තේ කුමක්ද?",
+   "promptEn": "To find √0.49 with logarithms, what do you do with lg 0.49?",
+   "options": [
+    "2 න් බෙදීම",
+    "2 න් ගුණ කිරීම",
+    "2 එකතු කිරීම",
+    "2 අඩු කිරීම"
+   ],
+   "optionsEn": [
+    "Divide it by 2",
+    "Multiply it by 2",
+    "Add 2",
+    "Subtract 2"
+   ],
+   "correct": 0,
+   "explanation": "lg √x = ½ lg x.",
+   "explanationEn": "lg √x = ½ lg x.",
+   "learningOutcome": "Use logs for roots"
+  },
+  {
+   "key": "g11-ch03-q11",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "0 හා 1 අතර සංඛ්‍යාවක ලඝුගණකය සෘණ වේ.",
+   "promptEn": "The logarithm of a number between 0 and 1 is negative.",
+   "correct": 0,
+   "explanation": "10 හි සෘණ බලයකි.",
+   "explanationEn": "It is a negative power of 10.",
+   "learningOutcome": "Use logs of small numbers"
+  },
+  {
+   "key": "g11-ch03-q12",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "1̄.5 = −1.5 වේ.",
+   "promptEn": "1̄.5 = −1.5.",
+   "correct": 1,
+   "explanation": "1̄.5 = −1 + 0.5 = −0.5.",
+   "explanationEn": "1̄.5 = −1 + 0.5 = −0.5.",
+   "learningOutcome": "Interpret bar notation"
+  },
+  {
+   "key": "g11-ch03-q13",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "lg 0.001 = 3̄ වේ.",
+   "promptEn": "lg 0.001 = 3̄.",
+   "correct": 0,
+   "explanation": "0.001 = 10⁻³.",
+   "explanationEn": "0.001 = 10⁻³.",
+   "learningOutcome": "Use logs of small numbers"
+  },
+  {
+   "key": "g11-ch03-q14",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "lg 0.1 හි අගය කීයද?",
+   "promptEn": "What is lg 0.1?",
+   "answer": "-1",
+   "explanation": "10⁻¹ = 0.1.",
+   "explanationEn": "10⁻¹ = 0.1.",
+   "learningOutcome": "Use logs of small numbers"
+  },
+  {
+   "key": "g11-ch03-q15",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "lg 0.01 + lg 1000 හි අගය කීයද?",
+   "promptEn": "What is lg 0.01 + lg 1000?",
+   "answer": "1",
+   "explanation": "−2 + 3 = 1.",
+   "explanationEn": "−2 + 3 = 1.",
+   "learningOutcome": "Use logs of small numbers"
+  }
+ ]
+}

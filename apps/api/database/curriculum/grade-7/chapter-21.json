@@ -1,0 +1,219 @@
+{
+ "number": 21,
+ "part": 2,
+ "title": "අනුපාත",
+ "titleEn": "Ratios",
+ "outcomes": [
+  "දී ඇති අනුපාතයකට රාශියක් බෙදීම",
+  "අනුපාතයක පදයක අගය දී ඇති විට මුළු අගය හෝ අනෙක් පදවල අගය සෙවීම",
+  "ප්‍රායෝගික අවස්ථාවලදී අනුපාත පිළිබඳ දැනුම යෙදීම"
+ ],
+ "outcomesEn": [
+  "Divide a quantity in a given ratio",
+  "Find the total or the other terms when the value of one term of a ratio is given",
+  "Apply knowledge on ratios in practical situations"
+ ],
+ "questions": [
+  {
+   "key": "g7-ch21-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "රුපියල් 600 ක් 1 : 2 අනුපාතයට බෙදූ විට කුඩා කොටස කීයද? (රුපියල්වලින්)",
+   "promptEn": "Rs. 600 is divided in the ratio 1 : 2. What is the smaller share in rupees?",
+   "answer": "200",
+   "explanation": "කොටස් 3 කි. 600 ÷ 3 = 200. කුඩා කොටස 1 × 200 = 200.",
+   "explanationEn": "There are 3 parts. 600 ÷ 3 = 200, so the smaller share is 200.",
+   "learningOutcome": "Divide a quantity in a given ratio"
+  },
+  {
+   "key": "g7-ch21-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "රුපියල් 600 ක් 1 : 2 අනුපාතයට බෙදූ විට විශාල කොටස කීයද? (රුපියල්වලින්)",
+   "promptEn": "Rs. 600 is divided in the ratio 1 : 2. What is the larger share in rupees?",
+   "answer": "400",
+   "explanation": "එක් කොටසක් 200. විශාල කොටස 2 × 200 = 400.",
+   "explanationEn": "One part is 200, so the larger share is 2 × 200 = 400.",
+   "learningOutcome": "Divide a quantity in a given ratio"
+  },
+  {
+   "key": "g7-ch21-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "අඹ 35 ක් නිමල් හා කමල් අතර 3 : 4 අනුපාතයට බෙදූ විට නිමල්ට ලැබෙන ගණන කීයද?",
+   "promptEn": "35 mangoes are shared between Nimal and Kamal in the ratio 3 : 4. How many does Nimal get?",
+   "answer": "15",
+   "explanation": "කොටස් 7. 35 ÷ 7 = 5. නිමල් 3 × 5 = 15.",
+   "explanationEn": "7 parts; 35 ÷ 7 = 5, so Nimal gets 3 × 5 = 15.",
+   "learningOutcome": "Divide a quantity in a given ratio"
+  },
+  {
+   "key": "g7-ch21-q04",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "පබළු 60 ක් A, B, C අතර 2 : 3 : 5 අනුපාතයට බෙදූ විට C ට ලැබෙන ගණන කීයද?",
+   "promptEn": "60 beads are shared among A, B and C in the ratio 2 : 3 : 5. How many does C get?",
+   "answer": "30",
+   "explanation": "කොටස් 10. 60 ÷ 10 = 6. C = 5 × 6 = 30.",
+   "explanationEn": "10 parts; 60 ÷ 10 = 6, so C gets 5 × 6 = 30.",
+   "learningOutcome": "Divide a quantity in a given ratio"
+  },
+  {
+   "key": "g7-ch21-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "පිරිමි හා ගැහැනු ළමයින් 4 : 5 අනුපාතයට ඇත. පිරිමි ළමයින් 20 ක් නම් ගැහැනු ළමයින් කී දෙනෙක්ද?",
+   "promptEn": "Boys and girls are in the ratio 4 : 5. If there are 20 boys, how many girls are there?",
+   "answer": "25",
+   "explanation": "4 × 5 = 20 නිසා එක් කොටසක් 5. ගැහැනු 5 × 5 = 25.",
+   "explanationEn": "4 parts = 20, so one part is 5 and girls = 5 × 5 = 25.",
+   "learningOutcome": "Find other terms when one term is given"
+  },
+  {
+   "key": "g7-ch21-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "පිරිමි හා ගැහැනු ළමයින් 4 : 5 අනුපාතයට ඇත. පිරිමි ළමයින් 20 ක් නම් මුළු ළමයින් ගණන කීයද?",
+   "promptEn": "Boys and girls are in the ratio 4 : 5. If there are 20 boys, how many children are there altogether?",
+   "answer": "45",
+   "explanation": "එක් කොටසක් 5. මුළු කොටස් 9 × 5 = 45.",
+   "explanationEn": "One part is 5, so the total is 9 × 5 = 45.",
+   "learningOutcome": "Find the total when one term is given"
+  },
+  {
+   "key": "g7-ch21-q07",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "සිමෙන්ති හා වැලි 1 : 3 අනුපාතයට මිශ්‍ර කරයි. සිමෙන්ති බාල්දි 4 කට වැලි බාල්දි කීයක් අවශ්‍යද?",
+   "promptEn": "Cement and sand are mixed in the ratio 1 : 3. How many buckets of sand are needed for 4 buckets of cement?",
+   "options": [
+    "12",
+    "7",
+    "3",
+    "16"
+   ],
+   "optionsEn": [
+    "12",
+    "7",
+    "3",
+    "16"
+   ],
+   "correct": 0,
+   "explanation": "1 : 3 = 4 : 12.",
+   "explanationEn": "1 : 3 = 4 : 12.",
+   "learningOutcome": "Apply ratios in practical situations"
+  },
+  {
+   "key": "g7-ch21-q08",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "රුපියල් 900 ක් 4 : 5 අනුපාතයට බෙදූ විට කොටස් දෙක කුමක්ද?",
+   "promptEn": "Rs. 900 is divided in the ratio 4 : 5. What are the two shares?",
+   "options": [
+    "රු. 400 හා රු. 500",
+    "රු. 450 හා රු. 450",
+    "රු. 360 හා රු. 540",
+    "රු. 300 හා රු. 600"
+   ],
+   "optionsEn": [
+    "Rs. 400 and Rs. 500",
+    "Rs. 450 and Rs. 450",
+    "Rs. 360 and Rs. 540",
+    "Rs. 300 and Rs. 600"
+   ],
+   "correct": 0,
+   "explanation": "කොටස් 9. 900 ÷ 9 = 100. 4 × 100 = 400, 5 × 100 = 500.",
+   "explanationEn": "9 parts; 900 ÷ 9 = 100, so 400 and 500.",
+   "learningOutcome": "Divide a quantity in a given ratio"
+  },
+  {
+   "key": "g7-ch21-q09",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "2 : 3 අනුපාතයට බෙදූ විට මුළු කොටස් ගණන 5 කි.",
+   "promptEn": "When dividing in the ratio 2 : 3, there are 5 parts in total.",
+   "correct": 0,
+   "explanation": "2 + 3 = 5.",
+   "explanationEn": "2 + 3 = 5.",
+   "learningOutcome": "Divide a quantity in a given ratio"
+  },
+  {
+   "key": "g7-ch21-q10",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "රුපියල් 100 ක් 3 : 2 අනුපාතයට බෙදූ විට විශාල කොටස රුපියල් 40 කි.",
+   "promptEn": "When Rs. 100 is divided in the ratio 3 : 2, the larger share is Rs. 40.",
+   "correct": 1,
+   "explanation": "එක් කොටසක් 100 ÷ 5 = 20. විශාල කොටස 3 × 20 = 60.",
+   "explanationEn": "One part is 100 ÷ 5 = 20, so the larger share is 3 × 20 = 60.",
+   "learningOutcome": "Divide a quantity in a given ratio"
+  },
+  {
+   "key": "g7-ch21-q11",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "සිතියමක 1 cm : 5 km අනුපාතය භාවිත වේ. සිතියමේ 4 cm ක දුර සැබෑ ලෙස කිලෝමීටර කීයද?",
+   "promptEn": "A map uses 1 cm : 5 km. How many kilometres is a 4 cm distance on the map?",
+   "answer": "20",
+   "explanation": "4 × 5 = 20 km.",
+   "explanationEn": "4 × 5 = 20 km.",
+   "learningOutcome": "Apply ratios in practical situations"
+  },
+  {
+   "key": "g7-ch21-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "A : B = 2 : 3 හා B ට රුපියල් 90 ලැබේ. A ට ලැබෙන මුදල කීයද?",
+   "promptEn": "A : B = 2 : 3 and B gets Rs. 90. How much does A get?",
+   "options": [
+    "රු. 60",
+    "රු. 135",
+    "රු. 45",
+    "රු. 30"
+   ],
+   "optionsEn": [
+    "Rs. 60",
+    "Rs. 135",
+    "Rs. 45",
+    "Rs. 30"
+   ],
+   "correct": 0,
+   "explanation": "3 කොටස් = 90, එක් කොටසක් 30. A = 2 × 30 = 60.",
+   "explanationEn": "3 parts = 90, so one part is 30 and A gets 2 × 30 = 60.",
+   "learningOutcome": "Find other terms when one term is given"
+  },
+  {
+   "key": "g7-ch21-q13",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "කේක් සාදන විට පිටි හා සීනි 5 : 2 අනුපාතයට භාවිත කරයි. පිටි 500 g ක් නම් සීනි ග්‍රෑම් කීයද?",
+   "promptEn": "Flour and sugar are used in the ratio 5 : 2 for a cake. If there is 500 g of flour, how many grams of sugar?",
+   "answer": "200",
+   "explanation": "5 කොටස් = 500 g, එක් කොටසක් 100 g. සීනි 2 × 100 = 200 g.",
+   "explanationEn": "5 parts = 500 g, so one part is 100 g and sugar is 200 g.",
+   "learningOutcome": "Apply ratios in practical situations"
+  },
+  {
+   "key": "g7-ch21-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "රාශියක් 1 : 1 අනුපාතයට බෙදීම යනු එය සමාන කොටස් දෙකකට බෙදීමයි.",
+   "promptEn": "Dividing a quantity in the ratio 1 : 1 means splitting it into two equal parts.",
+   "correct": 0,
+   "explanation": "කොටස් දෙකම එක් කොටසක් බැගින් නිසා සමාන වේ.",
+   "explanationEn": "Each share is one part, so they are equal.",
+   "learningOutcome": "Divide a quantity in a given ratio"
+  },
+  {
+   "key": "g7-ch21-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "රුපියල් 1 200 ක් සහෝදරයන් තිදෙනා අතර 1 : 2 : 3 අනුපාතයට බෙදූ විට ලොකුම කොටස කීයද? (රුපියල්වලින්)",
+   "promptEn": "Rs. 1 200 is shared among three brothers in the ratio 1 : 2 : 3. What is the largest share in rupees?",
+   "answer": "600",
+   "explanation": "කොටස් 6. 1200 ÷ 6 = 200. ලොකුම 3 × 200 = 600.",
+   "explanationEn": "6 parts; 1200 ÷ 6 = 200, so the largest share is 3 × 200 = 600.",
+   "learningOutcome": "Divide a quantity in a given ratio"
+  }
+ ]
+}

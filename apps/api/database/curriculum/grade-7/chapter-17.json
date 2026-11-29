@@ -1,0 +1,233 @@
+{
+ "number": 17,
+ "part": 2,
+ "title": "වර්ගඵලය",
+ "titleEn": "Area",
+ "outcomes": [
+  "වර්ගඵලය මැනීමට භාවිත කරන ඒකක හඳුනා ගැනීම",
+  "සූත්‍ර භාවිතයෙන් සමචතුරස්‍ර හා ඍජුකෝණාස්‍රවල වර්ගඵල සෙවීම",
+  "සංයුක්ත තල රූපවල වර්ගඵල සෙවීම",
+  "වර්ගඵලය ආශ්‍රිත ගැටලු විසඳීම"
+ ],
+ "outcomesEn": [
+  "Identify the units used to measure areas",
+  "Find the areas of squares and rectangles using formulae",
+  "Find areas of composite plane figures",
+  "Solve problems related to area"
+ ],
+ "questions": [
+  {
+   "key": "g7-ch17-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "දිග 8 cm හා පළල 5 cm වන ඍජුකෝණාස්‍රයක වර්ගඵලය කීයද? (cm² වලින්)",
+   "promptEn": "Find the area of a rectangle 8 cm long and 5 cm wide, in cm².",
+   "answer": "40",
+   "explanation": "වර්ගඵලය = දිග × පළල = 8 × 5 = 40 cm².",
+   "explanationEn": "Area = length × breadth = 8 × 5 = 40 cm².",
+   "learningOutcome": "Find the area of a rectangle using a formula"
+  },
+  {
+   "key": "g7-ch17-q02",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "පාදයක දිග 6 cm වන සමචතුරස්‍රයක වර්ගඵලය කීයද? (cm² වලින්)",
+   "promptEn": "Find the area of a square with 6 cm sides, in cm².",
+   "answer": "36",
+   "explanation": "වර්ගඵලය = පාදය × පාදය = 6 × 6 = 36 cm².",
+   "explanationEn": "Area = side × side = 6 × 6 = 36 cm².",
+   "learningOutcome": "Find the area of a square using a formula"
+  },
+  {
+   "key": "g7-ch17-q03",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "කාමරයක බිම වර්ගඵලය මැනීමට වඩාත් සුදුසු ඒකකය කුමක්ද?",
+   "promptEn": "Which unit is most suitable for measuring the area of a room's floor?",
+   "options": [
+    "m²",
+    "cm",
+    "km",
+    "mm²"
+   ],
+   "optionsEn": [
+    "m²",
+    "cm",
+    "km",
+    "mm²"
+   ],
+   "correct": 0,
+   "explanation": "කාමරයක බිම වැනි විශාල පෘෂ්ඨ වර්ග මීටරවලින් (m²) මනී.",
+   "explanationEn": "Large surfaces like a floor are measured in square metres (m²).",
+   "learningOutcome": "Identify units of area"
+  },
+  {
+   "key": "g7-ch17-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "වර්ගඵලය 54 cm² වන ඍජුකෝණාස්‍රයක දිග 9 cm නම් පළල කීයද? (cm වලින්)",
+   "promptEn": "A rectangle has an area of 54 cm² and a length of 9 cm. What is its breadth in cm?",
+   "answer": "6",
+   "explanation": "පළල = වර්ගඵලය ÷ දිග = 54 ÷ 9 = 6 cm.",
+   "explanationEn": "Breadth = area ÷ length = 54 ÷ 9 = 6 cm.",
+   "learningOutcome": "Solve problems related to area"
+  },
+  {
+   "key": "g7-ch17-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "වර්ගඵලය 49 cm² වන සමචතුරස්‍රයක පාදයක දිග කීයද? (cm වලින්)",
+   "promptEn": "A square has an area of 49 cm². How long is one side in cm?",
+   "answer": "7",
+   "explanation": "7 × 7 = 49 නිසා පාදය 7 cm.",
+   "explanationEn": "7 × 7 = 49, so the side is 7 cm.",
+   "learningOutcome": "Solve problems related to area"
+  },
+  {
+   "key": "g7-ch17-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "දිග 10 cm හා පළල 6 cm වන ඍජුකෝණාස්‍රයකින් පාදය 2 cm වන සමචතුරස්‍රයක් කපා ඉවත් කළේය. ඉතිරි කොටසේ වර්ගඵලය කීයද? (cm² වලින්)",
+   "promptEn": "A 2 cm square is cut out of a rectangle 10 cm by 6 cm. What is the area of the remaining part in cm²?",
+   "answer": "56",
+   "explanation": "60 − 4 = 56 cm².",
+   "explanationEn": "60 − 4 = 56 cm².",
+   "learningOutcome": "Find areas of composite plane figures"
+  },
+  {
+   "key": "g7-ch17-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "සංයුක්ත රූපයක් 6 cm × 4 cm ඍජුකෝණාස්‍රයකින් හා 3 cm × 2 cm ඍජුකෝණාස්‍රයකින් සෑදී ඇත (අතිච්ඡාදනය නැත). මුළු වර්ගඵලය කීයද? (cm² වලින්)",
+   "promptEn": "A composite figure is made of a 6 cm × 4 cm rectangle and a 3 cm × 2 cm rectangle that do not overlap. What is its total area in cm²?",
+   "answer": "30",
+   "explanation": "24 + 6 = 30 cm².",
+   "explanationEn": "24 + 6 = 30 cm².",
+   "learningOutcome": "Find areas of composite plane figures"
+  },
+  {
+   "key": "g7-ch17-q08",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "1 m² වර්ග සෙන්ටිමීටර කීයකට සමානද?",
+   "promptEn": "1 m² equals how many square centimetres?",
+   "answer": "10000",
+   "explanation": "1 m = 100 cm. 1 m² = 100 cm × 100 cm = 10 000 cm².",
+   "explanationEn": "1 m = 100 cm, so 1 m² = 100 cm × 100 cm = 10 000 cm².",
+   "learningOutcome": "Identify units of area"
+  },
+  {
+   "key": "g7-ch17-q09",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "ඍජුකෝණාස්‍රයක වර්ගඵලය = දිග × පළල වේ.",
+   "promptEn": "The area of a rectangle = length × breadth.",
+   "correct": 0,
+   "explanation": "මෙය ඍජුකෝණාස්‍රයක වර්ගඵල සූත්‍රයයි.",
+   "explanationEn": "This is the area formula for a rectangle.",
+   "learningOutcome": "Find the area of a rectangle using a formula"
+  },
+  {
+   "key": "g7-ch17-q10",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "පාදයක දිග දෙගුණ කළ විට සමචතුරස්‍රයක වර්ගඵලය ද දෙගුණ වේ.",
+   "promptEn": "Doubling the side of a square doubles its area.",
+   "correct": 1,
+   "explanation": "පාදය 2 සිට 4 කළ විට වර්ගඵලය 4 සිට 16 වේ, එනම් හතර ගුණයකි.",
+   "explanationEn": "A side of 2 gives area 4, a side of 4 gives area 16, which is four times as much.",
+   "learningOutcome": "Solve problems related to area"
+  },
+  {
+   "key": "g7-ch17-q11",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "දිග 5 m හා පළල 4 m වන කාමරයක බිමට 1 m² ට රුපියල් 800 බැගින් ටයිල් එළීමට වැය වන මුදල කීයද? (රුපියල්වලින්)",
+   "promptEn": "A floor 5 m by 4 m is tiled at Rs. 800 per m². What is the total cost in rupees?",
+   "answer": "16000",
+   "explanation": "වර්ගඵලය 20 m². 20 × 800 = 16 000.",
+   "explanationEn": "Area = 20 m², and 20 × 800 = 16 000.",
+   "learningOutcome": "Solve problems related to area"
+  },
+  {
+   "key": "g7-ch17-q12",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "වර්ගඵලය 24 cm² වන ඍජුකෝණාස්‍රයක මිනුම් විය හැක්කේ කුමක්ද?",
+   "promptEn": "Which could be the measurements of a rectangle with an area of 24 cm²?",
+   "options": [
+    "6 cm × 4 cm",
+    "12 cm × 12 cm",
+    "20 cm × 4 cm",
+    "10 cm × 2 cm"
+   ],
+   "optionsEn": [
+    "6 cm × 4 cm",
+    "12 cm × 12 cm",
+    "20 cm × 4 cm",
+    "10 cm × 2 cm"
+   ],
+   "correct": 0,
+   "explanation": "6 × 4 = 24. අනෙක් ඒවා 144, 80, 20.",
+   "explanationEn": "6 × 4 = 24. The others give 144, 80 and 20.",
+   "learningOutcome": "Find the area of a rectangle using a formula"
+  },
+  {
+   "key": "g7-ch17-q13",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පරිමිතිය 20 cm වන සමචතුරස්‍රයක වර්ගඵලය කීයද?",
+   "promptEn": "A square has a perimeter of 20 cm. What is its area?",
+   "options": [
+    "25 cm²",
+    "20 cm²",
+    "16 cm²",
+    "100 cm²"
+   ],
+   "optionsEn": [
+    "25 cm²",
+    "20 cm²",
+    "16 cm²",
+    "100 cm²"
+   ],
+   "correct": 0,
+   "explanation": "පාදය 20 ÷ 4 = 5 cm. වර්ගඵලය 5 × 5 = 25 cm².",
+   "explanationEn": "Side = 20 ÷ 4 = 5 cm, so area = 5 × 5 = 25 cm².",
+   "learningOutcome": "Solve problems related to area"
+  },
+  {
+   "key": "g7-ch17-q14",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "8 m × 6 m ඍජුකෝණාස්‍රාකාර උද්‍යානයක් මැදින් පළල 1 m ක මාර්ගයක් දිග දිගේ දිවේ. මාර්ගයේ වර්ගඵලය කීයද?",
+   "promptEn": "A 1 m wide path runs along the length through the middle of an 8 m × 6 m garden. What is the area of the path?",
+   "options": [
+    "8 m²",
+    "6 m²",
+    "14 m²",
+    "48 m²"
+   ],
+   "optionsEn": [
+    "8 m²",
+    "6 m²",
+    "14 m²",
+    "48 m²"
+   ],
+   "correct": 0,
+   "explanation": "මාර්ගය 8 m × 1 m ඍජුකෝණාස්‍රයකි: 8 m².",
+   "explanationEn": "The path is an 8 m × 1 m rectangle: 8 m².",
+   "learningOutcome": "Solve problems related to area"
+  },
+  {
+   "key": "g7-ch17-q15",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "පරිමිතිය සමාන ඍජුකෝණාස්‍ර දෙකකට සෑම විටම සමාන වර්ගඵල ඇත.",
+   "promptEn": "Two rectangles with the same perimeter always have the same area.",
+   "correct": 1,
+   "explanation": "5 × 1 හා 3 × 3 දෙකටම පරිමිතිය 12 යි, නමුත් වර්ගඵල 5 හා 9 යි.",
+   "explanationEn": "5 × 1 and 3 × 3 both have perimeter 12, but areas 5 and 9.",
+   "learningOutcome": "Compare perimeter and area"
+  }
+ ]
+}

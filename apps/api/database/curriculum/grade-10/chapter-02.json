@@ -1,0 +1,229 @@
+{
+ "number": 2,
+ "part": 1,
+ "title": "වර්ගමූලය",
+ "titleEn": "Square Root",
+ "outcomes": [
+  "පූර්ණ වර්ගයක් නොවන ධන සංඛ්‍යාවක වර්ගමූලය ආසන්න කිරීම",
+  "බෙදීමේ ක්‍රමයෙන් වර්ගමූලයේ ආසන්න අගය සෙවීම"
+ ],
+ "outcomesEn": [
+  "Approximate the square root of a positive number that is not a perfect square",
+  "Use the division method to approximate a square root"
+ ],
+ "questions": [
+  {
+   "key": "g10-ch02-q01",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "√30 පිහිටන්නේ කුමන පූර්ණ සංඛ්‍යා දෙක අතරද?",
+   "promptEn": "Between which two whole numbers is √30?",
+   "options": [
+    "5 හා 6",
+    "4 හා 5",
+    "6 හා 7",
+    "3 හා 4"
+   ],
+   "optionsEn": [
+    "5 and 6",
+    "4 and 5",
+    "6 and 7",
+    "3 and 4"
+   ],
+   "correct": 0,
+   "explanation": "5² = 25, 6² = 36. 25 < 30 < 36.",
+   "explanationEn": "5² = 25 and 6² = 36, and 25 < 30 < 36.",
+   "learningOutcome": "Approximate square roots"
+  },
+  {
+   "key": "g10-ch02-q02",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "√50 හි ආසන්න අගය එක් දශමස්ථානයකට කුමක්ද?",
+   "promptEn": "What is √50 to one decimal place?",
+   "options": [
+    "7.1",
+    "7.0",
+    "7.5",
+    "25.0"
+   ],
+   "optionsEn": [
+    "7.1",
+    "7.0",
+    "7.5",
+    "25.0"
+   ],
+   "correct": 0,
+   "explanation": "7.07² ≈ 50. එක් දශමස්ථානයකට 7.1.",
+   "explanationEn": "7.07² ≈ 50, so 7.1 to one decimal place.",
+   "learningOutcome": "Approximate square roots"
+  },
+  {
+   "key": "g10-ch02-q03",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "√144 හි අගය කීයද?",
+   "promptEn": "What is √144?",
+   "answer": "12",
+   "explanation": "12 × 12 = 144.",
+   "explanationEn": "12 × 12 = 144.",
+   "learningOutcome": "Find square roots"
+  },
+  {
+   "key": "g10-ch02-q04",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "√6.25 හි අගය කීයද?",
+   "promptEn": "What is √6.25?",
+   "answer": "2.5",
+   "explanation": "2.5 × 2.5 = 6.25.",
+   "explanationEn": "2.5 × 2.5 = 6.25.",
+   "learningOutcome": "Find square roots of decimals"
+  },
+  {
+   "key": "g10-ch02-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "බෙදීමේ ක්‍රමයෙන් √529 සොයන්න.",
+   "promptEn": "Use the division method to find √529.",
+   "answer": "23",
+   "explanation": "23 × 23 = 529.",
+   "explanationEn": "23 × 23 = 529.",
+   "learningOutcome": "Use the division method"
+  },
+  {
+   "key": "g10-ch02-q06",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "බෙදීමේ ක්‍රමයෙන් √1225 සොයන්න.",
+   "promptEn": "Use the division method to find √1225.",
+   "answer": "35",
+   "explanation": "35 × 35 = 1225.",
+   "explanationEn": "35 × 35 = 1225.",
+   "learningOutcome": "Use the division method"
+  },
+  {
+   "key": "g10-ch02-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "බෙදීමේ ක්‍රමයෙන් √20.25 සොයන්න.",
+   "promptEn": "Use the division method to find √20.25.",
+   "answer": "4.5",
+   "explanation": "4.5 × 4.5 = 20.25.",
+   "explanationEn": "4.5 × 4.5 = 20.25.",
+   "learningOutcome": "Use the division method"
+  },
+  {
+   "key": "g10-ch02-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "√2 හි අගය දශමස්ථාන දෙකකට කීයද?",
+   "promptEn": "What is √2 to two decimal places?",
+   "answer": "1.41",
+   "explanation": "1.41² = 1.9881, 1.42² = 2.0164. √2 ≈ 1.414 → 1.41.",
+   "explanationEn": "1.41² = 1.9881 and 1.42² = 2.0164, so √2 ≈ 1.414, giving 1.41.",
+   "learningOutcome": "Approximate square roots"
+  },
+  {
+   "key": "g10-ch02-q09",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "√20 හි අගය 4 හා 5 අතර පිහිටයි.",
+   "promptEn": "√20 lies between 4 and 5.",
+   "correct": 0,
+   "explanation": "16 < 20 < 25.",
+   "explanationEn": "16 < 20 < 25.",
+   "learningOutcome": "Approximate square roots"
+  },
+  {
+   "key": "g10-ch02-q10",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "√0.09 = 0.03 වේ.",
+   "promptEn": "√0.09 = 0.03.",
+   "correct": 1,
+   "explanation": "0.3 × 0.3 = 0.09. √0.09 = 0.3.",
+   "explanationEn": "0.3 × 0.3 = 0.09, so √0.09 = 0.3.",
+   "learningOutcome": "Find square roots of decimals"
+  },
+  {
+   "key": "g10-ch02-q11",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "√80 හි ආසන්න අගය කුමන පූර්ණ සංඛ්‍යාවට වඩාත් ළඟද?",
+   "promptEn": "Which whole number is √80 closest to?",
+   "options": [
+    "9",
+    "8",
+    "10",
+    "40"
+   ],
+   "optionsEn": [
+    "9",
+    "8",
+    "10",
+    "40"
+   ],
+   "correct": 0,
+   "explanation": "9² = 81, එය 80 ට ඉතා ආසන්නයි.",
+   "explanationEn": "9² = 81, which is very close to 80.",
+   "learningOutcome": "Approximate square roots"
+  },
+  {
+   "key": "g10-ch02-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "වර්ගඵලය 40 m² වන සමචතුරස්‍රාකාර බිමක පාදයේ දිග ආසන්න වශයෙන් කීයද?",
+   "promptEn": "A square plot has area 40 m². Roughly how long is a side?",
+   "options": [
+    "6.3 m",
+    "20 m",
+    "10 m",
+    "4 m"
+   ],
+   "optionsEn": [
+    "6.3 m",
+    "20 m",
+    "10 m",
+    "4 m"
+   ],
+   "correct": 0,
+   "explanation": "√40 ≈ 6.32.",
+   "explanationEn": "√40 ≈ 6.32.",
+   "learningOutcome": "Solve problems with square roots"
+  },
+  {
+   "key": "g10-ch02-q13",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "පූර්ණ වර්ගයක් නොවන ධන පූර්ණ සංඛ්‍යාවක වර්ගමූලය පරිමේය සංඛ්‍යාවක් නොවේ.",
+   "promptEn": "The square root of a positive whole number that is not a perfect square is not a rational number.",
+   "correct": 0,
+   "explanation": "උදා: √2, √3, √5 අපරිමේය සංඛ්‍යා වේ.",
+   "explanationEn": "For example √2, √3 and √5 are irrational.",
+   "learningOutcome": "Approximate square roots"
+  },
+  {
+   "key": "g10-ch02-q14",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "√0.36 හි අගය කීයද?",
+   "promptEn": "What is √0.36?",
+   "answer": "0.6",
+   "explanation": "0.6 × 0.6 = 0.36.",
+   "explanationEn": "0.6 × 0.6 = 0.36.",
+   "learningOutcome": "Find square roots of decimals"
+  },
+  {
+   "key": "g10-ch02-q15",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "බෙදීමේ ක්‍රමයෙන් √2116 සොයන්න.",
+   "promptEn": "Use the division method to find √2116.",
+   "answer": "46",
+   "explanation": "46 × 46 = 2116.",
+   "explanationEn": "46 × 46 = 2116.",
+   "learningOutcome": "Use the division method"
+  }
+ ]
+}

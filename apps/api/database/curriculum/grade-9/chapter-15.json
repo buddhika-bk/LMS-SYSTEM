@@ -1,0 +1,219 @@
+{
+ "number": 15,
+ "part": 2,
+ "title": "සමීකරණ",
+ "titleEn": "Equations",
+ "outcomes": [
+  "වරහන් ඇතුළත් රේඛීය සමීකරණ විසඳීම",
+  "භාග ඇතුළත් රේඛීය සමීකරණ විසඳීම",
+  "එක් නොදන්නාවක සංගුණකය සමීකරණ දෙකේම සමාන වන විට සමගාමී රේඛීය සමීකරණ විසඳීම"
+ ],
+ "outcomesEn": [
+  "Solve linear equations containing brackets",
+  "Solve linear equations containing fractions",
+  "Solve simultaneous linear equations when one unknown has equal coefficients"
+ ],
+ "questions": [
+  {
+   "key": "g9-ch15-q01",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "2(x + 3) = 14 විසඳන්න.",
+   "promptEn": "Solve 2(x + 3) = 14.",
+   "answer": "4",
+   "explanation": "x + 3 = 7 → x = 4.",
+   "explanationEn": "x + 3 = 7, so x = 4.",
+   "learningOutcome": "Solve equations with brackets"
+  },
+  {
+   "key": "g9-ch15-q02",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "3(2x − 1) = 2(x + 5) + 3 විසඳන්න.",
+   "promptEn": "Solve 3(2x − 1) = 2(x + 5) + 3.",
+   "answer": "4",
+   "explanation": "6x − 3 = 2x + 13 → 4x = 16 → x = 4.",
+   "explanationEn": "6x − 3 = 2x + 13, so 4x = 16 and x = 4.",
+   "learningOutcome": "Solve equations with brackets"
+  },
+  {
+   "key": "g9-ch15-q03",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "x/2 + x/3 = 10 විසඳන්න.",
+   "promptEn": "Solve x/2 + x/3 = 10.",
+   "answer": "12",
+   "explanation": "6 න් ගුණ කරයි: 3x + 2x = 60 → x = 12.",
+   "explanationEn": "Multiply by 6: 3x + 2x = 60, so x = 12.",
+   "learningOutcome": "Solve equations with fractions"
+  },
+  {
+   "key": "g9-ch15-q04",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "(x + 1)/4 = (x − 2)/3 විසඳන්න.",
+   "promptEn": "Solve (x + 1)/4 = (x − 2)/3.",
+   "answer": "11",
+   "explanation": "3(x + 1) = 4(x − 2) → 3x + 3 = 4x − 8 → x = 11.",
+   "explanationEn": "3(x + 1) = 4(x − 2), so 3x + 3 = 4x − 8 and x = 11.",
+   "learningOutcome": "Solve equations with fractions"
+  },
+  {
+   "key": "g9-ch15-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "x + y = 10 හා x − y = 4 විසඳූ විට x හි අගය කීයද?",
+   "promptEn": "Solve x + y = 10 and x − y = 4. What is x?",
+   "answer": "7",
+   "explanation": "සමීකරණ එකතු කළ විට 2x = 14 → x = 7.",
+   "explanationEn": "Adding the equations: 2x = 14, so x = 7.",
+   "learningOutcome": "Solve simultaneous equations"
+  },
+  {
+   "key": "g9-ch15-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "x + y = 10 හා x − y = 4 විසඳූ විට y හි අගය කීයද?",
+   "promptEn": "Solve x + y = 10 and x − y = 4. What is y?",
+   "answer": "3",
+   "explanation": "x = 7. 7 + y = 10 → y = 3.",
+   "explanationEn": "x = 7, so 7 + y = 10 and y = 3.",
+   "learningOutcome": "Solve simultaneous equations"
+  },
+  {
+   "key": "g9-ch15-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "2a + 3b = 13 හා 2a + b = 7 විසඳූ විට b හි අගය කීයද?",
+   "promptEn": "Solve 2a + 3b = 13 and 2a + b = 7. What is b?",
+   "answer": "3",
+   "explanation": "අඩු කළ විට 2b = 6 → b = 3.",
+   "explanationEn": "Subtracting gives 2b = 6, so b = 3.",
+   "learningOutcome": "Solve simultaneous equations"
+  },
+  {
+   "key": "g9-ch15-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "2a + 3b = 13 හා 2a + b = 7 විසඳූ විට a හි අගය කීයද?",
+   "promptEn": "Solve 2a + 3b = 13 and 2a + b = 7. What is a?",
+   "answer": "2",
+   "explanation": "b = 3. 2a + 3 = 7 → a = 2.",
+   "explanationEn": "b = 3, so 2a + 3 = 7 and a = 2.",
+   "learningOutcome": "Solve simultaneous equations"
+  },
+  {
+   "key": "g9-ch15-q09",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "පෑනක් හා පොතක් රුපියල් 80 කි. පෑනකට වඩා පොත රුපියල් 20 කින් වැඩිය. පෑනේ මිල කීයද?",
+   "promptEn": "A pen and a book cost Rs. 80 together. The book costs Rs. 20 more than the pen. What does the pen cost?",
+   "options": [
+    "රු. 30",
+    "රු. 50",
+    "රු. 40",
+    "රු. 20"
+   ],
+   "optionsEn": [
+    "Rs. 30",
+    "Rs. 50",
+    "Rs. 40",
+    "Rs. 20"
+   ],
+   "correct": 0,
+   "explanation": "p + b = 80, b − p = 20 → 2p = 60 → p = 30.",
+   "explanationEn": "p + b = 80 and b − p = 20, so 2p = 60 and p = 30.",
+   "learningOutcome": "Solve simultaneous equations"
+  },
+  {
+   "key": "g9-ch15-q10",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "x = 5, 3(x − 2) = 9 හි විසඳුමයි.",
+   "promptEn": "x = 5 is the solution of 3(x − 2) = 9.",
+   "correct": 0,
+   "explanation": "3(3) = 9.",
+   "explanationEn": "3(3) = 9.",
+   "learningOutcome": "Solve equations with brackets"
+  },
+  {
+   "key": "g9-ch15-q11",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "x + y = 8 හා x − y = 2 හි විසඳුම x = 3, y = 5 වේ.",
+   "promptEn": "The solution of x + y = 8 and x − y = 2 is x = 3, y = 5.",
+   "correct": 1,
+   "explanation": "x = 5, y = 3. (3 − 5 = −2, 2 නොවේ.)",
+   "explanationEn": "It is x = 5, y = 3. (3 − 5 = −2, not 2.)",
+   "learningOutcome": "Solve simultaneous equations"
+  },
+  {
+   "key": "g9-ch15-q12",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "2x/5 − 1 = 3 විසඳූ විට x කීයද?",
+   "promptEn": "Solve 2x/5 − 1 = 3. What is x?",
+   "options": [
+    "10",
+    "5",
+    "8",
+    "20"
+   ],
+   "optionsEn": [
+    "10",
+    "5",
+    "8",
+    "20"
+   ],
+   "correct": 0,
+   "explanation": "2x/5 = 4 → 2x = 20 → x = 10.",
+   "explanationEn": "2x/5 = 4, so 2x = 20 and x = 10.",
+   "learningOutcome": "Solve equations with fractions"
+  },
+  {
+   "key": "g9-ch15-q13",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "3x + 2y = 12 හා 3x − 2y = 0 සමීකරණවල x = 2, y = 3 වේ.",
+   "promptEn": "For 3x + 2y = 12 and 3x − 2y = 0, x = 2 and y = 3.",
+   "correct": 0,
+   "explanation": "එකතු කළ විට 6x = 12 → x = 2. 6 + 2y = 12 → y = 3.",
+   "explanationEn": "Adding gives 6x = 12, so x = 2; then 6 + 2y = 12 and y = 3.",
+   "learningOutcome": "Solve simultaneous equations"
+  },
+  {
+   "key": "g9-ch15-q14",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "සංඛ්‍යා දෙකක එකතුව 25 ද අන්තරය 7 ද වේ. විශාල සංඛ්‍යාව කීයද?",
+   "promptEn": "Two numbers add to 25 and differ by 7. What is the larger number?",
+   "answer": "16",
+   "explanation": "x + y = 25, x − y = 7 → 2x = 32 → x = 16.",
+   "explanationEn": "x + y = 25 and x − y = 7, so 2x = 32 and x = 16.",
+   "learningOutcome": "Solve simultaneous equations"
+  },
+  {
+   "key": "g9-ch15-q15",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "5(x − 2) − 3 = 2x + 2 විසඳූ විට x කීයද?",
+   "promptEn": "Solve 5(x − 2) − 3 = 2x + 2. What is x?",
+   "options": [
+    "5",
+    "3",
+    "15",
+    "7"
+   ],
+   "optionsEn": [
+    "5",
+    "3",
+    "15",
+    "7"
+   ],
+   "correct": 0,
+   "explanation": "5x − 13 = 2x + 2 → 3x = 15 → x = 5.",
+   "explanationEn": "5x − 13 = 2x + 2, so 3x = 15 and x = 5.",
+   "learningOutcome": "Solve equations with brackets"
+  }
+ ]
+}

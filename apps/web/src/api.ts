@@ -69,7 +69,7 @@ export class ApiError extends Error {
 
 let csrfToken = ''
 
-export async function api<T>(path: string, method = 'GET', body?: object) {
+export async function api<T>(path: string, method = 'GET', body?: object, extraHeaders?: Record<string, string>) {
   const english = document.documentElement.lang === 'en'
   const changesState = method !== 'GET'
   const isForm = body instanceof FormData
@@ -79,6 +79,7 @@ export async function api<T>(path: string, method = 'GET', body?: object) {
   const headers = new Headers({ Accept: 'application/json', 'Accept-Language': english ? 'en' : 'si' })
   if (changesState) headers.set('X-CSRF-TOKEN', csrfToken)
   if (body && !isForm) headers.set('Content-Type', 'application/json')
+  for (const [name, value] of Object.entries(extraHeaders ?? {})) headers.set(name, value)
 
   let response: Response
   try {

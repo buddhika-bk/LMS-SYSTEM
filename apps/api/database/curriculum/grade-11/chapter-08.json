@@ -1,0 +1,227 @@
+{
+ "number": 8,
+ "part": 1,
+ "title": "සමාන්තර රේඛා අතර තල රූපවල වර්ගඵලය",
+ "titleEn": "Areas of Plane Figures between Parallel Lines",
+ "outcomes": [
+  "එකම පාදය මත හා එකම සමාන්තර රේඛා යුගලය අතර ත්‍රිකෝණ හා සමාන්තරාස්‍රවල වර්ගඵල අතර සම්බන්ධතා"
+ ],
+ "outcomesEn": [
+  "Use the theorems on areas of triangles and parallelograms on the same base and between the same parallel lines"
+ ],
+ "questions": [
+  {
+   "key": "g11-ch08-q01",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "එකම පාදය මත හා එකම සමාන්තර රේඛා අතර ඇති සමාන්තරාස්‍ර වර්ගඵලයෙන් සමාන වේ.",
+   "promptEn": "Parallelograms on the same base and between the same parallel lines are equal in area.",
+   "correct": 0,
+   "explanation": "මෙය ප්‍රමේයයකි.",
+   "explanationEn": "This is a theorem.",
+   "learningOutcome": "Use the parallelogram area theorem"
+  },
+  {
+   "key": "g11-ch08-q02",
+   "format": "true_false",
+   "difficulty": 1,
+   "prompt": "එකම පාදය මත හා එකම සමාන්තර රේඛා අතර ඇති ත්‍රිකෝණ වර්ගඵලයෙන් සමාන වේ.",
+   "promptEn": "Triangles on the same base and between the same parallel lines are equal in area.",
+   "correct": 0,
+   "explanation": "පාදය හා උස සමාන ය.",
+   "explanationEn": "They have the same base and height.",
+   "learningOutcome": "Use the triangle area theorem"
+  },
+  {
+   "key": "g11-ch08-q03",
+   "format": "true_false",
+   "difficulty": 2,
+   "prompt": "එකම පාදය මත හා එකම සමාන්තර රේඛා අතර ත්‍රිකෝණයක වර්ගඵලය සමාන්තරාස්‍රයේ වර්ගඵලයට සමාන වේ.",
+   "promptEn": "A triangle on the same base and between the same parallels as a parallelogram has the same area as it.",
+   "correct": 1,
+   "explanation": "ත්‍රිකෝණයේ වර්ගඵලය සමාන්තරාස්‍රයේ අඩකි.",
+   "explanationEn": "The triangle has half the area of the parallelogram.",
+   "learningOutcome": "Relate triangle and parallelogram areas"
+  },
+  {
+   "key": "g11-ch08-q04",
+   "format": "numeric",
+   "difficulty": 1,
+   "prompt": "සමාන්තරාස්‍රයක වර්ගඵලය 40 cm² යි. එම පාදය මත හා එම සමාන්තර රේඛා අතර ත්‍රිකෝණයක වර්ගඵලය කීයද? (cm²)",
+   "promptEn": "A parallelogram has area 40 cm². What is the area of a triangle on the same base and between the same parallels? (cm²)",
+   "answer": "20",
+   "explanation": "40 ÷ 2 = 20.",
+   "explanationEn": "40 ÷ 2 = 20.",
+   "learningOutcome": "Relate triangle and parallelogram areas"
+  },
+  {
+   "key": "g11-ch08-q05",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ABCD සමාන්තරාස්‍රයේ AB = 10 cm හා AB හා DC අතර දුර 6 cm. එහි වර්ගඵලය කීයද? (cm²)",
+   "promptEn": "In parallelogram ABCD, AB = 10 cm and the distance between AB and DC is 6 cm. Find its area. (cm²)",
+   "answer": "60",
+   "explanation": "පාදය × උස = 60.",
+   "explanationEn": "Base × height = 60.",
+   "learningOutcome": "Find the area of a parallelogram"
+  },
+  {
+   "key": "g11-ch08-q06",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ABCD සමාන්තරාස්‍රයේ වර්ගඵලය 60 cm² යි. DC මත P ලක්ෂ්‍යයකි. APB ත්‍රිකෝණයේ වර්ගඵලය කීයද? (cm²)",
+   "promptEn": "Parallelogram ABCD has area 60 cm². P is any point on DC. Find the area of triangle APB. (cm²)",
+   "answer": "30",
+   "explanation": "APB ත්‍රිකෝණය AB මත හා එම සමාන්තර රේඛා අතර.",
+   "explanationEn": "Triangle APB is on AB and between the same parallels.",
+   "learningOutcome": "Relate triangle and parallelogram areas"
+  },
+  {
+   "key": "g11-ch08-q07",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ABCD සමාන්තරාස්‍රයේ වර්ගඵලය 60 cm² හා P යනු DC මත ලක්ෂ්‍යයකි. APD හා BPC ත්‍රිකෝණවල වර්ගඵලවල එකතුව කීයද? (cm²)",
+   "promptEn": "Parallelogram ABCD has area 60 cm² and P is on DC. Find the total area of triangles APD and BPC. (cm²)",
+   "answer": "30",
+   "explanation": "60 − 30 = 30.",
+   "explanationEn": "60 − 30 = 30.",
+   "learningOutcome": "Relate triangle and parallelogram areas"
+  },
+  {
+   "key": "g11-ch08-q08",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "ABC ත්‍රිකෝණයේ BC හි මධ්‍ය ලක්ෂ්‍යය D යි. ABC හි වර්ගඵලය 48 cm² නම් ABD හි වර්ගඵලය කීයද? (cm²)",
+   "promptEn": "D is the midpoint of BC in triangle ABC, whose area is 48 cm². Find the area of triangle ABD. (cm²)",
+   "answer": "24",
+   "explanation": "මධ්‍යස්ථය ත්‍රිකෝණය සමාන වර්ගඵල දෙකකට බෙදයි.",
+   "explanationEn": "A median splits a triangle into two equal areas.",
+   "learningOutcome": "Use the triangle area theorem"
+  },
+  {
+   "key": "g11-ch08-q09",
+   "format": "numeric",
+   "difficulty": 3,
+   "prompt": "AB ∥ DC වූ ABCD චතුරස්‍රයේ ABC ත්‍රිකෝණයේ වර්ගඵලය 25 cm² නම් ABD ත්‍රිකෝණයේ වර්ගඵලය කීයද? (cm²)",
+   "promptEn": "In quadrilateral ABCD with AB ∥ DC, triangle ABC has area 25 cm². Find the area of triangle ABD. (cm²)",
+   "answer": "25",
+   "explanation": "එකම පාදය AB මත හා එකම සමාන්තර රේඛා අතර.",
+   "explanationEn": "Same base AB, between the same parallels.",
+   "learningOutcome": "Use the triangle area theorem"
+  },
+  {
+   "key": "g11-ch08-q10",
+   "format": "mcq",
+   "difficulty": 1,
+   "prompt": "සමාන්තරාස්‍රයක වර්ගඵලය සඳහා සූත්‍රය කුමක්ද?",
+   "promptEn": "What is the formula for the area of a parallelogram?",
+   "options": [
+    "පාදය × ලම්බ උස",
+    "½ × පාදය × උස",
+    "පාද දෙකේ ගුණිතය",
+    "පරිමිතිය × උස"
+   ],
+   "optionsEn": [
+    "Base × perpendicular height",
+    "½ × base × height",
+    "Product of two sides",
+    "Perimeter × height"
+   ],
+   "correct": 0,
+   "explanation": "පාදය × ලම්බ උස.",
+   "explanationEn": "Base × perpendicular height.",
+   "learningOutcome": "Find the area of a parallelogram"
+  },
+  {
+   "key": "g11-ch08-q11",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "එකම පාදය මත හා එකම සමාන්තර රේඛා අතර ත්‍රිකෝණයක හා සමාන්තරාස්‍රයක වර්ගඵල අතර අනුපාතය කුමක්ද?",
+   "promptEn": "What is the ratio of the area of a triangle to a parallelogram on the same base and between the same parallels?",
+   "options": [
+    "1 : 2",
+    "1 : 1",
+    "2 : 1",
+    "1 : 3"
+   ],
+   "optionsEn": [
+    "1 : 2",
+    "1 : 1",
+    "2 : 1",
+    "1 : 3"
+   ],
+   "correct": 0,
+   "explanation": "ත්‍රිකෝණය සමාන්තරාස්‍රයේ අඩකි.",
+   "explanationEn": "The triangle is half the parallelogram.",
+   "learningOutcome": "Relate triangle and parallelogram areas"
+  },
+  {
+   "key": "g11-ch08-q12",
+   "format": "mcq",
+   "difficulty": 2,
+   "prompt": "සමාන්තරාස්‍රයක විකර්ණයකින් එය බෙදෙන්නේ කෙසේද?",
+   "promptEn": "How does a diagonal divide a parallelogram?",
+   "options": [
+    "වර්ගඵලයෙන් සමාන ත්‍රිකෝණ දෙකකට",
+    "සමාන නොවන කොටස් දෙකකට",
+    "ත්‍රිකෝණ හතරකට",
+    "සෘජුකෝණාස්‍ර දෙකකට"
+   ],
+   "optionsEn": [
+    "Into two triangles of equal area",
+    "Into two unequal parts",
+    "Into four triangles",
+    "Into two rectangles"
+   ],
+   "correct": 0,
+   "explanation": "ත්‍රිකෝණ දෙක අංගසම වේ.",
+   "explanationEn": "The two triangles are congruent.",
+   "learningOutcome": "Find the area of a parallelogram"
+  },
+  {
+   "key": "g11-ch08-q13",
+   "format": "mcq",
+   "difficulty": 3,
+   "prompt": "ABCD සමාන්තරාස්‍රයේ AB = 12 cm හා AB සිට DC දුර 5 cm. AD = 10 cm නම් AD හා BC අතර දුර කීයද?",
+   "promptEn": "In parallelogram ABCD, AB = 12 cm and the distance from AB to DC is 5 cm. If AD = 10 cm, find the distance between AD and BC.",
+   "options": [
+    "6 cm",
+    "5 cm",
+    "12 cm",
+    "8 cm"
+   ],
+   "optionsEn": [
+    "6 cm",
+    "5 cm",
+    "12 cm",
+    "8 cm"
+   ],
+   "correct": 0,
+   "explanation": "වර්ගඵලය 60 = 10 × h → h = 6.",
+   "explanationEn": "Area 60 = 10 × h, so h = 6.",
+   "learningOutcome": "Find the area of a parallelogram"
+  },
+  {
+   "key": "g11-ch08-q14",
+   "format": "true_false",
+   "difficulty": 3,
+   "prompt": "එකම පාදය මත හා එකම පැත්තේ වර්ගඵලයෙන් සමාන ත්‍රිකෝණ එකම සමාන්තර රේඛා අතර පිහිටයි.",
+   "promptEn": "Triangles of equal area on the same base and on the same side lie between the same parallel lines.",
+   "correct": 0,
+   "explanation": "මෙය ප්‍රමේයයේ විලෝමයයි.",
+   "explanationEn": "This is the converse of the theorem.",
+   "learningOutcome": "Use the converse theorem"
+  },
+  {
+   "key": "g11-ch08-q15",
+   "format": "numeric",
+   "difficulty": 2,
+   "prompt": "ත්‍රිකෝණයක වර්ගඵලය 18 cm² හා පාදය 6 cm නම් උස කීයද? (cm)",
+   "promptEn": "A triangle has area 18 cm² and base 6 cm. Find its height. (cm)",
+   "answer": "6",
+   "explanation": "½ × 6 × h = 18 → h = 6.",
+   "explanationEn": "½ × 6 × h = 18, so h = 6.",
+   "learningOutcome": "Use the triangle area theorem"
+  }
+ ]
+}

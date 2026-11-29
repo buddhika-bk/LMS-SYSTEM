@@ -1,5 +1,5 @@
 import { useLanguage, type Locale, type Theme } from './language'
-import { useCallback, useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react'
 import { Link, NavLink, Navigate, Route, Routes, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
 import { api, ApiError, type Role, type User, type Workspace } from './api'
 import { displayWorkspace } from './demo-language'
@@ -42,6 +42,27 @@ const menu: Record<Role, { path: string; text: readonly [string, string]; icon: 
     { path: '/audit', text: ["විගණන සටහන්", "Audit log"] as const, icon: 'file' },
   ],
 }
+
+const gameMenu: Partial<Record<Role, { path: string; text: readonly [string, string]; icon: IconName }>> = {
+  student: { path: '/game', text: ['ක්‍රීඩා ප්‍රකාරය', 'Game Mode'], icon: 'game' },
+  teacher: { path: '/game/manage', text: ['ක්‍රීඩා කළමනාකරණය', 'Game management'], icon: 'game' },
+  admin: { path: '/game/manage', text: ['ක්‍රීඩා කළමනාකරණය', 'Game management'], icon: 'game' },
+}
+// Game Mode is loaded on demand so it never adds to the main bundle (Phaser joins later).
+const GameHome = lazy(() => import('./game/student').then(module => ({ default: module.GameHome })))
+const GameWorldMap = lazy(() => import('./game/student').then(module => ({ default: module.GameWorldMap })))
+const GameLevelBriefing = lazy(() => import('./game/student').then(module => ({ default: module.GameLevelBriefing })))
+const CharacterSetup = lazy(() => import('./game/character').then(module => ({ default: module.CharacterSetup })))
+const Wardrobe = lazy(() => import('./game/character').then(module => ({ default: module.Wardrobe })))
+const Achievements = lazy(() => import('./game/rewards').then(module => ({ default: module.Achievements })))
+const QuestionImport = lazy(() => import('./game/curriculum').then(module => ({ default: module.QuestionImport })))
+const QuestionAuthoring = lazy(() => import('./game/authoring').then(module => ({ default: module.QuestionAuthoring })))
+const GameReports = lazy(() => import('./game/reports').then(module => ({ default: module.GameReports })))
+const MiniGamePage = lazy(() => import('./game/minigame').then(module => ({ default: module.MiniGamePage })))
+const QuizPlayer = lazy(() => import('./game/quiz').then(module => ({ default: module.QuizPlayer })))
+const LevelQuestionMapping = lazy(() => import('./game/mapping').then(module => ({ default: module.LevelQuestionMapping })))
+const GameManagement = lazy(() => import('./game/management').then(module => ({ default: module.GameManagement })))
+const GameWorldManagement = lazy(() => import('./game/management').then(module => ({ default: module.GameWorldManagement })))
 
 const demo = import.meta.env.DEV || import.meta.env.VITE_SHOW_DEMO === 'true'
 const demoIcons: Record<Role, IconName> = { student: 'school', teacher: 'book', parent: 'people', admin: 'settings' }
@@ -294,7 +315,10 @@ function Shell({ data, signOut, connectionError, refresh, savePreferences, prefe
     window.addEventListener('keydown', closeOnEscape)
     return () => window.removeEventListener('keydown', closeOnEscape)
   }, [menuOpen])
-  const activePage = menu[user.role].find(item => item.path === '/' ? location.pathname === '/' : location.pathname.startsWith(item.path))
+  const gameEnabled = Boolean(data.features?.game)
+  const gameItem = gameEnabled ? gameMenu[user.role] : undefined
+  const navItems = gameItem ? [...menu[user.role].slice(0, user.role === 'student' ? 4 : menu[user.role].length), gameItem, ...(user.role === 'student' ? menu.student.slice(4) : [])] : menu[user.role]
+  const activePage = navItems.find(item => item.path === '/' ? location.pathname === '/' : location.pathname.startsWith(item.path))
   const props = { data, refresh }
   const isStaff = user.role === 'teacher' || user.role === 'admin'
   const canMessage = user.role === 'student' || user.role === 'teacher'
@@ -306,7 +330,7 @@ function Shell({ data, signOut, connectionError, refresh, savePreferences, prefe
       <Link to="/" className="sidebar-brand" aria-label={t("ගණිත මිතුරා මුල් පිටුව", "Ganitha Mithura home")}><Brand /></Link>
       <div className="sidebar-main">
         <p className="sidebar-label">{t("වැඩබිම", "Workspace")}</p>
-        <nav aria-label={t("ප්‍රධාන මෙනුව", "Main navigation")}>{menu[user.role].map(item => <NavLink key={item.path} end={item.path === '/'} to={item.path} className="nav-link">
+        <nav aria-label={t("ප්‍රධාන මෙනුව", "Main navigation")}>{navItems.map(item => <NavLink key={item.path} end={item.path === '/'} to={item.path} className="nav-link">
           <Icon name={item.icon} size={21} /><span>{t(...item.text)}</span></NavLink>)}</nav>
       </div>
       <div className="sidebar-bottom">
@@ -334,7 +358,26 @@ function Shell({ data, signOut, connectionError, refresh, savePreferences, prefe
         {connectionError && <Notice tone="info">{connectionError} <Button variant="text" onClick={() => void refresh()}>{t("නැවත උත්සාහ කරන්න", "Try again")}</Button></Notice>}
         {signOutError && <Notice>{signOutError}</Notice>}
         {preferenceError && <Notice>{preferenceError}</Notice>}
+        <Suspense fallback={<p role="status">{t('පූරණය වෙමින්…', 'Loading…')}</p>}>
         <Routes>
+          {gameEnabled && user.role === 'student' && <>
+            <Route path="/game" element={<GameHome />} />
+            <Route path="/game/worlds/:id" element={<GameWorldMap key={location.pathname} />} />
+            <Route path="/game/levels/:id" element={<GameLevelBriefing key={location.pathname} />} />
+            <Route path="/game/character" element={<CharacterSetup />} />
+            <Route path="/game/wardrobe" element={<Wardrobe />} />
+            <Route path="/game/quiz/:id" element={<QuizPlayer key={location.pathname} />} />
+            <Route path="/game/achievements" element={<Achievements />} />
+            <Route path="/game/levels/:id/bonus" element={<MiniGamePage key={location.pathname} />} />
+          </>}
+          {gameEnabled && isStaff && <>
+            <Route path="/game/manage" element={<GameManagement data={data} />} />
+            <Route path="/game/manage/:id" element={<GameWorldManagement key={location.pathname} data={data} />} />
+            <Route path="/game/manage/levels/:id" element={<LevelQuestionMapping key={location.pathname} />} />
+            <Route path="/game/manage/reports" element={<GameReports />} />
+            {user.role === 'teacher' && <Route path="/game/manage/import" element={<QuestionImport />} />}
+            {user.role === 'teacher' && <Route path="/game/manage/questions" element={<QuestionAuthoring />} />}
+          </>}
           <Route path="/" element={user.role === 'student' ? <StudentHome data={data} /> : user.role === 'parent' ? <ParentHome data={data} /> : <StaffHome data={data} />} />
           {user.role === 'student' && <>
             <Route path="/topics" element={<Topics data={data} />} />
@@ -368,6 +411,7 @@ function Shell({ data, signOut, connectionError, refresh, savePreferences, prefe
           <Route path="/login" element={<Navigate to="/" replace />} />
           <Route path="*" element={<><Empty title={t("මෙම පිටුව ලබා ගත නොහැක", "This page is unavailable")} /><Link to="/" className="back-link text-link"><Icon name="back" size={18} />{t(" මුල් පිටුවට යන්න", " Go to home")}</Link></>} />
         </Routes>
+        </Suspense>
       </main>
     </div>
   </div>
