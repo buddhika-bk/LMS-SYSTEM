@@ -1,227 +1,452 @@
 {
- "number": 19,
- "part": 2,
- "title": "ලඝුගණක I",
- "titleEn": "Logarithms I",
- "outcomes": [
-  "ලඝුගණක භාවිතයෙන් සංඛ්‍යාත්මක ප්‍රකාශන සුළු කිරීම"
- ],
- "outcomesEn": [
-  "Simplify numerical expressions using logarithms"
- ],
- "questions": [
-  {
-   "key": "g10-ch19-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "lg 100 හි අගය කීයද? (lg = 10 පාදයේ ලඝුගණකය)",
-   "promptEn": "What is lg 100? (lg = logarithm to base 10)",
-   "answer": "2",
-   "explanation": "10² = 100.",
-   "explanationEn": "10² = 100.",
-   "learningOutcome": "Find logarithms"
-  },
-  {
-   "key": "g10-ch19-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "lg 1000 හි අගය කීයද?",
-   "promptEn": "What is lg 1000?",
-   "answer": "3",
-   "explanation": "10³ = 1000.",
-   "explanationEn": "10³ = 1000.",
-   "learningOutcome": "Find logarithms"
-  },
-  {
-   "key": "g10-ch19-q03",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "log₂ 8 හි අගය කීයද?",
-   "promptEn": "What is log₂ 8?",
-   "answer": "3",
-   "explanation": "2³ = 8.",
-   "explanationEn": "2³ = 8.",
-   "learningOutcome": "Find logarithms"
-  },
-  {
-   "key": "g10-ch19-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "lg 1 හි අගය කීයද?",
-   "promptEn": "What is lg 1?",
-   "answer": "0",
-   "explanation": "10⁰ = 1.",
-   "explanationEn": "10⁰ = 1.",
-   "learningOutcome": "Find logarithms"
-  },
-  {
-   "key": "g10-ch19-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "lg 0.01 හි අගය කීයද?",
-   "promptEn": "What is lg 0.01?",
-   "answer": "-2",
-   "explanation": "10⁻² = 0.01.",
-   "explanationEn": "10⁻² = 0.01.",
-   "learningOutcome": "Find logarithms"
-  },
-  {
-   "key": "g10-ch19-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "lg 2 + lg 5 හි අගය කීයද?",
-   "promptEn": "What is lg 2 + lg 5?",
-   "answer": "1",
-   "explanation": "lg (2 × 5) = lg 10 = 1.",
-   "explanationEn": "lg (2 × 5) = lg 10 = 1.",
-   "learningOutcome": "Use the product law of logarithms"
-  },
-  {
-   "key": "g10-ch19-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "lg 500 − lg 5 හි අගය කීයද?",
-   "promptEn": "What is lg 500 − lg 5?",
-   "answer": "2",
-   "explanation": "lg (500 ÷ 5) = lg 100 = 2.",
-   "explanationEn": "lg (500 ÷ 5) = lg 100 = 2.",
-   "learningOutcome": "Use the quotient law of logarithms"
-  },
-  {
-   "key": "g10-ch19-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "3 lg 10 හි අගය කීයද?",
-   "promptEn": "What is 3 lg 10?",
-   "answer": "3",
-   "explanation": "3 × 1 = 3 (හෝ lg 10³ = 3).",
-   "explanationEn": "3 × 1 = 3 (or lg 10³ = 3).",
-   "learningOutcome": "Use the power law of logarithms"
-  },
-  {
-   "key": "g10-ch19-q09",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "10³ = 1000 යන්න ලඝුගණක ආකාරයෙන් ලියූ විට කුමක්ද?",
-   "promptEn": "Write 10³ = 1000 in logarithm form.",
-   "options": [
-    "lg 1000 = 3",
-    "lg 3 = 1000",
-    "lg 10 = 3",
-    "3 lg = 1000"
-   ],
-   "optionsEn": [
-    "lg 1000 = 3",
-    "lg 3 = 1000",
-    "lg 10 = 3",
-    "3 lg = 1000"
-   ],
-   "correct": 0,
-   "explanation": "aˣ = N නම් logₐ N = x.",
-   "explanationEn": "If aˣ = N then logₐ N = x.",
-   "learningOutcome": "Convert between index and log form"
-  },
-  {
-   "key": "g10-ch19-q10",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "lg a + lg b ට සමාන වන්නේ කුමක්ද?",
-   "promptEn": "What is lg a + lg b equal to?",
-   "options": [
-    "lg (ab)",
-    "lg (a + b)",
-    "lg a × lg b",
-    "lg (a/b)"
-   ],
-   "optionsEn": [
-    "lg (ab)",
-    "lg (a + b)",
-    "lg a × lg b",
-    "lg (a/b)"
-   ],
-   "correct": 0,
-   "explanation": "ගුණිතයේ ලඝුගණකය = ලඝුගණකවල එකතුව.",
-   "explanationEn": "The log of a product is the sum of the logs.",
-   "learningOutcome": "Use the product law of logarithms"
-  },
-  {
-   "key": "g10-ch19-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "lg (a/b) ට සමාන වන්නේ කුමක්ද?",
-   "promptEn": "What is lg (a/b) equal to?",
-   "options": [
-    "lg a − lg b",
-    "lg a ÷ lg b",
-    "lg (a − b)",
-    "lg b − lg a"
-   ],
-   "optionsEn": [
-    "lg a − lg b",
-    "lg a ÷ lg b",
-    "lg (a − b)",
-    "lg b − lg a"
-   ],
-   "correct": 0,
-   "explanation": "ලබ්ධියේ ලඝුගණකය = ලඝුගණකවල අන්තරය.",
-   "explanationEn": "The log of a quotient is the difference of the logs.",
-   "learningOutcome": "Use the quotient law of logarithms"
-  },
-  {
-   "key": "g10-ch19-q12",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "lg (aⁿ) = n lg a වේ.",
-   "promptEn": "lg (aⁿ) = n lg a.",
-   "correct": 0,
-   "explanation": "බලයක ලඝුගණක නීතිය.",
-   "explanationEn": "The power law of logarithms.",
-   "learningOutcome": "Use the power law of logarithms"
-  },
-  {
-   "key": "g10-ch19-q13",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "lg (a + b) = lg a + lg b වේ.",
-   "promptEn": "lg (a + b) = lg a + lg b.",
-   "correct": 1,
-   "explanation": "lg a + lg b = lg (ab), lg (a + b) නොවේ.",
-   "explanationEn": "lg a + lg b = lg (ab), not lg (a + b).",
-   "learningOutcome": "Use the laws of logarithms"
-  },
-  {
-   "key": "g10-ch19-q14",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "lg 4 + lg 25 හි අගය කීයද?",
-   "promptEn": "What is lg 4 + lg 25?",
-   "answer": "2",
-   "explanation": "lg 100 = 2.",
-   "explanationEn": "lg 100 = 2.",
-   "learningOutcome": "Use the product law of logarithms"
-  },
-  {
-   "key": "g10-ch19-q15",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "lg 2 = 0.3010 නම් lg 8 හි ආසන්න අගය කීයද?",
-   "promptEn": "If lg 2 = 0.3010, what is lg 8?",
-   "options": [
-    "0.9030",
-    "0.6020",
-    "2.4080",
-    "0.3010"
-   ],
-   "optionsEn": [
-    "0.9030",
-    "0.6020",
-    "2.4080",
-    "0.3010"
-   ],
-   "correct": 0,
-   "explanation": "lg 8 = 3 lg 2 = 0.9030.",
-   "explanationEn": "lg 8 = 3 lg 2 = 0.9030.",
-   "learningOutcome": "Use the power law of logarithms"
-  }
- ]
+    "number": 19,
+    "part": 2,
+    "title": "ලඝුගණක I",
+    "titleEn": "Logarithms I",
+    "outcomes": [
+        "ලඝුගණක භාවිතයෙන් සංඛ්‍යාත්මක ප්‍රකාශන සුළු කිරීම"
+    ],
+    "outcomesEn": [
+        "Simplify numerical expressions using logarithms"
+    ],
+    "questions": [
+        {
+            "key": "g10-ch19-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "lg 100 හි අගය කීයද? (lg = 10 පාදයේ ලඝුගණකය)",
+            "promptEn": "What is lg 100? (lg = logarithm to base 10)",
+            "answer": "2",
+            "explanation": "10² = 100.",
+            "explanationEn": "10² = 100.",
+            "learningOutcome": "Find logarithms"
+        },
+        {
+            "key": "g10-ch19-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "lg 1000 හි අගය කීයද?",
+            "promptEn": "What is lg 1000?",
+            "answer": "3",
+            "explanation": "10³ = 1000.",
+            "explanationEn": "10³ = 1000.",
+            "learningOutcome": "Find logarithms"
+        },
+        {
+            "key": "g10-ch19-q03",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "log₂ 8 හි අගය කීයද?",
+            "promptEn": "What is log₂ 8?",
+            "answer": "3",
+            "explanation": "2³ = 8.",
+            "explanationEn": "2³ = 8.",
+            "learningOutcome": "Find logarithms"
+        },
+        {
+            "key": "g10-ch19-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "lg 1 හි අගය කීයද?",
+            "promptEn": "What is lg 1?",
+            "answer": "0",
+            "explanation": "10⁰ = 1.",
+            "explanationEn": "10⁰ = 1.",
+            "learningOutcome": "Find logarithms"
+        },
+        {
+            "key": "g10-ch19-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "lg 0.01 හි අගය කීයද?",
+            "promptEn": "What is lg 0.01?",
+            "answer": "-2",
+            "explanation": "10⁻² = 0.01.",
+            "explanationEn": "10⁻² = 0.01.",
+            "learningOutcome": "Find logarithms"
+        },
+        {
+            "key": "g10-ch19-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "lg 2 + lg 5 හි අගය කීයද?",
+            "promptEn": "What is lg 2 + lg 5?",
+            "answer": "1",
+            "explanation": "lg (2 × 5) = lg 10 = 1.",
+            "explanationEn": "lg (2 × 5) = lg 10 = 1.",
+            "learningOutcome": "Use the product law of logarithms"
+        },
+        {
+            "key": "g10-ch19-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "lg 500 − lg 5 හි අගය කීයද?",
+            "promptEn": "What is lg 500 − lg 5?",
+            "answer": "2",
+            "explanation": "lg (500 ÷ 5) = lg 100 = 2.",
+            "explanationEn": "lg (500 ÷ 5) = lg 100 = 2.",
+            "learningOutcome": "Use the quotient law of logarithms"
+        },
+        {
+            "key": "g10-ch19-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "3 lg 10 හි අගය කීයද?",
+            "promptEn": "What is 3 lg 10?",
+            "answer": "3",
+            "explanation": "3 × 1 = 3 (හෝ lg 10³ = 3).",
+            "explanationEn": "3 × 1 = 3 (or lg 10³ = 3).",
+            "learningOutcome": "Use the power law of logarithms"
+        },
+        {
+            "key": "g10-ch19-q09",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "10³ = 1000 යන්න ලඝුගණක ආකාරයෙන් ලියූ විට කුමක්ද?",
+            "promptEn": "Write 10³ = 1000 in logarithm form.",
+            "options": [
+                "lg 1000 = 3",
+                "lg 3 = 1000",
+                "lg 10 = 3",
+                "3 lg = 1000"
+            ],
+            "optionsEn": [
+                "lg 1000 = 3",
+                "lg 3 = 1000",
+                "lg 10 = 3",
+                "3 lg = 1000"
+            ],
+            "correct": 0,
+            "explanation": "aˣ = N නම් logₐ N = x.",
+            "explanationEn": "If aˣ = N then logₐ N = x.",
+            "learningOutcome": "Convert between index and log form"
+        },
+        {
+            "key": "g10-ch19-q10",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "lg a + lg b ට සමාන වන්නේ කුමක්ද?",
+            "promptEn": "What is lg a + lg b equal to?",
+            "options": [
+                "lg (ab)",
+                "lg (a + b)",
+                "lg a × lg b",
+                "lg (a/b)"
+            ],
+            "optionsEn": [
+                "lg (ab)",
+                "lg (a + b)",
+                "lg a × lg b",
+                "lg (a/b)"
+            ],
+            "correct": 0,
+            "explanation": "ගුණිතයේ ලඝුගණකය = ලඝුගණකවල එකතුව.",
+            "explanationEn": "The log of a product is the sum of the logs.",
+            "learningOutcome": "Use the product law of logarithms"
+        },
+        {
+            "key": "g10-ch19-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "lg (a/b) ට සමාන වන්නේ කුමක්ද?",
+            "promptEn": "What is lg (a/b) equal to?",
+            "options": [
+                "lg a − lg b",
+                "lg a ÷ lg b",
+                "lg (a − b)",
+                "lg b − lg a"
+            ],
+            "optionsEn": [
+                "lg a − lg b",
+                "lg a ÷ lg b",
+                "lg (a − b)",
+                "lg b − lg a"
+            ],
+            "correct": 0,
+            "explanation": "ලබ්ධියේ ලඝුගණකය = ලඝුගණකවල අන්තරය.",
+            "explanationEn": "The log of a quotient is the difference of the logs.",
+            "learningOutcome": "Use the quotient law of logarithms"
+        },
+        {
+            "key": "g10-ch19-q12",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "lg (aⁿ) = n lg a වේ.",
+            "promptEn": "lg (aⁿ) = n lg a.",
+            "correct": 0,
+            "explanation": "බලයක ලඝුගණක නීතිය.",
+            "explanationEn": "The power law of logarithms.",
+            "learningOutcome": "Use the power law of logarithms"
+        },
+        {
+            "key": "g10-ch19-q13",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "lg (a + b) = lg a + lg b වේ.",
+            "promptEn": "lg (a + b) = lg a + lg b.",
+            "correct": 1,
+            "explanation": "lg a + lg b = lg (ab), lg (a + b) නොවේ.",
+            "explanationEn": "lg a + lg b = lg (ab), not lg (a + b).",
+            "learningOutcome": "Use the laws of logarithms"
+        },
+        {
+            "key": "g10-ch19-q14",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "lg 4 + lg 25 හි අගය කීයද?",
+            "promptEn": "What is lg 4 + lg 25?",
+            "answer": "2",
+            "explanation": "lg 100 = 2.",
+            "explanationEn": "lg 100 = 2.",
+            "learningOutcome": "Use the product law of logarithms"
+        },
+        {
+            "key": "g10-ch19-q15",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "lg 2 = 0.3010 නම් lg 8 හි ආසන්න අගය කීයද?",
+            "promptEn": "If lg 2 = 0.3010, what is lg 8?",
+            "options": [
+                "0.9030",
+                "0.6020",
+                "2.4080",
+                "0.3010"
+            ],
+            "optionsEn": [
+                "0.9030",
+                "0.6020",
+                "2.4080",
+                "0.3010"
+            ],
+            "correct": 0,
+            "explanation": "lg 8 = 3 lg 2 = 0.9030.",
+            "explanationEn": "lg 8 = 3 lg 2 = 0.9030.",
+            "learningOutcome": "Use the power law of logarithms"
+        },
+        {
+            "key": "g10-ch19-g001",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log a + log b",
+            "promptEn": "log a + log b",
+            "options": [
+                "log a × log b",
+                "log ab",
+                "log (a + b)",
+                "log (a/b)"
+            ],
+            "optionsEn": [
+                "log a × log b",
+                "log ab",
+                "log (a + b)",
+                "log (a/b)"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: log ab",
+            "explanationEn": "Correct answer: log ab",
+            "learningOutcome": "Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g10-ch19-g002",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₁₀ 10",
+            "promptEn": "log₁₀ 10",
+            "options": [
+                "3",
+                "1",
+                "2",
+                "4"
+            ],
+            "optionsEn": [
+                "3",
+                "1",
+                "2",
+                "4"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g10-ch19-g003",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₃ 81",
+            "promptEn": "log₃ 81",
+            "options": [
+                "7",
+                "5",
+                "2",
+                "4"
+            ],
+            "optionsEn": [
+                "7",
+                "5",
+                "2",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g10-ch19-g004",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₁₀ 100",
+            "promptEn": "log₁₀ 100",
+            "options": [
+                "0",
+                "3",
+                "5",
+                "2"
+            ],
+            "optionsEn": [
+                "0",
+                "3",
+                "5",
+                "2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g10-ch19-g005",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₃ 27",
+            "promptEn": "log₃ 27",
+            "options": [
+                "6",
+                "4",
+                "3",
+                "1"
+            ],
+            "optionsEn": [
+                "6",
+                "4",
+                "3",
+                "1"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g10-ch19-g006",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₁₀ 10000",
+            "promptEn": "log₁₀ 10000",
+            "options": [
+                "7",
+                "2",
+                "5",
+                "4"
+            ],
+            "optionsEn": [
+                "7",
+                "2",
+                "5",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g10-ch19-g007",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₂ 32",
+            "promptEn": "log₂ 32",
+            "options": [
+                "8",
+                "3",
+                "6",
+                "5"
+            ],
+            "optionsEn": [
+                "8",
+                "3",
+                "6",
+                "5"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g10-ch19-g008",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₃ 9",
+            "promptEn": "log₃ 9",
+            "options": [
+                "2",
+                "0",
+                "5",
+                "3"
+            ],
+            "optionsEn": [
+                "2",
+                "0",
+                "5",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g10-ch19-g009",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₂ 4",
+            "promptEn": "log₂ 4",
+            "options": [
+                "2",
+                "3",
+                "5",
+                "0"
+            ],
+            "optionsEn": [
+                "2",
+                "3",
+                "5",
+                "0"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Logarithms I: practice (logs)"
+        }
+    ]
 }

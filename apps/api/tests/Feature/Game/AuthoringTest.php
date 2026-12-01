@@ -34,10 +34,21 @@ class AuthoringTest extends TestCase
     public function test_grade_6_curriculum_imports_every_chapter_level_and_question_once(): void
     {
         $this->assertSame(25, DB::table('topics')->where('game_only', true)->where('grade', 6)->count());
-        $this->assertSame(375, DB::table('questions')->where('provenance->source', 'curriculum_import')->where('status', 'draft')->count());
-        $this->assertSame(25, DB::table('game_level_topics')->count(), 'Each chapter is linked to exactly one level');
-        $this->assertSame(['Circles', 'Area'], DB::table('game_levels')->whereIn('level_number', [1, 20])->orderBy('level_number')->pluck('title_en')->all());
-        $this->assertSame('Number Line · Estimation and Rounding Off', DB::table('game_levels')->where('level_number', 5)->value('title_en'));
+        $total = DB::table('questions')->where('provenance->source', 'curriculum_import')->where('status', 'draft')->count();
+        $this->assertSame(375, DB::table('questions')->where('provenance->source', 'curriculum_import')->whereNull('provenance->generated')->count(), 'Every textbook question');
+        $this->assertGreaterThan(375, $total, 'plus questions generated from the lesson topics');
+
+        // 100 levels in lesson order, each linked to one lesson; a lesson's last level reviews it.
+        $levels = DB::table('game_levels')->orderBy('level_number')->get();
+        $this->assertCount(100, $levels);
+        $this->assertSame(100, DB::table('game_level_topics')->count(), 'Each level is linked to exactly one lesson');
+        $this->assertSame(25, DB::table('game_level_topics')->distinct()->count('topic_id'), 'Every lesson has levels');
+        $this->assertSame(['Circles · Part 1', 'Circles · Review'], $levels->take(2)->pluck('title_en')->all());
+        $this->assertSame('Area · Review', $levels->last()->title_en);
+        $this->assertSame('වෘත්ත · 1 කොටස', $levels->first()->title);
+        $this->assertTrue($levels->every(fn ($level) => (int) $level->question_count === 10));
+        $pools = DB::table('game_level_questions')->selectRaw('level_id, count(*) n')->groupBy('level_id')->pluck('n', 'level_id');
+        $this->assertTrue($pools->count() === 100 && $pools->every(fn ($n, $id) => (int) $n === ($levels->firstWhere('id', $id)->level_number <= 10 ? 50 : 12)), 'Levels 1–10 have a bank of 50, later levels a pool of 12');
 
         // Every imported question is bilingual and every choice question has a matching English option list.
         $questions = DB::table('questions')->where('provenance->source', 'curriculum_import')->get();
@@ -46,9 +57,11 @@ class AuthoringTest extends TestCase
             && in_array($q->answer, json_decode($q->options, true), true)));
 
         // Running it again changes nothing.
+        $links = DB::table('game_level_questions')->count();
         $again = CurriculumImport::run(database_path('curriculum/grade-6'), $this->institution, $this->teacher);
-        $this->assertSame(['topics' => 25, 'levels' => 20, 'questions' => 0, 'skipped' => 375], $again);
-        $this->assertSame(375, DB::table('questions')->where('provenance->source', 'curriculum_import')->count());
+        $this->assertSame(['topics' => 25, 'levels' => 100, 'questions' => 0], array_diff_key($again, ['skipped' => 0]));
+        $this->assertSame($total, DB::table('questions')->where('provenance->source', 'curriculum_import')->count());
+        $this->assertSame($links, DB::table('game_level_questions')->count());
     }
 
     public function test_grade_7_curriculum_imports_into_a_new_grade_7_world(): void
@@ -56,11 +69,11 @@ class AuthoringTest extends TestCase
         $this->actingAs(User::where('email', 'admin@demo.mathpath.lk')->sole());
         $this->postJson('/api/v1/admin/game/worlds', ['grade' => 7])->assertOk();
         $result = CurriculumImport::run(database_path('curriculum/grade-7'), $this->institution, $this->teacher);
-        $this->assertSame(['topics' => 29, 'levels' => 20, 'questions' => 435, 'skipped' => 0], $result);
+        $this->assertSame(['topics' => 29, 'levels' => 100], array_intersect_key($result, ['topics' => 0, 'levels' => 0]));
         $world = DB::table('game_worlds')->where('grade', 7)->value('id');
-        $this->assertSame(['Symmetry · Sets', 'Tessellation · Likelihood of an Event Occurring'],
-            DB::table('game_levels')->where('world_id', $world)->whereIn('level_number', [1, 20])->orderBy('level_number')->pluck('title_en')->all());
-        $this->assertSame(29, DB::table('game_level_topics')->join('game_levels', 'game_levels.id', '=', 'game_level_topics.level_id')->where('game_levels.world_id', $world)->count());
+        $this->assertSame(['Symmetry · Part 1', 'Likelihood of an Event Occurring · Review'],
+            DB::table('game_levels')->where('world_id', $world)->whereIn('level_number', [1, 100])->orderBy('level_number')->pluck('title_en')->all());
+        $this->assertSame(100, DB::table('game_level_topics')->join('game_levels', 'game_levels.id', '=', 'game_level_topics.level_id')->where('game_levels.world_id', $world)->count());
     }
 
     /** @return array<string, array{int, int}> grade => [chapters, questions] */
@@ -70,32 +83,80 @@ class AuthoringTest extends TestCase
     }
 
     #[\PHPUnit\Framework\Attributes\DataProvider('upperGrades')]
-    public function test_grades_8_to_11_import_every_chapter_into_twenty_levels(int $grade, int $chapters): void
+    public function test_grades_8_to_11_import_every_chapter_into_a_hundred_levels(int $grade, int $chapters): void
     {
         $this->actingAs(User::where('email', 'admin@demo.mathpath.lk')->sole());
         $this->postJson('/api/v1/admin/game/worlds', ['grade' => $grade])->assertOk();
         $result = CurriculumImport::run(database_path("curriculum/grade-{$grade}"), $this->institution, $this->teacher);
-        $this->assertSame(['topics' => $chapters, 'levels' => 20, 'questions' => $chapters * 15, 'skipped' => 0], $result);
+        $this->assertSame(['topics' => $chapters, 'levels' => 100], array_intersect_key($result, ['topics' => 0, 'levels' => 0]));
 
         $world = DB::table('game_worlds')->where('grade', $grade)->value('id');
-        $this->assertSame($chapters, DB::table('game_level_topics')->join('game_levels', 'game_levels.id', '=', 'game_level_topics.level_id')->where('game_levels.world_id', $world)->count());
+        $levels = DB::table('game_levels')->where('world_id', $world)->pluck('id');
+        $this->assertCount(100, $levels);
+        $this->assertSame($chapters, DB::table('game_level_topics')->whereIn('level_id', $levels)->distinct()->count('topic_id'));
+        $this->assertSame(10 * 50 + 90 * 12, DB::table('game_level_questions')->whereIn('level_id', $levels)->count(), 'Banks of 50 for levels 1–10, pools of 12 after');
 
         $questions = DB::table('questions')->where('provenance->importKey', 'like', "g{$grade}-%")->get();
-        $this->assertCount($chapters * 15, $questions);
+        $this->assertCount($chapters * 15, $questions->filter(fn ($q) => ! isset(json_decode($q->provenance)->generated)));
         $this->assertTrue($questions->every(fn ($q) => $q->prompt !== '' && $q->prompt_en !== ''));
         $this->assertTrue($questions->where('type', 'choice')->every(fn ($q) => count(json_decode($q->options, true)) === count(json_decode($q->options_en, true))
             && in_array($q->answer, json_decode($q->options, true), true)));
     }
 
-    public function test_game_only_chapters_stay_out_of_the_student_lesson_list(): void
+    public function test_ready_levels_approves_textbook_questions_signs_off_adds_games_and_publishes(): void
+    {
+        $admin = $this->demo('admin');
+        $this->artisan('game:ready-levels', ['grade' => 6, '--institution' => $this->institution, '--reviewer' => $this->teacher])->assertExitCode(1);
+
+        $this->artisan('game:ready-levels', ['grade' => 6, '--levels' => '1-5', '--institution' => $this->institution, '--reviewer' => $admin->id, '--textbook-only' => true])
+            ->assertExitCode(0);
+        $levels = DB::table('game_levels')->whereIn('level_number', range(1, 5))->orderBy('level_number')->get();
+        $this->assertTrue($levels->every(fn ($level) => $level->status === 'published' && $level->mapping_status === 'approved' && (int) $level->mapping_reviewed_by === $admin->id));
+        $this->assertSame('draft', DB::table('game_levels')->where('level_number', 6)->value('status'), 'Only the requested levels change');
+
+        // The quiz pool holds only approved textbook questions; other questions are unlinked, not deleted.
+        $active = DB::table('game_level_questions')->join('questions', 'questions.id', '=', 'question_id')
+            ->whereIn('level_id', $levels->pluck('id'))->where('game_level_questions.is_active', true)->get();
+        $this->assertCount(250, $active, 'Levels 1–5 have banks of 50');
+        $this->assertTrue($active->every(fn ($q) => $q->status === 'approved' && json_decode($q->provenance)->source === 'curriculum_import'));
+        $this->assertSame(0, DB::table('questions')->where('provenance->importKey', 'like', 'g6-ch0%')->where('status', 'draft')
+            ->whereIn('id', DB::table('game_level_questions')->whereIn('level_id', $levels->pluck('id'))->select('question_id'))->count());
+        $this->assertSame(5, DB::table('game_level_mini_games')->whereIn('level_id', $levels->pluck('id'))->where('is_active', true)->count());
+        $this->assertTrue(DB::table('audit_logs')->where('action', 'game.curriculum.approved')->where('actor_id', $admin->id)->exists());
+
+        // A Grade 6 student plays level 1 from textbook questions only.
+        $this->actingAs($this->demo('student'));
+        $attempt = $this->postJson("/api/v1/game/levels/{$this->level1}/quiz-attempts")->assertOk()->json();
+        $this->assertCount(10, $attempt['questions']);
+        $this->assertTrue(collect($attempt['questions'])->every(fn ($q) => filled($q['promptEn'])));
+
+        // Running it again changes nothing.
+        $this->artisan('game:ready-levels', ['grade' => 6, '--institution' => $this->institution, '--reviewer' => $admin->id, '--textbook-only' => true])->assertExitCode(0);
+        $this->assertCount(250, DB::table('game_level_questions')->whereIn('level_id', $levels->pluck('id'))->where('is_active', true)->get());
+    }
+
+    public function test_ready_levels_publishes_a_new_grade_world(): void
+    {
+        $admin = $this->demo('admin');
+        $this->actingAs($admin);
+        $this->postJson('/api/v1/admin/game/worlds', ['grade' => 11])->assertOk();
+        CurriculumImport::run(database_path('curriculum/grade-11'), $this->institution, $this->teacher);
+        $this->artisan('game:ready-levels', ['grade' => 11, '--institution' => $this->institution, '--reviewer' => $admin->id])->assertExitCode(0);
+        $world = DB::table('game_worlds')->where('grade', 11)->first();
+        $this->assertSame('published', $world->status);
+        $this->assertSame(5, DB::table('game_levels')->where('world_id', $world->id)->where('status', 'published')->count());
+    }
+
+    /** Textbook chapters are real lessons now: they carry tutes, questions and assignments (lesson hub). */
+    public function test_textbook_chapters_are_lessons_for_students_of_that_grade_only(): void
     {
         $this->actingAs($this->demo('student'));
         $topics = collect($this->getJson('/api/v1/workspace')->assertOk()->json('topics'));
-        $this->assertNotEmpty($topics);
-        $this->assertFalse($topics->contains(fn ($topic) => str_starts_with((string) ($topic['slug'] ?? ''), 'g6-ch')));
-        $this->assertSame(DB::table('topics')->where('grade', 6)->where('game_only', false)->where('approved', true)->count(), $topics->count());
-        $this->assertSame(0, (new \App\Domain\WorkspaceAccess($this->demo('student')))->topics()->where('game_only', true)->count());
-        $this->assertSame(25, (new \App\Domain\WorkspaceAccess($this->demo('teacher')))->topics()->where('game_only', true)->count());
+        $this->assertTrue($topics->contains(fn ($topic) => str_starts_with((string) ($topic['slug'] ?? ''), 'g6-ch')));
+        $this->assertSame(DB::table('topics')->where('grade', 6)->where('approved', true)->count(), $topics->count());
+        $this->assertTrue($topics->every(fn ($topic) => (int) $topic['grade'] === 6));
+        $this->assertSame(25, (new \App\Domain\WorkspaceAccess($this->demo('student')))->topics()->where('game_only', true)->count());
+        $this->assertSame(25, (new \App\Domain\WorkspaceAccess($this->demo('teacher')))->topics()->where('game_only', true)->where('grade', 6)->count());
     }
 
     public function test_teacher_picks_grade_and_lesson_then_writes_a_bilingual_draft(): void
@@ -106,8 +167,8 @@ class AuthoringTest extends TestCase
             ->assertJsonPath('grades.1.world', null)->assertJsonCount(6, 'grades');
         $world = DB::table('game_worlds')->where('grade', 6)->value('id');
         $lessons = $this->getJson("/api/v1/teacher/game/authoring/worlds/{$world}")->assertOk()
-            ->assertJsonCount(20, 'levels')->assertJsonPath('levels.0.chapters.0.titleEn', 'Circles')
-            ->assertJsonCount(2, 'levels.4.chapters')->assertJsonPath('levels.0.drafts', 15)->json();
+            ->assertJsonCount(100, 'levels')->assertJsonPath('levels.0.chapters.0.titleEn', 'Circles')
+            ->assertJsonCount(1, 'levels.4.chapters')->assertJsonPath('levels.0.drafts', 50)->json();
         $chapter = $lessons['levels'][0]['chapters'][0]['topicId'];
 
         $created = $this->postJson("/api/v1/teacher/game/authoring/levels/{$this->level1}/questions", [

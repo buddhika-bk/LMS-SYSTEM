@@ -1,267 +1,817 @@
 {
- "number": 30,
- "part": 2,
- "title": "සම්භාවිතාව",
- "titleEn": "Probability",
- "outcomes": [
-  "සරල හා සංයුක්ත සිද්ධිවල සම්භාවිතාව සෙවීම",
-  "අන්‍යෝන්‍ය වශයෙන් බහිෂ්කාර නොවන සිද්ධි හා ස්වායත්ත සිද්ධි හඳුනා ගැනීම",
-  "කොටු දැල් හා රුක් සටහන් භාවිතයෙන් සම්භාවිතාව සෙවීම"
- ],
- "outcomesEn": [
-  "Find the probability of simple and compound events",
-  "Recognize events that are not mutually exclusive, and independent events",
-  "Find probabilities using grids and tree diagrams"
- ],
- "questions": [
-  {
-   "key": "g10-ch30-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "සාධාරණ දාදු කැටයක් එක් වරක් පෙරළූ විට 4 ලැබීමේ සම්භාවිතාව කුමක්ද?",
-   "promptEn": "A fair die is rolled once. What is the probability of a 4?",
-   "options": [
-    "1/6",
-    "4/6",
-    "1/4",
-    "1/2"
-   ],
-   "optionsEn": [
-    "1/6",
-    "4/6",
-    "1/4",
-    "1/2"
-   ],
-   "correct": 0,
-   "explanation": "ප්‍රතිඵල 6 න් 1 ක්.",
-   "explanationEn": "1 outcome out of 6.",
-   "learningOutcome": "Find simple probabilities"
-  },
-  {
-   "key": "g10-ch30-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "සාධාරණ දාදු කැටයක් පෙරළූ විට ඉරට්ටේ සංඛ්‍යාවක් ලැබීමේ සම්භාවිතාව කුමක්ද?",
-   "promptEn": "A fair die is rolled. What is the probability of an even number?",
-   "options": [
-    "1/2",
-    "1/3",
-    "1/6",
-    "2/3"
-   ],
-   "optionsEn": [
-    "1/2",
-    "1/3",
-    "1/6",
-    "2/3"
-   ],
-   "correct": 0,
-   "explanation": "2, 4, 6 → 3/6 = 1/2.",
-   "explanationEn": "2, 4, 6 give 3/6 = 1/2.",
-   "learningOutcome": "Find simple probabilities"
-  },
-  {
-   "key": "g10-ch30-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සිද්ධියක සම්භාවිතාව 0.3 නම් එය සිදු නොවීමේ සම්භාවිතාව කීයද?",
-   "promptEn": "An event has probability 0.3. What is the probability it does not happen?",
-   "answer": "0.7",
-   "explanation": "1 − 0.3 = 0.7.",
-   "explanationEn": "1 − 0.3 = 0.7.",
-   "learningOutcome": "Use complementary events"
-  },
-  {
-   "key": "g10-ch30-q04",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "සාධාරණ කාසි දෙකක් උඩ දැමූ විට සිරස් දෙකම ලැබීමේ සම්භාවිතාව කුමක්ද?",
-   "promptEn": "Two fair coins are tossed. What is the probability of two heads?",
-   "options": [
-    "1/4",
-    "1/2",
-    "1/3",
-    "3/4"
-   ],
-   "optionsEn": [
-    "1/4",
-    "1/2",
-    "1/3",
-    "3/4"
-   ],
-   "correct": 0,
-   "explanation": "HH, HT, TH, TT → 1/4.",
-   "explanationEn": "HH, HT, TH, TT gives 1/4.",
-   "learningOutcome": "Use sample spaces"
-  },
-  {
-   "key": "g10-ch30-q05",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "සාධාරණ දාදු කැට දෙකක් පෙරළූ විට නියැදි අවකාශයේ ප්‍රතිඵල කීයක් තිබේද?",
-   "promptEn": "Two fair dice are rolled. How many outcomes are in the sample space?",
-   "options": [
-    "36",
-    "12",
-    "6",
-    "24"
-   ],
-   "optionsEn": [
-    "36",
-    "12",
-    "6",
-    "24"
-   ],
-   "correct": 0,
-   "explanation": "6 × 6 = 36 (කොටු දැල).",
-   "explanationEn": "6 × 6 = 36 (the grid).",
-   "learningOutcome": "Use grids"
-  },
-  {
-   "key": "g10-ch30-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "සාධාරණ දාදු කැට දෙකක් පෙරළූ විට එකතුව 7 වන ප්‍රතිඵල කීයක් තිබේද?",
-   "promptEn": "Two fair dice are rolled. How many outcomes give a total of 7?",
-   "answer": "6",
-   "explanation": "(1,6), (2,5), (3,4), (4,3), (5,2), (6,1).",
-   "explanationEn": "(1,6), (2,5), (3,4), (4,3), (5,2), (6,1).",
-   "learningOutcome": "Use grids"
-  },
-  {
-   "key": "g10-ch30-q07",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "සාධාරණ දාදු කැට දෙකක් පෙරළූ විට එකතුව 7 ලැබීමේ සම්භාවිතාව කුමක්ද?",
-   "promptEn": "Two fair dice are rolled. What is the probability of a total of 7?",
-   "options": [
-    "1/6",
-    "7/36",
-    "1/12",
-    "1/7"
-   ],
-   "optionsEn": [
-    "1/6",
-    "7/36",
-    "1/12",
-    "1/7"
-   ],
-   "correct": 0,
-   "explanation": "6/36 = 1/6.",
-   "explanationEn": "6/36 = 1/6.",
-   "learningOutcome": "Use grids"
-  },
-  {
-   "key": "g10-ch30-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "A හා B ස්වායත්ත සිද්ධි වන අතර P(A) = 0.5 හා P(B) = 0.4 නම් P(A හා B) කීයද?",
-   "promptEn": "A and B are independent with P(A) = 0.5 and P(B) = 0.4. Find P(A and B).",
-   "answer": "0.2",
-   "explanation": "0.5 × 0.4 = 0.2.",
-   "explanationEn": "0.5 × 0.4 = 0.2.",
-   "learningOutcome": "Use independent events"
-  },
-  {
-   "key": "g10-ch30-q09",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "P(A) = 0.5, P(B) = 0.4 හා P(A හා B) = 0.2 නම් P(A හෝ B) කීයද?",
-   "promptEn": "P(A) = 0.5, P(B) = 0.4 and P(A and B) = 0.2. Find P(A or B).",
-   "answer": "0.7",
-   "explanation": "0.5 + 0.4 − 0.2 = 0.7.",
-   "explanationEn": "0.5 + 0.4 − 0.2 = 0.7.",
-   "learningOutcome": "Use events that are not mutually exclusive"
-  },
-  {
-   "key": "g10-ch30-q10",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "ඕනෑම සිද්ධියක සම්භාවිතාව 0 හා 1 අතර (ඇතුළුව) වේ.",
-   "promptEn": "The probability of any event lies between 0 and 1 inclusive.",
-   "correct": 0,
-   "explanation": "0 ≤ P ≤ 1.",
-   "explanationEn": "0 ≤ P ≤ 1.",
-   "learningOutcome": "Find simple probabilities"
-  },
-  {
-   "key": "g10-ch30-q11",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "දාදු කැටයක \"ඉරට්ටේ සංඛ්‍යාවක්\" හා \"4 ට වැඩි සංඛ්‍යාවක්\" යන සිද්ධි අන්‍යෝන්‍ය වශයෙන් බහිෂ්කාර වේ.",
-   "promptEn": "On a die, \"an even number\" and \"a number greater than 4\" are mutually exclusive.",
-   "correct": 1,
-   "explanation": "6 සිද්ධි දෙකටම අයත්.",
-   "explanationEn": "6 belongs to both events.",
-   "learningOutcome": "Recognize events that are not mutually exclusive"
-  },
-  {
-   "key": "g10-ch30-q12",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "කාසියක් උඩ දැමීම හා දාදු කැටයක් පෙරළීම ස්වායත්ත සිද්ධි වේ.",
-   "promptEn": "Tossing a coin and rolling a die are independent events.",
-   "correct": 0,
-   "explanation": "එකක ප්‍රතිඵලය අනෙකට බලපාන්නේ නැත.",
-   "explanationEn": "One result does not affect the other.",
-   "learningOutcome": "Use independent events"
-  },
-  {
-   "key": "g10-ch30-q13",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "බෑගයක රතු බෝල 3 ක් හා නිල් බෝල 2 ක් ඇත. බෝලයක් ගෙන ආපසු දමා නැවත බෝලයක් ගනී. බෝල දෙකම රතු වීමේ සම්භාවිතාව කුමක්ද?",
-   "promptEn": "A bag has 3 red and 2 blue balls. A ball is taken, replaced, and another taken. What is the probability both are red?",
-   "options": [
-    "9/25",
-    "6/25",
-    "3/5",
-    "3/10"
-   ],
-   "optionsEn": [
-    "9/25",
-    "6/25",
-    "3/5",
-    "3/10"
-   ],
-   "correct": 0,
-   "explanation": "3/5 × 3/5 = 9/25 (රුක් සටහන).",
-   "explanationEn": "3/5 × 3/5 = 9/25 (tree diagram).",
-   "learningOutcome": "Use tree diagrams"
-  },
-  {
-   "key": "g10-ch30-q14",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "රුක් සටහනක එක් ශාඛාවක් දිගේ සම්භාවිතා සමඟ කළ යුත්තේ කුමක්ද?",
-   "promptEn": "In a tree diagram, what do you do with probabilities along one branch path?",
-   "options": [
-    "ගුණ කිරීම",
-    "එකතු කිරීම",
-    "අඩු කිරීම",
-    "බෙදීම"
-   ],
-   "optionsEn": [
-    "Multiply them",
-    "Add them",
-    "Subtract them",
-    "Divide them"
-   ],
-   "correct": 0,
-   "explanation": "ශාඛාවක් දිගේ ගුණ කරයි; විවිධ මාර්ග එකතු කරයි.",
-   "explanationEn": "Multiply along a path; add different paths.",
-   "learningOutcome": "Use tree diagrams"
-  },
-  {
-   "key": "g10-ch30-q15",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සාධාරණ කාසි දෙකක් උඩ දැමූ විට අවම වශයෙන් එක් සිරසක් ලැබීමේ සම්භාවිතාව කීයද? (දශම ලෙස)",
-   "promptEn": "Two fair coins are tossed. What is the probability of at least one head? (as a decimal)",
-   "answer": "0.75",
-   "explanation": "1 − P(TT) = 1 − 1/4 = 0.75.",
-   "explanationEn": "1 − P(TT) = 1 − 1/4 = 0.75.",
-   "learningOutcome": "Use sample spaces"
-  }
- ]
+    "number": 30,
+    "part": 2,
+    "title": "සම්භාවිතාව",
+    "titleEn": "Probability",
+    "outcomes": [
+        "සරල හා සංයුක්ත සිද්ධිවල සම්භාවිතාව සෙවීම",
+        "අන්‍යෝන්‍ය වශයෙන් බහිෂ්කාර නොවන සිද්ධි හා ස්වායත්ත සිද්ධි හඳුනා ගැනීම",
+        "කොටු දැල් හා රුක් සටහන් භාවිතයෙන් සම්භාවිතාව සෙවීම"
+    ],
+    "outcomesEn": [
+        "Find the probability of simple and compound events",
+        "Recognize events that are not mutually exclusive, and independent events",
+        "Find probabilities using grids and tree diagrams"
+    ],
+    "questions": [
+        {
+            "key": "g10-ch30-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "සාධාරණ දාදු කැටයක් එක් වරක් පෙරළූ විට 4 ලැබීමේ සම්භාවිතාව කුමක්ද?",
+            "promptEn": "A fair die is rolled once. What is the probability of a 4?",
+            "options": [
+                "1/6",
+                "4/6",
+                "1/4",
+                "1/2"
+            ],
+            "optionsEn": [
+                "1/6",
+                "4/6",
+                "1/4",
+                "1/2"
+            ],
+            "correct": 0,
+            "explanation": "ප්‍රතිඵල 6 න් 1 ක්.",
+            "explanationEn": "1 outcome out of 6.",
+            "learningOutcome": "Find simple probabilities"
+        },
+        {
+            "key": "g10-ch30-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "සාධාරණ දාදු කැටයක් පෙරළූ විට ඉරට්ටේ සංඛ්‍යාවක් ලැබීමේ සම්භාවිතාව කුමක්ද?",
+            "promptEn": "A fair die is rolled. What is the probability of an even number?",
+            "options": [
+                "1/2",
+                "1/3",
+                "1/6",
+                "2/3"
+            ],
+            "optionsEn": [
+                "1/2",
+                "1/3",
+                "1/6",
+                "2/3"
+            ],
+            "correct": 0,
+            "explanation": "2, 4, 6 → 3/6 = 1/2.",
+            "explanationEn": "2, 4, 6 give 3/6 = 1/2.",
+            "learningOutcome": "Find simple probabilities"
+        },
+        {
+            "key": "g10-ch30-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සිද්ධියක සම්භාවිතාව 0.3 නම් එය සිදු නොවීමේ සම්භාවිතාව කීයද?",
+            "promptEn": "An event has probability 0.3. What is the probability it does not happen?",
+            "answer": "0.7",
+            "explanation": "1 − 0.3 = 0.7.",
+            "explanationEn": "1 − 0.3 = 0.7.",
+            "learningOutcome": "Use complementary events"
+        },
+        {
+            "key": "g10-ch30-q04",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ කාසි දෙකක් උඩ දැමූ විට සිරස් දෙකම ලැබීමේ සම්භාවිතාව කුමක්ද?",
+            "promptEn": "Two fair coins are tossed. What is the probability of two heads?",
+            "options": [
+                "1/4",
+                "1/2",
+                "1/3",
+                "3/4"
+            ],
+            "optionsEn": [
+                "1/4",
+                "1/2",
+                "1/3",
+                "3/4"
+            ],
+            "correct": 0,
+            "explanation": "HH, HT, TH, TT → 1/4.",
+            "explanationEn": "HH, HT, TH, TT gives 1/4.",
+            "learningOutcome": "Use sample spaces"
+        },
+        {
+            "key": "g10-ch30-q05",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ දාදු කැට දෙකක් පෙරළූ විට නියැදි අවකාශයේ ප්‍රතිඵල කීයක් තිබේද?",
+            "promptEn": "Two fair dice are rolled. How many outcomes are in the sample space?",
+            "options": [
+                "36",
+                "12",
+                "6",
+                "24"
+            ],
+            "optionsEn": [
+                "36",
+                "12",
+                "6",
+                "24"
+            ],
+            "correct": 0,
+            "explanation": "6 × 6 = 36 (කොටු දැල).",
+            "explanationEn": "6 × 6 = 36 (the grid).",
+            "learningOutcome": "Use grids"
+        },
+        {
+            "key": "g10-ch30-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "සාධාරණ දාදු කැට දෙකක් පෙරළූ විට එකතුව 7 වන ප්‍රතිඵල කීයක් තිබේද?",
+            "promptEn": "Two fair dice are rolled. How many outcomes give a total of 7?",
+            "answer": "6",
+            "explanation": "(1,6), (2,5), (3,4), (4,3), (5,2), (6,1).",
+            "explanationEn": "(1,6), (2,5), (3,4), (4,3), (5,2), (6,1).",
+            "learningOutcome": "Use grids"
+        },
+        {
+            "key": "g10-ch30-q07",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "සාධාරණ දාදු කැට දෙකක් පෙරළූ විට එකතුව 7 ලැබීමේ සම්භාවිතාව කුමක්ද?",
+            "promptEn": "Two fair dice are rolled. What is the probability of a total of 7?",
+            "options": [
+                "1/6",
+                "7/36",
+                "1/12",
+                "1/7"
+            ],
+            "optionsEn": [
+                "1/6",
+                "7/36",
+                "1/12",
+                "1/7"
+            ],
+            "correct": 0,
+            "explanation": "6/36 = 1/6.",
+            "explanationEn": "6/36 = 1/6.",
+            "learningOutcome": "Use grids"
+        },
+        {
+            "key": "g10-ch30-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "A හා B ස්වායත්ත සිද්ධි වන අතර P(A) = 0.5 හා P(B) = 0.4 නම් P(A හා B) කීයද?",
+            "promptEn": "A and B are independent with P(A) = 0.5 and P(B) = 0.4. Find P(A and B).",
+            "answer": "0.2",
+            "explanation": "0.5 × 0.4 = 0.2.",
+            "explanationEn": "0.5 × 0.4 = 0.2.",
+            "learningOutcome": "Use independent events"
+        },
+        {
+            "key": "g10-ch30-q09",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "P(A) = 0.5, P(B) = 0.4 හා P(A හා B) = 0.2 නම් P(A හෝ B) කීයද?",
+            "promptEn": "P(A) = 0.5, P(B) = 0.4 and P(A and B) = 0.2. Find P(A or B).",
+            "answer": "0.7",
+            "explanation": "0.5 + 0.4 − 0.2 = 0.7.",
+            "explanationEn": "0.5 + 0.4 − 0.2 = 0.7.",
+            "learningOutcome": "Use events that are not mutually exclusive"
+        },
+        {
+            "key": "g10-ch30-q10",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "ඕනෑම සිද්ධියක සම්භාවිතාව 0 හා 1 අතර (ඇතුළුව) වේ.",
+            "promptEn": "The probability of any event lies between 0 and 1 inclusive.",
+            "correct": 0,
+            "explanation": "0 ≤ P ≤ 1.",
+            "explanationEn": "0 ≤ P ≤ 1.",
+            "learningOutcome": "Find simple probabilities"
+        },
+        {
+            "key": "g10-ch30-q11",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක \"ඉරට්ටේ සංඛ්‍යාවක්\" හා \"4 ට වැඩි සංඛ්‍යාවක්\" යන සිද්ධි අන්‍යෝන්‍ය වශයෙන් බහිෂ්කාර වේ.",
+            "promptEn": "On a die, \"an even number\" and \"a number greater than 4\" are mutually exclusive.",
+            "correct": 1,
+            "explanation": "6 සිද්ධි දෙකටම අයත්.",
+            "explanationEn": "6 belongs to both events.",
+            "learningOutcome": "Recognize events that are not mutually exclusive"
+        },
+        {
+            "key": "g10-ch30-q12",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "කාසියක් උඩ දැමීම හා දාදු කැටයක් පෙරළීම ස්වායත්ත සිද්ධි වේ.",
+            "promptEn": "Tossing a coin and rolling a die are independent events.",
+            "correct": 0,
+            "explanation": "එකක ප්‍රතිඵලය අනෙකට බලපාන්නේ නැත.",
+            "explanationEn": "One result does not affect the other.",
+            "learningOutcome": "Use independent events"
+        },
+        {
+            "key": "g10-ch30-q13",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "බෑගයක රතු බෝල 3 ක් හා නිල් බෝල 2 ක් ඇත. බෝලයක් ගෙන ආපසු දමා නැවත බෝලයක් ගනී. බෝල දෙකම රතු වීමේ සම්භාවිතාව කුමක්ද?",
+            "promptEn": "A bag has 3 red and 2 blue balls. A ball is taken, replaced, and another taken. What is the probability both are red?",
+            "options": [
+                "9/25",
+                "6/25",
+                "3/5",
+                "3/10"
+            ],
+            "optionsEn": [
+                "9/25",
+                "6/25",
+                "3/5",
+                "3/10"
+            ],
+            "correct": 0,
+            "explanation": "3/5 × 3/5 = 9/25 (රුක් සටහන).",
+            "explanationEn": "3/5 × 3/5 = 9/25 (tree diagram).",
+            "learningOutcome": "Use tree diagrams"
+        },
+        {
+            "key": "g10-ch30-q14",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "රුක් සටහනක එක් ශාඛාවක් දිගේ සම්භාවිතා සමඟ කළ යුත්තේ කුමක්ද?",
+            "promptEn": "In a tree diagram, what do you do with probabilities along one branch path?",
+            "options": [
+                "ගුණ කිරීම",
+                "එකතු කිරීම",
+                "අඩු කිරීම",
+                "බෙදීම"
+            ],
+            "optionsEn": [
+                "Multiply them",
+                "Add them",
+                "Subtract them",
+                "Divide them"
+            ],
+            "correct": 0,
+            "explanation": "ශාඛාවක් දිගේ ගුණ කරයි; විවිධ මාර්ග එකතු කරයි.",
+            "explanationEn": "Multiply along a path; add different paths.",
+            "learningOutcome": "Use tree diagrams"
+        },
+        {
+            "key": "g10-ch30-q15",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සාධාරණ කාසි දෙකක් උඩ දැමූ විට අවම වශයෙන් එක් සිරසක් ලැබීමේ සම්භාවිතාව කීයද? (දශම ලෙස)",
+            "promptEn": "Two fair coins are tossed. What is the probability of at least one head? (as a decimal)",
+            "answer": "0.75",
+            "explanation": "1 − P(TT) = 1 − 1/4 = 0.75.",
+            "explanationEn": "1 − P(TT) = 1 − 1/4 = 0.75.",
+            "learningOutcome": "Use sample spaces"
+        },
+        {
+            "key": "g10-ch30-g001",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "රතු බෝල 1, නිල් බෝල 4. P(නිල්)",
+            "promptEn": "1 red and 4 blue balls. P(blue)",
+            "options": [
+                "5/4",
+                "5/5",
+                "4/6",
+                "4/5"
+            ],
+            "optionsEn": [
+                "5/4",
+                "5/5",
+                "4/6",
+                "4/5"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4/5",
+            "explanationEn": "Correct answer: 4/5",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g10-ch30-g002",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "රතු බෝල 2, නිල් බෝල 5. P(නිල්)",
+            "promptEn": "2 red and 5 blue balls. P(blue)",
+            "options": [
+                "7/5",
+                "5/7",
+                "5/8",
+                "6/7"
+            ],
+            "optionsEn": [
+                "7/5",
+                "5/7",
+                "5/8",
+                "6/7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5/7",
+            "explanationEn": "Correct answer: 5/7",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g10-ch30-g003",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අකුරු 6 න් ස්වර 1. P(ස්වර)",
+            "promptEn": "1 vowels among 6 letters. P(vowel)",
+            "options": [
+                "1/7",
+                "6",
+                "1/6",
+                "2/6"
+            ],
+            "optionsEn": [
+                "1/7",
+                "6",
+                "1/6",
+                "2/6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/6",
+            "explanationEn": "Correct answer: 1/6",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g10-ch30-g004",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක 3 ට වඩා වැඩි අගයක්",
+            "promptEn": "P(a die shows more than 3)",
+            "options": [
+                "2",
+                "1/2",
+                "1/3",
+                "2/2"
+            ],
+            "optionsEn": [
+                "2",
+                "1/2",
+                "1/3",
+                "2/2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g10-ch30-g005",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අකුරු 8 න් ස්වර 3. P(ස්වර)",
+            "promptEn": "3 vowels among 8 letters. P(vowel)",
+            "options": [
+                "3/9",
+                "8/3",
+                "4/8",
+                "3/8"
+            ],
+            "optionsEn": [
+                "3/9",
+                "8/3",
+                "4/8",
+                "3/8"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3/8",
+            "explanationEn": "Correct answer: 3/8",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g10-ch30-g006",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක 1 ට වඩා වැඩි අගයක්",
+            "promptEn": "P(a die shows more than 1)",
+            "options": [
+                "5/7",
+                "6/5",
+                "6/6",
+                "5/6"
+            ],
+            "optionsEn": [
+                "5/7",
+                "6/5",
+                "6/6",
+                "5/6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5/6",
+            "explanationEn": "Correct answer: 5/6",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g10-ch30-g007",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක ඉරට්ටේ සංඛ්‍යාවක්",
+            "promptEn": "P(an even number on a die)",
+            "options": [
+                "2",
+                "1/2",
+                "2/2",
+                "1/3"
+            ],
+            "optionsEn": [
+                "2",
+                "1/2",
+                "2/2",
+                "1/3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g10-ch30-g008",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කාසියක් උඩ දැමූ විට \"සිරස\"",
+            "promptEn": "P(heads) when tossing a coin",
+            "options": [
+                "1/3",
+                "2/2",
+                "1/2",
+                "2"
+            ],
+            "optionsEn": [
+                "1/3",
+                "2/2",
+                "1/2",
+                "2"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g10-ch30-g009",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "රතු බෝල 4, නිල් බෝල 7. P(නිල්)",
+            "promptEn": "4 red and 7 blue balls. P(blue)",
+            "options": [
+                "7/11",
+                "7/12",
+                "8/11",
+                "11/7"
+            ],
+            "optionsEn": [
+                "7/11",
+                "7/12",
+                "8/11",
+                "11/7"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7/11",
+            "explanationEn": "Correct answer: 7/11",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g10-ch30-g010",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "රතු බෝල 5, නිල් බෝල 8. P(නිල්)",
+            "promptEn": "5 red and 8 blue balls. P(blue)",
+            "options": [
+                "13/8",
+                "8/13",
+                "9/13",
+                "8/14"
+            ],
+            "optionsEn": [
+                "13/8",
+                "8/13",
+                "9/13",
+                "8/14"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8/13",
+            "explanationEn": "Correct answer: 8/13",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g10-ch30-g011",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "රතු බෝල 3, නිල් බෝල 6. P(නිල්)",
+            "promptEn": "3 red and 6 blue balls. P(blue)",
+            "options": [
+                "2/4",
+                "3/3",
+                "3/2",
+                "2/3"
+            ],
+            "optionsEn": [
+                "2/4",
+                "3/3",
+                "3/2",
+                "2/3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2/3",
+            "explanationEn": "Correct answer: 2/3",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g10-ch30-g012",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කාඩ් 10 කින් රතු 4 ක්. P(රතු)",
+            "promptEn": "4 red cards out of 10. P(red)",
+            "options": [
+                "5/2",
+                "2/6",
+                "2/5",
+                "3/5"
+            ],
+            "optionsEn": [
+                "5/2",
+                "2/6",
+                "2/5",
+                "3/5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2/5",
+            "explanationEn": "Correct answer: 2/5",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g10-ch30-g013",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අකුරු 7 න් ස්වර 2. P(ස්වර)",
+            "promptEn": "2 vowels among 7 letters. P(vowel)",
+            "options": [
+                "2/7",
+                "2/8",
+                "3/7",
+                "7/2"
+            ],
+            "optionsEn": [
+                "2/7",
+                "2/8",
+                "3/7",
+                "7/2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2/7",
+            "explanationEn": "Correct answer: 2/7",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g10-ch30-g014",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කාඩ් 10 කින් රතු 5 ක්. P(රතු)",
+            "promptEn": "5 red cards out of 10. P(red)",
+            "options": [
+                "2",
+                "2/2",
+                "1/2",
+                "1/3"
+            ],
+            "optionsEn": [
+                "2",
+                "2/2",
+                "1/2",
+                "1/3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g10-ch30-g015",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කාඩ් 10 කින් රතු 2 ක්. P(රතු)",
+            "promptEn": "2 red cards out of 10. P(red)",
+            "options": [
+                "1/5",
+                "5",
+                "2/5",
+                "1/6"
+            ],
+            "optionsEn": [
+                "1/5",
+                "5",
+                "2/5",
+                "1/6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/5",
+            "explanationEn": "Correct answer: 1/5",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g10-ch30-g016",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කාඩ් 10 කින් රතු 3 ක්. P(රතු)",
+            "promptEn": "3 red cards out of 10. P(red)",
+            "options": [
+                "3/11",
+                "4/10",
+                "3/10",
+                "10/3"
+            ],
+            "optionsEn": [
+                "3/11",
+                "4/10",
+                "3/10",
+                "10/3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3/10",
+            "explanationEn": "Correct answer: 3/10",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g10-ch30-g017",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අකුරු 10 න් ස්වර 5. P(ස්වර)",
+            "promptEn": "5 vowels among 10 letters. P(vowel)",
+            "options": [
+                "2/2",
+                "1/3",
+                "2",
+                "1/2"
+            ],
+            "optionsEn": [
+                "2/2",
+                "1/3",
+                "2",
+                "1/2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g10-ch30-g018",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක 5 ට වඩා වැඩි අගයක්",
+            "promptEn": "P(a die shows more than 5)",
+            "options": [
+                "6",
+                "2/6",
+                "1/6",
+                "1/7"
+            ],
+            "optionsEn": [
+                "6",
+                "2/6",
+                "1/6",
+                "1/7"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/6",
+            "explanationEn": "Correct answer: 1/6",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g10-ch30-g019",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කාඩ් 10 කින් රතු 1 ක්. P(රතු)",
+            "promptEn": "1 red cards out of 10. P(red)",
+            "options": [
+                "1/11",
+                "10",
+                "1/10",
+                "2/10"
+            ],
+            "optionsEn": [
+                "1/11",
+                "10",
+                "1/10",
+                "2/10"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/10",
+            "explanationEn": "Correct answer: 1/10",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g10-ch30-g020",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක 4 ට වඩා වැඩි අගයක්",
+            "promptEn": "P(a die shows more than 4)",
+            "options": [
+                "1/4",
+                "2/3",
+                "3",
+                "1/3"
+            ],
+            "optionsEn": [
+                "1/4",
+                "2/3",
+                "3",
+                "1/3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/3",
+            "explanationEn": "Correct answer: 1/3",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g10-ch30-g021",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක 2 ට වඩා වැඩි අගයක්",
+            "promptEn": "P(a die shows more than 2)",
+            "options": [
+                "3/2",
+                "2/3",
+                "3/3",
+                "2/4"
+            ],
+            "optionsEn": [
+                "3/2",
+                "2/3",
+                "3/3",
+                "2/4"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2/3",
+            "explanationEn": "Correct answer: 2/3",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g10-ch30-g022",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අකුරු 9 න් ස්වර 4. P(ස්වර)",
+            "promptEn": "4 vowels among 9 letters. P(vowel)",
+            "options": [
+                "4/10",
+                "4/9",
+                "9/4",
+                "5/9"
+            ],
+            "optionsEn": [
+                "4/10",
+                "4/9",
+                "9/4",
+                "5/9"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4/9",
+            "explanationEn": "Correct answer: 4/9",
+            "learningOutcome": "Probability: practice (probability)"
+        }
+    ]
 }

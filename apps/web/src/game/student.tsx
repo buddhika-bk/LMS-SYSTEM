@@ -1,10 +1,11 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { api } from '../api'
 import { useLanguage, type Translate } from '../language'
 import { Button, Empty, Icon, Notice, PageTitle, Progress, SectionTitle, type IconName } from '../ui'
-import { isMatureGrade, type GameDashboard, type LevelBriefing, type LevelState, type MapNode, type WorldMap } from './api'
+import { isMatureGrade, type Character, type GameDashboard, type LevelBriefing, type LevelState, type MapNode, type WorldMap } from './api'
 import { Avatar } from './Avatar'
+import { levelPoints, mapHeight, MAP_WIDTH, RoadScenery, themeFor } from './RoadMap'
 import { useStartQuiz } from './quiz'
 import { achievementName } from './rewards'
 import './game.css'
@@ -93,26 +94,37 @@ export function GameHome() {
   </div>
 }
 
-/** Position of node i (0-based) on a 5×4 serpentine route, in percent of the map. */
-function nodePosition(index: number) {
-  const row = Math.floor(index / 5)
-  const column = row % 2 === 0 ? index % 5 : 4 - (index % 5)
-  return { x: 10 + column * 20, y: 15 + row * 23.3 }
+/** Stars earned on a completed level, from the best score (3 at 90%+, 2 at 75%+, otherwise 1). */
+export function levelStars(node: MapNode) {
+  if (node.state !== 'completed') return 0
+  const best = node.bestPercentage ?? 0
+  return best >= 90 ? 3 : best >= 75 ? 2 : 1
 }
 
 export function GameWorldMap() {
   const { t } = useLanguage()
   const { id } = useParams()
   const { data, error } = useLoad<WorldMap>(`/game/worlds/${Number(id)}/map`)
+  const [character, setCharacter] = useState<Character>()
   const [view, setView] = useState<'map' | 'list'>('map')
-  const [zoom, setZoom] = useState(1)
   const [selected, setSelected] = useState<MapNode>()
+  const scroller = useRef<HTMLDivElement>(null)
+  useEffect(() => { api<Character>('/game/character').then(setCharacter).catch(() => undefined) }, [])
+  const current = data?.nodes.find(node => node.state === 'available' || node.state === 'in_progress')
+  // Open the map scrolled to the student's current level (level 1 sits at the bottom).
+  useEffect(() => {
+    const box = scroller.current
+    const pin = box?.querySelector<HTMLElement>('.road-pin.current') ?? box?.querySelector<HTMLElement>('.road-pin')
+    if (box && pin) box.scrollTop = pin.offsetTop - box.clientHeight / 2
+  }, [data, view])
   if (error) return <Notice>{error}</Notice>
   if (!data) return <Loading />
   const { world, nodes } = data
-  const points = nodes.map((_, index) => nodePosition(index))
-  const route = points.map((point, index) => `${index ? 'L' : 'M'} ${point.x * 10} ${point.y * 6.4}`).join(' ')
-  const current = nodes.find(node => node.state === 'available' || node.state === 'in_progress')
+  const height = mapHeight(nodes.length)
+  const theme = themeFor(world.grade, height)
+  const points = levelPoints(nodes.length, theme)
+  const pct = (index: number) => ({ left: `${points[index].x / MAP_WIDTH * 100}%`, top: `${points[index].y / height * 100}%` })
+  const currentIndex = current ? nodes.indexOf(current) : -1
 
   return <div className={`game-page world-g${world.grade}`}>
     <Link className="text-link back-link" to="/game"><Icon name="back" size={18} />{t(' ක්‍රීඩා ප්‍රකාරය', ' Game Mode')}</Link>
@@ -125,32 +137,26 @@ export function GameWorldMap() {
 
     {view === 'map' ? <div className="map-layout">
       <div className="map-frame">
-        <div className="map-scroll" tabIndex={0} aria-label={t('ලෝක සිතියම', 'World map')}>
-          <div className={`world-map ${isMatureGrade(world.grade) ? 'mature' : 'playful'}`} style={{ width: `${zoom * 100}%` }}>
-            <svg viewBox="0 0 1000 640" preserveAspectRatio="none" aria-hidden="true" className="map-art">
-              {isMatureGrade(world.grade) && <g className="map-grid">{Array.from({ length: 9 }, (_, i) => <line key={`v${i}`} x1={(i + 1) * 100} y1="0" x2={(i + 1) * 100} y2="640" />)}
-                {Array.from({ length: 6 }, (_, i) => <line key={`h${i}`} x1="0" y1={(i + 1) * 91} x2="1000" y2={(i + 1) * 91} />)}</g>}
-              {!isMatureGrade(world.grade) && <g className="map-decor">{[[60, 560], [930, 90], [480, 330], [880, 590], [150, 70]].map(([x, y]) => <circle key={`${x}-${y}`} cx={x} cy={y} r="34" />)}</g>}
-              <path d={route} className="map-route" />
-            </svg>
-            {nodes.map((node, index) => <button key={node.id} type="button"
-              className={`level-node ${node.state} ${node.reason === 'not_published' ? 'soon' : ''} ${selected?.id === node.id ? 'selected' : ''} ${current?.id === node.id ? 'current' : ''}`}
-              style={{ left: `${points[index].x}%`, top: `${points[index].y}%` }}
-              aria-label={`${t('මට්ටම', 'Level')} ${node.number}: ${stateLabel(t, node.state, node.reason)}${node.miniGame ? t(', ප්‍රසාද ක්‍රීඩාව සහිතයි', ', has a bonus game') : ''}`}
-              onClick={() => setSelected(node)}>
-              <span className="node-number">{node.number}</span>
-              <span className="node-icon"><Icon name={stateIcons[node.state]} size={14} /></span>
-              {node.miniGame && <span className="node-bonus" aria-hidden="true">◆</span>}
-            </button>)}
+        <div className={`road-scroll theme-${theme.name}`} ref={scroller} tabIndex={0} aria-label={t('ලෝක සිතියම', 'World map')}>
+          <div className="road-map" style={{ aspectRatio: `${MAP_WIDTH} / ${height}`, ['--accent' as string]: theme.accent }}>
+            <RoadScenery grade={world.grade} count={nodes.length} />
+            {character && !character.needsSetup && currentIndex >= 0 && <div className="road-avatar" style={pct(currentIndex)} aria-hidden="true">
+              <Avatar base={character.basePresentation} equipped={character.equipped} size={70} label="" bare />
+            </div>}
+            {nodes.map((node, index) => {
+              const stars = levelStars(node)
+              return <button key={node.id} type="button" style={pct(index)}
+                className={`road-pin ${node.state} ${node.reason === 'not_published' ? 'soon' : ''} ${selected?.id === node.id ? 'selected' : ''} ${current?.id === node.id ? 'current' : ''}`}
+                aria-label={`${t('මට්ටම', 'Level')} ${node.number}: ${stateLabel(t, node.state, node.reason)}${stars ? t(`, තරු ${stars}`, `, ${stars} of 3 stars`) : ''}${node.miniGame ? t(', ප්‍රසාද ක්‍රීඩාව සහිතයි', ', has a bonus game') : ''}`}
+                onClick={() => setSelected(node)}>
+                <span className="pin-banner">{node.state === 'locked' ? <Icon name="lock" size={24} /> : node.number}</span>
+                <span className="pin-stars" aria-hidden="true">{[1, 2, 3].map(star => <span key={star} className={star <= stars ? 'on' : ''}>★</span>)}</span>
+                {node.miniGame && <span className="pin-bonus" aria-hidden="true">◆</span>}
+              </button>
+            })}
           </div>
         </div>
-        <div className="map-toolbar">
-          <MapLegend />
-          <div className="map-zoom" role="group" aria-label={t('විශාලනය', 'Zoom')}>
-            <Button variant="outline" className="icon-button" aria-label={t('කුඩා කරන්න', 'Zoom out')} disabled={zoom <= 1} onClick={() => setZoom(Math.max(1, zoom - 0.25))}>−</Button>
-            <Button variant="outline" className="icon-button" aria-label={t('විශාල කරන්න', 'Zoom in')} disabled={zoom >= 2} onClick={() => setZoom(Math.min(2, zoom + 0.25))}>+</Button>
-          </div>
-        </div>
+        <div className="map-toolbar"><MapLegend /></div>
       </div>
       <LevelSheet node={selected} close={() => setSelected(undefined)} />
     </div> : <LevelList nodes={nodes} />}
@@ -165,6 +171,7 @@ function MapLegend() {
   ]
   return <ul className="map-legend" aria-label={t('සිතියම් සංකේත', 'Map legend')}>
     {items.map(([state, icon, label]) => <li key={state}><span className={`legend-node level-node ${state}`} aria-hidden="true"><Icon name={icon} size={12} /></span>{label}</li>)}
+    <li><span className="legend-stars" aria-hidden="true">★★★</span>{t('90%+ ට තරු 3, 75%+ ට 2', '3 stars at 90%+, 2 at 75%+')}</li>
     <li><span className="legend-bonus" aria-hidden="true">◆</span>{t('විකල්ප ප්‍රසාද ක්‍රීඩාව', 'Optional bonus game')}</li>
   </ul>
 }
@@ -202,13 +209,14 @@ function LevelList({ nodes }: { nodes: MapNode[] }) {
 }
 
 export function GameLevelBriefing() {
-  const { t } = useLanguage()
+  const { t, locale } = useLanguage()
   const { id } = useParams()
   const { data, error } = useLoad<LevelBriefing>(`/game/levels/${Number(id)}`)
   const quiz = useStartQuiz()
   if (error) return <Notice>{error}</Notice>
   if (!data) return <Loading />
   const { world, level } = data
+  const objectives = locale === 'en' && level.objectivesEn?.length ? level.objectivesEn : level.objectives
   const outOfAttempts = level.maxAttempts !== null && level.attemptsUsed >= level.maxAttempts && level.state !== 'completed'
   return <div className={`game-page world-g${world.grade}`}>
     <Link className="text-link back-link" to={`/game/worlds/${world.id}`}><Icon name="back" size={18} /> {world.name}</Link>
@@ -219,13 +227,14 @@ export function GameLevelBriefing() {
       <section className="panel briefing">
         <h2>{t('මෙම මට්ටමේ අඩංගු දේ', 'What this level covers')}</h2>
         {level.topics.length ? <ul className="chip-list">{level.topics.map(topic => <li key={topic}>{topic}</li>)}</ul> : null}
-        {level.objectives.length > 0 && <><h3>{t('ඉගෙනුම් අරමුණු', 'Learning objectives')}</h3><ul>{level.objectives.map(item => <li key={item}>{item}</li>)}</ul></>}
-        <Notice tone="info">{t('ප්‍රශ්නාවලිය අනිවාර්යයි. ඊළඟ මට්ටම විවෘත කිරීමට එය සමත් විය යුතුය. ප්‍රසාද ක්‍රීඩාව විකල්පයි.', 'The quiz is required — pass it to unlock the next level. The bonus game is optional.')}</Notice>
+        {objectives.length > 0 && <><h3>{t('ඉගෙනුම් අරමුණු', 'Learning objectives')}</h3><ul>{objectives.map(item => <li key={item}>{item}</li>)}</ul></>}
+        <Notice tone="info">{t('ප්‍රශ්නාවලිය අනිවාර්යයි. ඊළඟ මට්ටම විවෘත කිරීමට එය සමත් විය යුතුය. ප්‍රසාද ක්‍රීඩාව විකල්පයි.', 'The quiz is required — pass it to unlock the next level. The bonus game is optional.')}
+          {' '}{t(`ඔබට මිනිත්තු ${level.timeLimitMinutes ?? 10}ක් ඇත; කාලය අවසන් වූ විට ප්‍රශ්නාවලිය ස්වයංක්‍රීයව භාර දෙනු ලැබේ.`, `You have ${level.timeLimitMinutes ?? 10} minutes; the quiz is submitted automatically when time runs out.`)}</Notice>
       </section>
       <aside className="panel start-card">
         <ul className="stat-list">
           <li><span className="icon-tile small blue"><Icon name="calculator" size={18} /></span><span>{t('ප්‍රශ්න', 'Questions')}</span><strong>{level.questionCount}</strong></li>
-          <li><span className="icon-tile small mint"><Icon name="clock" size={18} /></span><span>{t('ආසන්න කාලය', 'About')}</span><strong>{t(`මිනි. ${level.estimatedMinutes}`, `${level.estimatedMinutes} min`)}</strong></li>
+          <li><span className="icon-tile small mint"><Icon name="clock" size={18} /></span><span>{t('කාල සීමාව', 'Time limit')}</span><strong>{t(`මිනි. ${level.timeLimitMinutes ?? level.estimatedMinutes}`, `${level.timeLimitMinutes ?? level.estimatedMinutes} min`)}</strong></li>
           <li><span className="icon-tile small gold"><Icon name="award" size={18} /></span><span>{t('සමත් ලකුණ', 'Pass mark')}</span><strong>{level.passPercentage}%</strong></li>
           <li><span className="icon-tile small lilac"><Icon name="star" size={18} /></span><span>XP</span><strong>{level.xpReward}</strong></li>
         </ul>

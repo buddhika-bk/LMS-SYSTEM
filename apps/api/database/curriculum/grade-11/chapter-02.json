@@ -1,229 +1,3604 @@
 {
- "number": 2,
- "part": 1,
- "title": "දර්ශක හා ලඝුගණක I",
- "titleEn": "Indices and Logarithms I",
- "outcomes": [
-  "දර්ශක හා ලඝුගණක නීති භාවිතයෙන් බල හා මූල ඇතුළත් ප්‍රකාශන සුළු කිරීම",
-  "දර්ශක හා ලඝුගණක ආශ්‍රිත සමීකරණ විසඳීම"
- ],
- "outcomesEn": [
-  "Simplify expressions with powers and roots using the laws of indices and logarithms",
-  "Solve equations involving indices and logarithms"
- ],
- "questions": [
-  {
-   "key": "g11-ch02-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "2⁵ හි අගය කීයද?",
-   "promptEn": "What is 2⁵?",
-   "answer": "32",
-   "explanation": "2 × 2 × 2 × 2 × 2 = 32.",
-   "explanationEn": "2 × 2 × 2 × 2 × 2 = 32.",
-   "learningOutcome": "Use indices"
-  },
-  {
-   "key": "g11-ch02-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "16^(1/2) හි අගය කීයද?",
-   "promptEn": "What is 16^(1/2)?",
-   "answer": "4",
-   "explanation": "√16 = 4.",
-   "explanationEn": "√16 = 4.",
-   "learningOutcome": "Use fractional indices"
-  },
-  {
-   "key": "g11-ch02-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "8^(2/3) හි අගය කීයද?",
-   "promptEn": "What is 8^(2/3)?",
-   "answer": "4",
-   "explanation": "(∛8)² = 2² = 4.",
-   "explanationEn": "(∛8)² = 2² = 4.",
-   "learningOutcome": "Use fractional indices"
-  },
-  {
-   "key": "g11-ch02-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "27^(−1/3) හි අගය භාගයක් ලෙස කුමක්ද?",
-   "promptEn": "What is 27^(−1/3) as a fraction?",
-   "answer": "1/3",
-   "explanation": "1 ÷ ∛27 = 1/3.",
-   "explanationEn": "1 ÷ ∛27 = 1/3.",
-   "learningOutcome": "Use negative indices"
-  },
-  {
-   "key": "g11-ch02-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "2ˣ = 64 නම් x කීයද?",
-   "promptEn": "If 2ˣ = 64, find x.",
-   "answer": "6",
-   "explanation": "2⁶ = 64.",
-   "explanationEn": "2⁶ = 64.",
-   "learningOutcome": "Solve index equations"
-  },
-  {
-   "key": "g11-ch02-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "3^(x + 1) = 81 නම් x කීයද?",
-   "promptEn": "If 3^(x + 1) = 81, find x.",
-   "answer": "3",
-   "explanation": "81 = 3⁴ → x + 1 = 4.",
-   "explanationEn": "81 = 3⁴, so x + 1 = 4.",
-   "learningOutcome": "Solve index equations"
-  },
-  {
-   "key": "g11-ch02-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "log₂ x = 5 නම් x කීයද?",
-   "promptEn": "If log₂ x = 5, find x.",
-   "answer": "32",
-   "explanation": "x = 2⁵.",
-   "explanationEn": "x = 2⁵.",
-   "learningOutcome": "Solve log equations"
-  },
-  {
-   "key": "g11-ch02-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "lg x + lg 4 = 2 නම් x කීයද?",
-   "promptEn": "If lg x + lg 4 = 2, find x.",
-   "answer": "25",
-   "explanation": "lg 4x = 2 → 4x = 100 → x = 25.",
-   "explanationEn": "lg 4x = 2, so 4x = 100 and x = 25.",
-   "learningOutcome": "Solve log equations"
-  },
-  {
-   "key": "g11-ch02-q09",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "a³ × a⁴ සුළු කළ විට කුමක්ද?",
-   "promptEn": "Simplify a³ × a⁴.",
-   "options": [
-    "a⁷",
-    "a¹²",
-    "a",
-    "2a⁷"
-   ],
-   "optionsEn": [
-    "a⁷",
-    "a¹²",
-    "a",
-    "2a⁷"
-   ],
-   "correct": 0,
-   "explanation": "දර්ශක එකතු කරයි.",
-   "explanationEn": "Add the indices.",
-   "learningOutcome": "Use the laws of indices"
-  },
-  {
-   "key": "g11-ch02-q10",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "(a²)³ සුළු කළ විට කුමක්ද?",
-   "promptEn": "Simplify (a²)³.",
-   "options": [
-    "a⁶",
-    "a⁵",
-    "a⁸",
-    "3a²"
-   ],
-   "optionsEn": [
-    "a⁶",
-    "a⁵",
-    "a⁸",
-    "3a²"
-   ],
-   "correct": 0,
-   "explanation": "දර්ශක ගුණ කරයි.",
-   "explanationEn": "Multiply the indices.",
-   "learningOutcome": "Use the laws of indices"
-  },
-  {
-   "key": "g11-ch02-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "log₃ 81 හි අගය කීයද?",
-   "promptEn": "What is log₃ 81?",
-   "options": [
-    "4",
-    "3",
-    "27",
-    "9"
-   ],
-   "optionsEn": [
-    "4",
-    "3",
-    "27",
-    "9"
-   ],
-   "correct": 0,
-   "explanation": "3⁴ = 81.",
-   "explanationEn": "3⁴ = 81.",
-   "learningOutcome": "Find logarithms"
-  },
-  {
-   "key": "g11-ch02-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "logₐ a හි අගය කීයද? (a > 0, a ≠ 1)",
-   "promptEn": "What is logₐ a? (a > 0, a ≠ 1)",
-   "options": [
-    "1",
-    "0",
-    "a",
-    "ලබා ගත නොහැක"
-   ],
-   "optionsEn": [
-    "1",
-    "0",
-    "a",
-    "It cannot be found"
-   ],
-   "correct": 0,
-   "explanation": "a¹ = a.",
-   "explanationEn": "a¹ = a.",
-   "learningOutcome": "Find logarithms"
-  },
-  {
-   "key": "g11-ch02-q13",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "a⁰ = 1 වේ (a ≠ 0).",
-   "promptEn": "a⁰ = 1 (a ≠ 0).",
-   "correct": 0,
-   "explanation": "ශුන්‍ය දර්ශකය.",
-   "explanationEn": "The zero index law.",
-   "learningOutcome": "Use the laws of indices"
-  },
-  {
-   "key": "g11-ch02-q14",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "a⁻² = −a² වේ.",
-   "promptEn": "a⁻² = −a².",
-   "correct": 1,
-   "explanation": "a⁻² = 1/a².",
-   "explanationEn": "a⁻² = 1/a².",
-   "learningOutcome": "Use negative indices"
-  },
-  {
-   "key": "g11-ch02-q15",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "log₂ 8 + log₂ 4 = log₂ 32 වේ.",
-   "promptEn": "log₂ 8 + log₂ 4 = log₂ 32.",
-   "correct": 0,
-   "explanation": "3 + 2 = 5 = log₂ 32.",
-   "explanationEn": "3 + 2 = 5 = log₂ 32.",
-   "learningOutcome": "Use the laws of logarithms"
-  }
- ]
+    "number": 2,
+    "part": 1,
+    "title": "දර්ශක හා ලඝුගණක I",
+    "titleEn": "Indices and Logarithms I",
+    "outcomes": [
+        "දර්ශක හා ලඝුගණක නීති භාවිතයෙන් බල හා මූල ඇතුළත් ප්‍රකාශන සුළු කිරීම",
+        "දර්ශක හා ලඝුගණක ආශ්‍රිත සමීකරණ විසඳීම"
+    ],
+    "outcomesEn": [
+        "Simplify expressions with powers and roots using the laws of indices and logarithms",
+        "Solve equations involving indices and logarithms"
+    ],
+    "questions": [
+        {
+            "key": "g11-ch02-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "2⁵ හි අගය කීයද?",
+            "promptEn": "What is 2⁵?",
+            "answer": "32",
+            "explanation": "2 × 2 × 2 × 2 × 2 = 32.",
+            "explanationEn": "2 × 2 × 2 × 2 × 2 = 32.",
+            "learningOutcome": "Use indices"
+        },
+        {
+            "key": "g11-ch02-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "16^(1/2) හි අගය කීයද?",
+            "promptEn": "What is 16^(1/2)?",
+            "answer": "4",
+            "explanation": "√16 = 4.",
+            "explanationEn": "√16 = 4.",
+            "learningOutcome": "Use fractional indices"
+        },
+        {
+            "key": "g11-ch02-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "8^(2/3) හි අගය කීයද?",
+            "promptEn": "What is 8^(2/3)?",
+            "answer": "4",
+            "explanation": "(∛8)² = 2² = 4.",
+            "explanationEn": "(∛8)² = 2² = 4.",
+            "learningOutcome": "Use fractional indices"
+        },
+        {
+            "key": "g11-ch02-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "27^(−1/3) හි අගය භාගයක් ලෙස කුමක්ද?",
+            "promptEn": "What is 27^(−1/3) as a fraction?",
+            "answer": "1/3",
+            "explanation": "1 ÷ ∛27 = 1/3.",
+            "explanationEn": "1 ÷ ∛27 = 1/3.",
+            "learningOutcome": "Use negative indices"
+        },
+        {
+            "key": "g11-ch02-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "2ˣ = 64 නම් x කීයද?",
+            "promptEn": "If 2ˣ = 64, find x.",
+            "answer": "6",
+            "explanation": "2⁶ = 64.",
+            "explanationEn": "2⁶ = 64.",
+            "learningOutcome": "Solve index equations"
+        },
+        {
+            "key": "g11-ch02-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "3^(x + 1) = 81 නම් x කීයද?",
+            "promptEn": "If 3^(x + 1) = 81, find x.",
+            "answer": "3",
+            "explanation": "81 = 3⁴ → x + 1 = 4.",
+            "explanationEn": "81 = 3⁴, so x + 1 = 4.",
+            "learningOutcome": "Solve index equations"
+        },
+        {
+            "key": "g11-ch02-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "log₂ x = 5 නම් x කීයද?",
+            "promptEn": "If log₂ x = 5, find x.",
+            "answer": "32",
+            "explanation": "x = 2⁵.",
+            "explanationEn": "x = 2⁵.",
+            "learningOutcome": "Solve log equations"
+        },
+        {
+            "key": "g11-ch02-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "lg x + lg 4 = 2 නම් x කීයද?",
+            "promptEn": "If lg x + lg 4 = 2, find x.",
+            "answer": "25",
+            "explanation": "lg 4x = 2 → 4x = 100 → x = 25.",
+            "explanationEn": "lg 4x = 2, so 4x = 100 and x = 25.",
+            "learningOutcome": "Solve log equations"
+        },
+        {
+            "key": "g11-ch02-q09",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "a³ × a⁴ සුළු කළ විට කුමක්ද?",
+            "promptEn": "Simplify a³ × a⁴.",
+            "options": [
+                "a⁷",
+                "a¹²",
+                "a",
+                "2a⁷"
+            ],
+            "optionsEn": [
+                "a⁷",
+                "a¹²",
+                "a",
+                "2a⁷"
+            ],
+            "correct": 0,
+            "explanation": "දර්ශක එකතු කරයි.",
+            "explanationEn": "Add the indices.",
+            "learningOutcome": "Use the laws of indices"
+        },
+        {
+            "key": "g11-ch02-q10",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(a²)³ සුළු කළ විට කුමක්ද?",
+            "promptEn": "Simplify (a²)³.",
+            "options": [
+                "a⁶",
+                "a⁵",
+                "a⁸",
+                "3a²"
+            ],
+            "optionsEn": [
+                "a⁶",
+                "a⁵",
+                "a⁸",
+                "3a²"
+            ],
+            "correct": 0,
+            "explanation": "දර්ශක ගුණ කරයි.",
+            "explanationEn": "Multiply the indices.",
+            "learningOutcome": "Use the laws of indices"
+        },
+        {
+            "key": "g11-ch02-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₃ 81 හි අගය කීයද?",
+            "promptEn": "What is log₃ 81?",
+            "options": [
+                "4",
+                "3",
+                "27",
+                "9"
+            ],
+            "optionsEn": [
+                "4",
+                "3",
+                "27",
+                "9"
+            ],
+            "correct": 0,
+            "explanation": "3⁴ = 81.",
+            "explanationEn": "3⁴ = 81.",
+            "learningOutcome": "Find logarithms"
+        },
+        {
+            "key": "g11-ch02-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "logₐ a හි අගය කීයද? (a > 0, a ≠ 1)",
+            "promptEn": "What is logₐ a? (a > 0, a ≠ 1)",
+            "options": [
+                "1",
+                "0",
+                "a",
+                "ලබා ගත නොහැක"
+            ],
+            "optionsEn": [
+                "1",
+                "0",
+                "a",
+                "It cannot be found"
+            ],
+            "correct": 0,
+            "explanation": "a¹ = a.",
+            "explanationEn": "a¹ = a.",
+            "learningOutcome": "Find logarithms"
+        },
+        {
+            "key": "g11-ch02-q13",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "a⁰ = 1 වේ (a ≠ 0).",
+            "promptEn": "a⁰ = 1 (a ≠ 0).",
+            "correct": 0,
+            "explanation": "ශුන්‍ය දර්ශකය.",
+            "explanationEn": "The zero index law.",
+            "learningOutcome": "Use the laws of indices"
+        },
+        {
+            "key": "g11-ch02-q14",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "a⁻² = −a² වේ.",
+            "promptEn": "a⁻² = −a².",
+            "correct": 1,
+            "explanation": "a⁻² = 1/a².",
+            "explanationEn": "a⁻² = 1/a².",
+            "learningOutcome": "Use negative indices"
+        },
+        {
+            "key": "g11-ch02-q15",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "log₂ 8 + log₂ 4 = log₂ 32 වේ.",
+            "promptEn": "log₂ 8 + log₂ 4 = log₂ 32.",
+            "correct": 0,
+            "explanation": "3 + 2 = 5 = log₂ 32.",
+            "explanationEn": "3 + 2 = 5 = log₂ 32.",
+            "learningOutcome": "Use the laws of logarithms"
+        },
+        {
+            "key": "g11-ch02-g001",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4²",
+            "promptEn": "4²",
+            "options": [
+                "19",
+                "17",
+                "14",
+                "16"
+            ],
+            "optionsEn": [
+                "19",
+                "17",
+                "14",
+                "16"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 16",
+            "explanationEn": "Correct answer: 16",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g002",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log a + log b",
+            "promptEn": "log a + log b",
+            "options": [
+                "log (a + b)",
+                "log ab",
+                "log a × log b",
+                "log (a/b)"
+            ],
+            "optionsEn": [
+                "log (a + b)",
+                "log ab",
+                "log a × log b",
+                "log (a/b)"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: log ab",
+            "explanationEn": "Correct answer: log ab",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g003",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a² × a⁵",
+            "promptEn": "a² × a⁵",
+            "options": [
+                "a⁷",
+                "2a⁷",
+                "a³",
+                "a¹⁰"
+            ],
+            "optionsEn": [
+                "a⁷",
+                "2a⁷",
+                "a³",
+                "a¹⁰"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: a⁷",
+            "explanationEn": "Correct answer: a⁷",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g004",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₂ 2",
+            "promptEn": "log₂ 2",
+            "options": [
+                "3",
+                "1",
+                "4",
+                "2"
+            ],
+            "optionsEn": [
+                "3",
+                "1",
+                "4",
+                "2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g005",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2³",
+            "promptEn": "2³",
+            "options": [
+                "11",
+                "8",
+                "9",
+                "6"
+            ],
+            "optionsEn": [
+                "11",
+                "8",
+                "9",
+                "6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g006",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₁₀ 10000",
+            "promptEn": "log₁₀ 10000",
+            "options": [
+                "2",
+                "5",
+                "4",
+                "7"
+            ],
+            "optionsEn": [
+                "2",
+                "5",
+                "4",
+                "7"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g007",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5³",
+            "promptEn": "5³",
+            "options": [
+                "123",
+                "126",
+                "125",
+                "135"
+            ],
+            "optionsEn": [
+                "123",
+                "126",
+                "125",
+                "135"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 125",
+            "explanationEn": "Correct answer: 125",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g008",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₃ 9",
+            "promptEn": "log₃ 9",
+            "options": [
+                "5",
+                "0",
+                "2",
+                "3"
+            ],
+            "optionsEn": [
+                "5",
+                "0",
+                "2",
+                "3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g009",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2⁴",
+            "promptEn": "2⁴",
+            "options": [
+                "14",
+                "16",
+                "17",
+                "19"
+            ],
+            "optionsEn": [
+                "14",
+                "16",
+                "17",
+                "19"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 16",
+            "explanationEn": "Correct answer: 16",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g010",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₂ 8",
+            "promptEn": "log₂ 8",
+            "options": [
+                "1",
+                "6",
+                "3",
+                "4"
+            ],
+            "optionsEn": [
+                "1",
+                "6",
+                "3",
+                "4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g011",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(a³)⁵",
+            "promptEn": "(a³)⁵",
+            "options": [
+                "a³",
+                "a⁸",
+                "a¹⁵",
+                "a⁵"
+            ],
+            "optionsEn": [
+                "a³",
+                "a⁸",
+                "a¹⁵",
+                "a⁵"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: a¹⁵",
+            "explanationEn": "Correct answer: a¹⁵",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g012",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(a⁵)⁴",
+            "promptEn": "(a⁵)⁴",
+            "options": [
+                "a⁹",
+                "a⁵",
+                "a²⁰",
+                "a⁴"
+            ],
+            "optionsEn": [
+                "a⁹",
+                "a⁵",
+                "a²⁰",
+                "a⁴"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: a²⁰",
+            "explanationEn": "Correct answer: a²⁰",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g013",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a⁶ × a⁵",
+            "promptEn": "a⁶ × a⁵",
+            "options": [
+                "2a¹¹",
+                "a³⁰",
+                "a¹¹",
+                "a¹"
+            ],
+            "optionsEn": [
+                "2a¹¹",
+                "a³⁰",
+                "a¹¹",
+                "a¹"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: a¹¹",
+            "explanationEn": "Correct answer: a¹¹",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g014",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₂ 32",
+            "promptEn": "log₂ 32",
+            "options": [
+                "3",
+                "8",
+                "5",
+                "6"
+            ],
+            "optionsEn": [
+                "3",
+                "8",
+                "5",
+                "6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g015",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5²",
+            "promptEn": "5²",
+            "options": [
+                "25",
+                "23",
+                "35",
+                "26"
+            ],
+            "optionsEn": [
+                "25",
+                "23",
+                "35",
+                "26"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 25",
+            "explanationEn": "Correct answer: 25",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g016",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a² × a⁶",
+            "promptEn": "a² × a⁶",
+            "options": [
+                "a⁸",
+                "a⁴",
+                "a¹²",
+                "2a⁸"
+            ],
+            "optionsEn": [
+                "a⁸",
+                "a⁴",
+                "a¹²",
+                "2a⁸"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: a⁸",
+            "explanationEn": "Correct answer: a⁸",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g017",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₃ 3",
+            "promptEn": "log₃ 3",
+            "options": [
+                "1",
+                "3",
+                "2",
+                "4"
+            ],
+            "optionsEn": [
+                "1",
+                "3",
+                "2",
+                "4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g018",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₂ 4",
+            "promptEn": "log₂ 4",
+            "options": [
+                "2",
+                "5",
+                "3",
+                "0"
+            ],
+            "optionsEn": [
+                "2",
+                "5",
+                "3",
+                "0"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g019",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(a³)⁶",
+            "promptEn": "(a³)⁶",
+            "options": [
+                "a⁹",
+                "a¹⁸",
+                "a⁶",
+                "a³"
+            ],
+            "optionsEn": [
+                "a⁹",
+                "a¹⁸",
+                "a⁶",
+                "a³"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: a¹⁸",
+            "explanationEn": "Correct answer: a¹⁸",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g020",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(a⁶)²",
+            "promptEn": "(a⁶)²",
+            "options": [
+                "a¹²",
+                "a⁶",
+                "a²",
+                "a⁸"
+            ],
+            "optionsEn": [
+                "a¹²",
+                "a⁶",
+                "a²",
+                "a⁸"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: a¹²",
+            "explanationEn": "Correct answer: a¹²",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g021",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₃ 243",
+            "promptEn": "log₃ 243",
+            "options": [
+                "5",
+                "6",
+                "8",
+                "3"
+            ],
+            "optionsEn": [
+                "5",
+                "6",
+                "8",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g022",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(p⁶)⁵",
+            "promptEn": "(p⁶)⁵",
+            "options": [
+                "p⁶",
+                "p³⁰",
+                "p⁵",
+                "p¹¹"
+            ],
+            "optionsEn": [
+                "p⁶",
+                "p³⁰",
+                "p⁵",
+                "p¹¹"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: p³⁰",
+            "explanationEn": "Correct answer: p³⁰",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g023",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8⁻³",
+            "promptEn": "8⁻³",
+            "options": [
+                "−512",
+                "512",
+                "1/512",
+                "1/24"
+            ],
+            "optionsEn": [
+                "−512",
+                "512",
+                "1/512",
+                "1/24"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/512",
+            "explanationEn": "Correct answer: 1/512",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g024",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log a − log b",
+            "promptEn": "log a − log b",
+            "options": [
+                "log a ÷ log b",
+                "log ab",
+                "log (a/b)",
+                "log (a − b)"
+            ],
+            "optionsEn": [
+                "log a ÷ log b",
+                "log ab",
+                "log (a/b)",
+                "log (a − b)"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: log (a/b)",
+            "explanationEn": "Correct answer: log (a/b)",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g025",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(p⁷)⁶",
+            "promptEn": "(p⁷)⁶",
+            "options": [
+                "p⁷",
+                "p⁴²",
+                "p¹³",
+                "p⁶"
+            ],
+            "optionsEn": [
+                "p⁷",
+                "p⁴²",
+                "p¹³",
+                "p⁶"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: p⁴²",
+            "explanationEn": "Correct answer: p⁴²",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g026",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4⁶ × 4⁵ = 4ⁿ, n = ?",
+            "promptEn": "4⁶ × 4⁵ = 4ⁿ. n = ?",
+            "options": [
+                "12",
+                "14",
+                "9",
+                "11"
+            ],
+            "optionsEn": [
+                "12",
+                "14",
+                "9",
+                "11"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 11",
+            "explanationEn": "Correct answer: 11",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g027",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₂ 16 + log₂ 2",
+            "promptEn": "log₂ 16 + log₂ 2",
+            "options": [
+                "6",
+                "8",
+                "3",
+                "5"
+            ],
+            "optionsEn": [
+                "6",
+                "8",
+                "3",
+                "5"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g028",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2⁻⁴",
+            "promptEn": "2⁻⁴",
+            "options": [
+                "1/16",
+                "1/8",
+                "16",
+                "−16"
+            ],
+            "optionsEn": [
+                "1/16",
+                "1/8",
+                "16",
+                "−16"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/16",
+            "explanationEn": "Correct answer: 1/16",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g029",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₂ x = 2 නම් x?",
+            "promptEn": "If log₂ x = 2, x = ?",
+            "options": [
+                "5",
+                "2",
+                "7",
+                "4"
+            ],
+            "optionsEn": [
+                "5",
+                "2",
+                "7",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g030",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(y²)⁴",
+            "promptEn": "(y²)⁴",
+            "options": [
+                "y⁶",
+                "y²",
+                "y⁴",
+                "y⁸"
+            ],
+            "optionsEn": [
+                "y⁶",
+                "y²",
+                "y⁴",
+                "y⁸"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: y⁸",
+            "explanationEn": "Correct answer: y⁸",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g031",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₃ 81 + log₃ 3",
+            "promptEn": "log₃ 81 + log₃ 3",
+            "options": [
+                "5",
+                "8",
+                "3",
+                "6"
+            ],
+            "optionsEn": [
+                "5",
+                "8",
+                "3",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g032",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5⁰",
+            "promptEn": "5⁰",
+            "options": [
+                "3",
+                "4",
+                "1",
+                "2"
+            ],
+            "optionsEn": [
+                "3",
+                "4",
+                "1",
+                "2"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g033",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₃ 9 + log₃ 3",
+            "promptEn": "log₃ 9 + log₃ 3",
+            "options": [
+                "4",
+                "1",
+                "3",
+                "6"
+            ],
+            "optionsEn": [
+                "4",
+                "1",
+                "3",
+                "6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g034",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4⁰",
+            "promptEn": "4⁰",
+            "options": [
+                "2",
+                "3",
+                "4",
+                "1"
+            ],
+            "optionsEn": [
+                "2",
+                "3",
+                "4",
+                "1"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g035",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10⁴ = 10000 නම් log₁₀ 10000 = ?",
+            "promptEn": "If 10⁴ = 10000, then log₁₀ 10000 = ?",
+            "options": [
+                "4",
+                "5",
+                "2",
+                "7"
+            ],
+            "optionsEn": [
+                "4",
+                "5",
+                "2",
+                "7"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g036",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4⁷ × 4³ = 4ⁿ, n = ?",
+            "promptEn": "4⁷ × 4³ = 4ⁿ. n = ?",
+            "options": [
+                "13",
+                "10",
+                "11",
+                "8"
+            ],
+            "optionsEn": [
+                "13",
+                "10",
+                "11",
+                "8"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g037",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9³",
+            "promptEn": "9³",
+            "options": [
+                "730",
+                "727",
+                "739",
+                "729"
+            ],
+            "optionsEn": [
+                "730",
+                "727",
+                "739",
+                "729"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 729",
+            "explanationEn": "Correct answer: 729",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g038",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "p² × p⁵",
+            "promptEn": "p² × p⁵",
+            "options": [
+                "2p⁷",
+                "p⁷",
+                "p¹⁰",
+                "p³"
+            ],
+            "optionsEn": [
+                "2p⁷",
+                "p⁷",
+                "p¹⁰",
+                "p³"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: p⁷",
+            "explanationEn": "Correct answer: p⁷",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g039",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 log a",
+            "promptEn": "4 log a",
+            "options": [
+                "log a⁴",
+                "log 4a",
+                "log (a + 4)",
+                "(log a)⁴"
+            ],
+            "optionsEn": [
+                "log a⁴",
+                "log 4a",
+                "log (a + 4)",
+                "(log a)⁴"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: log a⁴",
+            "explanationEn": "Correct answer: log a⁴",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g040",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6²",
+            "promptEn": "6²",
+            "options": [
+                "37",
+                "36",
+                "46",
+                "34"
+            ],
+            "optionsEn": [
+                "37",
+                "36",
+                "46",
+                "34"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 36",
+            "explanationEn": "Correct answer: 36",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g041",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₁₀ 1000 + log₁₀ 100",
+            "promptEn": "log₁₀ 1000 + log₁₀ 100",
+            "options": [
+                "5",
+                "8",
+                "6",
+                "3"
+            ],
+            "optionsEn": [
+                "5",
+                "8",
+                "6",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g042",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₂ 16",
+            "promptEn": "log₂ 16",
+            "options": [
+                "5",
+                "4",
+                "2",
+                "7"
+            ],
+            "optionsEn": [
+                "5",
+                "4",
+                "2",
+                "7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g043",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7⁻³",
+            "promptEn": "7⁻³",
+            "options": [
+                "343",
+                "−343",
+                "1/343",
+                "1/21"
+            ],
+            "optionsEn": [
+                "343",
+                "−343",
+                "1/343",
+                "1/21"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/343",
+            "explanationEn": "Correct answer: 1/343",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g044",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₄ x = 3 නම් x?",
+            "promptEn": "If log₄ x = 3, x = ?",
+            "options": [
+                "74",
+                "64",
+                "62",
+                "65"
+            ],
+            "optionsEn": [
+                "74",
+                "64",
+                "62",
+                "65"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 64",
+            "explanationEn": "Correct answer: 64",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g045",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8⁷ × 8⁴ = 8ⁿ, n = ?",
+            "promptEn": "8⁷ × 8⁴ = 8ⁿ. n = ?",
+            "options": [
+                "9",
+                "12",
+                "14",
+                "11"
+            ],
+            "optionsEn": [
+                "9",
+                "12",
+                "14",
+                "11"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 11",
+            "explanationEn": "Correct answer: 11",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g046",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₁₀ 10000 + log₁₀ 1000",
+            "promptEn": "log₁₀ 10000 + log₁₀ 1000",
+            "options": [
+                "8",
+                "10",
+                "7",
+                "5"
+            ],
+            "optionsEn": [
+                "8",
+                "10",
+                "7",
+                "5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g047",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5⁴ × 5³ = 5ⁿ, n = ?",
+            "promptEn": "5⁴ × 5³ = 5ⁿ. n = ?",
+            "options": [
+                "10",
+                "8",
+                "5",
+                "7"
+            ],
+            "optionsEn": [
+                "10",
+                "8",
+                "5",
+                "7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g048",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₂ x = 1 නම් x?",
+            "promptEn": "If log₂ x = 1, x = ?",
+            "options": [
+                "3",
+                "0",
+                "5",
+                "2"
+            ],
+            "optionsEn": [
+                "3",
+                "0",
+                "5",
+                "2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g049",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(m⁴)⁵",
+            "promptEn": "(m⁴)⁵",
+            "options": [
+                "m²⁰",
+                "m⁴",
+                "m⁹",
+                "m⁵"
+            ],
+            "optionsEn": [
+                "m²⁰",
+                "m⁴",
+                "m⁹",
+                "m⁵"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: m²⁰",
+            "explanationEn": "Correct answer: m²⁰",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g050",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4² × 4⁶ = 4ⁿ, n = ?",
+            "promptEn": "4² × 4⁶ = 4ⁿ. n = ?",
+            "options": [
+                "6",
+                "9",
+                "8",
+                "11"
+            ],
+            "optionsEn": [
+                "6",
+                "9",
+                "8",
+                "11"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g051",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(p⁶)³",
+            "promptEn": "(p⁶)³",
+            "options": [
+                "p¹⁸",
+                "p⁶",
+                "p⁹",
+                "p³"
+            ],
+            "optionsEn": [
+                "p¹⁸",
+                "p⁶",
+                "p⁹",
+                "p³"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: p¹⁸",
+            "explanationEn": "Correct answer: p¹⁸",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g052",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5² = 25 නම් log₅ 25 = ?",
+            "promptEn": "If 5² = 25, then log₅ 25 = ?",
+            "options": [
+                "3",
+                "2",
+                "0",
+                "5"
+            ],
+            "optionsEn": [
+                "3",
+                "2",
+                "0",
+                "5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g053",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "m⁷ × m⁴",
+            "promptEn": "m⁷ × m⁴",
+            "options": [
+                "m¹¹",
+                "m²⁸",
+                "m³",
+                "2m¹¹"
+            ],
+            "optionsEn": [
+                "m¹¹",
+                "m²⁸",
+                "m³",
+                "2m¹¹"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: m¹¹",
+            "explanationEn": "Correct answer: m¹¹",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g054",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₁₀ 10",
+            "promptEn": "log₁₀ 10",
+            "options": [
+                "4",
+                "2",
+                "1",
+                "3"
+            ],
+            "optionsEn": [
+                "4",
+                "2",
+                "1",
+                "3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g055",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "p⁷ ÷ p⁵",
+            "promptEn": "p⁷ ÷ p⁵",
+            "options": [
+                "p⁵",
+                "p³⁵",
+                "p²",
+                "p¹²"
+            ],
+            "optionsEn": [
+                "p⁵",
+                "p³⁵",
+                "p²",
+                "p¹²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: p²",
+            "explanationEn": "Correct answer: p²",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g056",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₃ 9 − log₃ 3",
+            "promptEn": "log₃ 9 − log₃ 3",
+            "options": [
+                "2",
+                "4",
+                "3",
+                "1"
+            ],
+            "optionsEn": [
+                "2",
+                "4",
+                "3",
+                "1"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g057",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x⁶ × x²",
+            "promptEn": "x⁶ × x²",
+            "options": [
+                "2x⁸",
+                "x⁴",
+                "x¹²",
+                "x⁸"
+            ],
+            "optionsEn": [
+                "2x⁸",
+                "x⁴",
+                "x¹²",
+                "x⁸"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: x⁸",
+            "explanationEn": "Correct answer: x⁸",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g058",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(m⁵)³",
+            "promptEn": "(m⁵)³",
+            "options": [
+                "m⁸",
+                "m¹⁵",
+                "m⁵",
+                "m³"
+            ],
+            "optionsEn": [
+                "m⁸",
+                "m¹⁵",
+                "m⁵",
+                "m³"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: m¹⁵",
+            "explanationEn": "Correct answer: m¹⁵",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g059",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₅ 1",
+            "promptEn": "log₅ 1",
+            "options": [
+                "0",
+                "1",
+                "2",
+                "3"
+            ],
+            "optionsEn": [
+                "0",
+                "1",
+                "2",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g060",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "p¹³ ÷ p⁶",
+            "promptEn": "p¹³ ÷ p⁶",
+            "options": [
+                "p⁶",
+                "p¹⁹",
+                "p⁷⁸",
+                "p⁷"
+            ],
+            "optionsEn": [
+                "p⁶",
+                "p¹⁹",
+                "p⁷⁸",
+                "p⁷"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: p⁷",
+            "explanationEn": "Correct answer: p⁷",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g061",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y⁷ × y²",
+            "promptEn": "y⁷ × y²",
+            "options": [
+                "y¹⁴",
+                "y⁵",
+                "y⁹",
+                "2y⁹"
+            ],
+            "optionsEn": [
+                "y¹⁴",
+                "y⁵",
+                "y⁹",
+                "2y⁹"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: y⁹",
+            "explanationEn": "Correct answer: y⁹",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g062",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5⁶ × 5⁶ = 5ⁿ, n = ?",
+            "promptEn": "5⁶ × 5⁶ = 5ⁿ. n = ?",
+            "options": [
+                "12",
+                "10",
+                "13",
+                "15"
+            ],
+            "optionsEn": [
+                "12",
+                "10",
+                "13",
+                "15"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g063",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₁₀ 1000",
+            "promptEn": "log₁₀ 1000",
+            "options": [
+                "3",
+                "1",
+                "6",
+                "4"
+            ],
+            "optionsEn": [
+                "3",
+                "1",
+                "6",
+                "4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g064",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6⁰",
+            "promptEn": "6⁰",
+            "options": [
+                "1",
+                "2",
+                "3",
+                "4"
+            ],
+            "optionsEn": [
+                "1",
+                "2",
+                "3",
+                "4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g065",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5⁻³",
+            "promptEn": "5⁻³",
+            "options": [
+                "1/15",
+                "−125",
+                "1/125",
+                "125"
+            ],
+            "optionsEn": [
+                "1/15",
+                "−125",
+                "1/125",
+                "125"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/125",
+            "explanationEn": "Correct answer: 1/125",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g066",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3⁻⁵",
+            "promptEn": "3⁻⁵",
+            "options": [
+                "1/15",
+                "1/243",
+                "243",
+                "−243"
+            ],
+            "optionsEn": [
+                "1/15",
+                "1/243",
+                "243",
+                "−243"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/243",
+            "explanationEn": "Correct answer: 1/243",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g067",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₅ 25 + log₅ 25",
+            "promptEn": "log₅ 25 + log₅ 25",
+            "options": [
+                "4",
+                "7",
+                "2",
+                "5"
+            ],
+            "optionsEn": [
+                "4",
+                "7",
+                "2",
+                "5"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g068",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9²",
+            "promptEn": "9²",
+            "options": [
+                "81",
+                "91",
+                "82",
+                "79"
+            ],
+            "optionsEn": [
+                "81",
+                "91",
+                "82",
+                "79"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 81",
+            "explanationEn": "Correct answer: 81",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g069",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₁₀ 1",
+            "promptEn": "log₁₀ 1",
+            "options": [
+                "2",
+                "3",
+                "0",
+                "1"
+            ],
+            "optionsEn": [
+                "2",
+                "3",
+                "0",
+                "1"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g070",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(a⁷)²",
+            "promptEn": "(a⁷)²",
+            "options": [
+                "a²",
+                "a⁹",
+                "a⁷",
+                "a¹⁴"
+            ],
+            "optionsEn": [
+                "a²",
+                "a⁹",
+                "a⁷",
+                "a¹⁴"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: a¹⁴",
+            "explanationEn": "Correct answer: a¹⁴",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g071",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8⁰",
+            "promptEn": "8⁰",
+            "options": [
+                "2",
+                "1",
+                "4",
+                "3"
+            ],
+            "optionsEn": [
+                "2",
+                "1",
+                "4",
+                "3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g072",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₄ 1",
+            "promptEn": "log₄ 1",
+            "options": [
+                "3",
+                "0",
+                "1",
+                "2"
+            ],
+            "optionsEn": [
+                "3",
+                "0",
+                "1",
+                "2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g073",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9⁻²",
+            "promptEn": "9⁻²",
+            "options": [
+                "1/18",
+                "−81",
+                "1/81",
+                "81"
+            ],
+            "optionsEn": [
+                "1/18",
+                "−81",
+                "1/81",
+                "81"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/81",
+            "explanationEn": "Correct answer: 1/81",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g074",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₂ 64",
+            "promptEn": "log₂ 64",
+            "options": [
+                "6",
+                "4",
+                "9",
+                "7"
+            ],
+            "optionsEn": [
+                "6",
+                "4",
+                "9",
+                "7"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g075",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₄ 16 + log₄ 16",
+            "promptEn": "log₄ 16 + log₄ 16",
+            "options": [
+                "5",
+                "4",
+                "2",
+                "7"
+            ],
+            "optionsEn": [
+                "5",
+                "4",
+                "2",
+                "7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g076",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2² = 4 නම් log₂ 4 = ?",
+            "promptEn": "If 2² = 4, then log₂ 4 = ?",
+            "options": [
+                "2",
+                "5",
+                "3",
+                "0"
+            ],
+            "optionsEn": [
+                "2",
+                "5",
+                "3",
+                "0"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g077",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6⁻³",
+            "promptEn": "6⁻³",
+            "options": [
+                "216",
+                "1/216",
+                "−216",
+                "1/18"
+            ],
+            "optionsEn": [
+                "216",
+                "1/216",
+                "−216",
+                "1/18"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/216",
+            "explanationEn": "Correct answer: 1/216",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g078",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₅ 5",
+            "promptEn": "log₅ 5",
+            "options": [
+                "1",
+                "3",
+                "4",
+                "2"
+            ],
+            "optionsEn": [
+                "1",
+                "3",
+                "4",
+                "2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g079",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "m⁶ × m⁵",
+            "promptEn": "m⁶ × m⁵",
+            "options": [
+                "m¹¹",
+                "m³⁰",
+                "2m¹¹",
+                "m¹"
+            ],
+            "optionsEn": [
+                "m¹¹",
+                "m³⁰",
+                "2m¹¹",
+                "m¹"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: m¹¹",
+            "explanationEn": "Correct answer: m¹¹",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g080",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(x²)³",
+            "promptEn": "(x²)³",
+            "options": [
+                "x⁵",
+                "x³",
+                "x⁶",
+                "x²"
+            ],
+            "optionsEn": [
+                "x⁵",
+                "x³",
+                "x⁶",
+                "x²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: x⁶",
+            "explanationEn": "Correct answer: x⁶",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g081",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₅ 125 + log₅ 5",
+            "promptEn": "log₅ 125 + log₅ 5",
+            "options": [
+                "7",
+                "2",
+                "5",
+                "4"
+            ],
+            "optionsEn": [
+                "7",
+                "2",
+                "5",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g082",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(y²)⁵",
+            "promptEn": "(y²)⁵",
+            "options": [
+                "y²",
+                "y⁷",
+                "y⁵",
+                "y¹⁰"
+            ],
+            "optionsEn": [
+                "y²",
+                "y⁷",
+                "y⁵",
+                "y¹⁰"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: y¹⁰",
+            "explanationEn": "Correct answer: y¹⁰",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g083",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₁₀ 10000 − log₁₀ 10",
+            "promptEn": "log₁₀ 10000 − log₁₀ 10",
+            "options": [
+                "3",
+                "1",
+                "6",
+                "4"
+            ],
+            "optionsEn": [
+                "3",
+                "1",
+                "6",
+                "4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g084",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 log a",
+            "promptEn": "1 log a",
+            "options": [
+                "log a¹",
+                "log 1a",
+                "(log a)¹",
+                "log (a + 1)"
+            ],
+            "optionsEn": [
+                "log a¹",
+                "log 1a",
+                "(log a)¹",
+                "log (a + 1)"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: log a¹",
+            "explanationEn": "Correct answer: log a¹",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g085",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₅ 25 + log₅ 5",
+            "promptEn": "log₅ 25 + log₅ 5",
+            "options": [
+                "6",
+                "1",
+                "4",
+                "3"
+            ],
+            "optionsEn": [
+                "6",
+                "1",
+                "4",
+                "3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g086",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(y³)⁴",
+            "promptEn": "(y³)⁴",
+            "options": [
+                "y⁷",
+                "y⁴",
+                "y¹²",
+                "y³"
+            ],
+            "optionsEn": [
+                "y⁷",
+                "y⁴",
+                "y¹²",
+                "y³"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: y¹²",
+            "explanationEn": "Correct answer: y¹²",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g087",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y² × y⁶",
+            "promptEn": "y² × y⁶",
+            "options": [
+                "2y⁸",
+                "y⁴",
+                "y¹²",
+                "y⁸"
+            ],
+            "optionsEn": [
+                "2y⁸",
+                "y⁴",
+                "y¹²",
+                "y⁸"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: y⁸",
+            "explanationEn": "Correct answer: y⁸",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g088",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₁₀ 1000000 − log₁₀ 100",
+            "promptEn": "log₁₀ 1000000 − log₁₀ 100",
+            "options": [
+                "2",
+                "4",
+                "5",
+                "7"
+            ],
+            "optionsEn": [
+                "2",
+                "4",
+                "5",
+                "7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g089",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₁₀ 1000 + log₁₀ 1000",
+            "promptEn": "log₁₀ 1000 + log₁₀ 1000",
+            "options": [
+                "7",
+                "9",
+                "4",
+                "6"
+            ],
+            "optionsEn": [
+                "7",
+                "9",
+                "4",
+                "6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g090",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x⁸ ÷ x²",
+            "promptEn": "x⁸ ÷ x²",
+            "options": [
+                "x⁶",
+                "x¹⁶",
+                "x¹⁰",
+                "x²"
+            ],
+            "optionsEn": [
+                "x⁶",
+                "x¹⁶",
+                "x¹⁰",
+                "x²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: x⁶",
+            "explanationEn": "Correct answer: x⁶",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g091",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 log a",
+            "promptEn": "5 log a",
+            "options": [
+                "log (a + 5)",
+                "log a⁵",
+                "(log a)⁵",
+                "log 5a"
+            ],
+            "optionsEn": [
+                "log (a + 5)",
+                "log a⁵",
+                "(log a)⁵",
+                "log 5a"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: log a⁵",
+            "explanationEn": "Correct answer: log a⁵",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g092",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2⁰",
+            "promptEn": "2⁰",
+            "options": [
+                "4",
+                "3",
+                "1",
+                "2"
+            ],
+            "optionsEn": [
+                "4",
+                "3",
+                "1",
+                "2"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g093",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3³ = 27 නම් log₃ 27 = ?",
+            "promptEn": "If 3³ = 27, then log₃ 27 = ?",
+            "options": [
+                "1",
+                "6",
+                "3",
+                "4"
+            ],
+            "optionsEn": [
+                "1",
+                "6",
+                "3",
+                "4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g094",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2⁵ × 2⁶ = 2ⁿ, n = ?",
+            "promptEn": "2⁵ × 2⁶ = 2ⁿ. n = ?",
+            "options": [
+                "12",
+                "14",
+                "11",
+                "9"
+            ],
+            "optionsEn": [
+                "12",
+                "14",
+                "11",
+                "9"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 11",
+            "explanationEn": "Correct answer: 11",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g095",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4³ × 4² = 4ⁿ, n = ?",
+            "promptEn": "4³ × 4² = 4ⁿ. n = ?",
+            "options": [
+                "3",
+                "5",
+                "6",
+                "8"
+            ],
+            "optionsEn": [
+                "3",
+                "5",
+                "6",
+                "8"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g096",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(m²)⁵",
+            "promptEn": "(m²)⁵",
+            "options": [
+                "m²",
+                "m¹⁰",
+                "m⁵",
+                "m⁷"
+            ],
+            "optionsEn": [
+                "m²",
+                "m¹⁰",
+                "m⁵",
+                "m⁷"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: m¹⁰",
+            "explanationEn": "Correct answer: m¹⁰",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g097",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₁₀ x = 2 නම් x?",
+            "promptEn": "If log₁₀ x = 2, x = ?",
+            "options": [
+                "100",
+                "110",
+                "101",
+                "98"
+            ],
+            "optionsEn": [
+                "100",
+                "110",
+                "101",
+                "98"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 100",
+            "explanationEn": "Correct answer: 100",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g098",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4⁴ × 4³ = 4ⁿ, n = ?",
+            "promptEn": "4⁴ × 4³ = 4ⁿ. n = ?",
+            "options": [
+                "8",
+                "7",
+                "10",
+                "5"
+            ],
+            "optionsEn": [
+                "8",
+                "7",
+                "10",
+                "5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g099",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₁₀ 100000 + log₁₀ 10",
+            "promptEn": "log₁₀ 100000 + log₁₀ 10",
+            "options": [
+                "4",
+                "9",
+                "6",
+                "7"
+            ],
+            "optionsEn": [
+                "4",
+                "9",
+                "6",
+                "7"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g100",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₅ 125 − log₅ 5",
+            "promptEn": "log₅ 125 − log₅ 5",
+            "options": [
+                "3",
+                "0",
+                "5",
+                "2"
+            ],
+            "optionsEn": [
+                "3",
+                "0",
+                "5",
+                "2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g101",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3⁰",
+            "promptEn": "3⁰",
+            "options": [
+                "1",
+                "4",
+                "2",
+                "3"
+            ],
+            "optionsEn": [
+                "1",
+                "4",
+                "2",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g102",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5¹ = 5 නම් log₅ 5 = ?",
+            "promptEn": "If 5¹ = 5, then log₅ 5 = ?",
+            "options": [
+                "3",
+                "2",
+                "1",
+                "4"
+            ],
+            "optionsEn": [
+                "3",
+                "2",
+                "1",
+                "4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g103",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7⁻²",
+            "promptEn": "7⁻²",
+            "options": [
+                "49",
+                "1/14",
+                "−49",
+                "1/49"
+            ],
+            "optionsEn": [
+                "49",
+                "1/14",
+                "−49",
+                "1/49"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/49",
+            "explanationEn": "Correct answer: 1/49",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g104",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₁₀ 10000 + log₁₀ 100",
+            "promptEn": "log₁₀ 10000 + log₁₀ 100",
+            "options": [
+                "9",
+                "7",
+                "4",
+                "6"
+            ],
+            "optionsEn": [
+                "9",
+                "7",
+                "4",
+                "6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g105",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9⁻³",
+            "promptEn": "9⁻³",
+            "options": [
+                "729",
+                "−729",
+                "1/27",
+                "1/729"
+            ],
+            "optionsEn": [
+                "729",
+                "−729",
+                "1/27",
+                "1/729"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/729",
+            "explanationEn": "Correct answer: 1/729",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g106",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₂ 256 − log₂ 4",
+            "promptEn": "log₂ 256 − log₂ 4",
+            "options": [
+                "7",
+                "9",
+                "6",
+                "4"
+            ],
+            "optionsEn": [
+                "7",
+                "9",
+                "6",
+                "4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g107",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(x⁴)⁶",
+            "promptEn": "(x⁴)⁶",
+            "options": [
+                "x¹⁰",
+                "x²⁴",
+                "x⁶",
+                "x⁴"
+            ],
+            "optionsEn": [
+                "x¹⁰",
+                "x²⁴",
+                "x⁶",
+                "x⁴"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: x²⁴",
+            "explanationEn": "Correct answer: x²⁴",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g108",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₄ 64 + log₄ 16",
+            "promptEn": "log₄ 64 + log₄ 16",
+            "options": [
+                "3",
+                "5",
+                "8",
+                "6"
+            ],
+            "optionsEn": [
+                "3",
+                "5",
+                "8",
+                "6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g109",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4³ = 64 නම් log₄ 64 = ?",
+            "promptEn": "If 4³ = 64, then log₄ 64 = ?",
+            "options": [
+                "3",
+                "6",
+                "1",
+                "4"
+            ],
+            "optionsEn": [
+                "3",
+                "6",
+                "1",
+                "4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g110",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "p⁷ × p²",
+            "promptEn": "p⁷ × p²",
+            "options": [
+                "p⁵",
+                "p¹⁴",
+                "p⁹",
+                "2p⁹"
+            ],
+            "optionsEn": [
+                "p⁵",
+                "p¹⁴",
+                "p⁹",
+                "2p⁹"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: p⁹",
+            "explanationEn": "Correct answer: p⁹",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g111",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "p³ × p⁶",
+            "promptEn": "p³ × p⁶",
+            "options": [
+                "p³",
+                "p¹⁸",
+                "p⁹",
+                "2p⁹"
+            ],
+            "optionsEn": [
+                "p³",
+                "p¹⁸",
+                "p⁹",
+                "2p⁹"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: p⁹",
+            "explanationEn": "Correct answer: p⁹",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g112",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5³ = 125 නම් log₅ 125 = ?",
+            "promptEn": "If 5³ = 125, then log₅ 125 = ?",
+            "options": [
+                "6",
+                "4",
+                "1",
+                "3"
+            ],
+            "optionsEn": [
+                "6",
+                "4",
+                "1",
+                "3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g113",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(x⁶)³",
+            "promptEn": "(x⁶)³",
+            "options": [
+                "x⁹",
+                "x⁶",
+                "x³",
+                "x¹⁸"
+            ],
+            "optionsEn": [
+                "x⁹",
+                "x⁶",
+                "x³",
+                "x¹⁸"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: x¹⁸",
+            "explanationEn": "Correct answer: x¹⁸",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g114",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 log a",
+            "promptEn": "3 log a",
+            "options": [
+                "log 3a",
+                "(log a)³",
+                "log a³",
+                "log (a + 3)"
+            ],
+            "optionsEn": [
+                "log 3a",
+                "(log a)³",
+                "log a³",
+                "log (a + 3)"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: log a³",
+            "explanationEn": "Correct answer: log a³",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g115",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y⁶ × y³",
+            "promptEn": "y⁶ × y³",
+            "options": [
+                "y³",
+                "y¹⁸",
+                "y⁹",
+                "2y⁹"
+            ],
+            "optionsEn": [
+                "y³",
+                "y¹⁸",
+                "y⁹",
+                "2y⁹"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: y⁹",
+            "explanationEn": "Correct answer: y⁹",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g116",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₄ 256 − log₄ 4",
+            "promptEn": "log₄ 256 − log₄ 4",
+            "options": [
+                "4",
+                "1",
+                "3",
+                "6"
+            ],
+            "optionsEn": [
+                "4",
+                "1",
+                "3",
+                "6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g117",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7² × 7⁵ = 7ⁿ, n = ?",
+            "promptEn": "7² × 7⁵ = 7ⁿ. n = ?",
+            "options": [
+                "10",
+                "7",
+                "5",
+                "8"
+            ],
+            "optionsEn": [
+                "10",
+                "7",
+                "5",
+                "8"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g118",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7³",
+            "promptEn": "7³",
+            "options": [
+                "353",
+                "341",
+                "344",
+                "343"
+            ],
+            "optionsEn": [
+                "353",
+                "341",
+                "344",
+                "343"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 343",
+            "explanationEn": "Correct answer: 343",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g119",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₅ x = 3 නම් x?",
+            "promptEn": "If log₅ x = 3, x = ?",
+            "options": [
+                "126",
+                "135",
+                "123",
+                "125"
+            ],
+            "optionsEn": [
+                "126",
+                "135",
+                "123",
+                "125"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 125",
+            "explanationEn": "Correct answer: 125",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g120",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6³ × 6⁵ = 6ⁿ, n = ?",
+            "promptEn": "6³ × 6⁵ = 6ⁿ. n = ?",
+            "options": [
+                "8",
+                "9",
+                "6",
+                "11"
+            ],
+            "optionsEn": [
+                "8",
+                "9",
+                "6",
+                "11"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g121",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₃ 27 − log₃ 9",
+            "promptEn": "log₃ 27 − log₃ 9",
+            "options": [
+                "1",
+                "4",
+                "2",
+                "3"
+            ],
+            "optionsEn": [
+                "1",
+                "4",
+                "2",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g122",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(p³)⁶",
+            "promptEn": "(p³)⁶",
+            "options": [
+                "p³",
+                "p⁹",
+                "p⁶",
+                "p¹⁸"
+            ],
+            "optionsEn": [
+                "p³",
+                "p⁹",
+                "p⁶",
+                "p¹⁸"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: p¹⁸",
+            "explanationEn": "Correct answer: p¹⁸",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g123",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(x³)⁶",
+            "promptEn": "(x³)⁶",
+            "options": [
+                "x⁹",
+                "x⁶",
+                "x¹⁸",
+                "x³"
+            ],
+            "optionsEn": [
+                "x⁹",
+                "x⁶",
+                "x¹⁸",
+                "x³"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: x¹⁸",
+            "explanationEn": "Correct answer: x¹⁸",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g124",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₄ 64",
+            "promptEn": "log₄ 64",
+            "options": [
+                "4",
+                "6",
+                "3",
+                "1"
+            ],
+            "optionsEn": [
+                "4",
+                "6",
+                "3",
+                "1"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g125",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7⁷ × 7⁵ = 7ⁿ, n = ?",
+            "promptEn": "7⁷ × 7⁵ = 7ⁿ. n = ?",
+            "options": [
+                "12",
+                "10",
+                "15",
+                "13"
+            ],
+            "optionsEn": [
+                "12",
+                "10",
+                "15",
+                "13"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g126",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(y⁷)⁵",
+            "promptEn": "(y⁷)⁵",
+            "options": [
+                "y⁵",
+                "y³⁵",
+                "y¹²",
+                "y⁷"
+            ],
+            "optionsEn": [
+                "y⁵",
+                "y³⁵",
+                "y¹²",
+                "y⁷"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: y³⁵",
+            "explanationEn": "Correct answer: y³⁵",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g127",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₃ 81 − log₃ 9",
+            "promptEn": "log₃ 81 − log₃ 9",
+            "options": [
+                "2",
+                "3",
+                "5",
+                "0"
+            ],
+            "optionsEn": [
+                "2",
+                "3",
+                "5",
+                "0"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g128",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x¹⁰ ÷ x⁴",
+            "promptEn": "x¹⁰ ÷ x⁴",
+            "options": [
+                "x⁴⁰",
+                "x⁴",
+                "x⁶",
+                "x¹⁴"
+            ],
+            "optionsEn": [
+                "x⁴⁰",
+                "x⁴",
+                "x⁶",
+                "x¹⁴"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: x⁶",
+            "explanationEn": "Correct answer: x⁶",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g129",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10¹ = 10 නම් log₁₀ 10 = ?",
+            "promptEn": "If 10¹ = 10, then log₁₀ 10 = ?",
+            "options": [
+                "3",
+                "2",
+                "4",
+                "1"
+            ],
+            "optionsEn": [
+                "3",
+                "2",
+                "4",
+                "1"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g130",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2⁵",
+            "promptEn": "2⁵",
+            "options": [
+                "32",
+                "42",
+                "30",
+                "33"
+            ],
+            "optionsEn": [
+                "32",
+                "42",
+                "30",
+                "33"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 32",
+            "explanationEn": "Correct answer: 32",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g131",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₃ x = 3 නම් x?",
+            "promptEn": "If log₃ x = 3, x = ?",
+            "options": [
+                "27",
+                "25",
+                "37",
+                "28"
+            ],
+            "optionsEn": [
+                "27",
+                "25",
+                "37",
+                "28"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 27",
+            "explanationEn": "Correct answer: 27",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g132",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "m⁴ × m³",
+            "promptEn": "m⁴ × m³",
+            "options": [
+                "2m⁷",
+                "m¹",
+                "m¹²",
+                "m⁷"
+            ],
+            "optionsEn": [
+                "2m⁷",
+                "m¹",
+                "m¹²",
+                "m⁷"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: m⁷",
+            "explanationEn": "Correct answer: m⁷",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g133",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₃ x = 4 නම් x?",
+            "promptEn": "If log₃ x = 4, x = ?",
+            "options": [
+                "81",
+                "91",
+                "79",
+                "82"
+            ],
+            "optionsEn": [
+                "81",
+                "91",
+                "79",
+                "82"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 81",
+            "explanationEn": "Correct answer: 81",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        },
+        {
+            "key": "g11-ch02-g134",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2²",
+            "promptEn": "2²",
+            "options": [
+                "4",
+                "5",
+                "7",
+                "2"
+            ],
+            "optionsEn": [
+                "4",
+                "5",
+                "7",
+                "2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Indices and Logarithms I: practice (indices)"
+        },
+        {
+            "key": "g11-ch02-g135",
+            "generated": true,
+            "topic": "logs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "log₂ 2 + log₂ 4",
+            "promptEn": "log₂ 2 + log₂ 4",
+            "options": [
+                "6",
+                "4",
+                "3",
+                "1"
+            ],
+            "optionsEn": [
+                "6",
+                "4",
+                "3",
+                "1"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Indices and Logarithms I: practice (logs)"
+        }
+    ]
 }

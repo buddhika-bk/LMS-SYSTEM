@@ -8,11 +8,12 @@ import { RewardSummary } from './rewards'
 import { AudioSystem } from './engine/AudioSystem'
 import { GameEventBus } from './engine/GameEventBus'
 import { EquationMatchGame, NumberRunnerGame, ShapeBuilderGame, StrategyArenaGame, type GameProps } from './games'
+import { LessonGamePlay, lessonHowTo, type LessonConfig } from './lessongame'
 import './game.css'
 
 type Session = {
   attemptId: number; sessionToken: string; status: string
-  miniGame: { code: string; title: string }
+  miniGame: { code: string; title: string; titleSi?: string }
   level: { id: number; number: number; title: string }
   world: { id: number; grade: number; name: string }
   config: Record<string, unknown> & { bonusXp: number; bonusCoins: number }
@@ -100,11 +101,13 @@ export function MiniGamePage() {
   if (!session) return <p role="status">{t('ක්‍රීඩාව සූදානම් කරමින්…', 'Getting the game ready…')}</p>
   const mapPath = `/game/worlds/${session.world.id}`
   const Game = games[session.miniGame.code]
+  const lesson = session.miniGame.code === 'lesson_game' ? session.config as unknown as LessonConfig : null
+  const title = t(session.miniGame.titleSi ?? session.miniGame.title, session.miniGame.title)
 
   if (finished) return <div className={`game-page world-g${session.world.grade}`}>
     <PageTitle title={t('නියමයි! ප්‍රසාද ක්‍රීඩාව සම්පූර්ණයි', 'Brilliant! Bonus game complete')} />
     <section className="panel result-hero passed">
-      <span className="state-chip completed"><Icon name="check" size={15} /> {session.miniGame.title}</span>
+      <span className="state-chip completed"><Icon name="check" size={15} /> {title}</span>
       <p>{t(`වැරදි උත්සාහ: ${finished.mistakes}`, `Mistakes: ${finished.mistakes}`)}</p>
       <RewardSummary rewards={finished.rewards} achievements={finished.newAchievements} />
       {!finished.rewards.xp && !finished.rewards.coins && <p className="meta">{t('මෙම මට්ටමේ ප්‍රසාද ත්‍යාග දැනටමත් ලැබී ඇත. නැවත ක්‍රීඩා කිරීම විනෝදය සඳහායි!', 'You already collected this level’s bonus. Replays are just for fun!')}</p>}
@@ -114,7 +117,7 @@ export function MiniGamePage() {
 
   return <div className={`game-page world-g${session.world.grade}`}>
     <Link className="text-link back-link" to={mapPath}><Icon name="back" size={18} /> {session.world.name}</Link>
-    <PageTitle title={`${t('ප්‍රසාද ක්‍රීඩාව', 'Bonus game')} · ${session.miniGame.title}`}
+    <PageTitle title={`${t('ප්‍රසාද ක්‍රීඩාව', 'Bonus game')} · ${title}`}
       description={t(`මට්ටම ${session.level.number} · විකල්පයි — ඔබට ඕනෑම වේලාවක මඟ හැරිය හැක.`, `Level ${session.level.number} · Optional — you can skip at any time.`)}>
       <Button variant="outline" disabled={busy} onClick={() => void skip()}>{t('ක්‍රීඩාව මඟ හරින්න', 'Skip game')}</Button>
     </PageTitle>
@@ -125,11 +128,13 @@ export function MiniGamePage() {
           <Button variant="outline" aria-pressed={paused} disabled={accessible} onClick={() => setPaused(!paused)}>{paused ? t('නැවත අරඹන්න', 'Resume') : t('විරාමය', 'Pause')}</Button>
           <Button variant="outline" aria-pressed={muted} onClick={() => setMuted(!muted)}>{muted ? t('ශබ්දය සක්‍රිය', 'Sound on') : t('නිහඬ', 'Mute')}</Button>
           <Button variant="outline" aria-pressed={reducedMotion} onClick={() => setReducedMotion(!reducedMotion)}>{t('අඩු චලනය', 'Reduced motion')}</Button>
-          <Button variant="outline" aria-pressed={accessible} onClick={() => { setAccessible(!accessible); setPaused(false); setRun(run + 1) }}>{t('ප්‍රවේශ්‍ය පුවරුව', 'Accessible board')}</Button>
+          {!lesson && <Button variant="outline" aria-pressed={accessible} onClick={() => { setAccessible(!accessible); setPaused(false); setRun(run + 1) }}>{t('ප්‍රවේශ්‍ය පුවරුව', 'Accessible board')}</Button>}
           <span className="minigame-score" role="status" aria-live="polite">{progress}</span>
         </div>
         <div className="canvas-wrap">
-          {Game ? <Game key={session.attemptId} config={session.config} bus={bus} audio={audio} paused={paused} reducedMotion={reducedMotion} accessible={accessible}
+          {lesson ? <LessonGamePlay key={session.attemptId} attemptId={session.attemptId} sessionToken={session.sessionToken} config={lesson} audio={audio}
+            paused={paused} reducedMotion={reducedMotion} onProgress={setProgress} onComplete={complete} onRestart={() => setRun(run + 1)} />
+            : Game ? <Game key={session.attemptId} config={session.config} bus={bus} audio={audio} paused={paused} reducedMotion={reducedMotion} accessible={accessible}
             mature={isMatureGrade(session.world.grade)} onProgress={setProgress} onComplete={complete} onRestart={() => setRun(run + 1)} />
             : <Notice>{t('මෙම ක්‍රීඩාව තවම ලබා ගත නොහැක.', 'This game is not available yet.')}</Notice>}
           {paused && !accessible && <div className="canvas-paused" aria-hidden="true">{t('විරාමයි', 'Paused')}</div>}
@@ -137,7 +142,7 @@ export function MiniGamePage() {
       </section>
       <aside className="panel">
         <h2 className="panel-heading">{t('ක්‍රීඩා කරන ආකාරය', 'How to play')}</h2>
-        <ol className="how-to">{howToPlay(t, session.miniGame.code).map(step => <li key={step}>{step}</li>)}</ol>
+        <ol className="how-to">{(lesson ? lessonHowTo(t, lesson) : howToPlay(t, session.miniGame.code)).map(step => <li key={step}>{step}</li>)}</ol>
         <p className="meta">{t('මෙම ක්‍රීඩාව ඔබේ ප්‍රශ්නාවලි ලකුණුවලට හෝ ඊළඟ මට්ටමට බලපාන්නේ නැත.', 'This game never changes your quiz score or the next level.')}</p>
       </aside>
     </div>

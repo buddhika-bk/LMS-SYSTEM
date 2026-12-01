@@ -7,8 +7,8 @@ use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
 
 /**
- * Synthetic Game Mode fixtures for the demo institution: the Grade 6 world, 20 draft levels with the
- * report's default question counts, and free placeholder starter cosmetics. Safe to run repeatedly.
+ * Synthetic Game Mode fixtures for the demo institution: the Grade 6 world, 100 draft levels of 10
+ * questions, and free placeholder starter cosmetics. Safe to run repeatedly.
  */
 class GameSeeder extends Seeder
 {
@@ -33,7 +33,7 @@ class GameSeeder extends Seeder
                 DB::table('game_levels')->insertOrIgnore([
                     'institution_id' => $institution, 'world_id' => $world, 'level_number' => $number,
                     'title' => "Level $number", 'question_count' => GameDefaults::questionCount($number),
-                    'pass_percentage' => GameDefaults::PASS_PERCENTAGE, 'xp_reward' => 50 + 5 * $number,
+                    'pass_percentage' => GameDefaults::PASS_PERCENTAGE, 'xp_reward' => GameDefaults::xpReward($number),
                     'status' => 'draft', 'created_at' => now(), 'updated_at' => now(),
                 ]);
             }
@@ -61,19 +61,17 @@ class GameSeeder extends Seeder
                 ['shoes_canvas', 'shoes', 'Canvas shoes', 'shoes/canvas', 0, true, null],
                 ['shoes_sandals', 'shoes', 'Sandals', 'shoes/sandals', 0, true, null],
                 ['shoes_boots', 'shoes', 'Explorer boots', 'shoes/boots', 30, false, null],
-                ['glasses_round', 'accessories', 'Round glasses', 'accessories/glasses-round', 0, true, null],
-                ['sunglasses', 'accessories', 'Sunglasses', 'accessories/sunglasses', 25, false, null],
-                ['hat_explorer', 'accessories', 'Explorer hat', 'accessories/hat-explorer', 30, false, null],
+                ['glasses_round', 'eyewear', 'Round glasses', 'eyewear/glasses-round', 0, true, null],
+                ['sunglasses', 'eyewear', 'Sunglasses', 'eyewear/sunglasses', 25, false, null],
+                ['hat_explorer', 'headwear', 'Explorer hat', 'headwear/hat-explorer', 30, false, null],
                 ['badge_star', 'accessories', 'Star badge', 'accessories/badge-star', 20, false, null],
                 ['bg_forest', 'background', 'Forest', 'background/forest', 0, true, null],
                 ['bg_ocean', 'background', 'Ocean', 'background/ocean', 50, false, null],
                 ['bg_city', 'background', 'City', 'background/city', 50, false, null],
+                ...\App\Domain\Game\AvatarCatalog::WARDROBE_V2_ITEMS,
+                ...\App\Domain\Game\AvatarCatalog::WARDROBE_V3_ITEMS,
             ];
-            DB::table('game_avatar_items')->insertOrIgnore(collect($catalogue)->map(fn ($item) => [
-                'institution_id' => null, 'item_code' => $item[0], 'category' => $item[1], 'title' => $item[2],
-                'asset_key' => $item[3], 'price_coins' => $item[4], 'is_starter' => $item[5],
-                'compatibility' => $item[6] ? json_encode(['base' => $item[6]]) : null, 'status' => 'active',
-            ])->all());
+            DB::table('game_avatar_items')->insertOrIgnore(\App\Domain\Game\AvatarCatalog::rows($catalogue));
         });
     }
 }

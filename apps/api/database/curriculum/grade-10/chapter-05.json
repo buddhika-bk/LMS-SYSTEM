@@ -1,255 +1,1080 @@
 {
- "number": 5,
- "part": 1,
- "title": "ත්‍රිකෝණ අංගසාම්‍යය",
- "titleEn": "Congruence of Triangles",
- "outcomes": [
-  "තල රූප දෙකක අංගසාම්‍යය හඳුනා ගැනීම",
-  "ත්‍රිකෝණ දෙකක් අංගසම වීමට අවශ්‍ය අවස්ථා හඳුනා ගැනීම",
-  "ත්‍රිකෝණ අංගසාම්‍යය භාවිතයෙන් අනුමේය සාධනය කිරීම"
- ],
- "outcomesEn": [
-  "Recognize the congruence of two plane figures",
-  "Identify the conditions for two triangles to be congruent",
-  "Prove riders using the congruence of triangles"
- ],
- "questions": [
-  {
-   "key": "g10-ch05-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "හැඩයෙන් හා ප්‍රමාණයෙන් සර්වසම තල රූප දෙකක් හඳුන්වන්නේ කෙසේද?",
-   "promptEn": "What are two plane figures identical in shape and size called?",
-   "options": [
-    "අංගසම රූප",
-    "සමරූපී රූප පමණි",
-    "සමාන්තර රූප",
-    "සමමිතික රූප"
-   ],
-   "optionsEn": [
-    "Congruent figures",
-    "Only similar figures",
-    "Parallel figures",
-    "Symmetric figures"
-   ],
-   "correct": 0,
-   "explanation": "එකක් අනෙක මත හරියටම සමපාත වන රූප අංගසම වේ.",
-   "explanationEn": "Figures that fit exactly on each other are congruent.",
-   "learningOutcome": "Recognize congruence"
-  },
-  {
-   "key": "g10-ch05-q02",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ත්‍රිකෝණ දෙකක පාද තුනම අනුරූපව සමාන නම් ඒවා අංගසම වන අවස්ථාව කුමක්ද?",
-   "promptEn": "If all three sides of two triangles are equal in pairs, which congruence case applies?",
-   "options": [
-    "පා.පා.පා. (SSS)",
-    "කෝ.කෝ.කෝ. (AAA)",
-    "පා.කෝ.පා. (SAS)",
-    "ක.පා. (RHS)"
-   ],
-   "optionsEn": [
-    "SSS",
-    "AAA",
-    "SAS",
-    "RHS"
-   ],
-   "correct": 0,
-   "explanation": "පාද තුන අනුරූපව සමාන නම් පා.පා.පා. අවස්ථාව අනුව අංගසම වේ.",
-   "explanationEn": "Three pairs of equal sides give congruence by SSS.",
-   "learningOutcome": "Identify conditions for congruence"
-  },
-  {
-   "key": "g10-ch05-q03",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ත්‍රිකෝණ දෙකක පාද දෙකක් හා ඒවා අතර කෝණය අනුරූපව සමාන නම් අංගසම වන අවස්ථාව කුමක්ද?",
-   "promptEn": "If two sides and the included angle of two triangles are equal, which case applies?",
-   "options": [
-    "පා.කෝ.පා. (SAS)",
-    "පා.පා.පා. (SSS)",
-    "කෝ.කෝ.පා. (AAS)",
-    "කෝ.කෝ.කෝ. (AAA)"
-   ],
-   "optionsEn": [
-    "SAS",
-    "SSS",
-    "AAS",
-    "AAA"
-   ],
-   "correct": 0,
-   "explanation": "පාද දෙකක් හා අන්තර්ගත කෝණය → පා.කෝ.පා.",
-   "explanationEn": "Two sides and the included angle give SAS.",
-   "learningOutcome": "Identify conditions for congruence"
-  },
-  {
-   "key": "g10-ch05-q04",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ඍජුකෝණී ත්‍රිකෝණ දෙකක කර්ණ හා තවත් පාදයක් අනුරූපව සමාන නම් අංගසම වන අවස්ථාව කුමක්ද?",
-   "promptEn": "If two right-angled triangles have equal hypotenuses and one other equal side, which case applies?",
-   "options": [
-    "ක.පා. (RHS)",
-    "පා.පා.පා. (SSS)",
-    "කෝ.කෝ.කෝ. (AAA)",
-    "පා.කෝ.පා. (SAS)"
-   ],
-   "optionsEn": [
-    "RHS",
-    "SSS",
-    "AAA",
-    "SAS"
-   ],
-   "correct": 0,
-   "explanation": "ඍජු කෝණය, කර්ණය හා පාදයක් → ක.පා. අවස්ථාව.",
-   "explanationEn": "Right angle, hypotenuse and a side give RHS.",
-   "learningOutcome": "Identify conditions for congruence"
-  },
-  {
-   "key": "g10-ch05-q05",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "කෝණ තුනම අනුරූපව සමාන ත්‍රිකෝණ දෙකක් සෑම විටම අංගසම වේ.",
-   "promptEn": "Two triangles with all three angles equal are always congruent.",
-   "correct": 1,
-   "explanation": "කෝ.කෝ.කෝ. අංගසාම්‍යයක් නොවේ. ත්‍රිකෝණ එකම හැඩයෙන් වුවද ප්‍රමාණය වෙනස් විය හැක.",
-   "explanationEn": "AAA is not a congruence case; the triangles can be the same shape but different sizes.",
-   "learningOutcome": "Identify conditions for congruence"
-  },
-  {
-   "key": "g10-ch05-q06",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "අංගසම ත්‍රිකෝණවල අනුරූප කෝණ සමාන වේ.",
-   "promptEn": "Corresponding angles of congruent triangles are equal.",
-   "correct": 0,
-   "explanation": "අංගසම ත්‍රිකෝණවල සියලු අනුරූප අංග සමාන වේ.",
-   "explanationEn": "All corresponding parts of congruent triangles are equal.",
-   "learningOutcome": "Recognize congruence"
-  },
-  {
-   "key": "g10-ch05-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "△ABC ≡ △PQR හා AB = 6 cm නම් PQ කීයද? (cm)",
-   "promptEn": "△ABC ≡ △PQR and AB = 6 cm. Find PQ. (cm)",
-   "answer": "6",
-   "explanation": "අංගසම ත්‍රිකෝණවල අනුරූප පාද සමාන වේ.",
-   "explanationEn": "Corresponding sides of congruent triangles are equal.",
-   "learningOutcome": "Use congruence"
-  },
-  {
-   "key": "g10-ch05-q08",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "△ABC ≡ △PQR හා ∠B = 70° නම් ∠Q අංශක කීයද?",
-   "promptEn": "△ABC ≡ △PQR and ∠B = 70°. Find ∠Q.",
-   "answer": "70",
-   "explanation": "∠B හා ∠Q අනුරූප කෝණ ය.",
-   "explanationEn": "∠B and ∠Q are corresponding angles.",
-   "learningOutcome": "Use congruence"
-  },
-  {
-   "key": "g10-ch05-q09",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "△ABC ≡ △DEF, ∠A = 50° හා ∠B = 60° නම් ∠F අංශක කීයද?",
-   "promptEn": "△ABC ≡ △DEF, ∠A = 50° and ∠B = 60°. Find ∠F.",
-   "answer": "70",
-   "explanation": "∠C = 180 − 110 = 70°. ∠F = ∠C.",
-   "explanationEn": "∠C = 180 − 110 = 70° and ∠F = ∠C.",
-   "learningOutcome": "Use congruence"
-  },
-  {
-   "key": "g10-ch05-q10",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "ත්‍රිකෝණ දෙකක කෝණ දෙකක් හා එක් අනුරූප පාදයක් සමාන නම් අංගසම වන අවස්ථාව කුමක්ද?",
-   "promptEn": "If two angles and one corresponding side of two triangles are equal, which case applies?",
-   "options": [
-    "කෝ.කෝ.පා. (AAS)",
-    "පා.පා.පා. (SSS)",
-    "පා.කෝ.පා. (SAS)",
-    "ක.පා. (RHS)"
-   ],
-   "optionsEn": [
-    "AAS",
-    "SSS",
-    "SAS",
-    "RHS"
-   ],
-   "correct": 0,
-   "explanation": "කෝණ දෙකක් හා අනුරූප පාදයක් → කෝ.කෝ.පා.",
-   "explanationEn": "Two angles and a corresponding side give AAS.",
-   "learningOutcome": "Identify conditions for congruence"
-  },
-  {
-   "key": "g10-ch05-q11",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "පා.පා.කෝ. (පාද දෙකක් හා අන්තර්ගත නොවන කෝණයක්) සෑම විටම අංගසාම්‍යය සහතික කරයි.",
-   "promptEn": "SSA (two sides and a non-included angle) always guarantees congruence.",
-   "correct": 1,
-   "explanation": "පා.පා.කෝ. අංගසාම්‍ය අවස්ථාවක් නොවේ (ඍජුකෝණී ත්‍රිකෝණ හැර).",
-   "explanationEn": "SSA is not a congruence case (except the right-angle RHS case).",
-   "learningOutcome": "Identify conditions for congruence"
-  },
-  {
-   "key": "g10-ch05-q12",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ABCD සමාන්තරාස්‍රයේ විකර්ණය AC මඟින් △ABC හා △CDA සෑදේ. AB = 8 cm නම් CD කීයද? (cm)",
-   "promptEn": "Diagonal AC of parallelogram ABCD forms triangles ABC and CDA. If AB = 8 cm, find CD. (cm)",
-   "answer": "8",
-   "explanation": "△ABC ≡ △CDA (පා.පා.පා. / කෝ.පා.කෝ.), එබැවින් CD = AB.",
-   "explanationEn": "△ABC ≡ △CDA, so CD = AB.",
-   "learningOutcome": "Prove riders using congruence"
-  },
-  {
-   "key": "g10-ch05-q13",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "AB = AC වන ABC ත්‍රිකෝණයේ, A සිට BC හි මධ්‍ය ලක්ෂ්‍යය D ට ඇඳි රේඛාවෙන් සෑදෙන △ABD හා △ACD අංගසම වන්නේ කුමන අවස්ථාවෙන්ද?",
-   "promptEn": "In triangle ABC with AB = AC, D is the midpoint of BC. Triangles ABD and ACD are congruent by which case?",
-   "options": [
-    "පා.පා.පා. (SSS)",
-    "කෝ.කෝ.කෝ. (AAA)",
-    "ක.පා. පමණි",
-    "අංගසම නොවේ"
-   ],
-   "optionsEn": [
-    "SSS",
-    "AAA",
-    "Only RHS",
-    "Not congruent"
-   ],
-   "correct": 0,
-   "explanation": "AB = AC, BD = DC, AD පොදුයි → පා.පා.පා.",
-   "explanationEn": "AB = AC, BD = DC and AD is common: SSS.",
-   "learningOutcome": "Prove riders using congruence"
-  },
-  {
-   "key": "g10-ch05-q14",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "ත්‍රිකෝණ දෙකක් අංගසම නම් ඒවායේ වර්ගඵල සමාන වේ.",
-   "promptEn": "If two triangles are congruent, their areas are equal.",
-   "correct": 0,
-   "explanation": "හැඩය හා ප්‍රමාණය සමාන නිසා වර්ගඵලය ද සමාන ය.",
-   "explanationEn": "Same shape and size means the same area.",
-   "learningOutcome": "Recognize congruence"
-  },
-  {
-   "key": "g10-ch05-q15",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "△XYZ ≡ △LMN හා YZ = 9 cm නම් MN කීයද? (cm)",
-   "promptEn": "△XYZ ≡ △LMN and YZ = 9 cm. Find MN. (cm)",
-   "answer": "9",
-   "explanation": "YZ හා MN අනුරූප පාද ය.",
-   "explanationEn": "YZ and MN are corresponding sides.",
-   "learningOutcome": "Use congruence"
-  }
- ]
+    "number": 5,
+    "part": 1,
+    "title": "ත්‍රිකෝණ අංගසාම්‍යය",
+    "titleEn": "Congruence of Triangles",
+    "outcomes": [
+        "තල රූප දෙකක අංගසාම්‍යය හඳුනා ගැනීම",
+        "ත්‍රිකෝණ දෙකක් අංගසම වීමට අවශ්‍ය අවස්ථා හඳුනා ගැනීම",
+        "ත්‍රිකෝණ අංගසාම්‍යය භාවිතයෙන් අනුමේය සාධනය කිරීම"
+    ],
+    "outcomesEn": [
+        "Recognize the congruence of two plane figures",
+        "Identify the conditions for two triangles to be congruent",
+        "Prove riders using the congruence of triangles"
+    ],
+    "questions": [
+        {
+            "key": "g10-ch05-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "හැඩයෙන් හා ප්‍රමාණයෙන් සර්වසම තල රූප දෙකක් හඳුන්වන්නේ කෙසේද?",
+            "promptEn": "What are two plane figures identical in shape and size called?",
+            "options": [
+                "අංගසම රූප",
+                "සමරූපී රූප පමණි",
+                "සමාන්තර රූප",
+                "සමමිතික රූප"
+            ],
+            "optionsEn": [
+                "Congruent figures",
+                "Only similar figures",
+                "Parallel figures",
+                "Symmetric figures"
+            ],
+            "correct": 0,
+            "explanation": "එකක් අනෙක මත හරියටම සමපාත වන රූප අංගසම වේ.",
+            "explanationEn": "Figures that fit exactly on each other are congruent.",
+            "learningOutcome": "Recognize congruence"
+        },
+        {
+            "key": "g10-ch05-q02",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණ දෙකක පාද තුනම අනුරූපව සමාන නම් ඒවා අංගසම වන අවස්ථාව කුමක්ද?",
+            "promptEn": "If all three sides of two triangles are equal in pairs, which congruence case applies?",
+            "options": [
+                "පා.පා.පා. (SSS)",
+                "කෝ.කෝ.කෝ. (AAA)",
+                "පා.කෝ.පා. (SAS)",
+                "ක.පා. (RHS)"
+            ],
+            "optionsEn": [
+                "SSS",
+                "AAA",
+                "SAS",
+                "RHS"
+            ],
+            "correct": 0,
+            "explanation": "පාද තුන අනුරූපව සමාන නම් පා.පා.පා. අවස්ථාව අනුව අංගසම වේ.",
+            "explanationEn": "Three pairs of equal sides give congruence by SSS.",
+            "learningOutcome": "Identify conditions for congruence"
+        },
+        {
+            "key": "g10-ch05-q03",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණ දෙකක පාද දෙකක් හා ඒවා අතර කෝණය අනුරූපව සමාන නම් අංගසම වන අවස්ථාව කුමක්ද?",
+            "promptEn": "If two sides and the included angle of two triangles are equal, which case applies?",
+            "options": [
+                "පා.කෝ.පා. (SAS)",
+                "පා.පා.පා. (SSS)",
+                "කෝ.කෝ.පා. (AAS)",
+                "කෝ.කෝ.කෝ. (AAA)"
+            ],
+            "optionsEn": [
+                "SAS",
+                "SSS",
+                "AAS",
+                "AAA"
+            ],
+            "correct": 0,
+            "explanation": "පාද දෙකක් හා අන්තර්ගත කෝණය → පා.කෝ.පා.",
+            "explanationEn": "Two sides and the included angle give SAS.",
+            "learningOutcome": "Identify conditions for congruence"
+        },
+        {
+            "key": "g10-ch05-q04",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඍජුකෝණී ත්‍රිකෝණ දෙකක කර්ණ හා තවත් පාදයක් අනුරූපව සමාන නම් අංගසම වන අවස්ථාව කුමක්ද?",
+            "promptEn": "If two right-angled triangles have equal hypotenuses and one other equal side, which case applies?",
+            "options": [
+                "ක.පා. (RHS)",
+                "පා.පා.පා. (SSS)",
+                "කෝ.කෝ.කෝ. (AAA)",
+                "පා.කෝ.පා. (SAS)"
+            ],
+            "optionsEn": [
+                "RHS",
+                "SSS",
+                "AAA",
+                "SAS"
+            ],
+            "correct": 0,
+            "explanation": "ඍජු කෝණය, කර්ණය හා පාදයක් → ක.පා. අවස්ථාව.",
+            "explanationEn": "Right angle, hypotenuse and a side give RHS.",
+            "learningOutcome": "Identify conditions for congruence"
+        },
+        {
+            "key": "g10-ch05-q05",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "කෝණ තුනම අනුරූපව සමාන ත්‍රිකෝණ දෙකක් සෑම විටම අංගසම වේ.",
+            "promptEn": "Two triangles with all three angles equal are always congruent.",
+            "correct": 1,
+            "explanation": "කෝ.කෝ.කෝ. අංගසාම්‍යයක් නොවේ. ත්‍රිකෝණ එකම හැඩයෙන් වුවද ප්‍රමාණය වෙනස් විය හැක.",
+            "explanationEn": "AAA is not a congruence case; the triangles can be the same shape but different sizes.",
+            "learningOutcome": "Identify conditions for congruence"
+        },
+        {
+            "key": "g10-ch05-q06",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "අංගසම ත්‍රිකෝණවල අනුරූප කෝණ සමාන වේ.",
+            "promptEn": "Corresponding angles of congruent triangles are equal.",
+            "correct": 0,
+            "explanation": "අංගසම ත්‍රිකෝණවල සියලු අනුරූප අංග සමාන වේ.",
+            "explanationEn": "All corresponding parts of congruent triangles are equal.",
+            "learningOutcome": "Recognize congruence"
+        },
+        {
+            "key": "g10-ch05-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "△ABC ≡ △PQR හා AB = 6 cm නම් PQ කීයද? (cm)",
+            "promptEn": "△ABC ≡ △PQR and AB = 6 cm. Find PQ. (cm)",
+            "answer": "6",
+            "explanation": "අංගසම ත්‍රිකෝණවල අනුරූප පාද සමාන වේ.",
+            "explanationEn": "Corresponding sides of congruent triangles are equal.",
+            "learningOutcome": "Use congruence"
+        },
+        {
+            "key": "g10-ch05-q08",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "△ABC ≡ △PQR හා ∠B = 70° නම් ∠Q අංශක කීයද?",
+            "promptEn": "△ABC ≡ △PQR and ∠B = 70°. Find ∠Q.",
+            "answer": "70",
+            "explanation": "∠B හා ∠Q අනුරූප කෝණ ය.",
+            "explanationEn": "∠B and ∠Q are corresponding angles.",
+            "learningOutcome": "Use congruence"
+        },
+        {
+            "key": "g10-ch05-q09",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "△ABC ≡ △DEF, ∠A = 50° හා ∠B = 60° නම් ∠F අංශක කීයද?",
+            "promptEn": "△ABC ≡ △DEF, ∠A = 50° and ∠B = 60°. Find ∠F.",
+            "answer": "70",
+            "explanation": "∠C = 180 − 110 = 70°. ∠F = ∠C.",
+            "explanationEn": "∠C = 180 − 110 = 70° and ∠F = ∠C.",
+            "learningOutcome": "Use congruence"
+        },
+        {
+            "key": "g10-ch05-q10",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "ත්‍රිකෝණ දෙකක කෝණ දෙකක් හා එක් අනුරූප පාදයක් සමාන නම් අංගසම වන අවස්ථාව කුමක්ද?",
+            "promptEn": "If two angles and one corresponding side of two triangles are equal, which case applies?",
+            "options": [
+                "කෝ.කෝ.පා. (AAS)",
+                "පා.පා.පා. (SSS)",
+                "පා.කෝ.පා. (SAS)",
+                "ක.පා. (RHS)"
+            ],
+            "optionsEn": [
+                "AAS",
+                "SSS",
+                "SAS",
+                "RHS"
+            ],
+            "correct": 0,
+            "explanation": "කෝණ දෙකක් හා අනුරූප පාදයක් → කෝ.කෝ.පා.",
+            "explanationEn": "Two angles and a corresponding side give AAS.",
+            "learningOutcome": "Identify conditions for congruence"
+        },
+        {
+            "key": "g10-ch05-q11",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "පා.පා.කෝ. (පාද දෙකක් හා අන්තර්ගත නොවන කෝණයක්) සෑම විටම අංගසාම්‍යය සහතික කරයි.",
+            "promptEn": "SSA (two sides and a non-included angle) always guarantees congruence.",
+            "correct": 1,
+            "explanation": "පා.පා.කෝ. අංගසාම්‍ය අවස්ථාවක් නොවේ (ඍජුකෝණී ත්‍රිකෝණ හැර).",
+            "explanationEn": "SSA is not a congruence case (except the right-angle RHS case).",
+            "learningOutcome": "Identify conditions for congruence"
+        },
+        {
+            "key": "g10-ch05-q12",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ABCD සමාන්තරාස්‍රයේ විකර්ණය AC මඟින් △ABC හා △CDA සෑදේ. AB = 8 cm නම් CD කීයද? (cm)",
+            "promptEn": "Diagonal AC of parallelogram ABCD forms triangles ABC and CDA. If AB = 8 cm, find CD. (cm)",
+            "answer": "8",
+            "explanation": "△ABC ≡ △CDA (පා.පා.පා. / කෝ.පා.කෝ.), එබැවින් CD = AB.",
+            "explanationEn": "△ABC ≡ △CDA, so CD = AB.",
+            "learningOutcome": "Prove riders using congruence"
+        },
+        {
+            "key": "g10-ch05-q13",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "AB = AC වන ABC ත්‍රිකෝණයේ, A සිට BC හි මධ්‍ය ලක්ෂ්‍යය D ට ඇඳි රේඛාවෙන් සෑදෙන △ABD හා △ACD අංගසම වන්නේ කුමන අවස්ථාවෙන්ද?",
+            "promptEn": "In triangle ABC with AB = AC, D is the midpoint of BC. Triangles ABD and ACD are congruent by which case?",
+            "options": [
+                "පා.පා.පා. (SSS)",
+                "කෝ.කෝ.කෝ. (AAA)",
+                "ක.පා. පමණි",
+                "අංගසම නොවේ"
+            ],
+            "optionsEn": [
+                "SSS",
+                "AAA",
+                "Only RHS",
+                "Not congruent"
+            ],
+            "correct": 0,
+            "explanation": "AB = AC, BD = DC, AD පොදුයි → පා.පා.පා.",
+            "explanationEn": "AB = AC, BD = DC and AD is common: SSS.",
+            "learningOutcome": "Prove riders using congruence"
+        },
+        {
+            "key": "g10-ch05-q14",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "ත්‍රිකෝණ දෙකක් අංගසම නම් ඒවායේ වර්ගඵල සමාන වේ.",
+            "promptEn": "If two triangles are congruent, their areas are equal.",
+            "correct": 0,
+            "explanation": "හැඩය හා ප්‍රමාණය සමාන නිසා වර්ගඵලය ද සමාන ය.",
+            "explanationEn": "Same shape and size means the same area.",
+            "learningOutcome": "Recognize congruence"
+        },
+        {
+            "key": "g10-ch05-q15",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "△XYZ ≡ △LMN හා YZ = 9 cm නම් MN කීයද? (cm)",
+            "promptEn": "△XYZ ≡ △LMN and YZ = 9 cm. Find MN. (cm)",
+            "answer": "9",
+            "explanation": "YZ හා MN අනුරූප පාද ය.",
+            "explanationEn": "YZ and MN are corresponding sides.",
+            "learningOutcome": "Use congruence"
+        },
+        {
+            "key": "g10-ch05-g001",
+            "generated": true,
+            "topic": "congruence",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද තුනම සමානයි — අංගසම අවස්ථාව?",
+            "promptEn": "All three sides equal: which congruence case?",
+            "options": [
+                "AAS",
+                "RHS",
+                "SSS",
+                "SAS"
+            ],
+            "optionsEn": [
+                "AAS",
+                "RHS",
+                "SSS",
+                "SAS"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: SSS",
+            "explanationEn": "Correct answer: SSS",
+            "learningOutcome": "Congruence of Triangles: practice (congruence)"
+        },
+        {
+            "key": "g10-ch05-g002",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 55° + 70°",
+            "promptEn": "Exterior angle opposite 55° and 70°?",
+            "options": [
+                "135°",
+                "126°",
+                "125°",
+                "123°"
+            ],
+            "optionsEn": [
+                "135°",
+                "126°",
+                "125°",
+                "123°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 125°",
+            "explanationEn": "Correct answer: 125°",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        },
+        {
+            "key": "g10-ch05-g003",
+            "generated": true,
+            "topic": "congruence",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ΔABC ≡ ΔPQR, AB = 12 cm. PQ = ?",
+            "promptEn": "ΔABC ≡ ΔPQR and AB = 12 cm. PQ = ?",
+            "options": [
+                "15 cm",
+                "10 cm",
+                "13 cm",
+                "12 cm"
+            ],
+            "optionsEn": [
+                "15 cm",
+                "10 cm",
+                "13 cm",
+                "12 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 12 cm",
+            "explanationEn": "Correct answer: 12 cm",
+            "learningOutcome": "Congruence of Triangles: practice (congruence)"
+        },
+        {
+            "key": "g10-ch05-g004",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද තුනම සමාන ත්‍රිකෝණය",
+            "promptEn": "A triangle with three equal sides",
+            "options": [
+                "සමද්විපාද",
+                "විෂමපාද",
+                "සෘජුකෝණී",
+                "සමපාද"
+            ],
+            "optionsEn": [
+                "isosceles",
+                "scalene",
+                "right-angled",
+                "equilateral"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: සමපාද",
+            "explanationEn": "Correct answer: equilateral",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        },
+        {
+            "key": "g10-ch05-g005",
+            "generated": true,
+            "topic": "congruence",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කෝණ දෙකක් හා අනුරූප පාදයක් සමානයි — අංගසම අවස්ථාව?",
+            "promptEn": "Two angles and a corresponding side equal: which congruence case?",
+            "options": [
+                "RHS",
+                "SAS",
+                "AAS",
+                "SSS"
+            ],
+            "optionsEn": [
+                "RHS",
+                "SAS",
+                "AAS",
+                "SSS"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: AAS",
+            "explanationEn": "Correct answer: AAS",
+            "learningOutcome": "Congruence of Triangles: practice (congruence)"
+        },
+        {
+            "key": "g10-ch05-g006",
+            "generated": true,
+            "topic": "congruence",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ΔABC ≡ ΔPQR, AB = 11 cm. PQ = ?",
+            "promptEn": "ΔABC ≡ ΔPQR and AB = 11 cm. PQ = ?",
+            "options": [
+                "14 cm",
+                "12 cm",
+                "9 cm",
+                "11 cm"
+            ],
+            "optionsEn": [
+                "14 cm",
+                "12 cm",
+                "9 cm",
+                "11 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 11 cm",
+            "explanationEn": "Correct answer: 11 cm",
+            "learningOutcome": "Congruence of Triangles: practice (congruence)"
+        },
+        {
+            "key": "g10-ch05-g007",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 45°, 38°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 45° and 38°. Third angle?",
+            "options": [
+                "98°",
+                "107°",
+                "97°",
+                "95°"
+            ],
+            "optionsEn": [
+                "98°",
+                "107°",
+                "97°",
+                "95°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 97°",
+            "explanationEn": "Correct answer: 97°",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        },
+        {
+            "key": "g10-ch05-g008",
+            "generated": true,
+            "topic": "congruence",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ΔABC ≡ ΔPQR, AB = 13 cm. PQ = ?",
+            "promptEn": "ΔABC ≡ ΔPQR and AB = 13 cm. PQ = ?",
+            "options": [
+                "16 cm",
+                "13 cm",
+                "11 cm",
+                "14 cm"
+            ],
+            "optionsEn": [
+                "16 cm",
+                "13 cm",
+                "11 cm",
+                "14 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 13 cm",
+            "explanationEn": "Correct answer: 13 cm",
+            "learningOutcome": "Congruence of Triangles: practice (congruence)"
+        },
+        {
+            "key": "g10-ch05-g009",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 50°, 32°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 50° and 32°. Third angle?",
+            "options": [
+                "96°",
+                "98°",
+                "99°",
+                "108°"
+            ],
+            "optionsEn": [
+                "96°",
+                "98°",
+                "99°",
+                "108°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 98°",
+            "explanationEn": "Correct answer: 98°",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        },
+        {
+            "key": "g10-ch05-g010",
+            "generated": true,
+            "topic": "congruence",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද දෙකක් හා අතර කෝණය සමානයි — අංගසම අවස්ථාව?",
+            "promptEn": "Two sides and the included angle equal: which congruence case?",
+            "options": [
+                "RHS",
+                "SSS",
+                "SAS",
+                "AAS"
+            ],
+            "optionsEn": [
+                "RHS",
+                "SSS",
+                "SAS",
+                "AAS"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: SAS",
+            "explanationEn": "Correct answer: SAS",
+            "learningOutcome": "Congruence of Triangles: practice (congruence)"
+        },
+        {
+            "key": "g10-ch05-g011",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 61° + 72°",
+            "promptEn": "Exterior angle opposite 61° and 72°?",
+            "options": [
+                "131°",
+                "133°",
+                "134°",
+                "143°"
+            ],
+            "optionsEn": [
+                "131°",
+                "133°",
+                "134°",
+                "143°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 133°",
+            "explanationEn": "Correct answer: 133°",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        },
+        {
+            "key": "g10-ch05-g012",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 49° + 51°",
+            "promptEn": "Exterior angle opposite 49° and 51°?",
+            "options": [
+                "110°",
+                "98°",
+                "100°",
+                "101°"
+            ],
+            "optionsEn": [
+                "110°",
+                "98°",
+                "100°",
+                "101°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 100°",
+            "explanationEn": "Correct answer: 100°",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        },
+        {
+            "key": "g10-ch05-g013",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 43°, 66°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 43° and 66°. Third angle?",
+            "options": [
+                "72°",
+                "69°",
+                "81°",
+                "71°"
+            ],
+            "optionsEn": [
+                "72°",
+                "69°",
+                "81°",
+                "71°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 71°",
+            "explanationEn": "Correct answer: 71°",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        },
+        {
+            "key": "g10-ch05-g014",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 61°, 73°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 61° and 73°. Third angle?",
+            "options": [
+                "56°",
+                "46°",
+                "47°",
+                "44°"
+            ],
+            "optionsEn": [
+                "56°",
+                "46°",
+                "47°",
+                "44°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 46°",
+            "explanationEn": "Correct answer: 46°",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        },
+        {
+            "key": "g10-ch05-g015",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 77°, 43°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 77° and 43°. Third angle?",
+            "options": [
+                "70°",
+                "58°",
+                "60°",
+                "61°"
+            ],
+            "optionsEn": [
+                "70°",
+                "58°",
+                "60°",
+                "61°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 60°",
+            "explanationEn": "Correct answer: 60°",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        },
+        {
+            "key": "g10-ch05-g016",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 43°, 55°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 43° and 55°. Third angle?",
+            "options": [
+                "83°",
+                "80°",
+                "82°",
+                "92°"
+            ],
+            "optionsEn": [
+                "83°",
+                "80°",
+                "82°",
+                "92°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 82°",
+            "explanationEn": "Correct answer: 82°",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        },
+        {
+            "key": "g10-ch05-g017",
+            "generated": true,
+            "topic": "congruence",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ΔABC ≡ ΔPQR, AB = 7 cm. PQ = ?",
+            "promptEn": "ΔABC ≡ ΔPQR and AB = 7 cm. PQ = ?",
+            "options": [
+                "5 cm",
+                "8 cm",
+                "7 cm",
+                "10 cm"
+            ],
+            "optionsEn": [
+                "5 cm",
+                "8 cm",
+                "7 cm",
+                "10 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 7 cm",
+            "explanationEn": "Correct answer: 7 cm",
+            "learningOutcome": "Congruence of Triangles: practice (congruence)"
+        },
+        {
+            "key": "g10-ch05-g018",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 79° + 34°",
+            "promptEn": "Exterior angle opposite 79° and 34°?",
+            "options": [
+                "114°",
+                "113°",
+                "123°",
+                "111°"
+            ],
+            "optionsEn": [
+                "114°",
+                "113°",
+                "123°",
+                "111°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 113°",
+            "explanationEn": "Correct answer: 113°",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        },
+        {
+            "key": "g10-ch05-g019",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 63° + 71°",
+            "promptEn": "Exterior angle opposite 63° and 71°?",
+            "options": [
+                "132°",
+                "134°",
+                "135°",
+                "144°"
+            ],
+            "optionsEn": [
+                "132°",
+                "134°",
+                "135°",
+                "144°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 134°",
+            "explanationEn": "Correct answer: 134°",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        },
+        {
+            "key": "g10-ch05-g020",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 67° + 57°",
+            "promptEn": "Exterior angle opposite 67° and 57°?",
+            "options": [
+                "122°",
+                "125°",
+                "124°",
+                "134°"
+            ],
+            "optionsEn": [
+                "122°",
+                "125°",
+                "124°",
+                "134°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 124°",
+            "explanationEn": "Correct answer: 124°",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        },
+        {
+            "key": "g10-ch05-g021",
+            "generated": true,
+            "topic": "congruence",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සෘජුකෝණී: කර්ණය හා පාදයක් සමානයි — අංගසම අවස්ථාව?",
+            "promptEn": "Right triangles: hypotenuse and one side equal: which congruence case?",
+            "options": [
+                "SAS",
+                "RHS",
+                "AAS",
+                "SSS"
+            ],
+            "optionsEn": [
+                "SAS",
+                "RHS",
+                "AAS",
+                "SSS"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: RHS",
+            "explanationEn": "Correct answer: RHS",
+            "learningOutcome": "Congruence of Triangles: practice (congruence)"
+        },
+        {
+            "key": "g10-ch05-g022",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 36°, 44°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 36° and 44°. Third angle?",
+            "options": [
+                "110°",
+                "98°",
+                "101°",
+                "100°"
+            ],
+            "optionsEn": [
+                "110°",
+                "98°",
+                "101°",
+                "100°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 100°",
+            "explanationEn": "Correct answer: 100°",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        },
+        {
+            "key": "g10-ch05-g023",
+            "generated": true,
+            "topic": "congruence",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ΔABC ≡ ΔPQR, AB = 10 cm. PQ = ?",
+            "promptEn": "ΔABC ≡ ΔPQR and AB = 10 cm. PQ = ?",
+            "options": [
+                "8 cm",
+                "11 cm",
+                "10 cm",
+                "13 cm"
+            ],
+            "optionsEn": [
+                "8 cm",
+                "11 cm",
+                "10 cm",
+                "13 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10 cm",
+            "explanationEn": "Correct answer: 10 cm",
+            "learningOutcome": "Congruence of Triangles: practice (congruence)"
+        },
+        {
+            "key": "g10-ch05-g024",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 74° + 65°",
+            "promptEn": "Exterior angle opposite 74° and 65°?",
+            "options": [
+                "137°",
+                "139°",
+                "149°",
+                "140°"
+            ],
+            "optionsEn": [
+                "137°",
+                "139°",
+                "149°",
+                "140°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 139°",
+            "explanationEn": "Correct answer: 139°",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        },
+        {
+            "key": "g10-ch05-g025",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 39° + 60°",
+            "promptEn": "Exterior angle opposite 39° and 60°?",
+            "options": [
+                "109°",
+                "100°",
+                "97°",
+                "99°"
+            ],
+            "optionsEn": [
+                "109°",
+                "100°",
+                "97°",
+                "99°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 99°",
+            "explanationEn": "Correct answer: 99°",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        },
+        {
+            "key": "g10-ch05-g026",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 67° + 71°",
+            "promptEn": "Exterior angle opposite 67° and 71°?",
+            "options": [
+                "138°",
+                "148°",
+                "139°",
+                "136°"
+            ],
+            "optionsEn": [
+                "138°",
+                "148°",
+                "139°",
+                "136°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 138°",
+            "explanationEn": "Correct answer: 138°",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        },
+        {
+            "key": "g10-ch05-g027",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 72° + 80°",
+            "promptEn": "Exterior angle opposite 72° and 80°?",
+            "options": [
+                "162°",
+                "152°",
+                "153°",
+                "150°"
+            ],
+            "optionsEn": [
+                "162°",
+                "152°",
+                "153°",
+                "150°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 152°",
+            "explanationEn": "Correct answer: 152°",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        },
+        {
+            "key": "g10-ch05-g028",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 51°, 34°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 51° and 34°. Third angle?",
+            "options": [
+                "93°",
+                "105°",
+                "96°",
+                "95°"
+            ],
+            "optionsEn": [
+                "93°",
+                "105°",
+                "96°",
+                "95°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 95°",
+            "explanationEn": "Correct answer: 95°",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        },
+        {
+            "key": "g10-ch05-g029",
+            "generated": true,
+            "topic": "congruence",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ΔABC ≡ ΔPQR, AB = 8 cm. PQ = ?",
+            "promptEn": "ΔABC ≡ ΔPQR and AB = 8 cm. PQ = ?",
+            "options": [
+                "8 cm",
+                "11 cm",
+                "6 cm",
+                "9 cm"
+            ],
+            "optionsEn": [
+                "8 cm",
+                "11 cm",
+                "6 cm",
+                "9 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8 cm",
+            "explanationEn": "Correct answer: 8 cm",
+            "learningOutcome": "Congruence of Triangles: practice (congruence)"
+        },
+        {
+            "key": "g10-ch05-g030",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 39° + 23°",
+            "promptEn": "Exterior angle opposite 39° and 23°?",
+            "options": [
+                "60°",
+                "72°",
+                "63°",
+                "62°"
+            ],
+            "optionsEn": [
+                "60°",
+                "72°",
+                "63°",
+                "62°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 62°",
+            "explanationEn": "Correct answer: 62°",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        },
+        {
+            "key": "g10-ch05-g031",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 80°, 39°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 80° and 39°. Third angle?",
+            "options": [
+                "59°",
+                "62°",
+                "71°",
+                "61°"
+            ],
+            "optionsEn": [
+                "59°",
+                "62°",
+                "71°",
+                "61°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 61°",
+            "explanationEn": "Correct answer: 61°",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        },
+        {
+            "key": "g10-ch05-g032",
+            "generated": true,
+            "topic": "congruence",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ΔABC ≡ ΔPQR, AB = 3 cm. PQ = ?",
+            "promptEn": "ΔABC ≡ ΔPQR and AB = 3 cm. PQ = ?",
+            "options": [
+                "1 cm",
+                "6 cm",
+                "3 cm",
+                "4 cm"
+            ],
+            "optionsEn": [
+                "1 cm",
+                "6 cm",
+                "3 cm",
+                "4 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3 cm",
+            "explanationEn": "Correct answer: 3 cm",
+            "learningOutcome": "Congruence of Triangles: practice (congruence)"
+        },
+        {
+            "key": "g10-ch05-g033",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 34° + 40°",
+            "promptEn": "Exterior angle opposite 34° and 40°?",
+            "options": [
+                "75°",
+                "74°",
+                "72°",
+                "84°"
+            ],
+            "optionsEn": [
+                "75°",
+                "74°",
+                "72°",
+                "84°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 74°",
+            "explanationEn": "Correct answer: 74°",
+            "learningOutcome": "Congruence of Triangles: practice (triangles)"
+        }
+    ]
 }

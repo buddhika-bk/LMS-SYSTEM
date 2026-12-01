@@ -1,247 +1,1072 @@
 {
- "number": 25,
- "part": 2,
- "title": "වර්ගඵලය",
- "titleEn": "Area",
- "outcomes": [
-  "පෘෂ්ඨයක් මඟින් වසා ගන්නා ඉඩ ප්‍රමාණය එහි වර්ගඵලය ලෙස හඳුනා ගැනීම",
-  "අත්තනෝමතික ඒකක භාවිතයෙන් වර්ගඵලය මැනීම",
-  "cm² වර්ගඵලය මනින ඒකකයක් ලෙස හඳුනා ගැනීම",
-  "1 cm × 1 cm සමචතුරස්‍ර දැලක් භාවිතයෙන් සමචතුරස්‍ර හා ඍජුකෝණාස්‍රවල වර්ගඵලය මැනීම",
-  "දී ඇති වර්ගඵලයක් ඇති රූප 1 cm² සමචතුරස්‍ර තහඩු භාවිතයෙන් නිර්මාණය කිරීම"
- ],
- "outcomesEn": [
-  "Identify the amount of space occupied by a surface as its area",
-  "Measure the area using arbitrary units",
-  "Recognize cm² as a unit of measurement of area",
-  "Measure the areas of squares and rectangles using a 1 cm × 1 cm square grid",
-  "Create figures of a given area using 1 cm² square laminas"
- ],
- "questions": [
-  {
-   "key": "g6-ch25-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "වර්ගඵලය යනු කුමක්ද?",
-   "promptEn": "What is area?",
-   "options": [
-    "පෘෂ්ඨයක් වසා ගන්නා ඉඩ ප්‍රමාණය",
-    "රූපයක මායිම වටා ඇති දිග",
-    "වස්තුවක බර",
-    "රූපයක පාද ගණන"
-   ],
-   "optionsEn": [
-    "The amount of space a surface covers",
-    "The length around a figure",
-    "The weight of an object",
-    "The number of sides of a figure"
-   ],
-   "correct": 0,
-   "explanation": "පෘෂ්ඨයක් මඟින් වසා ගන්නා ඉඩ ප්‍රමාණය වර්ගඵලයයි. මායිම වටා දිග පරිමිතියයි.",
-   "explanationEn": "The space a surface covers is its area. The length around it is the perimeter.",
-   "learningOutcome": "Understand what area is"
-  },
-  {
-   "key": "g6-ch25-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "වර්ගඵලය මනින ඒකකයක් කුමක්ද?",
-   "promptEn": "Which is a unit of area?",
-   "options": [
-    "cm²",
-    "cm",
-    "kg",
-    "ml"
-   ],
-   "optionsEn": [
-    "cm²",
-    "cm",
-    "kg",
-    "ml"
-   ],
-   "correct": 0,
-   "explanation": "cm² (වර්ග සෙන්ටිමීටරය) වර්ගඵලය මනින ඒකකයකි.",
-   "explanationEn": "cm² (square centimetre) is a unit of area.",
-   "learningOutcome": "Recognize cm² as a unit of area"
-  },
-  {
-   "key": "g6-ch25-q03",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "1 cm × 1 cm සමචතුරස්‍රයක වර්ගඵලය කීයද? (cm² වලින්)",
-   "promptEn": "What is the area of a 1 cm × 1 cm square in cm²?",
-   "answer": "1",
-   "explanation": "පාදයක දිග 1 cm වන සමචතුරස්‍රයක වර්ගඵලය 1 cm² යි.",
-   "explanationEn": "A square with 1 cm sides has an area of 1 cm².",
-   "learningOutcome": "Recognize cm² as a unit of area"
-  },
-  {
-   "key": "g6-ch25-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "දිග 4 cm හා පළල 3 cm වන ඍජුකෝණාස්‍රයක් 1 cm × 1 cm කොටු දැලක ඇඳ ඇත. එය වසා ගන්නා කොටු ගණන කීයද?",
-   "promptEn": "A rectangle 4 cm long and 3 cm wide is drawn on a 1 cm × 1 cm grid. How many squares does it cover?",
-   "answer": "12",
-   "explanation": "කොටු පේළි 3 ක් ද එක් පේළියක කොටු 4 ක් ද ඇත. 3 × 4 = 12.",
-   "explanationEn": "There are 3 rows of 4 squares. 3 × 4 = 12.",
-   "learningOutcome": "Measure area using a square grid"
-  },
-  {
-   "key": "g6-ch25-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "පාදයක දිග 5 cm වන සමචතුරස්‍රයක් 1 cm × 1 cm කොටු දැලක ඇඳ ඇත. එහි වර්ගඵලය කීයද? (cm² වලින්)",
-   "promptEn": "A square with 5 cm sides is drawn on a 1 cm × 1 cm grid. What is its area in cm²?",
-   "answer": "25",
-   "explanation": "කොටු පේළි 5 ක් ද එක් පේළියක කොටු 5 ක් ද ඇත. 5 × 5 = 25 cm².",
-   "explanationEn": "There are 5 rows of 5 squares. 5 × 5 = 25 cm².",
-   "learningOutcome": "Measure the area of a square using a grid"
-  },
-  {
-   "key": "g6-ch25-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "දිග 6 cm හා පළල 2 cm වන ඍජුකෝණාස්‍රයක වර්ගඵලය කීයද? (cm² වලින්)",
-   "promptEn": "What is the area of a rectangle 6 cm long and 2 cm wide, in cm²?",
-   "answer": "12",
-   "explanation": "කොටු පේළි 2 ක් ද එක් පේළියක කොටු 6 ක් ද: 2 × 6 = 12 cm².",
-   "explanationEn": "2 rows of 6 squares: 2 × 6 = 12 cm².",
-   "learningOutcome": "Measure the area of a rectangle using a grid"
-  },
-  {
-   "key": "g6-ch25-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "1 cm² සමචතුරස්‍ර තහඩු 10 ක් භාවිතයෙන් සෑදූ රූපයක වර්ගඵලය කීයද? (cm² වලින්)",
-   "promptEn": "A figure is made from 10 square laminas of 1 cm² each. What is its area in cm²?",
-   "answer": "10",
-   "explanation": "එක් තහඩුවක් 1 cm² නිසා 10 × 1 = 10 cm².",
-   "explanationEn": "Each lamina is 1 cm², so 10 × 1 = 10 cm².",
-   "learningOutcome": "Create figures of a given area"
-  },
-  {
-   "key": "g6-ch25-q08",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "වර්ගඵලය වැඩි පෘෂ්ඨයක් වැඩි ඉඩක් වසා ගනී.",
-   "promptEn": "A surface with a larger area covers more space.",
-   "correct": 0,
-   "explanation": "වර්ගඵලය මඟින් පෘෂ්ඨයක් වසා ගන්නා ඉඩ මනී.",
-   "explanationEn": "Area measures how much space a surface covers.",
-   "learningOutcome": "Understand what area is"
-  },
-  {
-   "key": "g6-ch25-q09",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "දිග 4 cm හා පළල 2 cm වන ඍජුකෝණාස්‍රයක හා දිග 8 cm හා පළල 1 cm වන ඍජුකෝණාස්‍රයක වර්ගඵල සමාන වේ.",
-   "promptEn": "A rectangle 4 cm by 2 cm and a rectangle 8 cm by 1 cm have the same area.",
-   "correct": 0,
-   "explanation": "4 × 2 = 8 cm² හා 8 × 1 = 8 cm².",
-   "explanationEn": "4 × 2 = 8 cm² and 8 × 1 = 8 cm².",
-   "learningOutcome": "Compare areas"
-  },
-  {
-   "key": "g6-ch25-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "සමාන වර්ගඵලයක් ඇති රූප දෙකක හැඩය සෑම විටම සමාන විය යුතුය.",
-   "promptEn": "Two figures with the same area must always have the same shape.",
-   "correct": 1,
-   "explanation": "1 cm² තහඩු 6 කින් 2 × 3 ඍජුකෝණාස්‍රයක් හෝ 1 × 6 ඍජුකෝණාස්‍රයක් වැනි වෙනස් හැඩ සෑදිය හැක.",
-   "explanationEn": "6 laminas of 1 cm² can make a 2 × 3 rectangle or a 1 × 6 rectangle, which are different shapes.",
-   "learningOutcome": "Create figures of a given area"
-  },
-  {
-   "key": "g6-ch25-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "මේසයක මතුපිට වර්ගඵලය අත්තනෝමතික ඒකකවලින් මැනීමට සුදුසු වන්නේ කුමක්ද?",
-   "promptEn": "Which can be used as an arbitrary unit to measure the area of a table top?",
-   "options": [
-    "එක සමාන පොත් කවර",
-    "පැන්සලක දිග",
-    "ලීටර් බෝතලයක්",
-    "කිලෝග්‍රෑම් බරක්"
-   ],
-   "optionsEn": [
-    "Equal book covers",
-    "The length of a pencil",
-    "A litre bottle",
-    "A kilogram weight"
-   ],
-   "correct": 0,
-   "explanation": "එක සමාන පැතලි පෘෂ්ඨ (පොත් කවර) කීයක් අවශ්‍යදැයි ගණන් කර වර්ගඵලය මැනිය හැක.",
-   "explanationEn": "You can count how many equal flat surfaces (book covers) cover it to measure its area.",
-   "learningOutcome": "Measure area using arbitrary units"
-  },
-  {
-   "key": "g6-ch25-q12",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "12 cm² වර්ගඵලයක් ඇති ඍජුකෝණාස්‍රයක මිනුම් විය හැක්කේ කුමක්ද?",
-   "promptEn": "Which could be the measurements of a rectangle with an area of 12 cm²?",
-   "options": [
-    "3 cm × 4 cm",
-    "6 cm × 6 cm",
-    "2 cm × 5 cm",
-    "10 cm × 2 cm"
-   ],
-   "optionsEn": [
-    "3 cm × 4 cm",
-    "6 cm × 6 cm",
-    "2 cm × 5 cm",
-    "10 cm × 2 cm"
-   ],
-   "correct": 0,
-   "explanation": "3 × 4 = 12. අනෙක් ඒවා 36, 10, 20 වේ.",
-   "explanationEn": "3 × 4 = 12. The others give 36, 10 and 20.",
-   "learningOutcome": "Create figures of a given area"
-  },
-  {
-   "key": "g6-ch25-q13",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "පාදයක දිග 3 cm වන සමචතුරස්‍ර දෙකක මුළු වර්ගඵලය කීයද? (cm² වලින්)",
-   "promptEn": "What is the total area of two squares each with 3 cm sides, in cm²?",
-   "answer": "18",
-   "explanation": "එක් සමචතුරස්‍රයක් 3 × 3 = 9 cm². දෙකක් 9 + 9 = 18 cm².",
-   "explanationEn": "One square is 3 × 3 = 9 cm², so two are 9 + 9 = 18 cm².",
-   "learningOutcome": "Measure the area of squares"
-  },
-  {
-   "key": "g6-ch25-q14",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "දිග 5 cm හා පළල 4 cm වන ඍජුකෝණාස්‍රයකින් 1 cm² කොටු 6 ක් කපා ඉවත් කළේය. ඉතිරි කොටසේ වර්ගඵලය කීයද? (cm² වලින්)",
-   "promptEn": "6 squares of 1 cm² are cut out of a rectangle 5 cm by 4 cm. What is the area of the remaining part in cm²?",
-   "answer": "14",
-   "explanation": "5 × 4 = 20 cm². 20 − 6 = 14 cm².",
-   "explanationEn": "5 × 4 = 20 cm², and 20 − 6 = 14 cm².",
-   "learningOutcome": "Measure area using a square grid"
-  },
-  {
-   "key": "g6-ch25-q15",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "වර්ගඵලය 9 cm² වන සමචතුරස්‍රයක පාදයක දිග කීයද?",
-   "promptEn": "A square has an area of 9 cm². How long is one side?",
-   "options": [
-    "3 cm",
-    "9 cm",
-    "4.5 cm",
-    "81 cm"
-   ],
-   "optionsEn": [
-    "3 cm",
-    "9 cm",
-    "4.5 cm",
-    "81 cm"
-   ],
-   "correct": 0,
-   "explanation": "3 × 3 = 9 නිසා පාදයක දිග 3 cm.",
-   "explanationEn": "3 × 3 = 9, so each side is 3 cm.",
-   "learningOutcome": "Measure the area of a square"
-  }
- ]
+    "number": 25,
+    "part": 2,
+    "title": "වර්ගඵලය",
+    "titleEn": "Area",
+    "outcomes": [
+        "පෘෂ්ඨයක් මඟින් වසා ගන්නා ඉඩ ප්‍රමාණය එහි වර්ගඵලය ලෙස හඳුනා ගැනීම",
+        "අත්තනෝමතික ඒකක භාවිතයෙන් වර්ගඵලය මැනීම",
+        "cm² වර්ගඵලය මනින ඒකකයක් ලෙස හඳුනා ගැනීම",
+        "1 cm × 1 cm සමචතුරස්‍ර දැලක් භාවිතයෙන් සමචතුරස්‍ර හා ඍජුකෝණාස්‍රවල වර්ගඵලය මැනීම",
+        "දී ඇති වර්ගඵලයක් ඇති රූප 1 cm² සමචතුරස්‍ර තහඩු භාවිතයෙන් නිර්මාණය කිරීම"
+    ],
+    "outcomesEn": [
+        "Identify the amount of space occupied by a surface as its area",
+        "Measure the area using arbitrary units",
+        "Recognize cm² as a unit of measurement of area",
+        "Measure the areas of squares and rectangles using a 1 cm × 1 cm square grid",
+        "Create figures of a given area using 1 cm² square laminas"
+    ],
+    "questions": [
+        {
+            "key": "g6-ch25-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "වර්ගඵලය යනු කුමක්ද?",
+            "promptEn": "What is area?",
+            "options": [
+                "පෘෂ්ඨයක් වසා ගන්නා ඉඩ ප්‍රමාණය",
+                "රූපයක මායිම වටා ඇති දිග",
+                "වස්තුවක බර",
+                "රූපයක පාද ගණන"
+            ],
+            "optionsEn": [
+                "The amount of space a surface covers",
+                "The length around a figure",
+                "The weight of an object",
+                "The number of sides of a figure"
+            ],
+            "correct": 0,
+            "explanation": "පෘෂ්ඨයක් මඟින් වසා ගන්නා ඉඩ ප්‍රමාණය වර්ගඵලයයි. මායිම වටා දිග පරිමිතියයි.",
+            "explanationEn": "The space a surface covers is its area. The length around it is the perimeter.",
+            "learningOutcome": "Understand what area is"
+        },
+        {
+            "key": "g6-ch25-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "වර්ගඵලය මනින ඒකකයක් කුමක්ද?",
+            "promptEn": "Which is a unit of area?",
+            "options": [
+                "cm²",
+                "cm",
+                "kg",
+                "ml"
+            ],
+            "optionsEn": [
+                "cm²",
+                "cm",
+                "kg",
+                "ml"
+            ],
+            "correct": 0,
+            "explanation": "cm² (වර්ග සෙන්ටිමීටරය) වර්ගඵලය මනින ඒකකයකි.",
+            "explanationEn": "cm² (square centimetre) is a unit of area.",
+            "learningOutcome": "Recognize cm² as a unit of area"
+        },
+        {
+            "key": "g6-ch25-q03",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "1 cm × 1 cm සමචතුරස්‍රයක වර්ගඵලය කීයද? (cm² වලින්)",
+            "promptEn": "What is the area of a 1 cm × 1 cm square in cm²?",
+            "answer": "1",
+            "explanation": "පාදයක දිග 1 cm වන සමචතුරස්‍රයක වර්ගඵලය 1 cm² යි.",
+            "explanationEn": "A square with 1 cm sides has an area of 1 cm².",
+            "learningOutcome": "Recognize cm² as a unit of area"
+        },
+        {
+            "key": "g6-ch25-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "දිග 4 cm හා පළල 3 cm වන ඍජුකෝණාස්‍රයක් 1 cm × 1 cm කොටු දැලක ඇඳ ඇත. එය වසා ගන්නා කොටු ගණන කීයද?",
+            "promptEn": "A rectangle 4 cm long and 3 cm wide is drawn on a 1 cm × 1 cm grid. How many squares does it cover?",
+            "answer": "12",
+            "explanation": "කොටු පේළි 3 ක් ද එක් පේළියක කොටු 4 ක් ද ඇත. 3 × 4 = 12.",
+            "explanationEn": "There are 3 rows of 4 squares. 3 × 4 = 12.",
+            "learningOutcome": "Measure area using a square grid"
+        },
+        {
+            "key": "g6-ch25-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "පාදයක දිග 5 cm වන සමචතුරස්‍රයක් 1 cm × 1 cm කොටු දැලක ඇඳ ඇත. එහි වර්ගඵලය කීයද? (cm² වලින්)",
+            "promptEn": "A square with 5 cm sides is drawn on a 1 cm × 1 cm grid. What is its area in cm²?",
+            "answer": "25",
+            "explanation": "කොටු පේළි 5 ක් ද එක් පේළියක කොටු 5 ක් ද ඇත. 5 × 5 = 25 cm².",
+            "explanationEn": "There are 5 rows of 5 squares. 5 × 5 = 25 cm².",
+            "learningOutcome": "Measure the area of a square using a grid"
+        },
+        {
+            "key": "g6-ch25-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "දිග 6 cm හා පළල 2 cm වන ඍජුකෝණාස්‍රයක වර්ගඵලය කීයද? (cm² වලින්)",
+            "promptEn": "What is the area of a rectangle 6 cm long and 2 cm wide, in cm²?",
+            "answer": "12",
+            "explanation": "කොටු පේළි 2 ක් ද එක් පේළියක කොටු 6 ක් ද: 2 × 6 = 12 cm².",
+            "explanationEn": "2 rows of 6 squares: 2 × 6 = 12 cm².",
+            "learningOutcome": "Measure the area of a rectangle using a grid"
+        },
+        {
+            "key": "g6-ch25-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "1 cm² සමචතුරස්‍ර තහඩු 10 ක් භාවිතයෙන් සෑදූ රූපයක වර්ගඵලය කීයද? (cm² වලින්)",
+            "promptEn": "A figure is made from 10 square laminas of 1 cm² each. What is its area in cm²?",
+            "answer": "10",
+            "explanation": "එක් තහඩුවක් 1 cm² නිසා 10 × 1 = 10 cm².",
+            "explanationEn": "Each lamina is 1 cm², so 10 × 1 = 10 cm².",
+            "learningOutcome": "Create figures of a given area"
+        },
+        {
+            "key": "g6-ch25-q08",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "වර්ගඵලය වැඩි පෘෂ්ඨයක් වැඩි ඉඩක් වසා ගනී.",
+            "promptEn": "A surface with a larger area covers more space.",
+            "correct": 0,
+            "explanation": "වර්ගඵලය මඟින් පෘෂ්ඨයක් වසා ගන්නා ඉඩ මනී.",
+            "explanationEn": "Area measures how much space a surface covers.",
+            "learningOutcome": "Understand what area is"
+        },
+        {
+            "key": "g6-ch25-q09",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "දිග 4 cm හා පළල 2 cm වන ඍජුකෝණාස්‍රයක හා දිග 8 cm හා පළල 1 cm වන ඍජුකෝණාස්‍රයක වර්ගඵල සමාන වේ.",
+            "promptEn": "A rectangle 4 cm by 2 cm and a rectangle 8 cm by 1 cm have the same area.",
+            "correct": 0,
+            "explanation": "4 × 2 = 8 cm² හා 8 × 1 = 8 cm².",
+            "explanationEn": "4 × 2 = 8 cm² and 8 × 1 = 8 cm².",
+            "learningOutcome": "Compare areas"
+        },
+        {
+            "key": "g6-ch25-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "සමාන වර්ගඵලයක් ඇති රූප දෙකක හැඩය සෑම විටම සමාන විය යුතුය.",
+            "promptEn": "Two figures with the same area must always have the same shape.",
+            "correct": 1,
+            "explanation": "1 cm² තහඩු 6 කින් 2 × 3 ඍජුකෝණාස්‍රයක් හෝ 1 × 6 ඍජුකෝණාස්‍රයක් වැනි වෙනස් හැඩ සෑදිය හැක.",
+            "explanationEn": "6 laminas of 1 cm² can make a 2 × 3 rectangle or a 1 × 6 rectangle, which are different shapes.",
+            "learningOutcome": "Create figures of a given area"
+        },
+        {
+            "key": "g6-ch25-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මේසයක මතුපිට වර්ගඵලය අත්තනෝමතික ඒකකවලින් මැනීමට සුදුසු වන්නේ කුමක්ද?",
+            "promptEn": "Which can be used as an arbitrary unit to measure the area of a table top?",
+            "options": [
+                "එක සමාන පොත් කවර",
+                "පැන්සලක දිග",
+                "ලීටර් බෝතලයක්",
+                "කිලෝග්‍රෑම් බරක්"
+            ],
+            "optionsEn": [
+                "Equal book covers",
+                "The length of a pencil",
+                "A litre bottle",
+                "A kilogram weight"
+            ],
+            "correct": 0,
+            "explanation": "එක සමාන පැතලි පෘෂ්ඨ (පොත් කවර) කීයක් අවශ්‍යදැයි ගණන් කර වර්ගඵලය මැනිය හැක.",
+            "explanationEn": "You can count how many equal flat surfaces (book covers) cover it to measure its area.",
+            "learningOutcome": "Measure area using arbitrary units"
+        },
+        {
+            "key": "g6-ch25-q12",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 cm² වර්ගඵලයක් ඇති ඍජුකෝණාස්‍රයක මිනුම් විය හැක්කේ කුමක්ද?",
+            "promptEn": "Which could be the measurements of a rectangle with an area of 12 cm²?",
+            "options": [
+                "3 cm × 4 cm",
+                "6 cm × 6 cm",
+                "2 cm × 5 cm",
+                "10 cm × 2 cm"
+            ],
+            "optionsEn": [
+                "3 cm × 4 cm",
+                "6 cm × 6 cm",
+                "2 cm × 5 cm",
+                "10 cm × 2 cm"
+            ],
+            "correct": 0,
+            "explanation": "3 × 4 = 12. අනෙක් ඒවා 36, 10, 20 වේ.",
+            "explanationEn": "3 × 4 = 12. The others give 36, 10 and 20.",
+            "learningOutcome": "Create figures of a given area"
+        },
+        {
+            "key": "g6-ch25-q13",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "පාදයක දිග 3 cm වන සමචතුරස්‍ර දෙකක මුළු වර්ගඵලය කීයද? (cm² වලින්)",
+            "promptEn": "What is the total area of two squares each with 3 cm sides, in cm²?",
+            "answer": "18",
+            "explanation": "එක් සමචතුරස්‍රයක් 3 × 3 = 9 cm². දෙකක් 9 + 9 = 18 cm².",
+            "explanationEn": "One square is 3 × 3 = 9 cm², so two are 9 + 9 = 18 cm².",
+            "learningOutcome": "Measure the area of squares"
+        },
+        {
+            "key": "g6-ch25-q14",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "දිග 5 cm හා පළල 4 cm වන ඍජුකෝණාස්‍රයකින් 1 cm² කොටු 6 ක් කපා ඉවත් කළේය. ඉතිරි කොටසේ වර්ගඵලය කීයද? (cm² වලින්)",
+            "promptEn": "6 squares of 1 cm² are cut out of a rectangle 5 cm by 4 cm. What is the area of the remaining part in cm²?",
+            "answer": "14",
+            "explanation": "5 × 4 = 20 cm². 20 − 6 = 14 cm².",
+            "explanationEn": "5 × 4 = 20 cm², and 20 − 6 = 14 cm².",
+            "learningOutcome": "Measure area using a square grid"
+        },
+        {
+            "key": "g6-ch25-q15",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "වර්ගඵලය 9 cm² වන සමචතුරස්‍රයක පාදයක දිග කීයද?",
+            "promptEn": "A square has an area of 9 cm². How long is one side?",
+            "options": [
+                "3 cm",
+                "9 cm",
+                "4.5 cm",
+                "81 cm"
+            ],
+            "optionsEn": [
+                "3 cm",
+                "9 cm",
+                "4.5 cm",
+                "81 cm"
+            ],
+            "correct": 0,
+            "explanation": "3 × 3 = 9 නිසා පාදයක දිග 3 cm.",
+            "explanationEn": "3 × 3 = 9, so each side is 3 cm.",
+            "learningOutcome": "Measure the area of a square"
+        },
+        {
+            "key": "g6-ch25-g001",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 3 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 3 cm",
+            "options": [
+                "9 cm²",
+                "12 cm²",
+                "7 cm²",
+                "10 cm²"
+            ],
+            "optionsEn": [
+                "9 cm²",
+                "12 cm²",
+                "7 cm²",
+                "10 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 9 cm²",
+            "explanationEn": "Correct answer: 9 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g6-ch25-g002",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 6 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 6 cm",
+            "options": [
+                "21 cm",
+                "16 cm",
+                "18 cm",
+                "19 cm"
+            ],
+            "optionsEn": [
+                "21 cm",
+                "16 cm",
+                "18 cm",
+                "19 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 18 cm",
+            "explanationEn": "Correct answer: 18 cm",
+            "learningOutcome": "Area: practice (perimeter)"
+        },
+        {
+            "key": "g6-ch25-g003",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 7 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 7 cm",
+            "options": [
+                "49 cm²",
+                "50 cm²",
+                "59 cm²",
+                "47 cm²"
+            ],
+            "optionsEn": [
+                "49 cm²",
+                "50 cm²",
+                "59 cm²",
+                "47 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 49 cm²",
+            "explanationEn": "Correct answer: 49 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g6-ch25-g004",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11 cm × 9 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 11 cm × 9 cm rectangle",
+            "options": [
+                "40 cm",
+                "50 cm",
+                "38 cm",
+                "41 cm"
+            ],
+            "optionsEn": [
+                "40 cm",
+                "50 cm",
+                "38 cm",
+                "41 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 40 cm",
+            "explanationEn": "Correct answer: 40 cm",
+            "learningOutcome": "Area: practice (perimeter)"
+        },
+        {
+            "key": "g6-ch25-g005",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 8 cm, උස 4 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 8 cm, height 4 cm. Area?",
+            "options": [
+                "17 cm²",
+                "14 cm²",
+                "19 cm²",
+                "16 cm²"
+            ],
+            "optionsEn": [
+                "17 cm²",
+                "14 cm²",
+                "19 cm²",
+                "16 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 16 cm²",
+            "explanationEn": "Correct answer: 16 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g6-ch25-g006",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 cm × 15 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 4 cm × 15 cm rectangle",
+            "options": [
+                "48 cm",
+                "36 cm",
+                "38 cm",
+                "39 cm"
+            ],
+            "optionsEn": [
+                "48 cm",
+                "36 cm",
+                "38 cm",
+                "39 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 38 cm",
+            "explanationEn": "Correct answer: 38 cm",
+            "learningOutcome": "Area: practice (perimeter)"
+        },
+        {
+            "key": "g6-ch25-g007",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 7 cm, පළල 6 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 7 cm × 6 cm rectangle",
+            "options": [
+                "43 cm²",
+                "52 cm²",
+                "42 cm²",
+                "40 cm²"
+            ],
+            "optionsEn": [
+                "43 cm²",
+                "52 cm²",
+                "42 cm²",
+                "40 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 42 cm²",
+            "explanationEn": "Correct answer: 42 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g6-ch25-g008",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 4 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 4 cm",
+            "options": [
+                "12 cm",
+                "13 cm",
+                "15 cm",
+                "10 cm"
+            ],
+            "optionsEn": [
+                "12 cm",
+                "13 cm",
+                "15 cm",
+                "10 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 12 cm",
+            "explanationEn": "Correct answer: 12 cm",
+            "learningOutcome": "Area: practice (perimeter)"
+        },
+        {
+            "key": "g6-ch25-g009",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 26 cm, උස 3 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 26 cm, height 3 cm. Area?",
+            "options": [
+                "37 cm²",
+                "40 cm²",
+                "49 cm²",
+                "39 cm²"
+            ],
+            "optionsEn": [
+                "37 cm²",
+                "40 cm²",
+                "49 cm²",
+                "39 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 39 cm²",
+            "explanationEn": "Correct answer: 39 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g6-ch25-g010",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 14 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 14 cm",
+            "options": [
+                "43 cm",
+                "52 cm",
+                "42 cm",
+                "40 cm"
+            ],
+            "optionsEn": [
+                "43 cm",
+                "52 cm",
+                "42 cm",
+                "40 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 42 cm",
+            "explanationEn": "Correct answer: 42 cm",
+            "learningOutcome": "Area: practice (perimeter)"
+        },
+        {
+            "key": "g6-ch25-g011",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 6 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 6 cm",
+            "options": [
+                "36 cm²",
+                "34 cm²",
+                "37 cm²",
+                "46 cm²"
+            ],
+            "optionsEn": [
+                "36 cm²",
+                "34 cm²",
+                "37 cm²",
+                "46 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 36 cm²",
+            "explanationEn": "Correct answer: 36 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g6-ch25-g012",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "16 cm × 7 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 16 cm × 7 cm rectangle",
+            "options": [
+                "47 cm",
+                "46 cm",
+                "56 cm",
+                "44 cm"
+            ],
+            "optionsEn": [
+                "47 cm",
+                "46 cm",
+                "56 cm",
+                "44 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 46 cm",
+            "explanationEn": "Correct answer: 46 cm",
+            "learningOutcome": "Area: practice (perimeter)"
+        },
+        {
+            "key": "g6-ch25-g013",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 22 cm, උස 11 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 22 cm, height 11 cm. Area?",
+            "options": [
+                "122 cm²",
+                "121 cm²",
+                "131 cm²",
+                "119 cm²"
+            ],
+            "optionsEn": [
+                "122 cm²",
+                "121 cm²",
+                "131 cm²",
+                "119 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 121 cm²",
+            "explanationEn": "Correct answer: 121 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g6-ch25-g014",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 19 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 19 cm",
+            "options": [
+                "55 cm",
+                "58 cm",
+                "67 cm",
+                "57 cm"
+            ],
+            "optionsEn": [
+                "55 cm",
+                "58 cm",
+                "67 cm",
+                "57 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 57 cm",
+            "explanationEn": "Correct answer: 57 cm",
+            "learningOutcome": "Area: practice (perimeter)"
+        },
+        {
+            "key": "g6-ch25-g015",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 5 cm, පළල 4 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 5 cm × 4 cm rectangle",
+            "options": [
+                "18 cm²",
+                "21 cm²",
+                "20 cm²",
+                "30 cm²"
+            ],
+            "optionsEn": [
+                "18 cm²",
+                "21 cm²",
+                "20 cm²",
+                "30 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 20 cm²",
+            "explanationEn": "Correct answer: 20 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g6-ch25-g016",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 7 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 7 cm",
+            "options": [
+                "31 cm",
+                "22 cm",
+                "19 cm",
+                "21 cm"
+            ],
+            "optionsEn": [
+                "31 cm",
+                "22 cm",
+                "19 cm",
+                "21 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 21 cm",
+            "explanationEn": "Correct answer: 21 cm",
+            "learningOutcome": "Area: practice (perimeter)"
+        },
+        {
+            "key": "g6-ch25-g017",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 7 cm, පළල 2 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 7 cm × 2 cm rectangle",
+            "options": [
+                "12 cm²",
+                "15 cm²",
+                "14 cm²",
+                "17 cm²"
+            ],
+            "optionsEn": [
+                "12 cm²",
+                "15 cm²",
+                "14 cm²",
+                "17 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 14 cm²",
+            "explanationEn": "Correct answer: 14 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g6-ch25-g018",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 cm × 8 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 3 cm × 8 cm rectangle",
+            "options": [
+                "20 cm",
+                "32 cm",
+                "22 cm",
+                "23 cm"
+            ],
+            "optionsEn": [
+                "20 cm",
+                "32 cm",
+                "22 cm",
+                "23 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 22 cm",
+            "explanationEn": "Correct answer: 22 cm",
+            "learningOutcome": "Area: practice (perimeter)"
+        },
+        {
+            "key": "g6-ch25-g019",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 6 cm, උස 3 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 6 cm, height 3 cm. Area?",
+            "options": [
+                "10 cm²",
+                "7 cm²",
+                "12 cm²",
+                "9 cm²"
+            ],
+            "optionsEn": [
+                "10 cm²",
+                "7 cm²",
+                "12 cm²",
+                "9 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9 cm²",
+            "explanationEn": "Correct answer: 9 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g6-ch25-g020",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 11 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 11 cm",
+            "options": [
+                "43 cm",
+                "31 cm",
+                "33 cm",
+                "34 cm"
+            ],
+            "optionsEn": [
+                "43 cm",
+                "31 cm",
+                "33 cm",
+                "34 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 33 cm",
+            "explanationEn": "Correct answer: 33 cm",
+            "learningOutcome": "Area: practice (perimeter)"
+        },
+        {
+            "key": "g6-ch25-g021",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 5 cm, පළල 10 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 5 cm × 10 cm rectangle",
+            "options": [
+                "51 cm²",
+                "48 cm²",
+                "60 cm²",
+                "50 cm²"
+            ],
+            "optionsEn": [
+                "51 cm²",
+                "48 cm²",
+                "60 cm²",
+                "50 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 50 cm²",
+            "explanationEn": "Correct answer: 50 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g6-ch25-g022",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 5 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 5 cm",
+            "options": [
+                "18 cm",
+                "16 cm",
+                "15 cm",
+                "13 cm"
+            ],
+            "optionsEn": [
+                "18 cm",
+                "16 cm",
+                "15 cm",
+                "13 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 15 cm",
+            "explanationEn": "Correct answer: 15 cm",
+            "learningOutcome": "Area: practice (perimeter)"
+        },
+        {
+            "key": "g6-ch25-g023",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 13 cm, පළල 5 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 13 cm × 5 cm rectangle",
+            "options": [
+                "63 cm²",
+                "75 cm²",
+                "66 cm²",
+                "65 cm²"
+            ],
+            "optionsEn": [
+                "63 cm²",
+                "75 cm²",
+                "66 cm²",
+                "65 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 65 cm²",
+            "explanationEn": "Correct answer: 65 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g6-ch25-g024",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15 cm × 12 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 15 cm × 12 cm rectangle",
+            "options": [
+                "52 cm",
+                "55 cm",
+                "54 cm",
+                "64 cm"
+            ],
+            "optionsEn": [
+                "52 cm",
+                "55 cm",
+                "54 cm",
+                "64 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 54 cm",
+            "explanationEn": "Correct answer: 54 cm",
+            "learningOutcome": "Area: practice (perimeter)"
+        },
+        {
+            "key": "g6-ch25-g025",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 11 cm, පළල 7 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 11 cm × 7 cm rectangle",
+            "options": [
+                "77 cm²",
+                "78 cm²",
+                "75 cm²",
+                "87 cm²"
+            ],
+            "optionsEn": [
+                "77 cm²",
+                "78 cm²",
+                "75 cm²",
+                "87 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 77 cm²",
+            "explanationEn": "Correct answer: 77 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g6-ch25-g026",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 cm × 13 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 7 cm × 13 cm rectangle",
+            "options": [
+                "40 cm",
+                "41 cm",
+                "50 cm",
+                "38 cm"
+            ],
+            "optionsEn": [
+                "40 cm",
+                "41 cm",
+                "50 cm",
+                "38 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 40 cm",
+            "explanationEn": "Correct answer: 40 cm",
+            "learningOutcome": "Area: practice (perimeter)"
+        },
+        {
+            "key": "g6-ch25-g027",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 8 cm, උස 6 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 8 cm, height 6 cm. Area?",
+            "options": [
+                "24 cm²",
+                "25 cm²",
+                "34 cm²",
+                "22 cm²"
+            ],
+            "optionsEn": [
+                "24 cm²",
+                "25 cm²",
+                "34 cm²",
+                "22 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 24 cm²",
+            "explanationEn": "Correct answer: 24 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g6-ch25-g028",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 3 cm, පළල 12 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 3 cm × 12 cm rectangle",
+            "options": [
+                "34 cm²",
+                "37 cm²",
+                "46 cm²",
+                "36 cm²"
+            ],
+            "optionsEn": [
+                "34 cm²",
+                "37 cm²",
+                "46 cm²",
+                "36 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 36 cm²",
+            "explanationEn": "Correct answer: 36 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g6-ch25-g029",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 9 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 9 cm",
+            "options": [
+                "28 cm",
+                "25 cm",
+                "37 cm",
+                "27 cm"
+            ],
+            "optionsEn": [
+                "28 cm",
+                "25 cm",
+                "37 cm",
+                "27 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 27 cm",
+            "explanationEn": "Correct answer: 27 cm",
+            "learningOutcome": "Area: practice (perimeter)"
+        },
+        {
+            "key": "g6-ch25-g030",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 2 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 2 cm",
+            "options": [
+                "4 cm²",
+                "7 cm²",
+                "2 cm²",
+                "5 cm²"
+            ],
+            "optionsEn": [
+                "4 cm²",
+                "7 cm²",
+                "2 cm²",
+                "5 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4 cm²",
+            "explanationEn": "Correct answer: 4 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g6-ch25-g031",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 10 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 10 cm",
+            "options": [
+                "98 cm²",
+                "101 cm²",
+                "110 cm²",
+                "100 cm²"
+            ],
+            "optionsEn": [
+                "98 cm²",
+                "101 cm²",
+                "110 cm²",
+                "100 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 100 cm²",
+            "explanationEn": "Correct answer: 100 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g6-ch25-g032",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 18 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 18 cm",
+            "options": [
+                "52 cm",
+                "55 cm",
+                "54 cm",
+                "64 cm"
+            ],
+            "optionsEn": [
+                "52 cm",
+                "55 cm",
+                "54 cm",
+                "64 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 54 cm",
+            "explanationEn": "Correct answer: 54 cm",
+            "learningOutcome": "Area: practice (perimeter)"
+        },
+        {
+            "key": "g6-ch25-g033",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 8 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 8 cm",
+            "options": [
+                "62 cm²",
+                "64 cm²",
+                "74 cm²",
+                "65 cm²"
+            ],
+            "optionsEn": [
+                "62 cm²",
+                "64 cm²",
+                "74 cm²",
+                "65 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 64 cm²",
+            "explanationEn": "Correct answer: 64 cm²",
+            "learningOutcome": "Area: practice (area)"
+        }
+    ]
 }

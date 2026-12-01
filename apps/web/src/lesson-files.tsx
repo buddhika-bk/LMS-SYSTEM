@@ -3,6 +3,7 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { api, type Textbook, type Topic, type Workspace } from './api'
 import { useLanguage } from './language'
 import { StudentLessonTute } from './tutes'
+import { TuteManager } from './hub/teacher'
 import { Button, Empty, Field, Icon, Notice, PageTitle, SectionTitle, Status } from './ui'
 
 type TeacherProps = { data: Workspace; refresh: () => Promise<void> }
@@ -336,7 +337,7 @@ function TeacherWorksheets({ data, initialKind }: { data: Workspace; initialKind
 export function TeacherLessonFiles({ data, refresh }: TeacherProps) {
   const { t } = useLanguage()
   const [params] = useSearchParams()
-  const worksheets = params.get('tab') === 'worksheets'
+  const textbooksTab = params.get('tab') === 'textbooks'
   const requestedKind = params.get('kind')
   const initialKind = requestedKind === 'quiz' || requestedKind === 'worksheet' ? requestedKind : 'tute'
   const processing = data.textbooks.some(book => book.status === 'queued' || book.status === 'processing')
@@ -346,17 +347,17 @@ export function TeacherLessonFiles({ data, refresh }: TeacherProps) {
     return () => window.clearInterval(timer)
   }, [processing, refresh])
   return <>
-    <PageTitle title={t('පාඩම් සම්පත්', 'Lesson materials')}
-      description={t('පෙළපොත් පරීක්ෂා කර, එක් එක් පාඩමට ටියුට් සහ කෙටි පරීක්ෂණ පළ කරන්න.', 'Review textbooks and publish tutes or quizzes for each lesson.')} />
+    <PageTitle title={t('පාඩම් ගොනු', 'Lesson files')}
+      description={t('ටියුට් උඩුගත කරන්න: ශ්‍රේණිය → පාඩම → PDF. උඩුගත කළ ගොනු වගුවෙන් බලා සංස්කරණය කරන්න.', 'Upload tutes: grade → lesson → PDF. View and edit uploaded files in the table.')} />
     <nav className="entry-heading" aria-label={t('සම්පත් වර්ග', 'Material types')}>
-      <Link className={`button ${worksheets ? 'outline' : 'primary'}`} to="/textbooks" aria-current={worksheets ? undefined : 'page'}>
+      <Link className={`button ${textbooksTab ? 'outline' : 'primary'}`} to="/textbooks" aria-current={textbooksTab ? undefined : 'page'}>
+        <Icon name="file" size={18} /> {t('ටියුට් සහ PDF', 'Tutes & PDFs')}
+      </Link>
+      <Link className={`button ${textbooksTab ? 'primary' : 'outline'}`} to="/textbooks?tab=textbooks" aria-current={textbooksTab ? 'page' : undefined}>
         <Icon name="book" size={18} /> {t('පෙළපොත්', 'Textbooks')}
       </Link>
-      <Link className={`button ${worksheets ? 'primary' : 'outline'}`} to="/textbooks?tab=worksheets" aria-current={worksheets ? 'page' : undefined}>
-        <Icon name="file" size={18} /> {t('ටියුට් සහ කෙටි පරීක්ෂණ', 'Tutes & quizzes')}
-      </Link>
     </nav>
-    {worksheets ? <TeacherWorksheets key={initialKind} data={data} initialKind={initialKind} /> : <div className="management-grid">
+    {!textbooksTab ? <TuteManager data={data} refresh={refresh} /> : <div className="management-grid">
       <TextbookUpload data={data} refresh={refresh} />
       <div className="form-stack">{data.textbooks.length
         ? data.textbooks.map(book => <TextbookEntry textbook={book} data={data} refresh={refresh} key={book.id} />)

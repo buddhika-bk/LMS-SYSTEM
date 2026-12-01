@@ -37,6 +37,8 @@ Route::middleware([EnsureGameEnabled::class, 'throttle:120,1,game'])->group(func
         ->middleware('throttle:20,1,game-mini-start');
     Route::post('game/mini-game-attempts/{id}/skip', [MiniGameController::class, 'skip'])->whereNumber('id')
         ->middleware('throttle:30,1,game-mini-skip');
+    Route::post('game/mini-game-attempts/{id}/moves', [MiniGameController::class, 'move'])->whereNumber('id')
+        ->middleware('throttle:240,1,game-mini-move');
     Route::post('game/mini-game-attempts/{id}/complete', [MiniGameController::class, 'complete'])->whereNumber('id')
         ->middleware('throttle:20,1,game-mini-complete');
 

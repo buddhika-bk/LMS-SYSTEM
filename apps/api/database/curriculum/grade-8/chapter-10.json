@@ -1,243 +1,1368 @@
 {
- "number": 10,
- "part": 1,
- "title": "දර්ශක",
- "titleEn": "Indices",
- "outcomes": [
-  "ගුණිතයක බලයක් බලවල ගුණිතයක් ලෙස ප්‍රකාශ කිරීම",
-  "බලවල ගුණිතයක් ගුණිතයක බලයක් ලෙස ප්‍රකාශ කිරීම",
-  "ප්‍රසාරණයෙන් සෘණ නිඛිලයක බලයක අගය සෙවීම"
- ],
- "outcomesEn": [
-  "Express a power of a product as a product of powers",
-  "Express a product of powers as a power of a product",
-  "Find the value of a power of a negative integer by expansion"
- ],
- "questions": [
-  {
-   "key": "g8-ch10-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "(ab)³ බලවල ගුණිතයක් ලෙස ලියූ විට කුමක්ද?",
-   "promptEn": "Write (ab)³ as a product of powers.",
-   "options": [
-    "a³b³",
-    "ab³",
-    "3ab",
-    "a³b"
-   ],
-   "optionsEn": [
-    "a³b³",
-    "ab³",
-    "3ab",
-    "a³b"
-   ],
-   "correct": 0,
-   "explanation": "(ab)³ = ab × ab × ab = a³b³.",
-   "explanationEn": "(ab)³ = ab × ab × ab = a³b³.",
-   "learningOutcome": "Express a power of a product as a product of powers"
-  },
-  {
-   "key": "g8-ch10-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "x²y² ගුණිතයක බලයක් ලෙස ලියූ විට කුමක්ද?",
-   "promptEn": "Write x²y² as a power of a product.",
-   "options": [
-    "(xy)²",
-    "xy²",
-    "(x + y)²",
-    "2xy"
-   ],
-   "optionsEn": [
-    "(xy)²",
-    "xy²",
-    "(x + y)²",
-    "2xy"
-   ],
-   "correct": 0,
-   "explanation": "x²y² = (xy)².",
-   "explanationEn": "x²y² = (xy)².",
-   "learningOutcome": "Express a product of powers as a power of a product"
-  },
-  {
-   "key": "g8-ch10-q03",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "(−2)³ හි අගය කීයද?",
-   "promptEn": "Find (−2)³.",
-   "answer": "-8",
-   "explanation": "(−2) × (−2) × (−2) = −8.",
-   "explanationEn": "(−2) × (−2) × (−2) = −8.",
-   "learningOutcome": "Find powers of negative integers"
-  },
-  {
-   "key": "g8-ch10-q04",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "(−3)² හි අගය කීයද?",
-   "promptEn": "Find (−3)².",
-   "answer": "9",
-   "explanation": "(−3) × (−3) = 9.",
-   "explanationEn": "(−3) × (−3) = 9.",
-   "learningOutcome": "Find powers of negative integers"
-  },
-  {
-   "key": "g8-ch10-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "(−1)⁷ හි අගය කීයද?",
-   "promptEn": "Find (−1)⁷.",
-   "answer": "-1",
-   "explanation": "ඔත්තේ දර්ශකයක් නිසා සෘණ: −1.",
-   "explanationEn": "An odd index keeps the negative sign: −1.",
-   "learningOutcome": "Find powers of negative integers"
-  },
-  {
-   "key": "g8-ch10-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "(−2)⁴ හි අගය කීයද?",
-   "promptEn": "Find (−2)⁴.",
-   "answer": "16",
-   "explanation": "ඉරට්ටේ දර්ශකයක් නිසා ධන: 16.",
-   "explanationEn": "An even index gives a positive result: 16.",
-   "learningOutcome": "Find powers of negative integers"
-  },
-  {
-   "key": "g8-ch10-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "(2 × 5)² හි අගය කීයද?",
-   "promptEn": "Find (2 × 5)².",
-   "answer": "100",
-   "explanation": "10² = 100 (2² × 5² = 4 × 25 = 100).",
-   "explanationEn": "10² = 100 (2² × 5² = 4 × 25 = 100).",
-   "learningOutcome": "Express a power of a product as a product of powers"
-  },
-  {
-   "key": "g8-ch10-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "2³ × 5³ ගුණිතයක බලයක් ලෙස ලියා අගය සොයන්න.",
-   "promptEn": "Write 2³ × 5³ as a power of a product and find its value.",
-   "answer": "1000",
-   "explanation": "2³ × 5³ = (2 × 5)³ = 10³ = 1000.",
-   "explanationEn": "2³ × 5³ = (2 × 5)³ = 10³ = 1000.",
-   "learningOutcome": "Express a product of powers as a power of a product"
-  },
-  {
-   "key": "g8-ch10-q09",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "(−5)² = 25 වේ.",
-   "promptEn": "(−5)² = 25.",
-   "correct": 0,
-   "explanation": "(−5) × (−5) = 25.",
-   "explanationEn": "(−5) × (−5) = 25.",
-   "learningOutcome": "Find powers of negative integers"
-  },
-  {
-   "key": "g8-ch10-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "(−4)³ = 64 වේ.",
-   "promptEn": "(−4)³ = 64.",
-   "correct": 1,
-   "explanation": "(−4)³ = −64 (ඔත්තේ දර්ශකය).",
-   "explanationEn": "(−4)³ = −64 because the index is odd.",
-   "learningOutcome": "Find powers of negative integers"
-  },
-  {
-   "key": "g8-ch10-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "(2x)³ ප්‍රසාරණය කළ විට කුමක්ද?",
-   "promptEn": "Simplify (2x)³.",
-   "options": [
-    "8x³",
-    "2x³",
-    "6x³",
-    "6x"
-   ],
-   "optionsEn": [
-    "8x³",
-    "2x³",
-    "6x³",
-    "6x"
-   ],
-   "correct": 0,
-   "explanation": "2³ × x³ = 8x³.",
-   "explanationEn": "2³ × x³ = 8x³.",
-   "learningOutcome": "Express a power of a product as a product of powers"
-  },
-  {
-   "key": "g8-ch10-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "(3a)² × a හි සරලම ආකාරය කුමක්ද?",
-   "promptEn": "Simplify (3a)² × a.",
-   "options": [
-    "9a³",
-    "3a³",
-    "6a²",
-    "9a²"
-   ],
-   "optionsEn": [
-    "9a³",
-    "3a³",
-    "6a²",
-    "9a²"
-   ],
-   "correct": 0,
-   "explanation": "9a² × a = 9a³.",
-   "explanationEn": "9a² × a = 9a³.",
-   "learningOutcome": "Simplify powers"
-  },
-  {
-   "key": "g8-ch10-q13",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "x = −3 නම් x³ හි අගය කීයද?",
-   "promptEn": "If x = −3, find x³.",
-   "answer": "-27",
-   "explanation": "(−3)³ = −27.",
-   "explanationEn": "(−3)³ = −27.",
-   "learningOutcome": "Substitute negative integers into powers"
-  },
-  {
-   "key": "g8-ch10-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "(−1)¹⁰⁰ = 1 වේ.",
-   "promptEn": "(−1)¹⁰⁰ = 1.",
-   "correct": 0,
-   "explanation": "ඉරට්ටේ දර්ශකයක් නිසා ධන 1.",
-   "explanationEn": "An even index gives +1.",
-   "learningOutcome": "Find powers of negative integers"
-  },
-  {
-   "key": "g8-ch10-q15",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "a²b²c² ගුණිතයක බලයක් ලෙස ලියූ විට කුමක්ද?",
-   "promptEn": "Write a²b²c² as a power of a product.",
-   "options": [
-    "(abc)²",
-    "abc²",
-    "(a + b + c)²",
-    "2abc"
-   ],
-   "optionsEn": [
-    "(abc)²",
-    "abc²",
-    "(a + b + c)²",
-    "2abc"
-   ],
-   "correct": 0,
-   "explanation": "a²b²c² = (abc)².",
-   "explanationEn": "a²b²c² = (abc)².",
-   "learningOutcome": "Express a product of powers as a power of a product"
-  }
- ]
+    "number": 10,
+    "part": 1,
+    "title": "දර්ශක",
+    "titleEn": "Indices",
+    "outcomes": [
+        "ගුණිතයක බලයක් බලවල ගුණිතයක් ලෙස ප්‍රකාශ කිරීම",
+        "බලවල ගුණිතයක් ගුණිතයක බලයක් ලෙස ප්‍රකාශ කිරීම",
+        "ප්‍රසාරණයෙන් සෘණ නිඛිලයක බලයක අගය සෙවීම"
+    ],
+    "outcomesEn": [
+        "Express a power of a product as a product of powers",
+        "Express a product of powers as a power of a product",
+        "Find the value of a power of a negative integer by expansion"
+    ],
+    "questions": [
+        {
+            "key": "g8-ch10-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "(ab)³ බලවල ගුණිතයක් ලෙස ලියූ විට කුමක්ද?",
+            "promptEn": "Write (ab)³ as a product of powers.",
+            "options": [
+                "a³b³",
+                "ab³",
+                "3ab",
+                "a³b"
+            ],
+            "optionsEn": [
+                "a³b³",
+                "ab³",
+                "3ab",
+                "a³b"
+            ],
+            "correct": 0,
+            "explanation": "(ab)³ = ab × ab × ab = a³b³.",
+            "explanationEn": "(ab)³ = ab × ab × ab = a³b³.",
+            "learningOutcome": "Express a power of a product as a product of powers"
+        },
+        {
+            "key": "g8-ch10-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "x²y² ගුණිතයක බලයක් ලෙස ලියූ විට කුමක්ද?",
+            "promptEn": "Write x²y² as a power of a product.",
+            "options": [
+                "(xy)²",
+                "xy²",
+                "(x + y)²",
+                "2xy"
+            ],
+            "optionsEn": [
+                "(xy)²",
+                "xy²",
+                "(x + y)²",
+                "2xy"
+            ],
+            "correct": 0,
+            "explanation": "x²y² = (xy)².",
+            "explanationEn": "x²y² = (xy)².",
+            "learningOutcome": "Express a product of powers as a power of a product"
+        },
+        {
+            "key": "g8-ch10-q03",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "(−2)³ හි අගය කීයද?",
+            "promptEn": "Find (−2)³.",
+            "answer": "-8",
+            "explanation": "(−2) × (−2) × (−2) = −8.",
+            "explanationEn": "(−2) × (−2) × (−2) = −8.",
+            "learningOutcome": "Find powers of negative integers"
+        },
+        {
+            "key": "g8-ch10-q04",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "(−3)² හි අගය කීයද?",
+            "promptEn": "Find (−3)².",
+            "answer": "9",
+            "explanation": "(−3) × (−3) = 9.",
+            "explanationEn": "(−3) × (−3) = 9.",
+            "learningOutcome": "Find powers of negative integers"
+        },
+        {
+            "key": "g8-ch10-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "(−1)⁷ හි අගය කීයද?",
+            "promptEn": "Find (−1)⁷.",
+            "answer": "-1",
+            "explanation": "ඔත්තේ දර්ශකයක් නිසා සෘණ: −1.",
+            "explanationEn": "An odd index keeps the negative sign: −1.",
+            "learningOutcome": "Find powers of negative integers"
+        },
+        {
+            "key": "g8-ch10-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "(−2)⁴ හි අගය කීයද?",
+            "promptEn": "Find (−2)⁴.",
+            "answer": "16",
+            "explanation": "ඉරට්ටේ දර්ශකයක් නිසා ධන: 16.",
+            "explanationEn": "An even index gives a positive result: 16.",
+            "learningOutcome": "Find powers of negative integers"
+        },
+        {
+            "key": "g8-ch10-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "(2 × 5)² හි අගය කීයද?",
+            "promptEn": "Find (2 × 5)².",
+            "answer": "100",
+            "explanation": "10² = 100 (2² × 5² = 4 × 25 = 100).",
+            "explanationEn": "10² = 100 (2² × 5² = 4 × 25 = 100).",
+            "learningOutcome": "Express a power of a product as a product of powers"
+        },
+        {
+            "key": "g8-ch10-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "2³ × 5³ ගුණිතයක බලයක් ලෙස ලියා අගය සොයන්න.",
+            "promptEn": "Write 2³ × 5³ as a power of a product and find its value.",
+            "answer": "1000",
+            "explanation": "2³ × 5³ = (2 × 5)³ = 10³ = 1000.",
+            "explanationEn": "2³ × 5³ = (2 × 5)³ = 10³ = 1000.",
+            "learningOutcome": "Express a product of powers as a power of a product"
+        },
+        {
+            "key": "g8-ch10-q09",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "(−5)² = 25 වේ.",
+            "promptEn": "(−5)² = 25.",
+            "correct": 0,
+            "explanation": "(−5) × (−5) = 25.",
+            "explanationEn": "(−5) × (−5) = 25.",
+            "learningOutcome": "Find powers of negative integers"
+        },
+        {
+            "key": "g8-ch10-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "(−4)³ = 64 වේ.",
+            "promptEn": "(−4)³ = 64.",
+            "correct": 1,
+            "explanation": "(−4)³ = −64 (ඔත්තේ දර්ශකය).",
+            "explanationEn": "(−4)³ = −64 because the index is odd.",
+            "learningOutcome": "Find powers of negative integers"
+        },
+        {
+            "key": "g8-ch10-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(2x)³ ප්‍රසාරණය කළ විට කුමක්ද?",
+            "promptEn": "Simplify (2x)³.",
+            "options": [
+                "8x³",
+                "2x³",
+                "6x³",
+                "6x"
+            ],
+            "optionsEn": [
+                "8x³",
+                "2x³",
+                "6x³",
+                "6x"
+            ],
+            "correct": 0,
+            "explanation": "2³ × x³ = 8x³.",
+            "explanationEn": "2³ × x³ = 8x³.",
+            "learningOutcome": "Express a power of a product as a product of powers"
+        },
+        {
+            "key": "g8-ch10-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "(3a)² × a හි සරලම ආකාරය කුමක්ද?",
+            "promptEn": "Simplify (3a)² × a.",
+            "options": [
+                "9a³",
+                "3a³",
+                "6a²",
+                "9a²"
+            ],
+            "optionsEn": [
+                "9a³",
+                "3a³",
+                "6a²",
+                "9a²"
+            ],
+            "correct": 0,
+            "explanation": "9a² × a = 9a³.",
+            "explanationEn": "9a² × a = 9a³.",
+            "learningOutcome": "Simplify powers"
+        },
+        {
+            "key": "g8-ch10-q13",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "x = −3 නම් x³ හි අගය කීයද?",
+            "promptEn": "If x = −3, find x³.",
+            "answer": "-27",
+            "explanation": "(−3)³ = −27.",
+            "explanationEn": "(−3)³ = −27.",
+            "learningOutcome": "Substitute negative integers into powers"
+        },
+        {
+            "key": "g8-ch10-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "(−1)¹⁰⁰ = 1 වේ.",
+            "promptEn": "(−1)¹⁰⁰ = 1.",
+            "correct": 0,
+            "explanation": "ඉරට්ටේ දර්ශකයක් නිසා ධන 1.",
+            "explanationEn": "An even index gives +1.",
+            "learningOutcome": "Find powers of negative integers"
+        },
+        {
+            "key": "g8-ch10-q15",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "a²b²c² ගුණිතයක බලයක් ලෙස ලියූ විට කුමක්ද?",
+            "promptEn": "Write a²b²c² as a power of a product.",
+            "options": [
+                "(abc)²",
+                "abc²",
+                "(a + b + c)²",
+                "2abc"
+            ],
+            "optionsEn": [
+                "(abc)²",
+                "abc²",
+                "(a + b + c)²",
+                "2abc"
+            ],
+            "correct": 0,
+            "explanation": "a²b²c² = (abc)².",
+            "explanationEn": "a²b²c² = (abc)².",
+            "learningOutcome": "Express a product of powers as a power of a product"
+        },
+        {
+            "key": "g8-ch10-g001",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a⁴ × a⁶",
+            "promptEn": "a⁴ × a⁶",
+            "options": [
+                "a²⁴",
+                "a¹⁰",
+                "2a¹⁰",
+                "a²"
+            ],
+            "optionsEn": [
+                "a²⁴",
+                "a¹⁰",
+                "2a¹⁰",
+                "a²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: a¹⁰",
+            "explanationEn": "Correct answer: a¹⁰",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g002",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4²",
+            "promptEn": "4²",
+            "options": [
+                "19",
+                "16",
+                "17",
+                "14"
+            ],
+            "optionsEn": [
+                "19",
+                "16",
+                "17",
+                "14"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 16",
+            "explanationEn": "Correct answer: 16",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g003",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(a⁴)⁵",
+            "promptEn": "(a⁴)⁵",
+            "options": [
+                "a⁹",
+                "a⁵",
+                "a⁴",
+                "a²⁰"
+            ],
+            "optionsEn": [
+                "a⁹",
+                "a⁵",
+                "a⁴",
+                "a²⁰"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: a²⁰",
+            "explanationEn": "Correct answer: a²⁰",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g004",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a³ × a³",
+            "promptEn": "a³ × a³",
+            "options": [
+                "a¹",
+                "a⁶",
+                "2a⁶",
+                "a⁹"
+            ],
+            "optionsEn": [
+                "a¹",
+                "a⁶",
+                "2a⁶",
+                "a⁹"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: a⁶",
+            "explanationEn": "Correct answer: a⁶",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g005",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a⁴ × a²",
+            "promptEn": "a⁴ × a²",
+            "options": [
+                "a²",
+                "a⁶",
+                "a⁸",
+                "2a⁶"
+            ],
+            "optionsEn": [
+                "a²",
+                "a⁶",
+                "a⁸",
+                "2a⁶"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: a⁶",
+            "explanationEn": "Correct answer: a⁶",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g006",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2³",
+            "promptEn": "2³",
+            "options": [
+                "8",
+                "9",
+                "6",
+                "11"
+            ],
+            "optionsEn": [
+                "8",
+                "9",
+                "6",
+                "11"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g007",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(a⁶)²",
+            "promptEn": "(a⁶)²",
+            "options": [
+                "a¹²",
+                "a⁸",
+                "a⁶",
+                "a²"
+            ],
+            "optionsEn": [
+                "a¹²",
+                "a⁸",
+                "a⁶",
+                "a²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: a¹²",
+            "explanationEn": "Correct answer: a¹²",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g008",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a³ × a⁴",
+            "promptEn": "a³ × a⁴",
+            "options": [
+                "a¹²",
+                "a¹",
+                "a⁷",
+                "2a⁷"
+            ],
+            "optionsEn": [
+                "a¹²",
+                "a¹",
+                "a⁷",
+                "2a⁷"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: a⁷",
+            "explanationEn": "Correct answer: a⁷",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g009",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3⁴",
+            "promptEn": "3⁴",
+            "options": [
+                "82",
+                "79",
+                "91",
+                "81"
+            ],
+            "optionsEn": [
+                "82",
+                "79",
+                "91",
+                "81"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 81",
+            "explanationEn": "Correct answer: 81",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g010",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a⁵ × a³",
+            "promptEn": "a⁵ × a³",
+            "options": [
+                "a²",
+                "2a⁸",
+                "a¹⁵",
+                "a⁸"
+            ],
+            "optionsEn": [
+                "a²",
+                "2a⁸",
+                "a¹⁵",
+                "a⁸"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: a⁸",
+            "explanationEn": "Correct answer: a⁸",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g011",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a⁶ × a³",
+            "promptEn": "a⁶ × a³",
+            "options": [
+                "a⁹",
+                "a³",
+                "2a⁹",
+                "a¹⁸"
+            ],
+            "optionsEn": [
+                "a⁹",
+                "a³",
+                "2a⁹",
+                "a¹⁸"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: a⁹",
+            "explanationEn": "Correct answer: a⁹",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g012",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a⁵ × a²",
+            "promptEn": "a⁵ × a²",
+            "options": [
+                "2a⁷",
+                "a⁷",
+                "a¹⁰",
+                "a³"
+            ],
+            "optionsEn": [
+                "2a⁷",
+                "a⁷",
+                "a¹⁰",
+                "a³"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: a⁷",
+            "explanationEn": "Correct answer: a⁷",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g013",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5²",
+            "promptEn": "5²",
+            "options": [
+                "35",
+                "25",
+                "23",
+                "26"
+            ],
+            "optionsEn": [
+                "35",
+                "25",
+                "23",
+                "26"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 25",
+            "explanationEn": "Correct answer: 25",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g014",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a⁵ × a⁶",
+            "promptEn": "a⁵ × a⁶",
+            "options": [
+                "a¹",
+                "2a¹¹",
+                "a¹¹",
+                "a³⁰"
+            ],
+            "optionsEn": [
+                "a¹",
+                "2a¹¹",
+                "a¹¹",
+                "a³⁰"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: a¹¹",
+            "explanationEn": "Correct answer: a¹¹",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g015",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3³",
+            "promptEn": "3³",
+            "options": [
+                "25",
+                "27",
+                "28",
+                "37"
+            ],
+            "optionsEn": [
+                "25",
+                "27",
+                "28",
+                "37"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 27",
+            "explanationEn": "Correct answer: 27",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g016",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a⁵ × a⁵",
+            "promptEn": "a⁵ × a⁵",
+            "options": [
+                "a¹⁰",
+                "a²⁵",
+                "a¹",
+                "2a¹⁰"
+            ],
+            "optionsEn": [
+                "a¹⁰",
+                "a²⁵",
+                "a¹",
+                "2a¹⁰"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: a¹⁰",
+            "explanationEn": "Correct answer: a¹⁰",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g017",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a⁴ × a³",
+            "promptEn": "a⁴ × a³",
+            "options": [
+                "a¹²",
+                "2a⁷",
+                "a⁷",
+                "a¹"
+            ],
+            "optionsEn": [
+                "a¹²",
+                "2a⁷",
+                "a⁷",
+                "a¹"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: a⁷",
+            "explanationEn": "Correct answer: a⁷",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g018",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2²",
+            "promptEn": "2²",
+            "options": [
+                "4",
+                "2",
+                "7",
+                "5"
+            ],
+            "optionsEn": [
+                "4",
+                "2",
+                "7",
+                "5"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g019",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(a²)³",
+            "promptEn": "(a²)³",
+            "options": [
+                "a⁶",
+                "a³",
+                "a⁵",
+                "a²"
+            ],
+            "optionsEn": [
+                "a⁶",
+                "a³",
+                "a⁵",
+                "a²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: a⁶",
+            "explanationEn": "Correct answer: a⁶",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g020",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(a⁶)⁵",
+            "promptEn": "(a⁶)⁵",
+            "options": [
+                "a⁶",
+                "a¹¹",
+                "a³⁰",
+                "a⁵"
+            ],
+            "optionsEn": [
+                "a⁶",
+                "a¹¹",
+                "a³⁰",
+                "a⁵"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: a³⁰",
+            "explanationEn": "Correct answer: a³⁰",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g021",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a⁵ × a⁴",
+            "promptEn": "a⁵ × a⁴",
+            "options": [
+                "a⁹",
+                "a²⁰",
+                "2a⁹",
+                "a¹"
+            ],
+            "optionsEn": [
+                "a⁹",
+                "a²⁰",
+                "2a⁹",
+                "a¹"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: a⁹",
+            "explanationEn": "Correct answer: a⁹",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g022",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a⁶ × a⁴",
+            "promptEn": "a⁶ × a⁴",
+            "options": [
+                "a¹⁰",
+                "2a¹⁰",
+                "a²⁴",
+                "a²"
+            ],
+            "optionsEn": [
+                "a¹⁰",
+                "2a¹⁰",
+                "a²⁴",
+                "a²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: a¹⁰",
+            "explanationEn": "Correct answer: a¹⁰",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g023",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a⁶ × a⁵",
+            "promptEn": "a⁶ × a⁵",
+            "options": [
+                "a³⁰",
+                "a¹¹",
+                "2a¹¹",
+                "a¹"
+            ],
+            "optionsEn": [
+                "a³⁰",
+                "a¹¹",
+                "2a¹¹",
+                "a¹"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: a¹¹",
+            "explanationEn": "Correct answer: a¹¹",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g024",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4⁴",
+            "promptEn": "4⁴",
+            "options": [
+                "254",
+                "266",
+                "256",
+                "257"
+            ],
+            "optionsEn": [
+                "254",
+                "266",
+                "256",
+                "257"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 256",
+            "explanationEn": "Correct answer: 256",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g025",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a² × a⁵",
+            "promptEn": "a² × a⁵",
+            "options": [
+                "2a⁷",
+                "a¹⁰",
+                "a⁷",
+                "a³"
+            ],
+            "optionsEn": [
+                "2a⁷",
+                "a¹⁰",
+                "a⁷",
+                "a³"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: a⁷",
+            "explanationEn": "Correct answer: a⁷",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g026",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a⁶ × a²",
+            "promptEn": "a⁶ × a²",
+            "options": [
+                "a⁸",
+                "a¹²",
+                "a⁴",
+                "2a⁸"
+            ],
+            "optionsEn": [
+                "a⁸",
+                "a¹²",
+                "a⁴",
+                "2a⁸"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: a⁸",
+            "explanationEn": "Correct answer: a⁸",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g027",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(a⁵)²",
+            "promptEn": "(a⁵)²",
+            "options": [
+                "a⁷",
+                "a⁵",
+                "a²",
+                "a¹⁰"
+            ],
+            "optionsEn": [
+                "a⁷",
+                "a⁵",
+                "a²",
+                "a¹⁰"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: a¹⁰",
+            "explanationEn": "Correct answer: a¹⁰",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g028",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(a⁴)⁶",
+            "promptEn": "(a⁴)⁶",
+            "options": [
+                "a¹⁰",
+                "a⁴",
+                "a²⁴",
+                "a⁶"
+            ],
+            "optionsEn": [
+                "a¹⁰",
+                "a⁴",
+                "a²⁴",
+                "a⁶"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: a²⁴",
+            "explanationEn": "Correct answer: a²⁴",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g029",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(a⁴)³",
+            "promptEn": "(a⁴)³",
+            "options": [
+                "a⁴",
+                "a³",
+                "a⁷",
+                "a¹²"
+            ],
+            "optionsEn": [
+                "a⁴",
+                "a³",
+                "a⁷",
+                "a¹²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: a¹²",
+            "explanationEn": "Correct answer: a¹²",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g030",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5⁴",
+            "promptEn": "5⁴",
+            "options": [
+                "623",
+                "635",
+                "626",
+                "625"
+            ],
+            "optionsEn": [
+                "623",
+                "635",
+                "626",
+                "625"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 625",
+            "explanationEn": "Correct answer: 625",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g031",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4³",
+            "promptEn": "4³",
+            "options": [
+                "62",
+                "64",
+                "74",
+                "65"
+            ],
+            "optionsEn": [
+                "62",
+                "64",
+                "74",
+                "65"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 64",
+            "explanationEn": "Correct answer: 64",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g032",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(a⁶)⁴",
+            "promptEn": "(a⁶)⁴",
+            "options": [
+                "a¹⁰",
+                "a⁴",
+                "a²⁴",
+                "a⁶"
+            ],
+            "optionsEn": [
+                "a¹⁰",
+                "a⁴",
+                "a²⁴",
+                "a⁶"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: a²⁴",
+            "explanationEn": "Correct answer: a²⁴",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g033",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a² × a⁶",
+            "promptEn": "a² × a⁶",
+            "options": [
+                "2a⁸",
+                "a⁴",
+                "a⁸",
+                "a¹²"
+            ],
+            "optionsEn": [
+                "2a⁸",
+                "a⁴",
+                "a⁸",
+                "a¹²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: a⁸",
+            "explanationEn": "Correct answer: a⁸",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g034",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(a³)⁶",
+            "promptEn": "(a³)⁶",
+            "options": [
+                "a¹⁸",
+                "a³",
+                "a⁹",
+                "a⁶"
+            ],
+            "optionsEn": [
+                "a¹⁸",
+                "a³",
+                "a⁹",
+                "a⁶"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: a¹⁸",
+            "explanationEn": "Correct answer: a¹⁸",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g035",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(a⁵)⁶",
+            "promptEn": "(a⁵)⁶",
+            "options": [
+                "a⁶",
+                "a³⁰",
+                "a¹¹",
+                "a⁵"
+            ],
+            "optionsEn": [
+                "a⁶",
+                "a³⁰",
+                "a¹¹",
+                "a⁵"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: a³⁰",
+            "explanationEn": "Correct answer: a³⁰",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g036",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a³ × a⁶",
+            "promptEn": "a³ × a⁶",
+            "options": [
+                "a⁹",
+                "2a⁹",
+                "a³",
+                "a¹⁸"
+            ],
+            "optionsEn": [
+                "a⁹",
+                "2a⁹",
+                "a³",
+                "a¹⁸"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: a⁹",
+            "explanationEn": "Correct answer: a⁹",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g037",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(a²)⁶",
+            "promptEn": "(a²)⁶",
+            "options": [
+                "a⁸",
+                "a¹²",
+                "a⁶",
+                "a²"
+            ],
+            "optionsEn": [
+                "a⁸",
+                "a¹²",
+                "a⁶",
+                "a²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: a¹²",
+            "explanationEn": "Correct answer: a¹²",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g038",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(a⁴)²",
+            "promptEn": "(a⁴)²",
+            "options": [
+                "a⁶",
+                "a²",
+                "a⁸",
+                "a⁴"
+            ],
+            "optionsEn": [
+                "a⁶",
+                "a²",
+                "a⁸",
+                "a⁴"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: a⁸",
+            "explanationEn": "Correct answer: a⁸",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g039",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(a²)⁵",
+            "promptEn": "(a²)⁵",
+            "options": [
+                "a¹⁰",
+                "a⁵",
+                "a²",
+                "a⁷"
+            ],
+            "optionsEn": [
+                "a¹⁰",
+                "a⁵",
+                "a²",
+                "a⁷"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: a¹⁰",
+            "explanationEn": "Correct answer: a¹⁰",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g040",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a² × a⁴",
+            "promptEn": "a² × a⁴",
+            "options": [
+                "a²",
+                "a⁸",
+                "2a⁶",
+                "a⁶"
+            ],
+            "optionsEn": [
+                "a²",
+                "a⁸",
+                "2a⁶",
+                "a⁶"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: a⁶",
+            "explanationEn": "Correct answer: a⁶",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g041",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a⁶ × a⁶",
+            "promptEn": "a⁶ × a⁶",
+            "options": [
+                "a¹²",
+                "a³⁶",
+                "2a¹²",
+                "a¹"
+            ],
+            "optionsEn": [
+                "a¹²",
+                "a³⁶",
+                "2a¹²",
+                "a¹"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: a¹²",
+            "explanationEn": "Correct answer: a¹²",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g042",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(a³)⁴",
+            "promptEn": "(a³)⁴",
+            "options": [
+                "a³",
+                "a⁴",
+                "a¹²",
+                "a⁷"
+            ],
+            "optionsEn": [
+                "a³",
+                "a⁴",
+                "a¹²",
+                "a⁷"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: a¹²",
+            "explanationEn": "Correct answer: a¹²",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g043",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3²",
+            "promptEn": "3²",
+            "options": [
+                "12",
+                "9",
+                "7",
+                "10"
+            ],
+            "optionsEn": [
+                "12",
+                "9",
+                "7",
+                "10"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g044",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(a³)⁵",
+            "promptEn": "(a³)⁵",
+            "options": [
+                "a⁵",
+                "a³",
+                "a¹⁵",
+                "a⁸"
+            ],
+            "optionsEn": [
+                "a⁵",
+                "a³",
+                "a¹⁵",
+                "a⁸"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: a¹⁵",
+            "explanationEn": "Correct answer: a¹⁵",
+            "learningOutcome": "Indices: practice (indices)"
+        },
+        {
+            "key": "g8-ch10-g045",
+            "generated": true,
+            "topic": "indices",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2⁴",
+            "promptEn": "2⁴",
+            "options": [
+                "14",
+                "16",
+                "17",
+                "19"
+            ],
+            "optionsEn": [
+                "14",
+                "16",
+                "17",
+                "19"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 16",
+            "explanationEn": "Correct answer: 16",
+            "learningOutcome": "Indices: practice (indices)"
+        }
+    ]
 }

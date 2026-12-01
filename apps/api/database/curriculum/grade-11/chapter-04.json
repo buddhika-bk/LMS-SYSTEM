@@ -1,231 +1,631 @@
 {
- "number": 4,
- "part": 1,
- "title": "ඝන වස්තුවල පෘෂ්ඨ වර්ගඵලය",
- "titleEn": "Surface Area of Solids",
- "outcomes": [
-  "සමචතුරස්‍රාකාර පාදමක් ඇති සෘජු පිරමිඩයක පෘෂ්ඨ වර්ගඵලය",
-  "සෘජු වෘත්තාකාර කේතුවක පෘෂ්ඨ වර්ගඵලය",
-  "ගෝලයක පෘෂ්ඨ වර්ගඵලය"
- ],
- "outcomesEn": [
-  "Find the surface area of a square-based right pyramid",
-  "Find the surface area of a right circular cone",
-  "Find the surface area of a sphere"
- ],
- "questions": [
-  {
-   "key": "g11-ch04-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "පාදය 6 cm වූ සමචතුරස්‍රාකාර පාදමක පිරමිඩයක එක් ත්‍රිකෝණාකාර මුහුණතක ඇල උස 5 cm යි. එක් මුහුණතක වර්ගඵලය කීයද? (cm²)",
-   "promptEn": "A square-based pyramid has base edge 6 cm and slant height 5 cm. What is the area of one triangular face? (cm²)",
-   "answer": "15",
-   "explanation": "½ × 6 × 5 = 15.",
-   "explanationEn": "½ × 6 × 5 = 15.",
-   "learningOutcome": "Find the surface area of a pyramid"
-  },
-  {
-   "key": "g11-ch04-q02",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "පාදය 6 cm හා ඇල උස 5 cm වූ සමචතුරස්‍රාකාර පාදමක පිරමිඩයක මුළු පෘෂ්ඨ වර්ගඵලය කීයද? (cm²)",
-   "promptEn": "A square-based pyramid has base edge 6 cm and slant height 5 cm. What is its total surface area? (cm²)",
-   "answer": "96",
-   "explanation": "36 + 4 × 15 = 96.",
-   "explanationEn": "36 + 4 × 15 = 96.",
-   "learningOutcome": "Find the surface area of a pyramid"
-  },
-  {
-   "key": "g11-ch04-q03",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "පාදය 8 cm හා ලම්බ උස 3 cm වූ සමචතුරස්‍රාකාර පාදමක සෘජු පිරමිඩයක ඇල උස කීයද? (cm)",
-   "promptEn": "A right pyramid has a square base of edge 8 cm and perpendicular height 3 cm. What is the slant height? (cm)",
-   "answer": "5",
-   "explanation": "√(4² + 3²) = 5.",
-   "explanationEn": "√(4² + 3²) = 5.",
-   "learningOutcome": "Find the slant height of a pyramid"
-  },
-  {
-   "key": "g11-ch04-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "අරය 7 cm හා ඇල උස 10 cm වූ කේතුවක වක්‍ර පෘෂ්ඨ වර්ගඵලය කීයද? (cm², π = 22/7)",
-   "promptEn": "A cone has radius 7 cm and slant height 10 cm. Find its curved surface area. (cm², π = 22/7)",
-   "answer": "220",
-   "explanation": "πrl = 22/7 × 7 × 10 = 220.",
-   "explanationEn": "πrl = 22/7 × 7 × 10 = 220.",
-   "learningOutcome": "Find the surface area of a cone"
-  },
-  {
-   "key": "g11-ch04-q05",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "අරය 7 cm හා ඇල උස 10 cm වූ ඝන කේතුවක මුළු පෘෂ්ඨ වර්ගඵලය කීයද? (cm², π = 22/7)",
-   "promptEn": "A solid cone has radius 7 cm and slant height 10 cm. Find its total surface area. (cm², π = 22/7)",
-   "answer": "374",
-   "explanation": "220 + 154 = 374.",
-   "explanationEn": "220 + 154 = 374.",
-   "learningOutcome": "Find the surface area of a cone"
-  },
-  {
-   "key": "g11-ch04-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "අරය 6 cm හා උස 8 cm වූ කේතුවක ඇල උස කීයද? (cm)",
-   "promptEn": "A cone has radius 6 cm and height 8 cm. Find its slant height. (cm)",
-   "answer": "10",
-   "explanation": "√(36 + 64) = 10.",
-   "explanationEn": "√(36 + 64) = 10.",
-   "learningOutcome": "Find the slant height of a cone"
-  },
-  {
-   "key": "g11-ch04-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "අරය 7 cm වූ ගෝලයක පෘෂ්ඨ වර්ගඵලය කීයද? (cm², π = 22/7)",
-   "promptEn": "Find the surface area of a sphere of radius 7 cm. (cm², π = 22/7)",
-   "answer": "616",
-   "explanation": "4πr² = 4 × 22/7 × 49 = 616.",
-   "explanationEn": "4πr² = 4 × 22/7 × 49 = 616.",
-   "learningOutcome": "Find the surface area of a sphere"
-  },
-  {
-   "key": "g11-ch04-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "අරය 7 cm වූ ඝන අර්ධගෝලයක මුළු පෘෂ්ඨ වර්ගඵලය කීයද? (cm², π = 22/7)",
-   "promptEn": "Find the total surface area of a solid hemisphere of radius 7 cm. (cm², π = 22/7)",
-   "answer": "462",
-   "explanation": "2πr² + πr² = 3πr² = 462.",
-   "explanationEn": "2πr² + πr² = 3πr² = 462.",
-   "learningOutcome": "Find the surface area of a hemisphere"
-  },
-  {
-   "key": "g11-ch04-q09",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "ගෝලයක පෘෂ්ඨ වර්ගඵලය සඳහා සූත්‍රය කුමක්ද?",
-   "promptEn": "What is the formula for the surface area of a sphere?",
-   "options": [
-    "4πr²",
-    "πr²",
-    "2πr²",
-    "4/3 πr³"
-   ],
-   "optionsEn": [
-    "4πr²",
-    "πr²",
-    "2πr²",
-    "4/3 πr³"
-   ],
-   "correct": 0,
-   "explanation": "4πr².",
-   "explanationEn": "4πr².",
-   "learningOutcome": "Find the surface area of a sphere"
-  },
-  {
-   "key": "g11-ch04-q10",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "කේතුවක වක්‍ර පෘෂ්ඨ වර්ගඵලය සඳහා සූත්‍රය කුමක්ද? (l = ඇල උස)",
-   "promptEn": "What is the formula for the curved surface area of a cone? (l = slant height)",
-   "options": [
-    "πrl",
-    "πr²l",
-    "2πrl",
-    "πr(r + l)"
-   ],
-   "optionsEn": [
-    "πrl",
-    "πr²l",
-    "2πrl",
-    "πr(r + l)"
-   ],
-   "correct": 0,
-   "explanation": "πrl.",
-   "explanationEn": "πrl.",
-   "learningOutcome": "Find the surface area of a cone"
-  },
-  {
-   "key": "g11-ch04-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "සමචතුරස්‍රාකාර පාදමක පිරමිඩයකට මුහුණත් කීයක් තිබේද?",
-   "promptEn": "How many faces does a square-based pyramid have?",
-   "options": [
-    "5",
-    "4",
-    "6",
-    "8"
-   ],
-   "optionsEn": [
-    "5",
-    "4",
-    "6",
-    "8"
-   ],
-   "correct": 0,
-   "explanation": "පාදම 1 + ත්‍රිකෝණ 4.",
-   "explanationEn": "1 base + 4 triangles.",
-   "learningOutcome": "Recognize pyramids"
-  },
-  {
-   "key": "g11-ch04-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "ගෝලයක අරය දෙගුණ කළ විට පෘෂ්ඨ වර්ගඵලය කී ගුණයකින් වැඩි වේද?",
-   "promptEn": "If the radius of a sphere is doubled, how many times larger is its surface area?",
-   "options": [
-    "4",
-    "2",
-    "8",
-    "6"
-   ],
-   "optionsEn": [
-    "4",
-    "2",
-    "8",
-    "6"
-   ],
-   "correct": 0,
-   "explanation": "වර්ගඵලය r² ට සමානුපාතිකයි.",
-   "explanationEn": "Area is proportional to r².",
-   "learningOutcome": "Find the surface area of a sphere"
-  },
-  {
-   "key": "g11-ch04-q13",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "කේතුවක ඇල උස ලම්බ උසට වඩා දිගු වේ.",
-   "promptEn": "The slant height of a cone is longer than its perpendicular height.",
-   "correct": 0,
-   "explanation": "ඇල උස සෘජුකෝණී ත්‍රිකෝණයේ කර්ණයයි.",
-   "explanationEn": "The slant height is the hypotenuse of a right triangle.",
-   "learningOutcome": "Find the slant height of a cone"
-  },
-  {
-   "key": "g11-ch04-q14",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "අර්ධගෝලයක වක්‍ර පෘෂ්ඨ වර්ගඵලය πr² වේ.",
-   "promptEn": "The curved surface area of a hemisphere is πr².",
-   "correct": 1,
-   "explanation": "එය 2πr² වේ.",
-   "explanationEn": "It is 2πr².",
-   "learningOutcome": "Find the surface area of a hemisphere"
-  },
-  {
-   "key": "g11-ch04-q15",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "කේතුවක l² = r² + h² වේ.",
-   "promptEn": "For a cone, l² = r² + h².",
-   "correct": 0,
-   "explanation": "පයිතගරස් ප්‍රමේයය.",
-   "explanationEn": "Pythagoras' theorem.",
-   "learningOutcome": "Find the slant height of a cone"
-  }
- ]
+    "number": 4,
+    "part": 1,
+    "title": "ඝන වස්තුවල පෘෂ්ඨ වර්ගඵලය",
+    "titleEn": "Surface Area of Solids",
+    "outcomes": [
+        "සමචතුරස්‍රාකාර පාදමක් ඇති සෘජු පිරමිඩයක පෘෂ්ඨ වර්ගඵලය",
+        "සෘජු වෘත්තාකාර කේතුවක පෘෂ්ඨ වර්ගඵලය",
+        "ගෝලයක පෘෂ්ඨ වර්ගඵලය"
+    ],
+    "outcomesEn": [
+        "Find the surface area of a square-based right pyramid",
+        "Find the surface area of a right circular cone",
+        "Find the surface area of a sphere"
+    ],
+    "questions": [
+        {
+            "key": "g11-ch04-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "පාදය 6 cm වූ සමචතුරස්‍රාකාර පාදමක පිරමිඩයක එක් ත්‍රිකෝණාකාර මුහුණතක ඇල උස 5 cm යි. එක් මුහුණතක වර්ගඵලය කීයද? (cm²)",
+            "promptEn": "A square-based pyramid has base edge 6 cm and slant height 5 cm. What is the area of one triangular face? (cm²)",
+            "answer": "15",
+            "explanation": "½ × 6 × 5 = 15.",
+            "explanationEn": "½ × 6 × 5 = 15.",
+            "learningOutcome": "Find the surface area of a pyramid"
+        },
+        {
+            "key": "g11-ch04-q02",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "පාදය 6 cm හා ඇල උස 5 cm වූ සමචතුරස්‍රාකාර පාදමක පිරමිඩයක මුළු පෘෂ්ඨ වර්ගඵලය කීයද? (cm²)",
+            "promptEn": "A square-based pyramid has base edge 6 cm and slant height 5 cm. What is its total surface area? (cm²)",
+            "answer": "96",
+            "explanation": "36 + 4 × 15 = 96.",
+            "explanationEn": "36 + 4 × 15 = 96.",
+            "learningOutcome": "Find the surface area of a pyramid"
+        },
+        {
+            "key": "g11-ch04-q03",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "පාදය 8 cm හා ලම්බ උස 3 cm වූ සමචතුරස්‍රාකාර පාදමක සෘජු පිරමිඩයක ඇල උස කීයද? (cm)",
+            "promptEn": "A right pyramid has a square base of edge 8 cm and perpendicular height 3 cm. What is the slant height? (cm)",
+            "answer": "5",
+            "explanation": "√(4² + 3²) = 5.",
+            "explanationEn": "√(4² + 3²) = 5.",
+            "learningOutcome": "Find the slant height of a pyramid"
+        },
+        {
+            "key": "g11-ch04-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "අරය 7 cm හා ඇල උස 10 cm වූ කේතුවක වක්‍ර පෘෂ්ඨ වර්ගඵලය කීයද? (cm², π = 22/7)",
+            "promptEn": "A cone has radius 7 cm and slant height 10 cm. Find its curved surface area. (cm², π = 22/7)",
+            "answer": "220",
+            "explanation": "πrl = 22/7 × 7 × 10 = 220.",
+            "explanationEn": "πrl = 22/7 × 7 × 10 = 220.",
+            "learningOutcome": "Find the surface area of a cone"
+        },
+        {
+            "key": "g11-ch04-q05",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "අරය 7 cm හා ඇල උස 10 cm වූ ඝන කේතුවක මුළු පෘෂ්ඨ වර්ගඵලය කීයද? (cm², π = 22/7)",
+            "promptEn": "A solid cone has radius 7 cm and slant height 10 cm. Find its total surface area. (cm², π = 22/7)",
+            "answer": "374",
+            "explanation": "220 + 154 = 374.",
+            "explanationEn": "220 + 154 = 374.",
+            "learningOutcome": "Find the surface area of a cone"
+        },
+        {
+            "key": "g11-ch04-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "අරය 6 cm හා උස 8 cm වූ කේතුවක ඇල උස කීයද? (cm)",
+            "promptEn": "A cone has radius 6 cm and height 8 cm. Find its slant height. (cm)",
+            "answer": "10",
+            "explanation": "√(36 + 64) = 10.",
+            "explanationEn": "√(36 + 64) = 10.",
+            "learningOutcome": "Find the slant height of a cone"
+        },
+        {
+            "key": "g11-ch04-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "අරය 7 cm වූ ගෝලයක පෘෂ්ඨ වර්ගඵලය කීයද? (cm², π = 22/7)",
+            "promptEn": "Find the surface area of a sphere of radius 7 cm. (cm², π = 22/7)",
+            "answer": "616",
+            "explanation": "4πr² = 4 × 22/7 × 49 = 616.",
+            "explanationEn": "4πr² = 4 × 22/7 × 49 = 616.",
+            "learningOutcome": "Find the surface area of a sphere"
+        },
+        {
+            "key": "g11-ch04-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "අරය 7 cm වූ ඝන අර්ධගෝලයක මුළු පෘෂ්ඨ වර්ගඵලය කීයද? (cm², π = 22/7)",
+            "promptEn": "Find the total surface area of a solid hemisphere of radius 7 cm. (cm², π = 22/7)",
+            "answer": "462",
+            "explanation": "2πr² + πr² = 3πr² = 462.",
+            "explanationEn": "2πr² + πr² = 3πr² = 462.",
+            "learningOutcome": "Find the surface area of a hemisphere"
+        },
+        {
+            "key": "g11-ch04-q09",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "ගෝලයක පෘෂ්ඨ වර්ගඵලය සඳහා සූත්‍රය කුමක්ද?",
+            "promptEn": "What is the formula for the surface area of a sphere?",
+            "options": [
+                "4πr²",
+                "πr²",
+                "2πr²",
+                "4/3 πr³"
+            ],
+            "optionsEn": [
+                "4πr²",
+                "πr²",
+                "2πr²",
+                "4/3 πr³"
+            ],
+            "correct": 0,
+            "explanation": "4πr².",
+            "explanationEn": "4πr².",
+            "learningOutcome": "Find the surface area of a sphere"
+        },
+        {
+            "key": "g11-ch04-q10",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "කේතුවක වක්‍ර පෘෂ්ඨ වර්ගඵලය සඳහා සූත්‍රය කුමක්ද? (l = ඇල උස)",
+            "promptEn": "What is the formula for the curved surface area of a cone? (l = slant height)",
+            "options": [
+                "πrl",
+                "πr²l",
+                "2πrl",
+                "πr(r + l)"
+            ],
+            "optionsEn": [
+                "πrl",
+                "πr²l",
+                "2πrl",
+                "πr(r + l)"
+            ],
+            "correct": 0,
+            "explanation": "πrl.",
+            "explanationEn": "πrl.",
+            "learningOutcome": "Find the surface area of a cone"
+        },
+        {
+            "key": "g11-ch04-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමචතුරස්‍රාකාර පාදමක පිරමිඩයකට මුහුණත් කීයක් තිබේද?",
+            "promptEn": "How many faces does a square-based pyramid have?",
+            "options": [
+                "5",
+                "4",
+                "6",
+                "8"
+            ],
+            "optionsEn": [
+                "5",
+                "4",
+                "6",
+                "8"
+            ],
+            "correct": 0,
+            "explanation": "පාදම 1 + ත්‍රිකෝණ 4.",
+            "explanationEn": "1 base + 4 triangles.",
+            "learningOutcome": "Recognize pyramids"
+        },
+        {
+            "key": "g11-ch04-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "ගෝලයක අරය දෙගුණ කළ විට පෘෂ්ඨ වර්ගඵලය කී ගුණයකින් වැඩි වේද?",
+            "promptEn": "If the radius of a sphere is doubled, how many times larger is its surface area?",
+            "options": [
+                "4",
+                "2",
+                "8",
+                "6"
+            ],
+            "optionsEn": [
+                "4",
+                "2",
+                "8",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "වර්ගඵලය r² ට සමානුපාතිකයි.",
+            "explanationEn": "Area is proportional to r².",
+            "learningOutcome": "Find the surface area of a sphere"
+        },
+        {
+            "key": "g11-ch04-q13",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "කේතුවක ඇල උස ලම්බ උසට වඩා දිගු වේ.",
+            "promptEn": "The slant height of a cone is longer than its perpendicular height.",
+            "correct": 0,
+            "explanation": "ඇල උස සෘජුකෝණී ත්‍රිකෝණයේ කර්ණයයි.",
+            "explanationEn": "The slant height is the hypotenuse of a right triangle.",
+            "learningOutcome": "Find the slant height of a cone"
+        },
+        {
+            "key": "g11-ch04-q14",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "අර්ධගෝලයක වක්‍ර පෘෂ්ඨ වර්ගඵලය πr² වේ.",
+            "promptEn": "The curved surface area of a hemisphere is πr².",
+            "correct": 1,
+            "explanation": "එය 2πr² වේ.",
+            "explanationEn": "It is 2πr².",
+            "learningOutcome": "Find the surface area of a hemisphere"
+        },
+        {
+            "key": "g11-ch04-q15",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "කේතුවක l² = r² + h² වේ.",
+            "promptEn": "For a cone, l² = r² + h².",
+            "correct": 0,
+            "explanation": "පයිතගරස් ප්‍රමේයය.",
+            "explanationEn": "Pythagoras' theorem.",
+            "learningOutcome": "Find the slant height of a cone"
+        },
+        {
+            "key": "g11-ch04-g001",
+            "generated": true,
+            "topic": "surface",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 7 cm, උස 4 cm සිලින්ඩරයේ වක්‍ර පෘෂ්ඨය (π = 22/7)",
+            "promptEn": "Curved surface of a cylinder, r = 7 cm, h = 4 cm (π = 22/7)",
+            "options": [
+                "186 cm²",
+                "177 cm²",
+                "176 cm²",
+                "174 cm²"
+            ],
+            "optionsEn": [
+                "186 cm²",
+                "177 cm²",
+                "176 cm²",
+                "174 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 176 cm²",
+            "explanationEn": "Correct answer: 176 cm²",
+            "learningOutcome": "Surface Area of Solids: practice (surface)"
+        },
+        {
+            "key": "g11-ch04-g002",
+            "generated": true,
+            "topic": "surface",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 7 cm, උස 18 cm සිලින්ඩරයේ වක්‍ර පෘෂ්ඨය (π = 22/7)",
+            "promptEn": "Curved surface of a cylinder, r = 7 cm, h = 18 cm (π = 22/7)",
+            "options": [
+                "792 cm²",
+                "793 cm²",
+                "790 cm²",
+                "802 cm²"
+            ],
+            "optionsEn": [
+                "792 cm²",
+                "793 cm²",
+                "790 cm²",
+                "802 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 792 cm²",
+            "explanationEn": "Correct answer: 792 cm²",
+            "learningOutcome": "Surface Area of Solids: practice (surface)"
+        },
+        {
+            "key": "g11-ch04-g003",
+            "generated": true,
+            "topic": "surface",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 6 cm ඝනකයේ පෘෂ්ඨ වර්ගඵලය",
+            "promptEn": "Surface area of a cube with side 6 cm",
+            "options": [
+                "216 cm²",
+                "217 cm²",
+                "214 cm²",
+                "226 cm²"
+            ],
+            "optionsEn": [
+                "216 cm²",
+                "217 cm²",
+                "214 cm²",
+                "226 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 216 cm²",
+            "explanationEn": "Correct answer: 216 cm²",
+            "learningOutcome": "Surface Area of Solids: practice (surface)"
+        },
+        {
+            "key": "g11-ch04-g004",
+            "generated": true,
+            "topic": "surface",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 8 cm ඝනකයේ පෘෂ්ඨ වර්ගඵලය",
+            "promptEn": "Surface area of a cube with side 8 cm",
+            "options": [
+                "394 cm²",
+                "385 cm²",
+                "382 cm²",
+                "384 cm²"
+            ],
+            "optionsEn": [
+                "394 cm²",
+                "385 cm²",
+                "382 cm²",
+                "384 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 384 cm²",
+            "explanationEn": "Correct answer: 384 cm²",
+            "learningOutcome": "Surface Area of Solids: practice (surface)"
+        },
+        {
+            "key": "g11-ch04-g005",
+            "generated": true,
+            "topic": "surface",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 7 cm, උස 10 cm සිලින්ඩරයේ වක්‍ර පෘෂ්ඨය (π = 22/7)",
+            "promptEn": "Curved surface of a cylinder, r = 7 cm, h = 10 cm (π = 22/7)",
+            "options": [
+                "440 cm²",
+                "438 cm²",
+                "441 cm²",
+                "450 cm²"
+            ],
+            "optionsEn": [
+                "440 cm²",
+                "438 cm²",
+                "441 cm²",
+                "450 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 440 cm²",
+            "explanationEn": "Correct answer: 440 cm²",
+            "learningOutcome": "Surface Area of Solids: practice (surface)"
+        },
+        {
+            "key": "g11-ch04-g006",
+            "generated": true,
+            "topic": "surface",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 7 cm, උස 6 cm සිලින්ඩරයේ වක්‍ර පෘෂ්ඨය (π = 22/7)",
+            "promptEn": "Curved surface of a cylinder, r = 7 cm, h = 6 cm (π = 22/7)",
+            "options": [
+                "262 cm²",
+                "274 cm²",
+                "264 cm²",
+                "265 cm²"
+            ],
+            "optionsEn": [
+                "262 cm²",
+                "274 cm²",
+                "264 cm²",
+                "265 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 264 cm²",
+            "explanationEn": "Correct answer: 264 cm²",
+            "learningOutcome": "Surface Area of Solids: practice (surface)"
+        },
+        {
+            "key": "g11-ch04-g007",
+            "generated": true,
+            "topic": "surface",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 4 cm ඝනකයේ පෘෂ්ඨ වර්ගඵලය",
+            "promptEn": "Surface area of a cube with side 4 cm",
+            "options": [
+                "106 cm²",
+                "96 cm²",
+                "94 cm²",
+                "97 cm²"
+            ],
+            "optionsEn": [
+                "106 cm²",
+                "96 cm²",
+                "94 cm²",
+                "97 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 96 cm²",
+            "explanationEn": "Correct answer: 96 cm²",
+            "learningOutcome": "Surface Area of Solids: practice (surface)"
+        },
+        {
+            "key": "g11-ch04-g008",
+            "generated": true,
+            "topic": "surface",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 7 cm ඝනකයේ පෘෂ්ඨ වර්ගඵලය",
+            "promptEn": "Surface area of a cube with side 7 cm",
+            "options": [
+                "292 cm²",
+                "294 cm²",
+                "304 cm²",
+                "295 cm²"
+            ],
+            "optionsEn": [
+                "292 cm²",
+                "294 cm²",
+                "304 cm²",
+                "295 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 294 cm²",
+            "explanationEn": "Correct answer: 294 cm²",
+            "learningOutcome": "Surface Area of Solids: practice (surface)"
+        },
+        {
+            "key": "g11-ch04-g009",
+            "generated": true,
+            "topic": "surface",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 7 cm, උස 12 cm සිලින්ඩරයේ වක්‍ර පෘෂ්ඨය (π = 22/7)",
+            "promptEn": "Curved surface of a cylinder, r = 7 cm, h = 12 cm (π = 22/7)",
+            "options": [
+                "538 cm²",
+                "528 cm²",
+                "526 cm²",
+                "529 cm²"
+            ],
+            "optionsEn": [
+                "538 cm²",
+                "528 cm²",
+                "526 cm²",
+                "529 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 528 cm²",
+            "explanationEn": "Correct answer: 528 cm²",
+            "learningOutcome": "Surface Area of Solids: practice (surface)"
+        },
+        {
+            "key": "g11-ch04-g010",
+            "generated": true,
+            "topic": "surface",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 2 cm ඝනකයේ පෘෂ්ඨ වර්ගඵලය",
+            "promptEn": "Surface area of a cube with side 2 cm",
+            "options": [
+                "22 cm²",
+                "34 cm²",
+                "25 cm²",
+                "24 cm²"
+            ],
+            "optionsEn": [
+                "22 cm²",
+                "34 cm²",
+                "25 cm²",
+                "24 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 24 cm²",
+            "explanationEn": "Correct answer: 24 cm²",
+            "learningOutcome": "Surface Area of Solids: practice (surface)"
+        },
+        {
+            "key": "g11-ch04-g011",
+            "generated": true,
+            "topic": "surface",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 9 cm ඝනකයේ පෘෂ්ඨ වර්ගඵලය",
+            "promptEn": "Surface area of a cube with side 9 cm",
+            "options": [
+                "486 cm²",
+                "487 cm²",
+                "484 cm²",
+                "496 cm²"
+            ],
+            "optionsEn": [
+                "486 cm²",
+                "487 cm²",
+                "484 cm²",
+                "496 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 486 cm²",
+            "explanationEn": "Correct answer: 486 cm²",
+            "learningOutcome": "Surface Area of Solids: practice (surface)"
+        },
+        {
+            "key": "g11-ch04-g012",
+            "generated": true,
+            "topic": "surface",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 7 cm, උස 14 cm සිලින්ඩරයේ වක්‍ර පෘෂ්ඨය (π = 22/7)",
+            "promptEn": "Curved surface of a cylinder, r = 7 cm, h = 14 cm (π = 22/7)",
+            "options": [
+                "616 cm²",
+                "626 cm²",
+                "614 cm²",
+                "617 cm²"
+            ],
+            "optionsEn": [
+                "616 cm²",
+                "626 cm²",
+                "614 cm²",
+                "617 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 616 cm²",
+            "explanationEn": "Correct answer: 616 cm²",
+            "learningOutcome": "Surface Area of Solids: practice (surface)"
+        },
+        {
+            "key": "g11-ch04-g013",
+            "generated": true,
+            "topic": "surface",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 7 cm, උස 8 cm සිලින්ඩරයේ වක්‍ර පෘෂ්ඨය (π = 22/7)",
+            "promptEn": "Curved surface of a cylinder, r = 7 cm, h = 8 cm (π = 22/7)",
+            "options": [
+                "353 cm²",
+                "350 cm²",
+                "362 cm²",
+                "352 cm²"
+            ],
+            "optionsEn": [
+                "353 cm²",
+                "350 cm²",
+                "362 cm²",
+                "352 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 352 cm²",
+            "explanationEn": "Correct answer: 352 cm²",
+            "learningOutcome": "Surface Area of Solids: practice (surface)"
+        },
+        {
+            "key": "g11-ch04-g014",
+            "generated": true,
+            "topic": "surface",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 3 cm ඝනකයේ පෘෂ්ඨ වර්ගඵලය",
+            "promptEn": "Surface area of a cube with side 3 cm",
+            "options": [
+                "52 cm²",
+                "54 cm²",
+                "55 cm²",
+                "64 cm²"
+            ],
+            "optionsEn": [
+                "52 cm²",
+                "54 cm²",
+                "55 cm²",
+                "64 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 54 cm²",
+            "explanationEn": "Correct answer: 54 cm²",
+            "learningOutcome": "Surface Area of Solids: practice (surface)"
+        },
+        {
+            "key": "g11-ch04-g015",
+            "generated": true,
+            "topic": "surface",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 5 cm ඝනකයේ පෘෂ්ඨ වර්ගඵලය",
+            "promptEn": "Surface area of a cube with side 5 cm",
+            "options": [
+                "150 cm²",
+                "151 cm²",
+                "148 cm²",
+                "160 cm²"
+            ],
+            "optionsEn": [
+                "150 cm²",
+                "151 cm²",
+                "148 cm²",
+                "160 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 150 cm²",
+            "explanationEn": "Correct answer: 150 cm²",
+            "learningOutcome": "Surface Area of Solids: practice (surface)"
+        },
+        {
+            "key": "g11-ch04-g016",
+            "generated": true,
+            "topic": "surface",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 7 cm, උස 16 cm සිලින්ඩරයේ වක්‍ර පෘෂ්ඨය (π = 22/7)",
+            "promptEn": "Curved surface of a cylinder, r = 7 cm, h = 16 cm (π = 22/7)",
+            "options": [
+                "714 cm²",
+                "702 cm²",
+                "704 cm²",
+                "705 cm²"
+            ],
+            "optionsEn": [
+                "714 cm²",
+                "702 cm²",
+                "704 cm²",
+                "705 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 704 cm²",
+            "explanationEn": "Correct answer: 704 cm²",
+            "learningOutcome": "Surface Area of Solids: practice (surface)"
+        }
+    ]
 }

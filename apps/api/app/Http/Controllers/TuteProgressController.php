@@ -113,7 +113,7 @@ class TuteProgressController
         $data = $request->validate(['studentId' => 'nullable|integer|min:1']);
         $studentId = $data['studentId'] ?? null;
         $completed = $this->submissions($id)->selectRaw('count(*)')->whereColumn('student_id', 'users.id');
-        $students = $this->classStudents($access, $tute->class_id)
+        $students = $this->classStudents($access, $tute)
             ->select(['users.id', 'users.name'])
             ->selectSub($completed, 'completed_exercises')
             ->orderBy('users.name')->orderBy('users.id')->get();
@@ -148,7 +148,7 @@ class TuteProgressController
         if ($access->user->role === 'student') {
             $query->where('student_id', $access->user->id);
         } else {
-            $query->whereIn('student_id', $this->classStudents($access, $tute->class_id)->select('users.id'));
+            $query->whereIn('student_id', $this->classStudents($access, $tute)->select('users.id'));
         }
         $row = $query->find($submission) ?? abort(404);
         $disk = PrivateUploads::disk();
@@ -161,10 +161,15 @@ class TuteProgressController
         ]);
     }
 
-    private function classStudents(WorkspaceAccess $access, int $classId): Builder
+    /** Students the tute is for: its class, or (a grade-wide tute) every class of that grade this teacher has. */
+    private function classStudents(WorkspaceAccess $access, object $tute): Builder
     {
+        if ($tute->class_id === null) {
+            return $access->gradeStudents((int) $tute->grade);
+        }
+
         return $access->tenantQuery('users')->where('role', 'student')->where('status', 'active')
-            ->whereIn('users.id', DB::table('class_members')->where('class_id', $classId)->select('user_id'));
+            ->whereIn('users.id', DB::table('class_members')->where('class_id', $tute->class_id)->select('user_id'));
     }
 
     private function tutes(WorkspaceAccess $access): Builder
@@ -175,7 +180,7 @@ class TuteProgressController
 
     private function details(WorkspaceAccess $access): Builder
     {
-        return $this->tutes($access)->join('classes', 'classes.id', '=', 'lesson_worksheets.class_id')
+        return $this->tutes($access)->leftJoin('classes', 'classes.id', '=', 'lesson_worksheets.class_id')
             ->join('topics', 'topics.id', '=', 'lesson_worksheets.topic_id')
             ->select(['lesson_worksheets.*', 'classes.name as class_name', 'topics.title as topic_title',
                 'topics.subtitle as topic_subtitle', 'topics.grade']);

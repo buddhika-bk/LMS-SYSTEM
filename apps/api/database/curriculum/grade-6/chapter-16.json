@@ -1,233 +1,1058 @@
 {
- "number": 16,
- "part": 2,
- "title": "ද්‍රව මිනුම්",
- "titleEn": "Liquid Measurements",
- "outcomes": [
-  "ද්‍රව ප්‍රමාණ මැනීමට භාවිත කරන ඒකක හඳුනා ගැනීම",
-  "මිලිලීටර හා ලීටර අතර සම්බන්ධය හඳුනා ගැනීම",
-  "මිලිලීටර හා ලීටරවලින් දැක්වෙන ද්‍රව ප්‍රමාණ එකතු කිරීම හා අඩු කිරීම",
-  "ද්‍රව ප්‍රමාණ නිමානය කිරීම"
- ],
- "outcomesEn": [
-  "Identify the units used to measure quantities of liquids",
-  "Identify the relationship between millilitres and litres",
-  "Add and subtract measurements of liquid amounts expressed in millilitres and litres",
-  "Estimate quantities of liquids"
- ],
- "questions": [
-  {
-   "key": "g6-ch16-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "ලීටරයක මිලිලීටර කීයක් තිබේද?",
-   "promptEn": "How many millilitres are there in one litre?",
-   "answer": "1000",
-   "explanation": "1 l = 1000 ml.",
-   "explanationEn": "1 l = 1000 ml.",
-   "learningOutcome": "Know the relationship between millilitres and litres"
-  },
-  {
-   "key": "g6-ch16-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "3 l මිලිලීටරවලින් කීයද?",
-   "promptEn": "How many millilitres are there in 3 l?",
-   "answer": "3000",
-   "explanation": "3 × 1000 = 3000 ml.",
-   "explanationEn": "3 × 1000 = 3000 ml.",
-   "learningOutcome": "Convert litres to millilitres"
-  },
-  {
-   "key": "g6-ch16-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "2 l 250 ml මිලිලීටරවලින් කීයද?",
-   "promptEn": "How many millilitres is 2 l 250 ml?",
-   "answer": "2250",
-   "explanation": "2 l = 2000 ml. 2000 + 250 = 2250 ml.",
-   "explanationEn": "2 l = 2000 ml, and 2000 + 250 = 2250 ml.",
-   "learningOutcome": "Convert between litres and millilitres"
-  },
-  {
-   "key": "g6-ch16-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "4500 ml ලීටරවලින් කීයද?",
-   "promptEn": "How many litres is 4500 ml?",
-   "answer": "4.5",
-   "explanation": "4500 ÷ 1000 = 4.5 l (එනම් 4 l 500 ml).",
-   "explanationEn": "4500 ÷ 1000 = 4.5 l (that is 4 l 500 ml).",
-   "learningOutcome": "Convert millilitres to litres"
-  },
-  {
-   "key": "g6-ch16-q05",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "තේ හැන්දක ඖෂධ ප්‍රමාණයක් මැනීමට වඩාත් සුදුසු ඒකකය කුමක්ද?",
-   "promptEn": "Which unit is most suitable for measuring a teaspoon of medicine?",
-   "options": [
-    "මිලිලීටර",
-    "ලීටර",
-    "කිලෝග්‍රෑම්",
-    "මීටර"
-   ],
-   "optionsEn": [
-    "Millilitres",
-    "Litres",
-    "Kilograms",
-    "Metres"
-   ],
-   "correct": 0,
-   "explanation": "කුඩා ද්‍රව ප්‍රමාණ මිලිලීටරවලින් මනී.",
-   "explanationEn": "Small amounts of liquid are measured in millilitres.",
-   "learningOutcome": "Identify units used to measure liquids"
-  },
-  {
-   "key": "g6-ch16-q06",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "ජල ටැංකියක ධාරිතාව මැනීමට වඩාත් සුදුසු ඒකකය කුමක්ද?",
-   "promptEn": "Which unit is most suitable for measuring the capacity of a water tank?",
-   "options": [
-    "ලීටර",
-    "මිලිලීටර",
-    "සෙන්ටිමීටර",
-    "ග්‍රෑම්"
-   ],
-   "optionsEn": [
-    "Litres",
-    "Millilitres",
-    "Centimetres",
-    "Grams"
-   ],
-   "correct": 0,
-   "explanation": "විශාල ද්‍රව ප්‍රමාණ ලීටරවලින් මනී.",
-   "explanationEn": "Large amounts of liquid are measured in litres.",
-   "learningOutcome": "Identify units used to measure liquids"
-  },
-  {
-   "key": "g6-ch16-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "1 l 400 ml හා 2 l 300 ml එකතු කළ විට මුළු ප්‍රමාණය මිලිලීටරවලින් කීයද?",
-   "promptEn": "Add 1 l 400 ml and 2 l 300 ml. What is the total in millilitres?",
-   "answer": "3700",
-   "explanation": "1400 ml + 2300 ml = 3700 ml (3 l 700 ml).",
-   "explanationEn": "1400 ml + 2300 ml = 3700 ml (3 l 700 ml).",
-   "learningOutcome": "Add liquid measurements"
-  },
-  {
-   "key": "g6-ch16-q08",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "2 l 800 ml හා 1 l 500 ml එකතු කළ විට මුළු ප්‍රමාණය මිලිලීටරවලින් කීයද?",
-   "promptEn": "Add 2 l 800 ml and 1 l 500 ml. What is the total in millilitres?",
-   "answer": "4300",
-   "explanation": "800 + 500 = 1300 ml = 1 l 300 ml. 2 + 1 + 1 = 4 l. මුළු ප්‍රමාණය 4 l 300 ml = 4300 ml.",
-   "explanationEn": "800 + 500 = 1300 ml = 1 l 300 ml, and 2 + 1 + 1 = 4 l. Total 4 l 300 ml = 4300 ml.",
-   "learningOutcome": "Add liquid measurements"
-  },
-  {
-   "key": "g6-ch16-q09",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ලීටර 2 ක කිරි බෝතලයකින් 750 ml ක් භාවිත කළේය. ඉතිරි කිරි ප්‍රමාණය මිලිලීටරවලින් කීයද?",
-   "promptEn": "750 ml was used from a 2 litre bottle of milk. How many millilitres are left?",
-   "answer": "1250",
-   "explanation": "2000 − 750 = 1250 ml.",
-   "explanationEn": "2000 − 750 = 1250 ml.",
-   "learningOutcome": "Subtract liquid measurements"
-  },
-  {
-   "key": "g6-ch16-q10",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "5 l 200 ml න් 2 l 600 ml අඩු කළ විට ඉතිරිය මිලිලීටරවලින් කීයද?",
-   "promptEn": "Subtract 2 l 600 ml from 5 l 200 ml. What is left in millilitres?",
-   "answer": "2600",
-   "explanation": "5200 − 2600 = 2600 ml (2 l 600 ml).",
-   "explanationEn": "5200 − 2600 = 2600 ml (2 l 600 ml).",
-   "learningOutcome": "Subtract liquid measurements"
-  },
-  {
-   "key": "g6-ch16-q11",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "500 ml යනු ලීටරයෙන් භාගයකි.",
-   "promptEn": "500 ml is half a litre.",
-   "correct": 0,
-   "explanation": "1000 ml ÷ 2 = 500 ml.",
-   "explanationEn": "1000 ml ÷ 2 = 500 ml.",
-   "learningOutcome": "Know the relationship between millilitres and litres"
-  },
-  {
-   "key": "g6-ch16-q12",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "1 l 50 ml = 1500 ml වේ.",
-   "promptEn": "1 l 50 ml = 1500 ml.",
-   "correct": 1,
-   "explanation": "1 l 50 ml = 1000 + 50 = 1050 ml.",
-   "explanationEn": "1 l 50 ml = 1000 + 50 = 1050 ml.",
-   "learningOutcome": "Convert between litres and millilitres"
-  },
-  {
-   "key": "g6-ch16-q13",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "සාමාන්‍ය තේ කෝප්පයක තේ ප්‍රමාණය පිළිබඳ හොඳම නිමානය කුමක්ද?",
-   "promptEn": "What is the best estimate of the amount of tea in a normal teacup?",
-   "options": [
-    "150 ml පමණ",
-    "15 l පමණ",
-    "1 ml පමණ",
-    "1500 l පමණ"
-   ],
-   "optionsEn": [
-    "About 150 ml",
-    "About 15 l",
-    "About 1 ml",
-    "About 1500 l"
-   ],
-   "correct": 0,
-   "explanation": "සාමාන්‍ය තේ කෝප්පයක 150 ml – 200 ml පමණ ඇත.",
-   "explanationEn": "A normal teacup holds about 150 ml to 200 ml.",
-   "learningOutcome": "Estimate quantities of liquids"
-  },
-  {
-   "key": "g6-ch16-q14",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "250 ml වීදුරු 6 ක් පිරවීමට අවශ්‍ය ජූස් ප්‍රමාණය ලීටරවලින් කීයද?",
-   "promptEn": "How many litres of juice are needed to fill 6 glasses of 250 ml each?",
-   "answer": "1.5",
-   "explanation": "6 × 250 = 1500 ml = 1.5 l.",
-   "explanationEn": "6 × 250 = 1500 ml = 1.5 l.",
-   "learningOutcome": "Solve problems with liquid measurements"
-  },
-  {
-   "key": "g6-ch16-q15",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "1 l 200 ml, 1500 ml, 1 l 90 ml අතරින් විශාලතම ප්‍රමාණය කුමක්ද?",
-   "promptEn": "Which is the largest amount: 1 l 200 ml, 1500 ml or 1 l 90 ml?",
-   "options": [
-    "1500 ml",
-    "1 l 200 ml",
-    "1 l 90 ml",
-    "සියල්ල සමානයි"
-   ],
-   "optionsEn": [
-    "1500 ml",
-    "1 l 200 ml",
-    "1 l 90 ml",
-    "They are all equal"
-   ],
-   "correct": 0,
-   "explanation": "මිලිලීටරවලින්: 1200 ml, 1500 ml, 1090 ml. විශාලතම 1500 ml.",
-   "explanationEn": "In millilitres: 1200 ml, 1500 ml and 1090 ml. The largest is 1500 ml.",
-   "learningOutcome": "Compare liquid measurements"
-  }
- ]
+    "number": 16,
+    "part": 2,
+    "title": "ද්‍රව මිනුම්",
+    "titleEn": "Liquid Measurements",
+    "outcomes": [
+        "ද්‍රව ප්‍රමාණ මැනීමට භාවිත කරන ඒකක හඳුනා ගැනීම",
+        "මිලිලීටර හා ලීටර අතර සම්බන්ධය හඳුනා ගැනීම",
+        "මිලිලීටර හා ලීටරවලින් දැක්වෙන ද්‍රව ප්‍රමාණ එකතු කිරීම හා අඩු කිරීම",
+        "ද්‍රව ප්‍රමාණ නිමානය කිරීම"
+    ],
+    "outcomesEn": [
+        "Identify the units used to measure quantities of liquids",
+        "Identify the relationship between millilitres and litres",
+        "Add and subtract measurements of liquid amounts expressed in millilitres and litres",
+        "Estimate quantities of liquids"
+    ],
+    "questions": [
+        {
+            "key": "g6-ch16-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "ලීටරයක මිලිලීටර කීයක් තිබේද?",
+            "promptEn": "How many millilitres are there in one litre?",
+            "answer": "1000",
+            "explanation": "1 l = 1000 ml.",
+            "explanationEn": "1 l = 1000 ml.",
+            "learningOutcome": "Know the relationship between millilitres and litres"
+        },
+        {
+            "key": "g6-ch16-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "3 l මිලිලීටරවලින් කීයද?",
+            "promptEn": "How many millilitres are there in 3 l?",
+            "answer": "3000",
+            "explanation": "3 × 1000 = 3000 ml.",
+            "explanationEn": "3 × 1000 = 3000 ml.",
+            "learningOutcome": "Convert litres to millilitres"
+        },
+        {
+            "key": "g6-ch16-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "2 l 250 ml මිලිලීටරවලින් කීයද?",
+            "promptEn": "How many millilitres is 2 l 250 ml?",
+            "answer": "2250",
+            "explanation": "2 l = 2000 ml. 2000 + 250 = 2250 ml.",
+            "explanationEn": "2 l = 2000 ml, and 2000 + 250 = 2250 ml.",
+            "learningOutcome": "Convert between litres and millilitres"
+        },
+        {
+            "key": "g6-ch16-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "4500 ml ලීටරවලින් කීයද?",
+            "promptEn": "How many litres is 4500 ml?",
+            "answer": "4.5",
+            "explanation": "4500 ÷ 1000 = 4.5 l (එනම් 4 l 500 ml).",
+            "explanationEn": "4500 ÷ 1000 = 4.5 l (that is 4 l 500 ml).",
+            "learningOutcome": "Convert millilitres to litres"
+        },
+        {
+            "key": "g6-ch16-q05",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "තේ හැන්දක ඖෂධ ප්‍රමාණයක් මැනීමට වඩාත් සුදුසු ඒකකය කුමක්ද?",
+            "promptEn": "Which unit is most suitable for measuring a teaspoon of medicine?",
+            "options": [
+                "මිලිලීටර",
+                "ලීටර",
+                "කිලෝග්‍රෑම්",
+                "මීටර"
+            ],
+            "optionsEn": [
+                "Millilitres",
+                "Litres",
+                "Kilograms",
+                "Metres"
+            ],
+            "correct": 0,
+            "explanation": "කුඩා ද්‍රව ප්‍රමාණ මිලිලීටරවලින් මනී.",
+            "explanationEn": "Small amounts of liquid are measured in millilitres.",
+            "learningOutcome": "Identify units used to measure liquids"
+        },
+        {
+            "key": "g6-ch16-q06",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "ජල ටැංකියක ධාරිතාව මැනීමට වඩාත් සුදුසු ඒකකය කුමක්ද?",
+            "promptEn": "Which unit is most suitable for measuring the capacity of a water tank?",
+            "options": [
+                "ලීටර",
+                "මිලිලීටර",
+                "සෙන්ටිමීටර",
+                "ග්‍රෑම්"
+            ],
+            "optionsEn": [
+                "Litres",
+                "Millilitres",
+                "Centimetres",
+                "Grams"
+            ],
+            "correct": 0,
+            "explanation": "විශාල ද්‍රව ප්‍රමාණ ලීටරවලින් මනී.",
+            "explanationEn": "Large amounts of liquid are measured in litres.",
+            "learningOutcome": "Identify units used to measure liquids"
+        },
+        {
+            "key": "g6-ch16-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "1 l 400 ml හා 2 l 300 ml එකතු කළ විට මුළු ප්‍රමාණය මිලිලීටරවලින් කීයද?",
+            "promptEn": "Add 1 l 400 ml and 2 l 300 ml. What is the total in millilitres?",
+            "answer": "3700",
+            "explanation": "1400 ml + 2300 ml = 3700 ml (3 l 700 ml).",
+            "explanationEn": "1400 ml + 2300 ml = 3700 ml (3 l 700 ml).",
+            "learningOutcome": "Add liquid measurements"
+        },
+        {
+            "key": "g6-ch16-q08",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "2 l 800 ml හා 1 l 500 ml එකතු කළ විට මුළු ප්‍රමාණය මිලිලීටරවලින් කීයද?",
+            "promptEn": "Add 2 l 800 ml and 1 l 500 ml. What is the total in millilitres?",
+            "answer": "4300",
+            "explanation": "800 + 500 = 1300 ml = 1 l 300 ml. 2 + 1 + 1 = 4 l. මුළු ප්‍රමාණය 4 l 300 ml = 4300 ml.",
+            "explanationEn": "800 + 500 = 1300 ml = 1 l 300 ml, and 2 + 1 + 1 = 4 l. Total 4 l 300 ml = 4300 ml.",
+            "learningOutcome": "Add liquid measurements"
+        },
+        {
+            "key": "g6-ch16-q09",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ලීටර 2 ක කිරි බෝතලයකින් 750 ml ක් භාවිත කළේය. ඉතිරි කිරි ප්‍රමාණය මිලිලීටරවලින් කීයද?",
+            "promptEn": "750 ml was used from a 2 litre bottle of milk. How many millilitres are left?",
+            "answer": "1250",
+            "explanation": "2000 − 750 = 1250 ml.",
+            "explanationEn": "2000 − 750 = 1250 ml.",
+            "learningOutcome": "Subtract liquid measurements"
+        },
+        {
+            "key": "g6-ch16-q10",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "5 l 200 ml න් 2 l 600 ml අඩු කළ විට ඉතිරිය මිලිලීටරවලින් කීයද?",
+            "promptEn": "Subtract 2 l 600 ml from 5 l 200 ml. What is left in millilitres?",
+            "answer": "2600",
+            "explanation": "5200 − 2600 = 2600 ml (2 l 600 ml).",
+            "explanationEn": "5200 − 2600 = 2600 ml (2 l 600 ml).",
+            "learningOutcome": "Subtract liquid measurements"
+        },
+        {
+            "key": "g6-ch16-q11",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "500 ml යනු ලීටරයෙන් භාගයකි.",
+            "promptEn": "500 ml is half a litre.",
+            "correct": 0,
+            "explanation": "1000 ml ÷ 2 = 500 ml.",
+            "explanationEn": "1000 ml ÷ 2 = 500 ml.",
+            "learningOutcome": "Know the relationship between millilitres and litres"
+        },
+        {
+            "key": "g6-ch16-q12",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "1 l 50 ml = 1500 ml වේ.",
+            "promptEn": "1 l 50 ml = 1500 ml.",
+            "correct": 1,
+            "explanation": "1 l 50 ml = 1000 + 50 = 1050 ml.",
+            "explanationEn": "1 l 50 ml = 1000 + 50 = 1050 ml.",
+            "learningOutcome": "Convert between litres and millilitres"
+        },
+        {
+            "key": "g6-ch16-q13",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාමාන්‍ය තේ කෝප්පයක තේ ප්‍රමාණය පිළිබඳ හොඳම නිමානය කුමක්ද?",
+            "promptEn": "What is the best estimate of the amount of tea in a normal teacup?",
+            "options": [
+                "150 ml පමණ",
+                "15 l පමණ",
+                "1 ml පමණ",
+                "1500 l පමණ"
+            ],
+            "optionsEn": [
+                "About 150 ml",
+                "About 15 l",
+                "About 1 ml",
+                "About 1500 l"
+            ],
+            "correct": 0,
+            "explanation": "සාමාන්‍ය තේ කෝප්පයක 150 ml – 200 ml පමණ ඇත.",
+            "explanationEn": "A normal teacup holds about 150 ml to 200 ml.",
+            "learningOutcome": "Estimate quantities of liquids"
+        },
+        {
+            "key": "g6-ch16-q14",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "250 ml වීදුරු 6 ක් පිරවීමට අවශ්‍ය ජූස් ප්‍රමාණය ලීටරවලින් කීයද?",
+            "promptEn": "How many litres of juice are needed to fill 6 glasses of 250 ml each?",
+            "answer": "1.5",
+            "explanation": "6 × 250 = 1500 ml = 1.5 l.",
+            "explanationEn": "6 × 250 = 1500 ml = 1.5 l.",
+            "learningOutcome": "Solve problems with liquid measurements"
+        },
+        {
+            "key": "g6-ch16-q15",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "1 l 200 ml, 1500 ml, 1 l 90 ml අතරින් විශාලතම ප්‍රමාණය කුමක්ද?",
+            "promptEn": "Which is the largest amount: 1 l 200 ml, 1500 ml or 1 l 90 ml?",
+            "options": [
+                "1500 ml",
+                "1 l 200 ml",
+                "1 l 90 ml",
+                "සියල්ල සමානයි"
+            ],
+            "optionsEn": [
+                "1500 ml",
+                "1 l 200 ml",
+                "1 l 90 ml",
+                "They are all equal"
+            ],
+            "correct": 0,
+            "explanation": "මිලිලීටරවලින්: 1200 ml, 1500 ml, 1090 ml. විශාලතම 1500 ml.",
+            "explanationEn": "In millilitres: 1200 ml, 1500 ml and 1090 ml. The largest is 1500 ml.",
+            "learningOutcome": "Compare liquid measurements"
+        },
+        {
+            "key": "g6-ch16-g001",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 cm × 3 cm × 5 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 5 × 3 × 5 cm cuboid",
+            "options": [
+                "85 cm³",
+                "73 cm³",
+                "76 cm³",
+                "75 cm³"
+            ],
+            "optionsEn": [
+                "85 cm³",
+                "73 cm³",
+                "76 cm³",
+                "75 cm³"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 75 cm³",
+            "explanationEn": "Correct answer: 75 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g002",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 cm × 6 cm × 2 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 9 × 6 × 2 cm cuboid",
+            "options": [
+                "109 cm³",
+                "108 cm³",
+                "118 cm³",
+                "106 cm³"
+            ],
+            "optionsEn": [
+                "109 cm³",
+                "108 cm³",
+                "118 cm³",
+                "106 cm³"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 108 cm³",
+            "explanationEn": "Correct answer: 108 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g003",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 7 cm ඝනකයේ පරිමාව",
+            "promptEn": "Volume of a cube with side 7 cm",
+            "options": [
+                "343 cm³",
+                "344 cm³",
+                "341 cm³",
+                "353 cm³"
+            ],
+            "optionsEn": [
+                "343 cm³",
+                "344 cm³",
+                "341 cm³",
+                "353 cm³"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 343 cm³",
+            "explanationEn": "Correct answer: 343 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g004",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 cm × 8 cm × 4 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 8 × 8 × 4 cm cuboid",
+            "options": [
+                "254 cm³",
+                "266 cm³",
+                "256 cm³",
+                "257 cm³"
+            ],
+            "optionsEn": [
+                "254 cm³",
+                "266 cm³",
+                "256 cm³",
+                "257 cm³"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 256 cm³",
+            "explanationEn": "Correct answer: 256 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g005",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7000 cm³ = ? l",
+            "promptEn": "7000 cm³ = ? litres",
+            "options": [
+                "10",
+                "7",
+                "8",
+                "5"
+            ],
+            "optionsEn": [
+                "10",
+                "7",
+                "8",
+                "5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g006",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6000 cm³ = ? l",
+            "promptEn": "6000 cm³ = ? litres",
+            "options": [
+                "4",
+                "6",
+                "9",
+                "7"
+            ],
+            "optionsEn": [
+                "4",
+                "6",
+                "9",
+                "7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g007",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2000 cm³ = ? l",
+            "promptEn": "2000 cm³ = ? litres",
+            "options": [
+                "3",
+                "2",
+                "0",
+                "5"
+            ],
+            "optionsEn": [
+                "3",
+                "2",
+                "0",
+                "5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g008",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 4 cm ඝනකයේ පරිමාව",
+            "promptEn": "Volume of a cube with side 4 cm",
+            "options": [
+                "62 cm³",
+                "74 cm³",
+                "65 cm³",
+                "64 cm³"
+            ],
+            "optionsEn": [
+                "62 cm³",
+                "74 cm³",
+                "65 cm³",
+                "64 cm³"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 64 cm³",
+            "explanationEn": "Correct answer: 64 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g009",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 cm × 5 cm × 6 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 4 × 5 × 6 cm cuboid",
+            "options": [
+                "118 cm³",
+                "120 cm³",
+                "121 cm³",
+                "130 cm³"
+            ],
+            "optionsEn": [
+                "118 cm³",
+                "120 cm³",
+                "121 cm³",
+                "130 cm³"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 120 cm³",
+            "explanationEn": "Correct answer: 120 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g010",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 cm × 2 cm × 3 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 10 × 2 × 3 cm cuboid",
+            "options": [
+                "70 cm³",
+                "60 cm³",
+                "58 cm³",
+                "61 cm³"
+            ],
+            "optionsEn": [
+                "70 cm³",
+                "60 cm³",
+                "58 cm³",
+                "61 cm³"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 60 cm³",
+            "explanationEn": "Correct answer: 60 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g011",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 cm × 6 cm × 6 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 10 × 6 × 6 cm cuboid",
+            "options": [
+                "360 cm³",
+                "361 cm³",
+                "370 cm³",
+                "358 cm³"
+            ],
+            "optionsEn": [
+                "360 cm³",
+                "361 cm³",
+                "370 cm³",
+                "358 cm³"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 360 cm³",
+            "explanationEn": "Correct answer: 360 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g012",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 3 cm ඝනකයේ පරිමාව",
+            "promptEn": "Volume of a cube with side 3 cm",
+            "options": [
+                "28 cm³",
+                "37 cm³",
+                "27 cm³",
+                "25 cm³"
+            ],
+            "optionsEn": [
+                "28 cm³",
+                "37 cm³",
+                "27 cm³",
+                "25 cm³"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 27 cm³",
+            "explanationEn": "Correct answer: 27 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g013",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9000 cm³ = ? l",
+            "promptEn": "9000 cm³ = ? litres",
+            "options": [
+                "10",
+                "7",
+                "9",
+                "12"
+            ],
+            "optionsEn": [
+                "10",
+                "7",
+                "9",
+                "12"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g014",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 6 cm ඝනකයේ පරිමාව",
+            "promptEn": "Volume of a cube with side 6 cm",
+            "options": [
+                "216 cm³",
+                "217 cm³",
+                "226 cm³",
+                "214 cm³"
+            ],
+            "optionsEn": [
+                "216 cm³",
+                "217 cm³",
+                "226 cm³",
+                "214 cm³"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 216 cm³",
+            "explanationEn": "Correct answer: 216 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g015",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8000 cm³ = ? l",
+            "promptEn": "8000 cm³ = ? litres",
+            "options": [
+                "6",
+                "11",
+                "9",
+                "8"
+            ],
+            "optionsEn": [
+                "6",
+                "11",
+                "9",
+                "8"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g016",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4000 cm³ = ? l",
+            "promptEn": "4000 cm³ = ? litres",
+            "options": [
+                "2",
+                "4",
+                "7",
+                "5"
+            ],
+            "optionsEn": [
+                "2",
+                "4",
+                "7",
+                "5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g017",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 cm × 3 cm × 5 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 7 × 3 × 5 cm cuboid",
+            "options": [
+                "106 cm³",
+                "105 cm³",
+                "115 cm³",
+                "103 cm³"
+            ],
+            "optionsEn": [
+                "106 cm³",
+                "105 cm³",
+                "115 cm³",
+                "103 cm³"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 105 cm³",
+            "explanationEn": "Correct answer: 105 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g018",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 cm × 3 cm × 6 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 7 × 3 × 6 cm cuboid",
+            "options": [
+                "124 cm³",
+                "127 cm³",
+                "136 cm³",
+                "126 cm³"
+            ],
+            "optionsEn": [
+                "124 cm³",
+                "127 cm³",
+                "136 cm³",
+                "126 cm³"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 126 cm³",
+            "explanationEn": "Correct answer: 126 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g019",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5000 cm³ = ? l",
+            "promptEn": "5000 cm³ = ? litres",
+            "options": [
+                "5",
+                "6",
+                "8",
+                "3"
+            ],
+            "optionsEn": [
+                "5",
+                "6",
+                "8",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g020",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3000 cm³ = ? l",
+            "promptEn": "3000 cm³ = ? litres",
+            "options": [
+                "1",
+                "6",
+                "4",
+                "3"
+            ],
+            "optionsEn": [
+                "1",
+                "6",
+                "4",
+                "3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g021",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 8 cm ඝනකයේ පරිමාව",
+            "promptEn": "Volume of a cube with side 8 cm",
+            "options": [
+                "512 cm³",
+                "522 cm³",
+                "510 cm³",
+                "513 cm³"
+            ],
+            "optionsEn": [
+                "512 cm³",
+                "522 cm³",
+                "510 cm³",
+                "513 cm³"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 512 cm³",
+            "explanationEn": "Correct answer: 512 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g022",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 2 cm ඝනකයේ පරිමාව",
+            "promptEn": "Volume of a cube with side 2 cm",
+            "options": [
+                "9 cm³",
+                "6 cm³",
+                "11 cm³",
+                "8 cm³"
+            ],
+            "optionsEn": [
+                "9 cm³",
+                "6 cm³",
+                "11 cm³",
+                "8 cm³"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8 cm³",
+            "explanationEn": "Correct answer: 8 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g023",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 cm × 6 cm × 3 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 9 × 6 × 3 cm cuboid",
+            "options": [
+                "172 cm³",
+                "163 cm³",
+                "160 cm³",
+                "162 cm³"
+            ],
+            "optionsEn": [
+                "172 cm³",
+                "163 cm³",
+                "160 cm³",
+                "162 cm³"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 162 cm³",
+            "explanationEn": "Correct answer: 162 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g024",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10000 cm³ = ? l",
+            "promptEn": "10000 cm³ = ? litres",
+            "options": [
+                "8",
+                "10",
+                "11",
+                "13"
+            ],
+            "optionsEn": [
+                "8",
+                "10",
+                "11",
+                "13"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g025",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 cm × 2 cm × 5 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 3 × 2 × 5 cm cuboid",
+            "options": [
+                "28 cm³",
+                "30 cm³",
+                "40 cm³",
+                "31 cm³"
+            ],
+            "optionsEn": [
+                "28 cm³",
+                "30 cm³",
+                "40 cm³",
+                "31 cm³"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 30 cm³",
+            "explanationEn": "Correct answer: 30 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g026",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 cm × 6 cm × 3 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 7 × 6 × 3 cm cuboid",
+            "options": [
+                "124 cm³",
+                "127 cm³",
+                "136 cm³",
+                "126 cm³"
+            ],
+            "optionsEn": [
+                "124 cm³",
+                "127 cm³",
+                "136 cm³",
+                "126 cm³"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 126 cm³",
+            "explanationEn": "Correct answer: 126 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g027",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 cm × 2 cm × 4 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 7 × 2 × 4 cm cuboid",
+            "options": [
+                "56 cm³",
+                "66 cm³",
+                "54 cm³",
+                "57 cm³"
+            ],
+            "optionsEn": [
+                "56 cm³",
+                "66 cm³",
+                "54 cm³",
+                "57 cm³"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 56 cm³",
+            "explanationEn": "Correct answer: 56 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g028",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 cm × 6 cm × 3 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 3 × 6 × 3 cm cuboid",
+            "options": [
+                "54 cm³",
+                "55 cm³",
+                "64 cm³",
+                "52 cm³"
+            ],
+            "optionsEn": [
+                "54 cm³",
+                "55 cm³",
+                "64 cm³",
+                "52 cm³"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 54 cm³",
+            "explanationEn": "Correct answer: 54 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g029",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 cm × 4 cm × 2 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 8 × 4 × 2 cm cuboid",
+            "options": [
+                "65 cm³",
+                "74 cm³",
+                "64 cm³",
+                "62 cm³"
+            ],
+            "optionsEn": [
+                "65 cm³",
+                "74 cm³",
+                "64 cm³",
+                "62 cm³"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 64 cm³",
+            "explanationEn": "Correct answer: 64 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g030",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 cm × 3 cm × 4 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 10 × 3 × 4 cm cuboid",
+            "options": [
+                "121 cm³",
+                "118 cm³",
+                "120 cm³",
+                "130 cm³"
+            ],
+            "optionsEn": [
+                "121 cm³",
+                "118 cm³",
+                "120 cm³",
+                "130 cm³"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 120 cm³",
+            "explanationEn": "Correct answer: 120 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g031",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 cm × 4 cm × 5 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 4 × 4 × 5 cm cuboid",
+            "options": [
+                "90 cm³",
+                "80 cm³",
+                "81 cm³",
+                "78 cm³"
+            ],
+            "optionsEn": [
+                "90 cm³",
+                "80 cm³",
+                "81 cm³",
+                "78 cm³"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 80 cm³",
+            "explanationEn": "Correct answer: 80 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g032",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 cm × 8 cm × 6 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 5 × 8 × 6 cm cuboid",
+            "options": [
+                "238 cm³",
+                "240 cm³",
+                "241 cm³",
+                "250 cm³"
+            ],
+            "optionsEn": [
+                "238 cm³",
+                "240 cm³",
+                "241 cm³",
+                "250 cm³"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 240 cm³",
+            "explanationEn": "Correct answer: 240 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g6-ch16-g033",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 cm × 3 cm × 2 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 5 × 3 × 2 cm cuboid",
+            "options": [
+                "30 cm³",
+                "40 cm³",
+                "31 cm³",
+                "28 cm³"
+            ],
+            "optionsEn": [
+                "30 cm³",
+                "40 cm³",
+                "31 cm³",
+                "28 cm³"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 30 cm³",
+            "explanationEn": "Correct answer: 30 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        }
+    ]
 }

@@ -1,229 +1,2354 @@
 {
- "number": 2,
- "part": 1,
- "title": "වර්ගමූලය",
- "titleEn": "Square Root",
- "outcomes": [
-  "පූර්ණ වර්ගයක් නොවන ධන සංඛ්‍යාවක වර්ගමූලය ආසන්න කිරීම",
-  "බෙදීමේ ක්‍රමයෙන් වර්ගමූලයේ ආසන්න අගය සෙවීම"
- ],
- "outcomesEn": [
-  "Approximate the square root of a positive number that is not a perfect square",
-  "Use the division method to approximate a square root"
- ],
- "questions": [
-  {
-   "key": "g10-ch02-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "√30 පිහිටන්නේ කුමන පූර්ණ සංඛ්‍යා දෙක අතරද?",
-   "promptEn": "Between which two whole numbers is √30?",
-   "options": [
-    "5 හා 6",
-    "4 හා 5",
-    "6 හා 7",
-    "3 හා 4"
-   ],
-   "optionsEn": [
-    "5 and 6",
-    "4 and 5",
-    "6 and 7",
-    "3 and 4"
-   ],
-   "correct": 0,
-   "explanation": "5² = 25, 6² = 36. 25 < 30 < 36.",
-   "explanationEn": "5² = 25 and 6² = 36, and 25 < 30 < 36.",
-   "learningOutcome": "Approximate square roots"
-  },
-  {
-   "key": "g10-ch02-q02",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "√50 හි ආසන්න අගය එක් දශමස්ථානයකට කුමක්ද?",
-   "promptEn": "What is √50 to one decimal place?",
-   "options": [
-    "7.1",
-    "7.0",
-    "7.5",
-    "25.0"
-   ],
-   "optionsEn": [
-    "7.1",
-    "7.0",
-    "7.5",
-    "25.0"
-   ],
-   "correct": 0,
-   "explanation": "7.07² ≈ 50. එක් දශමස්ථානයකට 7.1.",
-   "explanationEn": "7.07² ≈ 50, so 7.1 to one decimal place.",
-   "learningOutcome": "Approximate square roots"
-  },
-  {
-   "key": "g10-ch02-q03",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "√144 හි අගය කීයද?",
-   "promptEn": "What is √144?",
-   "answer": "12",
-   "explanation": "12 × 12 = 144.",
-   "explanationEn": "12 × 12 = 144.",
-   "learningOutcome": "Find square roots"
-  },
-  {
-   "key": "g10-ch02-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "√6.25 හි අගය කීයද?",
-   "promptEn": "What is √6.25?",
-   "answer": "2.5",
-   "explanation": "2.5 × 2.5 = 6.25.",
-   "explanationEn": "2.5 × 2.5 = 6.25.",
-   "learningOutcome": "Find square roots of decimals"
-  },
-  {
-   "key": "g10-ch02-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "බෙදීමේ ක්‍රමයෙන් √529 සොයන්න.",
-   "promptEn": "Use the division method to find √529.",
-   "answer": "23",
-   "explanation": "23 × 23 = 529.",
-   "explanationEn": "23 × 23 = 529.",
-   "learningOutcome": "Use the division method"
-  },
-  {
-   "key": "g10-ch02-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "බෙදීමේ ක්‍රමයෙන් √1225 සොයන්න.",
-   "promptEn": "Use the division method to find √1225.",
-   "answer": "35",
-   "explanation": "35 × 35 = 1225.",
-   "explanationEn": "35 × 35 = 1225.",
-   "learningOutcome": "Use the division method"
-  },
-  {
-   "key": "g10-ch02-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "බෙදීමේ ක්‍රමයෙන් √20.25 සොයන්න.",
-   "promptEn": "Use the division method to find √20.25.",
-   "answer": "4.5",
-   "explanation": "4.5 × 4.5 = 20.25.",
-   "explanationEn": "4.5 × 4.5 = 20.25.",
-   "learningOutcome": "Use the division method"
-  },
-  {
-   "key": "g10-ch02-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "√2 හි අගය දශමස්ථාන දෙකකට කීයද?",
-   "promptEn": "What is √2 to two decimal places?",
-   "answer": "1.41",
-   "explanation": "1.41² = 1.9881, 1.42² = 2.0164. √2 ≈ 1.414 → 1.41.",
-   "explanationEn": "1.41² = 1.9881 and 1.42² = 2.0164, so √2 ≈ 1.414, giving 1.41.",
-   "learningOutcome": "Approximate square roots"
-  },
-  {
-   "key": "g10-ch02-q09",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "√20 හි අගය 4 හා 5 අතර පිහිටයි.",
-   "promptEn": "√20 lies between 4 and 5.",
-   "correct": 0,
-   "explanation": "16 < 20 < 25.",
-   "explanationEn": "16 < 20 < 25.",
-   "learningOutcome": "Approximate square roots"
-  },
-  {
-   "key": "g10-ch02-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "√0.09 = 0.03 වේ.",
-   "promptEn": "√0.09 = 0.03.",
-   "correct": 1,
-   "explanation": "0.3 × 0.3 = 0.09. √0.09 = 0.3.",
-   "explanationEn": "0.3 × 0.3 = 0.09, so √0.09 = 0.3.",
-   "learningOutcome": "Find square roots of decimals"
-  },
-  {
-   "key": "g10-ch02-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "√80 හි ආසන්න අගය කුමන පූර්ණ සංඛ්‍යාවට වඩාත් ළඟද?",
-   "promptEn": "Which whole number is √80 closest to?",
-   "options": [
-    "9",
-    "8",
-    "10",
-    "40"
-   ],
-   "optionsEn": [
-    "9",
-    "8",
-    "10",
-    "40"
-   ],
-   "correct": 0,
-   "explanation": "9² = 81, එය 80 ට ඉතා ආසන්නයි.",
-   "explanationEn": "9² = 81, which is very close to 80.",
-   "learningOutcome": "Approximate square roots"
-  },
-  {
-   "key": "g10-ch02-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "වර්ගඵලය 40 m² වන සමචතුරස්‍රාකාර බිමක පාදයේ දිග ආසන්න වශයෙන් කීයද?",
-   "promptEn": "A square plot has area 40 m². Roughly how long is a side?",
-   "options": [
-    "6.3 m",
-    "20 m",
-    "10 m",
-    "4 m"
-   ],
-   "optionsEn": [
-    "6.3 m",
-    "20 m",
-    "10 m",
-    "4 m"
-   ],
-   "correct": 0,
-   "explanation": "√40 ≈ 6.32.",
-   "explanationEn": "√40 ≈ 6.32.",
-   "learningOutcome": "Solve problems with square roots"
-  },
-  {
-   "key": "g10-ch02-q13",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "පූර්ණ වර්ගයක් නොවන ධන පූර්ණ සංඛ්‍යාවක වර්ගමූලය පරිමේය සංඛ්‍යාවක් නොවේ.",
-   "promptEn": "The square root of a positive whole number that is not a perfect square is not a rational number.",
-   "correct": 0,
-   "explanation": "උදා: √2, √3, √5 අපරිමේය සංඛ්‍යා වේ.",
-   "explanationEn": "For example √2, √3 and √5 are irrational.",
-   "learningOutcome": "Approximate square roots"
-  },
-  {
-   "key": "g10-ch02-q14",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "√0.36 හි අගය කීයද?",
-   "promptEn": "What is √0.36?",
-   "answer": "0.6",
-   "explanation": "0.6 × 0.6 = 0.36.",
-   "explanationEn": "0.6 × 0.6 = 0.36.",
-   "learningOutcome": "Find square roots of decimals"
-  },
-  {
-   "key": "g10-ch02-q15",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "බෙදීමේ ක්‍රමයෙන් √2116 සොයන්න.",
-   "promptEn": "Use the division method to find √2116.",
-   "answer": "46",
-   "explanation": "46 × 46 = 2116.",
-   "explanationEn": "46 × 46 = 2116.",
-   "learningOutcome": "Use the division method"
-  }
- ]
+    "number": 2,
+    "part": 1,
+    "title": "වර්ගමූලය",
+    "titleEn": "Square Root",
+    "outcomes": [
+        "පූර්ණ වර්ගයක් නොවන ධන සංඛ්‍යාවක වර්ගමූලය ආසන්න කිරීම",
+        "බෙදීමේ ක්‍රමයෙන් වර්ගමූලයේ ආසන්න අගය සෙවීම"
+    ],
+    "outcomesEn": [
+        "Approximate the square root of a positive number that is not a perfect square",
+        "Use the division method to approximate a square root"
+    ],
+    "questions": [
+        {
+            "key": "g10-ch02-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "√30 පිහිටන්නේ කුමන පූර්ණ සංඛ්‍යා දෙක අතරද?",
+            "promptEn": "Between which two whole numbers is √30?",
+            "options": [
+                "5 හා 6",
+                "4 හා 5",
+                "6 හා 7",
+                "3 හා 4"
+            ],
+            "optionsEn": [
+                "5 and 6",
+                "4 and 5",
+                "6 and 7",
+                "3 and 4"
+            ],
+            "correct": 0,
+            "explanation": "5² = 25, 6² = 36. 25 < 30 < 36.",
+            "explanationEn": "5² = 25 and 6² = 36, and 25 < 30 < 36.",
+            "learningOutcome": "Approximate square roots"
+        },
+        {
+            "key": "g10-ch02-q02",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√50 හි ආසන්න අගය එක් දශමස්ථානයකට කුමක්ද?",
+            "promptEn": "What is √50 to one decimal place?",
+            "options": [
+                "7.1",
+                "7.0",
+                "7.5",
+                "25.0"
+            ],
+            "optionsEn": [
+                "7.1",
+                "7.0",
+                "7.5",
+                "25.0"
+            ],
+            "correct": 0,
+            "explanation": "7.07² ≈ 50. එක් දශමස්ථානයකට 7.1.",
+            "explanationEn": "7.07² ≈ 50, so 7.1 to one decimal place.",
+            "learningOutcome": "Approximate square roots"
+        },
+        {
+            "key": "g10-ch02-q03",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "√144 හි අගය කීයද?",
+            "promptEn": "What is √144?",
+            "answer": "12",
+            "explanation": "12 × 12 = 144.",
+            "explanationEn": "12 × 12 = 144.",
+            "learningOutcome": "Find square roots"
+        },
+        {
+            "key": "g10-ch02-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "√6.25 හි අගය කීයද?",
+            "promptEn": "What is √6.25?",
+            "answer": "2.5",
+            "explanation": "2.5 × 2.5 = 6.25.",
+            "explanationEn": "2.5 × 2.5 = 6.25.",
+            "learningOutcome": "Find square roots of decimals"
+        },
+        {
+            "key": "g10-ch02-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "බෙදීමේ ක්‍රමයෙන් √529 සොයන්න.",
+            "promptEn": "Use the division method to find √529.",
+            "answer": "23",
+            "explanation": "23 × 23 = 529.",
+            "explanationEn": "23 × 23 = 529.",
+            "learningOutcome": "Use the division method"
+        },
+        {
+            "key": "g10-ch02-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "බෙදීමේ ක්‍රමයෙන් √1225 සොයන්න.",
+            "promptEn": "Use the division method to find √1225.",
+            "answer": "35",
+            "explanation": "35 × 35 = 1225.",
+            "explanationEn": "35 × 35 = 1225.",
+            "learningOutcome": "Use the division method"
+        },
+        {
+            "key": "g10-ch02-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "බෙදීමේ ක්‍රමයෙන් √20.25 සොයන්න.",
+            "promptEn": "Use the division method to find √20.25.",
+            "answer": "4.5",
+            "explanation": "4.5 × 4.5 = 20.25.",
+            "explanationEn": "4.5 × 4.5 = 20.25.",
+            "learningOutcome": "Use the division method"
+        },
+        {
+            "key": "g10-ch02-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "√2 හි අගය දශමස්ථාන දෙකකට කීයද?",
+            "promptEn": "What is √2 to two decimal places?",
+            "answer": "1.41",
+            "explanation": "1.41² = 1.9881, 1.42² = 2.0164. √2 ≈ 1.414 → 1.41.",
+            "explanationEn": "1.41² = 1.9881 and 1.42² = 2.0164, so √2 ≈ 1.414, giving 1.41.",
+            "learningOutcome": "Approximate square roots"
+        },
+        {
+            "key": "g10-ch02-q09",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "√20 හි අගය 4 හා 5 අතර පිහිටයි.",
+            "promptEn": "√20 lies between 4 and 5.",
+            "correct": 0,
+            "explanation": "16 < 20 < 25.",
+            "explanationEn": "16 < 20 < 25.",
+            "learningOutcome": "Approximate square roots"
+        },
+        {
+            "key": "g10-ch02-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "√0.09 = 0.03 වේ.",
+            "promptEn": "√0.09 = 0.03.",
+            "correct": 1,
+            "explanation": "0.3 × 0.3 = 0.09. √0.09 = 0.3.",
+            "explanationEn": "0.3 × 0.3 = 0.09, so √0.09 = 0.3.",
+            "learningOutcome": "Find square roots of decimals"
+        },
+        {
+            "key": "g10-ch02-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√80 හි ආසන්න අගය කුමන පූර්ණ සංඛ්‍යාවට වඩාත් ළඟද?",
+            "promptEn": "Which whole number is √80 closest to?",
+            "options": [
+                "9",
+                "8",
+                "10",
+                "40"
+            ],
+            "optionsEn": [
+                "9",
+                "8",
+                "10",
+                "40"
+            ],
+            "correct": 0,
+            "explanation": "9² = 81, එය 80 ට ඉතා ආසන්නයි.",
+            "explanationEn": "9² = 81, which is very close to 80.",
+            "learningOutcome": "Approximate square roots"
+        },
+        {
+            "key": "g10-ch02-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "වර්ගඵලය 40 m² වන සමචතුරස්‍රාකාර බිමක පාදයේ දිග ආසන්න වශයෙන් කීයද?",
+            "promptEn": "A square plot has area 40 m². Roughly how long is a side?",
+            "options": [
+                "6.3 m",
+                "20 m",
+                "10 m",
+                "4 m"
+            ],
+            "optionsEn": [
+                "6.3 m",
+                "20 m",
+                "10 m",
+                "4 m"
+            ],
+            "correct": 0,
+            "explanation": "√40 ≈ 6.32.",
+            "explanationEn": "√40 ≈ 6.32.",
+            "learningOutcome": "Solve problems with square roots"
+        },
+        {
+            "key": "g10-ch02-q13",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "පූර්ණ වර්ගයක් නොවන ධන පූර්ණ සංඛ්‍යාවක වර්ගමූලය පරිමේය සංඛ්‍යාවක් නොවේ.",
+            "promptEn": "The square root of a positive whole number that is not a perfect square is not a rational number.",
+            "correct": 0,
+            "explanation": "උදා: √2, √3, √5 අපරිමේය සංඛ්‍යා වේ.",
+            "explanationEn": "For example √2, √3 and √5 are irrational.",
+            "learningOutcome": "Approximate square roots"
+        },
+        {
+            "key": "g10-ch02-q14",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "√0.36 හි අගය කීයද?",
+            "promptEn": "What is √0.36?",
+            "answer": "0.6",
+            "explanation": "0.6 × 0.6 = 0.36.",
+            "explanationEn": "0.6 × 0.6 = 0.36.",
+            "learningOutcome": "Find square roots of decimals"
+        },
+        {
+            "key": "g10-ch02-q15",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "බෙදීමේ ක්‍රමයෙන් √2116 සොයන්න.",
+            "promptEn": "Use the division method to find √2116.",
+            "answer": "46",
+            "explanation": "46 × 46 = 2116.",
+            "explanationEn": "46 × 46 = 2116.",
+            "learningOutcome": "Use the division method"
+        },
+        {
+            "key": "g10-ch02-g001",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "18²",
+            "promptEn": "18²",
+            "options": [
+                "322",
+                "334",
+                "325",
+                "324"
+            ],
+            "optionsEn": [
+                "322",
+                "334",
+                "325",
+                "324"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 324",
+            "explanationEn": "Correct answer: 324",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g002",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√121",
+            "promptEn": "√121",
+            "options": [
+                "9",
+                "12",
+                "14",
+                "11"
+            ],
+            "optionsEn": [
+                "9",
+                "12",
+                "14",
+                "11"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 11",
+            "explanationEn": "Correct answer: 11",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g003",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√444 ආසන්න පූර්ණ සංඛ්‍යාව",
+            "promptEn": "Nearest whole number to √444",
+            "options": [
+                "21",
+                "42",
+                "22",
+                "20"
+            ],
+            "optionsEn": [
+                "21",
+                "42",
+                "22",
+                "20"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 21",
+            "explanationEn": "Correct answer: 21",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g004",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "16²",
+            "promptEn": "16²",
+            "options": [
+                "266",
+                "256",
+                "257",
+                "254"
+            ],
+            "optionsEn": [
+                "266",
+                "256",
+                "257",
+                "254"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 256",
+            "explanationEn": "Correct answer: 256",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g005",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√81",
+            "promptEn": "√81",
+            "options": [
+                "10",
+                "7",
+                "9",
+                "12"
+            ],
+            "optionsEn": [
+                "10",
+                "7",
+                "9",
+                "12"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g006",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4²",
+            "promptEn": "4²",
+            "options": [
+                "17",
+                "14",
+                "16",
+                "19"
+            ],
+            "optionsEn": [
+                "17",
+                "14",
+                "16",
+                "19"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 16",
+            "explanationEn": "Correct answer: 16",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g007",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√64",
+            "promptEn": "√64",
+            "options": [
+                "9",
+                "8",
+                "6",
+                "11"
+            ],
+            "optionsEn": [
+                "9",
+                "8",
+                "6",
+                "11"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g008",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√292 ආසන්න පූර්ණ සංඛ්‍යාව",
+            "promptEn": "Nearest whole number to √292",
+            "options": [
+                "17",
+                "18",
+                "34",
+                "16"
+            ],
+            "optionsEn": [
+                "17",
+                "18",
+                "34",
+                "16"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 17",
+            "explanationEn": "Correct answer: 17",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g009",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "25²",
+            "promptEn": "25²",
+            "options": [
+                "626",
+                "625",
+                "623",
+                "635"
+            ],
+            "optionsEn": [
+                "626",
+                "625",
+                "623",
+                "635"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 625",
+            "explanationEn": "Correct answer: 625",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g010",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√364 ආසන්න පූර්ණ සංඛ්‍යාව",
+            "promptEn": "Nearest whole number to √364",
+            "options": [
+                "38",
+                "18",
+                "19",
+                "20"
+            ],
+            "optionsEn": [
+                "38",
+                "18",
+                "19",
+                "20"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 19",
+            "explanationEn": "Correct answer: 19",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g011",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√(49/100)",
+            "promptEn": "√(49/100)",
+            "options": [
+                "10/7",
+                "49/10",
+                "7/100",
+                "7/10"
+            ],
+            "optionsEn": [
+                "10/7",
+                "49/10",
+                "7/100",
+                "7/10"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7/10",
+            "explanationEn": "Correct answer: 7/10",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g012",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√0.09",
+            "promptEn": "√0.09",
+            "options": [
+                "3.3",
+                "1.3",
+                "0.3",
+                "2.3"
+            ],
+            "optionsEn": [
+                "3.3",
+                "1.3",
+                "0.3",
+                "2.3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 0.3",
+            "explanationEn": "Correct answer: 0.3",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g013",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√628 ආසන්න පූර්ණ සංඛ්‍යාව",
+            "promptEn": "Nearest whole number to √628",
+            "options": [
+                "26",
+                "25",
+                "50",
+                "24"
+            ],
+            "optionsEn": [
+                "26",
+                "25",
+                "50",
+                "24"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 25",
+            "explanationEn": "Correct answer: 25",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g014",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√901 පිහිටන්නේ කුමන පූර්ණ සංඛ්‍යා දෙක අතරද?",
+            "promptEn": "√901 lies between…",
+            "options": [
+                "60 and 61",
+                "30 and 31",
+                "29 and 30",
+                "31 and 32"
+            ],
+            "optionsEn": [
+                "60 and 61",
+                "30 and 31",
+                "29 and 30",
+                "31 and 32"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 30 and 31",
+            "explanationEn": "Correct answer: 30 and 31",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g015",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "26²",
+            "promptEn": "26²",
+            "options": [
+                "686",
+                "676",
+                "674",
+                "677"
+            ],
+            "optionsEn": [
+                "686",
+                "676",
+                "674",
+                "677"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 676",
+            "explanationEn": "Correct answer: 676",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g016",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√(25/64)",
+            "promptEn": "√(25/64)",
+            "options": [
+                "5/64",
+                "8/5",
+                "25/8",
+                "5/8"
+            ],
+            "optionsEn": [
+                "5/64",
+                "8/5",
+                "25/8",
+                "5/8"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5/8",
+            "explanationEn": "Correct answer: 5/8",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g017",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9²",
+            "promptEn": "9²",
+            "options": [
+                "91",
+                "82",
+                "81",
+                "79"
+            ],
+            "optionsEn": [
+                "91",
+                "82",
+                "81",
+                "79"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 81",
+            "explanationEn": "Correct answer: 81",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g018",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√(4/144)",
+            "promptEn": "√(4/144)",
+            "options": [
+                "4/12",
+                "2/12",
+                "12/2",
+                "2/144"
+            ],
+            "optionsEn": [
+                "4/12",
+                "2/12",
+                "12/2",
+                "2/144"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2/12",
+            "explanationEn": "Correct answer: 2/12",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g019",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√52 ආසන්න පූර්ණ සංඛ්‍යාව",
+            "promptEn": "Nearest whole number to √52",
+            "options": [
+                "8",
+                "7",
+                "6",
+                "14"
+            ],
+            "optionsEn": [
+                "8",
+                "7",
+                "6",
+                "14"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g020",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√0.16",
+            "promptEn": "√0.16",
+            "options": [
+                "2.4",
+                "1.4",
+                "3.4",
+                "0.4"
+            ],
+            "optionsEn": [
+                "2.4",
+                "1.4",
+                "3.4",
+                "0.4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 0.4",
+            "explanationEn": "Correct answer: 0.4",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g021",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√(4/121)",
+            "promptEn": "√(4/121)",
+            "options": [
+                "4/11",
+                "2/121",
+                "11/2",
+                "2/11"
+            ],
+            "optionsEn": [
+                "4/11",
+                "2/121",
+                "11/2",
+                "2/11"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2/11",
+            "explanationEn": "Correct answer: 2/11",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g022",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√124 ආසන්න පූර්ණ සංඛ්‍යාව",
+            "promptEn": "Nearest whole number to √124",
+            "options": [
+                "12",
+                "10",
+                "22",
+                "11"
+            ],
+            "optionsEn": [
+                "12",
+                "10",
+                "22",
+                "11"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 11",
+            "explanationEn": "Correct answer: 11",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g023",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√(81/121)",
+            "promptEn": "√(81/121)",
+            "options": [
+                "11/9",
+                "9/11",
+                "9/121",
+                "81/11"
+            ],
+            "optionsEn": [
+                "11/9",
+                "9/11",
+                "9/121",
+                "81/11"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 9/11",
+            "explanationEn": "Correct answer: 9/11",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g024",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√529",
+            "promptEn": "√529",
+            "options": [
+                "33",
+                "23",
+                "21",
+                "24"
+            ],
+            "optionsEn": [
+                "33",
+                "23",
+                "21",
+                "24"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 23",
+            "explanationEn": "Correct answer: 23",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g025",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2²",
+            "promptEn": "2²",
+            "options": [
+                "2",
+                "5",
+                "7",
+                "4"
+            ],
+            "optionsEn": [
+                "2",
+                "5",
+                "7",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g026",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√0.25",
+            "promptEn": "√0.25",
+            "options": [
+                "1.5",
+                "0.5",
+                "3.5",
+                "2.5"
+            ],
+            "optionsEn": [
+                "1.5",
+                "0.5",
+                "3.5",
+                "2.5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 0.5",
+            "explanationEn": "Correct answer: 0.5",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g027",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√16",
+            "promptEn": "√16",
+            "options": [
+                "5",
+                "2",
+                "4",
+                "7"
+            ],
+            "optionsEn": [
+                "5",
+                "2",
+                "4",
+                "7"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g028",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√677 පිහිටන්නේ කුමන පූර්ණ සංඛ්‍යා දෙක අතරද?",
+            "promptEn": "√677 lies between…",
+            "options": [
+                "26 and 27",
+                "25 and 26",
+                "52 and 53",
+                "27 and 28"
+            ],
+            "optionsEn": [
+                "26 and 27",
+                "25 and 26",
+                "52 and 53",
+                "27 and 28"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 26 and 27",
+            "explanationEn": "Correct answer: 26 and 27",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g029",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√0.01",
+            "promptEn": "√0.01",
+            "options": [
+                "0.1",
+                "2.1",
+                "1.1",
+                "3.1"
+            ],
+            "optionsEn": [
+                "0.1",
+                "2.1",
+                "1.1",
+                "3.1"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 0.1",
+            "explanationEn": "Correct answer: 0.1",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g030",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√82 පිහිටන්නේ කුමන පූර්ණ සංඛ්‍යා දෙක අතරද?",
+            "promptEn": "√82 lies between…",
+            "options": [
+                "9 and 10",
+                "18 and 19",
+                "8 and 9",
+                "10 and 11"
+            ],
+            "optionsEn": [
+                "9 and 10",
+                "18 and 19",
+                "8 and 9",
+                "10 and 11"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 9 and 10",
+            "explanationEn": "Correct answer: 9 and 10",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g031",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√28 ආසන්න පූර්ණ සංඛ්‍යාව",
+            "promptEn": "Nearest whole number to √28",
+            "options": [
+                "4",
+                "10",
+                "5",
+                "6"
+            ],
+            "optionsEn": [
+                "4",
+                "10",
+                "5",
+                "6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g032",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√0.64",
+            "promptEn": "√0.64",
+            "options": [
+                "1.8",
+                "3.8",
+                "0.8",
+                "2.8"
+            ],
+            "optionsEn": [
+                "1.8",
+                "3.8",
+                "0.8",
+                "2.8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 0.8",
+            "explanationEn": "Correct answer: 0.8",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g033",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10²",
+            "promptEn": "10²",
+            "options": [
+                "110",
+                "98",
+                "100",
+                "101"
+            ],
+            "optionsEn": [
+                "110",
+                "98",
+                "100",
+                "101"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 100",
+            "explanationEn": "Correct answer: 100",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g034",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√(49/81)",
+            "promptEn": "√(49/81)",
+            "options": [
+                "7/81",
+                "7/9",
+                "49/9",
+                "9/7"
+            ],
+            "optionsEn": [
+                "7/81",
+                "7/9",
+                "49/9",
+                "9/7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 7/9",
+            "explanationEn": "Correct answer: 7/9",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g035",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√403 ආසන්න පූර්ණ සංඛ්‍යාව",
+            "promptEn": "Nearest whole number to √403",
+            "options": [
+                "20",
+                "40",
+                "19",
+                "21"
+            ],
+            "optionsEn": [
+                "20",
+                "40",
+                "19",
+                "21"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 20",
+            "explanationEn": "Correct answer: 20",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g036",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√0.04",
+            "promptEn": "√0.04",
+            "options": [
+                "3.2",
+                "0.2",
+                "2.2",
+                "1.2"
+            ],
+            "optionsEn": [
+                "3.2",
+                "0.2",
+                "2.2",
+                "1.2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 0.2",
+            "explanationEn": "Correct answer: 0.2",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g037",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√(16/49)",
+            "promptEn": "√(16/49)",
+            "options": [
+                "16/7",
+                "7/4",
+                "4/49",
+                "4/7"
+            ],
+            "optionsEn": [
+                "16/7",
+                "7/4",
+                "4/49",
+                "4/7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4/7",
+            "explanationEn": "Correct answer: 4/7",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g038",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√(81/100)",
+            "promptEn": "√(81/100)",
+            "options": [
+                "9/10",
+                "10/9",
+                "9/100",
+                "81/10"
+            ],
+            "optionsEn": [
+                "9/10",
+                "10/9",
+                "9/100",
+                "81/10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 9/10",
+            "explanationEn": "Correct answer: 9/10",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g039",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√84 ආසන්න පූර්ණ සංඛ්‍යාව",
+            "promptEn": "Nearest whole number to √84",
+            "options": [
+                "18",
+                "10",
+                "8",
+                "9"
+            ],
+            "optionsEn": [
+                "18",
+                "10",
+                "8",
+                "9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g040",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√256",
+            "promptEn": "√256",
+            "options": [
+                "16",
+                "17",
+                "14",
+                "19"
+            ],
+            "optionsEn": [
+                "16",
+                "17",
+                "14",
+                "19"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 16",
+            "explanationEn": "Correct answer: 16",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g041",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "28²",
+            "promptEn": "28²",
+            "options": [
+                "785",
+                "784",
+                "794",
+                "782"
+            ],
+            "optionsEn": [
+                "785",
+                "784",
+                "794",
+                "782"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 784",
+            "explanationEn": "Correct answer: 784",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g042",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√0.49",
+            "promptEn": "√0.49",
+            "options": [
+                "0.7",
+                "2.7",
+                "3.7",
+                "1.7"
+            ],
+            "optionsEn": [
+                "0.7",
+                "2.7",
+                "3.7",
+                "1.7"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 0.7",
+            "explanationEn": "Correct answer: 0.7",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g043",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7²",
+            "promptEn": "7²",
+            "options": [
+                "49",
+                "59",
+                "47",
+                "50"
+            ],
+            "optionsEn": [
+                "49",
+                "59",
+                "47",
+                "50"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 49",
+            "explanationEn": "Correct answer: 49",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g044",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√17 පිහිටන්නේ කුමන පූර්ණ සංඛ්‍යා දෙක අතරද?",
+            "promptEn": "√17 lies between…",
+            "options": [
+                "5 and 6",
+                "4 and 5",
+                "8 and 9",
+                "3 and 4"
+            ],
+            "optionsEn": [
+                "5 and 6",
+                "4 and 5",
+                "8 and 9",
+                "3 and 4"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4 and 5",
+            "explanationEn": "Correct answer: 4 and 5",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g045",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√10 පිහිටන්නේ කුමන පූර්ණ සංඛ්‍යා දෙක අතරද?",
+            "promptEn": "√10 lies between…",
+            "options": [
+                "4 and 5",
+                "3 and 4",
+                "6 and 7",
+                "2 and 3"
+            ],
+            "optionsEn": [
+                "4 and 5",
+                "3 and 4",
+                "6 and 7",
+                "2 and 3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3 and 4",
+            "explanationEn": "Correct answer: 3 and 4",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g046",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "14²",
+            "promptEn": "14²",
+            "options": [
+                "197",
+                "194",
+                "196",
+                "206"
+            ],
+            "optionsEn": [
+                "197",
+                "194",
+                "196",
+                "206"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 196",
+            "explanationEn": "Correct answer: 196",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g047",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "19²",
+            "promptEn": "19²",
+            "options": [
+                "359",
+                "371",
+                "361",
+                "362"
+            ],
+            "optionsEn": [
+                "359",
+                "371",
+                "361",
+                "362"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 361",
+            "explanationEn": "Correct answer: 361",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g048",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√676",
+            "promptEn": "√676",
+            "options": [
+                "27",
+                "26",
+                "36",
+                "24"
+            ],
+            "optionsEn": [
+                "27",
+                "26",
+                "36",
+                "24"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 26",
+            "explanationEn": "Correct answer: 26",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g049",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√144",
+            "promptEn": "√144",
+            "options": [
+                "12",
+                "15",
+                "13",
+                "10"
+            ],
+            "optionsEn": [
+                "12",
+                "15",
+                "13",
+                "10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g050",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√361",
+            "promptEn": "√361",
+            "options": [
+                "20",
+                "17",
+                "19",
+                "22"
+            ],
+            "optionsEn": [
+                "20",
+                "17",
+                "19",
+                "22"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 19",
+            "explanationEn": "Correct answer: 19",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g051",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√259 ආසන්න පූර්ණ සංඛ්‍යාව",
+            "promptEn": "Nearest whole number to √259",
+            "options": [
+                "15",
+                "16",
+                "17",
+                "32"
+            ],
+            "optionsEn": [
+                "15",
+                "16",
+                "17",
+                "32"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 16",
+            "explanationEn": "Correct answer: 16",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g052",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√12 ආසන්න පූර්ණ සංඛ්‍යාව",
+            "promptEn": "Nearest whole number to √12",
+            "options": [
+                "3",
+                "4",
+                "2",
+                "6"
+            ],
+            "optionsEn": [
+                "3",
+                "4",
+                "2",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g053",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√39 ආසන්න පූර්ණ සංඛ්‍යාව",
+            "promptEn": "Nearest whole number to √39",
+            "options": [
+                "5",
+                "6",
+                "7",
+                "12"
+            ],
+            "optionsEn": [
+                "5",
+                "6",
+                "7",
+                "12"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g054",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√5 පිහිටන්නේ කුමන පූර්ණ සංඛ්‍යා දෙක අතරද?",
+            "promptEn": "√5 lies between…",
+            "options": [
+                "3 and 4",
+                "4 and 5",
+                "2 and 3",
+                "1 and 2"
+            ],
+            "optionsEn": [
+                "3 and 4",
+                "4 and 5",
+                "2 and 3",
+                "1 and 2"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2 and 3",
+            "explanationEn": "Correct answer: 2 and 3",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g055",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√401 පිහිටන්නේ කුමන පූර්ණ සංඛ්‍යා දෙක අතරද?",
+            "promptEn": "√401 lies between…",
+            "options": [
+                "40 and 41",
+                "21 and 22",
+                "20 and 21",
+                "19 and 20"
+            ],
+            "optionsEn": [
+                "40 and 41",
+                "21 and 22",
+                "20 and 21",
+                "19 and 20"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 20 and 21",
+            "explanationEn": "Correct answer: 20 and 21",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g056",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "20²",
+            "promptEn": "20²",
+            "options": [
+                "398",
+                "401",
+                "400",
+                "410"
+            ],
+            "optionsEn": [
+                "398",
+                "401",
+                "400",
+                "410"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 400",
+            "explanationEn": "Correct answer: 400",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g057",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√(16/144)",
+            "promptEn": "√(16/144)",
+            "options": [
+                "16/12",
+                "12/4",
+                "4/144",
+                "4/12"
+            ],
+            "optionsEn": [
+                "16/12",
+                "12/4",
+                "4/144",
+                "4/12"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4/12",
+            "explanationEn": "Correct answer: 4/12",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g058",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√170 පිහිටන්නේ කුමන පූර්ණ සංඛ්‍යා දෙක අතරද?",
+            "promptEn": "√170 lies between…",
+            "options": [
+                "12 and 13",
+                "14 and 15",
+                "13 and 14",
+                "26 and 27"
+            ],
+            "optionsEn": [
+                "12 and 13",
+                "14 and 15",
+                "13 and 14",
+                "26 and 27"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 13 and 14",
+            "explanationEn": "Correct answer: 13 and 14",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g059",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "29²",
+            "promptEn": "29²",
+            "options": [
+                "839",
+                "851",
+                "841",
+                "842"
+            ],
+            "optionsEn": [
+                "839",
+                "851",
+                "841",
+                "842"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 841",
+            "explanationEn": "Correct answer: 841",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g060",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "24²",
+            "promptEn": "24²",
+            "options": [
+                "574",
+                "586",
+                "577",
+                "576"
+            ],
+            "optionsEn": [
+                "574",
+                "586",
+                "577",
+                "576"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 576",
+            "explanationEn": "Correct answer: 576",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g061",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√(36/121)",
+            "promptEn": "√(36/121)",
+            "options": [
+                "6/11",
+                "36/11",
+                "6/121",
+                "11/6"
+            ],
+            "optionsEn": [
+                "6/11",
+                "36/11",
+                "6/121",
+                "11/6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 6/11",
+            "explanationEn": "Correct answer: 6/11",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g062",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3²",
+            "promptEn": "3²",
+            "options": [
+                "7",
+                "10",
+                "9",
+                "12"
+            ],
+            "optionsEn": [
+                "7",
+                "10",
+                "9",
+                "12"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g063",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√(25/36)",
+            "promptEn": "√(25/36)",
+            "options": [
+                "5/6",
+                "25/6",
+                "6/5",
+                "5/36"
+            ],
+            "optionsEn": [
+                "5/6",
+                "25/6",
+                "6/5",
+                "5/36"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5/6",
+            "explanationEn": "Correct answer: 5/6",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g064",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√49",
+            "promptEn": "√49",
+            "options": [
+                "8",
+                "10",
+                "7",
+                "5"
+            ],
+            "optionsEn": [
+                "8",
+                "10",
+                "7",
+                "5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g065",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√290 පිහිටන්නේ කුමන පූර්ණ සංඛ්‍යා දෙක අතරද?",
+            "promptEn": "√290 lies between…",
+            "options": [
+                "18 and 19",
+                "34 and 35",
+                "17 and 18",
+                "16 and 17"
+            ],
+            "optionsEn": [
+                "18 and 19",
+                "34 and 35",
+                "17 and 18",
+                "16 and 17"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 17 and 18",
+            "explanationEn": "Correct answer: 17 and 18",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g066",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√196",
+            "promptEn": "√196",
+            "options": [
+                "15",
+                "17",
+                "14",
+                "12"
+            ],
+            "optionsEn": [
+                "15",
+                "17",
+                "14",
+                "12"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 14",
+            "explanationEn": "Correct answer: 14",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g067",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√729",
+            "promptEn": "√729",
+            "options": [
+                "37",
+                "25",
+                "27",
+                "28"
+            ],
+            "optionsEn": [
+                "37",
+                "25",
+                "27",
+                "28"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 27",
+            "explanationEn": "Correct answer: 27",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g068",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√(9/49)",
+            "promptEn": "√(9/49)",
+            "options": [
+                "3/7",
+                "3/49",
+                "9/7",
+                "7/3"
+            ],
+            "optionsEn": [
+                "3/7",
+                "3/49",
+                "9/7",
+                "7/3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3/7",
+            "explanationEn": "Correct answer: 3/7",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g069",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√(64/100)",
+            "promptEn": "√(64/100)",
+            "options": [
+                "8/100",
+                "64/10",
+                "10/8",
+                "8/10"
+            ],
+            "optionsEn": [
+                "8/100",
+                "64/10",
+                "10/8",
+                "8/10"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8/10",
+            "explanationEn": "Correct answer: 8/10",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g070",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√289",
+            "promptEn": "√289",
+            "options": [
+                "18",
+                "17",
+                "15",
+                "20"
+            ],
+            "optionsEn": [
+                "18",
+                "17",
+                "15",
+                "20"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 17",
+            "explanationEn": "Correct answer: 17",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g071",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√25",
+            "promptEn": "√25",
+            "options": [
+                "8",
+                "6",
+                "3",
+                "5"
+            ],
+            "optionsEn": [
+                "8",
+                "6",
+                "3",
+                "5"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g072",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√26 පිහිටන්නේ කුමන පූර්ණ සංඛ්‍යා දෙක අතරද?",
+            "promptEn": "√26 lies between…",
+            "options": [
+                "5 and 6",
+                "10 and 11",
+                "4 and 5",
+                "6 and 7"
+            ],
+            "optionsEn": [
+                "5 and 6",
+                "10 and 11",
+                "4 and 5",
+                "6 and 7"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5 and 6",
+            "explanationEn": "Correct answer: 5 and 6",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g073",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√787 ආසන්න පූර්ණ සංඛ්‍යාව",
+            "promptEn": "Nearest whole number to √787",
+            "options": [
+                "28",
+                "56",
+                "27",
+                "29"
+            ],
+            "optionsEn": [
+                "28",
+                "56",
+                "27",
+                "29"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 28",
+            "explanationEn": "Correct answer: 28",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g074",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√9",
+            "promptEn": "√9",
+            "options": [
+                "3",
+                "4",
+                "1",
+                "6"
+            ],
+            "optionsEn": [
+                "3",
+                "4",
+                "1",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g075",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12²",
+            "promptEn": "12²",
+            "options": [
+                "144",
+                "154",
+                "142",
+                "145"
+            ],
+            "optionsEn": [
+                "144",
+                "154",
+                "142",
+                "145"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 144",
+            "explanationEn": "Correct answer: 144",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g076",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√225",
+            "promptEn": "√225",
+            "options": [
+                "16",
+                "15",
+                "13",
+                "18"
+            ],
+            "optionsEn": [
+                "16",
+                "15",
+                "13",
+                "18"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 15",
+            "explanationEn": "Correct answer: 15",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g077",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√0.36",
+            "promptEn": "√0.36",
+            "options": [
+                "1.6",
+                "0.6",
+                "3.6",
+                "2.6"
+            ],
+            "optionsEn": [
+                "1.6",
+                "0.6",
+                "3.6",
+                "2.6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 0.6",
+            "explanationEn": "Correct answer: 0.6",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g078",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√579 ආසන්න පූර්ණ සංඛ්‍යාව",
+            "promptEn": "Nearest whole number to √579",
+            "options": [
+                "23",
+                "48",
+                "25",
+                "24"
+            ],
+            "optionsEn": [
+                "23",
+                "48",
+                "25",
+                "24"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 24",
+            "explanationEn": "Correct answer: 24",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g079",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15²",
+            "promptEn": "15²",
+            "options": [
+                "235",
+                "225",
+                "226",
+                "223"
+            ],
+            "optionsEn": [
+                "235",
+                "225",
+                "226",
+                "223"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 225",
+            "explanationEn": "Correct answer: 225",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g080",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√(36/64)",
+            "promptEn": "√(36/64)",
+            "options": [
+                "8/6",
+                "36/8",
+                "6/8",
+                "6/64"
+            ],
+            "optionsEn": [
+                "8/6",
+                "36/8",
+                "6/8",
+                "6/64"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6/8",
+            "explanationEn": "Correct answer: 6/8",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g081",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√67 ආසන්න පූර්ණ සංඛ්‍යාව",
+            "promptEn": "Nearest whole number to √67",
+            "options": [
+                "9",
+                "7",
+                "16",
+                "8"
+            ],
+            "optionsEn": [
+                "9",
+                "7",
+                "16",
+                "8"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g082",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√100",
+            "promptEn": "√100",
+            "options": [
+                "10",
+                "13",
+                "11",
+                "8"
+            ],
+            "optionsEn": [
+                "10",
+                "13",
+                "11",
+                "8"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g083",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√577 පිහිටන්නේ කුමන පූර්ණ සංඛ්‍යා දෙක අතරද?",
+            "promptEn": "√577 lies between…",
+            "options": [
+                "25 and 26",
+                "24 and 25",
+                "48 and 49",
+                "23 and 24"
+            ],
+            "optionsEn": [
+                "25 and 26",
+                "24 and 25",
+                "48 and 49",
+                "23 and 24"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 24 and 25",
+            "explanationEn": "Correct answer: 24 and 25",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g084",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√(16/121)",
+            "promptEn": "√(16/121)",
+            "options": [
+                "16/11",
+                "11/4",
+                "4/11",
+                "4/121"
+            ],
+            "optionsEn": [
+                "16/11",
+                "11/4",
+                "4/11",
+                "4/121"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4/11",
+            "explanationEn": "Correct answer: 4/11",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        },
+        {
+            "key": "g10-ch02-g085",
+            "generated": true,
+            "topic": "sqrt",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "22²",
+            "promptEn": "22²",
+            "options": [
+                "484",
+                "485",
+                "494",
+                "482"
+            ],
+            "optionsEn": [
+                "484",
+                "485",
+                "494",
+                "482"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 484",
+            "explanationEn": "Correct answer: 484",
+            "learningOutcome": "Square Root: practice (sqrt)"
+        }
+    ]
 }

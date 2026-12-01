@@ -1,253 +1,1078 @@
 {
- "number": 14,
- "part": 2,
- "title": "සංඛ්‍යා වර්ග හා සංඛ්‍යා රටා",
- "titleEn": "Types of Numbers and Number Patterns",
- "outcomes": [
-  "පූර්ණ සංඛ්‍යා අතරින් ඔත්තේ, ඉරට්ටේ, ප්‍රථමක, සංයුක්ත, සමචතුරස්‍ර හා ත්‍රිකෝණ සංඛ්‍යා හඳුනා ගැනීම",
-  "ඉහත සංඛ්‍යා වර්ගවලින් සෑදෙන සංඛ්‍යා රටා හඳුනා ගැනීම"
- ],
- "outcomesEn": [
-  "Identify odd numbers, even numbers, prime numbers, composite numbers, square numbers and triangular numbers among the whole numbers",
-  "Identify number patterns formed by the above types of numbers"
- ],
- "questions": [
-  {
-   "key": "g6-ch14-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පහත දැක්වෙන ඒවා අතරින් ඔත්තේ සංඛ්‍යාව කුමක්ද?",
-   "promptEn": "Which of the following is an odd number?",
-   "options": [
-    "27",
-    "34",
-    "50",
-    "18"
-   ],
-   "optionsEn": [
-    "27",
-    "34",
-    "50",
-    "18"
-   ],
-   "correct": 0,
-   "explanation": "27 ÷ 2 = 13 ශේෂය 1. ඒකක ඉලක්කම 7 ඔත්තේ නිසා 27 ඔත්තේ සංඛ්‍යාවකි.",
-   "explanationEn": "27 ÷ 2 leaves remainder 1; its ones digit 7 is odd, so 27 is odd.",
-   "learningOutcome": "Identify odd numbers"
-  },
-  {
-   "key": "g6-ch14-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පහත දැක්වෙන ඒවා අතරින් ප්‍රථමක සංඛ්‍යාව කුමක්ද?",
-   "promptEn": "Which of the following is a prime number?",
-   "options": [
-    "13",
-    "15",
-    "21",
-    "9"
-   ],
-   "optionsEn": [
-    "13",
-    "15",
-    "21",
-    "9"
-   ],
-   "correct": 0,
-   "explanation": "13 හි සාධක 1 හා 13 පමණි. 15 = 3 × 5, 21 = 3 × 7, 9 = 3 × 3.",
-   "explanationEn": "13 has only the factors 1 and 13. 15 = 3 × 5, 21 = 3 × 7 and 9 = 3 × 3.",
-   "learningOutcome": "Identify prime numbers"
-  },
-  {
-   "key": "g6-ch14-q03",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පහත දැක්වෙන ඒවා අතරින් සංයුක්ත සංඛ්‍යාව කුමක්ද?",
-   "promptEn": "Which of the following is a composite number?",
-   "options": [
-    "21",
-    "2",
-    "17",
-    "11"
-   ],
-   "optionsEn": [
-    "21",
-    "2",
-    "17",
-    "11"
-   ],
-   "correct": 0,
-   "explanation": "21 = 3 × 7. එයට 1 හා 21 ට අමතරව සාධක ඇත.",
-   "explanationEn": "21 = 3 × 7, so it has factors other than 1 and itself.",
-   "learningOutcome": "Identify composite numbers"
-  },
-  {
-   "key": "g6-ch14-q04",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "කුඩාම ප්‍රථමක සංඛ්‍යාව කුමක්ද?",
-   "promptEn": "What is the smallest prime number?",
-   "answer": "2",
-   "explanation": "2 හි සාධක 1 හා 2 පමණි. එය ඉරට්ටේ එකම ප්‍රථමක සංඛ්‍යාවයි.",
-   "explanationEn": "2 has only the factors 1 and 2. It is the only even prime number.",
-   "learningOutcome": "Identify prime numbers"
-  },
-  {
-   "key": "g6-ch14-q05",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "1 ප්‍රථමක සංඛ්‍යාවකි.",
-   "promptEn": "1 is a prime number.",
-   "correct": 1,
-   "explanation": "ප්‍රථමක සංඛ්‍යාවකට වෙනස් සාධක දෙකක් තිබිය යුතුය. 1 ට ඇත්තේ එක් සාධකයක් පමණි.",
-   "explanationEn": "A prime number has exactly two different factors. 1 has only one factor.",
-   "learningOutcome": "Identify prime numbers"
-  },
-  {
-   "key": "g6-ch14-q06",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පහත දැක්වෙන ඒවා අතරින් සමචතුරස්‍ර සංඛ්‍යාව කුමක්ද?",
-   "promptEn": "Which of the following is a square number?",
-   "options": [
-    "36",
-    "24",
-    "18",
-    "40"
-   ],
-   "optionsEn": [
-    "36",
-    "24",
-    "18",
-    "40"
-   ],
-   "correct": 0,
-   "explanation": "36 = 6 × 6.",
-   "explanationEn": "36 = 6 × 6.",
-   "learningOutcome": "Identify square numbers"
-  },
-  {
-   "key": "g6-ch14-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "1, 4, 9, 16, 25, ... සංඛ්‍යා රටාවේ ඊළඟ සංඛ්‍යාව කුමක්ද?",
-   "promptEn": "What is the next number in the pattern 1, 4, 9, 16, 25, ...?",
-   "answer": "36",
-   "explanation": "මේවා සමචතුරස්‍ර සංඛ්‍යා ය: 1², 2², 3², 4², 5². ඊළඟට 6² = 36.",
-   "explanationEn": "These are square numbers 1², 2², 3², 4², 5². Next is 6² = 36.",
-   "learningOutcome": "Identify number patterns of square numbers"
-  },
-  {
-   "key": "g6-ch14-q08",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "1, 3, 6, 10, 15, ... සංඛ්‍යා රටාවේ ඊළඟ සංඛ්‍යාව කුමක්ද?",
-   "promptEn": "What is the next number in the pattern 1, 3, 6, 10, 15, ...?",
-   "answer": "21",
-   "explanation": "මේවා ත්‍රිකෝණ සංඛ්‍යා ය. වෙනස 2, 3, 4, 5 ලෙස වැඩි වේ. ඊළඟට 15 + 6 = 21.",
-   "explanationEn": "These are triangular numbers; the differences grow 2, 3, 4, 5. Next is 15 + 6 = 21.",
-   "learningOutcome": "Identify number patterns of triangular numbers"
-  },
-  {
-   "key": "g6-ch14-q09",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "5, 7, 9, 11, ... ඔත්තේ සංඛ්‍යා රටාවේ ඊළඟ සංඛ්‍යාව කුමක්ද?",
-   "promptEn": "What is the next number in the odd number pattern 5, 7, 9, 11, ...?",
-   "answer": "13",
-   "explanation": "සෑම පදයකටම 2 බැගින් එකතු වේ: 11 + 2 = 13.",
-   "explanationEn": "Each term increases by 2: 11 + 2 = 13.",
-   "learningOutcome": "Identify number patterns of odd numbers"
-  },
-  {
-   "key": "g6-ch14-q10",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "සෑම ඉරට්ටේ සංඛ්‍යාවක්ම 2 න් ඉතිරි නැතිව බෙදේ.",
-   "promptEn": "Every even number is divisible by 2.",
-   "correct": 0,
-   "explanation": "ඉරට්ටේ සංඛ්‍යාවක් යනු 2 න් ඉතිරි නැතිව බෙදෙන සංඛ්‍යාවකි.",
-   "explanationEn": "An even number is one that divides exactly by 2.",
-   "learningOutcome": "Identify even numbers"
-  },
-  {
-   "key": "g6-ch14-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "10 ට අඩු ප්‍රථමක සංඛ්‍යා සියල්ල මොනවාද?",
-   "promptEn": "What are all the prime numbers less than 10?",
-   "options": [
-    "2, 3, 5, 7",
-    "1, 3, 5, 7, 9",
-    "2, 3, 5, 7, 9",
-    "3, 5, 7"
-   ],
-   "optionsEn": [
-    "2, 3, 5, 7",
-    "1, 3, 5, 7, 9",
-    "2, 3, 5, 7, 9",
-    "3, 5, 7"
-   ],
-   "correct": 0,
-   "explanation": "2, 3, 5, 7 යන සංඛ්‍යාවලට සාධක දෙකක් පමණි. 1 හා 9 ප්‍රථමක නොවේ.",
-   "explanationEn": "2, 3, 5 and 7 have exactly two factors. 1 and 9 are not prime.",
-   "learningOutcome": "Identify prime numbers"
-  },
-  {
-   "key": "g6-ch14-q12",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පහත දැක්වෙන ඒවා අතරින් ත්‍රිකෝණ සංඛ්‍යාව කුමක්ද?",
-   "promptEn": "Which of the following is a triangular number?",
-   "options": [
-    "10",
-    "8",
-    "12",
-    "14"
-   ],
-   "optionsEn": [
-    "10",
-    "8",
-    "12",
-    "14"
-   ],
-   "correct": 0,
-   "explanation": "ත්‍රිකෝණ සංඛ්‍යා: 1, 3, 6, 10, 15, ... 10 = 1 + 2 + 3 + 4.",
-   "explanationEn": "Triangular numbers are 1, 3, 6, 10, 15, ... and 10 = 1 + 2 + 3 + 4.",
-   "learningOutcome": "Identify triangular numbers"
-  },
-  {
-   "key": "g6-ch14-q13",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "පළමු ඔත්තේ සංඛ්‍යා 4 හි එකතුව (1 + 3 + 5 + 7) කීයද?",
-   "promptEn": "What is the sum of the first four odd numbers (1 + 3 + 5 + 7)?",
-   "answer": "16",
-   "explanation": "1 + 3 + 5 + 7 = 16 = 4². පළමු ඔත්තේ සංඛ්‍යා n හි එකතුව සමචතුරස්‍ර සංඛ්‍යාවකි.",
-   "explanationEn": "1 + 3 + 5 + 7 = 16 = 4². The sum of the first n odd numbers is a square number.",
-   "learningOutcome": "Identify number patterns"
-  },
-  {
-   "key": "g6-ch14-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "2 හැර අනෙක් සියලු ප්‍රථමක සංඛ්‍යා ඔත්තේ වේ.",
-   "promptEn": "Apart from 2, all prime numbers are odd.",
-   "correct": 0,
-   "explanation": "2 ට වඩා විශාල ඉරට්ටේ සංඛ්‍යා සියල්ලම 2 න් බෙදෙන නිසා ප්‍රථමක නොවේ.",
-   "explanationEn": "Every even number greater than 2 divides by 2, so it is not prime.",
-   "learningOutcome": "Identify prime numbers"
-  },
-  {
-   "key": "g6-ch14-q15",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "20 හා 30 අතර ඇති ප්‍රථමක සංඛ්‍යා කීයක් තිබේද?",
-   "promptEn": "How many prime numbers are there between 20 and 30?",
-   "answer": "2",
-   "explanation": "20 හා 30 අතර ප්‍රථමක සංඛ්‍යා 23 හා 29 පමණි.",
-   "explanationEn": "The only primes between 20 and 30 are 23 and 29.",
-   "learningOutcome": "Identify prime numbers"
-  }
- ]
+    "number": 14,
+    "part": 2,
+    "title": "සංඛ්‍යා වර්ග හා සංඛ්‍යා රටා",
+    "titleEn": "Types of Numbers and Number Patterns",
+    "outcomes": [
+        "පූර්ණ සංඛ්‍යා අතරින් ඔත්තේ, ඉරට්ටේ, ප්‍රථමක, සංයුක්ත, සමචතුරස්‍ර හා ත්‍රිකෝණ සංඛ්‍යා හඳුනා ගැනීම",
+        "ඉහත සංඛ්‍යා වර්ගවලින් සෑදෙන සංඛ්‍යා රටා හඳුනා ගැනීම"
+    ],
+    "outcomesEn": [
+        "Identify odd numbers, even numbers, prime numbers, composite numbers, square numbers and triangular numbers among the whole numbers",
+        "Identify number patterns formed by the above types of numbers"
+    ],
+    "questions": [
+        {
+            "key": "g6-ch14-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පහත දැක්වෙන ඒවා අතරින් ඔත්තේ සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "Which of the following is an odd number?",
+            "options": [
+                "27",
+                "34",
+                "50",
+                "18"
+            ],
+            "optionsEn": [
+                "27",
+                "34",
+                "50",
+                "18"
+            ],
+            "correct": 0,
+            "explanation": "27 ÷ 2 = 13 ශේෂය 1. ඒකක ඉලක්කම 7 ඔත්තේ නිසා 27 ඔත්තේ සංඛ්‍යාවකි.",
+            "explanationEn": "27 ÷ 2 leaves remainder 1; its ones digit 7 is odd, so 27 is odd.",
+            "learningOutcome": "Identify odd numbers"
+        },
+        {
+            "key": "g6-ch14-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පහත දැක්වෙන ඒවා අතරින් ප්‍රථමක සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "Which of the following is a prime number?",
+            "options": [
+                "13",
+                "15",
+                "21",
+                "9"
+            ],
+            "optionsEn": [
+                "13",
+                "15",
+                "21",
+                "9"
+            ],
+            "correct": 0,
+            "explanation": "13 හි සාධක 1 හා 13 පමණි. 15 = 3 × 5, 21 = 3 × 7, 9 = 3 × 3.",
+            "explanationEn": "13 has only the factors 1 and 13. 15 = 3 × 5, 21 = 3 × 7 and 9 = 3 × 3.",
+            "learningOutcome": "Identify prime numbers"
+        },
+        {
+            "key": "g6-ch14-q03",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පහත දැක්වෙන ඒවා අතරින් සංයුක්ත සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "Which of the following is a composite number?",
+            "options": [
+                "21",
+                "2",
+                "17",
+                "11"
+            ],
+            "optionsEn": [
+                "21",
+                "2",
+                "17",
+                "11"
+            ],
+            "correct": 0,
+            "explanation": "21 = 3 × 7. එයට 1 හා 21 ට අමතරව සාධක ඇත.",
+            "explanationEn": "21 = 3 × 7, so it has factors other than 1 and itself.",
+            "learningOutcome": "Identify composite numbers"
+        },
+        {
+            "key": "g6-ch14-q04",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "කුඩාම ප්‍රථමක සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "What is the smallest prime number?",
+            "answer": "2",
+            "explanation": "2 හි සාධක 1 හා 2 පමණි. එය ඉරට්ටේ එකම ප්‍රථමක සංඛ්‍යාවයි.",
+            "explanationEn": "2 has only the factors 1 and 2. It is the only even prime number.",
+            "learningOutcome": "Identify prime numbers"
+        },
+        {
+            "key": "g6-ch14-q05",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "1 ප්‍රථමක සංඛ්‍යාවකි.",
+            "promptEn": "1 is a prime number.",
+            "correct": 1,
+            "explanation": "ප්‍රථමක සංඛ්‍යාවකට වෙනස් සාධක දෙකක් තිබිය යුතුය. 1 ට ඇත්තේ එක් සාධකයක් පමණි.",
+            "explanationEn": "A prime number has exactly two different factors. 1 has only one factor.",
+            "learningOutcome": "Identify prime numbers"
+        },
+        {
+            "key": "g6-ch14-q06",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පහත දැක්වෙන ඒවා අතරින් සමචතුරස්‍ර සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "Which of the following is a square number?",
+            "options": [
+                "36",
+                "24",
+                "18",
+                "40"
+            ],
+            "optionsEn": [
+                "36",
+                "24",
+                "18",
+                "40"
+            ],
+            "correct": 0,
+            "explanation": "36 = 6 × 6.",
+            "explanationEn": "36 = 6 × 6.",
+            "learningOutcome": "Identify square numbers"
+        },
+        {
+            "key": "g6-ch14-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "1, 4, 9, 16, 25, ... සංඛ්‍යා රටාවේ ඊළඟ සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "What is the next number in the pattern 1, 4, 9, 16, 25, ...?",
+            "answer": "36",
+            "explanation": "මේවා සමචතුරස්‍ර සංඛ්‍යා ය: 1², 2², 3², 4², 5². ඊළඟට 6² = 36.",
+            "explanationEn": "These are square numbers 1², 2², 3², 4², 5². Next is 6² = 36.",
+            "learningOutcome": "Identify number patterns of square numbers"
+        },
+        {
+            "key": "g6-ch14-q08",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "1, 3, 6, 10, 15, ... සංඛ්‍යා රටාවේ ඊළඟ සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "What is the next number in the pattern 1, 3, 6, 10, 15, ...?",
+            "answer": "21",
+            "explanation": "මේවා ත්‍රිකෝණ සංඛ්‍යා ය. වෙනස 2, 3, 4, 5 ලෙස වැඩි වේ. ඊළඟට 15 + 6 = 21.",
+            "explanationEn": "These are triangular numbers; the differences grow 2, 3, 4, 5. Next is 15 + 6 = 21.",
+            "learningOutcome": "Identify number patterns of triangular numbers"
+        },
+        {
+            "key": "g6-ch14-q09",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "5, 7, 9, 11, ... ඔත්තේ සංඛ්‍යා රටාවේ ඊළඟ සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "What is the next number in the odd number pattern 5, 7, 9, 11, ...?",
+            "answer": "13",
+            "explanation": "සෑම පදයකටම 2 බැගින් එකතු වේ: 11 + 2 = 13.",
+            "explanationEn": "Each term increases by 2: 11 + 2 = 13.",
+            "learningOutcome": "Identify number patterns of odd numbers"
+        },
+        {
+            "key": "g6-ch14-q10",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "සෑම ඉරට්ටේ සංඛ්‍යාවක්ම 2 න් ඉතිරි නැතිව බෙදේ.",
+            "promptEn": "Every even number is divisible by 2.",
+            "correct": 0,
+            "explanation": "ඉරට්ටේ සංඛ්‍යාවක් යනු 2 න් ඉතිරි නැතිව බෙදෙන සංඛ්‍යාවකි.",
+            "explanationEn": "An even number is one that divides exactly by 2.",
+            "learningOutcome": "Identify even numbers"
+        },
+        {
+            "key": "g6-ch14-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 ට අඩු ප්‍රථමක සංඛ්‍යා සියල්ල මොනවාද?",
+            "promptEn": "What are all the prime numbers less than 10?",
+            "options": [
+                "2, 3, 5, 7",
+                "1, 3, 5, 7, 9",
+                "2, 3, 5, 7, 9",
+                "3, 5, 7"
+            ],
+            "optionsEn": [
+                "2, 3, 5, 7",
+                "1, 3, 5, 7, 9",
+                "2, 3, 5, 7, 9",
+                "3, 5, 7"
+            ],
+            "correct": 0,
+            "explanation": "2, 3, 5, 7 යන සංඛ්‍යාවලට සාධක දෙකක් පමණි. 1 හා 9 ප්‍රථමක නොවේ.",
+            "explanationEn": "2, 3, 5 and 7 have exactly two factors. 1 and 9 are not prime.",
+            "learningOutcome": "Identify prime numbers"
+        },
+        {
+            "key": "g6-ch14-q12",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පහත දැක්වෙන ඒවා අතරින් ත්‍රිකෝණ සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "Which of the following is a triangular number?",
+            "options": [
+                "10",
+                "8",
+                "12",
+                "14"
+            ],
+            "optionsEn": [
+                "10",
+                "8",
+                "12",
+                "14"
+            ],
+            "correct": 0,
+            "explanation": "ත්‍රිකෝණ සංඛ්‍යා: 1, 3, 6, 10, 15, ... 10 = 1 + 2 + 3 + 4.",
+            "explanationEn": "Triangular numbers are 1, 3, 6, 10, 15, ... and 10 = 1 + 2 + 3 + 4.",
+            "learningOutcome": "Identify triangular numbers"
+        },
+        {
+            "key": "g6-ch14-q13",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "පළමු ඔත්තේ සංඛ්‍යා 4 හි එකතුව (1 + 3 + 5 + 7) කීයද?",
+            "promptEn": "What is the sum of the first four odd numbers (1 + 3 + 5 + 7)?",
+            "answer": "16",
+            "explanation": "1 + 3 + 5 + 7 = 16 = 4². පළමු ඔත්තේ සංඛ්‍යා n හි එකතුව සමචතුරස්‍ර සංඛ්‍යාවකි.",
+            "explanationEn": "1 + 3 + 5 + 7 = 16 = 4². The sum of the first n odd numbers is a square number.",
+            "learningOutcome": "Identify number patterns"
+        },
+        {
+            "key": "g6-ch14-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "2 හැර අනෙක් සියලු ප්‍රථමක සංඛ්‍යා ඔත්තේ වේ.",
+            "promptEn": "Apart from 2, all prime numbers are odd.",
+            "correct": 0,
+            "explanation": "2 ට වඩා විශාල ඉරට්ටේ සංඛ්‍යා සියල්ලම 2 න් බෙදෙන නිසා ප්‍රථමක නොවේ.",
+            "explanationEn": "Every even number greater than 2 divides by 2, so it is not prime.",
+            "learningOutcome": "Identify prime numbers"
+        },
+        {
+            "key": "g6-ch14-q15",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "20 හා 30 අතර ඇති ප්‍රථමක සංඛ්‍යා කීයක් තිබේද?",
+            "promptEn": "How many prime numbers are there between 20 and 30?",
+            "answer": "2",
+            "explanation": "20 හා 30 අතර ප්‍රථමක සංඛ්‍යා 23 හා 29 පමණි.",
+            "explanationEn": "The only primes between 20 and 30 are 23 and 29.",
+            "learningOutcome": "Identify prime numbers"
+        },
+        {
+            "key": "g6-ch14-g001",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 8, 11, 14, 17, …",
+            "promptEn": "Next term: 8, 11, 14, 17, …",
+            "options": [
+                "18",
+                "20",
+                "30",
+                "21"
+            ],
+            "optionsEn": [
+                "18",
+                "20",
+                "30",
+                "21"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 20",
+            "explanationEn": "Correct answer: 20",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g6-ch14-g002",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15, 6 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 15 and 6",
+            "options": [
+                "28",
+                "31",
+                "40",
+                "30"
+            ],
+            "optionsEn": [
+                "28",
+                "31",
+                "40",
+                "30"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 30",
+            "explanationEn": "Correct answer: 30",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (factors)"
+        },
+        {
+            "key": "g6-ch14-g003",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 6, 8, 10, 12, …",
+            "promptEn": "Next term: 6, 8, 10, 12, …",
+            "options": [
+                "15",
+                "14",
+                "17",
+                "12"
+            ],
+            "optionsEn": [
+                "15",
+                "14",
+                "17",
+                "12"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 14",
+            "explanationEn": "Correct answer: 14",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g6-ch14-g004",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "40, 32 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 40 and 32",
+            "options": [
+                "8",
+                "11",
+                "9",
+                "6"
+            ],
+            "optionsEn": [
+                "8",
+                "11",
+                "9",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (factors)"
+        },
+        {
+            "key": "g6-ch14-g005",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 2, 10, 18, 26, …",
+            "promptEn": "Next term: 2, 10, 18, 26, …",
+            "options": [
+                "35",
+                "34",
+                "32",
+                "44"
+            ],
+            "optionsEn": [
+                "35",
+                "34",
+                "32",
+                "44"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 34",
+            "explanationEn": "Correct answer: 34",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g6-ch14-g006",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රථමක සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "Which is a prime number?",
+            "options": [
+                "15",
+                "29",
+                "9",
+                "21"
+            ],
+            "optionsEn": [
+                "15",
+                "29",
+                "9",
+                "21"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 29",
+            "explanationEn": "Correct answer: 29",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (factors)"
+        },
+        {
+            "key": "g6-ch14-g007",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 8, 15, 22, 29, …",
+            "promptEn": "Next term: 8, 15, 22, 29, …",
+            "options": [
+                "37",
+                "34",
+                "36",
+                "46"
+            ],
+            "optionsEn": [
+                "37",
+                "34",
+                "36",
+                "46"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 36",
+            "explanationEn": "Correct answer: 36",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g6-ch14-g008",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රථමක සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "Which is a prime number?",
+            "options": [
+                "15",
+                "21",
+                "9",
+                "19"
+            ],
+            "optionsEn": [
+                "15",
+                "21",
+                "9",
+                "19"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 19",
+            "explanationEn": "Correct answer: 19",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (factors)"
+        },
+        {
+            "key": "g6-ch14-g009",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 3, 11, 19, 27, …",
+            "promptEn": "Next term: 3, 11, 19, 27, …",
+            "options": [
+                "45",
+                "33",
+                "35",
+                "36"
+            ],
+            "optionsEn": [
+                "45",
+                "33",
+                "35",
+                "36"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 35",
+            "explanationEn": "Correct answer: 35",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g6-ch14-g010",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "24, 10 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 24 and 10",
+            "options": [
+                "121",
+                "120",
+                "130",
+                "118"
+            ],
+            "optionsEn": [
+                "121",
+                "120",
+                "130",
+                "118"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 120",
+            "explanationEn": "Correct answer: 120",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (factors)"
+        },
+        {
+            "key": "g6-ch14-g011",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 2, 11, 20, 29, …",
+            "promptEn": "Next term: 2, 11, 20, 29, …",
+            "options": [
+                "39",
+                "48",
+                "36",
+                "38"
+            ],
+            "optionsEn": [
+                "39",
+                "48",
+                "36",
+                "38"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 38",
+            "explanationEn": "Correct answer: 38",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g6-ch14-g012",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6, 14 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 6 and 14",
+            "options": [
+                "2",
+                "5",
+                "0",
+                "3"
+            ],
+            "optionsEn": [
+                "2",
+                "5",
+                "0",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (factors)"
+        },
+        {
+            "key": "g6-ch14-g013",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 1, 7, 13, 19, …",
+            "promptEn": "Next term: 1, 7, 13, 19, …",
+            "options": [
+                "25",
+                "23",
+                "26",
+                "35"
+            ],
+            "optionsEn": [
+                "25",
+                "23",
+                "26",
+                "35"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 25",
+            "explanationEn": "Correct answer: 25",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g6-ch14-g014",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "40, 15 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 40 and 15",
+            "options": [
+                "118",
+                "121",
+                "130",
+                "120"
+            ],
+            "optionsEn": [
+                "118",
+                "121",
+                "130",
+                "120"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 120",
+            "explanationEn": "Correct answer: 120",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (factors)"
+        },
+        {
+            "key": "g6-ch14-g015",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 6, 15, 24, 33, …",
+            "promptEn": "Next term: 6, 15, 24, 33, …",
+            "options": [
+                "42",
+                "40",
+                "43",
+                "52"
+            ],
+            "optionsEn": [
+                "42",
+                "40",
+                "43",
+                "52"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 42",
+            "explanationEn": "Correct answer: 42",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g6-ch14-g016",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "20, 42 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 20 and 42",
+            "options": [
+                "420",
+                "421",
+                "430",
+                "418"
+            ],
+            "optionsEn": [
+                "420",
+                "421",
+                "430",
+                "418"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 420",
+            "explanationEn": "Correct answer: 420",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (factors)"
+        },
+        {
+            "key": "g6-ch14-g017",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 6, 9, 12, 15, …",
+            "promptEn": "Next term: 6, 9, 12, 15, …",
+            "options": [
+                "19",
+                "21",
+                "18",
+                "16"
+            ],
+            "optionsEn": [
+                "19",
+                "21",
+                "18",
+                "16"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 18",
+            "explanationEn": "Correct answer: 18",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g6-ch14-g018",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "20, 20 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 20 and 20",
+            "options": [
+                "21",
+                "20",
+                "30",
+                "18"
+            ],
+            "optionsEn": [
+                "21",
+                "20",
+                "30",
+                "18"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 20",
+            "explanationEn": "Correct answer: 20",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (factors)"
+        },
+        {
+            "key": "g6-ch14-g019",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 6, 14, 22, 30, …",
+            "promptEn": "Next term: 6, 14, 22, 30, …",
+            "options": [
+                "38",
+                "39",
+                "36",
+                "48"
+            ],
+            "optionsEn": [
+                "38",
+                "39",
+                "36",
+                "48"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 38",
+            "explanationEn": "Correct answer: 38",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g6-ch14-g020",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "45, 24 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 45 and 24",
+            "options": [
+                "4",
+                "6",
+                "3",
+                "1"
+            ],
+            "optionsEn": [
+                "4",
+                "6",
+                "3",
+                "1"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (factors)"
+        },
+        {
+            "key": "g6-ch14-g021",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 4, 13, 22, 31, …",
+            "promptEn": "Next term: 4, 13, 22, 31, …",
+            "options": [
+                "50",
+                "41",
+                "38",
+                "40"
+            ],
+            "optionsEn": [
+                "50",
+                "41",
+                "38",
+                "40"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 40",
+            "explanationEn": "Correct answer: 40",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g6-ch14-g022",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "30, 48 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 30 and 48",
+            "options": [
+                "240",
+                "250",
+                "241",
+                "238"
+            ],
+            "optionsEn": [
+                "240",
+                "250",
+                "241",
+                "238"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 240",
+            "explanationEn": "Correct answer: 240",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (factors)"
+        },
+        {
+            "key": "g6-ch14-g023",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 5, 12, 19, 26, …",
+            "promptEn": "Next term: 5, 12, 19, 26, …",
+            "options": [
+                "34",
+                "33",
+                "43",
+                "31"
+            ],
+            "optionsEn": [
+                "34",
+                "33",
+                "43",
+                "31"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 33",
+            "explanationEn": "Correct answer: 33",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g6-ch14-g024",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රථමක සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "Which is a prime number?",
+            "options": [
+                "31",
+                "21",
+                "9",
+                "15"
+            ],
+            "optionsEn": [
+                "31",
+                "21",
+                "9",
+                "15"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 31",
+            "explanationEn": "Correct answer: 31",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (factors)"
+        },
+        {
+            "key": "g6-ch14-g025",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 9, 17, 25, 33, …",
+            "promptEn": "Next term: 9, 17, 25, 33, …",
+            "options": [
+                "39",
+                "42",
+                "51",
+                "41"
+            ],
+            "optionsEn": [
+                "39",
+                "42",
+                "51",
+                "41"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 41",
+            "explanationEn": "Correct answer: 41",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g6-ch14-g026",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "36, 12 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 36 and 12",
+            "options": [
+                "34",
+                "37",
+                "46",
+                "36"
+            ],
+            "optionsEn": [
+                "34",
+                "37",
+                "46",
+                "36"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 36",
+            "explanationEn": "Correct answer: 36",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (factors)"
+        },
+        {
+            "key": "g6-ch14-g027",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "32, 15 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 32 and 15",
+            "options": [
+                "481",
+                "480",
+                "490",
+                "478"
+            ],
+            "optionsEn": [
+                "481",
+                "480",
+                "490",
+                "478"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 480",
+            "explanationEn": "Correct answer: 480",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (factors)"
+        },
+        {
+            "key": "g6-ch14-g028",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 1, 6, 11, 16, …",
+            "promptEn": "Next term: 1, 6, 11, 16, …",
+            "options": [
+                "19",
+                "31",
+                "21",
+                "22"
+            ],
+            "optionsEn": [
+                "19",
+                "31",
+                "21",
+                "22"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 21",
+            "explanationEn": "Correct answer: 21",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g6-ch14-g029",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "20, 45 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 20 and 45",
+            "options": [
+                "3",
+                "6",
+                "5",
+                "8"
+            ],
+            "optionsEn": [
+                "3",
+                "6",
+                "5",
+                "8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (factors)"
+        },
+        {
+            "key": "g6-ch14-g030",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 3, 7, 11, 15, …",
+            "promptEn": "Next term: 3, 7, 11, 15, …",
+            "options": [
+                "19",
+                "17",
+                "20",
+                "22"
+            ],
+            "optionsEn": [
+                "19",
+                "17",
+                "20",
+                "22"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 19",
+            "explanationEn": "Correct answer: 19",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g6-ch14-g031",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "20, 48 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 20 and 48",
+            "options": [
+                "238",
+                "241",
+                "240",
+                "250"
+            ],
+            "optionsEn": [
+                "238",
+                "241",
+                "240",
+                "250"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 240",
+            "explanationEn": "Correct answer: 240",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (factors)"
+        },
+        {
+            "key": "g6-ch14-g032",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 7, 12, 17, 22, …",
+            "promptEn": "Next term: 7, 12, 17, 22, …",
+            "options": [
+                "27",
+                "28",
+                "37",
+                "25"
+            ],
+            "optionsEn": [
+                "27",
+                "28",
+                "37",
+                "25"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 27",
+            "explanationEn": "Correct answer: 27",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g6-ch14-g033",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12, 18 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 12 and 18",
+            "options": [
+                "7",
+                "6",
+                "4",
+                "9"
+            ],
+            "optionsEn": [
+                "7",
+                "6",
+                "4",
+                "9"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Types of Numbers and Number Patterns: practice (factors)"
+        }
+    ]
 }

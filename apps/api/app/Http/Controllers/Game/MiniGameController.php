@@ -27,7 +27,7 @@ class MiniGameController
             ->join('game_mini_games', 'game_mini_games.id', '=', 'game_level_mini_games.mini_game_id')
             ->where('game_level_mini_games.level_id', $level->id)->where('game_level_mini_games.is_active', true)
             ->where('game_mini_games.status', 'active')
-            ->first(['game_mini_games.*', 'game_level_mini_games.bonus_xp', 'game_level_mini_games.bonus_coins']) ?? abort(404, 'This level has no bonus game.');
+            ->first(['game_mini_games.*', 'game_level_mini_games.bonus_xp', 'game_level_mini_games.bonus_coins', 'game_level_mini_games.launch_config']) ?? abort(404, 'This level has no bonus game.');
 
         return DB::transaction(function () use ($profile, $level, $world, $miniGame, $data) {
             $profile = DB::table('student_game_profiles')->lockForUpdate()->find($profile->id);
@@ -39,10 +39,11 @@ class MiniGameController
                 return ['status' => 'skipped'];
             }
             [$id, $token, $config] = MiniGameService::start($profile, $level, $miniGame, $world);
+            $lesson = json_decode($miniGame->launch_config ?? 'null', true)['lesson'] ?? null;
 
             return [
                 'attemptId' => $id, 'sessionToken' => $token, 'status' => 'in_progress',
-                'miniGame' => ['code' => $miniGame->code, 'title' => $miniGame->title],
+                'miniGame' => ['code' => $miniGame->code, 'title' => $lesson['en'] ?? $miniGame->title, 'titleSi' => $lesson['si'] ?? $miniGame->title],
                 'level' => ['id' => $level->id, 'number' => $level->level_number, 'title' => $level->title],
                 'world' => ['id' => $world->id, 'grade' => (int) $world->grade, 'name' => $world->name],
                 'config' => [...$config, 'bonusXp' => (int) $miniGame->bonus_xp, 'bonusCoins' => (int) $miniGame->bonus_coins],
@@ -76,6 +77,21 @@ class MiniGameController
         });
 
         return ['status' => 'completed', ...$result];
+    }
+
+    /** One lesson-game move, checked on the server. */
+    public function move(Request $request, int $id): array
+    {
+        $game = GameAccess::for($request->user());
+        $game->requireStudent();
+        $data = $request->validate([
+            'sessionToken' => 'required|string|max:100',
+            'round' => 'sometimes|integer|min:0|max:50', 'choice' => 'sometimes|string|max:20',
+            'item' => 'sometimes|string|max:20', 'bin' => 'sometimes|integer|min:0|max:10',
+            'a' => 'sometimes|string|max:20', 'b' => 'sometimes|string|max:20',
+        ]);
+
+        return DB::transaction(fn () => MiniGameService::move($this->owned($game, $id), $data['sessionToken'], $data));
     }
 
     private function owned(GameAccess $game, int $id): object

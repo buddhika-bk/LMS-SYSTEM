@@ -1,229 +1,1054 @@
 {
- "number": 13,
- "part": 2,
- "title": "සමීකරණ",
- "titleEn": "Equations",
- "outcomes": [
-  "පරිමේය සංගුණක සහිත සමගාමී සමීකරණ ගොඩනැගීම හා විසඳීම",
-  "සාධක, වර්ග පූර්ණ කිරීම හා සූත්‍රය භාවිතයෙන් වර්ගජ සමීකරණ විසඳීම"
- ],
- "outcomesEn": [
-  "Construct and solve simultaneous equations with rational coefficients",
-  "Solve quadratic equations by factoring, completing the square and the formula"
- ],
- "questions": [
-  {
-   "key": "g11-ch13-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "x² − 5x + 6 = 0 හි විශාල විසඳුම කුමක්ද?",
-   "promptEn": "What is the larger solution of x² − 5x + 6 = 0?",
-   "answer": "3",
-   "explanation": "(x − 2)(x − 3) = 0.",
-   "explanationEn": "(x − 2)(x − 3) = 0.",
-   "learningOutcome": "Solve quadratics by factoring"
-  },
-  {
-   "key": "g11-ch13-q02",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "x² + x − 12 = 0 හි ධන විසඳුම කුමක්ද?",
-   "promptEn": "What is the positive solution of x² + x − 12 = 0?",
-   "answer": "3",
-   "explanation": "(x + 4)(x − 3) = 0.",
-   "explanationEn": "(x + 4)(x − 3) = 0.",
-   "learningOutcome": "Solve quadratics by factoring"
-  },
-  {
-   "key": "g11-ch13-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "2x² − 7x + 3 = 0 හි කුඩා විසඳුම කුමක්ද?",
-   "promptEn": "What is the smaller solution of 2x² − 7x + 3 = 0?",
-   "answer": "0.5",
-   "explanation": "(2x − 1)(x − 3) = 0 → x = ½ හෝ 3.",
-   "explanationEn": "(2x − 1)(x − 3) = 0 gives x = ½ or 3.",
-   "learningOutcome": "Solve quadratics by factoring"
-  },
-  {
-   "key": "g11-ch13-q04",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "x² + 6x + k = (x + 3)² වීමට k කීයද?",
-   "promptEn": "Find k so that x² + 6x + k = (x + 3)².",
-   "answer": "9",
-   "explanation": "(x + 3)² = x² + 6x + 9.",
-   "explanationEn": "(x + 3)² = x² + 6x + 9.",
-   "learningOutcome": "Complete the square"
-  },
-  {
-   "key": "g11-ch13-q05",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "x² − 2x − 1 = 0 හි ධන විසඳුම ආසන්න දශම 2 කට කීයද?",
-   "promptEn": "Find the positive solution of x² − 2x − 1 = 0 to 2 decimal places.",
-   "answer": "2.41",
-   "explanation": "x = 1 + √2 ≈ 2.41.",
-   "explanationEn": "x = 1 + √2 ≈ 2.41.",
-   "learningOutcome": "Solve quadratics using the formula"
-  },
-  {
-   "key": "g11-ch13-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "x/2 + y/3 = 4 හා x − y = 3 විසඳන්න. x කීයද?",
-   "promptEn": "Solve x/2 + y/3 = 4 and x − y = 3. What is x?",
-   "answer": "6",
-   "explanation": "3x + 2y = 24, y = x − 3 → 5x = 30 → x = 6.",
-   "explanationEn": "3x + 2y = 24 and y = x − 3, so 5x = 30 and x = 6.",
-   "learningOutcome": "Solve simultaneous equations with rational coefficients"
-  },
-  {
-   "key": "g11-ch13-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "x/2 + y/3 = 4 හා x − y = 3 විසඳන්න. y කීයද?",
-   "promptEn": "Solve x/2 + y/3 = 4 and x − y = 3. What is y?",
-   "answer": "3",
-   "explanation": "y = 6 − 3 = 3.",
-   "explanationEn": "y = 6 − 3 = 3.",
-   "learningOutcome": "Solve simultaneous equations with rational coefficients"
-  },
-  {
-   "key": "g11-ch13-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "සෘජුකෝණාස්‍රයක දිග පළලට වඩා 2 cm වැඩි ය; වර්ගඵලය 48 cm² යි. පළල කීයද? (cm)",
-   "promptEn": "A rectangle is 2 cm longer than it is wide, with area 48 cm². Find the width. (cm)",
-   "answer": "6",
-   "explanation": "x(x + 2) = 48 → x = 6.",
-   "explanationEn": "x(x + 2) = 48, so x = 6.",
-   "learningOutcome": "Construct quadratic equations"
-  },
-  {
-   "key": "g11-ch13-q09",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "ax² + bx + c = 0 විසඳීමේ සූත්‍රය කුමක්ද?",
-   "promptEn": "What is the formula for solving ax² + bx + c = 0?",
-   "options": [
-    "x = (−b ± √(b² − 4ac)) / 2a",
-    "x = (b ± √(b² − 4ac)) / 2a",
-    "x = −b / 2a",
-    "x = (−b ± √(b² + 4ac)) / 2a"
-   ],
-   "optionsEn": [
-    "x = (−b ± √(b² − 4ac)) / 2a",
-    "x = (b ± √(b² − 4ac)) / 2a",
-    "x = −b / 2a",
-    "x = (−b ± √(b² + 4ac)) / 2a"
-   ],
-   "correct": 0,
-   "explanation": "වර්ගජ සූත්‍රය.",
-   "explanationEn": "The quadratic formula.",
-   "learningOutcome": "Solve quadratics using the formula"
-  },
-  {
-   "key": "g11-ch13-q10",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "x² − 9 = 0 හි විසඳුම් මොනවාද?",
-   "promptEn": "What are the solutions of x² − 9 = 0?",
-   "options": [
-    "x = 3 හෝ x = −3",
-    "x = 3 පමණි",
-    "x = 9",
-    "x = 81"
-   ],
-   "optionsEn": [
-    "x = 3 or x = −3",
-    "Only x = 3",
-    "x = 9",
-    "x = 81"
-   ],
-   "correct": 0,
-   "explanation": "(x − 3)(x + 3) = 0.",
-   "explanationEn": "(x − 3)(x + 3) = 0.",
-   "learningOutcome": "Solve quadratics by factoring"
-  },
-  {
-   "key": "g11-ch13-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "x² + 4x = 5 වර්ග පූර්ණ කළ විට කුමක්ද?",
-   "promptEn": "Complete the square for x² + 4x = 5.",
-   "options": [
-    "(x + 2)² = 9",
-    "(x + 4)² = 5",
-    "(x + 2)² = 5",
-    "(x + 2)² = 1"
-   ],
-   "optionsEn": [
-    "(x + 2)² = 9",
-    "(x + 4)² = 5",
-    "(x + 2)² = 5",
-    "(x + 2)² = 1"
-   ],
-   "correct": 0,
-   "explanation": "දෙපැත්තටම 4 එකතු කරයි.",
-   "explanationEn": "Add 4 to both sides.",
-   "learningOutcome": "Complete the square"
-  },
-  {
-   "key": "g11-ch13-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "x² + 2x + 5 = 0 සමීකරණයට තාත්වික විසඳුම් කීයක් තිබේද?",
-   "promptEn": "How many real solutions does x² + 2x + 5 = 0 have?",
-   "options": [
-    "0",
-    "1",
-    "2",
-    "අනන්ත"
-   ],
-   "optionsEn": [
-    "0",
-    "1",
-    "2",
-    "Infinitely many"
-   ],
-   "correct": 0,
-   "explanation": "b² − 4ac = 4 − 20 < 0.",
-   "explanationEn": "b² − 4ac = 4 − 20 < 0.",
-   "learningOutcome": "Solve quadratics using the formula"
-  },
-  {
-   "key": "g11-ch13-q13",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "වර්ගජ සමීකරණයකට උපරිම විසඳුම් 2 ක් ඇත.",
-   "promptEn": "A quadratic equation has at most 2 solutions.",
-   "correct": 0,
-   "explanation": "x² අංශක 2 කි.",
-   "explanationEn": "It has degree 2.",
-   "learningOutcome": "Solve quadratic equations"
-  },
-  {
-   "key": "g11-ch13-q14",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "x² = 4x හි එකම විසඳුම x = 4 වේ.",
-   "promptEn": "The only solution of x² = 4x is x = 4.",
-   "correct": 1,
-   "explanation": "x(x − 4) = 0 → x = 0 හෝ 4.",
-   "explanationEn": "x(x − 4) = 0 gives x = 0 or 4.",
-   "learningOutcome": "Solve quadratics by factoring"
-  },
-  {
-   "key": "g11-ch13-q15",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "x² − 6x + 9 = 0 ට සමාන විසඳුම් දෙකක් (x = 3) ඇත.",
-   "promptEn": "x² − 6x + 9 = 0 has two equal solutions (x = 3).",
-   "correct": 0,
-   "explanation": "(x − 3)² = 0.",
-   "explanationEn": "(x − 3)² = 0.",
-   "learningOutcome": "Solve quadratics by factoring"
-  }
- ]
+    "number": 13,
+    "part": 2,
+    "title": "සමීකරණ",
+    "titleEn": "Equations",
+    "outcomes": [
+        "පරිමේය සංගුණක සහිත සමගාමී සමීකරණ ගොඩනැගීම හා විසඳීම",
+        "සාධක, වර්ග පූර්ණ කිරීම හා සූත්‍රය භාවිතයෙන් වර්ගජ සමීකරණ විසඳීම"
+    ],
+    "outcomesEn": [
+        "Construct and solve simultaneous equations with rational coefficients",
+        "Solve quadratic equations by factoring, completing the square and the formula"
+    ],
+    "questions": [
+        {
+            "key": "g11-ch13-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "x² − 5x + 6 = 0 හි විශාල විසඳුම කුමක්ද?",
+            "promptEn": "What is the larger solution of x² − 5x + 6 = 0?",
+            "answer": "3",
+            "explanation": "(x − 2)(x − 3) = 0.",
+            "explanationEn": "(x − 2)(x − 3) = 0.",
+            "learningOutcome": "Solve quadratics by factoring"
+        },
+        {
+            "key": "g11-ch13-q02",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "x² + x − 12 = 0 හි ධන විසඳුම කුමක්ද?",
+            "promptEn": "What is the positive solution of x² + x − 12 = 0?",
+            "answer": "3",
+            "explanation": "(x + 4)(x − 3) = 0.",
+            "explanationEn": "(x + 4)(x − 3) = 0.",
+            "learningOutcome": "Solve quadratics by factoring"
+        },
+        {
+            "key": "g11-ch13-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "2x² − 7x + 3 = 0 හි කුඩා විසඳුම කුමක්ද?",
+            "promptEn": "What is the smaller solution of 2x² − 7x + 3 = 0?",
+            "answer": "0.5",
+            "explanation": "(2x − 1)(x − 3) = 0 → x = ½ හෝ 3.",
+            "explanationEn": "(2x − 1)(x − 3) = 0 gives x = ½ or 3.",
+            "learningOutcome": "Solve quadratics by factoring"
+        },
+        {
+            "key": "g11-ch13-q04",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "x² + 6x + k = (x + 3)² වීමට k කීයද?",
+            "promptEn": "Find k so that x² + 6x + k = (x + 3)².",
+            "answer": "9",
+            "explanation": "(x + 3)² = x² + 6x + 9.",
+            "explanationEn": "(x + 3)² = x² + 6x + 9.",
+            "learningOutcome": "Complete the square"
+        },
+        {
+            "key": "g11-ch13-q05",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "x² − 2x − 1 = 0 හි ධන විසඳුම ආසන්න දශම 2 කට කීයද?",
+            "promptEn": "Find the positive solution of x² − 2x − 1 = 0 to 2 decimal places.",
+            "answer": "2.41",
+            "explanation": "x = 1 + √2 ≈ 2.41.",
+            "explanationEn": "x = 1 + √2 ≈ 2.41.",
+            "learningOutcome": "Solve quadratics using the formula"
+        },
+        {
+            "key": "g11-ch13-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "x/2 + y/3 = 4 හා x − y = 3 විසඳන්න. x කීයද?",
+            "promptEn": "Solve x/2 + y/3 = 4 and x − y = 3. What is x?",
+            "answer": "6",
+            "explanation": "3x + 2y = 24, y = x − 3 → 5x = 30 → x = 6.",
+            "explanationEn": "3x + 2y = 24 and y = x − 3, so 5x = 30 and x = 6.",
+            "learningOutcome": "Solve simultaneous equations with rational coefficients"
+        },
+        {
+            "key": "g11-ch13-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "x/2 + y/3 = 4 හා x − y = 3 විසඳන්න. y කීයද?",
+            "promptEn": "Solve x/2 + y/3 = 4 and x − y = 3. What is y?",
+            "answer": "3",
+            "explanation": "y = 6 − 3 = 3.",
+            "explanationEn": "y = 6 − 3 = 3.",
+            "learningOutcome": "Solve simultaneous equations with rational coefficients"
+        },
+        {
+            "key": "g11-ch13-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "සෘජුකෝණාස්‍රයක දිග පළලට වඩා 2 cm වැඩි ය; වර්ගඵලය 48 cm² යි. පළල කීයද? (cm)",
+            "promptEn": "A rectangle is 2 cm longer than it is wide, with area 48 cm². Find the width. (cm)",
+            "answer": "6",
+            "explanation": "x(x + 2) = 48 → x = 6.",
+            "explanationEn": "x(x + 2) = 48, so x = 6.",
+            "learningOutcome": "Construct quadratic equations"
+        },
+        {
+            "key": "g11-ch13-q09",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "ax² + bx + c = 0 විසඳීමේ සූත්‍රය කුමක්ද?",
+            "promptEn": "What is the formula for solving ax² + bx + c = 0?",
+            "options": [
+                "x = (−b ± √(b² − 4ac)) / 2a",
+                "x = (b ± √(b² − 4ac)) / 2a",
+                "x = −b / 2a",
+                "x = (−b ± √(b² + 4ac)) / 2a"
+            ],
+            "optionsEn": [
+                "x = (−b ± √(b² − 4ac)) / 2a",
+                "x = (b ± √(b² − 4ac)) / 2a",
+                "x = −b / 2a",
+                "x = (−b ± √(b² + 4ac)) / 2a"
+            ],
+            "correct": 0,
+            "explanation": "වර්ගජ සූත්‍රය.",
+            "explanationEn": "The quadratic formula.",
+            "learningOutcome": "Solve quadratics using the formula"
+        },
+        {
+            "key": "g11-ch13-q10",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² − 9 = 0 හි විසඳුම් මොනවාද?",
+            "promptEn": "What are the solutions of x² − 9 = 0?",
+            "options": [
+                "x = 3 හෝ x = −3",
+                "x = 3 පමණි",
+                "x = 9",
+                "x = 81"
+            ],
+            "optionsEn": [
+                "x = 3 or x = −3",
+                "Only x = 3",
+                "x = 9",
+                "x = 81"
+            ],
+            "correct": 0,
+            "explanation": "(x − 3)(x + 3) = 0.",
+            "explanationEn": "(x − 3)(x + 3) = 0.",
+            "learningOutcome": "Solve quadratics by factoring"
+        },
+        {
+            "key": "g11-ch13-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 4x = 5 වර්ග පූර්ණ කළ විට කුමක්ද?",
+            "promptEn": "Complete the square for x² + 4x = 5.",
+            "options": [
+                "(x + 2)² = 9",
+                "(x + 4)² = 5",
+                "(x + 2)² = 5",
+                "(x + 2)² = 1"
+            ],
+            "optionsEn": [
+                "(x + 2)² = 9",
+                "(x + 4)² = 5",
+                "(x + 2)² = 5",
+                "(x + 2)² = 1"
+            ],
+            "correct": 0,
+            "explanation": "දෙපැත්තටම 4 එකතු කරයි.",
+            "explanationEn": "Add 4 to both sides.",
+            "learningOutcome": "Complete the square"
+        },
+        {
+            "key": "g11-ch13-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "x² + 2x + 5 = 0 සමීකරණයට තාත්වික විසඳුම් කීයක් තිබේද?",
+            "promptEn": "How many real solutions does x² + 2x + 5 = 0 have?",
+            "options": [
+                "0",
+                "1",
+                "2",
+                "අනන්ත"
+            ],
+            "optionsEn": [
+                "0",
+                "1",
+                "2",
+                "Infinitely many"
+            ],
+            "correct": 0,
+            "explanation": "b² − 4ac = 4 − 20 < 0.",
+            "explanationEn": "b² − 4ac = 4 − 20 < 0.",
+            "learningOutcome": "Solve quadratics using the formula"
+        },
+        {
+            "key": "g11-ch13-q13",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "වර්ගජ සමීකරණයකට උපරිම විසඳුම් 2 ක් ඇත.",
+            "promptEn": "A quadratic equation has at most 2 solutions.",
+            "correct": 0,
+            "explanation": "x² අංශක 2 කි.",
+            "explanationEn": "It has degree 2.",
+            "learningOutcome": "Solve quadratic equations"
+        },
+        {
+            "key": "g11-ch13-q14",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "x² = 4x හි එකම විසඳුම x = 4 වේ.",
+            "promptEn": "The only solution of x² = 4x is x = 4.",
+            "correct": 1,
+            "explanation": "x(x − 4) = 0 → x = 0 හෝ 4.",
+            "explanationEn": "x(x − 4) = 0 gives x = 0 or 4.",
+            "learningOutcome": "Solve quadratics by factoring"
+        },
+        {
+            "key": "g11-ch13-q15",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "x² − 6x + 9 = 0 ට සමාන විසඳුම් දෙකක් (x = 3) ඇත.",
+            "promptEn": "x² − 6x + 9 = 0 has two equal solutions (x = 3).",
+            "correct": 0,
+            "explanation": "(x − 3)² = 0.",
+            "explanationEn": "(x − 3)² = 0.",
+            "learningOutcome": "Solve quadratics by factoring"
+        },
+        {
+            "key": "g11-ch13-g001",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3(x − 7) = -6. x = ?",
+            "promptEn": "3(x − 7) = -6. x = ?",
+            "options": [
+                "5",
+                "6",
+                "3",
+                "8"
+            ],
+            "optionsEn": [
+                "5",
+                "6",
+                "3",
+                "8"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g11-ch13-g002",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² − 4",
+            "promptEn": "x² − 4",
+            "options": [
+                "(x − 4)(x + 1)",
+                "(x + 2)(x − 2)",
+                "(x + 2)²",
+                "(x − 2)²"
+            ],
+            "optionsEn": [
+                "(x − 4)(x + 1)",
+                "(x + 2)(x − 2)",
+                "(x + 2)²",
+                "(x − 2)²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: (x + 2)(x − 2)",
+            "explanationEn": "Correct answer: (x + 2)(x − 2)",
+            "learningOutcome": "Equations: practice (factorquad)"
+        },
+        {
+            "key": "g11-ch13-g003",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7(x − 8) = -42. x = ?",
+            "promptEn": "7(x − 8) = -42. x = ?",
+            "options": [
+                "3",
+                "2",
+                "0",
+                "5"
+            ],
+            "optionsEn": [
+                "3",
+                "2",
+                "0",
+                "5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g11-ch13-g004",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² − 1",
+            "promptEn": "x² − 1",
+            "options": [
+                "(x − 1)²",
+                "(x + 1)(x − 1)",
+                "(x − 1)(x + 1)",
+                "(x + 1)²"
+            ],
+            "optionsEn": [
+                "(x − 1)²",
+                "(x + 1)(x − 1)",
+                "(x − 1)(x + 1)",
+                "(x + 1)²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: (x + 1)(x − 1)",
+            "explanationEn": "Correct answer: (x + 1)(x − 1)",
+            "learningOutcome": "Equations: practice (factorquad)"
+        },
+        {
+            "key": "g11-ch13-g005",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x/5 = 7. x = ?",
+            "promptEn": "x/5 = 7. x = ?",
+            "options": [
+                "35",
+                "33",
+                "45",
+                "36"
+            ],
+            "optionsEn": [
+                "35",
+                "33",
+                "45",
+                "36"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 35",
+            "explanationEn": "Correct answer: 35",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g11-ch13-g006",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2(x − 14) = -8. x = ?",
+            "promptEn": "2(x − 14) = -8. x = ?",
+            "options": [
+                "11",
+                "10",
+                "13",
+                "8"
+            ],
+            "optionsEn": [
+                "11",
+                "10",
+                "13",
+                "8"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g11-ch13-g007",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 8x + 12",
+            "promptEn": "x² + 8x + 12",
+            "options": [
+                "(x + 2)(x − 6)",
+                "(x + 2)(x + 6)",
+                "(x + 3)(x + 7)",
+                "(x − 2)(x − 6)"
+            ],
+            "optionsEn": [
+                "(x + 2)(x − 6)",
+                "(x + 2)(x + 6)",
+                "(x + 3)(x + 7)",
+                "(x − 2)(x − 6)"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: (x + 2)(x + 6)",
+            "explanationEn": "Correct answer: (x + 2)(x + 6)",
+            "learningOutcome": "Equations: practice (factorquad)"
+        },
+        {
+            "key": "g11-ch13-g008",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9(x − 9) = 27. x = ?",
+            "promptEn": "9(x − 9) = 27. x = ?",
+            "options": [
+                "12",
+                "15",
+                "13",
+                "10"
+            ],
+            "optionsEn": [
+                "12",
+                "15",
+                "13",
+                "10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g11-ch13-g009",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 4x − 32",
+            "promptEn": "x² + 4x − 32",
+            "options": [
+                "(x − 4)(x + 8)",
+                "(x + 4)(x − 8)",
+                "(x + 4)(x + 8)",
+                "(x − 4)(x − 8)"
+            ],
+            "optionsEn": [
+                "(x − 4)(x + 8)",
+                "(x + 4)(x − 8)",
+                "(x + 4)(x + 8)",
+                "(x − 4)(x − 8)"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: (x − 4)(x + 8)",
+            "explanationEn": "Correct answer: (x − 4)(x + 8)",
+            "learningOutcome": "Equations: practice (factorquad)"
+        },
+        {
+            "key": "g11-ch13-g010",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x/3 = -2. x = ?",
+            "promptEn": "x/3 = -2. x = ?",
+            "options": [
+                "−6",
+                "−8",
+                "−3",
+                "−5"
+            ],
+            "optionsEn": [
+                "−6",
+                "−8",
+                "−3",
+                "−5"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: −6",
+            "explanationEn": "Correct answer: −6",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g11-ch13-g011",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 4x − 5",
+            "promptEn": "x² + 4x − 5",
+            "options": [
+                "(x + 1)(x − 5)",
+                "(x − 1)(x + 5)",
+                "(x + 1)(x + 5)",
+                "(x − 1)(x − 5)"
+            ],
+            "optionsEn": [
+                "(x + 1)(x − 5)",
+                "(x − 1)(x + 5)",
+                "(x + 1)(x + 5)",
+                "(x − 1)(x − 5)"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: (x − 1)(x + 5)",
+            "explanationEn": "Correct answer: (x − 1)(x + 5)",
+            "learningOutcome": "Equations: practice (factorquad)"
+        },
+        {
+            "key": "g11-ch13-g012",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3x + 15 = 33. x = ?",
+            "promptEn": "3x + 15 = 33. x = ?",
+            "options": [
+                "4",
+                "6",
+                "9",
+                "7"
+            ],
+            "optionsEn": [
+                "4",
+                "6",
+                "9",
+                "7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g11-ch13-g013",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² − 9",
+            "promptEn": "x² − 9",
+            "options": [
+                "(x − 3)²",
+                "(x + 3)²",
+                "(x + 3)(x − 3)",
+                "(x − 9)(x + 1)"
+            ],
+            "optionsEn": [
+                "(x − 3)²",
+                "(x + 3)²",
+                "(x + 3)(x − 3)",
+                "(x − 9)(x + 1)"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: (x + 3)(x − 3)",
+            "explanationEn": "Correct answer: (x + 3)(x − 3)",
+            "learningOutcome": "Equations: practice (factorquad)"
+        },
+        {
+            "key": "g11-ch13-g014",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x/9 = -10. x = ?",
+            "promptEn": "x/9 = -10. x = ?",
+            "options": [
+                "−90",
+                "−80",
+                "−89",
+                "−92"
+            ],
+            "optionsEn": [
+                "−90",
+                "−80",
+                "−89",
+                "−92"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: −90",
+            "explanationEn": "Correct answer: −90",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g11-ch13-g015",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 5x − 6",
+            "promptEn": "x² + 5x − 6",
+            "options": [
+                "(x − 1)(x − 6)",
+                "(x + 1)(x + 6)",
+                "(x − 1)(x + 6)",
+                "(x + 1)(x − 6)"
+            ],
+            "optionsEn": [
+                "(x − 1)(x − 6)",
+                "(x + 1)(x + 6)",
+                "(x − 1)(x + 6)",
+                "(x + 1)(x − 6)"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: (x − 1)(x + 6)",
+            "explanationEn": "Correct answer: (x − 1)(x + 6)",
+            "learningOutcome": "Equations: practice (factorquad)"
+        },
+        {
+            "key": "g11-ch13-g016",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6x + 14 = -4. x = ?",
+            "promptEn": "6x + 14 = -4. x = ?",
+            "options": [
+                "−2",
+                "0",
+                "−3",
+                "−5"
+            ],
+            "optionsEn": [
+                "−2",
+                "0",
+                "−3",
+                "−5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: −3",
+            "explanationEn": "Correct answer: −3",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g11-ch13-g017",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² − 36",
+            "promptEn": "x² − 36",
+            "options": [
+                "(x + 6)²",
+                "(x − 6)²",
+                "(x − 36)(x + 1)",
+                "(x + 6)(x − 6)"
+            ],
+            "optionsEn": [
+                "(x + 6)²",
+                "(x − 6)²",
+                "(x − 36)(x + 1)",
+                "(x + 6)(x − 6)"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: (x + 6)(x − 6)",
+            "explanationEn": "Correct answer: (x + 6)(x − 6)",
+            "learningOutcome": "Equations: practice (factorquad)"
+        },
+        {
+            "key": "g11-ch13-g018",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5(x − 16) = -30. x = ?",
+            "promptEn": "5(x − 16) = -30. x = ?",
+            "options": [
+                "10",
+                "11",
+                "13",
+                "8"
+            ],
+            "optionsEn": [
+                "10",
+                "11",
+                "13",
+                "8"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g11-ch13-g019",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 8x + 15",
+            "promptEn": "x² + 8x + 15",
+            "options": [
+                "(x + 3)(x + 5)",
+                "(x + 3)(x − 5)",
+                "(x − 3)(x − 5)",
+                "(x + 4)(x + 6)"
+            ],
+            "optionsEn": [
+                "(x + 3)(x + 5)",
+                "(x + 3)(x − 5)",
+                "(x − 3)(x − 5)",
+                "(x + 4)(x + 6)"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: (x + 3)(x + 5)",
+            "explanationEn": "Correct answer: (x + 3)(x + 5)",
+            "learningOutcome": "Equations: practice (factorquad)"
+        },
+        {
+            "key": "g11-ch13-g020",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2(x − 8) = -22. x = ?",
+            "promptEn": "2(x − 8) = -22. x = ?",
+            "options": [
+                "−3",
+                "0",
+                "−2",
+                "−5"
+            ],
+            "optionsEn": [
+                "−3",
+                "0",
+                "−2",
+                "−5"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: −3",
+            "explanationEn": "Correct answer: −3",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g11-ch13-g021",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 9x + 18",
+            "promptEn": "x² + 9x + 18",
+            "options": [
+                "(x − 3)(x − 6)",
+                "(x + 4)(x + 7)",
+                "(x + 3)(x − 6)",
+                "(x + 3)(x + 6)"
+            ],
+            "optionsEn": [
+                "(x − 3)(x − 6)",
+                "(x + 4)(x + 7)",
+                "(x + 3)(x − 6)",
+                "(x + 3)(x + 6)"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: (x + 3)(x + 6)",
+            "explanationEn": "Correct answer: (x + 3)(x + 6)",
+            "learningOutcome": "Equations: practice (factorquad)"
+        },
+        {
+            "key": "g11-ch13-g022",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2(x − 20) = -50. x = ?",
+            "promptEn": "2(x − 20) = -50. x = ?",
+            "options": [
+                "−5",
+                "−4",
+                "−2",
+                "−7"
+            ],
+            "optionsEn": [
+                "−5",
+                "−4",
+                "−2",
+                "−7"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: −5",
+            "explanationEn": "Correct answer: −5",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g11-ch13-g023",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 15x + 54",
+            "promptEn": "x² + 15x + 54",
+            "options": [
+                "(x + 6)(x + 9)",
+                "(x + 7)(x + 10)",
+                "(x + 6)(x − 9)",
+                "(x − 6)(x − 9)"
+            ],
+            "optionsEn": [
+                "(x + 6)(x + 9)",
+                "(x + 7)(x + 10)",
+                "(x + 6)(x − 9)",
+                "(x − 6)(x − 9)"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: (x + 6)(x + 9)",
+            "explanationEn": "Correct answer: (x + 6)(x + 9)",
+            "learningOutcome": "Equations: practice (factorquad)"
+        },
+        {
+            "key": "g11-ch13-g024",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x/3 = -7. x = ?",
+            "promptEn": "x/3 = -7. x = ?",
+            "options": [
+                "−11",
+                "−20",
+                "−23",
+                "−21"
+            ],
+            "optionsEn": [
+                "−11",
+                "−20",
+                "−23",
+                "−21"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: −21",
+            "explanationEn": "Correct answer: −21",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g11-ch13-g025",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 7x − 8",
+            "promptEn": "x² + 7x − 8",
+            "options": [
+                "(x − 1)(x + 8)",
+                "(x + 1)(x − 8)",
+                "(x + 1)(x + 8)",
+                "(x − 1)(x − 8)"
+            ],
+            "optionsEn": [
+                "(x − 1)(x + 8)",
+                "(x + 1)(x − 8)",
+                "(x + 1)(x + 8)",
+                "(x − 1)(x − 8)"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: (x − 1)(x + 8)",
+            "explanationEn": "Correct answer: (x − 1)(x + 8)",
+            "learningOutcome": "Equations: practice (factorquad)"
+        },
+        {
+            "key": "g11-ch13-g026",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x/7 = 9. x = ?",
+            "promptEn": "x/7 = 9. x = ?",
+            "options": [
+                "61",
+                "64",
+                "63",
+                "73"
+            ],
+            "optionsEn": [
+                "61",
+                "64",
+                "63",
+                "73"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 63",
+            "explanationEn": "Correct answer: 63",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g11-ch13-g027",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² − 25",
+            "promptEn": "x² − 25",
+            "options": [
+                "(x − 25)(x + 1)",
+                "(x + 5)²",
+                "(x − 5)²",
+                "(x + 5)(x − 5)"
+            ],
+            "optionsEn": [
+                "(x − 25)(x + 1)",
+                "(x + 5)²",
+                "(x − 5)²",
+                "(x + 5)(x − 5)"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: (x + 5)(x − 5)",
+            "explanationEn": "Correct answer: (x + 5)(x − 5)",
+            "learningOutcome": "Equations: practice (factorquad)"
+        },
+        {
+            "key": "g11-ch13-g028",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2(x − 17) = -24. x = ?",
+            "promptEn": "2(x − 17) = -24. x = ?",
+            "options": [
+                "8",
+                "3",
+                "5",
+                "6"
+            ],
+            "optionsEn": [
+                "8",
+                "3",
+                "5",
+                "6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g11-ch13-g029",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 2x − 48",
+            "promptEn": "x² + 2x − 48",
+            "options": [
+                "(x − 6)(x − 8)",
+                "(x + 6)(x − 8)",
+                "(x + 6)(x + 8)",
+                "(x − 6)(x + 8)"
+            ],
+            "optionsEn": [
+                "(x − 6)(x − 8)",
+                "(x + 6)(x − 8)",
+                "(x + 6)(x + 8)",
+                "(x − 6)(x + 8)"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: (x − 6)(x + 8)",
+            "explanationEn": "Correct answer: (x − 6)(x + 8)",
+            "learningOutcome": "Equations: practice (factorquad)"
+        },
+        {
+            "key": "g11-ch13-g030",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5(x − 14) = -45. x = ?",
+            "promptEn": "5(x − 14) = -45. x = ?",
+            "options": [
+                "3",
+                "8",
+                "6",
+                "5"
+            ],
+            "optionsEn": [
+                "3",
+                "8",
+                "6",
+                "5"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g11-ch13-g031",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 2x − 24",
+            "promptEn": "x² + 2x − 24",
+            "options": [
+                "(x + 4)(x − 6)",
+                "(x − 4)(x + 6)",
+                "(x + 4)(x + 6)",
+                "(x − 4)(x − 6)"
+            ],
+            "optionsEn": [
+                "(x + 4)(x − 6)",
+                "(x − 4)(x + 6)",
+                "(x + 4)(x + 6)",
+                "(x − 4)(x − 6)"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: (x − 4)(x + 6)",
+            "explanationEn": "Correct answer: (x − 4)(x + 6)",
+            "learningOutcome": "Equations: practice (factorquad)"
+        },
+        {
+            "key": "g11-ch13-g032",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6x + 20 = 44. x = ?",
+            "promptEn": "6x + 20 = 44. x = ?",
+            "options": [
+                "7",
+                "2",
+                "5",
+                "4"
+            ],
+            "optionsEn": [
+                "7",
+                "2",
+                "5",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g11-ch13-g033",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + x − 12",
+            "promptEn": "x² + x − 12",
+            "options": [
+                "(x − 3)(x + 4)",
+                "(x + 3)(x + 4)",
+                "(x + 3)(x − 4)",
+                "(x − 3)(x − 4)"
+            ],
+            "optionsEn": [
+                "(x − 3)(x + 4)",
+                "(x + 3)(x + 4)",
+                "(x + 3)(x − 4)",
+                "(x − 3)(x − 4)"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: (x − 3)(x + 4)",
+            "explanationEn": "Correct answer: (x − 3)(x + 4)",
+            "learningOutcome": "Equations: practice (factorquad)"
+        }
+    ]
 }

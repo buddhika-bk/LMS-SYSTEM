@@ -1,227 +1,452 @@
 {
- "number": 6,
- "part": 1,
- "title": "ද්විපද ප්‍රකාශන",
- "titleEn": "Binomial Expressions",
- "outcomes": [
-  "ද්විපද ප්‍රකාශනයක ඝනය ප්‍රසාරණය"
- ],
- "outcomesEn": [
-  "Expand the cube of a binomial expression"
- ],
- "questions": [
-  {
-   "key": "g11-ch06-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "(x + y)³ ප්‍රසාරණය කළ විට කුමක්ද?",
-   "promptEn": "Expand (x + y)³.",
-   "options": [
-    "x³ + 3x²y + 3xy² + y³",
-    "x³ + y³",
-    "x³ + 3xy + y³",
-    "x³ + x²y + xy² + y³"
-   ],
-   "optionsEn": [
-    "x³ + 3x²y + 3xy² + y³",
-    "x³ + y³",
-    "x³ + 3xy + y³",
-    "x³ + x²y + xy² + y³"
-   ],
-   "correct": 0,
-   "explanation": "සංගුණක 1, 3, 3, 1.",
-   "explanationEn": "The coefficients are 1, 3, 3, 1.",
-   "learningOutcome": "Expand the cube of a binomial"
-  },
-  {
-   "key": "g11-ch06-q02",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "(x − y)³ ප්‍රසාරණය කළ විට කුමක්ද?",
-   "promptEn": "Expand (x − y)³.",
-   "options": [
-    "x³ − 3x²y + 3xy² − y³",
-    "x³ − y³",
-    "x³ − 3x²y − 3xy² − y³",
-    "x³ + 3x²y − 3xy² − y³"
-   ],
-   "optionsEn": [
-    "x³ − 3x²y + 3xy² − y³",
-    "x³ − y³",
-    "x³ − 3x²y − 3xy² − y³",
-    "x³ + 3x²y − 3xy² − y³"
-   ],
-   "correct": 0,
-   "explanation": "ලකුණු මාරුවෙන් මාරුවට.",
-   "explanationEn": "The signs alternate.",
-   "learningOutcome": "Expand the cube of a binomial"
-  },
-  {
-   "key": "g11-ch06-q03",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "(x + 2)³ හි නියත පදය කීයද?",
-   "promptEn": "What is the constant term of (x + 2)³?",
-   "answer": "8",
-   "explanation": "2³ = 8.",
-   "explanationEn": "2³ = 8.",
-   "learningOutcome": "Expand the cube of a binomial"
-  },
-  {
-   "key": "g11-ch06-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "(x + 2)³ හි x² හි සංගුණකය කීයද?",
-   "promptEn": "What is the coefficient of x² in (x + 2)³?",
-   "answer": "6",
-   "explanation": "3 × x² × 2 = 6x².",
-   "explanationEn": "3 × x² × 2 = 6x².",
-   "learningOutcome": "Expand the cube of a binomial"
-  },
-  {
-   "key": "g11-ch06-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "(x + 2)³ හි x හි සංගුණකය කීයද?",
-   "promptEn": "What is the coefficient of x in (x + 2)³?",
-   "answer": "12",
-   "explanation": "3 × x × 4 = 12x.",
-   "explanationEn": "3 × x × 4 = 12x.",
-   "learningOutcome": "Expand the cube of a binomial"
-  },
-  {
-   "key": "g11-ch06-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "(x − 3)³ හි නියත පදය කීයද?",
-   "promptEn": "What is the constant term of (x − 3)³?",
-   "answer": "-27",
-   "explanation": "(−3)³ = −27.",
-   "explanationEn": "(−3)³ = −27.",
-   "learningOutcome": "Expand the cube of a binomial"
-  },
-  {
-   "key": "g11-ch06-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "(2x + 1)³ හි x³ හි සංගුණකය කීයද?",
-   "promptEn": "What is the coefficient of x³ in (2x + 1)³?",
-   "answer": "8",
-   "explanation": "(2x)³ = 8x³.",
-   "explanationEn": "(2x)³ = 8x³.",
-   "learningOutcome": "Expand the cube of a binomial"
-  },
-  {
-   "key": "g11-ch06-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "(2x + 1)³ හි x² හි සංගුණකය කීයද?",
-   "promptEn": "What is the coefficient of x² in (2x + 1)³?",
-   "answer": "12",
-   "explanation": "3 × (2x)² × 1 = 12x².",
-   "explanationEn": "3 × (2x)² × 1 = 12x².",
-   "learningOutcome": "Expand the cube of a binomial"
-  },
-  {
-   "key": "g11-ch06-q09",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "(a + b)³ සූත්‍රය භාවිතයෙන් 11³ ගණනය කරන්න.",
-   "promptEn": "Use the (a + b)³ expansion to work out 11³.",
-   "answer": "1331",
-   "explanation": "(10 + 1)³ = 1000 + 300 + 30 + 1 = 1331.",
-   "explanationEn": "(10 + 1)³ = 1000 + 300 + 30 + 1 = 1331.",
-   "learningOutcome": "Use binomial expansions"
-  },
-  {
-   "key": "g11-ch06-q10",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "(a − b)³ සූත්‍රය භාවිතයෙන් 9³ ගණනය කරන්න.",
-   "promptEn": "Use the (a − b)³ expansion to work out 9³.",
-   "answer": "729",
-   "explanation": "(10 − 1)³ = 1000 − 300 + 30 − 1 = 729.",
-   "explanationEn": "(10 − 1)³ = 1000 − 300 + 30 − 1 = 729.",
-   "learningOutcome": "Use binomial expansions"
-  },
-  {
-   "key": "g11-ch06-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "(x + 1)³ ප්‍රසාරණය කළ විට කුමක්ද?",
-   "promptEn": "Expand (x + 1)³.",
-   "options": [
-    "x³ + 3x² + 3x + 1",
-    "x³ + 1",
-    "x³ + 3x + 1",
-    "x³ + x² + x + 1"
-   ],
-   "optionsEn": [
-    "x³ + 3x² + 3x + 1",
-    "x³ + 1",
-    "x³ + 3x + 1",
-    "x³ + x² + x + 1"
-   ],
-   "correct": 0,
-   "explanation": "1, 3, 3, 1 සංගුණක.",
-   "explanationEn": "Coefficients 1, 3, 3, 1.",
-   "learningOutcome": "Expand the cube of a binomial"
-  },
-  {
-   "key": "g11-ch06-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "x + y = 5 හා xy = 6 නම් x³ + y³ හි අගය කීයද?",
-   "promptEn": "If x + y = 5 and xy = 6, find x³ + y³.",
-   "options": [
-    "35",
-    "125",
-    "90",
-    "215"
-   ],
-   "optionsEn": [
-    "35",
-    "125",
-    "90",
-    "215"
-   ],
-   "correct": 0,
-   "explanation": "(x + y)³ − 3xy(x + y) = 125 − 90 = 35.",
-   "explanationEn": "(x + y)³ − 3xy(x + y) = 125 − 90 = 35.",
-   "learningOutcome": "Use binomial expansions"
-  },
-  {
-   "key": "g11-ch06-q13",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "(x + y)³ = x³ + y³ වේ.",
-   "promptEn": "(x + y)³ = x³ + y³.",
-   "correct": 1,
-   "explanation": "මැද පද 3x²y + 3xy² අතහැර ඇත.",
-   "explanationEn": "The middle terms 3x²y + 3xy² are missing.",
-   "learningOutcome": "Expand the cube of a binomial"
-  },
-  {
-   "key": "g11-ch06-q14",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "(x + y)³ ප්‍රසාරණයේ පද 4 ක් ඇත.",
-   "promptEn": "The expansion of (x + y)³ has 4 terms.",
-   "correct": 0,
-   "explanation": "x³, 3x²y, 3xy², y³.",
-   "explanationEn": "x³, 3x²y, 3xy² and y³.",
-   "learningOutcome": "Expand the cube of a binomial"
-  },
-  {
-   "key": "g11-ch06-q15",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "(x − y)³ = −(y − x)³ වේ.",
-   "promptEn": "(x − y)³ = −(y − x)³.",
-   "correct": 0,
-   "explanation": "(y − x) = −(x − y) හා ඔත්තේ බලයක් නිසා.",
-   "explanationEn": "(y − x) = −(x − y) and the power is odd.",
-   "learningOutcome": "Expand the cube of a binomial"
-  }
- ]
+    "number": 6,
+    "part": 1,
+    "title": "ද්විපද ප්‍රකාශන",
+    "titleEn": "Binomial Expressions",
+    "outcomes": [
+        "ද්විපද ප්‍රකාශනයක ඝනය ප්‍රසාරණය"
+    ],
+    "outcomesEn": [
+        "Expand the cube of a binomial expression"
+    ],
+    "questions": [
+        {
+            "key": "g11-ch06-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "(x + y)³ ප්‍රසාරණය කළ විට කුමක්ද?",
+            "promptEn": "Expand (x + y)³.",
+            "options": [
+                "x³ + 3x²y + 3xy² + y³",
+                "x³ + y³",
+                "x³ + 3xy + y³",
+                "x³ + x²y + xy² + y³"
+            ],
+            "optionsEn": [
+                "x³ + 3x²y + 3xy² + y³",
+                "x³ + y³",
+                "x³ + 3xy + y³",
+                "x³ + x²y + xy² + y³"
+            ],
+            "correct": 0,
+            "explanation": "සංගුණක 1, 3, 3, 1.",
+            "explanationEn": "The coefficients are 1, 3, 3, 1.",
+            "learningOutcome": "Expand the cube of a binomial"
+        },
+        {
+            "key": "g11-ch06-q02",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(x − y)³ ප්‍රසාරණය කළ විට කුමක්ද?",
+            "promptEn": "Expand (x − y)³.",
+            "options": [
+                "x³ − 3x²y + 3xy² − y³",
+                "x³ − y³",
+                "x³ − 3x²y − 3xy² − y³",
+                "x³ + 3x²y − 3xy² − y³"
+            ],
+            "optionsEn": [
+                "x³ − 3x²y + 3xy² − y³",
+                "x³ − y³",
+                "x³ − 3x²y − 3xy² − y³",
+                "x³ + 3x²y − 3xy² − y³"
+            ],
+            "correct": 0,
+            "explanation": "ලකුණු මාරුවෙන් මාරුවට.",
+            "explanationEn": "The signs alternate.",
+            "learningOutcome": "Expand the cube of a binomial"
+        },
+        {
+            "key": "g11-ch06-q03",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "(x + 2)³ හි නියත පදය කීයද?",
+            "promptEn": "What is the constant term of (x + 2)³?",
+            "answer": "8",
+            "explanation": "2³ = 8.",
+            "explanationEn": "2³ = 8.",
+            "learningOutcome": "Expand the cube of a binomial"
+        },
+        {
+            "key": "g11-ch06-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "(x + 2)³ හි x² හි සංගුණකය කීයද?",
+            "promptEn": "What is the coefficient of x² in (x + 2)³?",
+            "answer": "6",
+            "explanation": "3 × x² × 2 = 6x².",
+            "explanationEn": "3 × x² × 2 = 6x².",
+            "learningOutcome": "Expand the cube of a binomial"
+        },
+        {
+            "key": "g11-ch06-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "(x + 2)³ හි x හි සංගුණකය කීයද?",
+            "promptEn": "What is the coefficient of x in (x + 2)³?",
+            "answer": "12",
+            "explanation": "3 × x × 4 = 12x.",
+            "explanationEn": "3 × x × 4 = 12x.",
+            "learningOutcome": "Expand the cube of a binomial"
+        },
+        {
+            "key": "g11-ch06-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "(x − 3)³ හි නියත පදය කීයද?",
+            "promptEn": "What is the constant term of (x − 3)³?",
+            "answer": "-27",
+            "explanation": "(−3)³ = −27.",
+            "explanationEn": "(−3)³ = −27.",
+            "learningOutcome": "Expand the cube of a binomial"
+        },
+        {
+            "key": "g11-ch06-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "(2x + 1)³ හි x³ හි සංගුණකය කීයද?",
+            "promptEn": "What is the coefficient of x³ in (2x + 1)³?",
+            "answer": "8",
+            "explanation": "(2x)³ = 8x³.",
+            "explanationEn": "(2x)³ = 8x³.",
+            "learningOutcome": "Expand the cube of a binomial"
+        },
+        {
+            "key": "g11-ch06-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "(2x + 1)³ හි x² හි සංගුණකය කීයද?",
+            "promptEn": "What is the coefficient of x² in (2x + 1)³?",
+            "answer": "12",
+            "explanation": "3 × (2x)² × 1 = 12x².",
+            "explanationEn": "3 × (2x)² × 1 = 12x².",
+            "learningOutcome": "Expand the cube of a binomial"
+        },
+        {
+            "key": "g11-ch06-q09",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "(a + b)³ සූත්‍රය භාවිතයෙන් 11³ ගණනය කරන්න.",
+            "promptEn": "Use the (a + b)³ expansion to work out 11³.",
+            "answer": "1331",
+            "explanation": "(10 + 1)³ = 1000 + 300 + 30 + 1 = 1331.",
+            "explanationEn": "(10 + 1)³ = 1000 + 300 + 30 + 1 = 1331.",
+            "learningOutcome": "Use binomial expansions"
+        },
+        {
+            "key": "g11-ch06-q10",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "(a − b)³ සූත්‍රය භාවිතයෙන් 9³ ගණනය කරන්න.",
+            "promptEn": "Use the (a − b)³ expansion to work out 9³.",
+            "answer": "729",
+            "explanation": "(10 − 1)³ = 1000 − 300 + 30 − 1 = 729.",
+            "explanationEn": "(10 − 1)³ = 1000 − 300 + 30 − 1 = 729.",
+            "learningOutcome": "Use binomial expansions"
+        },
+        {
+            "key": "g11-ch06-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(x + 1)³ ප්‍රසාරණය කළ විට කුමක්ද?",
+            "promptEn": "Expand (x + 1)³.",
+            "options": [
+                "x³ + 3x² + 3x + 1",
+                "x³ + 1",
+                "x³ + 3x + 1",
+                "x³ + x² + x + 1"
+            ],
+            "optionsEn": [
+                "x³ + 3x² + 3x + 1",
+                "x³ + 1",
+                "x³ + 3x + 1",
+                "x³ + x² + x + 1"
+            ],
+            "correct": 0,
+            "explanation": "1, 3, 3, 1 සංගුණක.",
+            "explanationEn": "Coefficients 1, 3, 3, 1.",
+            "learningOutcome": "Expand the cube of a binomial"
+        },
+        {
+            "key": "g11-ch06-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "x + y = 5 හා xy = 6 නම් x³ + y³ හි අගය කීයද?",
+            "promptEn": "If x + y = 5 and xy = 6, find x³ + y³.",
+            "options": [
+                "35",
+                "125",
+                "90",
+                "215"
+            ],
+            "optionsEn": [
+                "35",
+                "125",
+                "90",
+                "215"
+            ],
+            "correct": 0,
+            "explanation": "(x + y)³ − 3xy(x + y) = 125 − 90 = 35.",
+            "explanationEn": "(x + y)³ − 3xy(x + y) = 125 − 90 = 35.",
+            "learningOutcome": "Use binomial expansions"
+        },
+        {
+            "key": "g11-ch06-q13",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "(x + y)³ = x³ + y³ වේ.",
+            "promptEn": "(x + y)³ = x³ + y³.",
+            "correct": 1,
+            "explanation": "මැද පද 3x²y + 3xy² අතහැර ඇත.",
+            "explanationEn": "The middle terms 3x²y + 3xy² are missing.",
+            "learningOutcome": "Expand the cube of a binomial"
+        },
+        {
+            "key": "g11-ch06-q14",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "(x + y)³ ප්‍රසාරණයේ පද 4 ක් ඇත.",
+            "promptEn": "The expansion of (x + y)³ has 4 terms.",
+            "correct": 0,
+            "explanation": "x³, 3x²y, 3xy², y³.",
+            "explanationEn": "x³, 3x²y, 3xy² and y³.",
+            "learningOutcome": "Expand the cube of a binomial"
+        },
+        {
+            "key": "g11-ch06-q15",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "(x − y)³ = −(y − x)³ වේ.",
+            "promptEn": "(x − y)³ = −(y − x)³.",
+            "correct": 0,
+            "explanation": "(y − x) = −(x − y) හා ඔත්තේ බලයක් නිසා.",
+            "explanationEn": "(y − x) = −(x − y) and the power is odd.",
+            "learningOutcome": "Expand the cube of a binomial"
+        },
+        {
+            "key": "g11-ch06-g001",
+            "generated": true,
+            "topic": "binomial",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(x + 5)²",
+            "promptEn": "(x + 5)²",
+            "options": [
+                "x² + 10x + 25",
+                "2x + 10",
+                "x² + 25",
+                "x² + 5x + 25"
+            ],
+            "optionsEn": [
+                "x² + 10x + 25",
+                "2x + 10",
+                "x² + 25",
+                "x² + 5x + 25"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: x² + 10x + 25",
+            "explanationEn": "Correct answer: x² + 10x + 25",
+            "learningOutcome": "Binomial Expressions: practice (binomial)"
+        },
+        {
+            "key": "g11-ch06-g002",
+            "generated": true,
+            "topic": "binomial",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(x + 4)²",
+            "promptEn": "(x + 4)²",
+            "options": [
+                "2x + 8",
+                "x² + 16",
+                "x² + 8x + 16",
+                "x² + 4x + 16"
+            ],
+            "optionsEn": [
+                "2x + 8",
+                "x² + 16",
+                "x² + 8x + 16",
+                "x² + 4x + 16"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: x² + 8x + 16",
+            "explanationEn": "Correct answer: x² + 8x + 16",
+            "learningOutcome": "Binomial Expressions: practice (binomial)"
+        },
+        {
+            "key": "g11-ch06-g003",
+            "generated": true,
+            "topic": "binomial",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(x + 1)²",
+            "promptEn": "(x + 1)²",
+            "options": [
+                "x² + 1",
+                "x² + 1x + 1",
+                "2x + 2",
+                "x² + 2x + 1"
+            ],
+            "optionsEn": [
+                "x² + 1",
+                "x² + 1x + 1",
+                "2x + 2",
+                "x² + 2x + 1"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: x² + 2x + 1",
+            "explanationEn": "Correct answer: x² + 2x + 1",
+            "learningOutcome": "Binomial Expressions: practice (binomial)"
+        },
+        {
+            "key": "g11-ch06-g004",
+            "generated": true,
+            "topic": "binomial",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(x + 1)(x + 7)",
+            "promptEn": "(x + 1)(x + 7)",
+            "options": [
+                "x² + 7x + 8",
+                "x² + 7",
+                "x² + 8x + 7",
+                "2x + 8"
+            ],
+            "optionsEn": [
+                "x² + 7x + 8",
+                "x² + 7",
+                "x² + 8x + 7",
+                "2x + 8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: x² + 8x + 7",
+            "explanationEn": "Correct answer: x² + 8x + 7",
+            "learningOutcome": "Binomial Expressions: practice (binomial)"
+        },
+        {
+            "key": "g11-ch06-g005",
+            "generated": true,
+            "topic": "binomial",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(x + 5)(x + 5)",
+            "promptEn": "(x + 5)(x + 5)",
+            "options": [
+                "2x + 10",
+                "x² + 25",
+                "x² + 25x + 10",
+                "x² + 10x + 25"
+            ],
+            "optionsEn": [
+                "2x + 10",
+                "x² + 25",
+                "x² + 25x + 10",
+                "x² + 10x + 25"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: x² + 10x + 25",
+            "explanationEn": "Correct answer: x² + 10x + 25",
+            "learningOutcome": "Binomial Expressions: practice (binomial)"
+        },
+        {
+            "key": "g11-ch06-g006",
+            "generated": true,
+            "topic": "binomial",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(x + 4)(x + 4)",
+            "promptEn": "(x + 4)(x + 4)",
+            "options": [
+                "x² + 16",
+                "2x + 8",
+                "x² + 16x + 8",
+                "x² + 8x + 16"
+            ],
+            "optionsEn": [
+                "x² + 16",
+                "2x + 8",
+                "x² + 16x + 8",
+                "x² + 8x + 16"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: x² + 8x + 16",
+            "explanationEn": "Correct answer: x² + 8x + 16",
+            "learningOutcome": "Binomial Expressions: practice (binomial)"
+        },
+        {
+            "key": "g11-ch06-g007",
+            "generated": true,
+            "topic": "binomial",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(x + 6)²",
+            "promptEn": "(x + 6)²",
+            "options": [
+                "x² + 12x + 36",
+                "x² + 36",
+                "2x + 12",
+                "x² + 6x + 36"
+            ],
+            "optionsEn": [
+                "x² + 12x + 36",
+                "x² + 36",
+                "2x + 12",
+                "x² + 6x + 36"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: x² + 12x + 36",
+            "explanationEn": "Correct answer: x² + 12x + 36",
+            "learningOutcome": "Binomial Expressions: practice (binomial)"
+        },
+        {
+            "key": "g11-ch06-g008",
+            "generated": true,
+            "topic": "binomial",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(x + 7)²",
+            "promptEn": "(x + 7)²",
+            "options": [
+                "2x + 14",
+                "x² + 49",
+                "x² + 14x + 49",
+                "x² + 7x + 49"
+            ],
+            "optionsEn": [
+                "2x + 14",
+                "x² + 49",
+                "x² + 14x + 49",
+                "x² + 7x + 49"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: x² + 14x + 49",
+            "explanationEn": "Correct answer: x² + 14x + 49",
+            "learningOutcome": "Binomial Expressions: practice (binomial)"
+        },
+        {
+            "key": "g11-ch06-g009",
+            "generated": true,
+            "topic": "binomial",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(x + 6)(x + 3)",
+            "promptEn": "(x + 6)(x + 3)",
+            "options": [
+                "2x + 9",
+                "x² + 18x + 9",
+                "x² + 9x + 18",
+                "x² + 18"
+            ],
+            "optionsEn": [
+                "2x + 9",
+                "x² + 18x + 9",
+                "x² + 9x + 18",
+                "x² + 18"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: x² + 9x + 18",
+            "explanationEn": "Correct answer: x² + 9x + 18",
+            "learningOutcome": "Binomial Expressions: practice (binomial)"
+        }
+    ]
 }

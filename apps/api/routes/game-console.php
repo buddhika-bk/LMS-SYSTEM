@@ -187,3 +187,55 @@ Artisan::command('game:import-curriculum {grade : Grade 6–11} {--institution= 
 
     return 0;
 })->purpose('Import a grade\'s textbook chapters and bilingual draft questions for Game Mode');
+
+Artisan::command('game:ready-levels {grade : Grade 6–11} {--levels=1-5 : Level numbers, e.g. 1-5 or 1,2,4} {--institution= : Institution id} {--reviewer= : Administrator user id who signs off} {--textbook-only : Use only imported textbook questions in these levels\' quizzes}', function () {
+    $institution = (int) $this->option('institution');
+    $reviewer = (int) $this->option('reviewer');
+    if (! $institution || ! $reviewer) {
+        $this->error('Pass --institution=<id> and --reviewer=<administrator id>. Administrators:');
+        $this->table(['Id', 'Institution', 'Name'], DB::table('users')->where('role', 'admin')->orderBy('institution_id')
+            ->get(['id', 'institution_id', 'name'])->map(fn ($row) => (array) $row)->all());
+
+        return 1;
+    }
+    $spec = (string) $this->option('levels');
+    $numbers = preg_match('/^(\d+)-(\d+)$/', $spec, $range) ? range((int) $range[1], (int) $range[2]) : array_map('intval', explode(',', $spec));
+    $numbers = array_values(array_filter($numbers, fn ($n) => $n >= 1 && $n <= \App\Domain\Game\GameDefaults::LEVELS_PER_WORLD));
+    if (! $numbers) {
+        $this->error('Give levels as a range (1-5) or a list (1,2,4).');
+
+        return 1;
+    }
+    try {
+        $rows = \App\Domain\Game\LevelReadiness::run((int) $this->argument('grade'), $numbers, $institution, $reviewer, (bool) $this->option('textbook-only'));
+    } catch (\RuntimeException $error) {
+        $this->error($error->getMessage());
+
+        return 1;
+    }
+    $this->table(['Level', 'Lesson', 'Approved now', 'Quiz pool', 'Per quiz', 'Bonus game', 'Status'], array_map(fn ($row) => [
+        $row['level'], $row['title'], $row['approved'], $row['pool'], $row['needed'], $row['miniGame'] ?? '—',
+        $row['status'].($row['problems'] ? ' ('.implode(' ', $row['problems']).')' : ''),
+    ], $rows));
+
+    return collect($rows)->every(fn ($row) => $row['status'] === 'published') ? 0 : 1;
+})->purpose('Approve imported textbook questions, sign off, add bonus games and publish a grade\'s first levels');
+
+Artisan::command('game:plan-levels {grade?* : Grades 6–11 (default: all)}', function () {
+    $grades = array_map('intval', $this->argument('grade') ?: range(6, 11));
+    $rows = [];
+    foreach ($grades as $grade) {
+        try {
+            $result = \App\Domain\Game\LevelPlanner::write($grade, database_path("curriculum/grade-$grade"));
+        } catch (\RuntimeException $error) {
+            $this->error("Grade $grade: ".$error->getMessage());
+
+            return 1;
+        }
+        $rows[] = [$grade, $result['chapters'], $result['levels'], $result['handwritten'], $result['generated']];
+    }
+    $this->table(['Grade', 'Lessons', 'Levels', 'Textbook questions', 'Generated questions'], $rows);
+    $this->line('Load the plan with game:import-curriculum <grade>, then publish levels with game:ready-levels <grade> --levels=1-10.');
+
+    return 0;
+})->purpose('Divide each grade\'s textbook lessons into 100 game levels of 10 questions and a lesson game');

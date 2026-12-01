@@ -1,229 +1,529 @@
 {
- "number": 17,
- "part": 3,
- "title": "පයිතගරස් ප්‍රමේයය",
- "titleEn": "Pythagoras' Theorem",
- "outcomes": [
-  "පයිතගරස් ප්‍රමේයය හඳුනා ගැනීම හා ගණනය කිරීම්වලට භාවිතය",
-  "පයිතගරීය ත්‍රික හඳුනා ගැනීම"
- ],
- "outcomesEn": [
-  "Identify Pythagoras' theorem and use it in calculations",
-  "Identify Pythagorean triples"
- ],
- "questions": [
-  {
-   "key": "g11-ch17-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "සෘජුකෝණී ත්‍රිකෝණයක කෙටි පාද 3 cm හා 4 cm නම් කර්ණය කීයද? (cm)",
-   "promptEn": "A right triangle has shorter sides 3 cm and 4 cm. Find the hypotenuse. (cm)",
-   "answer": "5",
-   "explanation": "√(9 + 16) = 5.",
-   "explanationEn": "√(9 + 16) = 5.",
-   "learningOutcome": "Use Pythagoras' theorem"
-  },
-  {
-   "key": "g11-ch17-q02",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සෘජුකෝණී ත්‍රිකෝණයක කර්ණය 13 cm හා එක් පාදයක් 5 cm නම් අනෙක් පාදය කීයද? (cm)",
-   "promptEn": "A right triangle has hypotenuse 13 cm and one side 5 cm. Find the other side. (cm)",
-   "answer": "12",
-   "explanation": "√(169 − 25) = 12.",
-   "explanationEn": "√(169 − 25) = 12.",
-   "learningOutcome": "Use Pythagoras' theorem"
-  },
-  {
-   "key": "g11-ch17-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සෘජුකෝණී ත්‍රිකෝණයක කෙටි පාද 8 cm හා 15 cm නම් කර්ණය කීයද? (cm)",
-   "promptEn": "A right triangle has shorter sides 8 cm and 15 cm. Find the hypotenuse. (cm)",
-   "answer": "17",
-   "explanation": "√(64 + 225) = 17.",
-   "explanationEn": "√(64 + 225) = 17.",
-   "learningOutcome": "Use Pythagoras' theorem"
-  },
-  {
-   "key": "g11-ch17-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "දිග 12 cm හා පළල 5 cm වූ සෘජුකෝණාස්‍රයක විකර්ණයේ දිග කීයද? (cm)",
-   "promptEn": "A rectangle is 12 cm by 5 cm. How long is its diagonal? (cm)",
-   "answer": "13",
-   "explanation": "√(144 + 25) = 13.",
-   "explanationEn": "√(144 + 25) = 13.",
-   "learningOutcome": "Use Pythagoras' theorem"
-  },
-  {
-   "key": "g11-ch17-q05",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "10 m දිග ඉණිමඟක් බිත්තියකට හේත්තු කර ඇත. එහි පාමුල බිත්තියේ සිට 6 m දුරින් නම් ඉණිමඟ බිත්තිය ස්පර්ශ කරන උස කීයද? (m)",
-   "promptEn": "A 10 m ladder leans on a wall with its foot 6 m from the wall. How high up the wall does it reach? (m)",
-   "answer": "8",
-   "explanation": "√(100 − 36) = 8.",
-   "explanationEn": "√(100 − 36) = 8.",
-   "learningOutcome": "Solve problems using Pythagoras' theorem"
-  },
-  {
-   "key": "g11-ch17-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "පාදය 10 cm වූ සමපාද ත්‍රිකෝණයක උස ආසන්න දශම 2 කට කීයද? (cm)",
-   "promptEn": "Find the height of an equilateral triangle with side 10 cm, to 2 decimal places. (cm)",
-   "answer": "8.66",
-   "explanation": "√(100 − 25) = √75 ≈ 8.66.",
-   "explanationEn": "√(100 − 25) = √75 ≈ 8.66.",
-   "learningOutcome": "Solve problems using Pythagoras' theorem"
-  },
-  {
-   "key": "g11-ch17-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "රොම්බසයක විකර්ණ 16 cm හා 12 cm නම් එක් පාදයක දිග කීයද? (cm)",
-   "promptEn": "A rhombus has diagonals 16 cm and 12 cm. How long is each side? (cm)",
-   "answer": "10",
-   "explanation": "විකර්ණ ලම්බව සමච්ඡේදනය වේ: √(8² + 6²) = 10.",
-   "explanationEn": "The diagonals bisect at right angles: √(8² + 6²) = 10.",
-   "learningOutcome": "Solve problems using Pythagoras' theorem"
-  },
-  {
-   "key": "g11-ch17-q08",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පයිතගරස් ප්‍රමේයය කුමක්ද? (c = කර්ණය)",
-   "promptEn": "What does Pythagoras' theorem state? (c = hypotenuse)",
-   "options": [
-    "a² + b² = c²",
-    "a + b = c",
-    "a² − b² = c²",
-    "2a + 2b = c"
-   ],
-   "optionsEn": [
-    "a² + b² = c²",
-    "a + b = c",
-    "a² − b² = c²",
-    "2a + 2b = c"
-   ],
-   "correct": 0,
-   "explanation": "කර්ණය මත සමචතුරස්‍රය = අනෙක් පාද දෙක මත සමචතුරස්‍රවල එකතුව.",
-   "explanationEn": "The square on the hypotenuse equals the sum of the squares on the other sides.",
-   "learningOutcome": "Identify Pythagoras' theorem"
-  },
-  {
-   "key": "g11-ch17-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පහත දැක්වෙන ඒවා අතරින් පයිතගරීය ත්‍රිකයක් කුමක්ද?",
-   "promptEn": "Which of these is a Pythagorean triple?",
-   "options": [
-    "7, 24, 25",
-    "4, 5, 6",
-    "2, 3, 4",
-    "5, 6, 7"
-   ],
-   "optionsEn": [
-    "7, 24, 25",
-    "4, 5, 6",
-    "2, 3, 4",
-    "5, 6, 7"
-   ],
-   "correct": 0,
-   "explanation": "49 + 576 = 625.",
-   "explanationEn": "49 + 576 = 625.",
-   "learningOutcome": "Identify Pythagorean triples"
-  },
-  {
-   "key": "g11-ch17-q10",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "සෘජුකෝණී ත්‍රිකෝණයක දිගම පාදය කුමක්ද?",
-   "promptEn": "Which is the longest side of a right triangle?",
-   "options": [
-    "කර්ණය",
-    "ආධාරකය",
-    "උස",
-    "ඕනෑම පාදයක්"
-   ],
-   "optionsEn": [
-    "The hypotenuse",
-    "The base",
-    "The height",
-    "Any side"
-   ],
-   "correct": 0,
-   "explanation": "කර්ණය සෘජු කෝණයට ප්‍රතිවිරුද්ධයි.",
-   "explanationEn": "The hypotenuse is opposite the right angle.",
-   "learningOutcome": "Identify Pythagoras' theorem"
-  },
-  {
-   "key": "g11-ch17-q11",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "පාද 9 cm, 12 cm හා 15 cm වූ ත්‍රිකෝණය ගැන සත්‍ය කුමක්ද?",
-   "promptEn": "What is true about a triangle with sides 9 cm, 12 cm and 15 cm?",
-   "options": [
-    "එය සෘජුකෝණී වේ",
-    "එය සමපාද වේ",
-    "එය මහාකෝණී වේ",
-    "එය සෑදිය නොහැක"
-   ],
-   "optionsEn": [
-    "It is right-angled",
-    "It is equilateral",
-    "It is obtuse",
-    "It cannot exist"
-   ],
-   "correct": 0,
-   "explanation": "81 + 144 = 225 = 15².",
-   "explanationEn": "81 + 144 = 225 = 15².",
-   "learningOutcome": "Use the converse of Pythagoras' theorem"
-  },
-  {
-   "key": "g11-ch17-q12",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "3, 4, 5 පයිතගරීය ත්‍රිකයකි.",
-   "promptEn": "3, 4, 5 is a Pythagorean triple.",
-   "correct": 0,
-   "explanation": "9 + 16 = 25.",
-   "explanationEn": "9 + 16 = 25.",
-   "learningOutcome": "Identify Pythagorean triples"
-  },
-  {
-   "key": "g11-ch17-q13",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "පයිතගරස් ප්‍රමේයය සියලු ත්‍රිකෝණවලට වලංගු වේ.",
-   "promptEn": "Pythagoras' theorem holds for every triangle.",
-   "correct": 1,
-   "explanation": "සෘජුකෝණී ත්‍රිකෝණවලට පමණි.",
-   "explanationEn": "Only for right triangles.",
-   "learningOutcome": "Identify Pythagoras' theorem"
-  },
-  {
-   "key": "g11-ch17-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "3, 4, 5 පයිතගරීය ත්‍රිකයක් නම් 6, 8, 10 ද පයිතගරීය ත්‍රිකයකි.",
-   "promptEn": "Since 3, 4, 5 is a Pythagorean triple, so is 6, 8, 10.",
-   "correct": 0,
-   "explanation": "ගුණාකාරයක් ද ත්‍රිකයකි: 36 + 64 = 100.",
-   "explanationEn": "A multiple is also a triple: 36 + 64 = 100.",
-   "learningOutcome": "Identify Pythagorean triples"
-  },
-  {
-   "key": "g11-ch17-q15",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "(0, 0) හා (6, 8) ලක්ෂ්‍ය අතර දුර කීයද?",
-   "promptEn": "Find the distance between (0, 0) and (6, 8).",
-   "answer": "10",
-   "explanation": "√(36 + 64) = 10.",
-   "explanationEn": "√(36 + 64) = 10.",
-   "learningOutcome": "Use Pythagoras' theorem"
-  }
- ]
+    "number": 17,
+    "part": 3,
+    "title": "පයිතගරස් ප්‍රමේයය",
+    "titleEn": "Pythagoras' Theorem",
+    "outcomes": [
+        "පයිතගරස් ප්‍රමේයය හඳුනා ගැනීම හා ගණනය කිරීම්වලට භාවිතය",
+        "පයිතගරීය ත්‍රික හඳුනා ගැනීම"
+    ],
+    "outcomesEn": [
+        "Identify Pythagoras' theorem and use it in calculations",
+        "Identify Pythagorean triples"
+    ],
+    "questions": [
+        {
+            "key": "g11-ch17-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "සෘජුකෝණී ත්‍රිකෝණයක කෙටි පාද 3 cm හා 4 cm නම් කර්ණය කීයද? (cm)",
+            "promptEn": "A right triangle has shorter sides 3 cm and 4 cm. Find the hypotenuse. (cm)",
+            "answer": "5",
+            "explanation": "√(9 + 16) = 5.",
+            "explanationEn": "√(9 + 16) = 5.",
+            "learningOutcome": "Use Pythagoras' theorem"
+        },
+        {
+            "key": "g11-ch17-q02",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සෘජුකෝණී ත්‍රිකෝණයක කර්ණය 13 cm හා එක් පාදයක් 5 cm නම් අනෙක් පාදය කීයද? (cm)",
+            "promptEn": "A right triangle has hypotenuse 13 cm and one side 5 cm. Find the other side. (cm)",
+            "answer": "12",
+            "explanation": "√(169 − 25) = 12.",
+            "explanationEn": "√(169 − 25) = 12.",
+            "learningOutcome": "Use Pythagoras' theorem"
+        },
+        {
+            "key": "g11-ch17-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සෘජුකෝණී ත්‍රිකෝණයක කෙටි පාද 8 cm හා 15 cm නම් කර්ණය කීයද? (cm)",
+            "promptEn": "A right triangle has shorter sides 8 cm and 15 cm. Find the hypotenuse. (cm)",
+            "answer": "17",
+            "explanation": "√(64 + 225) = 17.",
+            "explanationEn": "√(64 + 225) = 17.",
+            "learningOutcome": "Use Pythagoras' theorem"
+        },
+        {
+            "key": "g11-ch17-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "දිග 12 cm හා පළල 5 cm වූ සෘජුකෝණාස්‍රයක විකර්ණයේ දිග කීයද? (cm)",
+            "promptEn": "A rectangle is 12 cm by 5 cm. How long is its diagonal? (cm)",
+            "answer": "13",
+            "explanation": "√(144 + 25) = 13.",
+            "explanationEn": "√(144 + 25) = 13.",
+            "learningOutcome": "Use Pythagoras' theorem"
+        },
+        {
+            "key": "g11-ch17-q05",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "10 m දිග ඉණිමඟක් බිත්තියකට හේත්තු කර ඇත. එහි පාමුල බිත්තියේ සිට 6 m දුරින් නම් ඉණිමඟ බිත්තිය ස්පර්ශ කරන උස කීයද? (m)",
+            "promptEn": "A 10 m ladder leans on a wall with its foot 6 m from the wall. How high up the wall does it reach? (m)",
+            "answer": "8",
+            "explanation": "√(100 − 36) = 8.",
+            "explanationEn": "√(100 − 36) = 8.",
+            "learningOutcome": "Solve problems using Pythagoras' theorem"
+        },
+        {
+            "key": "g11-ch17-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "පාදය 10 cm වූ සමපාද ත්‍රිකෝණයක උස ආසන්න දශම 2 කට කීයද? (cm)",
+            "promptEn": "Find the height of an equilateral triangle with side 10 cm, to 2 decimal places. (cm)",
+            "answer": "8.66",
+            "explanation": "√(100 − 25) = √75 ≈ 8.66.",
+            "explanationEn": "√(100 − 25) = √75 ≈ 8.66.",
+            "learningOutcome": "Solve problems using Pythagoras' theorem"
+        },
+        {
+            "key": "g11-ch17-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "රොම්බසයක විකර්ණ 16 cm හා 12 cm නම් එක් පාදයක දිග කීයද? (cm)",
+            "promptEn": "A rhombus has diagonals 16 cm and 12 cm. How long is each side? (cm)",
+            "answer": "10",
+            "explanation": "විකර්ණ ලම්බව සමච්ඡේදනය වේ: √(8² + 6²) = 10.",
+            "explanationEn": "The diagonals bisect at right angles: √(8² + 6²) = 10.",
+            "learningOutcome": "Solve problems using Pythagoras' theorem"
+        },
+        {
+            "key": "g11-ch17-q08",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පයිතගරස් ප්‍රමේයය කුමක්ද? (c = කර්ණය)",
+            "promptEn": "What does Pythagoras' theorem state? (c = hypotenuse)",
+            "options": [
+                "a² + b² = c²",
+                "a + b = c",
+                "a² − b² = c²",
+                "2a + 2b = c"
+            ],
+            "optionsEn": [
+                "a² + b² = c²",
+                "a + b = c",
+                "a² − b² = c²",
+                "2a + 2b = c"
+            ],
+            "correct": 0,
+            "explanation": "කර්ණය මත සමචතුරස්‍රය = අනෙක් පාද දෙක මත සමචතුරස්‍රවල එකතුව.",
+            "explanationEn": "The square on the hypotenuse equals the sum of the squares on the other sides.",
+            "learningOutcome": "Identify Pythagoras' theorem"
+        },
+        {
+            "key": "g11-ch17-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පහත දැක්වෙන ඒවා අතරින් පයිතගරීය ත්‍රිකයක් කුමක්ද?",
+            "promptEn": "Which of these is a Pythagorean triple?",
+            "options": [
+                "7, 24, 25",
+                "4, 5, 6",
+                "2, 3, 4",
+                "5, 6, 7"
+            ],
+            "optionsEn": [
+                "7, 24, 25",
+                "4, 5, 6",
+                "2, 3, 4",
+                "5, 6, 7"
+            ],
+            "correct": 0,
+            "explanation": "49 + 576 = 625.",
+            "explanationEn": "49 + 576 = 625.",
+            "learningOutcome": "Identify Pythagorean triples"
+        },
+        {
+            "key": "g11-ch17-q10",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සෘජුකෝණී ත්‍රිකෝණයක දිගම පාදය කුමක්ද?",
+            "promptEn": "Which is the longest side of a right triangle?",
+            "options": [
+                "කර්ණය",
+                "ආධාරකය",
+                "උස",
+                "ඕනෑම පාදයක්"
+            ],
+            "optionsEn": [
+                "The hypotenuse",
+                "The base",
+                "The height",
+                "Any side"
+            ],
+            "correct": 0,
+            "explanation": "කර්ණය සෘජු කෝණයට ප්‍රතිවිරුද්ධයි.",
+            "explanationEn": "The hypotenuse is opposite the right angle.",
+            "learningOutcome": "Identify Pythagoras' theorem"
+        },
+        {
+            "key": "g11-ch17-q11",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "පාද 9 cm, 12 cm හා 15 cm වූ ත්‍රිකෝණය ගැන සත්‍ය කුමක්ද?",
+            "promptEn": "What is true about a triangle with sides 9 cm, 12 cm and 15 cm?",
+            "options": [
+                "එය සෘජුකෝණී වේ",
+                "එය සමපාද වේ",
+                "එය මහාකෝණී වේ",
+                "එය සෑදිය නොහැක"
+            ],
+            "optionsEn": [
+                "It is right-angled",
+                "It is equilateral",
+                "It is obtuse",
+                "It cannot exist"
+            ],
+            "correct": 0,
+            "explanation": "81 + 144 = 225 = 15².",
+            "explanationEn": "81 + 144 = 225 = 15².",
+            "learningOutcome": "Use the converse of Pythagoras' theorem"
+        },
+        {
+            "key": "g11-ch17-q12",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "3, 4, 5 පයිතගරීය ත්‍රිකයකි.",
+            "promptEn": "3, 4, 5 is a Pythagorean triple.",
+            "correct": 0,
+            "explanation": "9 + 16 = 25.",
+            "explanationEn": "9 + 16 = 25.",
+            "learningOutcome": "Identify Pythagorean triples"
+        },
+        {
+            "key": "g11-ch17-q13",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "පයිතගරස් ප්‍රමේයය සියලු ත්‍රිකෝණවලට වලංගු වේ.",
+            "promptEn": "Pythagoras' theorem holds for every triangle.",
+            "correct": 1,
+            "explanation": "සෘජුකෝණී ත්‍රිකෝණවලට පමණි.",
+            "explanationEn": "Only for right triangles.",
+            "learningOutcome": "Identify Pythagoras' theorem"
+        },
+        {
+            "key": "g11-ch17-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "3, 4, 5 පයිතගරීය ත්‍රිකයක් නම් 6, 8, 10 ද පයිතගරීය ත්‍රිකයකි.",
+            "promptEn": "Since 3, 4, 5 is a Pythagorean triple, so is 6, 8, 10.",
+            "correct": 0,
+            "explanation": "ගුණාකාරයක් ද ත්‍රිකයකි: 36 + 64 = 100.",
+            "explanationEn": "A multiple is also a triple: 36 + 64 = 100.",
+            "learningOutcome": "Identify Pythagorean triples"
+        },
+        {
+            "key": "g11-ch17-q15",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "(0, 0) හා (6, 8) ලක්ෂ්‍ය අතර දුර කීයද?",
+            "promptEn": "Find the distance between (0, 0) and (6, 8).",
+            "answer": "10",
+            "explanation": "√(36 + 64) = 10.",
+            "explanationEn": "√(36 + 64) = 10.",
+            "learningOutcome": "Use Pythagoras' theorem"
+        },
+        {
+            "key": "g11-ch17-g001",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සෘජුකෝණී ත්‍රිකෝණය: 3, 4. කර්ණය?",
+            "promptEn": "Right triangle with legs 3 and 4. Hypotenuse?",
+            "options": [
+                "6",
+                "8",
+                "5",
+                "3"
+            ],
+            "optionsEn": [
+                "6",
+                "8",
+                "5",
+                "3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Pythagoras' Theorem: practice (pythagoras)"
+        },
+        {
+            "key": "g11-ch17-g002",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සෘජුකෝණී ත්‍රිකෝණය: 9, 12. කර්ණය?",
+            "promptEn": "Right triangle with legs 9 and 12. Hypotenuse?",
+            "options": [
+                "16",
+                "18",
+                "15",
+                "13"
+            ],
+            "optionsEn": [
+                "16",
+                "18",
+                "15",
+                "13"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 15",
+            "explanationEn": "Correct answer: 15",
+            "learningOutcome": "Pythagoras' Theorem: practice (pythagoras)"
+        },
+        {
+            "key": "g11-ch17-g003",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කර්ණය 5, පාදයක් 3. අනෙක් පාදය?",
+            "promptEn": "Hypotenuse 5, one leg 3. Other leg?",
+            "options": [
+                "4",
+                "5",
+                "7",
+                "2"
+            ],
+            "optionsEn": [
+                "4",
+                "5",
+                "7",
+                "2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Pythagoras' Theorem: practice (pythagoras)"
+        },
+        {
+            "key": "g11-ch17-g004",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සෘජුකෝණී ත්‍රිකෝණය: 8, 15. කර්ණය?",
+            "promptEn": "Right triangle with legs 8 and 15. Hypotenuse?",
+            "options": [
+                "20",
+                "15",
+                "18",
+                "17"
+            ],
+            "optionsEn": [
+                "20",
+                "15",
+                "18",
+                "17"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 17",
+            "explanationEn": "Correct answer: 17",
+            "learningOutcome": "Pythagoras' Theorem: practice (pythagoras)"
+        },
+        {
+            "key": "g11-ch17-g005",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කර්ණය 17, පාදයක් 8. අනෙක් පාදය?",
+            "promptEn": "Hypotenuse 17, one leg 8. Other leg?",
+            "options": [
+                "15",
+                "18",
+                "16",
+                "13"
+            ],
+            "optionsEn": [
+                "15",
+                "18",
+                "16",
+                "13"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 15",
+            "explanationEn": "Correct answer: 15",
+            "learningOutcome": "Pythagoras' Theorem: practice (pythagoras)"
+        },
+        {
+            "key": "g11-ch17-g006",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සෘජුකෝණී ත්‍රිකෝණය: 7, 24. කර්ණය?",
+            "promptEn": "Right triangle with legs 7 and 24. Hypotenuse?",
+            "options": [
+                "23",
+                "26",
+                "25",
+                "35"
+            ],
+            "optionsEn": [
+                "23",
+                "26",
+                "25",
+                "35"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 25",
+            "explanationEn": "Correct answer: 25",
+            "learningOutcome": "Pythagoras' Theorem: practice (pythagoras)"
+        },
+        {
+            "key": "g11-ch17-g007",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කර්ණය 10, පාදයක් 6. අනෙක් පාදය?",
+            "promptEn": "Hypotenuse 10, one leg 6. Other leg?",
+            "options": [
+                "9",
+                "8",
+                "6",
+                "11"
+            ],
+            "optionsEn": [
+                "9",
+                "8",
+                "6",
+                "11"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Pythagoras' Theorem: practice (pythagoras)"
+        },
+        {
+            "key": "g11-ch17-g008",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කර්ණය 13, පාදයක් 5. අනෙක් පාදය?",
+            "promptEn": "Hypotenuse 13, one leg 5. Other leg?",
+            "options": [
+                "13",
+                "15",
+                "10",
+                "12"
+            ],
+            "optionsEn": [
+                "13",
+                "15",
+                "10",
+                "12"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Pythagoras' Theorem: practice (pythagoras)"
+        },
+        {
+            "key": "g11-ch17-g009",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කර්ණය 15, පාදයක් 9. අනෙක් පාදය?",
+            "promptEn": "Hypotenuse 15, one leg 9. Other leg?",
+            "options": [
+                "13",
+                "10",
+                "15",
+                "12"
+            ],
+            "optionsEn": [
+                "13",
+                "10",
+                "15",
+                "12"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Pythagoras' Theorem: practice (pythagoras)"
+        },
+        {
+            "key": "g11-ch17-g010",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සෘජුකෝණී ත්‍රිකෝණය: 6, 8. කර්ණය?",
+            "promptEn": "Right triangle with legs 6 and 8. Hypotenuse?",
+            "options": [
+                "13",
+                "11",
+                "10",
+                "8"
+            ],
+            "optionsEn": [
+                "13",
+                "11",
+                "10",
+                "8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Pythagoras' Theorem: practice (pythagoras)"
+        },
+        {
+            "key": "g11-ch17-g011",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කර්ණය 25, පාදයක් 7. අනෙක් පාදය?",
+            "promptEn": "Hypotenuse 25, one leg 7. Other leg?",
+            "options": [
+                "25",
+                "24",
+                "22",
+                "34"
+            ],
+            "optionsEn": [
+                "25",
+                "24",
+                "22",
+                "34"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 24",
+            "explanationEn": "Correct answer: 24",
+            "learningOutcome": "Pythagoras' Theorem: practice (pythagoras)"
+        },
+        {
+            "key": "g11-ch17-g012",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සෘජුකෝණී ත්‍රිකෝණය: 5, 12. කර්ණය?",
+            "promptEn": "Right triangle with legs 5 and 12. Hypotenuse?",
+            "options": [
+                "16",
+                "13",
+                "14",
+                "11"
+            ],
+            "optionsEn": [
+                "16",
+                "13",
+                "14",
+                "11"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 13",
+            "explanationEn": "Correct answer: 13",
+            "learningOutcome": "Pythagoras' Theorem: practice (pythagoras)"
+        }
+    ]
 }

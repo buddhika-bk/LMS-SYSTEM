@@ -40,7 +40,7 @@ class GameManagementController
             DB::table('game_levels')->insert(collect(range(1, GameDefaults::LEVELS_PER_WORLD))->map(fn ($number) => [
                 'institution_id' => $institution, 'world_id' => $id, 'level_number' => $number,
                 'title' => "Level $number", 'question_count' => GameDefaults::questionCount($number),
-                'pass_percentage' => GameDefaults::PASS_PERCENTAGE, 'xp_reward' => 50 + 5 * $number,
+                'pass_percentage' => GameDefaults::PASS_PERCENTAGE, 'xp_reward' => GameDefaults::xpReward($number),
                 'status' => 'draft', 'created_at' => now(), 'updated_at' => now(),
             ])->all());
             $game->access->audit('game.world.created', 'game_world:'.$id);
@@ -93,7 +93,7 @@ class GameManagementController
         $bonus = DB::table('game_level_mini_games')
             ->join('game_mini_games', 'game_mini_games.id', '=', 'game_level_mini_games.mini_game_id')
             ->whereIn('level_id', $levels->pluck('id'))->where('game_level_mini_games.is_active', true)
-            ->get(['game_level_mini_games.level_id', 'game_mini_games.id', 'game_mini_games.title', 'game_level_mini_games.bonus_xp', 'game_level_mini_games.bonus_coins'])
+            ->get(['game_level_mini_games.level_id', 'game_mini_games.id', 'game_mini_games.title', 'game_level_mini_games.bonus_xp', 'game_level_mini_games.bonus_coins', 'game_level_mini_games.launch_config'])
             ->keyBy('level_id');
 
         return [
@@ -108,7 +108,7 @@ class GameManagementController
             'levels' => $levels->map(fn ($level) => [
                 ...self::level($level, $pools[$level->id] ?? 0),
                 'miniGame' => isset($bonus[$level->id]) ? [
-                    'id' => $bonus[$level->id]->id, 'title' => $bonus[$level->id]->title,
+                    'id' => $bonus[$level->id]->id, 'title' => ($lesson = json_decode($bonus[$level->id]->launch_config ?? 'null', true)['lesson']['en'] ?? null) ? $bonus[$level->id]->title.' · '.$lesson : $bonus[$level->id]->title,
                     'bonusXp' => (int) $bonus[$level->id]->bonus_xp, 'bonusCoins' => (int) $bonus[$level->id]->bonus_coins,
                 ] : null,
             ])->values(),
@@ -187,9 +187,12 @@ class GameManagementController
                 $miniGame = DB::table('game_mini_games')->where('status', 'active')
                     ->where('min_grade', '<=', $world->grade)->where('max_grade', '>=', $world->grade)
                     ->find($data['miniGameId']) ?? throw ValidationException::withMessages(['miniGameId' => ['Choose a playable bonus game for this grade.']]);
+                $lesson = $miniGame->code === \App\Domain\Game\LessonGames::CODE
+                    ? \App\Domain\Game\MiniGames\LessonCatalog::for((int) $world->grade, (int) $level->level_number) : null;
                 DB::table('game_level_mini_games')->updateOrInsert(
                     ['level_id' => $level->id, 'mini_game_id' => $miniGame->id],
-                    ['is_active' => true, 'bonus_xp' => $data['bonusXp'] ?? 20, 'bonus_coins' => $data['bonusCoins'] ?? 10],
+                    ['is_active' => true, 'bonus_xp' => $data['bonusXp'] ?? 20, 'bonus_coins' => $data['bonusCoins'] ?? 10,
+                        ...($lesson ? ['launch_config' => json_encode(['lesson' => $lesson], JSON_UNESCAPED_UNICODE)] : [])],
                 );
             }
             $game->access->audit('game.level.mini_game_updated', 'game_level:'.$level->id);

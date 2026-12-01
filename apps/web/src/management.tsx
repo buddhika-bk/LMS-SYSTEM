@@ -94,12 +94,34 @@ export function Classes({ data, refresh }: ManagementProps) {
         <span className="grade-pill">{t(`${item.studentCount} සිසුන්`, `${item.studentCount} students`)}</span>
       </div>)}</div> : <Empty title={t("තවම පන්ති නැත", "No classes yet")} icon="school" />}
     </section>
-    {!!data.students.length && <section className="dash-section"><SectionTitle title={t("සිසුන්ගේ ප්‍රගතිය", "Student progress")} />
-      <div className="row-list">{data.students.map(student => <div className="item-row" key={student.id}>
-        <div className="row-copy"><strong>{student.name}</strong><p>{student.email}</p></div><span>{Math.round(student.mastery)}%</span>
-      </div>)}</div>
-    </section>}
+    {!!data.students.length && <StudentDirectory data={data} />}
   </>
+}
+
+/** Searchable student list: filter by name or email, and by class. */
+function StudentDirectory({ data }: { data: Workspace }) {
+  const { t } = useLanguage()
+  const [query, setQuery] = useState('')
+  const [classId, setClassId] = useState('')
+  const needle = query.trim().toLowerCase()
+  const students = data.students.filter(student => (!needle || `${student.name} ${student.email}`.toLowerCase().includes(needle))
+    && (!classId || student.classIds.includes(Number(classId))))
+  const className = (ids: number[]) => ids.map(id => data.classes.find(item => item.id === id)?.name).filter(Boolean).join(', ')
+  return <section className="dash-section"><SectionTitle title={t("සිසුන් සහ ප්‍රගතිය", "Students and progress")}>
+    <span className="meta">{t(`සිසුන් ${students.length}/${data.students.length}`, `${students.length} of ${data.students.length} students`)}</span></SectionTitle>
+    <div className="student-search">
+      <label className="search-field"><Icon name="search" size={19} /><input type="search" value={query} onChange={event => setQuery(event.target.value)}
+        placeholder={t("සිසුවාගේ නම හෝ ඊමේල් සොයන්න", "Search a student by name or email")} aria-label={t("සිසුවාගේ නම සොයන්න", "Search student name")} autoFocus={false} /></label>
+      <select value={classId} onChange={event => setClassId(event.target.value)} aria-label={t("පන්තිය", "Class")}>
+        <option value="">{t("සියලු පන්ති", "All classes")}</option>{data.classes.map(item => <option key={item.id} value={item.id}>{item.name}</option>)}
+      </select>
+    </div>
+    {students.length ? <div className="row-list">{students.map(student => <div className="item-row" key={student.id}>
+      <span className="avatar-initial" aria-hidden="true">{student.name.slice(0, 1)}</span>
+      <div className="row-copy"><strong>{student.name}</strong><p>{student.email}{student.classIds.length ? ` · ${className(student.classIds)}` : ''}</p></div>
+      <div className="student-score"><Progress value={student.mastery} label={t(`${student.name} ප්‍රගතිය`, `${student.name} progress`)} /><span>{Math.round(student.mastery)}%</span></div>
+    </div>)}</div> : <Empty icon="people" title={t("ගැළපෙන සිසුන් නැත", "No matching students")}>{t("වෙනත් නමක් උත්සාහ කරන්න.", "Try a different name.")}</Empty>}
+  </section>
 }
 
 export function QuestionBank({ data, refresh }: ManagementProps) {

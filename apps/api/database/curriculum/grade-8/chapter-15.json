@@ -1,207 +1,732 @@
 {
- "number": 15,
- "part": 2,
- "title": "දශම",
- "titleEn": "Decimals",
- "outcomes": [
-  "පූර්ණ සංඛ්‍යාවක් දශම සංඛ්‍යාවකින් ගුණ කිරීම",
-  "දශම සංඛ්‍යාවක් දශම සංඛ්‍යාවකින් ගුණ කිරීම",
-  "පූර්ණ සංඛ්‍යාවක් හා දශම සංඛ්‍යාවක් දශම සංඛ්‍යාවකින් බෙදීම"
- ],
- "outcomesEn": [
-  "Multiply a whole number by a decimal number",
-  "Multiply a decimal number by a decimal number",
-  "Divide a whole number and a decimal number by a decimal number"
- ],
- "questions": [
-  {
-   "key": "g8-ch15-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "6 × 0.4 හි අගය සොයන්න.",
-   "promptEn": "Find 6 × 0.4.",
-   "answer": "2.4",
-   "explanation": "6 × 4 = 24, දශමස්ථාන 1 → 2.4.",
-   "explanationEn": "6 × 4 = 24 with one decimal place: 2.4.",
-   "learningOutcome": "Multiply a whole number by a decimal"
-  },
-  {
-   "key": "g8-ch15-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "0.3 × 0.2 හි අගය සොයන්න.",
-   "promptEn": "Find 0.3 × 0.2.",
-   "answer": "0.06",
-   "explanation": "3 × 2 = 6, දශමස්ථාන 2 → 0.06.",
-   "explanationEn": "3 × 2 = 6 with two decimal places: 0.06.",
-   "learningOutcome": "Multiply decimals"
-  },
-  {
-   "key": "g8-ch15-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "1.5 × 2.4 හි අගය සොයන්න.",
-   "promptEn": "Find 1.5 × 2.4.",
-   "answer": "3.6",
-   "explanation": "15 × 24 = 360, දශමස්ථාන 2 → 3.60.",
-   "explanationEn": "15 × 24 = 360 with two decimal places: 3.60.",
-   "learningOutcome": "Multiply decimals"
-  },
-  {
-   "key": "g8-ch15-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "0.25 × 0.4 හි අගය සොයන්න.",
-   "promptEn": "Find 0.25 × 0.4.",
-   "answer": "0.1",
-   "explanation": "25 × 4 = 100, දශමස්ථාන 3 → 0.100.",
-   "explanationEn": "25 × 4 = 100 with three decimal places: 0.100.",
-   "learningOutcome": "Multiply decimals"
-  },
-  {
-   "key": "g8-ch15-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "12 ÷ 0.3 හි අගය සොයන්න.",
-   "promptEn": "Find 12 ÷ 0.3.",
-   "answer": "40",
-   "explanation": "120 ÷ 3 = 40 (දෙකම 10 න් ගුණ කළ විට).",
-   "explanationEn": "Multiply both by 10: 120 ÷ 3 = 40.",
-   "learningOutcome": "Divide a whole number by a decimal"
-  },
-  {
-   "key": "g8-ch15-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "4.8 ÷ 0.6 හි අගය සොයන්න.",
-   "promptEn": "Find 4.8 ÷ 0.6.",
-   "answer": "8",
-   "explanation": "48 ÷ 6 = 8.",
-   "explanationEn": "48 ÷ 6 = 8.",
-   "learningOutcome": "Divide a decimal by a decimal"
-  },
-  {
-   "key": "g8-ch15-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "0.72 ÷ 0.08 හි අගය සොයන්න.",
-   "promptEn": "Find 0.72 ÷ 0.08.",
-   "answer": "9",
-   "explanation": "72 ÷ 8 = 9 (දෙකම 100 න් ගුණ කළ විට).",
-   "explanationEn": "Multiply both by 100: 72 ÷ 8 = 9.",
-   "learningOutcome": "Divide a decimal by a decimal"
-  },
-  {
-   "key": "g8-ch15-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "2.5 ÷ 0.05 හි අගය සොයන්න.",
-   "promptEn": "Find 2.5 ÷ 0.05.",
-   "answer": "50",
-   "explanation": "250 ÷ 5 = 50.",
-   "explanationEn": "250 ÷ 5 = 50.",
-   "learningOutcome": "Divide a decimal by a decimal"
-  },
-  {
-   "key": "g8-ch15-q09",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "0.5 × 0.5 = 0.25 වේ.",
-   "promptEn": "0.5 × 0.5 = 0.25.",
-   "correct": 0,
-   "explanation": "5 × 5 = 25, දශමස්ථාන 2.",
-   "explanationEn": "5 × 5 = 25 with two decimal places.",
-   "learningOutcome": "Multiply decimals"
-  },
-  {
-   "key": "g8-ch15-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "0.4 × 0.2 = 0.8 වේ.",
-   "promptEn": "0.4 × 0.2 = 0.8.",
-   "correct": 1,
-   "explanation": "0.4 × 0.2 = 0.08.",
-   "explanationEn": "0.4 × 0.2 = 0.08.",
-   "learningOutcome": "Multiply decimals"
-  },
-  {
-   "key": "g8-ch15-q11",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "එක් මීටරයක මිල රුපියල් 85.50 වන රෙදි 2.5 m ක මිල කීයද? (රුපියල්වලින්)",
-   "promptEn": "Cloth costs Rs. 85.50 per metre. What do 2.5 m cost? (rupees)",
-   "answer": "213.75",
-   "explanation": "85.50 × 2.5 = 213.75.",
-   "explanationEn": "85.50 × 2.5 = 213.75.",
-   "learningOutcome": "Multiply decimals"
-  },
-  {
-   "key": "g8-ch15-q12",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "3.6 ÷ 1.2 හි අගය කුමක්ද?",
-   "promptEn": "What is 3.6 ÷ 1.2?",
-   "options": [
-    "3",
-    "0.3",
-    "30",
-    "4.8"
-   ],
-   "optionsEn": [
-    "3",
-    "0.3",
-    "30",
-    "4.8"
-   ],
-   "correct": 0,
-   "explanation": "36 ÷ 12 = 3.",
-   "explanationEn": "36 ÷ 12 = 3.",
-   "learningOutcome": "Divide a decimal by a decimal"
-  },
-  {
-   "key": "g8-ch15-q13",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "1.2 l ජලය 0.15 l කෝප්පවලට පිරවූ විට කෝප්ප කීයක් අවශ්‍යද?",
-   "promptEn": "1.2 l of water fills cups of 0.15 l. How many cups are needed?",
-   "options": [
-    "8",
-    "18",
-    "0.8",
-    "80"
-   ],
-   "optionsEn": [
-    "8",
-    "18",
-    "0.8",
-    "80"
-   ],
-   "correct": 0,
-   "explanation": "1.2 ÷ 0.15 = 120 ÷ 15 = 8.",
-   "explanationEn": "1.2 ÷ 0.15 = 120 ÷ 15 = 8.",
-   "learningOutcome": "Divide a decimal by a decimal"
-  },
-  {
-   "key": "g8-ch15-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "සංඛ්‍යාවක් 0.1 න් බෙදීම එය 10 න් ගුණ කිරීමට සමාන වේ.",
-   "promptEn": "Dividing a number by 0.1 is the same as multiplying it by 10.",
-   "correct": 0,
-   "explanation": "0.1 = 1/10. 1/10 න් බෙදීම 10 න් ගුණ කිරීමයි.",
-   "explanationEn": "0.1 = 1/10, and dividing by 1/10 means multiplying by 10.",
-   "learningOutcome": "Divide by a decimal"
-  },
-  {
-   "key": "g8-ch15-q15",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ඍජුකෝණාස්‍රයක දිග 3.5 m හා පළල 2.4 m වේ. වර්ගඵලය වර්ග මීටර කීයද?",
-   "promptEn": "A rectangle is 3.5 m long and 2.4 m wide. What is its area in m²?",
-   "answer": "8.4",
-   "explanation": "3.5 × 2.4 = 8.40.",
-   "explanationEn": "3.5 × 2.4 = 8.40.",
-   "learningOutcome": "Multiply decimals"
-  }
- ]
+    "number": 15,
+    "part": 2,
+    "title": "දශම",
+    "titleEn": "Decimals",
+    "outcomes": [
+        "පූර්ණ සංඛ්‍යාවක් දශම සංඛ්‍යාවකින් ගුණ කිරීම",
+        "දශම සංඛ්‍යාවක් දශම සංඛ්‍යාවකින් ගුණ කිරීම",
+        "පූර්ණ සංඛ්‍යාවක් හා දශම සංඛ්‍යාවක් දශම සංඛ්‍යාවකින් බෙදීම"
+    ],
+    "outcomesEn": [
+        "Multiply a whole number by a decimal number",
+        "Multiply a decimal number by a decimal number",
+        "Divide a whole number and a decimal number by a decimal number"
+    ],
+    "questions": [
+        {
+            "key": "g8-ch15-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "6 × 0.4 හි අගය සොයන්න.",
+            "promptEn": "Find 6 × 0.4.",
+            "answer": "2.4",
+            "explanation": "6 × 4 = 24, දශමස්ථාන 1 → 2.4.",
+            "explanationEn": "6 × 4 = 24 with one decimal place: 2.4.",
+            "learningOutcome": "Multiply a whole number by a decimal"
+        },
+        {
+            "key": "g8-ch15-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "0.3 × 0.2 හි අගය සොයන්න.",
+            "promptEn": "Find 0.3 × 0.2.",
+            "answer": "0.06",
+            "explanation": "3 × 2 = 6, දශමස්ථාන 2 → 0.06.",
+            "explanationEn": "3 × 2 = 6 with two decimal places: 0.06.",
+            "learningOutcome": "Multiply decimals"
+        },
+        {
+            "key": "g8-ch15-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "1.5 × 2.4 හි අගය සොයන්න.",
+            "promptEn": "Find 1.5 × 2.4.",
+            "answer": "3.6",
+            "explanation": "15 × 24 = 360, දශමස්ථාන 2 → 3.60.",
+            "explanationEn": "15 × 24 = 360 with two decimal places: 3.60.",
+            "learningOutcome": "Multiply decimals"
+        },
+        {
+            "key": "g8-ch15-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "0.25 × 0.4 හි අගය සොයන්න.",
+            "promptEn": "Find 0.25 × 0.4.",
+            "answer": "0.1",
+            "explanation": "25 × 4 = 100, දශමස්ථාන 3 → 0.100.",
+            "explanationEn": "25 × 4 = 100 with three decimal places: 0.100.",
+            "learningOutcome": "Multiply decimals"
+        },
+        {
+            "key": "g8-ch15-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "12 ÷ 0.3 හි අගය සොයන්න.",
+            "promptEn": "Find 12 ÷ 0.3.",
+            "answer": "40",
+            "explanation": "120 ÷ 3 = 40 (දෙකම 10 න් ගුණ කළ විට).",
+            "explanationEn": "Multiply both by 10: 120 ÷ 3 = 40.",
+            "learningOutcome": "Divide a whole number by a decimal"
+        },
+        {
+            "key": "g8-ch15-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "4.8 ÷ 0.6 හි අගය සොයන්න.",
+            "promptEn": "Find 4.8 ÷ 0.6.",
+            "answer": "8",
+            "explanation": "48 ÷ 6 = 8.",
+            "explanationEn": "48 ÷ 6 = 8.",
+            "learningOutcome": "Divide a decimal by a decimal"
+        },
+        {
+            "key": "g8-ch15-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "0.72 ÷ 0.08 හි අගය සොයන්න.",
+            "promptEn": "Find 0.72 ÷ 0.08.",
+            "answer": "9",
+            "explanation": "72 ÷ 8 = 9 (දෙකම 100 න් ගුණ කළ විට).",
+            "explanationEn": "Multiply both by 100: 72 ÷ 8 = 9.",
+            "learningOutcome": "Divide a decimal by a decimal"
+        },
+        {
+            "key": "g8-ch15-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "2.5 ÷ 0.05 හි අගය සොයන්න.",
+            "promptEn": "Find 2.5 ÷ 0.05.",
+            "answer": "50",
+            "explanation": "250 ÷ 5 = 50.",
+            "explanationEn": "250 ÷ 5 = 50.",
+            "learningOutcome": "Divide a decimal by a decimal"
+        },
+        {
+            "key": "g8-ch15-q09",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "0.5 × 0.5 = 0.25 වේ.",
+            "promptEn": "0.5 × 0.5 = 0.25.",
+            "correct": 0,
+            "explanation": "5 × 5 = 25, දශමස්ථාන 2.",
+            "explanationEn": "5 × 5 = 25 with two decimal places.",
+            "learningOutcome": "Multiply decimals"
+        },
+        {
+            "key": "g8-ch15-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "0.4 × 0.2 = 0.8 වේ.",
+            "promptEn": "0.4 × 0.2 = 0.8.",
+            "correct": 1,
+            "explanation": "0.4 × 0.2 = 0.08.",
+            "explanationEn": "0.4 × 0.2 = 0.08.",
+            "learningOutcome": "Multiply decimals"
+        },
+        {
+            "key": "g8-ch15-q11",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "එක් මීටරයක මිල රුපියල් 85.50 වන රෙදි 2.5 m ක මිල කීයද? (රුපියල්වලින්)",
+            "promptEn": "Cloth costs Rs. 85.50 per metre. What do 2.5 m cost? (rupees)",
+            "answer": "213.75",
+            "explanation": "85.50 × 2.5 = 213.75.",
+            "explanationEn": "85.50 × 2.5 = 213.75.",
+            "learningOutcome": "Multiply decimals"
+        },
+        {
+            "key": "g8-ch15-q12",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3.6 ÷ 1.2 හි අගය කුමක්ද?",
+            "promptEn": "What is 3.6 ÷ 1.2?",
+            "options": [
+                "3",
+                "0.3",
+                "30",
+                "4.8"
+            ],
+            "optionsEn": [
+                "3",
+                "0.3",
+                "30",
+                "4.8"
+            ],
+            "correct": 0,
+            "explanation": "36 ÷ 12 = 3.",
+            "explanationEn": "36 ÷ 12 = 3.",
+            "learningOutcome": "Divide a decimal by a decimal"
+        },
+        {
+            "key": "g8-ch15-q13",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "1.2 l ජලය 0.15 l කෝප්පවලට පිරවූ විට කෝප්ප කීයක් අවශ්‍යද?",
+            "promptEn": "1.2 l of water fills cups of 0.15 l. How many cups are needed?",
+            "options": [
+                "8",
+                "18",
+                "0.8",
+                "80"
+            ],
+            "optionsEn": [
+                "8",
+                "18",
+                "0.8",
+                "80"
+            ],
+            "correct": 0,
+            "explanation": "1.2 ÷ 0.15 = 120 ÷ 15 = 8.",
+            "explanationEn": "1.2 ÷ 0.15 = 120 ÷ 15 = 8.",
+            "learningOutcome": "Divide a decimal by a decimal"
+        },
+        {
+            "key": "g8-ch15-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "සංඛ්‍යාවක් 0.1 න් බෙදීම එය 10 න් ගුණ කිරීමට සමාන වේ.",
+            "promptEn": "Dividing a number by 0.1 is the same as multiplying it by 10.",
+            "correct": 0,
+            "explanation": "0.1 = 1/10. 1/10 න් බෙදීම 10 න් ගුණ කිරීමයි.",
+            "explanationEn": "0.1 = 1/10, and dividing by 1/10 means multiplying by 10.",
+            "learningOutcome": "Divide by a decimal"
+        },
+        {
+            "key": "g8-ch15-q15",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ඍජුකෝණාස්‍රයක දිග 3.5 m හා පළල 2.4 m වේ. වර්ගඵලය වර්ග මීටර කීයද?",
+            "promptEn": "A rectangle is 3.5 m long and 2.4 m wide. What is its area in m²?",
+            "answer": "8.4",
+            "explanation": "3.5 × 2.4 = 8.40.",
+            "explanationEn": "3.5 × 2.4 = 8.40.",
+            "learningOutcome": "Multiply decimals"
+        },
+        {
+            "key": "g8-ch15-g001",
+            "generated": true,
+            "topic": "decimals",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8.3 + 0.86",
+            "promptEn": "8.3 + 0.86",
+            "options": [
+                "12.16",
+                "9.16",
+                "10.16",
+                "7.16"
+            ],
+            "optionsEn": [
+                "12.16",
+                "9.16",
+                "10.16",
+                "7.16"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 9.16",
+            "explanationEn": "Correct answer: 9.16",
+            "learningOutcome": "Decimals: practice (decimals)"
+        },
+        {
+            "key": "g8-ch15-g002",
+            "generated": true,
+            "topic": "decimals",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1.3 ÷ 10",
+            "promptEn": "1.3 ÷ 10",
+            "options": [
+                "3.13",
+                "1.13",
+                "2.13",
+                "0.13"
+            ],
+            "optionsEn": [
+                "3.13",
+                "1.13",
+                "2.13",
+                "0.13"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 0.13",
+            "explanationEn": "Correct answer: 0.13",
+            "learningOutcome": "Decimals: practice (decimals)"
+        },
+        {
+            "key": "g8-ch15-g003",
+            "generated": true,
+            "topic": "decimals",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8.2 + 0.27",
+            "promptEn": "8.2 + 0.27",
+            "options": [
+                "9.47",
+                "8.47",
+                "6.47",
+                "11.47"
+            ],
+            "optionsEn": [
+                "9.47",
+                "8.47",
+                "6.47",
+                "11.47"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8.47",
+            "explanationEn": "Correct answer: 8.47",
+            "learningOutcome": "Decimals: practice (decimals)"
+        },
+        {
+            "key": "g8-ch15-g004",
+            "generated": true,
+            "topic": "decimals",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5.2 + 0.31",
+            "promptEn": "5.2 + 0.31",
+            "options": [
+                "5.51",
+                "3.51",
+                "8.51",
+                "6.51"
+            ],
+            "optionsEn": [
+                "5.51",
+                "3.51",
+                "8.51",
+                "6.51"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5.51",
+            "explanationEn": "Correct answer: 5.51",
+            "learningOutcome": "Decimals: practice (decimals)"
+        },
+        {
+            "key": "g8-ch15-g005",
+            "generated": true,
+            "topic": "decimals",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8.6 + 0.36",
+            "promptEn": "8.6 + 0.36",
+            "options": [
+                "11.96",
+                "6.96",
+                "9.96",
+                "8.96"
+            ],
+            "optionsEn": [
+                "11.96",
+                "6.96",
+                "9.96",
+                "8.96"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8.96",
+            "explanationEn": "Correct answer: 8.96",
+            "learningOutcome": "Decimals: practice (decimals)"
+        },
+        {
+            "key": "g8-ch15-g006",
+            "generated": true,
+            "topic": "decimals",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/10 දශම ලෙස",
+            "promptEn": "3/10 as a decimal",
+            "options": [
+                "1.3",
+                "2.3",
+                "0.3",
+                "3.3"
+            ],
+            "optionsEn": [
+                "1.3",
+                "2.3",
+                "0.3",
+                "3.3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 0.3",
+            "explanationEn": "Correct answer: 0.3",
+            "learningOutcome": "Decimals: practice (decimals)"
+        },
+        {
+            "key": "g8-ch15-g007",
+            "generated": true,
+            "topic": "decimals",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8.1 × 10",
+            "promptEn": "8.1 × 10",
+            "options": [
+                "82",
+                "79",
+                "91",
+                "81"
+            ],
+            "optionsEn": [
+                "82",
+                "79",
+                "91",
+                "81"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 81",
+            "explanationEn": "Correct answer: 81",
+            "learningOutcome": "Decimals: practice (decimals)"
+        },
+        {
+            "key": "g8-ch15-g008",
+            "generated": true,
+            "topic": "decimals",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5.2 × 10",
+            "promptEn": "5.2 × 10",
+            "options": [
+                "62",
+                "52",
+                "50",
+                "53"
+            ],
+            "optionsEn": [
+                "62",
+                "52",
+                "50",
+                "53"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 52",
+            "explanationEn": "Correct answer: 52",
+            "learningOutcome": "Decimals: practice (decimals)"
+        },
+        {
+            "key": "g8-ch15-g009",
+            "generated": true,
+            "topic": "decimals",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4.4 + 0.46",
+            "promptEn": "4.4 + 0.46",
+            "options": [
+                "5.86",
+                "2.86",
+                "4.86",
+                "7.86"
+            ],
+            "optionsEn": [
+                "5.86",
+                "2.86",
+                "4.86",
+                "7.86"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4.86",
+            "explanationEn": "Correct answer: 4.86",
+            "learningOutcome": "Decimals: practice (decimals)"
+        },
+        {
+            "key": "g8-ch15-g010",
+            "generated": true,
+            "topic": "decimals",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2.5 × 10",
+            "promptEn": "2.5 × 10",
+            "options": [
+                "26",
+                "35",
+                "23",
+                "25"
+            ],
+            "optionsEn": [
+                "26",
+                "35",
+                "23",
+                "25"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 25",
+            "explanationEn": "Correct answer: 25",
+            "learningOutcome": "Decimals: practice (decimals)"
+        },
+        {
+            "key": "g8-ch15-g011",
+            "generated": true,
+            "topic": "decimals",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8.7 ÷ 10",
+            "promptEn": "8.7 ÷ 10",
+            "options": [
+                "3.87",
+                "0.87",
+                "2.87",
+                "1.87"
+            ],
+            "optionsEn": [
+                "3.87",
+                "0.87",
+                "2.87",
+                "1.87"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 0.87",
+            "explanationEn": "Correct answer: 0.87",
+            "learningOutcome": "Decimals: practice (decimals)"
+        },
+        {
+            "key": "g8-ch15-g012",
+            "generated": true,
+            "topic": "decimals",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6.2 ÷ 10",
+            "promptEn": "6.2 ÷ 10",
+            "options": [
+                "2.62",
+                "3.62",
+                "1.62",
+                "0.62"
+            ],
+            "optionsEn": [
+                "2.62",
+                "3.62",
+                "1.62",
+                "0.62"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 0.62",
+            "explanationEn": "Correct answer: 0.62",
+            "learningOutcome": "Decimals: practice (decimals)"
+        },
+        {
+            "key": "g8-ch15-g013",
+            "generated": true,
+            "topic": "decimals",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4.7 ÷ 10",
+            "promptEn": "4.7 ÷ 10",
+            "options": [
+                "2.47",
+                "1.47",
+                "0.47",
+                "3.47"
+            ],
+            "optionsEn": [
+                "2.47",
+                "1.47",
+                "0.47",
+                "3.47"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 0.47",
+            "explanationEn": "Correct answer: 0.47",
+            "learningOutcome": "Decimals: practice (decimals)"
+        },
+        {
+            "key": "g8-ch15-g014",
+            "generated": true,
+            "topic": "decimals",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1/10 දශම ලෙස",
+            "promptEn": "1/10 as a decimal",
+            "options": [
+                "0.1",
+                "3.1",
+                "2.1",
+                "1.1"
+            ],
+            "optionsEn": [
+                "0.1",
+                "3.1",
+                "2.1",
+                "1.1"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 0.1",
+            "explanationEn": "Correct answer: 0.1",
+            "learningOutcome": "Decimals: practice (decimals)"
+        },
+        {
+            "key": "g8-ch15-g015",
+            "generated": true,
+            "topic": "decimals",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7.8 + 0.98",
+            "promptEn": "7.8 + 0.98",
+            "options": [
+                "8.78",
+                "9.78",
+                "11.78",
+                "6.78"
+            ],
+            "optionsEn": [
+                "8.78",
+                "9.78",
+                "11.78",
+                "6.78"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8.78",
+            "explanationEn": "Correct answer: 8.78",
+            "learningOutcome": "Decimals: practice (decimals)"
+        },
+        {
+            "key": "g8-ch15-g016",
+            "generated": true,
+            "topic": "decimals",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4.2 ÷ 10",
+            "promptEn": "4.2 ÷ 10",
+            "options": [
+                "3.42",
+                "1.42",
+                "0.42",
+                "2.42"
+            ],
+            "optionsEn": [
+                "3.42",
+                "1.42",
+                "0.42",
+                "2.42"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 0.42",
+            "explanationEn": "Correct answer: 0.42",
+            "learningOutcome": "Decimals: practice (decimals)"
+        },
+        {
+            "key": "g8-ch15-g017",
+            "generated": true,
+            "topic": "decimals",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1.7 × 10",
+            "promptEn": "1.7 × 10",
+            "options": [
+                "18",
+                "17",
+                "15",
+                "20"
+            ],
+            "optionsEn": [
+                "18",
+                "17",
+                "15",
+                "20"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 17",
+            "explanationEn": "Correct answer: 17",
+            "learningOutcome": "Decimals: practice (decimals)"
+        },
+        {
+            "key": "g8-ch15-g018",
+            "generated": true,
+            "topic": "decimals",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2.4 × 10",
+            "promptEn": "2.4 × 10",
+            "options": [
+                "25",
+                "24",
+                "22",
+                "34"
+            ],
+            "optionsEn": [
+                "25",
+                "24",
+                "22",
+                "34"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 24",
+            "explanationEn": "Correct answer: 24",
+            "learningOutcome": "Decimals: practice (decimals)"
+        },
+        {
+            "key": "g8-ch15-g019",
+            "generated": true,
+            "topic": "decimals",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5.2 + 0.76",
+            "promptEn": "5.2 + 0.76",
+            "options": [
+                "6.96",
+                "5.96",
+                "3.96",
+                "8.96"
+            ],
+            "optionsEn": [
+                "6.96",
+                "5.96",
+                "3.96",
+                "8.96"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5.96",
+            "explanationEn": "Correct answer: 5.96",
+            "learningOutcome": "Decimals: practice (decimals)"
+        },
+        {
+            "key": "g8-ch15-g020",
+            "generated": true,
+            "topic": "decimals",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 + 0.71",
+            "promptEn": "2 + 0.71",
+            "options": [
+                "3.71",
+                "0.71",
+                "2.71",
+                "5.71"
+            ],
+            "optionsEn": [
+                "3.71",
+                "0.71",
+                "2.71",
+                "5.71"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2.71",
+            "explanationEn": "Correct answer: 2.71",
+            "learningOutcome": "Decimals: practice (decimals)"
+        },
+        {
+            "key": "g8-ch15-g021",
+            "generated": true,
+            "topic": "decimals",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4.5 × 10",
+            "promptEn": "4.5 × 10",
+            "options": [
+                "45",
+                "55",
+                "46",
+                "43"
+            ],
+            "optionsEn": [
+                "45",
+                "55",
+                "46",
+                "43"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 45",
+            "explanationEn": "Correct answer: 45",
+            "learningOutcome": "Decimals: practice (decimals)"
+        }
+    ]
 }

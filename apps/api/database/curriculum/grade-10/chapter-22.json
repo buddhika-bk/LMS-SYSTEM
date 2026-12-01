@@ -1,231 +1,756 @@
 {
- "number": 22,
- "part": 2,
- "title": "ශීඝ්‍රතාව",
- "titleEn": "Rate",
- "outcomes": [
-  "දුර, කාලය හා වේගය ආශ්‍රිත ගැටලු විසඳීම",
-  "දුර හා කාලය ආශ්‍රිත තොරතුරු ප්‍රස්තාරිකව නිරූපණය කිරීම",
-  "ද්‍රව පරිමා, කාලය හා ශීඝ්‍රතාව ආශ්‍රිත ගැටලු විසඳීම"
- ],
- "outcomesEn": [
-  "Solve problems on distance, time and speed",
-  "Represent distance and time information graphically",
-  "Solve problems on liquid volume, time and rate"
- ],
- "questions": [
-  {
-   "key": "g10-ch22-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "වාහනයක් පැය 3 කින් 180 km ගමන් කරයි. සාමාන්‍ය වේගය km/h කීයද?",
-   "promptEn": "A vehicle travels 180 km in 3 hours. What is its average speed in km/h?",
-   "answer": "60",
-   "explanation": "180 ÷ 3 = 60.",
-   "explanationEn": "180 ÷ 3 = 60.",
-   "learningOutcome": "Solve problems on speed"
-  },
-  {
-   "key": "g10-ch22-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "50 km/h වේගයෙන් පැය 4 ක් ගමන් කළ විට දුර කීයද? (km)",
-   "promptEn": "How far is travelled at 50 km/h for 4 hours? (km)",
-   "answer": "200",
-   "explanation": "50 × 4 = 200.",
-   "explanationEn": "50 × 4 = 200.",
-   "learningOutcome": "Solve problems on distance"
-  },
-  {
-   "key": "g10-ch22-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "240 km දුරක් 80 km/h වේගයෙන් යාමට පැය කීයක් ගත වේද?",
-   "promptEn": "How many hours does it take to travel 240 km at 80 km/h?",
-   "answer": "3",
-   "explanation": "240 ÷ 80 = 3.",
-   "explanationEn": "240 ÷ 80 = 3.",
-   "learningOutcome": "Solve problems on time"
-  },
-  {
-   "key": "g10-ch22-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "72 km/h වේගය m/s වලින් කීයද?",
-   "promptEn": "Convert 72 km/h to m/s.",
-   "answer": "20",
-   "explanation": "72 × 1000 ÷ 3600 = 20.",
-   "explanationEn": "72 × 1000 ÷ 3600 = 20.",
-   "learningOutcome": "Convert units of speed"
-  },
-  {
-   "key": "g10-ch22-q05",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "වාහනයක් 60 km/h වේගයෙන් පැය 2 ක් ද 30 km/h වේගයෙන් පැය 2 ක් ද යයි. මුළු ගමනේ සාමාන්‍ය වේගය km/h කීයද?",
-   "promptEn": "A vehicle goes 60 km/h for 2 hours, then 30 km/h for 2 hours. What is the average speed for the whole trip in km/h?",
-   "answer": "45",
-   "explanation": "මුළු දුර 180, මුළු කාලය 4. 180 ÷ 4 = 45.",
-   "explanationEn": "Total distance 180, total time 4: 180 ÷ 4 = 45.",
-   "learningOutcome": "Solve problems on average speed"
-  },
-  {
-   "key": "g10-ch22-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "නළයකින් මිනිත්තුවකට ලීටර 15 ක් ගලයි. ලීටර 450 ක ටැංකියක් පිරවීමට මිනිත්තු කීයක් ගත වේද?",
-   "promptEn": "A pipe delivers 15 litres per minute. How many minutes to fill a 450-litre tank?",
-   "answer": "30",
-   "explanation": "450 ÷ 15 = 30.",
-   "explanationEn": "450 ÷ 15 = 30.",
-   "learningOutcome": "Solve problems on liquid rate"
-  },
-  {
-   "key": "g10-ch22-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ටැංකියක් A නළයෙන් පැය 6 කින් ද B නළයෙන් පැය 3 කින් ද පිරේ. දෙකම එකවර විවෘත කළ විට පැය කීයකින් පිරේද?",
-   "promptEn": "Pipe A fills a tank in 6 hours and pipe B in 3 hours. How long with both open? (hours)",
-   "answer": "2",
-   "explanation": "පැයකට 1/6 + 1/3 = 1/2. පැය 2.",
-   "explanationEn": "Per hour 1/6 + 1/3 = 1/2, so 2 hours.",
-   "learningOutcome": "Solve problems on liquid rate"
-  },
-  {
-   "key": "g10-ch22-q08",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "වේගය සඳහා සූත්‍රය කුමක්ද?",
-   "promptEn": "What is the formula for speed?",
-   "options": [
-    "දුර ÷ කාලය",
-    "දුර × කාලය",
-    "කාලය ÷ දුර",
-    "දුර + කාලය"
-   ],
-   "optionsEn": [
-    "distance ÷ time",
-    "distance × time",
-    "time ÷ distance",
-    "distance + time"
-   ],
-   "correct": 0,
-   "explanation": "වේගය = දුර ÷ කාලය.",
-   "explanationEn": "Speed = distance ÷ time.",
-   "learningOutcome": "Solve problems on speed"
-  },
-  {
-   "key": "g10-ch22-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "දුර-කාල ප්‍රස්තාරයක සරල රේඛාවේ අනුක්‍රමණයෙන් දැක්වෙන්නේ කුමක්ද?",
-   "promptEn": "On a distance–time graph, what does the gradient of a straight line show?",
-   "options": [
-    "වේගය",
-    "දුර",
-    "කාලය",
-    "ත්වරණය"
-   ],
-   "optionsEn": [
-    "Speed",
-    "Distance",
-    "Time",
-    "Acceleration"
-   ],
-   "correct": 0,
-   "explanation": "අනුක්‍රමණය = දුර ÷ කාලය = වේගය.",
-   "explanationEn": "Gradient = distance ÷ time = speed.",
-   "learningOutcome": "Represent distance and time graphically"
-  },
-  {
-   "key": "g10-ch22-q10",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "දුර-කාල ප්‍රස්තාරයක තිරස් රේඛා කොටසකින් දැක්වෙන්නේ කුමක්ද?",
-   "promptEn": "On a distance–time graph, what does a horizontal section show?",
-   "options": [
-    "වස්තුව නිසලව ඇත",
-    "වස්තුව වේගයෙන් යයි",
-    "වස්තුව ආපසු එයි",
-    "වේගය වැඩි වේ"
-   ],
-   "optionsEn": [
-    "The object is at rest",
-    "The object is moving fast",
-    "It is coming back",
-    "Speed is increasing"
-   ],
-   "correct": 0,
-   "explanation": "කාලය ගෙවුනද දුර වෙනස් නොවේ.",
-   "explanationEn": "Time passes but distance does not change.",
-   "learningOutcome": "Represent distance and time graphically"
-  },
-  {
-   "key": "g10-ch22-q11",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "10 m/s = 36 km/h වේ.",
-   "promptEn": "10 m/s = 36 km/h.",
-   "correct": 0,
-   "explanation": "10 × 3600 ÷ 1000 = 36.",
-   "explanationEn": "10 × 3600 ÷ 1000 = 36.",
-   "learningOutcome": "Convert units of speed"
-  },
-  {
-   "key": "g10-ch22-q12",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "30 km දුර 60 km/h වේගයෙන් යාමට පැය 2 ක් ගත වේ.",
-   "promptEn": "Travelling 30 km at 60 km/h takes 2 hours.",
-   "correct": 1,
-   "explanation": "30 ÷ 60 = 0.5 පැය = මිනිත්තු 30.",
-   "explanationEn": "30 ÷ 60 = 0.5 hours = 30 minutes.",
-   "learningOutcome": "Solve problems on time"
-  },
-  {
-   "key": "g10-ch22-q13",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "දුම්රියක් 90 km/h වේගයෙන් මිනිත්තු 40 ක් ගමන් කරයි. දුර කීයද?",
-   "promptEn": "A train travels at 90 km/h for 40 minutes. How far does it go?",
-   "options": [
-    "60 km",
-    "3600 km",
-    "36 km",
-    "135 km"
-   ],
-   "optionsEn": [
-    "60 km",
-    "3600 km",
-    "36 km",
-    "135 km"
-   ],
-   "correct": 0,
-   "explanation": "90 × 40/60 = 60 km.",
-   "explanationEn": "90 × 40/60 = 60 km.",
-   "learningOutcome": "Solve problems on distance"
-  },
-  {
-   "key": "g10-ch22-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "ටැංකියකට මිනිත්තුවකට 20 l ගලා එන අතර 5 l ක් කාන්දු වේ නම් ශුද්ධ පිරවීමේ ශීඝ්‍රතාව මිනිත්තුවකට 15 l වේ.",
-   "promptEn": "If 20 l per minute flows into a tank and 5 l per minute leaks out, the net filling rate is 15 l per minute.",
-   "correct": 0,
-   "explanation": "20 − 5 = 15.",
-   "explanationEn": "20 − 5 = 15.",
-   "learningOutcome": "Solve problems on liquid rate"
-  },
-  {
-   "key": "g10-ch22-q15",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "108 km/h වේගය m/s වලින් කීයද?",
-   "promptEn": "Convert 108 km/h to m/s.",
-   "answer": "30",
-   "explanation": "108 × 1000 ÷ 3600 = 30.",
-   "explanationEn": "108 × 1000 ÷ 3600 = 30.",
-   "learningOutcome": "Convert units of speed"
-  }
- ]
+    "number": 22,
+    "part": 2,
+    "title": "ශීඝ්‍රතාව",
+    "titleEn": "Rate",
+    "outcomes": [
+        "දුර, කාලය හා වේගය ආශ්‍රිත ගැටලු විසඳීම",
+        "දුර හා කාලය ආශ්‍රිත තොරතුරු ප්‍රස්තාරිකව නිරූපණය කිරීම",
+        "ද්‍රව පරිමා, කාලය හා ශීඝ්‍රතාව ආශ්‍රිත ගැටලු විසඳීම"
+    ],
+    "outcomesEn": [
+        "Solve problems on distance, time and speed",
+        "Represent distance and time information graphically",
+        "Solve problems on liquid volume, time and rate"
+    ],
+    "questions": [
+        {
+            "key": "g10-ch22-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "වාහනයක් පැය 3 කින් 180 km ගමන් කරයි. සාමාන්‍ය වේගය km/h කීයද?",
+            "promptEn": "A vehicle travels 180 km in 3 hours. What is its average speed in km/h?",
+            "answer": "60",
+            "explanation": "180 ÷ 3 = 60.",
+            "explanationEn": "180 ÷ 3 = 60.",
+            "learningOutcome": "Solve problems on speed"
+        },
+        {
+            "key": "g10-ch22-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "50 km/h වේගයෙන් පැය 4 ක් ගමන් කළ විට දුර කීයද? (km)",
+            "promptEn": "How far is travelled at 50 km/h for 4 hours? (km)",
+            "answer": "200",
+            "explanation": "50 × 4 = 200.",
+            "explanationEn": "50 × 4 = 200.",
+            "learningOutcome": "Solve problems on distance"
+        },
+        {
+            "key": "g10-ch22-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "240 km දුරක් 80 km/h වේගයෙන් යාමට පැය කීයක් ගත වේද?",
+            "promptEn": "How many hours does it take to travel 240 km at 80 km/h?",
+            "answer": "3",
+            "explanation": "240 ÷ 80 = 3.",
+            "explanationEn": "240 ÷ 80 = 3.",
+            "learningOutcome": "Solve problems on time"
+        },
+        {
+            "key": "g10-ch22-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "72 km/h වේගය m/s වලින් කීයද?",
+            "promptEn": "Convert 72 km/h to m/s.",
+            "answer": "20",
+            "explanation": "72 × 1000 ÷ 3600 = 20.",
+            "explanationEn": "72 × 1000 ÷ 3600 = 20.",
+            "learningOutcome": "Convert units of speed"
+        },
+        {
+            "key": "g10-ch22-q05",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "වාහනයක් 60 km/h වේගයෙන් පැය 2 ක් ද 30 km/h වේගයෙන් පැය 2 ක් ද යයි. මුළු ගමනේ සාමාන්‍ය වේගය km/h කීයද?",
+            "promptEn": "A vehicle goes 60 km/h for 2 hours, then 30 km/h for 2 hours. What is the average speed for the whole trip in km/h?",
+            "answer": "45",
+            "explanation": "මුළු දුර 180, මුළු කාලය 4. 180 ÷ 4 = 45.",
+            "explanationEn": "Total distance 180, total time 4: 180 ÷ 4 = 45.",
+            "learningOutcome": "Solve problems on average speed"
+        },
+        {
+            "key": "g10-ch22-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "නළයකින් මිනිත්තුවකට ලීටර 15 ක් ගලයි. ලීටර 450 ක ටැංකියක් පිරවීමට මිනිත්තු කීයක් ගත වේද?",
+            "promptEn": "A pipe delivers 15 litres per minute. How many minutes to fill a 450-litre tank?",
+            "answer": "30",
+            "explanation": "450 ÷ 15 = 30.",
+            "explanationEn": "450 ÷ 15 = 30.",
+            "learningOutcome": "Solve problems on liquid rate"
+        },
+        {
+            "key": "g10-ch22-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ටැංකියක් A නළයෙන් පැය 6 කින් ද B නළයෙන් පැය 3 කින් ද පිරේ. දෙකම එකවර විවෘත කළ විට පැය කීයකින් පිරේද?",
+            "promptEn": "Pipe A fills a tank in 6 hours and pipe B in 3 hours. How long with both open? (hours)",
+            "answer": "2",
+            "explanation": "පැයකට 1/6 + 1/3 = 1/2. පැය 2.",
+            "explanationEn": "Per hour 1/6 + 1/3 = 1/2, so 2 hours.",
+            "learningOutcome": "Solve problems on liquid rate"
+        },
+        {
+            "key": "g10-ch22-q08",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "වේගය සඳහා සූත්‍රය කුමක්ද?",
+            "promptEn": "What is the formula for speed?",
+            "options": [
+                "දුර ÷ කාලය",
+                "දුර × කාලය",
+                "කාලය ÷ දුර",
+                "දුර + කාලය"
+            ],
+            "optionsEn": [
+                "distance ÷ time",
+                "distance × time",
+                "time ÷ distance",
+                "distance + time"
+            ],
+            "correct": 0,
+            "explanation": "වේගය = දුර ÷ කාලය.",
+            "explanationEn": "Speed = distance ÷ time.",
+            "learningOutcome": "Solve problems on speed"
+        },
+        {
+            "key": "g10-ch22-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දුර-කාල ප්‍රස්තාරයක සරල රේඛාවේ අනුක්‍රමණයෙන් දැක්වෙන්නේ කුමක්ද?",
+            "promptEn": "On a distance–time graph, what does the gradient of a straight line show?",
+            "options": [
+                "වේගය",
+                "දුර",
+                "කාලය",
+                "ත්වරණය"
+            ],
+            "optionsEn": [
+                "Speed",
+                "Distance",
+                "Time",
+                "Acceleration"
+            ],
+            "correct": 0,
+            "explanation": "අනුක්‍රමණය = දුර ÷ කාලය = වේගය.",
+            "explanationEn": "Gradient = distance ÷ time = speed.",
+            "learningOutcome": "Represent distance and time graphically"
+        },
+        {
+            "key": "g10-ch22-q10",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දුර-කාල ප්‍රස්තාරයක තිරස් රේඛා කොටසකින් දැක්වෙන්නේ කුමක්ද?",
+            "promptEn": "On a distance–time graph, what does a horizontal section show?",
+            "options": [
+                "වස්තුව නිසලව ඇත",
+                "වස්තුව වේගයෙන් යයි",
+                "වස්තුව ආපසු එයි",
+                "වේගය වැඩි වේ"
+            ],
+            "optionsEn": [
+                "The object is at rest",
+                "The object is moving fast",
+                "It is coming back",
+                "Speed is increasing"
+            ],
+            "correct": 0,
+            "explanation": "කාලය ගෙවුනද දුර වෙනස් නොවේ.",
+            "explanationEn": "Time passes but distance does not change.",
+            "learningOutcome": "Represent distance and time graphically"
+        },
+        {
+            "key": "g10-ch22-q11",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "10 m/s = 36 km/h වේ.",
+            "promptEn": "10 m/s = 36 km/h.",
+            "correct": 0,
+            "explanation": "10 × 3600 ÷ 1000 = 36.",
+            "explanationEn": "10 × 3600 ÷ 1000 = 36.",
+            "learningOutcome": "Convert units of speed"
+        },
+        {
+            "key": "g10-ch22-q12",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "30 km දුර 60 km/h වේගයෙන් යාමට පැය 2 ක් ගත වේ.",
+            "promptEn": "Travelling 30 km at 60 km/h takes 2 hours.",
+            "correct": 1,
+            "explanation": "30 ÷ 60 = 0.5 පැය = මිනිත්තු 30.",
+            "explanationEn": "30 ÷ 60 = 0.5 hours = 30 minutes.",
+            "learningOutcome": "Solve problems on time"
+        },
+        {
+            "key": "g10-ch22-q13",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "දුම්රියක් 90 km/h වේගයෙන් මිනිත්තු 40 ක් ගමන් කරයි. දුර කීයද?",
+            "promptEn": "A train travels at 90 km/h for 40 minutes. How far does it go?",
+            "options": [
+                "60 km",
+                "3600 km",
+                "36 km",
+                "135 km"
+            ],
+            "optionsEn": [
+                "60 km",
+                "3600 km",
+                "36 km",
+                "135 km"
+            ],
+            "correct": 0,
+            "explanation": "90 × 40/60 = 60 km.",
+            "explanationEn": "90 × 40/60 = 60 km.",
+            "learningOutcome": "Solve problems on distance"
+        },
+        {
+            "key": "g10-ch22-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "ටැංකියකට මිනිත්තුවකට 20 l ගලා එන අතර 5 l ක් කාන්දු වේ නම් ශුද්ධ පිරවීමේ ශීඝ්‍රතාව මිනිත්තුවකට 15 l වේ.",
+            "promptEn": "If 20 l per minute flows into a tank and 5 l per minute leaks out, the net filling rate is 15 l per minute.",
+            "correct": 0,
+            "explanation": "20 − 5 = 15.",
+            "explanationEn": "20 − 5 = 15.",
+            "learningOutcome": "Solve problems on liquid rate"
+        },
+        {
+            "key": "g10-ch22-q15",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "108 km/h වේගය m/s වලින් කීයද?",
+            "promptEn": "Convert 108 km/h to m/s.",
+            "answer": "30",
+            "explanation": "108 × 1000 ÷ 3600 = 30.",
+            "explanationEn": "108 × 1000 ÷ 3600 = 30.",
+            "learningOutcome": "Convert units of speed"
+        },
+        {
+            "key": "g10-ch22-g001",
+            "generated": true,
+            "topic": "speed",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "50 km/h ට පැය 2 ක දුර",
+            "promptEn": "Distance at 50 km/h for 2 hours",
+            "options": [
+                "101 km",
+                "98 km",
+                "100 km",
+                "110 km"
+            ],
+            "optionsEn": [
+                "101 km",
+                "98 km",
+                "100 km",
+                "110 km"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 100 km",
+            "explanationEn": "Correct answer: 100 km",
+            "learningOutcome": "Rate: practice (speed)"
+        },
+        {
+            "key": "g10-ch22-g002",
+            "generated": true,
+            "topic": "speed",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "30 km/h ට පැය 4 ක දුර",
+            "promptEn": "Distance at 30 km/h for 4 hours",
+            "options": [
+                "121 km",
+                "120 km",
+                "130 km",
+                "118 km"
+            ],
+            "optionsEn": [
+                "121 km",
+                "120 km",
+                "130 km",
+                "118 km"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 120 km",
+            "explanationEn": "Correct answer: 120 km",
+            "learningOutcome": "Rate: practice (speed)"
+        },
+        {
+            "key": "g10-ch22-g003",
+            "generated": true,
+            "topic": "speed",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "45 km/h ට පැය 5 ක දුර",
+            "promptEn": "Distance at 45 km/h for 5 hours",
+            "options": [
+                "223 km",
+                "235 km",
+                "225 km",
+                "226 km"
+            ],
+            "optionsEn": [
+                "223 km",
+                "235 km",
+                "225 km",
+                "226 km"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 225 km",
+            "explanationEn": "Correct answer: 225 km",
+            "learningOutcome": "Rate: practice (speed)"
+        },
+        {
+            "key": "g10-ch22-g004",
+            "generated": true,
+            "topic": "speed",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "km 450 පැය 5 කින්: වේගය",
+            "promptEn": "450 km in 5 hours. Speed?",
+            "options": [
+                "88 km/h",
+                "91 km/h",
+                "90 km/h",
+                "100 km/h"
+            ],
+            "optionsEn": [
+                "88 km/h",
+                "91 km/h",
+                "90 km/h",
+                "100 km/h"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 90 km/h",
+            "explanationEn": "Correct answer: 90 km/h",
+            "learningOutcome": "Rate: practice (speed)"
+        },
+        {
+            "key": "g10-ch22-g005",
+            "generated": true,
+            "topic": "speed",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "km 270 පැය 3 කින්: වේගය",
+            "promptEn": "270 km in 3 hours. Speed?",
+            "options": [
+                "90 km/h",
+                "91 km/h",
+                "88 km/h",
+                "100 km/h"
+            ],
+            "optionsEn": [
+                "90 km/h",
+                "91 km/h",
+                "88 km/h",
+                "100 km/h"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 90 km/h",
+            "explanationEn": "Correct answer: 90 km/h",
+            "learningOutcome": "Rate: practice (speed)"
+        },
+        {
+            "key": "g10-ch22-g006",
+            "generated": true,
+            "topic": "speed",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "km 90 පැය 3 කින්: වේගය",
+            "promptEn": "90 km in 3 hours. Speed?",
+            "options": [
+                "30 km/h",
+                "40 km/h",
+                "31 km/h",
+                "28 km/h"
+            ],
+            "optionsEn": [
+                "30 km/h",
+                "40 km/h",
+                "31 km/h",
+                "28 km/h"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 30 km/h",
+            "explanationEn": "Correct answer: 30 km/h",
+            "learningOutcome": "Rate: practice (speed)"
+        },
+        {
+            "key": "g10-ch22-g007",
+            "generated": true,
+            "topic": "speed",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "km 325 පැය 5 කින්: වේගය",
+            "promptEn": "325 km in 5 hours. Speed?",
+            "options": [
+                "75 km/h",
+                "63 km/h",
+                "65 km/h",
+                "66 km/h"
+            ],
+            "optionsEn": [
+                "75 km/h",
+                "63 km/h",
+                "65 km/h",
+                "66 km/h"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 65 km/h",
+            "explanationEn": "Correct answer: 65 km/h",
+            "learningOutcome": "Rate: practice (speed)"
+        },
+        {
+            "key": "g10-ch22-g008",
+            "generated": true,
+            "topic": "speed",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "75 km/h ට පැය 3 ක දුර",
+            "promptEn": "Distance at 75 km/h for 3 hours",
+            "options": [
+                "225 km",
+                "226 km",
+                "223 km",
+                "235 km"
+            ],
+            "optionsEn": [
+                "225 km",
+                "226 km",
+                "223 km",
+                "235 km"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 225 km",
+            "explanationEn": "Correct answer: 225 km",
+            "learningOutcome": "Rate: practice (speed)"
+        },
+        {
+            "key": "g10-ch22-g009",
+            "generated": true,
+            "topic": "speed",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "km 60 පැය 2 කින්: වේගය",
+            "promptEn": "60 km in 2 hours. Speed?",
+            "options": [
+                "31 km/h",
+                "30 km/h",
+                "40 km/h",
+                "28 km/h"
+            ],
+            "optionsEn": [
+                "31 km/h",
+                "30 km/h",
+                "40 km/h",
+                "28 km/h"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 30 km/h",
+            "explanationEn": "Correct answer: 30 km/h",
+            "learningOutcome": "Rate: practice (speed)"
+        },
+        {
+            "key": "g10-ch22-g010",
+            "generated": true,
+            "topic": "speed",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "km 340 පැය 4 කින්: වේගය",
+            "promptEn": "340 km in 4 hours. Speed?",
+            "options": [
+                "85 km/h",
+                "86 km/h",
+                "95 km/h",
+                "83 km/h"
+            ],
+            "optionsEn": [
+                "85 km/h",
+                "86 km/h",
+                "95 km/h",
+                "83 km/h"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 85 km/h",
+            "explanationEn": "Correct answer: 85 km/h",
+            "learningOutcome": "Rate: practice (speed)"
+        },
+        {
+            "key": "g10-ch22-g011",
+            "generated": true,
+            "topic": "speed",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "25 km/h ට පැය 2 ක දුර",
+            "promptEn": "Distance at 25 km/h for 2 hours",
+            "options": [
+                "50 km",
+                "60 km",
+                "51 km",
+                "48 km"
+            ],
+            "optionsEn": [
+                "50 km",
+                "60 km",
+                "51 km",
+                "48 km"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 50 km",
+            "explanationEn": "Correct answer: 50 km",
+            "learningOutcome": "Rate: practice (speed)"
+        },
+        {
+            "key": "g10-ch22-g012",
+            "generated": true,
+            "topic": "speed",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "20 km/h ට පැය 2 ක දුර",
+            "promptEn": "Distance at 20 km/h for 2 hours",
+            "options": [
+                "38 km",
+                "41 km",
+                "40 km",
+                "50 km"
+            ],
+            "optionsEn": [
+                "38 km",
+                "41 km",
+                "40 km",
+                "50 km"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 40 km",
+            "explanationEn": "Correct answer: 40 km",
+            "learningOutcome": "Rate: practice (speed)"
+        },
+        {
+            "key": "g10-ch22-g013",
+            "generated": true,
+            "topic": "speed",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "km 425 පැය 5 කින්: වේගය",
+            "promptEn": "425 km in 5 hours. Speed?",
+            "options": [
+                "83 km/h",
+                "95 km/h",
+                "86 km/h",
+                "85 km/h"
+            ],
+            "optionsEn": [
+                "83 km/h",
+                "95 km/h",
+                "86 km/h",
+                "85 km/h"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 85 km/h",
+            "explanationEn": "Correct answer: 85 km/h",
+            "learningOutcome": "Rate: practice (speed)"
+        },
+        {
+            "key": "g10-ch22-g014",
+            "generated": true,
+            "topic": "speed",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "km 300 පැය 5 කින්: වේගය",
+            "promptEn": "300 km in 5 hours. Speed?",
+            "options": [
+                "58 km/h",
+                "61 km/h",
+                "60 km/h",
+                "70 km/h"
+            ],
+            "optionsEn": [
+                "58 km/h",
+                "61 km/h",
+                "60 km/h",
+                "70 km/h"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 60 km/h",
+            "explanationEn": "Correct answer: 60 km/h",
+            "learningOutcome": "Rate: practice (speed)"
+        },
+        {
+            "key": "g10-ch22-g015",
+            "generated": true,
+            "topic": "speed",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "65 km/h ට පැය 5 ක දුර",
+            "promptEn": "Distance at 65 km/h for 5 hours",
+            "options": [
+                "325 km",
+                "326 km",
+                "323 km",
+                "335 km"
+            ],
+            "optionsEn": [
+                "325 km",
+                "326 km",
+                "323 km",
+                "335 km"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 325 km",
+            "explanationEn": "Correct answer: 325 km",
+            "learningOutcome": "Rate: practice (speed)"
+        },
+        {
+            "key": "g10-ch22-g016",
+            "generated": true,
+            "topic": "speed",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "90 km/h ට පැය 3 ක දුර",
+            "promptEn": "Distance at 90 km/h for 3 hours",
+            "options": [
+                "268 km",
+                "280 km",
+                "270 km",
+                "271 km"
+            ],
+            "optionsEn": [
+                "268 km",
+                "280 km",
+                "270 km",
+                "271 km"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 270 km",
+            "explanationEn": "Correct answer: 270 km",
+            "learningOutcome": "Rate: practice (speed)"
+        },
+        {
+            "key": "g10-ch22-g017",
+            "generated": true,
+            "topic": "speed",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "km 400 පැය 5 කින්: වේගය",
+            "promptEn": "400 km in 5 hours. Speed?",
+            "options": [
+                "90 km/h",
+                "80 km/h",
+                "78 km/h",
+                "81 km/h"
+            ],
+            "optionsEn": [
+                "90 km/h",
+                "80 km/h",
+                "78 km/h",
+                "81 km/h"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 80 km/h",
+            "explanationEn": "Correct answer: 80 km/h",
+            "learningOutcome": "Rate: practice (speed)"
+        },
+        {
+            "key": "g10-ch22-g018",
+            "generated": true,
+            "topic": "speed",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "km 135 පැය 3 කින්: වේගය",
+            "promptEn": "135 km in 3 hours. Speed?",
+            "options": [
+                "43 km/h",
+                "46 km/h",
+                "45 km/h",
+                "55 km/h"
+            ],
+            "optionsEn": [
+                "43 km/h",
+                "46 km/h",
+                "45 km/h",
+                "55 km/h"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 45 km/h",
+            "explanationEn": "Correct answer: 45 km/h",
+            "learningOutcome": "Rate: practice (speed)"
+        },
+        {
+            "key": "g10-ch22-g019",
+            "generated": true,
+            "topic": "speed",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "55 km/h ට පැය 5 ක දුර",
+            "promptEn": "Distance at 55 km/h for 5 hours",
+            "options": [
+                "273 km",
+                "285 km",
+                "275 km",
+                "276 km"
+            ],
+            "optionsEn": [
+                "273 km",
+                "285 km",
+                "275 km",
+                "276 km"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 275 km",
+            "explanationEn": "Correct answer: 275 km",
+            "learningOutcome": "Rate: practice (speed)"
+        },
+        {
+            "key": "g10-ch22-g020",
+            "generated": true,
+            "topic": "speed",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "65 km/h ට පැය 4 ක දුර",
+            "promptEn": "Distance at 65 km/h for 4 hours",
+            "options": [
+                "270 km",
+                "260 km",
+                "261 km",
+                "258 km"
+            ],
+            "optionsEn": [
+                "270 km",
+                "260 km",
+                "261 km",
+                "258 km"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 260 km",
+            "explanationEn": "Correct answer: 260 km",
+            "learningOutcome": "Rate: practice (speed)"
+        },
+        {
+            "key": "g10-ch22-g021",
+            "generated": true,
+            "topic": "speed",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "25 km/h ට පැය 4 ක දුර",
+            "promptEn": "Distance at 25 km/h for 4 hours",
+            "options": [
+                "100 km",
+                "110 km",
+                "101 km",
+                "98 km"
+            ],
+            "optionsEn": [
+                "100 km",
+                "110 km",
+                "101 km",
+                "98 km"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 100 km",
+            "explanationEn": "Correct answer: 100 km",
+            "learningOutcome": "Rate: practice (speed)"
+        }
+    ]
 }

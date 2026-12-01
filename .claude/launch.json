@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "game-preview-api",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": ["-NoProfile", "-Command", "Set-Location apps/api; $env:APP_ENV='local'; $env:GAME_ENABLED='true'; $env:DB_CONNECTION='sqlite'; $env:DB_DATABASE='C:/Users/HP/AppData/Local/Temp/claude/31c79f8c4993bce1/87e75181-62d7-4ee6-a4c6-aa4a749f4b7e/scratchpad/preview-real.sqlite'; php artisan serve --host=127.0.0.1 --port=8020"],
+      "port": 8020
+    },
+    {
+      "name": "game-preview-web",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": ["-NoProfile", "-Command", "Set-Location apps/web; $env:API_PROXY_TARGET='http://127.0.0.1:8020'; npx vite --host 127.0.0.1 --port 5183 --strictPort"],
+      "port": 5183
+    }
+  ]
+}

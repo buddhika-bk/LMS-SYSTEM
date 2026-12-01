@@ -1,217 +1,2342 @@
 {
- "number": 2,
- "part": 1,
- "title": "පරිමිතිය",
- "titleEn": "Perimeter",
- "outcomes": [
-  "සමපාද ත්‍රිකෝණ, සමද්විපාද ත්‍රිකෝණ, සමචතුරස්‍ර හා ඍජුකෝණාස්‍රවලින් සැදි සංයුක්ත තල රූපවල පරිමිතිය ගණනය කිරීම",
-  "සංයුක්ත තල රූපවල පරිමිතිය ආශ්‍රිත ගැටලු විසඳීම"
- ],
- "outcomesEn": [
-  "Calculate the perimeters of composite rectilinear figures made of equilateral and isosceles triangles, squares and rectangles",
-  "Solve problems involving the perimeters of composite rectilinear figures"
- ],
- "questions": [
-  {
-   "key": "g8-ch02-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "පාදය 6 cm වන සමචතුරස්‍රයක පරිමිතිය කීයද? (cm)",
-   "promptEn": "What is the perimeter of a square with 6 cm sides? (cm)",
-   "answer": "24",
-   "explanation": "4 × 6 = 24 cm.",
-   "explanationEn": "4 × 6 = 24 cm.",
-   "learningOutcome": "Find perimeters of plane figures"
-  },
-  {
-   "key": "g8-ch02-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "පාද 7 cm, 7 cm හා 4 cm වන සමද්විපාද ත්‍රිකෝණයක පරිමිතිය කීයද? (cm)",
-   "promptEn": "An isosceles triangle has sides 7 cm, 7 cm and 4 cm. What is its perimeter? (cm)",
-   "answer": "18",
-   "explanation": "7 + 7 + 4 = 18 cm.",
-   "explanationEn": "7 + 7 + 4 = 18 cm.",
-   "learningOutcome": "Find perimeters of plane figures"
-  },
-  {
-   "key": "g8-ch02-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "පාදය 5 cm වන සමචතුරස්‍රයක එක් පාදයක් මත, පාදය 5 cm වන සමපාද ත්‍රිකෝණයක් තබා සංයුක්ත රූපයක් සාදා ඇත. එහි පරිමිතිය කීයද? (cm)",
-   "promptEn": "An equilateral triangle with 5 cm sides is placed on one side of a 5 cm square. What is the perimeter of the composite figure? (cm)",
-   "answer": "25",
-   "explanation": "හවුල් පාදය පරිමිතියට නොගැනේ. සමචතුරස්‍රයේ පාද 3 + ත්‍රිකෝණයේ පාද 2 = 5 × 5 = 25 cm.",
-   "explanationEn": "The shared side is not on the outside. 3 square sides + 2 triangle sides = 5 × 5 = 25 cm.",
-   "learningOutcome": "Find perimeters of composite figures"
-  },
-  {
-   "key": "g8-ch02-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "8 cm × 4 cm ඍජුකෝණාස්‍ර දෙකක් දිගින් දිගට (8 cm පාද එකට) තබා සාදන රූපයේ පරිමිතිය කීයද? (cm)",
-   "promptEn": "Two 8 cm × 4 cm rectangles are placed with their 8 cm sides together. What is the perimeter of the new figure? (cm)",
-   "answer": "32",
-   "explanation": "නව රූපය 8 cm × 8 cm. පරිමිතිය 4 × 8 = 32 cm.",
-   "explanationEn": "The new figure is 8 cm × 8 cm, so its perimeter is 4 × 8 = 32 cm.",
-   "learningOutcome": "Find perimeters of composite figures"
-  },
-  {
-   "key": "g8-ch02-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "8 cm × 4 cm ඍජුකෝණාස්‍ර දෙකක් කෙටි පාද (4 cm) එකට තබා සාදන රූපයේ පරිමිතිය කීයද? (cm)",
-   "promptEn": "Two 8 cm × 4 cm rectangles are placed with their 4 cm sides together. What is the perimeter of the new figure? (cm)",
-   "answer": "40",
-   "explanation": "නව රූපය 16 cm × 4 cm. පරිමිතිය 2(16 + 4) = 40 cm.",
-   "explanationEn": "The new figure is 16 cm × 4 cm, so its perimeter is 2(16 + 4) = 40 cm.",
-   "learningOutcome": "Find perimeters of composite figures"
-  },
-  {
-   "key": "g8-ch02-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "පාදය 4 cm වන සමචතුරස්‍ර 3 ක් පේළියකට (පාද එකට) තබා ඇත. සංයුක්ත රූපයේ පරිමිතිය කීයද? (cm)",
-   "promptEn": "Three 4 cm squares are placed in a row, sharing sides. What is the perimeter of the composite figure? (cm)",
-   "answer": "32",
-   "explanation": "රූපය 12 cm × 4 cm. පරිමිතිය 2(12 + 4) = 32 cm.",
-   "explanationEn": "The figure is 12 cm × 4 cm, so its perimeter is 2(12 + 4) = 32 cm.",
-   "learningOutcome": "Find perimeters of composite figures"
-  },
-  {
-   "key": "g8-ch02-q07",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "සංයුක්ත රූපයක පරිමිතිය සෙවීමේදී රූප දෙකට පොදු පාදය එකතු නොකරයි.",
-   "promptEn": "When finding the perimeter of a composite figure, a side shared by two shapes is not added.",
-   "correct": 0,
-   "explanation": "පොදු පාදය රූපයේ ඇතුළත ඇති නිසා මායිමේ නැත.",
-   "explanationEn": "A shared side is inside the figure, not on its boundary.",
-   "learningOutcome": "Find perimeters of composite figures"
-  },
-  {
-   "key": "g8-ch02-q08",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "රූප දෙකක් එකට එකතු කළ විට සංයුක්ත රූපයේ පරිමිතිය සෑම විටම රූප දෙකේ පරිමිතිවල එකතුවට සමාන වේ.",
-   "promptEn": "When two shapes are joined, the composite figure's perimeter always equals the sum of their perimeters.",
-   "correct": 1,
-   "explanation": "පොදු පාද ඉවත් වන නිසා පරිමිතිය අඩු වේ.",
-   "explanationEn": "Shared sides drop out, so the perimeter is less.",
-   "learningOutcome": "Find perimeters of composite figures"
-  },
-  {
-   "key": "g8-ch02-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පාදය 6 cm වන සමපාද ත්‍රිකෝණ දෙකක් එක් පාදයක් පොදුවන සේ එකට තබා ඇත. සංයුක්ත රූපයේ පරිමිතිය කීයද?",
-   "promptEn": "Two equilateral triangles with 6 cm sides share one side. What is the perimeter of the composite figure?",
-   "options": [
-    "24 cm",
-    "36 cm",
-    "30 cm",
-    "18 cm"
-   ],
-   "optionsEn": [
-    "24 cm",
-    "36 cm",
-    "30 cm",
-    "18 cm"
-   ],
-   "correct": 0,
-   "explanation": "පිටත පාද 4 කි: 4 × 6 = 24 cm.",
-   "explanationEn": "There are 4 outside sides: 4 × 6 = 24 cm.",
-   "learningOutcome": "Find perimeters of composite figures"
-  },
-  {
-   "key": "g8-ch02-q10",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "10 m × 6 m ඍජුකෝණාස්‍රාකාර බිමක එක් කෙටි පැත්තක් මත පාද 6 m සමපාද ත්‍රිකෝණාකාර කොටසක් එකතු කර ඇත. මුළු බිම වටා වැටේ දිග කීයද? (m)",
-   "promptEn": "An equilateral triangular piece with 6 m sides is added on a short side of a 10 m × 6 m rectangular plot. How long is the fence around the whole plot? (m)",
-   "answer": "38",
-   "explanation": "10 + 6 + 10 + 6 + 6 = 38 m (පොදු 6 m පැත්ත හැර).",
-   "explanationEn": "10 + 10 + 6 (other short side) + 6 + 6 (triangle sides) = 38 m.",
-   "learningOutcome": "Solve problems on perimeter"
-  },
-  {
-   "key": "g8-ch02-q11",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "පරිමිතිය 36 cm වන සමචතුරස්‍රයක පාදයක දිග කීයද? (cm)",
-   "promptEn": "A square has a perimeter of 36 cm. How long is one side? (cm)",
-   "answer": "9",
-   "explanation": "36 ÷ 4 = 9 cm.",
-   "explanationEn": "36 ÷ 4 = 9 cm.",
-   "learningOutcome": "Solve problems on perimeter"
-  },
-  {
-   "key": "g8-ch02-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "පරිමිතිය 30 cm වන සමද්විපාද ත්‍රිකෝණයක පාදම 10 cm නම් සමාන පාදයක දිග කීයද?",
-   "promptEn": "An isosceles triangle has perimeter 30 cm and base 10 cm. How long is each equal side?",
-   "options": [
-    "10 cm",
-    "20 cm",
-    "15 cm",
-    "5 cm"
-   ],
-   "optionsEn": [
-    "10 cm",
-    "20 cm",
-    "15 cm",
-    "5 cm"
-   ],
-   "correct": 0,
-   "explanation": "(30 − 10) ÷ 2 = 10 cm.",
-   "explanationEn": "(30 − 10) ÷ 2 = 10 cm.",
-   "learningOutcome": "Solve problems on perimeter"
-  },
-  {
-   "key": "g8-ch02-q13",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "පාදය 3 cm වන සමපාද ත්‍රිකෝණ 4 ක් එකට තබා පාදය 6 cm වන විශාල සමපාද ත්‍රිකෝණයක් සාදා ඇත. විශාල ත්‍රිකෝණයේ පරිමිතිය කීයද? (cm)",
-   "promptEn": "Four equilateral triangles with 3 cm sides form one large equilateral triangle with 6 cm sides. What is the large triangle's perimeter? (cm)",
-   "answer": "18",
-   "explanation": "3 × 6 = 18 cm.",
-   "explanationEn": "3 × 6 = 18 cm.",
-   "learningOutcome": "Find perimeters of composite figures"
-  },
-  {
-   "key": "g8-ch02-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "සමාන සමචතුරස්‍ර 4 ක් 2 × 2 ලෙස තැබූ විට ලැබෙන රූපයේ පරිමිතිය, ඒවා පේළියකට තැබූ විට ලැබෙන රූපයේ පරිමිතියට වඩා අඩු ය.",
-   "promptEn": "Four equal squares arranged 2 × 2 make a smaller perimeter than the same squares in a row.",
-   "correct": 0,
-   "explanation": "පාදය a නම් 2 × 2 රූපය 8a, පේළිය 10a.",
-   "explanationEn": "With side a, the 2 × 2 block has perimeter 8a and the row has 10a.",
-   "learningOutcome": "Compare perimeters of composite figures"
-  },
-  {
-   "key": "g8-ch02-q15",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පරිමිතිය මනින ඒකකයක් කුමක්ද?",
-   "promptEn": "Which is a unit for perimeter?",
-   "options": [
-    "cm",
-    "cm²",
-    "cm³",
-    "kg"
-   ],
-   "optionsEn": [
-    "cm",
-    "cm²",
-    "cm³",
-    "kg"
-   ],
-   "correct": 0,
-   "explanation": "පරිමිතිය දිගක් නිසා cm, m වැනි දිග ඒකකවලින් මනී.",
-   "explanationEn": "Perimeter is a length, so it is measured in units like cm or m.",
-   "learningOutcome": "Find perimeters of plane figures"
-  }
- ]
+    "number": 2,
+    "part": 1,
+    "title": "පරිමිතිය",
+    "titleEn": "Perimeter",
+    "outcomes": [
+        "සමපාද ත්‍රිකෝණ, සමද්විපාද ත්‍රිකෝණ, සමචතුරස්‍ර හා ඍජුකෝණාස්‍රවලින් සැදි සංයුක්ත තල රූපවල පරිමිතිය ගණනය කිරීම",
+        "සංයුක්ත තල රූපවල පරිමිතිය ආශ්‍රිත ගැටලු විසඳීම"
+    ],
+    "outcomesEn": [
+        "Calculate the perimeters of composite rectilinear figures made of equilateral and isosceles triangles, squares and rectangles",
+        "Solve problems involving the perimeters of composite rectilinear figures"
+    ],
+    "questions": [
+        {
+            "key": "g8-ch02-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "පාදය 6 cm වන සමචතුරස්‍රයක පරිමිතිය කීයද? (cm)",
+            "promptEn": "What is the perimeter of a square with 6 cm sides? (cm)",
+            "answer": "24",
+            "explanation": "4 × 6 = 24 cm.",
+            "explanationEn": "4 × 6 = 24 cm.",
+            "learningOutcome": "Find perimeters of plane figures"
+        },
+        {
+            "key": "g8-ch02-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "පාද 7 cm, 7 cm හා 4 cm වන සමද්විපාද ත්‍රිකෝණයක පරිමිතිය කීයද? (cm)",
+            "promptEn": "An isosceles triangle has sides 7 cm, 7 cm and 4 cm. What is its perimeter? (cm)",
+            "answer": "18",
+            "explanation": "7 + 7 + 4 = 18 cm.",
+            "explanationEn": "7 + 7 + 4 = 18 cm.",
+            "learningOutcome": "Find perimeters of plane figures"
+        },
+        {
+            "key": "g8-ch02-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "පාදය 5 cm වන සමචතුරස්‍රයක එක් පාදයක් මත, පාදය 5 cm වන සමපාද ත්‍රිකෝණයක් තබා සංයුක්ත රූපයක් සාදා ඇත. එහි පරිමිතිය කීයද? (cm)",
+            "promptEn": "An equilateral triangle with 5 cm sides is placed on one side of a 5 cm square. What is the perimeter of the composite figure? (cm)",
+            "answer": "25",
+            "explanation": "හවුල් පාදය පරිමිතියට නොගැනේ. සමචතුරස්‍රයේ පාද 3 + ත්‍රිකෝණයේ පාද 2 = 5 × 5 = 25 cm.",
+            "explanationEn": "The shared side is not on the outside. 3 square sides + 2 triangle sides = 5 × 5 = 25 cm.",
+            "learningOutcome": "Find perimeters of composite figures"
+        },
+        {
+            "key": "g8-ch02-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "8 cm × 4 cm ඍජුකෝණාස්‍ර දෙකක් දිගින් දිගට (8 cm පාද එකට) තබා සාදන රූපයේ පරිමිතිය කීයද? (cm)",
+            "promptEn": "Two 8 cm × 4 cm rectangles are placed with their 8 cm sides together. What is the perimeter of the new figure? (cm)",
+            "answer": "32",
+            "explanation": "නව රූපය 8 cm × 8 cm. පරිමිතිය 4 × 8 = 32 cm.",
+            "explanationEn": "The new figure is 8 cm × 8 cm, so its perimeter is 4 × 8 = 32 cm.",
+            "learningOutcome": "Find perimeters of composite figures"
+        },
+        {
+            "key": "g8-ch02-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "8 cm × 4 cm ඍජුකෝණාස්‍ර දෙකක් කෙටි පාද (4 cm) එකට තබා සාදන රූපයේ පරිමිතිය කීයද? (cm)",
+            "promptEn": "Two 8 cm × 4 cm rectangles are placed with their 4 cm sides together. What is the perimeter of the new figure? (cm)",
+            "answer": "40",
+            "explanation": "නව රූපය 16 cm × 4 cm. පරිමිතිය 2(16 + 4) = 40 cm.",
+            "explanationEn": "The new figure is 16 cm × 4 cm, so its perimeter is 2(16 + 4) = 40 cm.",
+            "learningOutcome": "Find perimeters of composite figures"
+        },
+        {
+            "key": "g8-ch02-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "පාදය 4 cm වන සමචතුරස්‍ර 3 ක් පේළියකට (පාද එකට) තබා ඇත. සංයුක්ත රූපයේ පරිමිතිය කීයද? (cm)",
+            "promptEn": "Three 4 cm squares are placed in a row, sharing sides. What is the perimeter of the composite figure? (cm)",
+            "answer": "32",
+            "explanation": "රූපය 12 cm × 4 cm. පරිමිතිය 2(12 + 4) = 32 cm.",
+            "explanationEn": "The figure is 12 cm × 4 cm, so its perimeter is 2(12 + 4) = 32 cm.",
+            "learningOutcome": "Find perimeters of composite figures"
+        },
+        {
+            "key": "g8-ch02-q07",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "සංයුක්ත රූපයක පරිමිතිය සෙවීමේදී රූප දෙකට පොදු පාදය එකතු නොකරයි.",
+            "promptEn": "When finding the perimeter of a composite figure, a side shared by two shapes is not added.",
+            "correct": 0,
+            "explanation": "පොදු පාදය රූපයේ ඇතුළත ඇති නිසා මායිමේ නැත.",
+            "explanationEn": "A shared side is inside the figure, not on its boundary.",
+            "learningOutcome": "Find perimeters of composite figures"
+        },
+        {
+            "key": "g8-ch02-q08",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "රූප දෙකක් එකට එකතු කළ විට සංයුක්ත රූපයේ පරිමිතිය සෑම විටම රූප දෙකේ පරිමිතිවල එකතුවට සමාන වේ.",
+            "promptEn": "When two shapes are joined, the composite figure's perimeter always equals the sum of their perimeters.",
+            "correct": 1,
+            "explanation": "පොදු පාද ඉවත් වන නිසා පරිමිතිය අඩු වේ.",
+            "explanationEn": "Shared sides drop out, so the perimeter is less.",
+            "learningOutcome": "Find perimeters of composite figures"
+        },
+        {
+            "key": "g8-ch02-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 6 cm වන සමපාද ත්‍රිකෝණ දෙකක් එක් පාදයක් පොදුවන සේ එකට තබා ඇත. සංයුක්ත රූපයේ පරිමිතිය කීයද?",
+            "promptEn": "Two equilateral triangles with 6 cm sides share one side. What is the perimeter of the composite figure?",
+            "options": [
+                "24 cm",
+                "36 cm",
+                "30 cm",
+                "18 cm"
+            ],
+            "optionsEn": [
+                "24 cm",
+                "36 cm",
+                "30 cm",
+                "18 cm"
+            ],
+            "correct": 0,
+            "explanation": "පිටත පාද 4 කි: 4 × 6 = 24 cm.",
+            "explanationEn": "There are 4 outside sides: 4 × 6 = 24 cm.",
+            "learningOutcome": "Find perimeters of composite figures"
+        },
+        {
+            "key": "g8-ch02-q10",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "10 m × 6 m ඍජුකෝණාස්‍රාකාර බිමක එක් කෙටි පැත්තක් මත පාද 6 m සමපාද ත්‍රිකෝණාකාර කොටසක් එකතු කර ඇත. මුළු බිම වටා වැටේ දිග කීයද? (m)",
+            "promptEn": "An equilateral triangular piece with 6 m sides is added on a short side of a 10 m × 6 m rectangular plot. How long is the fence around the whole plot? (m)",
+            "answer": "38",
+            "explanation": "10 + 6 + 10 + 6 + 6 = 38 m (පොදු 6 m පැත්ත හැර).",
+            "explanationEn": "10 + 10 + 6 (other short side) + 6 + 6 (triangle sides) = 38 m.",
+            "learningOutcome": "Solve problems on perimeter"
+        },
+        {
+            "key": "g8-ch02-q11",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "පරිමිතිය 36 cm වන සමචතුරස්‍රයක පාදයක දිග කීයද? (cm)",
+            "promptEn": "A square has a perimeter of 36 cm. How long is one side? (cm)",
+            "answer": "9",
+            "explanation": "36 ÷ 4 = 9 cm.",
+            "explanationEn": "36 ÷ 4 = 9 cm.",
+            "learningOutcome": "Solve problems on perimeter"
+        },
+        {
+            "key": "g8-ch02-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "පරිමිතිය 30 cm වන සමද්විපාද ත්‍රිකෝණයක පාදම 10 cm නම් සමාන පාදයක දිග කීයද?",
+            "promptEn": "An isosceles triangle has perimeter 30 cm and base 10 cm. How long is each equal side?",
+            "options": [
+                "10 cm",
+                "20 cm",
+                "15 cm",
+                "5 cm"
+            ],
+            "optionsEn": [
+                "10 cm",
+                "20 cm",
+                "15 cm",
+                "5 cm"
+            ],
+            "correct": 0,
+            "explanation": "(30 − 10) ÷ 2 = 10 cm.",
+            "explanationEn": "(30 − 10) ÷ 2 = 10 cm.",
+            "learningOutcome": "Solve problems on perimeter"
+        },
+        {
+            "key": "g8-ch02-q13",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "පාදය 3 cm වන සමපාද ත්‍රිකෝණ 4 ක් එකට තබා පාදය 6 cm වන විශාල සමපාද ත්‍රිකෝණයක් සාදා ඇත. විශාල ත්‍රිකෝණයේ පරිමිතිය කීයද? (cm)",
+            "promptEn": "Four equilateral triangles with 3 cm sides form one large equilateral triangle with 6 cm sides. What is the large triangle's perimeter? (cm)",
+            "answer": "18",
+            "explanation": "3 × 6 = 18 cm.",
+            "explanationEn": "3 × 6 = 18 cm.",
+            "learningOutcome": "Find perimeters of composite figures"
+        },
+        {
+            "key": "g8-ch02-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "සමාන සමචතුරස්‍ර 4 ක් 2 × 2 ලෙස තැබූ විට ලැබෙන රූපයේ පරිමිතිය, ඒවා පේළියකට තැබූ විට ලැබෙන රූපයේ පරිමිතියට වඩා අඩු ය.",
+            "promptEn": "Four equal squares arranged 2 × 2 make a smaller perimeter than the same squares in a row.",
+            "correct": 0,
+            "explanation": "පාදය a නම් 2 × 2 රූපය 8a, පේළිය 10a.",
+            "explanationEn": "With side a, the 2 × 2 block has perimeter 8a and the row has 10a.",
+            "learningOutcome": "Compare perimeters of composite figures"
+        },
+        {
+            "key": "g8-ch02-q15",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පරිමිතිය මනින ඒකකයක් කුමක්ද?",
+            "promptEn": "Which is a unit for perimeter?",
+            "options": [
+                "cm",
+                "cm²",
+                "cm³",
+                "kg"
+            ],
+            "optionsEn": [
+                "cm",
+                "cm²",
+                "cm³",
+                "kg"
+            ],
+            "correct": 0,
+            "explanation": "පරිමිතිය දිගක් නිසා cm, m වැනි දිග ඒකකවලින් මනී.",
+            "explanationEn": "Perimeter is a length, so it is measured in units like cm or m.",
+            "learningOutcome": "Find perimeters of plane figures"
+        },
+        {
+            "key": "g8-ch02-g001",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 19 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 19 cm",
+            "options": [
+                "58 cm",
+                "55 cm",
+                "57 cm",
+                "67 cm"
+            ],
+            "optionsEn": [
+                "58 cm",
+                "55 cm",
+                "57 cm",
+                "67 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 57 cm",
+            "explanationEn": "Correct answer: 57 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g002",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 13 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 13 cm",
+            "options": [
+                "40 cm",
+                "39 cm",
+                "37 cm",
+                "49 cm"
+            ],
+            "optionsEn": [
+                "40 cm",
+                "39 cm",
+                "37 cm",
+                "49 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 39 cm",
+            "explanationEn": "Correct answer: 39 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g003",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "16 cm × 4 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 16 cm × 4 cm rectangle",
+            "options": [
+                "41 cm",
+                "38 cm",
+                "50 cm",
+                "40 cm"
+            ],
+            "optionsEn": [
+                "41 cm",
+                "38 cm",
+                "50 cm",
+                "40 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 40 cm",
+            "explanationEn": "Correct answer: 40 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g004",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 cm × 13 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 10 cm × 13 cm rectangle",
+            "options": [
+                "47 cm",
+                "46 cm",
+                "56 cm",
+                "44 cm"
+            ],
+            "optionsEn": [
+                "47 cm",
+                "46 cm",
+                "56 cm",
+                "44 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 46 cm",
+            "explanationEn": "Correct answer: 46 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g005",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 12 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 12 cm",
+            "options": [
+                "34 cm",
+                "36 cm",
+                "46 cm",
+                "37 cm"
+            ],
+            "optionsEn": [
+                "34 cm",
+                "36 cm",
+                "46 cm",
+                "37 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 36 cm",
+            "explanationEn": "Correct answer: 36 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g006",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 20 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 20 cm",
+            "options": [
+                "70 cm",
+                "60 cm",
+                "58 cm",
+                "61 cm"
+            ],
+            "optionsEn": [
+                "70 cm",
+                "60 cm",
+                "58 cm",
+                "61 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 60 cm",
+            "explanationEn": "Correct answer: 60 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g007",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "13 cm × 6 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 13 cm × 6 cm rectangle",
+            "options": [
+                "39 cm",
+                "38 cm",
+                "36 cm",
+                "48 cm"
+            ],
+            "optionsEn": [
+                "39 cm",
+                "38 cm",
+                "36 cm",
+                "48 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 38 cm",
+            "explanationEn": "Correct answer: 38 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g008",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 cm × 2 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 6 cm × 2 cm rectangle",
+            "options": [
+                "17 cm",
+                "16 cm",
+                "14 cm",
+                "19 cm"
+            ],
+            "optionsEn": [
+                "17 cm",
+                "16 cm",
+                "14 cm",
+                "19 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 16 cm",
+            "explanationEn": "Correct answer: 16 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g009",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 cm × 3 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 8 cm × 3 cm rectangle",
+            "options": [
+                "23 cm",
+                "20 cm",
+                "32 cm",
+                "22 cm"
+            ],
+            "optionsEn": [
+                "23 cm",
+                "20 cm",
+                "32 cm",
+                "22 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 22 cm",
+            "explanationEn": "Correct answer: 22 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g010",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11 cm × 8 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 11 cm × 8 cm rectangle",
+            "options": [
+                "36 cm",
+                "38 cm",
+                "48 cm",
+                "39 cm"
+            ],
+            "optionsEn": [
+                "36 cm",
+                "38 cm",
+                "48 cm",
+                "39 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 38 cm",
+            "explanationEn": "Correct answer: 38 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g011",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 5 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 5 cm",
+            "options": [
+                "18 cm",
+                "16 cm",
+                "13 cm",
+                "15 cm"
+            ],
+            "optionsEn": [
+                "18 cm",
+                "16 cm",
+                "13 cm",
+                "15 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 15 cm",
+            "explanationEn": "Correct answer: 15 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g012",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 8 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 8 cm",
+            "options": [
+                "34 cm",
+                "22 cm",
+                "25 cm",
+                "24 cm"
+            ],
+            "optionsEn": [
+                "34 cm",
+                "22 cm",
+                "25 cm",
+                "24 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 24 cm",
+            "explanationEn": "Correct answer: 24 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g013",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "20 cm × 3 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 20 cm × 3 cm rectangle",
+            "options": [
+                "44 cm",
+                "46 cm",
+                "47 cm",
+                "56 cm"
+            ],
+            "optionsEn": [
+                "44 cm",
+                "46 cm",
+                "47 cm",
+                "56 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 46 cm",
+            "explanationEn": "Correct answer: 46 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g014",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 cm × 3 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 10 cm × 3 cm rectangle",
+            "options": [
+                "27 cm",
+                "26 cm",
+                "36 cm",
+                "24 cm"
+            ],
+            "optionsEn": [
+                "27 cm",
+                "26 cm",
+                "36 cm",
+                "24 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 26 cm",
+            "explanationEn": "Correct answer: 26 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g015",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "13 cm × 4 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 13 cm × 4 cm rectangle",
+            "options": [
+                "35 cm",
+                "34 cm",
+                "32 cm",
+                "44 cm"
+            ],
+            "optionsEn": [
+                "35 cm",
+                "34 cm",
+                "32 cm",
+                "44 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 34 cm",
+            "explanationEn": "Correct answer: 34 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g016",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 7 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 7 cm",
+            "options": [
+                "21 cm",
+                "31 cm",
+                "19 cm",
+                "22 cm"
+            ],
+            "optionsEn": [
+                "21 cm",
+                "31 cm",
+                "19 cm",
+                "22 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 21 cm",
+            "explanationEn": "Correct answer: 21 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g017",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 cm × 9 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 8 cm × 9 cm rectangle",
+            "options": [
+                "34 cm",
+                "32 cm",
+                "35 cm",
+                "44 cm"
+            ],
+            "optionsEn": [
+                "34 cm",
+                "32 cm",
+                "35 cm",
+                "44 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 34 cm",
+            "explanationEn": "Correct answer: 34 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g018",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 cm × 3 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 12 cm × 3 cm rectangle",
+            "options": [
+                "40 cm",
+                "30 cm",
+                "28 cm",
+                "31 cm"
+            ],
+            "optionsEn": [
+                "40 cm",
+                "30 cm",
+                "28 cm",
+                "31 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 30 cm",
+            "explanationEn": "Correct answer: 30 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g019",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 9 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 9 cm",
+            "options": [
+                "25 cm",
+                "37 cm",
+                "28 cm",
+                "27 cm"
+            ],
+            "optionsEn": [
+                "25 cm",
+                "37 cm",
+                "28 cm",
+                "27 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 27 cm",
+            "explanationEn": "Correct answer: 27 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g020",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "19 cm × 10 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 19 cm × 10 cm rectangle",
+            "options": [
+                "58 cm",
+                "68 cm",
+                "56 cm",
+                "59 cm"
+            ],
+            "optionsEn": [
+                "58 cm",
+                "68 cm",
+                "56 cm",
+                "59 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 58 cm",
+            "explanationEn": "Correct answer: 58 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g021",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 18 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 18 cm",
+            "options": [
+                "64 cm",
+                "52 cm",
+                "54 cm",
+                "55 cm"
+            ],
+            "optionsEn": [
+                "64 cm",
+                "52 cm",
+                "54 cm",
+                "55 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 54 cm",
+            "explanationEn": "Correct answer: 54 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g022",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 15 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 15 cm",
+            "options": [
+                "46 cm",
+                "43 cm",
+                "55 cm",
+                "45 cm"
+            ],
+            "optionsEn": [
+                "46 cm",
+                "43 cm",
+                "55 cm",
+                "45 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 45 cm",
+            "explanationEn": "Correct answer: 45 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g023",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 14 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 14 cm",
+            "options": [
+                "40 cm",
+                "52 cm",
+                "43 cm",
+                "42 cm"
+            ],
+            "optionsEn": [
+                "40 cm",
+                "52 cm",
+                "43 cm",
+                "42 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 42 cm",
+            "explanationEn": "Correct answer: 42 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g024",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11 cm × 3 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 11 cm × 3 cm rectangle",
+            "options": [
+                "26 cm",
+                "28 cm",
+                "29 cm",
+                "38 cm"
+            ],
+            "optionsEn": [
+                "26 cm",
+                "28 cm",
+                "29 cm",
+                "38 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 28 cm",
+            "explanationEn": "Correct answer: 28 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g025",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 cm × 8 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 4 cm × 8 cm rectangle",
+            "options": [
+                "34 cm",
+                "25 cm",
+                "22 cm",
+                "24 cm"
+            ],
+            "optionsEn": [
+                "34 cm",
+                "25 cm",
+                "22 cm",
+                "24 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 24 cm",
+            "explanationEn": "Correct answer: 24 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g026",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "14 cm × 6 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 14 cm × 6 cm rectangle",
+            "options": [
+                "50 cm",
+                "38 cm",
+                "41 cm",
+                "40 cm"
+            ],
+            "optionsEn": [
+                "50 cm",
+                "38 cm",
+                "41 cm",
+                "40 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 40 cm",
+            "explanationEn": "Correct answer: 40 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g027",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 6 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 6 cm",
+            "options": [
+                "21 cm",
+                "18 cm",
+                "16 cm",
+                "19 cm"
+            ],
+            "optionsEn": [
+                "21 cm",
+                "18 cm",
+                "16 cm",
+                "19 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 18 cm",
+            "explanationEn": "Correct answer: 18 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g028",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 cm × 7 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 5 cm × 7 cm rectangle",
+            "options": [
+                "24 cm",
+                "22 cm",
+                "25 cm",
+                "34 cm"
+            ],
+            "optionsEn": [
+                "24 cm",
+                "22 cm",
+                "25 cm",
+                "34 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 24 cm",
+            "explanationEn": "Correct answer: 24 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g029",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 10 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 10 cm",
+            "options": [
+                "40 cm",
+                "28 cm",
+                "30 cm",
+                "31 cm"
+            ],
+            "optionsEn": [
+                "40 cm",
+                "28 cm",
+                "30 cm",
+                "31 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 30 cm",
+            "explanationEn": "Correct answer: 30 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g030",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "17 cm × 7 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 17 cm × 7 cm rectangle",
+            "options": [
+                "49 cm",
+                "58 cm",
+                "46 cm",
+                "48 cm"
+            ],
+            "optionsEn": [
+                "49 cm",
+                "58 cm",
+                "46 cm",
+                "48 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 48 cm",
+            "explanationEn": "Correct answer: 48 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g031",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "19 cm × 6 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 19 cm × 6 cm rectangle",
+            "options": [
+                "60 cm",
+                "51 cm",
+                "48 cm",
+                "50 cm"
+            ],
+            "optionsEn": [
+                "60 cm",
+                "51 cm",
+                "48 cm",
+                "50 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 50 cm",
+            "explanationEn": "Correct answer: 50 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g032",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "17 cm × 15 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 17 cm × 15 cm rectangle",
+            "options": [
+                "74 cm",
+                "65 cm",
+                "62 cm",
+                "64 cm"
+            ],
+            "optionsEn": [
+                "74 cm",
+                "65 cm",
+                "62 cm",
+                "64 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 64 cm",
+            "explanationEn": "Correct answer: 64 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g033",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 cm × 10 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 12 cm × 10 cm rectangle",
+            "options": [
+                "42 cm",
+                "44 cm",
+                "54 cm",
+                "45 cm"
+            ],
+            "optionsEn": [
+                "42 cm",
+                "44 cm",
+                "54 cm",
+                "45 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 44 cm",
+            "explanationEn": "Correct answer: 44 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g034",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 3 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 3 cm",
+            "options": [
+                "10 cm",
+                "12 cm",
+                "9 cm",
+                "7 cm"
+            ],
+            "optionsEn": [
+                "10 cm",
+                "12 cm",
+                "9 cm",
+                "7 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9 cm",
+            "explanationEn": "Correct answer: 9 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g035",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 16 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 16 cm",
+            "options": [
+                "49 cm",
+                "58 cm",
+                "48 cm",
+                "46 cm"
+            ],
+            "optionsEn": [
+                "49 cm",
+                "58 cm",
+                "48 cm",
+                "46 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 48 cm",
+            "explanationEn": "Correct answer: 48 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g036",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 cm × 9 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 5 cm × 9 cm rectangle",
+            "options": [
+                "26 cm",
+                "28 cm",
+                "29 cm",
+                "38 cm"
+            ],
+            "optionsEn": [
+                "26 cm",
+                "28 cm",
+                "29 cm",
+                "38 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 28 cm",
+            "explanationEn": "Correct answer: 28 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g037",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 cm × 12 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 5 cm × 12 cm rectangle",
+            "options": [
+                "32 cm",
+                "44 cm",
+                "35 cm",
+                "34 cm"
+            ],
+            "optionsEn": [
+                "32 cm",
+                "44 cm",
+                "35 cm",
+                "34 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 34 cm",
+            "explanationEn": "Correct answer: 34 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g038",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 cm × 15 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 4 cm × 15 cm rectangle",
+            "options": [
+                "48 cm",
+                "39 cm",
+                "36 cm",
+                "38 cm"
+            ],
+            "optionsEn": [
+                "48 cm",
+                "39 cm",
+                "36 cm",
+                "38 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 38 cm",
+            "explanationEn": "Correct answer: 38 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g039",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 cm × 7 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 7 cm × 7 cm rectangle",
+            "options": [
+                "29 cm",
+                "28 cm",
+                "26 cm",
+                "38 cm"
+            ],
+            "optionsEn": [
+                "29 cm",
+                "28 cm",
+                "26 cm",
+                "38 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 28 cm",
+            "explanationEn": "Correct answer: 28 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g040",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 cm × 8 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 12 cm × 8 cm rectangle",
+            "options": [
+                "41 cm",
+                "50 cm",
+                "38 cm",
+                "40 cm"
+            ],
+            "optionsEn": [
+                "41 cm",
+                "50 cm",
+                "38 cm",
+                "40 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 40 cm",
+            "explanationEn": "Correct answer: 40 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g041",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 cm × 6 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 10 cm × 6 cm rectangle",
+            "options": [
+                "42 cm",
+                "33 cm",
+                "30 cm",
+                "32 cm"
+            ],
+            "optionsEn": [
+                "42 cm",
+                "33 cm",
+                "30 cm",
+                "32 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 32 cm",
+            "explanationEn": "Correct answer: 32 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g042",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "16 cm × 15 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 16 cm × 15 cm rectangle",
+            "options": [
+                "62 cm",
+                "60 cm",
+                "72 cm",
+                "63 cm"
+            ],
+            "optionsEn": [
+                "62 cm",
+                "60 cm",
+                "72 cm",
+                "63 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 62 cm",
+            "explanationEn": "Correct answer: 62 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g043",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 cm × 9 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 4 cm × 9 cm rectangle",
+            "options": [
+                "24 cm",
+                "27 cm",
+                "26 cm",
+                "36 cm"
+            ],
+            "optionsEn": [
+                "24 cm",
+                "27 cm",
+                "26 cm",
+                "36 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 26 cm",
+            "explanationEn": "Correct answer: 26 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g044",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 11 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 11 cm",
+            "options": [
+                "34 cm",
+                "43 cm",
+                "31 cm",
+                "33 cm"
+            ],
+            "optionsEn": [
+                "34 cm",
+                "43 cm",
+                "31 cm",
+                "33 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 33 cm",
+            "explanationEn": "Correct answer: 33 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g045",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "18 cm × 3 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 18 cm × 3 cm rectangle",
+            "options": [
+                "40 cm",
+                "42 cm",
+                "52 cm",
+                "43 cm"
+            ],
+            "optionsEn": [
+                "40 cm",
+                "42 cm",
+                "52 cm",
+                "43 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 42 cm",
+            "explanationEn": "Correct answer: 42 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g046",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11 cm × 7 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 11 cm × 7 cm rectangle",
+            "options": [
+                "37 cm",
+                "34 cm",
+                "36 cm",
+                "46 cm"
+            ],
+            "optionsEn": [
+                "37 cm",
+                "34 cm",
+                "36 cm",
+                "46 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 36 cm",
+            "explanationEn": "Correct answer: 36 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g047",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 4 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 4 cm",
+            "options": [
+                "15 cm",
+                "13 cm",
+                "12 cm",
+                "10 cm"
+            ],
+            "optionsEn": [
+                "15 cm",
+                "13 cm",
+                "12 cm",
+                "10 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 12 cm",
+            "explanationEn": "Correct answer: 12 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g048",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "19 cm × 15 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 19 cm × 15 cm rectangle",
+            "options": [
+                "69 cm",
+                "68 cm",
+                "78 cm",
+                "66 cm"
+            ],
+            "optionsEn": [
+                "69 cm",
+                "68 cm",
+                "78 cm",
+                "66 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 68 cm",
+            "explanationEn": "Correct answer: 68 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g049",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "19 cm × 3 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 19 cm × 3 cm rectangle",
+            "options": [
+                "54 cm",
+                "45 cm",
+                "44 cm",
+                "42 cm"
+            ],
+            "optionsEn": [
+                "54 cm",
+                "45 cm",
+                "44 cm",
+                "42 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 44 cm",
+            "explanationEn": "Correct answer: 44 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g050",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 cm × 10 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 5 cm × 10 cm rectangle",
+            "options": [
+                "31 cm",
+                "30 cm",
+                "40 cm",
+                "28 cm"
+            ],
+            "optionsEn": [
+                "31 cm",
+                "30 cm",
+                "40 cm",
+                "28 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 30 cm",
+            "explanationEn": "Correct answer: 30 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g051",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 cm × 12 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 7 cm × 12 cm rectangle",
+            "options": [
+                "38 cm",
+                "48 cm",
+                "36 cm",
+                "39 cm"
+            ],
+            "optionsEn": [
+                "38 cm",
+                "48 cm",
+                "36 cm",
+                "39 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 38 cm",
+            "explanationEn": "Correct answer: 38 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g052",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 cm × 13 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 8 cm × 13 cm rectangle",
+            "options": [
+                "42 cm",
+                "43 cm",
+                "40 cm",
+                "52 cm"
+            ],
+            "optionsEn": [
+                "42 cm",
+                "43 cm",
+                "40 cm",
+                "52 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 42 cm",
+            "explanationEn": "Correct answer: 42 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g053",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 cm × 8 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 3 cm × 8 cm rectangle",
+            "options": [
+                "22 cm",
+                "23 cm",
+                "32 cm",
+                "20 cm"
+            ],
+            "optionsEn": [
+                "22 cm",
+                "23 cm",
+                "32 cm",
+                "20 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 22 cm",
+            "explanationEn": "Correct answer: 22 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g054",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "13 cm × 8 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 13 cm × 8 cm rectangle",
+            "options": [
+                "52 cm",
+                "40 cm",
+                "42 cm",
+                "43 cm"
+            ],
+            "optionsEn": [
+                "52 cm",
+                "40 cm",
+                "42 cm",
+                "43 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 42 cm",
+            "explanationEn": "Correct answer: 42 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g055",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 cm × 2 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 4 cm × 2 cm rectangle",
+            "options": [
+                "13 cm",
+                "10 cm",
+                "12 cm",
+                "15 cm"
+            ],
+            "optionsEn": [
+                "13 cm",
+                "10 cm",
+                "12 cm",
+                "15 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 12 cm",
+            "explanationEn": "Correct answer: 12 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g056",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 cm × 9 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 6 cm × 9 cm rectangle",
+            "options": [
+                "31 cm",
+                "28 cm",
+                "30 cm",
+                "40 cm"
+            ],
+            "optionsEn": [
+                "31 cm",
+                "28 cm",
+                "30 cm",
+                "40 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 30 cm",
+            "explanationEn": "Correct answer: 30 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g057",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11 cm × 9 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 11 cm × 9 cm rectangle",
+            "options": [
+                "41 cm",
+                "38 cm",
+                "40 cm",
+                "50 cm"
+            ],
+            "optionsEn": [
+                "41 cm",
+                "38 cm",
+                "40 cm",
+                "50 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 40 cm",
+            "explanationEn": "Correct answer: 40 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g058",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 cm × 14 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 8 cm × 14 cm rectangle",
+            "options": [
+                "42 cm",
+                "45 cm",
+                "54 cm",
+                "44 cm"
+            ],
+            "optionsEn": [
+                "42 cm",
+                "45 cm",
+                "54 cm",
+                "44 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 44 cm",
+            "explanationEn": "Correct answer: 44 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g059",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 cm × 5 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 3 cm × 5 cm rectangle",
+            "options": [
+                "16 cm",
+                "19 cm",
+                "17 cm",
+                "14 cm"
+            ],
+            "optionsEn": [
+                "16 cm",
+                "19 cm",
+                "17 cm",
+                "14 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 16 cm",
+            "explanationEn": "Correct answer: 16 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g060",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 17 cm සමපාද ත්‍රිකෝණයේ පරිමිතිය",
+            "promptEn": "Perimeter of an equilateral triangle, side 17 cm",
+            "options": [
+                "61 cm",
+                "52 cm",
+                "51 cm",
+                "49 cm"
+            ],
+            "optionsEn": [
+                "61 cm",
+                "52 cm",
+                "51 cm",
+                "49 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 51 cm",
+            "explanationEn": "Correct answer: 51 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g061",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "14 cm × 5 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 14 cm × 5 cm rectangle",
+            "options": [
+                "39 cm",
+                "36 cm",
+                "38 cm",
+                "48 cm"
+            ],
+            "optionsEn": [
+                "39 cm",
+                "36 cm",
+                "38 cm",
+                "48 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 38 cm",
+            "explanationEn": "Correct answer: 38 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g062",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11 cm × 10 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 11 cm × 10 cm rectangle",
+            "options": [
+                "43 cm",
+                "52 cm",
+                "40 cm",
+                "42 cm"
+            ],
+            "optionsEn": [
+                "43 cm",
+                "52 cm",
+                "40 cm",
+                "42 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 42 cm",
+            "explanationEn": "Correct answer: 42 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g063",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 cm × 6 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 12 cm × 6 cm rectangle",
+            "options": [
+                "46 cm",
+                "34 cm",
+                "36 cm",
+                "37 cm"
+            ],
+            "optionsEn": [
+                "46 cm",
+                "34 cm",
+                "36 cm",
+                "37 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 36 cm",
+            "explanationEn": "Correct answer: 36 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g064",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11 cm × 12 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 11 cm × 12 cm rectangle",
+            "options": [
+                "56 cm",
+                "46 cm",
+                "44 cm",
+                "47 cm"
+            ],
+            "optionsEn": [
+                "56 cm",
+                "46 cm",
+                "44 cm",
+                "47 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 46 cm",
+            "explanationEn": "Correct answer: 46 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g065",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "13 cm × 13 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 13 cm × 13 cm rectangle",
+            "options": [
+                "50 cm",
+                "52 cm",
+                "53 cm",
+                "62 cm"
+            ],
+            "optionsEn": [
+                "50 cm",
+                "52 cm",
+                "53 cm",
+                "62 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 52 cm",
+            "explanationEn": "Correct answer: 52 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g066",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11 cm × 11 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 11 cm × 11 cm rectangle",
+            "options": [
+                "45 cm",
+                "44 cm",
+                "42 cm",
+                "54 cm"
+            ],
+            "optionsEn": [
+                "45 cm",
+                "44 cm",
+                "42 cm",
+                "54 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 44 cm",
+            "explanationEn": "Correct answer: 44 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g067",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 cm × 10 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 8 cm × 10 cm rectangle",
+            "options": [
+                "37 cm",
+                "34 cm",
+                "46 cm",
+                "36 cm"
+            ],
+            "optionsEn": [
+                "37 cm",
+                "34 cm",
+                "46 cm",
+                "36 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 36 cm",
+            "explanationEn": "Correct answer: 36 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g068",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 cm × 10 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 10 cm × 10 cm rectangle",
+            "options": [
+                "40 cm",
+                "41 cm",
+                "50 cm",
+                "38 cm"
+            ],
+            "optionsEn": [
+                "40 cm",
+                "41 cm",
+                "50 cm",
+                "38 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 40 cm",
+            "explanationEn": "Correct answer: 40 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g069",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "14 cm × 3 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 14 cm × 3 cm rectangle",
+            "options": [
+                "44 cm",
+                "35 cm",
+                "32 cm",
+                "34 cm"
+            ],
+            "optionsEn": [
+                "44 cm",
+                "35 cm",
+                "32 cm",
+                "34 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 34 cm",
+            "explanationEn": "Correct answer: 34 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g070",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "16 cm × 14 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 16 cm × 14 cm rectangle",
+            "options": [
+                "61 cm",
+                "60 cm",
+                "58 cm",
+                "70 cm"
+            ],
+            "optionsEn": [
+                "61 cm",
+                "60 cm",
+                "58 cm",
+                "70 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 60 cm",
+            "explanationEn": "Correct answer: 60 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g071",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "18 cm × 7 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 18 cm × 7 cm rectangle",
+            "options": [
+                "50 cm",
+                "60 cm",
+                "48 cm",
+                "51 cm"
+            ],
+            "optionsEn": [
+                "50 cm",
+                "60 cm",
+                "48 cm",
+                "51 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 50 cm",
+            "explanationEn": "Correct answer: 50 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g072",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 cm × 14 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 4 cm × 14 cm rectangle",
+            "options": [
+                "34 cm",
+                "36 cm",
+                "46 cm",
+                "37 cm"
+            ],
+            "optionsEn": [
+                "34 cm",
+                "36 cm",
+                "46 cm",
+                "37 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 36 cm",
+            "explanationEn": "Correct answer: 36 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g073",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 cm × 14 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 12 cm × 14 cm rectangle",
+            "options": [
+                "62 cm",
+                "53 cm",
+                "52 cm",
+                "50 cm"
+            ],
+            "optionsEn": [
+                "62 cm",
+                "53 cm",
+                "52 cm",
+                "50 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 52 cm",
+            "explanationEn": "Correct answer: 52 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g074",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "17 cm × 11 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 17 cm × 11 cm rectangle",
+            "options": [
+                "56 cm",
+                "57 cm",
+                "54 cm",
+                "66 cm"
+            ],
+            "optionsEn": [
+                "56 cm",
+                "57 cm",
+                "54 cm",
+                "66 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 56 cm",
+            "explanationEn": "Correct answer: 56 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g075",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15 cm × 9 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 15 cm × 9 cm rectangle",
+            "options": [
+                "58 cm",
+                "46 cm",
+                "49 cm",
+                "48 cm"
+            ],
+            "optionsEn": [
+                "58 cm",
+                "46 cm",
+                "49 cm",
+                "48 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 48 cm",
+            "explanationEn": "Correct answer: 48 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g076",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 cm × 2 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 5 cm × 2 cm rectangle",
+            "options": [
+                "14 cm",
+                "15 cm",
+                "17 cm",
+                "12 cm"
+            ],
+            "optionsEn": [
+                "14 cm",
+                "15 cm",
+                "17 cm",
+                "12 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 14 cm",
+            "explanationEn": "Correct answer: 14 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g077",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 cm × 15 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 3 cm × 15 cm rectangle",
+            "options": [
+                "46 cm",
+                "34 cm",
+                "37 cm",
+                "36 cm"
+            ],
+            "optionsEn": [
+                "46 cm",
+                "34 cm",
+                "37 cm",
+                "36 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 36 cm",
+            "explanationEn": "Correct answer: 36 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g078",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 cm × 14 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 10 cm × 14 cm rectangle",
+            "options": [
+                "48 cm",
+                "58 cm",
+                "46 cm",
+                "49 cm"
+            ],
+            "optionsEn": [
+                "48 cm",
+                "58 cm",
+                "46 cm",
+                "49 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 48 cm",
+            "explanationEn": "Correct answer: 48 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g079",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 cm × 8 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 8 cm × 8 cm rectangle",
+            "options": [
+                "30 cm",
+                "42 cm",
+                "32 cm",
+                "33 cm"
+            ],
+            "optionsEn": [
+                "30 cm",
+                "42 cm",
+                "32 cm",
+                "33 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 32 cm",
+            "explanationEn": "Correct answer: 32 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g080",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "13 cm × 5 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 13 cm × 5 cm rectangle",
+            "options": [
+                "36 cm",
+                "46 cm",
+                "37 cm",
+                "34 cm"
+            ],
+            "optionsEn": [
+                "36 cm",
+                "46 cm",
+                "37 cm",
+                "34 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 36 cm",
+            "explanationEn": "Correct answer: 36 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g081",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "20 cm × 15 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 20 cm × 15 cm rectangle",
+            "options": [
+                "80 cm",
+                "71 cm",
+                "70 cm",
+                "68 cm"
+            ],
+            "optionsEn": [
+                "80 cm",
+                "71 cm",
+                "70 cm",
+                "68 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 70 cm",
+            "explanationEn": "Correct answer: 70 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g082",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 cm × 4 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 10 cm × 4 cm rectangle",
+            "options": [
+                "26 cm",
+                "28 cm",
+                "38 cm",
+                "29 cm"
+            ],
+            "optionsEn": [
+                "26 cm",
+                "28 cm",
+                "38 cm",
+                "29 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 28 cm",
+            "explanationEn": "Correct answer: 28 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g083",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "13 cm × 15 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 13 cm × 15 cm rectangle",
+            "options": [
+                "54 cm",
+                "57 cm",
+                "56 cm",
+                "66 cm"
+            ],
+            "optionsEn": [
+                "54 cm",
+                "57 cm",
+                "56 cm",
+                "66 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 56 cm",
+            "explanationEn": "Correct answer: 56 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g084",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "14 cm × 14 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 14 cm × 14 cm rectangle",
+            "options": [
+                "66 cm",
+                "54 cm",
+                "57 cm",
+                "56 cm"
+            ],
+            "optionsEn": [
+                "66 cm",
+                "54 cm",
+                "57 cm",
+                "56 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 56 cm",
+            "explanationEn": "Correct answer: 56 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        },
+        {
+            "key": "g8-ch02-g085",
+            "generated": true,
+            "topic": "perimeter",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "13 cm × 9 cm සෘජුකෝණාස්‍රයේ පරිමිතිය",
+            "promptEn": "Perimeter of a 13 cm × 9 cm rectangle",
+            "options": [
+                "42 cm",
+                "54 cm",
+                "44 cm",
+                "45 cm"
+            ],
+            "optionsEn": [
+                "42 cm",
+                "54 cm",
+                "44 cm",
+                "45 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 44 cm",
+            "explanationEn": "Correct answer: 44 cm",
+            "learningOutcome": "Perimeter: practice (perimeter)"
+        }
+    ]
 }

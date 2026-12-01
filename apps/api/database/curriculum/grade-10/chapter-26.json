@@ -1,227 +1,752 @@
 {
- "number": 26,
- "part": 2,
- "title": "සංඛ්‍යාත ව්‍යාප්ති",
- "titleEn": "Frequency Distributions",
- "outcomes": [
-  "සමූහිත දත්තවල මධ්‍යන්‍යය සෙවීම"
- ],
- "outcomesEn": [
-  "Find the mean of grouped data"
- ],
- "questions": [
-  {
-   "key": "g10-ch26-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "10 − 20 පන්ති ප්‍රාන්තරයේ මධ්‍ය අගය කුමක්ද?",
-   "promptEn": "What is the mid-value of the class interval 10 − 20?",
-   "options": [
-    "15",
-    "10",
-    "20",
-    "30"
-   ],
-   "optionsEn": [
-    "15",
-    "10",
-    "20",
-    "30"
-   ],
-   "correct": 0,
-   "explanation": "(10 + 20) ÷ 2 = 15.",
-   "explanationEn": "(10 + 20) ÷ 2 = 15.",
-   "learningOutcome": "Find mid-values of classes"
-  },
-  {
-   "key": "g10-ch26-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "20 − 30 පන්ති ප්‍රාන්තරයේ මධ්‍ය අගය කීයද?",
-   "promptEn": "What is the mid-value of the class 20 − 30?",
-   "answer": "25",
-   "explanation": "(20 + 30) ÷ 2 = 25.",
-   "explanationEn": "(20 + 30) ÷ 2 = 25.",
-   "learningOutcome": "Find mid-values of classes"
-  },
-  {
-   "key": "g10-ch26-q03",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "0 − 10 පන්ති ප්‍රාන්තරයේ පන්ති පළල කීයද?",
-   "promptEn": "What is the width of the class 0 − 10?",
-   "answer": "10",
-   "explanation": "10 − 0 = 10.",
-   "explanationEn": "10 − 0 = 10.",
-   "learningOutcome": "Find class widths"
-  },
-  {
-   "key": "g10-ch26-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "මධ්‍ය අගයන් 5, 15, 25 හා සංඛ්‍යාත 2, 3, 5 නම් Σfx කීයද?",
-   "promptEn": "Mid-values 5, 15, 25 have frequencies 2, 3, 5. What is Σfx?",
-   "answer": "180",
-   "explanation": "10 + 45 + 125 = 180.",
-   "explanationEn": "10 + 45 + 125 = 180.",
-   "learningOutcome": "Find the mean of grouped data"
-  },
-  {
-   "key": "g10-ch26-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "මධ්‍ය අගයන් 5, 15, 25 හා සංඛ්‍යාත 2, 3, 5 නම් මධ්‍යන්‍යය කීයද?",
-   "promptEn": "Mid-values 5, 15, 25 have frequencies 2, 3, 5. What is the mean?",
-   "answer": "18",
-   "explanation": "Σfx ÷ Σf = 180 ÷ 10 = 18.",
-   "explanationEn": "Σfx ÷ Σf = 180 ÷ 10 = 18.",
-   "learningOutcome": "Find the mean of grouped data"
-  },
-  {
-   "key": "g10-ch26-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "පන්ති 0 − 10, 10 − 20, 20 − 30 සඳහා සංඛ්‍යාත 4, 10, 6 නම් මධ්‍යන්‍යය කීයද?",
-   "promptEn": "Classes 0 − 10, 10 − 20, 20 − 30 have frequencies 4, 10, 6. Find the mean.",
-   "answer": "16",
-   "explanation": "Σfx = 20 + 150 + 150 = 320. 320 ÷ 20 = 16.",
-   "explanationEn": "Σfx = 20 + 150 + 150 = 320; 320 ÷ 20 = 16.",
-   "learningOutcome": "Find the mean of grouped data"
-  },
-  {
-   "key": "g10-ch26-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "පන්ති 10 − 20, 20 − 30, 30 − 40 සඳහා සංඛ්‍යාත 5, 8, 7 නම් මධ්‍යන්‍යය කීයද?",
-   "promptEn": "Classes 10 − 20, 20 − 30, 30 − 40 have frequencies 5, 8, 7. Find the mean.",
-   "answer": "26",
-   "explanation": "Σfx = 75 + 200 + 245 = 520. 520 ÷ 20 = 26.",
-   "explanationEn": "Σfx = 75 + 200 + 245 = 520; 520 ÷ 20 = 26.",
-   "learningOutcome": "Find the mean of grouped data"
-  },
-  {
-   "key": "g10-ch26-q08",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "පන්ති 0 − 10, 10 − 20, 20 − 30 සඳහා සංඛ්‍යාත 4, 10, 6 නම් මාත පන්තියේ මධ්‍ය අගය කීයද?",
-   "promptEn": "Classes 0 − 10, 10 − 20, 20 − 30 have frequencies 4, 10, 6. What is the mid-value of the modal class?",
-   "answer": "15",
-   "explanation": "වැඩිම සංඛ්‍යාතය 10 → 10 − 20 → මධ්‍ය අගය 15.",
-   "explanationEn": "The highest frequency 10 is in 10 − 20, mid-value 15.",
-   "learningOutcome": "Identify the modal class"
-  },
-  {
-   "key": "g10-ch26-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "සමූහිත දත්තවල මධ්‍යන්‍යය සඳහා සූත්‍රය කුමක්ද?",
-   "promptEn": "What is the formula for the mean of grouped data?",
-   "options": [
-    "Σfx ÷ Σf",
-    "Σx ÷ Σf",
-    "Σf ÷ Σx",
-    "Σfx ÷ n²"
-   ],
-   "optionsEn": [
-    "Σfx ÷ Σf",
-    "Σx ÷ Σf",
-    "Σf ÷ Σx",
-    "Σfx ÷ n²"
-   ],
-   "correct": 0,
-   "explanation": "x = මධ්‍ය අගය, f = සංඛ්‍යාතය.",
-   "explanationEn": "x is the mid-value and f the frequency.",
-   "learningOutcome": "Find the mean of grouped data"
-  },
-  {
-   "key": "g10-ch26-q10",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "සමූහිත දත්තවල මධ්‍යන්‍යය ගණනයේදී පන්තියක් නියෝජනය කරන්නේ කුමන අගයෙන්ද?",
-   "promptEn": "When finding the mean of grouped data, which value represents each class?",
-   "options": [
-    "මධ්‍ය අගය",
-    "පහළ සීමාව",
-    "ඉහළ සීමාව",
-    "පන්ති පළල"
-   ],
-   "optionsEn": [
-    "The mid-value",
-    "The lower limit",
-    "The upper limit",
-    "The class width"
-   ],
-   "correct": 0,
-   "explanation": "මධ්‍ය අගය පන්තියේ නියෝජිත අගයයි.",
-   "explanationEn": "The mid-value represents the class.",
-   "learningOutcome": "Find the mean of grouped data"
-  },
-  {
-   "key": "g10-ch26-q11",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "සමූහිත දත්තවලින් ලැබෙන මධ්‍යන්‍යය ආසන්න අගයකි.",
-   "promptEn": "The mean found from grouped data is an estimate.",
-   "correct": 0,
-   "explanation": "පන්තියේ සියලු අගයන් මධ්‍ය අගයට සමාන යැයි උපකල්පනය කරයි.",
-   "explanationEn": "It assumes every value in a class equals the mid-value.",
-   "learningOutcome": "Find the mean of grouped data"
-  },
-  {
-   "key": "g10-ch26-q12",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "සංඛ්‍යාත වගුවක Σf යනු මුළු දත්ත ගණනයි.",
-   "promptEn": "In a frequency table, Σf is the total number of data values.",
-   "correct": 0,
-   "explanation": "සංඛ්‍යාතවල එකතුව = දත්ත ගණන.",
-   "explanationEn": "The sum of frequencies is the number of values.",
-   "learningOutcome": "Find the mean of grouped data"
-  },
-  {
-   "key": "g10-ch26-q13",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "පන්ති 0 − 10 හා 10 − 20 සඳහා සංඛ්‍යාත 5 හා 5 නම් මධ්‍යන්‍යය 15 වේ.",
-   "promptEn": "If classes 0 − 10 and 10 − 20 each have frequency 5, the mean is 15.",
-   "correct": 1,
-   "explanation": "(25 + 75) ÷ 10 = 10.",
-   "explanationEn": "(25 + 75) ÷ 10 = 10.",
-   "learningOutcome": "Find the mean of grouped data"
-  },
-  {
-   "key": "g10-ch26-q14",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "පන්ති 0 − 4, 4 − 8, 8 − 12 සඳහා සංඛ්‍යාත 3, 5, 2 නම් මධ්‍යන්‍යය කීයද?",
-   "promptEn": "Classes 0 − 4, 4 − 8, 8 − 12 have frequencies 3, 5, 2. Find the mean.",
-   "options": [
-    "5.6",
-    "6",
-    "4.8",
-    "56"
-   ],
-   "optionsEn": [
-    "5.6",
-    "6",
-    "4.8",
-    "56"
-   ],
-   "correct": 0,
-   "explanation": "Σfx = 6 + 30 + 20 = 56. 56 ÷ 10 = 5.6.",
-   "explanationEn": "Σfx = 6 + 30 + 20 = 56; 56 ÷ 10 = 5.6.",
-   "learningOutcome": "Find the mean of grouped data"
-  },
-  {
-   "key": "g10-ch26-q15",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "මධ්‍ය අගයන් 2, 6, 10 හා සංඛ්‍යාත 1, 2, 1 නම් මධ්‍යන්‍යය කීයද?",
-   "promptEn": "Mid-values 2, 6, 10 have frequencies 1, 2, 1. What is the mean?",
-   "answer": "6",
-   "explanation": "(2 + 12 + 10) ÷ 4 = 6.",
-   "explanationEn": "(2 + 12 + 10) ÷ 4 = 6.",
-   "learningOutcome": "Find the mean of grouped data"
-  }
- ]
+    "number": 26,
+    "part": 2,
+    "title": "සංඛ්‍යාත ව්‍යාප්ති",
+    "titleEn": "Frequency Distributions",
+    "outcomes": [
+        "සමූහිත දත්තවල මධ්‍යන්‍යය සෙවීම"
+    ],
+    "outcomesEn": [
+        "Find the mean of grouped data"
+    ],
+    "questions": [
+        {
+            "key": "g10-ch26-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "10 − 20 පන්ති ප්‍රාන්තරයේ මධ්‍ය අගය කුමක්ද?",
+            "promptEn": "What is the mid-value of the class interval 10 − 20?",
+            "options": [
+                "15",
+                "10",
+                "20",
+                "30"
+            ],
+            "optionsEn": [
+                "15",
+                "10",
+                "20",
+                "30"
+            ],
+            "correct": 0,
+            "explanation": "(10 + 20) ÷ 2 = 15.",
+            "explanationEn": "(10 + 20) ÷ 2 = 15.",
+            "learningOutcome": "Find mid-values of classes"
+        },
+        {
+            "key": "g10-ch26-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "20 − 30 පන්ති ප්‍රාන්තරයේ මධ්‍ය අගය කීයද?",
+            "promptEn": "What is the mid-value of the class 20 − 30?",
+            "answer": "25",
+            "explanation": "(20 + 30) ÷ 2 = 25.",
+            "explanationEn": "(20 + 30) ÷ 2 = 25.",
+            "learningOutcome": "Find mid-values of classes"
+        },
+        {
+            "key": "g10-ch26-q03",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "0 − 10 පන්ති ප්‍රාන්තරයේ පන්ති පළල කීයද?",
+            "promptEn": "What is the width of the class 0 − 10?",
+            "answer": "10",
+            "explanation": "10 − 0 = 10.",
+            "explanationEn": "10 − 0 = 10.",
+            "learningOutcome": "Find class widths"
+        },
+        {
+            "key": "g10-ch26-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "මධ්‍ය අගයන් 5, 15, 25 හා සංඛ්‍යාත 2, 3, 5 නම් Σfx කීයද?",
+            "promptEn": "Mid-values 5, 15, 25 have frequencies 2, 3, 5. What is Σfx?",
+            "answer": "180",
+            "explanation": "10 + 45 + 125 = 180.",
+            "explanationEn": "10 + 45 + 125 = 180.",
+            "learningOutcome": "Find the mean of grouped data"
+        },
+        {
+            "key": "g10-ch26-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "මධ්‍ය අගයන් 5, 15, 25 හා සංඛ්‍යාත 2, 3, 5 නම් මධ්‍යන්‍යය කීයද?",
+            "promptEn": "Mid-values 5, 15, 25 have frequencies 2, 3, 5. What is the mean?",
+            "answer": "18",
+            "explanation": "Σfx ÷ Σf = 180 ÷ 10 = 18.",
+            "explanationEn": "Σfx ÷ Σf = 180 ÷ 10 = 18.",
+            "learningOutcome": "Find the mean of grouped data"
+        },
+        {
+            "key": "g10-ch26-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "පන්ති 0 − 10, 10 − 20, 20 − 30 සඳහා සංඛ්‍යාත 4, 10, 6 නම් මධ්‍යන්‍යය කීයද?",
+            "promptEn": "Classes 0 − 10, 10 − 20, 20 − 30 have frequencies 4, 10, 6. Find the mean.",
+            "answer": "16",
+            "explanation": "Σfx = 20 + 150 + 150 = 320. 320 ÷ 20 = 16.",
+            "explanationEn": "Σfx = 20 + 150 + 150 = 320; 320 ÷ 20 = 16.",
+            "learningOutcome": "Find the mean of grouped data"
+        },
+        {
+            "key": "g10-ch26-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "පන්ති 10 − 20, 20 − 30, 30 − 40 සඳහා සංඛ්‍යාත 5, 8, 7 නම් මධ්‍යන්‍යය කීයද?",
+            "promptEn": "Classes 10 − 20, 20 − 30, 30 − 40 have frequencies 5, 8, 7. Find the mean.",
+            "answer": "26",
+            "explanation": "Σfx = 75 + 200 + 245 = 520. 520 ÷ 20 = 26.",
+            "explanationEn": "Σfx = 75 + 200 + 245 = 520; 520 ÷ 20 = 26.",
+            "learningOutcome": "Find the mean of grouped data"
+        },
+        {
+            "key": "g10-ch26-q08",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "පන්ති 0 − 10, 10 − 20, 20 − 30 සඳහා සංඛ්‍යාත 4, 10, 6 නම් මාත පන්තියේ මධ්‍ය අගය කීයද?",
+            "promptEn": "Classes 0 − 10, 10 − 20, 20 − 30 have frequencies 4, 10, 6. What is the mid-value of the modal class?",
+            "answer": "15",
+            "explanation": "වැඩිම සංඛ්‍යාතය 10 → 10 − 20 → මධ්‍ය අගය 15.",
+            "explanationEn": "The highest frequency 10 is in 10 − 20, mid-value 15.",
+            "learningOutcome": "Identify the modal class"
+        },
+        {
+            "key": "g10-ch26-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමූහිත දත්තවල මධ්‍යන්‍යය සඳහා සූත්‍රය කුමක්ද?",
+            "promptEn": "What is the formula for the mean of grouped data?",
+            "options": [
+                "Σfx ÷ Σf",
+                "Σx ÷ Σf",
+                "Σf ÷ Σx",
+                "Σfx ÷ n²"
+            ],
+            "optionsEn": [
+                "Σfx ÷ Σf",
+                "Σx ÷ Σf",
+                "Σf ÷ Σx",
+                "Σfx ÷ n²"
+            ],
+            "correct": 0,
+            "explanation": "x = මධ්‍ය අගය, f = සංඛ්‍යාතය.",
+            "explanationEn": "x is the mid-value and f the frequency.",
+            "learningOutcome": "Find the mean of grouped data"
+        },
+        {
+            "key": "g10-ch26-q10",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමූහිත දත්තවල මධ්‍යන්‍යය ගණනයේදී පන්තියක් නියෝජනය කරන්නේ කුමන අගයෙන්ද?",
+            "promptEn": "When finding the mean of grouped data, which value represents each class?",
+            "options": [
+                "මධ්‍ය අගය",
+                "පහළ සීමාව",
+                "ඉහළ සීමාව",
+                "පන්ති පළල"
+            ],
+            "optionsEn": [
+                "The mid-value",
+                "The lower limit",
+                "The upper limit",
+                "The class width"
+            ],
+            "correct": 0,
+            "explanation": "මධ්‍ය අගය පන්තියේ නියෝජිත අගයයි.",
+            "explanationEn": "The mid-value represents the class.",
+            "learningOutcome": "Find the mean of grouped data"
+        },
+        {
+            "key": "g10-ch26-q11",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "සමූහිත දත්තවලින් ලැබෙන මධ්‍යන්‍යය ආසන්න අගයකි.",
+            "promptEn": "The mean found from grouped data is an estimate.",
+            "correct": 0,
+            "explanation": "පන්තියේ සියලු අගයන් මධ්‍ය අගයට සමාන යැයි උපකල්පනය කරයි.",
+            "explanationEn": "It assumes every value in a class equals the mid-value.",
+            "learningOutcome": "Find the mean of grouped data"
+        },
+        {
+            "key": "g10-ch26-q12",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "සංඛ්‍යාත වගුවක Σf යනු මුළු දත්ත ගණනයි.",
+            "promptEn": "In a frequency table, Σf is the total number of data values.",
+            "correct": 0,
+            "explanation": "සංඛ්‍යාතවල එකතුව = දත්ත ගණන.",
+            "explanationEn": "The sum of frequencies is the number of values.",
+            "learningOutcome": "Find the mean of grouped data"
+        },
+        {
+            "key": "g10-ch26-q13",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "පන්ති 0 − 10 හා 10 − 20 සඳහා සංඛ්‍යාත 5 හා 5 නම් මධ්‍යන්‍යය 15 වේ.",
+            "promptEn": "If classes 0 − 10 and 10 − 20 each have frequency 5, the mean is 15.",
+            "correct": 1,
+            "explanation": "(25 + 75) ÷ 10 = 10.",
+            "explanationEn": "(25 + 75) ÷ 10 = 10.",
+            "learningOutcome": "Find the mean of grouped data"
+        },
+        {
+            "key": "g10-ch26-q14",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "පන්ති 0 − 4, 4 − 8, 8 − 12 සඳහා සංඛ්‍යාත 3, 5, 2 නම් මධ්‍යන්‍යය කීයද?",
+            "promptEn": "Classes 0 − 4, 4 − 8, 8 − 12 have frequencies 3, 5, 2. Find the mean.",
+            "options": [
+                "5.6",
+                "6",
+                "4.8",
+                "56"
+            ],
+            "optionsEn": [
+                "5.6",
+                "6",
+                "4.8",
+                "56"
+            ],
+            "correct": 0,
+            "explanation": "Σfx = 6 + 30 + 20 = 56. 56 ÷ 10 = 5.6.",
+            "explanationEn": "Σfx = 6 + 30 + 20 = 56; 56 ÷ 10 = 5.6.",
+            "learningOutcome": "Find the mean of grouped data"
+        },
+        {
+            "key": "g10-ch26-q15",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "මධ්‍ය අගයන් 2, 6, 10 හා සංඛ්‍යාත 1, 2, 1 නම් මධ්‍යන්‍යය කීයද?",
+            "promptEn": "Mid-values 2, 6, 10 have frequencies 1, 2, 1. What is the mean?",
+            "answer": "6",
+            "explanation": "(2 + 12 + 10) ÷ 4 = 6.",
+            "explanationEn": "(2 + 12 + 10) ÷ 4 = 6.",
+            "learningOutcome": "Find the mean of grouped data"
+        },
+        {
+            "key": "g10-ch26-g001",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 5, 10–20: 12, 20–30: 5. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 5, 10–20: 12, 20–30: 5. Modal class?",
+            "options": [
+                "10–20",
+                "0–10",
+                "30–40",
+                "20–30"
+            ],
+            "optionsEn": [
+                "10–20",
+                "0–10",
+                "30–40",
+                "20–30"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Frequency Distributions: practice (frequency)"
+        },
+        {
+            "key": "g10-ch26-g002",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 5, 10–20: 9, 20–30: 4. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 5, 10–20: 9, 20–30: 4. Modal class?",
+            "options": [
+                "30–40",
+                "0–10",
+                "10–20",
+                "20–30"
+            ],
+            "optionsEn": [
+                "30–40",
+                "0–10",
+                "10–20",
+                "20–30"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Frequency Distributions: practice (frequency)"
+        },
+        {
+            "key": "g10-ch26-g003",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 2, 10–20: 8, 20–30: 8. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 2, 10–20: 8, 20–30: 8. Modal class?",
+            "options": [
+                "20–30",
+                "10–20",
+                "0–10",
+                "30–40"
+            ],
+            "optionsEn": [
+                "20–30",
+                "10–20",
+                "0–10",
+                "30–40"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Frequency Distributions: practice (frequency)"
+        },
+        {
+            "key": "g10-ch26-g004",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 2, 10–20: 7, 20–30: 2. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 2, 10–20: 7, 20–30: 2. Modal class?",
+            "options": [
+                "10–20",
+                "20–30",
+                "0–10",
+                "30–40"
+            ],
+            "optionsEn": [
+                "10–20",
+                "20–30",
+                "0–10",
+                "30–40"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Frequency Distributions: practice (frequency)"
+        },
+        {
+            "key": "g10-ch26-g005",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 2, 10–20: 11, 20–30: 2. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 2, 10–20: 11, 20–30: 2. Modal class?",
+            "options": [
+                "10–20",
+                "0–10",
+                "20–30",
+                "30–40"
+            ],
+            "optionsEn": [
+                "10–20",
+                "0–10",
+                "20–30",
+                "30–40"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Frequency Distributions: practice (frequency)"
+        },
+        {
+            "key": "g10-ch26-g006",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 3, 10–20: 8, 20–30: 8. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 3, 10–20: 8, 20–30: 8. Modal class?",
+            "options": [
+                "0–10",
+                "20–30",
+                "10–20",
+                "30–40"
+            ],
+            "optionsEn": [
+                "0–10",
+                "20–30",
+                "10–20",
+                "30–40"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Frequency Distributions: practice (frequency)"
+        },
+        {
+            "key": "g10-ch26-g007",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 4, 10–20: 5, 20–30: 7. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 4, 10–20: 5, 20–30: 7. Modal class?",
+            "options": [
+                "0–10",
+                "30–40",
+                "20–30",
+                "10–20"
+            ],
+            "optionsEn": [
+                "0–10",
+                "30–40",
+                "20–30",
+                "10–20"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 20–30",
+            "explanationEn": "Correct answer: 20–30",
+            "learningOutcome": "Frequency Distributions: practice (frequency)"
+        },
+        {
+            "key": "g10-ch26-g008",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 6, 10–20: 9, 20–30: 7. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 6, 10–20: 9, 20–30: 7. Modal class?",
+            "options": [
+                "30–40",
+                "0–10",
+                "10–20",
+                "20–30"
+            ],
+            "optionsEn": [
+                "30–40",
+                "0–10",
+                "10–20",
+                "20–30"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Frequency Distributions: practice (frequency)"
+        },
+        {
+            "key": "g10-ch26-g009",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 2, 10–20: 8, 20–30: 7. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 2, 10–20: 8, 20–30: 7. Modal class?",
+            "options": [
+                "10–20",
+                "20–30",
+                "30–40",
+                "0–10"
+            ],
+            "optionsEn": [
+                "10–20",
+                "20–30",
+                "30–40",
+                "0–10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Frequency Distributions: practice (frequency)"
+        },
+        {
+            "key": "g10-ch26-g010",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 5, 10–20: 6, 20–30: 6. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 5, 10–20: 6, 20–30: 6. Modal class?",
+            "options": [
+                "10–20",
+                "20–30",
+                "30–40",
+                "0–10"
+            ],
+            "optionsEn": [
+                "10–20",
+                "20–30",
+                "30–40",
+                "0–10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Frequency Distributions: practice (frequency)"
+        },
+        {
+            "key": "g10-ch26-g011",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 2, 10–20: 11, 20–30: 6. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 2, 10–20: 11, 20–30: 6. Modal class?",
+            "options": [
+                "30–40",
+                "0–10",
+                "20–30",
+                "10–20"
+            ],
+            "optionsEn": [
+                "30–40",
+                "0–10",
+                "20–30",
+                "10–20"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Frequency Distributions: practice (frequency)"
+        },
+        {
+            "key": "g10-ch26-g012",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 5, 10–20: 11, 20–30: 6. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 5, 10–20: 11, 20–30: 6. Modal class?",
+            "options": [
+                "20–30",
+                "30–40",
+                "10–20",
+                "0–10"
+            ],
+            "optionsEn": [
+                "20–30",
+                "30–40",
+                "10–20",
+                "0–10"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Frequency Distributions: practice (frequency)"
+        },
+        {
+            "key": "g10-ch26-g013",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 2, 10–20: 6, 20–30: 6. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 2, 10–20: 6, 20–30: 6. Modal class?",
+            "options": [
+                "30–40",
+                "0–10",
+                "20–30",
+                "10–20"
+            ],
+            "optionsEn": [
+                "30–40",
+                "0–10",
+                "20–30",
+                "10–20"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Frequency Distributions: practice (frequency)"
+        },
+        {
+            "key": "g10-ch26-g014",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 4, 10–20: 12, 20–30: 6. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 4, 10–20: 12, 20–30: 6. Modal class?",
+            "options": [
+                "0–10",
+                "30–40",
+                "20–30",
+                "10–20"
+            ],
+            "optionsEn": [
+                "0–10",
+                "30–40",
+                "20–30",
+                "10–20"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Frequency Distributions: practice (frequency)"
+        },
+        {
+            "key": "g10-ch26-g015",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 5, 10–20: 6, 20–30: 8. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 5, 10–20: 6, 20–30: 8. Modal class?",
+            "options": [
+                "30–40",
+                "0–10",
+                "20–30",
+                "10–20"
+            ],
+            "optionsEn": [
+                "30–40",
+                "0–10",
+                "20–30",
+                "10–20"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 20–30",
+            "explanationEn": "Correct answer: 20–30",
+            "learningOutcome": "Frequency Distributions: practice (frequency)"
+        },
+        {
+            "key": "g10-ch26-g016",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 6, 10–20: 5, 20–30: 2. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 6, 10–20: 5, 20–30: 2. Modal class?",
+            "options": [
+                "30–40",
+                "10–20",
+                "20–30",
+                "0–10"
+            ],
+            "optionsEn": [
+                "30–40",
+                "10–20",
+                "20–30",
+                "0–10"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 0–10",
+            "explanationEn": "Correct answer: 0–10",
+            "learningOutcome": "Frequency Distributions: practice (frequency)"
+        },
+        {
+            "key": "g10-ch26-g017",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 3, 10–20: 10, 20–30: 6. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 3, 10–20: 10, 20–30: 6. Modal class?",
+            "options": [
+                "10–20",
+                "20–30",
+                "0–10",
+                "30–40"
+            ],
+            "optionsEn": [
+                "10–20",
+                "20–30",
+                "0–10",
+                "30–40"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Frequency Distributions: practice (frequency)"
+        },
+        {
+            "key": "g10-ch26-g018",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 2, 10–20: 5, 20–30: 5. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 2, 10–20: 5, 20–30: 5. Modal class?",
+            "options": [
+                "10–20",
+                "20–30",
+                "0–10",
+                "30–40"
+            ],
+            "optionsEn": [
+                "10–20",
+                "20–30",
+                "0–10",
+                "30–40"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Frequency Distributions: practice (frequency)"
+        },
+        {
+            "key": "g10-ch26-g019",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 6, 10–20: 8, 20–30: 7. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 6, 10–20: 8, 20–30: 7. Modal class?",
+            "options": [
+                "0–10",
+                "10–20",
+                "30–40",
+                "20–30"
+            ],
+            "optionsEn": [
+                "0–10",
+                "10–20",
+                "30–40",
+                "20–30"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Frequency Distributions: practice (frequency)"
+        },
+        {
+            "key": "g10-ch26-g020",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 5, 10–20: 10, 20–30: 8. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 5, 10–20: 10, 20–30: 8. Modal class?",
+            "options": [
+                "30–40",
+                "20–30",
+                "0–10",
+                "10–20"
+            ],
+            "optionsEn": [
+                "30–40",
+                "20–30",
+                "0–10",
+                "10–20"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Frequency Distributions: practice (frequency)"
+        },
+        {
+            "key": "g10-ch26-g021",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 6, 10–20: 12, 20–30: 3. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 6, 10–20: 12, 20–30: 3. Modal class?",
+            "options": [
+                "10–20",
+                "0–10",
+                "20–30",
+                "30–40"
+            ],
+            "optionsEn": [
+                "10–20",
+                "0–10",
+                "20–30",
+                "30–40"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Frequency Distributions: practice (frequency)"
+        }
+    ]
 }

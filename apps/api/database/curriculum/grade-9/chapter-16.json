@@ -1,229 +1,754 @@
 {
- "number": 16,
- "part": 2,
- "title": "ත්‍රිකෝණයක කෝණ",
- "titleEn": "Angles of a Triangle",
- "outcomes": [
-  "\"ත්‍රිකෝණයක අභ්‍යන්තර කෝණවල එකතුව 180° වේ\" ප්‍රමේයය භාවිතයෙන් ගැටලු විසඳීම",
-  "\"ත්‍රිකෝණයක බාහිර කෝණය අභ්‍යන්තර සම්මුඛ කෝණ දෙකේ එකතුවට සමාන වේ\" ප්‍රමේයය භාවිතයෙන් ගැටලු විසඳීම"
- ],
- "outcomesEn": [
-  "Solve problems using \"the interior angles of a triangle add to 180°\"",
-  "Solve problems using \"an exterior angle equals the sum of the interior opposite angles\""
- ],
- "questions": [
-  {
-   "key": "g9-ch16-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "ත්‍රිකෝණයක කෝණ දෙකක් 45° හා 85° නම් තුන්වන කෝණය අංශක කීයද?",
-   "promptEn": "Two angles of a triangle are 45° and 85°. Find the third.",
-   "answer": "50",
-   "explanation": "180 − 45 − 85 = 50°.",
-   "explanationEn": "180 − 45 − 85 = 50°.",
-   "learningOutcome": "Use the angle sum of a triangle"
-  },
-  {
-   "key": "g9-ch16-q02",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ත්‍රිකෝණයක අභ්‍යන්තර සම්මුඛ කෝණ දෙක 55° හා 60° නම් බාහිර කෝණය අංශක කීයද?",
-   "promptEn": "The interior opposite angles of a triangle are 55° and 60°. Find the exterior angle.",
-   "answer": "115",
-   "explanation": "55 + 60 = 115°.",
-   "explanationEn": "55 + 60 = 115°.",
-   "learningOutcome": "Use the exterior angle theorem"
-  },
-  {
-   "key": "g9-ch16-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ත්‍රිකෝණයක බාහිර කෝණයක් 130° ද එක් අභ්‍යන්තර සම්මුඛ කෝණයක් 70° ද වේ. අනෙක් අභ්‍යන්තර සම්මුඛ කෝණය අංශක කීයද?",
-   "promptEn": "An exterior angle of a triangle is 130° and one interior opposite angle is 70°. Find the other.",
-   "answer": "60",
-   "explanation": "130 − 70 = 60°.",
-   "explanationEn": "130 − 70 = 60°.",
-   "learningOutcome": "Use the exterior angle theorem"
-  },
-  {
-   "key": "g9-ch16-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සමද්විපාද ත්‍රිකෝණයක පාදම කෝණයක් 65° නම් ශීර්ෂ කෝණය අංශක කීයද?",
-   "promptEn": "A base angle of an isosceles triangle is 65°. Find the apex angle.",
-   "answer": "50",
-   "explanation": "180 − 2 × 65 = 50°.",
-   "explanationEn": "180 − 2 × 65 = 50°.",
-   "learningOutcome": "Use the angle sum of a triangle"
-  },
-  {
-   "key": "g9-ch16-q05",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ත්‍රිකෝණයක කෝණ (x + 10)°, (2x)° හා (3x − 10)° වේ. x කීයද?",
-   "promptEn": "The angles of a triangle are (x + 10)°, 2x° and (3x − 10)°. Find x.",
-   "answer": "30",
-   "explanation": "6x = 180 → x = 30.",
-   "explanationEn": "6x = 180, so x = 30.",
-   "learningOutcome": "Use the angle sum of a triangle"
-  },
-  {
-   "key": "g9-ch16-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ත්‍රිකෝණයක බාහිර කෝණයක් 4x° ද අභ්‍යන්තර සම්මුඛ කෝණ x° හා 60° ද වේ. x කීයද?",
-   "promptEn": "An exterior angle of a triangle is 4x°, and the interior opposite angles are x° and 60°. Find x.",
-   "answer": "20",
-   "explanation": "4x = x + 60 → 3x = 60 → x = 20.",
-   "explanationEn": "4x = x + 60, so 3x = 60 and x = 20.",
-   "learningOutcome": "Use the exterior angle theorem"
-  },
-  {
-   "key": "g9-ch16-q07",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "ත්‍රිකෝණයක බාහිර කෝණයක් කුමකට සමානද?",
-   "promptEn": "An exterior angle of a triangle equals what?",
-   "options": [
-    "අභ්‍යන්තර සම්මුඛ කෝණ දෙකේ එකතුව",
-    "එයට බද්ධ අභ්‍යන්තර කෝණය",
-    "180°",
-    "90°"
-   ],
-   "optionsEn": [
-    "The sum of the two interior opposite angles",
-    "The adjacent interior angle",
-    "180°",
-    "90°"
-   ],
-   "correct": 0,
-   "explanation": "බාහිර කෝණ ප්‍රමේයය.",
-   "explanationEn": "This is the exterior angle theorem.",
-   "learningOutcome": "Use the exterior angle theorem"
-  },
-  {
-   "key": "g9-ch16-q08",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ඍජුකෝණී ත්‍රිකෝණයක අනෙක් කෝණ දෙක ගැන කුමක් සත්‍යද?",
-   "promptEn": "In a right-angled triangle, what is true about the other two angles?",
-   "options": [
-    "ඒවා අනුපූරක වේ (එකතුව 90°)",
-    "ඒවා පරිපූරක වේ",
-    "ඒවා සමාන විය යුතුය",
-    "එකක් මහා කෝණයකි"
-   ],
-   "optionsEn": [
-    "They are complementary (add to 90°)",
-    "They are supplementary",
-    "They must be equal",
-    "One is obtuse"
-   ],
-   "correct": 0,
-   "explanation": "180 − 90 = 90°.",
-   "explanationEn": "180 − 90 = 90°.",
-   "learningOutcome": "Use the angle sum of a triangle"
-  },
-  {
-   "key": "g9-ch16-q09",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "ත්‍රිකෝණයක අභ්‍යන්තර කෝණවල එකතුව 180° වේ.",
-   "promptEn": "The interior angles of a triangle add to 180°.",
-   "correct": 0,
-   "explanation": "මෙය ත්‍රිකෝණ කෝණ එකතුව පිළිබඳ ප්‍රමේයයයි.",
-   "explanationEn": "This is the triangle angle-sum theorem.",
-   "learningOutcome": "Use the angle sum of a triangle"
-  },
-  {
-   "key": "g9-ch16-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "ත්‍රිකෝණයක බාහිර කෝණයක් එහි ඕනෑම අභ්‍යන්තර සම්මුඛ කෝණයකට වඩා කුඩා විය හැක.",
-   "promptEn": "An exterior angle of a triangle can be smaller than one of its interior opposite angles.",
-   "correct": 1,
-   "explanation": "බාහිර කෝණය අභ්‍යන්තර සම්මුඛ කෝණ දෙකේ එකතුව නිසා එක් එක් කෝණයට වඩා විශාල ය.",
-   "explanationEn": "It is the sum of both interior opposite angles, so it is larger than each.",
-   "learningOutcome": "Use the exterior angle theorem"
-  },
-  {
-   "key": "g9-ch16-q11",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සමපාද ත්‍රිකෝණයක බාහිර කෝණයක් අංශක කීයද?",
-   "promptEn": "What is an exterior angle of an equilateral triangle, in degrees?",
-   "answer": "120",
-   "explanation": "180 − 60 = 120° (හෝ 60 + 60).",
-   "explanationEn": "180 − 60 = 120° (or 60 + 60).",
-   "learningOutcome": "Use the exterior angle theorem"
-  },
-  {
-   "key": "g9-ch16-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "ත්‍රිකෝණයක කෝණ 2 : 3 : 4 අනුපාතයට ඇත. විශාලතම කෝණය කීයද?",
-   "promptEn": "The angles of a triangle are in the ratio 2 : 3 : 4. What is the largest angle?",
-   "options": [
-    "80°",
-    "60°",
-    "40°",
-    "90°"
-   ],
-   "optionsEn": [
-    "80°",
-    "60°",
-    "40°",
-    "90°"
-   ],
-   "correct": 0,
-   "explanation": "180 ÷ 9 = 20. 4 × 20 = 80°.",
-   "explanationEn": "180 ÷ 9 = 20, so 4 × 20 = 80°.",
-   "learningOutcome": "Use the angle sum of a triangle"
-  },
-  {
-   "key": "g9-ch16-q13",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "ත්‍රිකෝණයක බාහිර කෝණ තුනේ එකතුව 360° වේ.",
-   "promptEn": "The three exterior angles of a triangle add to 360°.",
-   "correct": 0,
-   "explanation": "3 × 180 − 180 = 360°.",
-   "explanationEn": "3 × 180 − 180 = 360°.",
-   "learningOutcome": "Use the exterior angle theorem"
-  },
-  {
-   "key": "g9-ch16-q14",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ABC ත්‍රිකෝණයේ ∠A = 50°. BC පාදය D දක්වා දික් කර ඇති අතර ∠ACD = 110° වේ. ∠B අංශක කීයද?",
-   "promptEn": "In triangle ABC, ∠A = 50°. Side BC is extended to D and ∠ACD = 110°. Find ∠B.",
-   "answer": "60",
-   "explanation": "∠ACD = ∠A + ∠B → 110 = 50 + ∠B → ∠B = 60°.",
-   "explanationEn": "∠ACD = ∠A + ∠B, so 110 = 50 + ∠B and ∠B = 60°.",
-   "learningOutcome": "Use the exterior angle theorem"
-  },
-  {
-   "key": "g9-ch16-q15",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ත්‍රිකෝණයක කෝණ 3 ම සමාන නම් එක් කෝණයක් කීයද?",
-   "promptEn": "If all three angles of a triangle are equal, how big is each?",
-   "options": [
-    "60°",
-    "90°",
-    "45°",
-    "30°"
-   ],
-   "optionsEn": [
-    "60°",
-    "90°",
-    "45°",
-    "30°"
-   ],
-   "correct": 0,
-   "explanation": "180 ÷ 3 = 60°.",
-   "explanationEn": "180 ÷ 3 = 60°.",
-   "learningOutcome": "Use the angle sum of a triangle"
-  }
- ]
+    "number": 16,
+    "part": 2,
+    "title": "ත්‍රිකෝණයක කෝණ",
+    "titleEn": "Angles of a Triangle",
+    "outcomes": [
+        "\"ත්‍රිකෝණයක අභ්‍යන්තර කෝණවල එකතුව 180° වේ\" ප්‍රමේයය භාවිතයෙන් ගැටලු විසඳීම",
+        "\"ත්‍රිකෝණයක බාහිර කෝණය අභ්‍යන්තර සම්මුඛ කෝණ දෙකේ එකතුවට සමාන වේ\" ප්‍රමේයය භාවිතයෙන් ගැටලු විසඳීම"
+    ],
+    "outcomesEn": [
+        "Solve problems using \"the interior angles of a triangle add to 180°\"",
+        "Solve problems using \"an exterior angle equals the sum of the interior opposite angles\""
+    ],
+    "questions": [
+        {
+            "key": "g9-ch16-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "ත්‍රිකෝණයක කෝණ දෙකක් 45° හා 85° නම් තුන්වන කෝණය අංශක කීයද?",
+            "promptEn": "Two angles of a triangle are 45° and 85°. Find the third.",
+            "answer": "50",
+            "explanation": "180 − 45 − 85 = 50°.",
+            "explanationEn": "180 − 45 − 85 = 50°.",
+            "learningOutcome": "Use the angle sum of a triangle"
+        },
+        {
+            "key": "g9-ch16-q02",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක අභ්‍යන්තර සම්මුඛ කෝණ දෙක 55° හා 60° නම් බාහිර කෝණය අංශක කීයද?",
+            "promptEn": "The interior opposite angles of a triangle are 55° and 60°. Find the exterior angle.",
+            "answer": "115",
+            "explanation": "55 + 60 = 115°.",
+            "explanationEn": "55 + 60 = 115°.",
+            "learningOutcome": "Use the exterior angle theorem"
+        },
+        {
+            "key": "g9-ch16-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක බාහිර කෝණයක් 130° ද එක් අභ්‍යන්තර සම්මුඛ කෝණයක් 70° ද වේ. අනෙක් අභ්‍යන්තර සම්මුඛ කෝණය අංශක කීයද?",
+            "promptEn": "An exterior angle of a triangle is 130° and one interior opposite angle is 70°. Find the other.",
+            "answer": "60",
+            "explanation": "130 − 70 = 60°.",
+            "explanationEn": "130 − 70 = 60°.",
+            "learningOutcome": "Use the exterior angle theorem"
+        },
+        {
+            "key": "g9-ch16-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සමද්විපාද ත්‍රිකෝණයක පාදම කෝණයක් 65° නම් ශීර්ෂ කෝණය අංශක කීයද?",
+            "promptEn": "A base angle of an isosceles triangle is 65°. Find the apex angle.",
+            "answer": "50",
+            "explanation": "180 − 2 × 65 = 50°.",
+            "explanationEn": "180 − 2 × 65 = 50°.",
+            "learningOutcome": "Use the angle sum of a triangle"
+        },
+        {
+            "key": "g9-ch16-q05",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ත්‍රිකෝණයක කෝණ (x + 10)°, (2x)° හා (3x − 10)° වේ. x කීයද?",
+            "promptEn": "The angles of a triangle are (x + 10)°, 2x° and (3x − 10)°. Find x.",
+            "answer": "30",
+            "explanation": "6x = 180 → x = 30.",
+            "explanationEn": "6x = 180, so x = 30.",
+            "learningOutcome": "Use the angle sum of a triangle"
+        },
+        {
+            "key": "g9-ch16-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ත්‍රිකෝණයක බාහිර කෝණයක් 4x° ද අභ්‍යන්තර සම්මුඛ කෝණ x° හා 60° ද වේ. x කීයද?",
+            "promptEn": "An exterior angle of a triangle is 4x°, and the interior opposite angles are x° and 60°. Find x.",
+            "answer": "20",
+            "explanation": "4x = x + 60 → 3x = 60 → x = 20.",
+            "explanationEn": "4x = x + 60, so 3x = 60 and x = 20.",
+            "learningOutcome": "Use the exterior angle theorem"
+        },
+        {
+            "key": "g9-ch16-q07",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "ත්‍රිකෝණයක බාහිර කෝණයක් කුමකට සමානද?",
+            "promptEn": "An exterior angle of a triangle equals what?",
+            "options": [
+                "අභ්‍යන්තර සම්මුඛ කෝණ දෙකේ එකතුව",
+                "එයට බද්ධ අභ්‍යන්තර කෝණය",
+                "180°",
+                "90°"
+            ],
+            "optionsEn": [
+                "The sum of the two interior opposite angles",
+                "The adjacent interior angle",
+                "180°",
+                "90°"
+            ],
+            "correct": 0,
+            "explanation": "බාහිර කෝණ ප්‍රමේයය.",
+            "explanationEn": "This is the exterior angle theorem.",
+            "learningOutcome": "Use the exterior angle theorem"
+        },
+        {
+            "key": "g9-ch16-q08",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඍජුකෝණී ත්‍රිකෝණයක අනෙක් කෝණ දෙක ගැන කුමක් සත්‍යද?",
+            "promptEn": "In a right-angled triangle, what is true about the other two angles?",
+            "options": [
+                "ඒවා අනුපූරක වේ (එකතුව 90°)",
+                "ඒවා පරිපූරක වේ",
+                "ඒවා සමාන විය යුතුය",
+                "එකක් මහා කෝණයකි"
+            ],
+            "optionsEn": [
+                "They are complementary (add to 90°)",
+                "They are supplementary",
+                "They must be equal",
+                "One is obtuse"
+            ],
+            "correct": 0,
+            "explanation": "180 − 90 = 90°.",
+            "explanationEn": "180 − 90 = 90°.",
+            "learningOutcome": "Use the angle sum of a triangle"
+        },
+        {
+            "key": "g9-ch16-q09",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "ත්‍රිකෝණයක අභ්‍යන්තර කෝණවල එකතුව 180° වේ.",
+            "promptEn": "The interior angles of a triangle add to 180°.",
+            "correct": 0,
+            "explanation": "මෙය ත්‍රිකෝණ කෝණ එකතුව පිළිබඳ ප්‍රමේයයයි.",
+            "explanationEn": "This is the triangle angle-sum theorem.",
+            "learningOutcome": "Use the angle sum of a triangle"
+        },
+        {
+            "key": "g9-ch16-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක බාහිර කෝණයක් එහි ඕනෑම අභ්‍යන්තර සම්මුඛ කෝණයකට වඩා කුඩා විය හැක.",
+            "promptEn": "An exterior angle of a triangle can be smaller than one of its interior opposite angles.",
+            "correct": 1,
+            "explanation": "බාහිර කෝණය අභ්‍යන්තර සම්මුඛ කෝණ දෙකේ එකතුව නිසා එක් එක් කෝණයට වඩා විශාල ය.",
+            "explanationEn": "It is the sum of both interior opposite angles, so it is larger than each.",
+            "learningOutcome": "Use the exterior angle theorem"
+        },
+        {
+            "key": "g9-ch16-q11",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සමපාද ත්‍රිකෝණයක බාහිර කෝණයක් අංශක කීයද?",
+            "promptEn": "What is an exterior angle of an equilateral triangle, in degrees?",
+            "answer": "120",
+            "explanation": "180 − 60 = 120° (හෝ 60 + 60).",
+            "explanationEn": "180 − 60 = 120° (or 60 + 60).",
+            "learningOutcome": "Use the exterior angle theorem"
+        },
+        {
+            "key": "g9-ch16-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "ත්‍රිකෝණයක කෝණ 2 : 3 : 4 අනුපාතයට ඇත. විශාලතම කෝණය කීයද?",
+            "promptEn": "The angles of a triangle are in the ratio 2 : 3 : 4. What is the largest angle?",
+            "options": [
+                "80°",
+                "60°",
+                "40°",
+                "90°"
+            ],
+            "optionsEn": [
+                "80°",
+                "60°",
+                "40°",
+                "90°"
+            ],
+            "correct": 0,
+            "explanation": "180 ÷ 9 = 20. 4 × 20 = 80°.",
+            "explanationEn": "180 ÷ 9 = 20, so 4 × 20 = 80°.",
+            "learningOutcome": "Use the angle sum of a triangle"
+        },
+        {
+            "key": "g9-ch16-q13",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "ත්‍රිකෝණයක බාහිර කෝණ තුනේ එකතුව 360° වේ.",
+            "promptEn": "The three exterior angles of a triangle add to 360°.",
+            "correct": 0,
+            "explanation": "3 × 180 − 180 = 360°.",
+            "explanationEn": "3 × 180 − 180 = 360°.",
+            "learningOutcome": "Use the exterior angle theorem"
+        },
+        {
+            "key": "g9-ch16-q14",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ABC ත්‍රිකෝණයේ ∠A = 50°. BC පාදය D දක්වා දික් කර ඇති අතර ∠ACD = 110° වේ. ∠B අංශක කීයද?",
+            "promptEn": "In triangle ABC, ∠A = 50°. Side BC is extended to D and ∠ACD = 110°. Find ∠B.",
+            "answer": "60",
+            "explanation": "∠ACD = ∠A + ∠B → 110 = 50 + ∠B → ∠B = 60°.",
+            "explanationEn": "∠ACD = ∠A + ∠B, so 110 = 50 + ∠B and ∠B = 60°.",
+            "learningOutcome": "Use the exterior angle theorem"
+        },
+        {
+            "key": "g9-ch16-q15",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 3 ම සමාන නම් එක් කෝණයක් කීයද?",
+            "promptEn": "If all three angles of a triangle are equal, how big is each?",
+            "options": [
+                "60°",
+                "90°",
+                "45°",
+                "30°"
+            ],
+            "optionsEn": [
+                "60°",
+                "90°",
+                "45°",
+                "30°"
+            ],
+            "correct": 0,
+            "explanation": "180 ÷ 3 = 60°.",
+            "explanationEn": "180 ÷ 3 = 60°.",
+            "learningOutcome": "Use the angle sum of a triangle"
+        },
+        {
+            "key": "g9-ch16-g001",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද තුනම සමාන ත්‍රිකෝණය",
+            "promptEn": "A triangle with three equal sides",
+            "options": [
+                "විෂමපාද",
+                "සමපාද",
+                "සෘජුකෝණී",
+                "සමද්විපාද"
+            ],
+            "optionsEn": [
+                "scalene",
+                "equilateral",
+                "right-angled",
+                "isosceles"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: සමපාද",
+            "explanationEn": "Correct answer: equilateral",
+            "learningOutcome": "Angles of a Triangle: practice (triangles)"
+        },
+        {
+            "key": "g9-ch16-g002",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 75°, 25°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 75° and 25°. Third angle?",
+            "options": [
+                "81°",
+                "78°",
+                "90°",
+                "80°"
+            ],
+            "optionsEn": [
+                "81°",
+                "78°",
+                "90°",
+                "80°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 80°",
+            "explanationEn": "Correct answer: 80°",
+            "learningOutcome": "Angles of a Triangle: practice (triangles)"
+        },
+        {
+            "key": "g9-ch16-g003",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 73°, 23°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 73° and 23°. Third angle?",
+            "options": [
+                "94°",
+                "85°",
+                "82°",
+                "84°"
+            ],
+            "optionsEn": [
+                "94°",
+                "85°",
+                "82°",
+                "84°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 84°",
+            "explanationEn": "Correct answer: 84°",
+            "learningOutcome": "Angles of a Triangle: practice (triangles)"
+        },
+        {
+            "key": "g9-ch16-g004",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 35° + 46°",
+            "promptEn": "Exterior angle opposite 35° and 46°?",
+            "options": [
+                "81°",
+                "79°",
+                "82°",
+                "91°"
+            ],
+            "optionsEn": [
+                "81°",
+                "79°",
+                "82°",
+                "91°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 81°",
+            "explanationEn": "Correct answer: 81°",
+            "learningOutcome": "Angles of a Triangle: practice (triangles)"
+        },
+        {
+            "key": "g9-ch16-g005",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 58°, 89°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 58° and 89°. Third angle?",
+            "options": [
+                "31°",
+                "43°",
+                "34°",
+                "33°"
+            ],
+            "optionsEn": [
+                "31°",
+                "43°",
+                "34°",
+                "33°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 33°",
+            "explanationEn": "Correct answer: 33°",
+            "learningOutcome": "Angles of a Triangle: practice (triangles)"
+        },
+        {
+            "key": "g9-ch16-g006",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 36°, 65°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 36° and 65°. Third angle?",
+            "options": [
+                "89°",
+                "79°",
+                "77°",
+                "80°"
+            ],
+            "optionsEn": [
+                "89°",
+                "79°",
+                "77°",
+                "80°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 79°",
+            "explanationEn": "Correct answer: 79°",
+            "learningOutcome": "Angles of a Triangle: practice (triangles)"
+        },
+        {
+            "key": "g9-ch16-g007",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 59°, 59°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 59° and 59°. Third angle?",
+            "options": [
+                "63°",
+                "72°",
+                "62°",
+                "60°"
+            ],
+            "optionsEn": [
+                "63°",
+                "72°",
+                "62°",
+                "60°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 62°",
+            "explanationEn": "Correct answer: 62°",
+            "learningOutcome": "Angles of a Triangle: practice (triangles)"
+        },
+        {
+            "key": "g9-ch16-g008",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 64°, 63°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 64° and 63°. Third angle?",
+            "options": [
+                "51°",
+                "54°",
+                "63°",
+                "53°"
+            ],
+            "optionsEn": [
+                "51°",
+                "54°",
+                "63°",
+                "53°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 53°",
+            "explanationEn": "Correct answer: 53°",
+            "learningOutcome": "Angles of a Triangle: practice (triangles)"
+        },
+        {
+            "key": "g9-ch16-g009",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 63°, 82°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 63° and 82°. Third angle?",
+            "options": [
+                "35°",
+                "45°",
+                "33°",
+                "36°"
+            ],
+            "optionsEn": [
+                "35°",
+                "45°",
+                "33°",
+                "36°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 35°",
+            "explanationEn": "Correct answer: 35°",
+            "learningOutcome": "Angles of a Triangle: practice (triangles)"
+        },
+        {
+            "key": "g9-ch16-g010",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 30°, 78°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 30° and 78°. Third angle?",
+            "options": [
+                "73°",
+                "72°",
+                "70°",
+                "82°"
+            ],
+            "optionsEn": [
+                "73°",
+                "72°",
+                "70°",
+                "82°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 72°",
+            "explanationEn": "Correct answer: 72°",
+            "learningOutcome": "Angles of a Triangle: practice (triangles)"
+        },
+        {
+            "key": "g9-ch16-g011",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 76° + 46°",
+            "promptEn": "Exterior angle opposite 76° and 46°?",
+            "options": [
+                "132°",
+                "122°",
+                "123°",
+                "120°"
+            ],
+            "optionsEn": [
+                "132°",
+                "122°",
+                "123°",
+                "120°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 122°",
+            "explanationEn": "Correct answer: 122°",
+            "learningOutcome": "Angles of a Triangle: practice (triangles)"
+        },
+        {
+            "key": "g9-ch16-g012",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 32°, 40°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 32° and 40°. Third angle?",
+            "options": [
+                "108°",
+                "109°",
+                "118°",
+                "106°"
+            ],
+            "optionsEn": [
+                "108°",
+                "109°",
+                "118°",
+                "106°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 108°",
+            "explanationEn": "Correct answer: 108°",
+            "learningOutcome": "Angles of a Triangle: practice (triangles)"
+        },
+        {
+            "key": "g9-ch16-g013",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 78° + 65°",
+            "promptEn": "Exterior angle opposite 78° and 65°?",
+            "options": [
+                "143°",
+                "153°",
+                "141°",
+                "144°"
+            ],
+            "optionsEn": [
+                "143°",
+                "153°",
+                "141°",
+                "144°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 143°",
+            "explanationEn": "Correct answer: 143°",
+            "learningOutcome": "Angles of a Triangle: practice (triangles)"
+        },
+        {
+            "key": "g9-ch16-g014",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 35° + 28°",
+            "promptEn": "Exterior angle opposite 35° and 28°?",
+            "options": [
+                "61°",
+                "63°",
+                "64°",
+                "73°"
+            ],
+            "optionsEn": [
+                "61°",
+                "63°",
+                "64°",
+                "73°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 63°",
+            "explanationEn": "Correct answer: 63°",
+            "learningOutcome": "Angles of a Triangle: practice (triangles)"
+        },
+        {
+            "key": "g9-ch16-g015",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 55° + 71°",
+            "promptEn": "Exterior angle opposite 55° and 71°?",
+            "options": [
+                "127°",
+                "126°",
+                "136°",
+                "124°"
+            ],
+            "optionsEn": [
+                "127°",
+                "126°",
+                "136°",
+                "124°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 126°",
+            "explanationEn": "Correct answer: 126°",
+            "learningOutcome": "Angles of a Triangle: practice (triangles)"
+        },
+        {
+            "key": "g9-ch16-g016",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 59° + 56°",
+            "promptEn": "Exterior angle opposite 59° and 56°?",
+            "options": [
+                "115°",
+                "116°",
+                "113°",
+                "125°"
+            ],
+            "optionsEn": [
+                "115°",
+                "116°",
+                "113°",
+                "125°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 115°",
+            "explanationEn": "Correct answer: 115°",
+            "learningOutcome": "Angles of a Triangle: practice (triangles)"
+        },
+        {
+            "key": "g9-ch16-g017",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 47° + 63°",
+            "promptEn": "Exterior angle opposite 47° and 63°?",
+            "options": [
+                "120°",
+                "111°",
+                "108°",
+                "110°"
+            ],
+            "optionsEn": [
+                "120°",
+                "111°",
+                "108°",
+                "110°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 110°",
+            "explanationEn": "Correct answer: 110°",
+            "learningOutcome": "Angles of a Triangle: practice (triangles)"
+        },
+        {
+            "key": "g9-ch16-g018",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 56°, 40°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 56° and 40°. Third angle?",
+            "options": [
+                "84°",
+                "85°",
+                "94°",
+                "82°"
+            ],
+            "optionsEn": [
+                "84°",
+                "85°",
+                "94°",
+                "82°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 84°",
+            "explanationEn": "Correct answer: 84°",
+            "learningOutcome": "Angles of a Triangle: practice (triangles)"
+        },
+        {
+            "key": "g9-ch16-g019",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 80° + 35°",
+            "promptEn": "Exterior angle opposite 80° and 35°?",
+            "options": [
+                "125°",
+                "116°",
+                "115°",
+                "113°"
+            ],
+            "optionsEn": [
+                "125°",
+                "116°",
+                "115°",
+                "113°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 115°",
+            "explanationEn": "Correct answer: 115°",
+            "learningOutcome": "Angles of a Triangle: practice (triangles)"
+        },
+        {
+            "key": "g9-ch16-g020",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 58°, 68°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 58° and 68°. Third angle?",
+            "options": [
+                "52°",
+                "54°",
+                "55°",
+                "64°"
+            ],
+            "optionsEn": [
+                "52°",
+                "54°",
+                "55°",
+                "64°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 54°",
+            "explanationEn": "Correct answer: 54°",
+            "learningOutcome": "Angles of a Triangle: practice (triangles)"
+        },
+        {
+            "key": "g9-ch16-g021",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 64°, 87°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 64° and 87°. Third angle?",
+            "options": [
+                "30°",
+                "27°",
+                "29°",
+                "39°"
+            ],
+            "optionsEn": [
+                "30°",
+                "27°",
+                "29°",
+                "39°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 29°",
+            "explanationEn": "Correct answer: 29°",
+            "learningOutcome": "Angles of a Triangle: practice (triangles)"
+        }
+    ]
 }

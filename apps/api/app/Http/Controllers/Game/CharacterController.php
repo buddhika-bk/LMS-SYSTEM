@@ -13,8 +13,8 @@ use Illuminate\Validation\ValidationException;
 /** Character setup and wardrobe for the student's current grade profile (report §6, §14). */
 class CharacterController
 {
-    /** Categories a student may leave empty; the rest always show something. */
-    private const OPTIONAL = ['outerwear', 'accessories', 'background'];
+    /** Bottoms are optional because every top or dress has default trousers or a skirt drawn with it. */
+    private const OPTIONAL = AvatarCatalog::OPTIONAL;
 
     public function show(Request $request): array
     {
@@ -66,6 +66,7 @@ class CharacterController
                 ->map(fn ($item) => [
                     'id' => $item->id, 'code' => $item->item_code, 'category' => $item->category, 'title' => $item->title,
                     'assetKey' => $item->asset_key, 'priceCoins' => (int) $item->price_coins, 'starter' => (bool) $item->is_starter,
+                    'pro' => ($item->tier ?? 'standard') === 'pro',
                     'owned' => $owned->has($item->id), 'equipped' => $equipped->has($item->id),
                     'compatible' => AvatarCatalog::compatible($item, $profile->base_presentation),
                     'compatibleWith' => json_decode($item->compatibility ?? 'null', true)['base'] ?? AvatarCatalog::BASES,

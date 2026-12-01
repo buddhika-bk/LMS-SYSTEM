@@ -1,277 +1,802 @@
 {
- "number": 7,
- "part": 1,
- "title": "වර්ගජ ප්‍රකාශනවල සාධක",
- "titleEn": "Factors of Quadratic Expressions",
- "outcomes": [
-  "ත්‍රිපද වර්ගජ ප්‍රකාශනවල සාධක සෙවීම",
-  "වර්ග දෙකක අන්තරයේ සාධක සෙවීම"
- ],
- "outcomesEn": [
-  "Find the factors of trinomial quadratic expressions",
-  "Find the factors of the difference of two squares"
- ],
- "questions": [
-  {
-   "key": "g10-ch07-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "x² + 7x + 10 සාධකවලට වෙන් කළ විට කුමක්ද?",
-   "promptEn": "Factorise x² + 7x + 10.",
-   "options": [
-    "(x + 2)(x + 5)",
-    "(x + 1)(x + 10)",
-    "(x − 2)(x − 5)",
-    "(x + 7)(x + 3)"
-   ],
-   "optionsEn": [
-    "(x + 2)(x + 5)",
-    "(x + 1)(x + 10)",
-    "(x − 2)(x − 5)",
-    "(x + 7)(x + 3)"
-   ],
-   "correct": 0,
-   "explanation": "ගුණිතය 10, එකතුව 7: 2 හා 5.",
-   "explanationEn": "Product 10, sum 7: 2 and 5.",
-   "learningOutcome": "Factorise trinomial quadratics"
-  },
-  {
-   "key": "g10-ch07-q02",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "2x² + 7x + 3 සාධකවලට වෙන් කළ විට කුමක්ද?",
-   "promptEn": "Factorise 2x² + 7x + 3.",
-   "options": [
-    "(2x + 1)(x + 3)",
-    "(2x + 3)(x + 1)",
-    "(x + 1)(x + 3)",
-    "(2x − 1)(x − 3)"
-   ],
-   "optionsEn": [
-    "(2x + 1)(x + 3)",
-    "(2x + 3)(x + 1)",
-    "(x + 1)(x + 3)",
-    "(2x − 1)(x − 3)"
-   ],
-   "correct": 0,
-   "explanation": "2 × 3 = 6, එකතුව 7: 6 හා 1. 2x² + 6x + x + 3 = (2x + 1)(x + 3).",
-   "explanationEn": "2 × 3 = 6 with sum 7: 6 and 1. 2x² + 6x + x + 3 = (2x + 1)(x + 3).",
-   "learningOutcome": "Factorise trinomial quadratics"
-  },
-  {
-   "key": "g10-ch07-q03",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "3x² − 10x + 8 සාධකවලට වෙන් කළ විට කුමක්ද?",
-   "promptEn": "Factorise 3x² − 10x + 8.",
-   "options": [
-    "(3x − 4)(x − 2)",
-    "(3x + 4)(x + 2)",
-    "(3x − 2)(x − 4)",
-    "(3x − 8)(x − 1)"
-   ],
-   "optionsEn": [
-    "(3x − 4)(x − 2)",
-    "(3x + 4)(x + 2)",
-    "(3x − 2)(x − 4)",
-    "(3x − 8)(x − 1)"
-   ],
-   "correct": 0,
-   "explanation": "3 × 8 = 24, එකතුව −10: −6 හා −4. 3x² − 6x − 4x + 8 = (3x − 4)(x − 2).",
-   "explanationEn": "3 × 8 = 24 with sum −10: −6 and −4, giving (3x − 4)(x − 2).",
-   "learningOutcome": "Factorise trinomial quadratics"
-  },
-  {
-   "key": "g10-ch07-q04",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "x² − 3x − 18 සාධකවලට වෙන් කළ විට කුමක්ද?",
-   "promptEn": "Factorise x² − 3x − 18.",
-   "options": [
-    "(x − 6)(x + 3)",
-    "(x + 6)(x − 3)",
-    "(x − 9)(x + 2)",
-    "(x − 18)(x + 1)"
-   ],
-   "optionsEn": [
-    "(x − 6)(x + 3)",
-    "(x + 6)(x − 3)",
-    "(x − 9)(x + 2)",
-    "(x − 18)(x + 1)"
-   ],
-   "correct": 0,
-   "explanation": "ගුණිතය −18, එකතුව −3: −6 හා 3.",
-   "explanationEn": "Product −18, sum −3: −6 and 3.",
-   "learningOutcome": "Factorise trinomial quadratics"
-  },
-  {
-   "key": "g10-ch07-q05",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "9x² − 16 සාධකවලට වෙන් කළ විට කුමක්ද?",
-   "promptEn": "Factorise 9x² − 16.",
-   "options": [
-    "(3x + 4)(3x − 4)",
-    "(9x + 4)(x − 4)",
-    "(3x − 4)²",
-    "(3x + 8)(3x − 2)"
-   ],
-   "optionsEn": [
-    "(3x + 4)(3x − 4)",
-    "(9x + 4)(x − 4)",
-    "(3x − 4)²",
-    "(3x + 8)(3x − 2)"
-   ],
-   "correct": 0,
-   "explanation": "(3x)² − 4².",
-   "explanationEn": "(3x)² − 4².",
-   "learningOutcome": "Factorise a difference of two squares"
-  },
-  {
-   "key": "g10-ch07-q06",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "2x² − 18 සම්පූර්ණයෙන්ම සාධකවලට වෙන් කළ විට කුමක්ද?",
-   "promptEn": "Fully factorise 2x² − 18.",
-   "options": [
-    "2(x + 3)(x − 3)",
-    "(2x + 6)(x − 3)",
-    "2(x − 3)²",
-    "(x + 9)(2x − 2)"
-   ],
-   "optionsEn": [
-    "2(x + 3)(x − 3)",
-    "(2x + 6)(x − 3)",
-    "2(x − 3)²",
-    "(x + 9)(2x − 2)"
-   ],
-   "correct": 0,
-   "explanation": "2(x² − 9) = 2(x + 3)(x − 3).",
-   "explanationEn": "2(x² − 9) = 2(x + 3)(x − 3).",
-   "learningOutcome": "Factorise a difference of two squares"
-  },
-  {
-   "key": "g10-ch07-q07",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "4x² + 12x + 9 සාධකවලට වෙන් කළ විට කුමක්ද?",
-   "promptEn": "Factorise 4x² + 12x + 9.",
-   "options": [
-    "(2x + 3)²",
-    "(4x + 3)(x + 3)",
-    "(2x + 9)(2x + 1)",
-    "(2x − 3)²"
-   ],
-   "optionsEn": [
-    "(2x + 3)²",
-    "(4x + 3)(x + 3)",
-    "(2x + 9)(2x + 1)",
-    "(2x − 3)²"
-   ],
-   "correct": 0,
-   "explanation": "(2x)² + 2(2x)(3) + 3² = (2x + 3)².",
-   "explanationEn": "(2x)² + 2(2x)(3) + 3² = (2x + 3)².",
-   "learningOutcome": "Factorise trinomial quadratics"
-  },
-  {
-   "key": "g10-ch07-q08",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "73² − 27² හි අගය සොයන්න.",
-   "promptEn": "Find 73² − 27².",
-   "answer": "4600",
-   "explanation": "(73 + 27)(73 − 27) = 100 × 46 = 4600.",
-   "explanationEn": "(73 + 27)(73 − 27) = 100 × 46 = 4600.",
-   "learningOutcome": "Factorise a difference of two squares"
-  },
-  {
-   "key": "g10-ch07-q09",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "2x² + 5x − 3 = (2x − 1)(x + k) නම් k කීයද?",
-   "promptEn": "If 2x² + 5x − 3 = (2x − 1)(x + k), find k.",
-   "answer": "3",
-   "explanation": "(2x − 1)(x + 3) = 2x² + 6x − x − 3 = 2x² + 5x − 3.",
-   "explanationEn": "(2x − 1)(x + 3) = 2x² + 6x − x − 3 = 2x² + 5x − 3.",
-   "learningOutcome": "Factorise trinomial quadratics"
-  },
-  {
-   "key": "g10-ch07-q10",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "6.5² − 3.5² හි අගය සොයන්න.",
-   "promptEn": "Find 6.5² − 3.5².",
-   "answer": "30",
-   "explanation": "(6.5 + 3.5)(6.5 − 3.5) = 10 × 3 = 30.",
-   "explanationEn": "(6.5 + 3.5)(6.5 − 3.5) = 10 × 3 = 30.",
-   "learningOutcome": "Factorise a difference of two squares"
-  },
-  {
-   "key": "g10-ch07-q11",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "x² − 1 = (x + 1)(x − 1) වේ.",
-   "promptEn": "x² − 1 = (x + 1)(x − 1).",
-   "correct": 0,
-   "explanation": "වර්ග දෙකක අන්තරය.",
-   "explanationEn": "It is a difference of two squares.",
-   "learningOutcome": "Factorise a difference of two squares"
-  },
-  {
-   "key": "g10-ch07-q12",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "2x² + 3x + 1 = (2x + 1)(x + 1) වේ.",
-   "promptEn": "2x² + 3x + 1 = (2x + 1)(x + 1).",
-   "correct": 0,
-   "explanation": "2x² + 2x + x + 1 = 2x² + 3x + 1.",
-   "explanationEn": "2x² + 2x + x + 1 = 2x² + 3x + 1.",
-   "learningOutcome": "Factorise trinomial quadratics"
-  },
-  {
-   "key": "g10-ch07-q13",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "x² + 4 = (x + 2)² වේ.",
-   "promptEn": "x² + 4 = (x + 2)².",
-   "correct": 1,
-   "explanation": "(x + 2)² = x² + 4x + 4.",
-   "explanationEn": "(x + 2)² = x² + 4x + 4.",
-   "learningOutcome": "Factorise trinomial quadratics"
-  },
-  {
-   "key": "g10-ch07-q14",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "a² − b² සාධකවලට වෙන් කළ විට කුමක්ද?",
-   "promptEn": "Factorise a² − b².",
-   "options": [
-    "(a + b)(a − b)",
-    "(a − b)²",
-    "(a + b)²",
-    "a(a − b²)"
-   ],
-   "optionsEn": [
-    "(a + b)(a − b)",
-    "(a − b)²",
-    "(a + b)²",
-    "a(a − b²)"
-   ],
-   "correct": 0,
-   "explanation": "වර්ග දෙකක අන්තරයේ සූත්‍රය.",
-   "explanationEn": "The difference of two squares formula.",
-   "learningOutcome": "Factorise a difference of two squares"
-  },
-  {
-   "key": "g10-ch07-q15",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "x² + 9x + 20 = (x + 4)(x + k) නම් k කීයද?",
-   "promptEn": "If x² + 9x + 20 = (x + 4)(x + k), find k.",
-   "answer": "5",
-   "explanation": "4k = 20, 4 + k = 9 → k = 5.",
-   "explanationEn": "4k = 20 and 4 + k = 9, so k = 5.",
-   "learningOutcome": "Factorise trinomial quadratics"
-  }
- ]
+    "number": 7,
+    "part": 1,
+    "title": "වර්ගජ ප්‍රකාශනවල සාධක",
+    "titleEn": "Factors of Quadratic Expressions",
+    "outcomes": [
+        "ත්‍රිපද වර්ගජ ප්‍රකාශනවල සාධක සෙවීම",
+        "වර්ග දෙකක අන්තරයේ සාධක සෙවීම"
+    ],
+    "outcomesEn": [
+        "Find the factors of trinomial quadratic expressions",
+        "Find the factors of the difference of two squares"
+    ],
+    "questions": [
+        {
+            "key": "g10-ch07-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "x² + 7x + 10 සාධකවලට වෙන් කළ විට කුමක්ද?",
+            "promptEn": "Factorise x² + 7x + 10.",
+            "options": [
+                "(x + 2)(x + 5)",
+                "(x + 1)(x + 10)",
+                "(x − 2)(x − 5)",
+                "(x + 7)(x + 3)"
+            ],
+            "optionsEn": [
+                "(x + 2)(x + 5)",
+                "(x + 1)(x + 10)",
+                "(x − 2)(x − 5)",
+                "(x + 7)(x + 3)"
+            ],
+            "correct": 0,
+            "explanation": "ගුණිතය 10, එකතුව 7: 2 හා 5.",
+            "explanationEn": "Product 10, sum 7: 2 and 5.",
+            "learningOutcome": "Factorise trinomial quadratics"
+        },
+        {
+            "key": "g10-ch07-q02",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2x² + 7x + 3 සාධකවලට වෙන් කළ විට කුමක්ද?",
+            "promptEn": "Factorise 2x² + 7x + 3.",
+            "options": [
+                "(2x + 1)(x + 3)",
+                "(2x + 3)(x + 1)",
+                "(x + 1)(x + 3)",
+                "(2x − 1)(x − 3)"
+            ],
+            "optionsEn": [
+                "(2x + 1)(x + 3)",
+                "(2x + 3)(x + 1)",
+                "(x + 1)(x + 3)",
+                "(2x − 1)(x − 3)"
+            ],
+            "correct": 0,
+            "explanation": "2 × 3 = 6, එකතුව 7: 6 හා 1. 2x² + 6x + x + 3 = (2x + 1)(x + 3).",
+            "explanationEn": "2 × 3 = 6 with sum 7: 6 and 1. 2x² + 6x + x + 3 = (2x + 1)(x + 3).",
+            "learningOutcome": "Factorise trinomial quadratics"
+        },
+        {
+            "key": "g10-ch07-q03",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3x² − 10x + 8 සාධකවලට වෙන් කළ විට කුමක්ද?",
+            "promptEn": "Factorise 3x² − 10x + 8.",
+            "options": [
+                "(3x − 4)(x − 2)",
+                "(3x + 4)(x + 2)",
+                "(3x − 2)(x − 4)",
+                "(3x − 8)(x − 1)"
+            ],
+            "optionsEn": [
+                "(3x − 4)(x − 2)",
+                "(3x + 4)(x + 2)",
+                "(3x − 2)(x − 4)",
+                "(3x − 8)(x − 1)"
+            ],
+            "correct": 0,
+            "explanation": "3 × 8 = 24, එකතුව −10: −6 හා −4. 3x² − 6x − 4x + 8 = (3x − 4)(x − 2).",
+            "explanationEn": "3 × 8 = 24 with sum −10: −6 and −4, giving (3x − 4)(x − 2).",
+            "learningOutcome": "Factorise trinomial quadratics"
+        },
+        {
+            "key": "g10-ch07-q04",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² − 3x − 18 සාධකවලට වෙන් කළ විට කුමක්ද?",
+            "promptEn": "Factorise x² − 3x − 18.",
+            "options": [
+                "(x − 6)(x + 3)",
+                "(x + 6)(x − 3)",
+                "(x − 9)(x + 2)",
+                "(x − 18)(x + 1)"
+            ],
+            "optionsEn": [
+                "(x − 6)(x + 3)",
+                "(x + 6)(x − 3)",
+                "(x − 9)(x + 2)",
+                "(x − 18)(x + 1)"
+            ],
+            "correct": 0,
+            "explanation": "ගුණිතය −18, එකතුව −3: −6 හා 3.",
+            "explanationEn": "Product −18, sum −3: −6 and 3.",
+            "learningOutcome": "Factorise trinomial quadratics"
+        },
+        {
+            "key": "g10-ch07-q05",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "9x² − 16 සාධකවලට වෙන් කළ විට කුමක්ද?",
+            "promptEn": "Factorise 9x² − 16.",
+            "options": [
+                "(3x + 4)(3x − 4)",
+                "(9x + 4)(x − 4)",
+                "(3x − 4)²",
+                "(3x + 8)(3x − 2)"
+            ],
+            "optionsEn": [
+                "(3x + 4)(3x − 4)",
+                "(9x + 4)(x − 4)",
+                "(3x − 4)²",
+                "(3x + 8)(3x − 2)"
+            ],
+            "correct": 0,
+            "explanation": "(3x)² − 4².",
+            "explanationEn": "(3x)² − 4².",
+            "learningOutcome": "Factorise a difference of two squares"
+        },
+        {
+            "key": "g10-ch07-q06",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "2x² − 18 සම්පූර්ණයෙන්ම සාධකවලට වෙන් කළ විට කුමක්ද?",
+            "promptEn": "Fully factorise 2x² − 18.",
+            "options": [
+                "2(x + 3)(x − 3)",
+                "(2x + 6)(x − 3)",
+                "2(x − 3)²",
+                "(x + 9)(2x − 2)"
+            ],
+            "optionsEn": [
+                "2(x + 3)(x − 3)",
+                "(2x + 6)(x − 3)",
+                "2(x − 3)²",
+                "(x + 9)(2x − 2)"
+            ],
+            "correct": 0,
+            "explanation": "2(x² − 9) = 2(x + 3)(x − 3).",
+            "explanationEn": "2(x² − 9) = 2(x + 3)(x − 3).",
+            "learningOutcome": "Factorise a difference of two squares"
+        },
+        {
+            "key": "g10-ch07-q07",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "4x² + 12x + 9 සාධකවලට වෙන් කළ විට කුමක්ද?",
+            "promptEn": "Factorise 4x² + 12x + 9.",
+            "options": [
+                "(2x + 3)²",
+                "(4x + 3)(x + 3)",
+                "(2x + 9)(2x + 1)",
+                "(2x − 3)²"
+            ],
+            "optionsEn": [
+                "(2x + 3)²",
+                "(4x + 3)(x + 3)",
+                "(2x + 9)(2x + 1)",
+                "(2x − 3)²"
+            ],
+            "correct": 0,
+            "explanation": "(2x)² + 2(2x)(3) + 3² = (2x + 3)².",
+            "explanationEn": "(2x)² + 2(2x)(3) + 3² = (2x + 3)².",
+            "learningOutcome": "Factorise trinomial quadratics"
+        },
+        {
+            "key": "g10-ch07-q08",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "73² − 27² හි අගය සොයන්න.",
+            "promptEn": "Find 73² − 27².",
+            "answer": "4600",
+            "explanation": "(73 + 27)(73 − 27) = 100 × 46 = 4600.",
+            "explanationEn": "(73 + 27)(73 − 27) = 100 × 46 = 4600.",
+            "learningOutcome": "Factorise a difference of two squares"
+        },
+        {
+            "key": "g10-ch07-q09",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "2x² + 5x − 3 = (2x − 1)(x + k) නම් k කීයද?",
+            "promptEn": "If 2x² + 5x − 3 = (2x − 1)(x + k), find k.",
+            "answer": "3",
+            "explanation": "(2x − 1)(x + 3) = 2x² + 6x − x − 3 = 2x² + 5x − 3.",
+            "explanationEn": "(2x − 1)(x + 3) = 2x² + 6x − x − 3 = 2x² + 5x − 3.",
+            "learningOutcome": "Factorise trinomial quadratics"
+        },
+        {
+            "key": "g10-ch07-q10",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "6.5² − 3.5² හි අගය සොයන්න.",
+            "promptEn": "Find 6.5² − 3.5².",
+            "answer": "30",
+            "explanation": "(6.5 + 3.5)(6.5 − 3.5) = 10 × 3 = 30.",
+            "explanationEn": "(6.5 + 3.5)(6.5 − 3.5) = 10 × 3 = 30.",
+            "learningOutcome": "Factorise a difference of two squares"
+        },
+        {
+            "key": "g10-ch07-q11",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "x² − 1 = (x + 1)(x − 1) වේ.",
+            "promptEn": "x² − 1 = (x + 1)(x − 1).",
+            "correct": 0,
+            "explanation": "වර්ග දෙකක අන්තරය.",
+            "explanationEn": "It is a difference of two squares.",
+            "learningOutcome": "Factorise a difference of two squares"
+        },
+        {
+            "key": "g10-ch07-q12",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "2x² + 3x + 1 = (2x + 1)(x + 1) වේ.",
+            "promptEn": "2x² + 3x + 1 = (2x + 1)(x + 1).",
+            "correct": 0,
+            "explanation": "2x² + 2x + x + 1 = 2x² + 3x + 1.",
+            "explanationEn": "2x² + 2x + x + 1 = 2x² + 3x + 1.",
+            "learningOutcome": "Factorise trinomial quadratics"
+        },
+        {
+            "key": "g10-ch07-q13",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "x² + 4 = (x + 2)² වේ.",
+            "promptEn": "x² + 4 = (x + 2)².",
+            "correct": 1,
+            "explanation": "(x + 2)² = x² + 4x + 4.",
+            "explanationEn": "(x + 2)² = x² + 4x + 4.",
+            "learningOutcome": "Factorise trinomial quadratics"
+        },
+        {
+            "key": "g10-ch07-q14",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "a² − b² සාධකවලට වෙන් කළ විට කුමක්ද?",
+            "promptEn": "Factorise a² − b².",
+            "options": [
+                "(a + b)(a − b)",
+                "(a − b)²",
+                "(a + b)²",
+                "a(a − b²)"
+            ],
+            "optionsEn": [
+                "(a + b)(a − b)",
+                "(a − b)²",
+                "(a + b)²",
+                "a(a − b²)"
+            ],
+            "correct": 0,
+            "explanation": "වර්ග දෙකක අන්තරයේ සූත්‍රය.",
+            "explanationEn": "The difference of two squares formula.",
+            "learningOutcome": "Factorise a difference of two squares"
+        },
+        {
+            "key": "g10-ch07-q15",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "x² + 9x + 20 = (x + 4)(x + k) නම් k කීයද?",
+            "promptEn": "If x² + 9x + 20 = (x + 4)(x + k), find k.",
+            "answer": "5",
+            "explanation": "4k = 20, 4 + k = 9 → k = 5.",
+            "explanationEn": "4k = 20 and 4 + k = 9, so k = 5.",
+            "learningOutcome": "Factorise trinomial quadratics"
+        },
+        {
+            "key": "g10-ch07-g001",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² − 36",
+            "promptEn": "x² − 36",
+            "options": [
+                "(x − 36)(x + 1)",
+                "(x + 6)(x − 6)",
+                "(x + 6)²",
+                "(x − 6)²"
+            ],
+            "optionsEn": [
+                "(x − 36)(x + 1)",
+                "(x + 6)(x − 6)",
+                "(x + 6)²",
+                "(x − 6)²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: (x + 6)(x − 6)",
+            "explanationEn": "Correct answer: (x + 6)(x − 6)",
+            "learningOutcome": "Factors of Quadratic Expressions: practice (factorquad)"
+        },
+        {
+            "key": "g10-ch07-g002",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 8x − 9",
+            "promptEn": "x² + 8x − 9",
+            "options": [
+                "(x + 1)(x − 9)",
+                "(x + 1)(x + 9)",
+                "(x − 1)(x − 9)",
+                "(x − 1)(x + 9)"
+            ],
+            "optionsEn": [
+                "(x + 1)(x − 9)",
+                "(x + 1)(x + 9)",
+                "(x − 1)(x − 9)",
+                "(x − 1)(x + 9)"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: (x − 1)(x + 9)",
+            "explanationEn": "Correct answer: (x − 1)(x + 9)",
+            "learningOutcome": "Factors of Quadratic Expressions: practice (factorquad)"
+        },
+        {
+            "key": "g10-ch07-g003",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 11x + 30",
+            "promptEn": "x² + 11x + 30",
+            "options": [
+                "(x + 5)(x − 6)",
+                "(x + 5)(x + 6)",
+                "(x − 5)(x − 6)",
+                "(x + 6)(x + 7)"
+            ],
+            "optionsEn": [
+                "(x + 5)(x − 6)",
+                "(x + 5)(x + 6)",
+                "(x − 5)(x − 6)",
+                "(x + 6)(x + 7)"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: (x + 5)(x + 6)",
+            "explanationEn": "Correct answer: (x + 5)(x + 6)",
+            "learningOutcome": "Factors of Quadratic Expressions: practice (factorquad)"
+        },
+        {
+            "key": "g10-ch07-g004",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² − 25",
+            "promptEn": "x² − 25",
+            "options": [
+                "(x − 5)²",
+                "(x − 25)(x + 1)",
+                "(x + 5)²",
+                "(x + 5)(x − 5)"
+            ],
+            "optionsEn": [
+                "(x − 5)²",
+                "(x − 25)(x + 1)",
+                "(x + 5)²",
+                "(x + 5)(x − 5)"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: (x + 5)(x − 5)",
+            "explanationEn": "Correct answer: (x + 5)(x − 5)",
+            "learningOutcome": "Factors of Quadratic Expressions: practice (factorquad)"
+        },
+        {
+            "key": "g10-ch07-g005",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² − 16",
+            "promptEn": "x² − 16",
+            "options": [
+                "(x + 4)²",
+                "(x − 4)²",
+                "(x − 16)(x + 1)",
+                "(x + 4)(x − 4)"
+            ],
+            "optionsEn": [
+                "(x + 4)²",
+                "(x − 4)²",
+                "(x − 16)(x + 1)",
+                "(x + 4)(x − 4)"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: (x + 4)(x − 4)",
+            "explanationEn": "Correct answer: (x + 4)(x − 4)",
+            "learningOutcome": "Factors of Quadratic Expressions: practice (factorquad)"
+        },
+        {
+            "key": "g10-ch07-g006",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 3x − 54",
+            "promptEn": "x² + 3x − 54",
+            "options": [
+                "(x − 6)(x + 9)",
+                "(x − 6)(x − 9)",
+                "(x + 6)(x − 9)",
+                "(x + 6)(x + 9)"
+            ],
+            "optionsEn": [
+                "(x − 6)(x + 9)",
+                "(x − 6)(x − 9)",
+                "(x + 6)(x − 9)",
+                "(x + 6)(x + 9)"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: (x − 6)(x + 9)",
+            "explanationEn": "Correct answer: (x − 6)(x + 9)",
+            "learningOutcome": "Factors of Quadratic Expressions: practice (factorquad)"
+        },
+        {
+            "key": "g10-ch07-g007",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 11x + 24",
+            "promptEn": "x² + 11x + 24",
+            "options": [
+                "(x − 3)(x − 8)",
+                "(x + 4)(x + 9)",
+                "(x + 3)(x − 8)",
+                "(x + 3)(x + 8)"
+            ],
+            "optionsEn": [
+                "(x − 3)(x − 8)",
+                "(x + 4)(x + 9)",
+                "(x + 3)(x − 8)",
+                "(x + 3)(x + 8)"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: (x + 3)(x + 8)",
+            "explanationEn": "Correct answer: (x + 3)(x + 8)",
+            "learningOutcome": "Factors of Quadratic Expressions: practice (factorquad)"
+        },
+        {
+            "key": "g10-ch07-g008",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 4x − 32",
+            "promptEn": "x² + 4x − 32",
+            "options": [
+                "(x + 4)(x + 8)",
+                "(x − 4)(x − 8)",
+                "(x + 4)(x − 8)",
+                "(x − 4)(x + 8)"
+            ],
+            "optionsEn": [
+                "(x + 4)(x + 8)",
+                "(x − 4)(x − 8)",
+                "(x + 4)(x − 8)",
+                "(x − 4)(x + 8)"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: (x − 4)(x + 8)",
+            "explanationEn": "Correct answer: (x − 4)(x + 8)",
+            "learningOutcome": "Factors of Quadratic Expressions: practice (factorquad)"
+        },
+        {
+            "key": "g10-ch07-g009",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 11x + 18",
+            "promptEn": "x² + 11x + 18",
+            "options": [
+                "(x + 2)(x − 9)",
+                "(x + 3)(x + 10)",
+                "(x − 2)(x − 9)",
+                "(x + 2)(x + 9)"
+            ],
+            "optionsEn": [
+                "(x + 2)(x − 9)",
+                "(x + 3)(x + 10)",
+                "(x − 2)(x − 9)",
+                "(x + 2)(x + 9)"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: (x + 2)(x + 9)",
+            "explanationEn": "Correct answer: (x + 2)(x + 9)",
+            "learningOutcome": "Factors of Quadratic Expressions: practice (factorquad)"
+        },
+        {
+            "key": "g10-ch07-g010",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 6x − 7",
+            "promptEn": "x² + 6x − 7",
+            "options": [
+                "(x + 1)(x − 7)",
+                "(x + 1)(x + 7)",
+                "(x − 1)(x − 7)",
+                "(x − 1)(x + 7)"
+            ],
+            "optionsEn": [
+                "(x + 1)(x − 7)",
+                "(x + 1)(x + 7)",
+                "(x − 1)(x − 7)",
+                "(x − 1)(x + 7)"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: (x − 1)(x + 7)",
+            "explanationEn": "Correct answer: (x − 1)(x + 7)",
+            "learningOutcome": "Factors of Quadratic Expressions: practice (factorquad)"
+        },
+        {
+            "key": "g10-ch07-g011",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² − 1",
+            "promptEn": "x² − 1",
+            "options": [
+                "(x − 1)(x + 1)",
+                "(x + 1)²",
+                "(x − 1)²",
+                "(x + 1)(x − 1)"
+            ],
+            "optionsEn": [
+                "(x − 1)(x + 1)",
+                "(x + 1)²",
+                "(x − 1)²",
+                "(x + 1)(x − 1)"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: (x + 1)(x − 1)",
+            "explanationEn": "Correct answer: (x + 1)(x − 1)",
+            "learningOutcome": "Factors of Quadratic Expressions: practice (factorquad)"
+        },
+        {
+            "key": "g10-ch07-g012",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 13x + 42",
+            "promptEn": "x² + 13x + 42",
+            "options": [
+                "(x + 6)(x − 7)",
+                "(x + 6)(x + 7)",
+                "(x − 6)(x − 7)",
+                "(x + 7)(x + 8)"
+            ],
+            "optionsEn": [
+                "(x + 6)(x − 7)",
+                "(x + 6)(x + 7)",
+                "(x − 6)(x − 7)",
+                "(x + 7)(x + 8)"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: (x + 6)(x + 7)",
+            "explanationEn": "Correct answer: (x + 6)(x + 7)",
+            "learningOutcome": "Factors of Quadratic Expressions: practice (factorquad)"
+        },
+        {
+            "key": "g10-ch07-g013",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + x − 6",
+            "promptEn": "x² + x − 6",
+            "options": [
+                "(x − 2)(x − 3)",
+                "(x + 2)(x + 3)",
+                "(x + 2)(x − 3)",
+                "(x − 2)(x + 3)"
+            ],
+            "optionsEn": [
+                "(x − 2)(x − 3)",
+                "(x + 2)(x + 3)",
+                "(x + 2)(x − 3)",
+                "(x − 2)(x + 3)"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: (x − 2)(x + 3)",
+            "explanationEn": "Correct answer: (x − 2)(x + 3)",
+            "learningOutcome": "Factors of Quadratic Expressions: practice (factorquad)"
+        },
+        {
+            "key": "g10-ch07-g014",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 14x + 48",
+            "promptEn": "x² + 14x + 48",
+            "options": [
+                "(x − 6)(x − 8)",
+                "(x + 6)(x + 8)",
+                "(x + 6)(x − 8)",
+                "(x + 7)(x + 9)"
+            ],
+            "optionsEn": [
+                "(x − 6)(x − 8)",
+                "(x + 6)(x + 8)",
+                "(x + 6)(x − 8)",
+                "(x + 7)(x + 9)"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: (x + 6)(x + 8)",
+            "explanationEn": "Correct answer: (x + 6)(x + 8)",
+            "learningOutcome": "Factors of Quadratic Expressions: practice (factorquad)"
+        },
+        {
+            "key": "g10-ch07-g015",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 7x + 6",
+            "promptEn": "x² + 7x + 6",
+            "options": [
+                "(x + 2)(x + 7)",
+                "(x + 1)(x + 6)",
+                "(x − 1)(x − 6)",
+                "(x + 1)(x − 6)"
+            ],
+            "optionsEn": [
+                "(x + 2)(x + 7)",
+                "(x + 1)(x + 6)",
+                "(x − 1)(x − 6)",
+                "(x + 1)(x − 6)"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: (x + 1)(x + 6)",
+            "explanationEn": "Correct answer: (x + 1)(x + 6)",
+            "learningOutcome": "Factors of Quadratic Expressions: practice (factorquad)"
+        },
+        {
+            "key": "g10-ch07-g016",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 10x + 16",
+            "promptEn": "x² + 10x + 16",
+            "options": [
+                "(x − 2)(x − 8)",
+                "(x + 3)(x + 9)",
+                "(x + 2)(x − 8)",
+                "(x + 2)(x + 8)"
+            ],
+            "optionsEn": [
+                "(x − 2)(x − 8)",
+                "(x + 3)(x + 9)",
+                "(x + 2)(x − 8)",
+                "(x + 2)(x + 8)"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: (x + 2)(x + 8)",
+            "explanationEn": "Correct answer: (x + 2)(x + 8)",
+            "learningOutcome": "Factors of Quadratic Expressions: practice (factorquad)"
+        },
+        {
+            "key": "g10-ch07-g017",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² − 9",
+            "promptEn": "x² − 9",
+            "options": [
+                "(x + 3)²",
+                "(x − 9)(x + 1)",
+                "(x + 3)(x − 3)",
+                "(x − 3)²"
+            ],
+            "optionsEn": [
+                "(x + 3)²",
+                "(x − 9)(x + 1)",
+                "(x + 3)(x − 3)",
+                "(x − 3)²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: (x + 3)(x − 3)",
+            "explanationEn": "Correct answer: (x + 3)(x − 3)",
+            "learningOutcome": "Factors of Quadratic Expressions: practice (factorquad)"
+        },
+        {
+            "key": "g10-ch07-g018",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 4x − 45",
+            "promptEn": "x² + 4x − 45",
+            "options": [
+                "(x + 5)(x − 9)",
+                "(x + 5)(x + 9)",
+                "(x − 5)(x + 9)",
+                "(x − 5)(x − 9)"
+            ],
+            "optionsEn": [
+                "(x + 5)(x − 9)",
+                "(x + 5)(x + 9)",
+                "(x − 5)(x + 9)",
+                "(x − 5)(x − 9)"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: (x − 5)(x + 9)",
+            "explanationEn": "Correct answer: (x − 5)(x + 9)",
+            "learningOutcome": "Factors of Quadratic Expressions: practice (factorquad)"
+        },
+        {
+            "key": "g10-ch07-g019",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 15x + 54",
+            "promptEn": "x² + 15x + 54",
+            "options": [
+                "(x + 6)(x − 9)",
+                "(x + 6)(x + 9)",
+                "(x + 7)(x + 10)",
+                "(x − 6)(x − 9)"
+            ],
+            "optionsEn": [
+                "(x + 6)(x − 9)",
+                "(x + 6)(x + 9)",
+                "(x + 7)(x + 10)",
+                "(x − 6)(x − 9)"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: (x + 6)(x + 9)",
+            "explanationEn": "Correct answer: (x + 6)(x + 9)",
+            "learningOutcome": "Factors of Quadratic Expressions: practice (factorquad)"
+        },
+        {
+            "key": "g10-ch07-g020",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² − 4",
+            "promptEn": "x² − 4",
+            "options": [
+                "(x + 2)²",
+                "(x + 2)(x − 2)",
+                "(x − 2)²",
+                "(x − 4)(x + 1)"
+            ],
+            "optionsEn": [
+                "(x + 2)²",
+                "(x + 2)(x − 2)",
+                "(x − 2)²",
+                "(x − 4)(x + 1)"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: (x + 2)(x − 2)",
+            "explanationEn": "Correct answer: (x + 2)(x − 2)",
+            "learningOutcome": "Factors of Quadratic Expressions: practice (factorquad)"
+        },
+        {
+            "key": "g10-ch07-g021",
+            "generated": true,
+            "topic": "factorquad",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x² + 2x − 48",
+            "promptEn": "x² + 2x − 48",
+            "options": [
+                "(x − 6)(x − 8)",
+                "(x + 6)(x − 8)",
+                "(x + 6)(x + 8)",
+                "(x − 6)(x + 8)"
+            ],
+            "optionsEn": [
+                "(x − 6)(x − 8)",
+                "(x + 6)(x − 8)",
+                "(x + 6)(x + 8)",
+                "(x − 6)(x + 8)"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: (x − 6)(x + 8)",
+            "explanationEn": "Correct answer: (x − 6)(x + 8)",
+            "learningOutcome": "Factors of Quadratic Expressions: practice (factorquad)"
+        }
+    ]
 }

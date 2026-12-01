@@ -1,241 +1,3616 @@
 {
- "number": 1,
- "part": 1,
- "title": "සංඛ්‍යා රටා",
- "titleEn": "Number Patterns",
- "outcomes": [
-  "දී ඇති සංඛ්‍යා රටාවක n වන පදය හඳුනා ගැනීම",
-  "n වන පදය දී ඇති විට සංඛ්‍යා රටාවක ඕනෑම පදයක් සෙවීම"
- ],
- "outcomesEn": [
-  "Identify the nth term of a given number pattern",
-  "Find any term of a number pattern when the nth term is given"
- ],
- "questions": [
-  {
-   "key": "g8-ch01-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "3, 5, 7, 9, 11, ... රටාවේ ඊළඟ පදය කුමක්ද?",
-   "promptEn": "What is the next term of 3, 5, 7, 9, 11, ...?",
-   "answer": "13",
-   "explanation": "සෑම පදයකටම 2 බැගින් එකතු වේ: 11 + 2 = 13.",
-   "explanationEn": "Each term increases by 2: 11 + 2 = 13.",
-   "learningOutcome": "Continue a number pattern"
-  },
-  {
-   "key": "g8-ch01-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "2, 4, 6, 8, ... රටාවේ n වන පදය කුමක්ද?",
-   "promptEn": "What is the nth term of 2, 4, 6, 8, ...?",
-   "options": [
-    "2n",
-    "n + 2",
-    "2n + 1",
-    "n²"
-   ],
-   "optionsEn": [
-    "2n",
-    "n + 2",
-    "2n + 1",
-    "n²"
-   ],
-   "correct": 0,
-   "explanation": "1 වන පදය 2 × 1, 2 වන පදය 2 × 2 ... n වන පදය 2n.",
-   "explanationEn": "Term 1 is 2 × 1, term 2 is 2 × 2, so term n is 2n.",
-   "learningOutcome": "Identify the nth term"
-  },
-  {
-   "key": "g8-ch01-q03",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "3, 5, 7, 9, ... රටාවේ n වන පදය කුමක්ද?",
-   "promptEn": "What is the nth term of 3, 5, 7, 9, ...?",
-   "options": [
-    "2n + 1",
-    "2n − 1",
-    "n + 2",
-    "3n"
-   ],
-   "optionsEn": [
-    "2n + 1",
-    "2n − 1",
-    "n + 2",
-    "3n"
-   ],
-   "correct": 0,
-   "explanation": "වෙනස 2 නිසා 2n ආකාරයයි. n = 1 විට 3 ලැබීමට 1 එකතු කරයි: 2n + 1.",
-   "explanationEn": "The difference is 2, so it is 2n + something. For n = 1 to give 3, add 1: 2n + 1.",
-   "learningOutcome": "Identify the nth term"
-  },
-  {
-   "key": "g8-ch01-q04",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "5, 10, 15, 20, ... රටාවේ n වන පදය කුමක්ද?",
-   "promptEn": "What is the nth term of 5, 10, 15, 20, ...?",
-   "options": [
-    "5n",
-    "n + 5",
-    "5n + 5",
-    "10n"
-   ],
-   "optionsEn": [
-    "5n",
-    "n + 5",
-    "5n + 5",
-    "10n"
-   ],
-   "correct": 0,
-   "explanation": "මේවා 5 හි ගුණාකාර: 5 × n.",
-   "explanationEn": "These are multiples of 5: 5 × n.",
-   "learningOutcome": "Identify the nth term"
-  },
-  {
-   "key": "g8-ch01-q05",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "n වන පදය 3n වන රටාවේ 10 වන පදය කුමක්ද?",
-   "promptEn": "A pattern has nth term 3n. What is the 10th term?",
-   "answer": "30",
-   "explanation": "3 × 10 = 30.",
-   "explanationEn": "3 × 10 = 30.",
-   "learningOutcome": "Find a term from the nth term"
-  },
-  {
-   "key": "g8-ch01-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "n වන පදය 2n + 3 වන රටාවේ 7 වන පදය කුමක්ද?",
-   "promptEn": "A pattern has nth term 2n + 3. What is the 7th term?",
-   "answer": "17",
-   "explanation": "2 × 7 + 3 = 17.",
-   "explanationEn": "2 × 7 + 3 = 17.",
-   "learningOutcome": "Find a term from the nth term"
-  },
-  {
-   "key": "g8-ch01-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "n වන පදය 4n − 1 වන රටාවේ 5 වන පදය කුමක්ද?",
-   "promptEn": "A pattern has nth term 4n − 1. What is the 5th term?",
-   "answer": "19",
-   "explanation": "4 × 5 − 1 = 19.",
-   "explanationEn": "4 × 5 − 1 = 19.",
-   "learningOutcome": "Find a term from the nth term"
-  },
-  {
-   "key": "g8-ch01-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "n වන පදය 3n + 2 වන රටාවේ කුමන පදය 32 ද? (n හි අගය)",
-   "promptEn": "In the pattern with nth term 3n + 2, which term equals 32? (Give n)",
-   "answer": "10",
-   "explanation": "3n + 2 = 32 → 3n = 30 → n = 10.",
-   "explanationEn": "3n + 2 = 32, so 3n = 30 and n = 10.",
-   "learningOutcome": "Find the position of a term"
-  },
-  {
-   "key": "g8-ch01-q09",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "1, 4, 9, 16, ... රටාවේ n වන පදය n² වේ.",
-   "promptEn": "The nth term of 1, 4, 9, 16, ... is n².",
-   "correct": 0,
-   "explanation": "1², 2², 3², 4² ... → n².",
-   "explanationEn": "1², 2², 3², 4², ... gives n².",
-   "learningOutcome": "Identify the nth term"
-  },
-  {
-   "key": "g8-ch01-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "n වන පදය 2n − 1 වන රටාවේ පළමු පදය 2 වේ.",
-   "promptEn": "The first term of the pattern with nth term 2n − 1 is 2.",
-   "correct": 1,
-   "explanation": "n = 1: 2 × 1 − 1 = 1.",
-   "explanationEn": "For n = 1: 2 × 1 − 1 = 1.",
-   "learningOutcome": "Find a term from the nth term"
-  },
-  {
-   "key": "g8-ch01-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "4, 7, 10, 13, ... රටාවේ n වන පදය කුමක්ද?",
-   "promptEn": "What is the nth term of 4, 7, 10, 13, ...?",
-   "options": [
-    "3n + 1",
-    "3n + 4",
-    "4n",
-    "n + 3"
-   ],
-   "optionsEn": [
-    "3n + 1",
-    "3n + 4",
-    "4n",
-    "n + 3"
-   ],
-   "correct": 0,
-   "explanation": "වෙනස 3 නිසා 3n. n = 1 විට 4 ලැබීමට 1 එකතු: 3n + 1.",
-   "explanationEn": "The difference is 3, so 3n; for n = 1 to give 4, add 1: 3n + 1.",
-   "learningOutcome": "Identify the nth term"
-  },
-  {
-   "key": "g8-ch01-q12",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "4, 7, 10, 13, ... රටාවේ 20 වන පදය කුමක්ද?",
-   "promptEn": "What is the 20th term of 4, 7, 10, 13, ...?",
-   "answer": "61",
-   "explanation": "n වන පදය 3n + 1. 3 × 20 + 1 = 61.",
-   "explanationEn": "The nth term is 3n + 1, so 3 × 20 + 1 = 61.",
-   "learningOutcome": "Find a term from the nth term"
-  },
-  {
-   "key": "g8-ch01-q13",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "20, 17, 14, 11, ... රටාවේ n වන පදය කුමක්ද?",
-   "promptEn": "What is the nth term of 20, 17, 14, 11, ...?",
-   "options": [
-    "23 − 3n",
-    "3n + 17",
-    "20 − 3n",
-    "17 − 3n"
-   ],
-   "optionsEn": [
-    "23 − 3n",
-    "3n + 17",
-    "20 − 3n",
-    "17 − 3n"
-   ],
-   "correct": 0,
-   "explanation": "පද 3 බැගින් අඩු වේ: −3n. n = 1 විට 20 ලැබීමට 23 − 3n.",
-   "explanationEn": "Terms fall by 3, so −3n; for n = 1 to give 20, use 23 − 3n.",
-   "learningOutcome": "Identify the nth term"
-  },
-  {
-   "key": "g8-ch01-q14",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "1, 3, 6, 10, 15, ... රටාවේ ඊළඟ පදය කුමක්ද?",
-   "promptEn": "What is the next term of 1, 3, 6, 10, 15, ...?",
-   "answer": "21",
-   "explanation": "වෙනස 2, 3, 4, 5, ඊළඟට 6: 15 + 6 = 21.",
-   "explanationEn": "The differences are 2, 3, 4, 5 and next 6: 15 + 6 = 21.",
-   "learningOutcome": "Continue a number pattern"
-  },
-  {
-   "key": "g8-ch01-q15",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "n වන පදය 5n − 2 වන රටාවේ සියලු පද 3 න් ආරම්භ වී 5 බැගින් වැඩි වේ.",
-   "promptEn": "In the pattern with nth term 5n − 2, the terms start at 3 and increase by 5.",
-   "correct": 0,
-   "explanation": "n = 1: 3, n = 2: 8, n = 3: 13. වෙනස 5.",
-   "explanationEn": "n = 1 gives 3, n = 2 gives 8, n = 3 gives 13; the difference is 5.",
-   "learningOutcome": "Find terms from the nth term"
-  }
- ]
+    "number": 1,
+    "part": 1,
+    "title": "සංඛ්‍යා රටා",
+    "titleEn": "Number Patterns",
+    "outcomes": [
+        "දී ඇති සංඛ්‍යා රටාවක n වන පදය හඳුනා ගැනීම",
+        "n වන පදය දී ඇති විට සංඛ්‍යා රටාවක ඕනෑම පදයක් සෙවීම"
+    ],
+    "outcomesEn": [
+        "Identify the nth term of a given number pattern",
+        "Find any term of a number pattern when the nth term is given"
+    ],
+    "questions": [
+        {
+            "key": "g8-ch01-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "3, 5, 7, 9, 11, ... රටාවේ ඊළඟ පදය කුමක්ද?",
+            "promptEn": "What is the next term of 3, 5, 7, 9, 11, ...?",
+            "answer": "13",
+            "explanation": "සෑම පදයකටම 2 බැගින් එකතු වේ: 11 + 2 = 13.",
+            "explanationEn": "Each term increases by 2: 11 + 2 = 13.",
+            "learningOutcome": "Continue a number pattern"
+        },
+        {
+            "key": "g8-ch01-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "2, 4, 6, 8, ... රටාවේ n වන පදය කුමක්ද?",
+            "promptEn": "What is the nth term of 2, 4, 6, 8, ...?",
+            "options": [
+                "2n",
+                "n + 2",
+                "2n + 1",
+                "n²"
+            ],
+            "optionsEn": [
+                "2n",
+                "n + 2",
+                "2n + 1",
+                "n²"
+            ],
+            "correct": 0,
+            "explanation": "1 වන පදය 2 × 1, 2 වන පදය 2 × 2 ... n වන පදය 2n.",
+            "explanationEn": "Term 1 is 2 × 1, term 2 is 2 × 2, so term n is 2n.",
+            "learningOutcome": "Identify the nth term"
+        },
+        {
+            "key": "g8-ch01-q03",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3, 5, 7, 9, ... රටාවේ n වන පදය කුමක්ද?",
+            "promptEn": "What is the nth term of 3, 5, 7, 9, ...?",
+            "options": [
+                "2n + 1",
+                "2n − 1",
+                "n + 2",
+                "3n"
+            ],
+            "optionsEn": [
+                "2n + 1",
+                "2n − 1",
+                "n + 2",
+                "3n"
+            ],
+            "correct": 0,
+            "explanation": "වෙනස 2 නිසා 2n ආකාරයයි. n = 1 විට 3 ලැබීමට 1 එකතු කරයි: 2n + 1.",
+            "explanationEn": "The difference is 2, so it is 2n + something. For n = 1 to give 3, add 1: 2n + 1.",
+            "learningOutcome": "Identify the nth term"
+        },
+        {
+            "key": "g8-ch01-q04",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5, 10, 15, 20, ... රටාවේ n වන පදය කුමක්ද?",
+            "promptEn": "What is the nth term of 5, 10, 15, 20, ...?",
+            "options": [
+                "5n",
+                "n + 5",
+                "5n + 5",
+                "10n"
+            ],
+            "optionsEn": [
+                "5n",
+                "n + 5",
+                "5n + 5",
+                "10n"
+            ],
+            "correct": 0,
+            "explanation": "මේවා 5 හි ගුණාකාර: 5 × n.",
+            "explanationEn": "These are multiples of 5: 5 × n.",
+            "learningOutcome": "Identify the nth term"
+        },
+        {
+            "key": "g8-ch01-q05",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "n වන පදය 3n වන රටාවේ 10 වන පදය කුමක්ද?",
+            "promptEn": "A pattern has nth term 3n. What is the 10th term?",
+            "answer": "30",
+            "explanation": "3 × 10 = 30.",
+            "explanationEn": "3 × 10 = 30.",
+            "learningOutcome": "Find a term from the nth term"
+        },
+        {
+            "key": "g8-ch01-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "n වන පදය 2n + 3 වන රටාවේ 7 වන පදය කුමක්ද?",
+            "promptEn": "A pattern has nth term 2n + 3. What is the 7th term?",
+            "answer": "17",
+            "explanation": "2 × 7 + 3 = 17.",
+            "explanationEn": "2 × 7 + 3 = 17.",
+            "learningOutcome": "Find a term from the nth term"
+        },
+        {
+            "key": "g8-ch01-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "n වන පදය 4n − 1 වන රටාවේ 5 වන පදය කුමක්ද?",
+            "promptEn": "A pattern has nth term 4n − 1. What is the 5th term?",
+            "answer": "19",
+            "explanation": "4 × 5 − 1 = 19.",
+            "explanationEn": "4 × 5 − 1 = 19.",
+            "learningOutcome": "Find a term from the nth term"
+        },
+        {
+            "key": "g8-ch01-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "n වන පදය 3n + 2 වන රටාවේ කුමන පදය 32 ද? (n හි අගය)",
+            "promptEn": "In the pattern with nth term 3n + 2, which term equals 32? (Give n)",
+            "answer": "10",
+            "explanation": "3n + 2 = 32 → 3n = 30 → n = 10.",
+            "explanationEn": "3n + 2 = 32, so 3n = 30 and n = 10.",
+            "learningOutcome": "Find the position of a term"
+        },
+        {
+            "key": "g8-ch01-q09",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "1, 4, 9, 16, ... රටාවේ n වන පදය n² වේ.",
+            "promptEn": "The nth term of 1, 4, 9, 16, ... is n².",
+            "correct": 0,
+            "explanation": "1², 2², 3², 4² ... → n².",
+            "explanationEn": "1², 2², 3², 4², ... gives n².",
+            "learningOutcome": "Identify the nth term"
+        },
+        {
+            "key": "g8-ch01-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "n වන පදය 2n − 1 වන රටාවේ පළමු පදය 2 වේ.",
+            "promptEn": "The first term of the pattern with nth term 2n − 1 is 2.",
+            "correct": 1,
+            "explanation": "n = 1: 2 × 1 − 1 = 1.",
+            "explanationEn": "For n = 1: 2 × 1 − 1 = 1.",
+            "learningOutcome": "Find a term from the nth term"
+        },
+        {
+            "key": "g8-ch01-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4, 7, 10, 13, ... රටාවේ n වන පදය කුමක්ද?",
+            "promptEn": "What is the nth term of 4, 7, 10, 13, ...?",
+            "options": [
+                "3n + 1",
+                "3n + 4",
+                "4n",
+                "n + 3"
+            ],
+            "optionsEn": [
+                "3n + 1",
+                "3n + 4",
+                "4n",
+                "n + 3"
+            ],
+            "correct": 0,
+            "explanation": "වෙනස 3 නිසා 3n. n = 1 විට 4 ලැබීමට 1 එකතු: 3n + 1.",
+            "explanationEn": "The difference is 3, so 3n; for n = 1 to give 4, add 1: 3n + 1.",
+            "learningOutcome": "Identify the nth term"
+        },
+        {
+            "key": "g8-ch01-q12",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "4, 7, 10, 13, ... රටාවේ 20 වන පදය කුමක්ද?",
+            "promptEn": "What is the 20th term of 4, 7, 10, 13, ...?",
+            "answer": "61",
+            "explanation": "n වන පදය 3n + 1. 3 × 20 + 1 = 61.",
+            "explanationEn": "The nth term is 3n + 1, so 3 × 20 + 1 = 61.",
+            "learningOutcome": "Find a term from the nth term"
+        },
+        {
+            "key": "g8-ch01-q13",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "20, 17, 14, 11, ... රටාවේ n වන පදය කුමක්ද?",
+            "promptEn": "What is the nth term of 20, 17, 14, 11, ...?",
+            "options": [
+                "23 − 3n",
+                "3n + 17",
+                "20 − 3n",
+                "17 − 3n"
+            ],
+            "optionsEn": [
+                "23 − 3n",
+                "3n + 17",
+                "20 − 3n",
+                "17 − 3n"
+            ],
+            "correct": 0,
+            "explanation": "පද 3 බැගින් අඩු වේ: −3n. n = 1 විට 20 ලැබීමට 23 − 3n.",
+            "explanationEn": "Terms fall by 3, so −3n; for n = 1 to give 20, use 23 − 3n.",
+            "learningOutcome": "Identify the nth term"
+        },
+        {
+            "key": "g8-ch01-q14",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "1, 3, 6, 10, 15, ... රටාවේ ඊළඟ පදය කුමක්ද?",
+            "promptEn": "What is the next term of 1, 3, 6, 10, 15, ...?",
+            "answer": "21",
+            "explanation": "වෙනස 2, 3, 4, 5, ඊළඟට 6: 15 + 6 = 21.",
+            "explanationEn": "The differences are 2, 3, 4, 5 and next 6: 15 + 6 = 21.",
+            "learningOutcome": "Continue a number pattern"
+        },
+        {
+            "key": "g8-ch01-q15",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "n වන පදය 5n − 2 වන රටාවේ සියලු පද 3 න් ආරම්භ වී 5 බැගින් වැඩි වේ.",
+            "promptEn": "In the pattern with nth term 5n − 2, the terms start at 3 and increase by 5.",
+            "correct": 0,
+            "explanation": "n = 1: 3, n = 2: 8, n = 3: 13. වෙනස 5.",
+            "explanationEn": "n = 1 gives 3, n = 2 gives 8, n = 3 gives 13; the difference is 5.",
+            "learningOutcome": "Find terms from the nth term"
+        },
+        {
+            "key": "g8-ch01-g001",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 1, 4, 9, 16, …",
+            "promptEn": "Next term: 1, 4, 9, 16, …",
+            "options": [
+                "25",
+                "26",
+                "35",
+                "23"
+            ],
+            "optionsEn": [
+                "25",
+                "26",
+                "35",
+                "23"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 25",
+            "explanationEn": "Correct answer: 25",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g002",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 1, 3, 5, 7, …",
+            "promptEn": "Next term: 1, 3, 5, 7, …",
+            "options": [
+                "7",
+                "10",
+                "9",
+                "12"
+            ],
+            "optionsEn": [
+                "7",
+                "10",
+                "9",
+                "12"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g003",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 9, 17, 25, 33, …",
+            "promptEn": "Next term: 9, 17, 25, 33, …",
+            "options": [
+                "39",
+                "51",
+                "41",
+                "42"
+            ],
+            "optionsEn": [
+                "39",
+                "51",
+                "41",
+                "42"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 41",
+            "explanationEn": "Correct answer: 41",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g004",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 5, 7, 9, 11, …",
+            "promptEn": "Next term: 5, 7, 9, 11, …",
+            "options": [
+                "13",
+                "14",
+                "11",
+                "16"
+            ],
+            "optionsEn": [
+                "13",
+                "14",
+                "11",
+                "16"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 13",
+            "explanationEn": "Correct answer: 13",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g005",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 4, 13, 22, 31, …",
+            "promptEn": "Next term: 4, 13, 22, 31, …",
+            "options": [
+                "50",
+                "40",
+                "38",
+                "41"
+            ],
+            "optionsEn": [
+                "50",
+                "40",
+                "38",
+                "41"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 40",
+            "explanationEn": "Correct answer: 40",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g006",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 3, 11, 19, 27, …",
+            "promptEn": "Next term: 3, 11, 19, 27, …",
+            "options": [
+                "45",
+                "33",
+                "35",
+                "36"
+            ],
+            "optionsEn": [
+                "45",
+                "33",
+                "35",
+                "36"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 35",
+            "explanationEn": "Correct answer: 35",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g007",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 3, 12, 21, 30, …",
+            "promptEn": "Next term: 3, 12, 21, 30, …",
+            "options": [
+                "39",
+                "40",
+                "37",
+                "49"
+            ],
+            "optionsEn": [
+                "39",
+                "40",
+                "37",
+                "49"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 39",
+            "explanationEn": "Correct answer: 39",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g008",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 7, 13, 19, 25, …",
+            "promptEn": "Next term: 7, 13, 19, 25, …",
+            "options": [
+                "31",
+                "41",
+                "32",
+                "29"
+            ],
+            "optionsEn": [
+                "31",
+                "41",
+                "32",
+                "29"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 31",
+            "explanationEn": "Correct answer: 31",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g009",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 2, 8, 14, 20, …",
+            "promptEn": "Next term: 2, 8, 14, 20, …",
+            "options": [
+                "27",
+                "26",
+                "36",
+                "24"
+            ],
+            "optionsEn": [
+                "27",
+                "26",
+                "36",
+                "24"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 26",
+            "explanationEn": "Correct answer: 26",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g010",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 2, 4, 6, 8, …",
+            "promptEn": "Next term: 2, 4, 6, 8, …",
+            "options": [
+                "11",
+                "8",
+                "13",
+                "10"
+            ],
+            "optionsEn": [
+                "11",
+                "8",
+                "13",
+                "10"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g011",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 4, 6, 8, 10, …",
+            "promptEn": "Next term: 4, 6, 8, 10, …",
+            "options": [
+                "10",
+                "12",
+                "15",
+                "13"
+            ],
+            "optionsEn": [
+                "10",
+                "12",
+                "15",
+                "13"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g012",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 8, 15, 22, 29, …",
+            "promptEn": "Next term: 8, 15, 22, 29, …",
+            "options": [
+                "46",
+                "36",
+                "34",
+                "37"
+            ],
+            "optionsEn": [
+                "46",
+                "36",
+                "34",
+                "37"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 36",
+            "explanationEn": "Correct answer: 36",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g013",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 3, 10, 17, 24, …",
+            "promptEn": "Next term: 3, 10, 17, 24, …",
+            "options": [
+                "41",
+                "29",
+                "31",
+                "32"
+            ],
+            "optionsEn": [
+                "41",
+                "29",
+                "31",
+                "32"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 31",
+            "explanationEn": "Correct answer: 31",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g014",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 7, 12, 17, 22, …",
+            "promptEn": "Next term: 7, 12, 17, 22, …",
+            "options": [
+                "25",
+                "28",
+                "37",
+                "27"
+            ],
+            "optionsEn": [
+                "25",
+                "28",
+                "37",
+                "27"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 27",
+            "explanationEn": "Correct answer: 27",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g015",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 8, 14, 20, 26, …",
+            "promptEn": "Next term: 8, 14, 20, 26, …",
+            "options": [
+                "42",
+                "33",
+                "30",
+                "32"
+            ],
+            "optionsEn": [
+                "42",
+                "33",
+                "30",
+                "32"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 32",
+            "explanationEn": "Correct answer: 32",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g016",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 6, 10, 14, 18, …",
+            "promptEn": "Next term: 6, 10, 14, 18, …",
+            "options": [
+                "20",
+                "22",
+                "32",
+                "23"
+            ],
+            "optionsEn": [
+                "20",
+                "22",
+                "32",
+                "23"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 22",
+            "explanationEn": "Correct answer: 22",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g017",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 6, 13, 20, 27, …",
+            "promptEn": "Next term: 6, 13, 20, 27, …",
+            "options": [
+                "44",
+                "32",
+                "34",
+                "35"
+            ],
+            "optionsEn": [
+                "44",
+                "32",
+                "34",
+                "35"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 34",
+            "explanationEn": "Correct answer: 34",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g018",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 6, 15, 24, 33, …",
+            "promptEn": "Next term: 6, 15, 24, 33, …",
+            "options": [
+                "43",
+                "42",
+                "52",
+                "40"
+            ],
+            "optionsEn": [
+                "43",
+                "42",
+                "52",
+                "40"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 42",
+            "explanationEn": "Correct answer: 42",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g019",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 5, 8, 11, 14, …",
+            "promptEn": "Next term: 5, 8, 11, 14, …",
+            "options": [
+                "15",
+                "20",
+                "18",
+                "17"
+            ],
+            "optionsEn": [
+                "15",
+                "20",
+                "18",
+                "17"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 17",
+            "explanationEn": "Correct answer: 17",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g020",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 8, 13, 18, 23, …",
+            "promptEn": "Next term: 8, 13, 18, 23, …",
+            "options": [
+                "29",
+                "26",
+                "38",
+                "28"
+            ],
+            "optionsEn": [
+                "29",
+                "26",
+                "38",
+                "28"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 28",
+            "explanationEn": "Correct answer: 28",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g021",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 8, 17, 26, 35, …",
+            "promptEn": "Next term: 8, 17, 26, 35, …",
+            "options": [
+                "45",
+                "42",
+                "54",
+                "44"
+            ],
+            "optionsEn": [
+                "45",
+                "42",
+                "54",
+                "44"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 44",
+            "explanationEn": "Correct answer: 44",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g022",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 20, 23, 26, 29, …",
+            "promptEn": "Next term: 20, 23, 26, 29, …",
+            "options": [
+                "32",
+                "33",
+                "42",
+                "30"
+            ],
+            "optionsEn": [
+                "32",
+                "33",
+                "42",
+                "30"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 32",
+            "explanationEn": "Correct answer: 32",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g023",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ ත්‍රිකෝණ සංඛ්‍යාව: 3, 6, 10, 15, …",
+            "promptEn": "Next triangular number: 3, 6, 10, 15, …",
+            "options": [
+                "19",
+                "31",
+                "22",
+                "21"
+            ],
+            "optionsEn": [
+                "19",
+                "31",
+                "22",
+                "21"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 21",
+            "explanationEn": "Correct answer: 21",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g024",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 3, 7, 11, 15, …",
+            "promptEn": "General term of 3, 7, 11, 15, …",
+            "options": [
+                "5n − 2",
+                "3n + 1",
+                "4n + 3",
+                "4n − 1"
+            ],
+            "optionsEn": [
+                "5n − 2",
+                "3n + 1",
+                "4n + 3",
+                "4n − 1"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4n − 1",
+            "explanationEn": "Correct answer: 4n − 1",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g025",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 17, 26, 35, 44, …",
+            "promptEn": "General term of 17, 26, 35, 44, …",
+            "options": [
+                "9n + 17",
+                "9n + 8",
+                "17n − 8",
+                "10n + 7"
+            ],
+            "optionsEn": [
+                "9n + 17",
+                "9n + 8",
+                "17n − 8",
+                "10n + 7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 9n + 8",
+            "explanationEn": "Correct answer: 9n + 8",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g026",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ ත්‍රිකෝණ සංඛ්‍යාව: 10, 15, 21, 28, …",
+            "promptEn": "Next triangular number: 10, 15, 21, 28, …",
+            "options": [
+                "34",
+                "46",
+                "36",
+                "37"
+            ],
+            "optionsEn": [
+                "34",
+                "46",
+                "36",
+                "37"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 36",
+            "explanationEn": "Correct answer: 36",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g027",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 27, 22, 17, 12, …",
+            "promptEn": "Next term: 27, 22, 17, 12, …",
+            "options": [
+                "8",
+                "5",
+                "7",
+                "10"
+            ],
+            "optionsEn": [
+                "8",
+                "5",
+                "7",
+                "10"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g028",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 34, 28, 22, 16, …",
+            "promptEn": "Next term: 34, 28, 22, 16, …",
+            "options": [
+                "8",
+                "11",
+                "13",
+                "10"
+            ],
+            "optionsEn": [
+                "8",
+                "11",
+                "13",
+                "10"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g029",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 20, 32, 44, 56, …",
+            "promptEn": "General term of 20, 32, 44, 56, …",
+            "options": [
+                "12n + 8",
+                "13n + 7",
+                "20n − 8",
+                "12n + 20"
+            ],
+            "optionsEn": [
+                "12n + 8",
+                "13n + 7",
+                "20n − 8",
+                "12n + 20"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 12n + 8",
+            "explanationEn": "Correct answer: 12n + 8",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g030",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 වන පදය: 15, 17, 19, 21, …",
+            "promptEn": "Term 7 of 15, 17, 19, 21, …",
+            "options": [
+                "25",
+                "28",
+                "27",
+                "37"
+            ],
+            "optionsEn": [
+                "25",
+                "28",
+                "27",
+                "37"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 27",
+            "explanationEn": "Correct answer: 27",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g031",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 31, 26, 21, 16, …",
+            "promptEn": "Next term: 31, 26, 21, 16, …",
+            "options": [
+                "14",
+                "9",
+                "12",
+                "11"
+            ],
+            "optionsEn": [
+                "14",
+                "9",
+                "12",
+                "11"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 11",
+            "explanationEn": "Correct answer: 11",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g032",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 45, 34, 23, 12, …",
+            "promptEn": "Next term: 45, 34, 23, 12, …",
+            "options": [
+                "2",
+                "3",
+                "4",
+                "1"
+            ],
+            "optionsEn": [
+                "2",
+                "3",
+                "4",
+                "1"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g033",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ ත්‍රිකෝණ සංඛ්‍යාව: 21, 28, 36, 45, …",
+            "promptEn": "Next triangular number: 21, 28, 36, 45, …",
+            "options": [
+                "55",
+                "56",
+                "65",
+                "53"
+            ],
+            "optionsEn": [
+                "55",
+                "56",
+                "65",
+                "53"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 55",
+            "explanationEn": "Correct answer: 55",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g034",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ ත්‍රිකෝණ සංඛ්‍යාව: 6, 10, 15, 21, …",
+            "promptEn": "Next triangular number: 6, 10, 15, 21, …",
+            "options": [
+                "38",
+                "29",
+                "28",
+                "26"
+            ],
+            "optionsEn": [
+                "38",
+                "29",
+                "28",
+                "26"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 28",
+            "explanationEn": "Correct answer: 28",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g035",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 10, 21, 32, 43, …",
+            "promptEn": "General term of 10, 21, 32, 43, …",
+            "options": [
+                "11n − 1",
+                "12n − 2",
+                "10n + 1",
+                "11n + 10"
+            ],
+            "optionsEn": [
+                "11n − 1",
+                "12n − 2",
+                "10n + 1",
+                "11n + 10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 11n − 1",
+            "explanationEn": "Correct answer: 11n − 1",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g036",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 6, 8, 10, 12, …",
+            "promptEn": "General term of 6, 8, 10, 12, …",
+            "options": [
+                "6n − 4",
+                "2n + 4",
+                "3n + 3",
+                "2n + 6"
+            ],
+            "optionsEn": [
+                "6n − 4",
+                "2n + 4",
+                "3n + 3",
+                "2n + 6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2n + 4",
+            "explanationEn": "Correct answer: 2n + 4",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g037",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "13 වන පදය: 13, 20, 27, 34, …",
+            "promptEn": "Term 13 of 13, 20, 27, 34, …",
+            "options": [
+                "107",
+                "95",
+                "97",
+                "98"
+            ],
+            "optionsEn": [
+                "107",
+                "95",
+                "97",
+                "98"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 97",
+            "explanationEn": "Correct answer: 97",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g038",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 3, 5, 7, 9, …",
+            "promptEn": "General term of 3, 5, 7, 9, …",
+            "options": [
+                "2n + 1",
+                "2n + 3",
+                "3n − 1",
+                "3n"
+            ],
+            "optionsEn": [
+                "2n + 1",
+                "2n + 3",
+                "3n − 1",
+                "3n"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2n + 1",
+            "explanationEn": "Correct answer: 2n + 1",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g039",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ වර්ග සංඛ්‍යාව: 9, 16, 25, 36, …",
+            "promptEn": "Next square number: 9, 16, 25, 36, …",
+            "options": [
+                "50",
+                "47",
+                "59",
+                "49"
+            ],
+            "optionsEn": [
+                "50",
+                "47",
+                "59",
+                "49"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 49",
+            "explanationEn": "Correct answer: 49",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g040",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 5, 15, 25, 35, …",
+            "promptEn": "General term of 5, 15, 25, 35, …",
+            "options": [
+                "11n − 6",
+                "5n + 5",
+                "10n − 5",
+                "10n + 5"
+            ],
+            "optionsEn": [
+                "11n − 6",
+                "5n + 5",
+                "10n − 5",
+                "10n + 5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10n − 5",
+            "explanationEn": "Correct answer: 10n − 5",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g041",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ වර්ග සංඛ්‍යාව: 4, 9, 16, 25, …",
+            "promptEn": "Next square number: 4, 9, 16, 25, …",
+            "options": [
+                "37",
+                "34",
+                "46",
+                "36"
+            ],
+            "optionsEn": [
+                "37",
+                "34",
+                "46",
+                "36"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 36",
+            "explanationEn": "Correct answer: 36",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g042",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ වර්ග සංඛ්‍යාව: 1, 4, 9, 16, …",
+            "promptEn": "Next square number: 1, 4, 9, 16, …",
+            "options": [
+                "35",
+                "25",
+                "23",
+                "26"
+            ],
+            "optionsEn": [
+                "35",
+                "25",
+                "23",
+                "26"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 25",
+            "explanationEn": "Correct answer: 25",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g043",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ ත්‍රිකෝණ සංඛ්‍යාව: 15, 21, 28, 36, …",
+            "promptEn": "Next triangular number: 15, 21, 28, 36, …",
+            "options": [
+                "46",
+                "45",
+                "43",
+                "55"
+            ],
+            "optionsEn": [
+                "46",
+                "45",
+                "43",
+                "55"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 45",
+            "explanationEn": "Correct answer: 45",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g044",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 12, 15, 18, 21, …",
+            "promptEn": "General term of 12, 15, 18, 21, …",
+            "options": [
+                "4n + 8",
+                "3n + 12",
+                "12n − 9",
+                "3n + 9"
+            ],
+            "optionsEn": [
+                "4n + 8",
+                "3n + 12",
+                "12n − 9",
+                "3n + 9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3n + 9",
+            "explanationEn": "Correct answer: 3n + 9",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g045",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 42, 31, 20, 9, …",
+            "promptEn": "Next term: 42, 31, 20, 9, …",
+            "options": [
+                "1",
+                "−2",
+                "−4",
+                "−1"
+            ],
+            "optionsEn": [
+                "1",
+                "−2",
+                "−4",
+                "−1"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: −2",
+            "explanationEn": "Correct answer: −2",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g046",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 31, 24, 17, 10, …",
+            "promptEn": "Next term: 31, 24, 17, 10, …",
+            "options": [
+                "6",
+                "1",
+                "3",
+                "4"
+            ],
+            "optionsEn": [
+                "6",
+                "1",
+                "3",
+                "4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g047",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "13 වන පදය: 5, 7, 9, 11, …",
+            "promptEn": "Term 13 of 5, 7, 9, 11, …",
+            "options": [
+                "27",
+                "39",
+                "30",
+                "29"
+            ],
+            "optionsEn": [
+                "27",
+                "39",
+                "30",
+                "29"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 29",
+            "explanationEn": "Correct answer: 29",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g048",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ වර්ග සංඛ්‍යාව: 25, 36, 49, 64, …",
+            "promptEn": "Next square number: 25, 36, 49, 64, …",
+            "options": [
+                "81",
+                "79",
+                "82",
+                "91"
+            ],
+            "optionsEn": [
+                "81",
+                "79",
+                "82",
+                "91"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 81",
+            "explanationEn": "Correct answer: 81",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g049",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 14, 19, 24, 29, …",
+            "promptEn": "General term of 14, 19, 24, 29, …",
+            "options": [
+                "14n − 9",
+                "5n + 9",
+                "5n + 14",
+                "6n + 8"
+            ],
+            "optionsEn": [
+                "14n − 9",
+                "5n + 9",
+                "5n + 14",
+                "6n + 8"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5n + 9",
+            "explanationEn": "Correct answer: 5n + 9",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g050",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 8, 11, 14, 17, …",
+            "promptEn": "Next term: 8, 11, 14, 17, …",
+            "options": [
+                "18",
+                "30",
+                "20",
+                "21"
+            ],
+            "optionsEn": [
+                "18",
+                "30",
+                "20",
+                "21"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 20",
+            "explanationEn": "Correct answer: 20",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g051",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 26, 24, 22, 20, …",
+            "promptEn": "Next term: 26, 24, 22, 20, …",
+            "options": [
+                "19",
+                "16",
+                "18",
+                "21"
+            ],
+            "optionsEn": [
+                "19",
+                "16",
+                "18",
+                "21"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 18",
+            "explanationEn": "Correct answer: 18",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g052",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 16, 24, 32, 40, …",
+            "promptEn": "General term of 16, 24, 32, 40, …",
+            "options": [
+                "16n − 8",
+                "8n + 8",
+                "8n + 16",
+                "9n + 7"
+            ],
+            "optionsEn": [
+                "16n − 8",
+                "8n + 8",
+                "8n + 16",
+                "9n + 7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8n + 8",
+            "explanationEn": "Correct answer: 8n + 8",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g053",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ ත්‍රිකෝණ සංඛ්‍යාව: 1, 3, 6, 10, …",
+            "promptEn": "Next triangular number: 1, 3, 6, 10, …",
+            "options": [
+                "18",
+                "13",
+                "15",
+                "16"
+            ],
+            "optionsEn": [
+                "18",
+                "13",
+                "15",
+                "16"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 15",
+            "explanationEn": "Correct answer: 15",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g054",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 3, 8, 13, 18, …",
+            "promptEn": "General term of 3, 8, 13, 18, …",
+            "options": [
+                "5n + 3",
+                "6n − 3",
+                "3n + 2",
+                "5n − 2"
+            ],
+            "optionsEn": [
+                "5n + 3",
+                "6n − 3",
+                "3n + 2",
+                "5n − 2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5n − 2",
+            "explanationEn": "Correct answer: 5n − 2",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g055",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 7, 16, 25, 34, …",
+            "promptEn": "General term of 7, 16, 25, 34, …",
+            "options": [
+                "10n − 3",
+                "9n + 7",
+                "9n − 2",
+                "7n + 2"
+            ],
+            "optionsEn": [
+                "10n − 3",
+                "9n + 7",
+                "9n − 2",
+                "7n + 2"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9n − 2",
+            "explanationEn": "Correct answer: 9n − 2",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g056",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 43, 31, 19, 7, …",
+            "promptEn": "Next term: 43, 31, 19, 7, …",
+            "options": [
+                "−5",
+                "−4",
+                "−7",
+                "−2"
+            ],
+            "optionsEn": [
+                "−5",
+                "−4",
+                "−7",
+                "−2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: −5",
+            "explanationEn": "Correct answer: −5",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g057",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 33, 26, 19, 12, …",
+            "promptEn": "Next term: 33, 26, 19, 12, …",
+            "options": [
+                "8",
+                "5",
+                "6",
+                "3"
+            ],
+            "optionsEn": [
+                "8",
+                "5",
+                "6",
+                "3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g058",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 41, 33, 25, 17, …",
+            "promptEn": "Next term: 41, 33, 25, 17, …",
+            "options": [
+                "7",
+                "12",
+                "9",
+                "10"
+            ],
+            "optionsEn": [
+                "7",
+                "12",
+                "9",
+                "10"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g059",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 8, 13, 18, 23, …",
+            "promptEn": "General term of 8, 13, 18, 23, …",
+            "options": [
+                "6n + 2",
+                "8n − 3",
+                "5n + 8",
+                "5n + 3"
+            ],
+            "optionsEn": [
+                "6n + 2",
+                "8n − 3",
+                "5n + 8",
+                "5n + 3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5n + 3",
+            "explanationEn": "Correct answer: 5n + 3",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g060",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 13, 17, 21, 25, …",
+            "promptEn": "General term of 13, 17, 21, 25, …",
+            "options": [
+                "4n + 9",
+                "13n − 9",
+                "5n + 8",
+                "4n + 13"
+            ],
+            "optionsEn": [
+                "4n + 9",
+                "13n − 9",
+                "5n + 8",
+                "4n + 13"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4n + 9",
+            "explanationEn": "Correct answer: 4n + 9",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g061",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 32, 28, 24, 20, …",
+            "promptEn": "Next term: 32, 28, 24, 20, …",
+            "options": [
+                "16",
+                "14",
+                "17",
+                "19"
+            ],
+            "optionsEn": [
+                "16",
+                "14",
+                "17",
+                "19"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 16",
+            "explanationEn": "Correct answer: 16",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g062",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 4, 10, 16, 22, …",
+            "promptEn": "Next term: 4, 10, 16, 22, …",
+            "options": [
+                "28",
+                "38",
+                "29",
+                "26"
+            ],
+            "optionsEn": [
+                "28",
+                "38",
+                "29",
+                "26"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 28",
+            "explanationEn": "Correct answer: 28",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g063",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 වන පදය: 1, 10, 19, 28, …",
+            "promptEn": "Term 12 of 1, 10, 19, 28, …",
+            "options": [
+                "110",
+                "100",
+                "98",
+                "101"
+            ],
+            "optionsEn": [
+                "110",
+                "100",
+                "98",
+                "101"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 100",
+            "explanationEn": "Correct answer: 100",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g064",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 17, 22, 27, 32, …",
+            "promptEn": "Next term: 17, 22, 27, 32, …",
+            "options": [
+                "38",
+                "35",
+                "37",
+                "47"
+            ],
+            "optionsEn": [
+                "38",
+                "35",
+                "37",
+                "47"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 37",
+            "explanationEn": "Correct answer: 37",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g065",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 35, 26, 17, 8, …",
+            "promptEn": "Next term: 35, 26, 17, 8, …",
+            "options": [
+                "0",
+                "−3",
+                "2",
+                "−1"
+            ],
+            "optionsEn": [
+                "0",
+                "−3",
+                "2",
+                "−1"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: −1",
+            "explanationEn": "Correct answer: −1",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g066",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 43, 35, 27, 19, …",
+            "promptEn": "Next term: 43, 35, 27, 19, …",
+            "options": [
+                "11",
+                "9",
+                "12",
+                "14"
+            ],
+            "optionsEn": [
+                "11",
+                "9",
+                "12",
+                "14"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 11",
+            "explanationEn": "Correct answer: 11",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g067",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ වර්ග සංඛ්‍යාව: 36, 49, 64, 81, …",
+            "promptEn": "Next square number: 36, 49, 64, 81, …",
+            "options": [
+                "101",
+                "98",
+                "100",
+                "110"
+            ],
+            "optionsEn": [
+                "101",
+                "98",
+                "100",
+                "110"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 100",
+            "explanationEn": "Correct answer: 100",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g068",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 15, 20, 25, 30, …",
+            "promptEn": "Next term: 15, 20, 25, 30, …",
+            "options": [
+                "33",
+                "36",
+                "45",
+                "35"
+            ],
+            "optionsEn": [
+                "33",
+                "36",
+                "45",
+                "35"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 35",
+            "explanationEn": "Correct answer: 35",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g069",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 20, 31, 42, 53, …",
+            "promptEn": "General term of 20, 31, 42, 53, …",
+            "options": [
+                "11n + 9",
+                "11n + 20",
+                "12n + 8",
+                "20n − 9"
+            ],
+            "optionsEn": [
+                "11n + 9",
+                "11n + 20",
+                "12n + 8",
+                "20n − 9"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 11n + 9",
+            "explanationEn": "Correct answer: 11n + 9",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g070",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 5, 17, 29, 41, …",
+            "promptEn": "Next term: 5, 17, 29, 41, …",
+            "options": [
+                "51",
+                "54",
+                "63",
+                "53"
+            ],
+            "optionsEn": [
+                "51",
+                "54",
+                "63",
+                "53"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 53",
+            "explanationEn": "Correct answer: 53",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g071",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "14 වන පදය: 11, 19, 27, 35, …",
+            "promptEn": "Term 14 of 11, 19, 27, 35, …",
+            "options": [
+                "113",
+                "116",
+                "115",
+                "125"
+            ],
+            "optionsEn": [
+                "113",
+                "116",
+                "115",
+                "125"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 115",
+            "explanationEn": "Correct answer: 115",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g072",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 49, 38, 27, 16, …",
+            "promptEn": "Next term: 49, 38, 27, 16, …",
+            "options": [
+                "5",
+                "6",
+                "3",
+                "8"
+            ],
+            "optionsEn": [
+                "5",
+                "6",
+                "3",
+                "8"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g073",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 12, 9, 6, 3, …",
+            "promptEn": "Next term: 12, 9, 6, 3, …",
+            "options": [
+                "1",
+                "0",
+                "2",
+                "3"
+            ],
+            "optionsEn": [
+                "1",
+                "0",
+                "2",
+                "3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g074",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 20, 24, 28, 32, …",
+            "promptEn": "General term of 20, 24, 28, 32, …",
+            "options": [
+                "20n − 16",
+                "4n + 20",
+                "4n + 16",
+                "5n + 15"
+            ],
+            "optionsEn": [
+                "20n − 16",
+                "4n + 20",
+                "4n + 16",
+                "5n + 15"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4n + 16",
+            "explanationEn": "Correct answer: 4n + 16",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g075",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 10, 14, 18, 22, …",
+            "promptEn": "General term of 10, 14, 18, 22, …",
+            "options": [
+                "10n − 6",
+                "4n + 6",
+                "4n + 10",
+                "5n + 5"
+            ],
+            "optionsEn": [
+                "10n − 6",
+                "4n + 6",
+                "4n + 10",
+                "5n + 5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4n + 6",
+            "explanationEn": "Correct answer: 4n + 6",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g076",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 53, 42, 31, 20, …",
+            "promptEn": "Next term: 53, 42, 31, 20, …",
+            "options": [
+                "7",
+                "12",
+                "10",
+                "9"
+            ],
+            "optionsEn": [
+                "7",
+                "12",
+                "10",
+                "9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g077",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 10, 12, 14, 16, …",
+            "promptEn": "General term of 10, 12, 14, 16, …",
+            "options": [
+                "2n + 10",
+                "2n + 8",
+                "10n − 8",
+                "3n + 7"
+            ],
+            "optionsEn": [
+                "2n + 10",
+                "2n + 8",
+                "10n − 8",
+                "3n + 7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2n + 8",
+            "explanationEn": "Correct answer: 2n + 8",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g078",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 16, 18, 20, 22, …",
+            "promptEn": "Next term: 16, 18, 20, 22, …",
+            "options": [
+                "22",
+                "34",
+                "24",
+                "25"
+            ],
+            "optionsEn": [
+                "22",
+                "34",
+                "24",
+                "25"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 24",
+            "explanationEn": "Correct answer: 24",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g079",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 44, 32, 20, 8, …",
+            "promptEn": "Next term: 44, 32, 20, 8, …",
+            "options": [
+                "−3",
+                "−6",
+                "−1",
+                "−4"
+            ],
+            "optionsEn": [
+                "−3",
+                "−6",
+                "−1",
+                "−4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: −4",
+            "explanationEn": "Correct answer: −4",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g080",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ වර්ග සංඛ්‍යාව: 16, 25, 36, 49, …",
+            "promptEn": "Next square number: 16, 25, 36, 49, …",
+            "options": [
+                "65",
+                "62",
+                "64",
+                "74"
+            ],
+            "optionsEn": [
+                "65",
+                "62",
+                "64",
+                "74"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 64",
+            "explanationEn": "Correct answer: 64",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g081",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 5, 13, 21, 29, …",
+            "promptEn": "Next term: 5, 13, 21, 29, …",
+            "options": [
+                "35",
+                "38",
+                "37",
+                "47"
+            ],
+            "optionsEn": [
+                "35",
+                "38",
+                "37",
+                "47"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 37",
+            "explanationEn": "Correct answer: 37",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g082",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 9, 18, 27, 36, …",
+            "promptEn": "Next term: 9, 18, 27, 36, …",
+            "options": [
+                "46",
+                "43",
+                "55",
+                "45"
+            ],
+            "optionsEn": [
+                "46",
+                "43",
+                "55",
+                "45"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 45",
+            "explanationEn": "Correct answer: 45",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g083",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 20, 27, 34, 41, …",
+            "promptEn": "General term of 20, 27, 34, 41, …",
+            "options": [
+                "7n + 13",
+                "8n + 12",
+                "7n + 20",
+                "20n − 13"
+            ],
+            "optionsEn": [
+                "7n + 13",
+                "8n + 12",
+                "7n + 20",
+                "20n − 13"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7n + 13",
+            "explanationEn": "Correct answer: 7n + 13",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g084",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 4, 15, 26, 37, …",
+            "promptEn": "General term of 4, 15, 26, 37, …",
+            "options": [
+                "11n − 7",
+                "11n + 4",
+                "4n + 7",
+                "12n − 8"
+            ],
+            "optionsEn": [
+                "11n − 7",
+                "11n + 4",
+                "4n + 7",
+                "12n − 8"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 11n − 7",
+            "explanationEn": "Correct answer: 11n − 7",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g085",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 වන පදය: 1, 5, 9, 13, …",
+            "promptEn": "Term 7 of 1, 5, 9, 13, …",
+            "options": [
+                "26",
+                "35",
+                "25",
+                "23"
+            ],
+            "optionsEn": [
+                "26",
+                "35",
+                "25",
+                "23"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 25",
+            "explanationEn": "Correct answer: 25",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g086",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 13, 9, 5, 1, …",
+            "promptEn": "Next term: 13, 9, 5, 1, …",
+            "options": [
+                "0",
+                "−3",
+                "−2",
+                "−5"
+            ],
+            "optionsEn": [
+                "0",
+                "−3",
+                "−2",
+                "−5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: −3",
+            "explanationEn": "Correct answer: −3",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g087",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 4, 10, 16, 22, …",
+            "promptEn": "General term of 4, 10, 16, 22, …",
+            "options": [
+                "7n − 3",
+                "6n + 4",
+                "4n + 2",
+                "6n − 2"
+            ],
+            "optionsEn": [
+                "7n − 3",
+                "6n + 4",
+                "4n + 2",
+                "6n − 2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6n − 2",
+            "explanationEn": "Correct answer: 6n − 2",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g088",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 වන පදය: 11, 22, 33, 44, …",
+            "promptEn": "Term 6 of 11, 22, 33, 44, …",
+            "options": [
+                "66",
+                "64",
+                "76",
+                "67"
+            ],
+            "optionsEn": [
+                "66",
+                "64",
+                "76",
+                "67"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 66",
+            "explanationEn": "Correct answer: 66",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g089",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 22, 18, 14, 10, …",
+            "promptEn": "Next term: 22, 18, 14, 10, …",
+            "options": [
+                "7",
+                "9",
+                "4",
+                "6"
+            ],
+            "optionsEn": [
+                "7",
+                "9",
+                "4",
+                "6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g090",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 16, 18, 20, 22, …",
+            "promptEn": "General term of 16, 18, 20, 22, …",
+            "options": [
+                "2n + 14",
+                "3n + 13",
+                "2n + 16",
+                "16n − 14"
+            ],
+            "optionsEn": [
+                "2n + 14",
+                "3n + 13",
+                "2n + 16",
+                "16n − 14"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2n + 14",
+            "explanationEn": "Correct answer: 2n + 14",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g091",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 14, 21, 28, 35, …",
+            "promptEn": "General term of 14, 21, 28, 35, …",
+            "options": [
+                "8n + 6",
+                "7n + 7",
+                "7n + 14",
+                "14n − 7"
+            ],
+            "optionsEn": [
+                "8n + 6",
+                "7n + 7",
+                "7n + 14",
+                "14n − 7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 7n + 7",
+            "explanationEn": "Correct answer: 7n + 7",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g092",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 38, 32, 26, 20, …",
+            "promptEn": "Next term: 38, 32, 26, 20, …",
+            "options": [
+                "14",
+                "12",
+                "17",
+                "15"
+            ],
+            "optionsEn": [
+                "14",
+                "12",
+                "17",
+                "15"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 14",
+            "explanationEn": "Correct answer: 14",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g093",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 6, 16, 26, 36, …",
+            "promptEn": "Next term: 6, 16, 26, 36, …",
+            "options": [
+                "47",
+                "46",
+                "56",
+                "44"
+            ],
+            "optionsEn": [
+                "47",
+                "46",
+                "56",
+                "44"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 46",
+            "explanationEn": "Correct answer: 46",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g094",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 17, 29, 41, 53, …",
+            "promptEn": "Next term: 17, 29, 41, 53, …",
+            "options": [
+                "75",
+                "65",
+                "66",
+                "63"
+            ],
+            "optionsEn": [
+                "75",
+                "65",
+                "66",
+                "63"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 65",
+            "explanationEn": "Correct answer: 65",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g095",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 13, 25, 37, 49, …",
+            "promptEn": "General term of 13, 25, 37, 49, …",
+            "options": [
+                "12n + 1",
+                "12n + 13",
+                "13n",
+                "13n − 1"
+            ],
+            "optionsEn": [
+                "12n + 1",
+                "12n + 13",
+                "13n",
+                "13n − 1"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 12n + 1",
+            "explanationEn": "Correct answer: 12n + 1",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g096",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 2, 14, 26, 38, …",
+            "promptEn": "Next term: 2, 14, 26, 38, …",
+            "options": [
+                "51",
+                "48",
+                "60",
+                "50"
+            ],
+            "optionsEn": [
+                "51",
+                "48",
+                "60",
+                "50"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 50",
+            "explanationEn": "Correct answer: 50",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g097",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 වන පදය: 11, 18, 25, 32, …",
+            "promptEn": "Term 7 of 11, 18, 25, 32, …",
+            "options": [
+                "53",
+                "63",
+                "54",
+                "51"
+            ],
+            "optionsEn": [
+                "53",
+                "63",
+                "54",
+                "51"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 53",
+            "explanationEn": "Correct answer: 53",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g098",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 51, 40, 29, 18, …",
+            "promptEn": "Next term: 51, 40, 29, 18, …",
+            "options": [
+                "8",
+                "5",
+                "10",
+                "7"
+            ],
+            "optionsEn": [
+                "8",
+                "5",
+                "10",
+                "7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g099",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "14 වන පදය: 18, 29, 40, 51, …",
+            "promptEn": "Term 14 of 18, 29, 40, 51, …",
+            "options": [
+                "171",
+                "161",
+                "162",
+                "159"
+            ],
+            "optionsEn": [
+                "171",
+                "161",
+                "162",
+                "159"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 161",
+            "explanationEn": "Correct answer: 161",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g100",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 15, 25, 35, 45, …",
+            "promptEn": "General term of 15, 25, 35, 45, …",
+            "options": [
+                "10n + 15",
+                "10n + 5",
+                "11n + 4",
+                "15n − 5"
+            ],
+            "optionsEn": [
+                "10n + 15",
+                "10n + 5",
+                "11n + 4",
+                "15n − 5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 10n + 5",
+            "explanationEn": "Correct answer: 10n + 5",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g101",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 9, 12, 15, 18, …",
+            "promptEn": "General term of 9, 12, 15, 18, …",
+            "options": [
+                "3n + 6",
+                "9n − 6",
+                "4n + 5",
+                "3n + 9"
+            ],
+            "optionsEn": [
+                "3n + 6",
+                "9n − 6",
+                "4n + 5",
+                "3n + 9"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3n + 6",
+            "explanationEn": "Correct answer: 3n + 6",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g102",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "13 වන පදය: 13, 22, 31, 40, …",
+            "promptEn": "Term 13 of 13, 22, 31, 40, …",
+            "options": [
+                "119",
+                "131",
+                "121",
+                "122"
+            ],
+            "optionsEn": [
+                "119",
+                "131",
+                "121",
+                "122"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 121",
+            "explanationEn": "Correct answer: 121",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g103",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 37, 27, 17, 7, …",
+            "promptEn": "Next term: 37, 27, 17, 7, …",
+            "options": [
+                "−5",
+                "−3",
+                "0",
+                "−2"
+            ],
+            "optionsEn": [
+                "−5",
+                "−3",
+                "0",
+                "−2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: −3",
+            "explanationEn": "Correct answer: −3",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g104",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 වන පදය: 11, 15, 19, 23, …",
+            "promptEn": "Term 9 of 11, 15, 19, 23, …",
+            "options": [
+                "53",
+                "43",
+                "44",
+                "41"
+            ],
+            "optionsEn": [
+                "53",
+                "43",
+                "44",
+                "41"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 43",
+            "explanationEn": "Correct answer: 43",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g105",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11 වන පදය: 5, 10, 15, 20, …",
+            "promptEn": "Term 11 of 5, 10, 15, 20, …",
+            "options": [
+                "65",
+                "55",
+                "56",
+                "53"
+            ],
+            "optionsEn": [
+                "65",
+                "55",
+                "56",
+                "53"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 55",
+            "explanationEn": "Correct answer: 55",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g106",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 8, 17, 26, 35, …",
+            "promptEn": "General term of 8, 17, 26, 35, …",
+            "options": [
+                "9n + 8",
+                "9n − 1",
+                "10n − 2",
+                "8n + 1"
+            ],
+            "optionsEn": [
+                "9n + 8",
+                "9n − 1",
+                "10n − 2",
+                "8n + 1"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 9n − 1",
+            "explanationEn": "Correct answer: 9n − 1",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g107",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 14, 23, 32, 41, …",
+            "promptEn": "General term of 14, 23, 32, 41, …",
+            "options": [
+                "9n + 5",
+                "10n + 4",
+                "14n − 5",
+                "9n + 14"
+            ],
+            "optionsEn": [
+                "9n + 5",
+                "10n + 4",
+                "14n − 5",
+                "9n + 14"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 9n + 5",
+            "explanationEn": "Correct answer: 9n + 5",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g108",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 2, 12, 22, 32, …",
+            "promptEn": "Next term: 2, 12, 22, 32, …",
+            "options": [
+                "52",
+                "42",
+                "40",
+                "43"
+            ],
+            "optionsEn": [
+                "52",
+                "42",
+                "40",
+                "43"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 42",
+            "explanationEn": "Correct answer: 42",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g109",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 4, 15, 26, 37, …",
+            "promptEn": "Next term: 4, 15, 26, 37, …",
+            "options": [
+                "58",
+                "46",
+                "49",
+                "48"
+            ],
+            "optionsEn": [
+                "58",
+                "46",
+                "49",
+                "48"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 48",
+            "explanationEn": "Correct answer: 48",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g110",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 40, 28, 16, 4, …",
+            "promptEn": "Next term: 40, 28, 16, 4, …",
+            "options": [
+                "−10",
+                "−8",
+                "−7",
+                "−5"
+            ],
+            "optionsEn": [
+                "−10",
+                "−8",
+                "−7",
+                "−5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: −8",
+            "explanationEn": "Correct answer: −8",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g111",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 16, 11, 6, 1, …",
+            "promptEn": "Next term: 16, 11, 6, 1, …",
+            "options": [
+                "−3",
+                "−4",
+                "−1",
+                "−6"
+            ],
+            "optionsEn": [
+                "−3",
+                "−4",
+                "−1",
+                "−6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: −4",
+            "explanationEn": "Correct answer: −4",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g112",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 1, 9, 17, 25, …",
+            "promptEn": "Next term: 1, 9, 17, 25, …",
+            "options": [
+                "33",
+                "34",
+                "43",
+                "31"
+            ],
+            "optionsEn": [
+                "33",
+                "34",
+                "43",
+                "31"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 33",
+            "explanationEn": "Correct answer: 33",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g113",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 8, 18, 28, 38, …",
+            "promptEn": "General term of 8, 18, 28, 38, …",
+            "options": [
+                "8n + 2",
+                "10n − 2",
+                "11n − 3",
+                "10n + 8"
+            ],
+            "optionsEn": [
+                "8n + 2",
+                "10n − 2",
+                "11n − 3",
+                "10n + 8"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 10n − 2",
+            "explanationEn": "Correct answer: 10n − 2",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g114",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 3, 12, 21, 30, …",
+            "promptEn": "General term of 3, 12, 21, 30, …",
+            "options": [
+                "9n + 3",
+                "10n − 7",
+                "9n − 6",
+                "3n + 6"
+            ],
+            "optionsEn": [
+                "9n + 3",
+                "10n − 7",
+                "9n − 6",
+                "3n + 6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9n − 6",
+            "explanationEn": "Correct answer: 9n − 6",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g115",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "14 වන පදය: 8, 18, 28, 38, …",
+            "promptEn": "Term 14 of 8, 18, 28, 38, …",
+            "options": [
+                "138",
+                "139",
+                "136",
+                "148"
+            ],
+            "optionsEn": [
+                "138",
+                "139",
+                "136",
+                "148"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 138",
+            "explanationEn": "Correct answer: 138",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g116",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 11, 9, 7, 5, …",
+            "promptEn": "Next term: 11, 9, 7, 5, …",
+            "options": [
+                "4",
+                "6",
+                "1",
+                "3"
+            ],
+            "optionsEn": [
+                "4",
+                "6",
+                "1",
+                "3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g117",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 6, 10, 14, 18, …",
+            "promptEn": "General term of 6, 10, 14, 18, …",
+            "options": [
+                "5n + 1",
+                "4n + 6",
+                "6n − 2",
+                "4n + 2"
+            ],
+            "optionsEn": [
+                "5n + 1",
+                "4n + 6",
+                "6n − 2",
+                "4n + 2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4n + 2",
+            "explanationEn": "Correct answer: 4n + 2",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g118",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 වන පදය: 16, 22, 28, 34, …",
+            "promptEn": "Term 10 of 16, 22, 28, 34, …",
+            "options": [
+                "71",
+                "80",
+                "70",
+                "68"
+            ],
+            "optionsEn": [
+                "71",
+                "80",
+                "70",
+                "68"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 70",
+            "explanationEn": "Correct answer: 70",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g119",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 වන පදය: 17, 28, 39, 50, …",
+            "promptEn": "Term 7 of 17, 28, 39, 50, …",
+            "options": [
+                "93",
+                "83",
+                "84",
+                "81"
+            ],
+            "optionsEn": [
+                "93",
+                "83",
+                "84",
+                "81"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 83",
+            "explanationEn": "Correct answer: 83",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g120",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11 වන පදය: 17, 24, 31, 38, …",
+            "promptEn": "Term 11 of 17, 24, 31, 38, …",
+            "options": [
+                "87",
+                "85",
+                "88",
+                "97"
+            ],
+            "optionsEn": [
+                "87",
+                "85",
+                "88",
+                "97"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 87",
+            "explanationEn": "Correct answer: 87",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g121",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15 වන පදය: 7, 9, 11, 13, …",
+            "promptEn": "Term 15 of 7, 9, 11, 13, …",
+            "options": [
+                "45",
+                "33",
+                "36",
+                "35"
+            ],
+            "optionsEn": [
+                "45",
+                "33",
+                "36",
+                "35"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 35",
+            "explanationEn": "Correct answer: 35",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g122",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15 වන පදය: 9, 15, 21, 27, …",
+            "promptEn": "Term 15 of 9, 15, 21, 27, …",
+            "options": [
+                "91",
+                "103",
+                "94",
+                "93"
+            ],
+            "optionsEn": [
+                "91",
+                "103",
+                "94",
+                "93"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 93",
+            "explanationEn": "Correct answer: 93",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g123",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 41, 32, 23, 14, …",
+            "promptEn": "Next term: 41, 32, 23, 14, …",
+            "options": [
+                "3",
+                "5",
+                "8",
+                "6"
+            ],
+            "optionsEn": [
+                "3",
+                "5",
+                "8",
+                "6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g124",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සාධාරණ පදය: 14, 26, 38, 50, …",
+            "promptEn": "General term of 14, 26, 38, 50, …",
+            "options": [
+                "12n + 2",
+                "12n + 14",
+                "14n − 2",
+                "13n + 1"
+            ],
+            "optionsEn": [
+                "12n + 2",
+                "12n + 14",
+                "14n − 2",
+                "13n + 1"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 12n + 2",
+            "explanationEn": "Correct answer: 12n + 2",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g125",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 33, 28, 23, 18, …",
+            "promptEn": "Next term: 33, 28, 23, 18, …",
+            "options": [
+                "13",
+                "14",
+                "16",
+                "11"
+            ],
+            "optionsEn": [
+                "13",
+                "14",
+                "16",
+                "11"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 13",
+            "explanationEn": "Correct answer: 13",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g126",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 වන පදය: 19, 24, 29, 34, …",
+            "promptEn": "Term 8 of 19, 24, 29, 34, …",
+            "options": [
+                "54",
+                "52",
+                "64",
+                "55"
+            ],
+            "optionsEn": [
+                "54",
+                "52",
+                "64",
+                "55"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 54",
+            "explanationEn": "Correct answer: 54",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g127",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 29, 22, 15, 8, …",
+            "promptEn": "Next term: 29, 22, 15, 8, …",
+            "options": [
+                "1",
+                "4",
+                "3",
+                "2"
+            ],
+            "optionsEn": [
+                "1",
+                "4",
+                "3",
+                "2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g128",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 28, 23, 18, 13, …",
+            "promptEn": "Next term: 28, 23, 18, 13, …",
+            "options": [
+                "11",
+                "6",
+                "8",
+                "9"
+            ],
+            "optionsEn": [
+                "11",
+                "6",
+                "8",
+                "9"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g129",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15 වන පදය: 11, 18, 25, 32, …",
+            "promptEn": "Term 15 of 11, 18, 25, 32, …",
+            "options": [
+                "109",
+                "110",
+                "107",
+                "119"
+            ],
+            "optionsEn": [
+                "109",
+                "110",
+                "107",
+                "119"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 109",
+            "explanationEn": "Correct answer: 109",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g130",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 වන පදය: 9, 21, 33, 45, …",
+            "promptEn": "Term 12 of 9, 21, 33, 45, …",
+            "options": [
+                "151",
+                "142",
+                "141",
+                "139"
+            ],
+            "optionsEn": [
+                "151",
+                "142",
+                "141",
+                "139"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 141",
+            "explanationEn": "Correct answer: 141",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g131",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15 වන පදය: 16, 23, 30, 37, …",
+            "promptEn": "Term 15 of 16, 23, 30, 37, …",
+            "options": [
+                "112",
+                "124",
+                "115",
+                "114"
+            ],
+            "optionsEn": [
+                "112",
+                "124",
+                "115",
+                "114"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 114",
+            "explanationEn": "Correct answer: 114",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g132",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 44, 34, 24, 14, …",
+            "promptEn": "Next term: 44, 34, 24, 14, …",
+            "options": [
+                "2",
+                "7",
+                "5",
+                "4"
+            ],
+            "optionsEn": [
+                "2",
+                "7",
+                "5",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g133",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඊළඟ පදය: 6, 11, 16, 21, …",
+            "promptEn": "Next term: 6, 11, 16, 21, …",
+            "options": [
+                "36",
+                "24",
+                "26",
+                "27"
+            ],
+            "optionsEn": [
+                "36",
+                "24",
+                "26",
+                "27"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 26",
+            "explanationEn": "Correct answer: 26",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g134",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 වන පදය: 2, 6, 10, 14, …",
+            "promptEn": "Term 8 of 2, 6, 10, 14, …",
+            "options": [
+                "28",
+                "40",
+                "30",
+                "31"
+            ],
+            "optionsEn": [
+                "28",
+                "40",
+                "30",
+                "31"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 30",
+            "explanationEn": "Correct answer: 30",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        },
+        {
+            "key": "g8-ch01-g135",
+            "generated": true,
+            "topic": "patterns",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11 වන පදය: 8, 12, 16, 20, …",
+            "promptEn": "Term 11 of 8, 12, 16, 20, …",
+            "options": [
+                "58",
+                "46",
+                "49",
+                "48"
+            ],
+            "optionsEn": [
+                "58",
+                "46",
+                "49",
+                "48"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 48",
+            "explanationEn": "Correct answer: 48",
+            "learningOutcome": "Number Patterns: practice (patterns)"
+        }
+    ]
 }

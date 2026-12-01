@@ -5,6 +5,21 @@ return [
     'scanner' => env('UPLOAD_SCANNER'),
     'ai_url' => env('AI_SERVICE_URL', 'http://127.0.0.1:8001'),
     'ai_token' => env('AI_SERVICE_TOKEN'),
+    // Math tutor (app/Domain/Tutor). Provider "gemini" or "anthropic"; without that provider's key it answers
+    // from the textbooks only.
+    'tutor_provider' => env('TUTOR_PROVIDER', 'gemini'),
+    'gemini_key' => env('GEMINI_API_KEY'),
+    // Tried in order; the next one is used when a model is busy, rate-limited or unavailable.
+    'gemini_models' => env('GEMINI_MODELS', 'gemini-3.8-flash,gemini-3.5-flash,gemini-3.1-flash-lite'),
+    'gemini_model_seconds' => (int) env('GEMINI_MODEL_SECONDS', 45),
+    'gemini_thinking' => env('GEMINI_THINKING', 'low'),
+    'gemini_total_seconds' => (int) env('GEMINI_TOTAL_SECONDS', 120),
+    'anthropic_key' => env('ANTHROPIC_API_KEY'),
+    'tutor_model' => env('TUTOR_MODEL', 'claude-opus-5-5'),
+    'tutor_effort' => env('TUTOR_EFFORT', 'medium'),
+    // Public sign-up from the home page (student + parent together). Families join this institution (default: the first).
+    'registration_enabled' => (bool) env('REGISTRATION_ENABLED', true),
+    'registration_institution' => env('REGISTRATION_INSTITUTION_ID'),
     // Game Mode add-on (docs/game-module-architecture.md). Off by default for gradual rollout.
     'game_enabled' => (bool) env('GAME_ENABLED', false),
     // Levels can be published only after a second teacher or an administrator approves the curriculum mapping.

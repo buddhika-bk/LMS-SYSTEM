@@ -43,8 +43,9 @@ class WorkspaceAccess
     {
         $query = $this->tenantQuery('topics')->where('approved', true);
         if ($this->user->role === 'student') {
-            // Game-only textbook chapters organise the game question bank; they are not reading lessons.
-            $query->whereIn('grade', $this->classes()->select('classes.grade'))->where('game_only', false);
+            // Students see every lesson of their grade, including the textbook chapters (පාඩම 1, 2, …), which
+            // carry the teacher's tutes, questions and assignments even when they have no reading text.
+            $query->whereIn('grade', $this->classes()->select('classes.grade'));
         }
 
         return $query;
@@ -63,9 +64,27 @@ class WorkspaceAccess
 
     public function lessonWorksheets(): Builder
     {
+        // A tute belongs to one class, or (class_id null) to every class of its grade.
         return $this->tenantQuery('lesson_worksheets')
-            ->whereIn('lesson_worksheets.class_id', $this->classes()->select('classes.id'))
+            ->where(fn (Builder $query) => $query->whereIn('lesson_worksheets.class_id', $this->classes()->select('classes.id'))
+                ->orWhere(fn (Builder $shared) => $shared->whereNull('lesson_worksheets.class_id')
+                    ->whereIn('lesson_worksheets.grade', $this->classes()->select('classes.grade'))))
             ->whereIn('lesson_worksheets.topic_id', $this->topics()->select('topics.id'));
+    }
+
+    /** Lesson assignments for the grades this user teaches or learns in. */
+    public function lessonAssignments(): Builder
+    {
+        return $this->tenantQuery('lesson_assignments')
+            ->whereIn('lesson_assignments.grade', $this->classes()->select('classes.grade'))
+            ->whereIn('lesson_assignments.topic_id', $this->topics()->select('topics.id'));
+    }
+
+    /** Active students in this user's classes of one grade. */
+    public function gradeStudents(int $grade): Builder
+    {
+        return $this->students()->whereIn('users.id', DB::table('class_members')
+            ->whereIn('class_id', $this->classes()->where('classes.grade', $grade)->select('classes.id'))->select('user_id'));
     }
 
     public function attempts(): Builder

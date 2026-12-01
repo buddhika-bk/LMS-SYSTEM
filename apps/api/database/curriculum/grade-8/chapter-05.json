@@ -1,281 +1,1106 @@
 {
- "number": 5,
- "part": 1,
- "title": "වීජීය ප්‍රකාශන",
- "titleEn": "Algebraic Expressions",
- "outcomes": [
-  "නොදන්නා පද තුනක් ඇති වීජීය ප්‍රකාශන ගොඩනැගීම",
-  "වීජීය ප්‍රකාශනයක් සංඛ්‍යාවකින් හා වීජීය පදයකින් ගුණ කිරීම",
-  "වීජීය ප්‍රකාශන සුළු කිරීම",
-  "නොදන්නා පදවලට නිඛිල ආදේශ කර අගය සෙවීම"
- ],
- "outcomesEn": [
-  "Construct algebraic expressions with three unknown terms",
-  "Multiply an algebraic expression by a number and by an algebraic term",
-  "Simplify algebraic expressions",
-  "Find the value by substituting integers"
- ],
- "questions": [
-  {
-   "key": "g8-ch05-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "3(x + 4) ප්‍රසාරණය කළ විට කුමක්ද?",
-   "promptEn": "Expand 3(x + 4).",
-   "options": [
-    "3x + 12",
-    "3x + 4",
-    "x + 12",
-    "3x + 7"
-   ],
-   "optionsEn": [
-    "3x + 12",
-    "3x + 4",
-    "x + 12",
-    "3x + 7"
-   ],
-   "correct": 0,
-   "explanation": "3 × x + 3 × 4 = 3x + 12.",
-   "explanationEn": "3 × x + 3 × 4 = 3x + 12.",
-   "learningOutcome": "Multiply an expression by a number"
-  },
-  {
-   "key": "g8-ch05-q02",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "−2(a − 5) ප්‍රසාරණය කළ විට කුමක්ද?",
-   "promptEn": "Expand −2(a − 5).",
-   "options": [
-    "−2a + 10",
-    "−2a − 10",
-    "2a − 10",
-    "−2a − 5"
-   ],
-   "optionsEn": [
-    "−2a + 10",
-    "−2a − 10",
-    "2a − 10",
-    "−2a − 5"
-   ],
-   "correct": 0,
-   "explanation": "(−2) × a = −2a, (−2) × (−5) = +10.",
-   "explanationEn": "(−2) × a = −2a and (−2) × (−5) = +10.",
-   "learningOutcome": "Multiply an expression by a number"
-  },
-  {
-   "key": "g8-ch05-q03",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "x(x + 3) ප්‍රසාරණය කළ විට කුමක්ද?",
-   "promptEn": "Expand x(x + 3).",
-   "options": [
-    "x² + 3x",
-    "x² + 3",
-    "2x + 3",
-    "x + 3x"
-   ],
-   "optionsEn": [
-    "x² + 3x",
-    "x² + 3",
-    "2x + 3",
-    "x + 3x"
-   ],
-   "correct": 0,
-   "explanation": "x × x = x², x × 3 = 3x.",
-   "explanationEn": "x × x = x² and x × 3 = 3x.",
-   "learningOutcome": "Multiply an expression by an algebraic term"
-  },
-  {
-   "key": "g8-ch05-q04",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "2y(3y − 4) ප්‍රසාරණය කළ විට කුමක්ද?",
-   "promptEn": "Expand 2y(3y − 4).",
-   "options": [
-    "6y² − 8y",
-    "6y − 8",
-    "5y² − 8y",
-    "6y² − 4"
-   ],
-   "optionsEn": [
-    "6y² − 8y",
-    "6y − 8",
-    "5y² − 8y",
-    "6y² − 4"
-   ],
-   "correct": 0,
-   "explanation": "2y × 3y = 6y², 2y × (−4) = −8y.",
-   "explanationEn": "2y × 3y = 6y² and 2y × (−4) = −8y.",
-   "learningOutcome": "Multiply an expression by an algebraic term"
-  },
-  {
-   "key": "g8-ch05-q05",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "2(x + 3) + 3(x − 1) සුළු කළ විට කුමක්ද?",
-   "promptEn": "Simplify 2(x + 3) + 3(x − 1).",
-   "options": [
-    "5x + 3",
-    "5x + 5",
-    "5x + 9",
-    "6x + 3"
-   ],
-   "optionsEn": [
-    "5x + 3",
-    "5x + 5",
-    "5x + 9",
-    "6x + 3"
-   ],
-   "correct": 0,
-   "explanation": "2x + 6 + 3x − 3 = 5x + 3.",
-   "explanationEn": "2x + 6 + 3x − 3 = 5x + 3.",
-   "learningOutcome": "Simplify algebraic expressions"
-  },
-  {
-   "key": "g8-ch05-q06",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "4(a + 2) − 2(a − 3) සුළු කළ විට කුමක්ද?",
-   "promptEn": "Simplify 4(a + 2) − 2(a − 3).",
-   "options": [
-    "2a + 14",
-    "2a + 2",
-    "6a + 14",
-    "2a − 2"
-   ],
-   "optionsEn": [
-    "2a + 14",
-    "2a + 2",
-    "6a + 14",
-    "2a − 2"
-   ],
-   "correct": 0,
-   "explanation": "4a + 8 − 2a + 6 = 2a + 14.",
-   "explanationEn": "4a + 8 − 2a + 6 = 2a + 14.",
-   "learningOutcome": "Simplify algebraic expressions"
-  },
-  {
-   "key": "g8-ch05-q07",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පෑනක මිල x, පොතක මිල y හා පැන්සලක මිල z නම්, පෑන් 2 ක, පොත් 3 ක හා පැන්සල් 1 ක මිල කුමක්ද?",
-   "promptEn": "A pen costs x, a book y and a pencil z. What is the cost of 2 pens, 3 books and 1 pencil?",
-   "options": [
-    "2x + 3y + z",
-    "6xyz",
-    "2x + 3y",
-    "x + y + z"
-   ],
-   "optionsEn": [
-    "2x + 3y + z",
-    "6xyz",
-    "2x + 3y",
-    "x + y + z"
-   ],
-   "correct": 0,
-   "explanation": "2x + 3y + 1z.",
-   "explanationEn": "2x + 3y + 1z.",
-   "learningOutcome": "Construct expressions with three unknowns"
-  },
-  {
-   "key": "g8-ch05-q08",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "x = 2, y = 3, z = 4 නම් x + y + z හි අගය කීයද?",
-   "promptEn": "If x = 2, y = 3 and z = 4, find x + y + z.",
-   "answer": "9",
-   "explanation": "2 + 3 + 4 = 9.",
-   "explanationEn": "2 + 3 + 4 = 9.",
-   "learningOutcome": "Substitute into expressions"
-  },
-  {
-   "key": "g8-ch05-q09",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "a = −2 හා b = 3 නම් 3a + 2b හි අගය කීයද?",
-   "promptEn": "If a = −2 and b = 3, find 3a + 2b.",
-   "answer": "0",
-   "explanation": "3(−2) + 2(3) = −6 + 6 = 0.",
-   "explanationEn": "3(−2) + 2(3) = −6 + 6 = 0.",
-   "learningOutcome": "Substitute integers into expressions"
-  },
-  {
-   "key": "g8-ch05-q10",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "x = −3 නම් 5 − 2x හි අගය කීයද?",
-   "promptEn": "If x = −3, find 5 − 2x.",
-   "answer": "11",
-   "explanation": "5 − 2(−3) = 5 + 6 = 11.",
-   "explanationEn": "5 − 2(−3) = 5 + 6 = 11.",
-   "learningOutcome": "Substitute integers into expressions"
-  },
-  {
-   "key": "g8-ch05-q11",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "p = 2, q = −1, r = 3 නම් 2p − 3q + r හි අගය කීයද?",
-   "promptEn": "If p = 2, q = −1 and r = 3, find 2p − 3q + r.",
-   "answer": "10",
-   "explanation": "4 + 3 + 3 = 10.",
-   "explanationEn": "4 + 3 + 3 = 10.",
-   "learningOutcome": "Substitute integers into expressions"
-  },
-  {
-   "key": "g8-ch05-q12",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "3(x + 2) = 3x + 6 වේ.",
-   "promptEn": "3(x + 2) = 3x + 6.",
-   "correct": 0,
-   "explanation": "වරහන තුළ පද දෙකම 3 න් ගුණ කරයි.",
-   "explanationEn": "Both terms inside the bracket are multiplied by 3.",
-   "learningOutcome": "Multiply an expression by a number"
-  },
-  {
-   "key": "g8-ch05-q13",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "−(x − 4) = −x − 4 වේ.",
-   "promptEn": "−(x − 4) = −x − 4.",
-   "correct": 1,
-   "explanation": "−(x − 4) = −x + 4.",
-   "explanationEn": "−(x − 4) = −x + 4.",
-   "learningOutcome": "Multiply an expression by a number"
-  },
-  {
-   "key": "g8-ch05-q14",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "x = 4 නම් x(x − 1) හි අගය කීයද?",
-   "promptEn": "If x = 4, find x(x − 1).",
-   "answer": "12",
-   "explanation": "4 × 3 = 12.",
-   "explanationEn": "4 × 3 = 12.",
-   "learningOutcome": "Substitute into expressions"
-  },
-  {
-   "key": "g8-ch05-q15",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "3x(x + 2) − x² සුළු කළ විට කුමක්ද?",
-   "promptEn": "Simplify 3x(x + 2) − x².",
-   "options": [
-    "2x² + 6x",
-    "3x² + 6x",
-    "2x² + 2x",
-    "4x² + 6x"
-   ],
-   "optionsEn": [
-    "2x² + 6x",
-    "3x² + 6x",
-    "2x² + 2x",
-    "4x² + 6x"
-   ],
-   "correct": 0,
-   "explanation": "3x² + 6x − x² = 2x² + 6x.",
-   "explanationEn": "3x² + 6x − x² = 2x² + 6x.",
-   "learningOutcome": "Simplify algebraic expressions"
-  }
- ]
+    "number": 5,
+    "part": 1,
+    "title": "වීජීය ප්‍රකාශන",
+    "titleEn": "Algebraic Expressions",
+    "outcomes": [
+        "නොදන්නා පද තුනක් ඇති වීජීය ප්‍රකාශන ගොඩනැගීම",
+        "වීජීය ප්‍රකාශනයක් සංඛ්‍යාවකින් හා වීජීය පදයකින් ගුණ කිරීම",
+        "වීජීය ප්‍රකාශන සුළු කිරීම",
+        "නොදන්නා පදවලට නිඛිල ආදේශ කර අගය සෙවීම"
+    ],
+    "outcomesEn": [
+        "Construct algebraic expressions with three unknown terms",
+        "Multiply an algebraic expression by a number and by an algebraic term",
+        "Simplify algebraic expressions",
+        "Find the value by substituting integers"
+    ],
+    "questions": [
+        {
+            "key": "g8-ch05-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "3(x + 4) ප්‍රසාරණය කළ විට කුමක්ද?",
+            "promptEn": "Expand 3(x + 4).",
+            "options": [
+                "3x + 12",
+                "3x + 4",
+                "x + 12",
+                "3x + 7"
+            ],
+            "optionsEn": [
+                "3x + 12",
+                "3x + 4",
+                "x + 12",
+                "3x + 7"
+            ],
+            "correct": 0,
+            "explanation": "3 × x + 3 × 4 = 3x + 12.",
+            "explanationEn": "3 × x + 3 × 4 = 3x + 12.",
+            "learningOutcome": "Multiply an expression by a number"
+        },
+        {
+            "key": "g8-ch05-q02",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "−2(a − 5) ප්‍රසාරණය කළ විට කුමක්ද?",
+            "promptEn": "Expand −2(a − 5).",
+            "options": [
+                "−2a + 10",
+                "−2a − 10",
+                "2a − 10",
+                "−2a − 5"
+            ],
+            "optionsEn": [
+                "−2a + 10",
+                "−2a − 10",
+                "2a − 10",
+                "−2a − 5"
+            ],
+            "correct": 0,
+            "explanation": "(−2) × a = −2a, (−2) × (−5) = +10.",
+            "explanationEn": "(−2) × a = −2a and (−2) × (−5) = +10.",
+            "learningOutcome": "Multiply an expression by a number"
+        },
+        {
+            "key": "g8-ch05-q03",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x(x + 3) ප්‍රසාරණය කළ විට කුමක්ද?",
+            "promptEn": "Expand x(x + 3).",
+            "options": [
+                "x² + 3x",
+                "x² + 3",
+                "2x + 3",
+                "x + 3x"
+            ],
+            "optionsEn": [
+                "x² + 3x",
+                "x² + 3",
+                "2x + 3",
+                "x + 3x"
+            ],
+            "correct": 0,
+            "explanation": "x × x = x², x × 3 = 3x.",
+            "explanationEn": "x × x = x² and x × 3 = 3x.",
+            "learningOutcome": "Multiply an expression by an algebraic term"
+        },
+        {
+            "key": "g8-ch05-q04",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2y(3y − 4) ප්‍රසාරණය කළ විට කුමක්ද?",
+            "promptEn": "Expand 2y(3y − 4).",
+            "options": [
+                "6y² − 8y",
+                "6y − 8",
+                "5y² − 8y",
+                "6y² − 4"
+            ],
+            "optionsEn": [
+                "6y² − 8y",
+                "6y − 8",
+                "5y² − 8y",
+                "6y² − 4"
+            ],
+            "correct": 0,
+            "explanation": "2y × 3y = 6y², 2y × (−4) = −8y.",
+            "explanationEn": "2y × 3y = 6y² and 2y × (−4) = −8y.",
+            "learningOutcome": "Multiply an expression by an algebraic term"
+        },
+        {
+            "key": "g8-ch05-q05",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2(x + 3) + 3(x − 1) සුළු කළ විට කුමක්ද?",
+            "promptEn": "Simplify 2(x + 3) + 3(x − 1).",
+            "options": [
+                "5x + 3",
+                "5x + 5",
+                "5x + 9",
+                "6x + 3"
+            ],
+            "optionsEn": [
+                "5x + 3",
+                "5x + 5",
+                "5x + 9",
+                "6x + 3"
+            ],
+            "correct": 0,
+            "explanation": "2x + 6 + 3x − 3 = 5x + 3.",
+            "explanationEn": "2x + 6 + 3x − 3 = 5x + 3.",
+            "learningOutcome": "Simplify algebraic expressions"
+        },
+        {
+            "key": "g8-ch05-q06",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "4(a + 2) − 2(a − 3) සුළු කළ විට කුමක්ද?",
+            "promptEn": "Simplify 4(a + 2) − 2(a − 3).",
+            "options": [
+                "2a + 14",
+                "2a + 2",
+                "6a + 14",
+                "2a − 2"
+            ],
+            "optionsEn": [
+                "2a + 14",
+                "2a + 2",
+                "6a + 14",
+                "2a − 2"
+            ],
+            "correct": 0,
+            "explanation": "4a + 8 − 2a + 6 = 2a + 14.",
+            "explanationEn": "4a + 8 − 2a + 6 = 2a + 14.",
+            "learningOutcome": "Simplify algebraic expressions"
+        },
+        {
+            "key": "g8-ch05-q07",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පෑනක මිල x, පොතක මිල y හා පැන්සලක මිල z නම්, පෑන් 2 ක, පොත් 3 ක හා පැන්සල් 1 ක මිල කුමක්ද?",
+            "promptEn": "A pen costs x, a book y and a pencil z. What is the cost of 2 pens, 3 books and 1 pencil?",
+            "options": [
+                "2x + 3y + z",
+                "6xyz",
+                "2x + 3y",
+                "x + y + z"
+            ],
+            "optionsEn": [
+                "2x + 3y + z",
+                "6xyz",
+                "2x + 3y",
+                "x + y + z"
+            ],
+            "correct": 0,
+            "explanation": "2x + 3y + 1z.",
+            "explanationEn": "2x + 3y + 1z.",
+            "learningOutcome": "Construct expressions with three unknowns"
+        },
+        {
+            "key": "g8-ch05-q08",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "x = 2, y = 3, z = 4 නම් x + y + z හි අගය කීයද?",
+            "promptEn": "If x = 2, y = 3 and z = 4, find x + y + z.",
+            "answer": "9",
+            "explanation": "2 + 3 + 4 = 9.",
+            "explanationEn": "2 + 3 + 4 = 9.",
+            "learningOutcome": "Substitute into expressions"
+        },
+        {
+            "key": "g8-ch05-q09",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "a = −2 හා b = 3 නම් 3a + 2b හි අගය කීයද?",
+            "promptEn": "If a = −2 and b = 3, find 3a + 2b.",
+            "answer": "0",
+            "explanation": "3(−2) + 2(3) = −6 + 6 = 0.",
+            "explanationEn": "3(−2) + 2(3) = −6 + 6 = 0.",
+            "learningOutcome": "Substitute integers into expressions"
+        },
+        {
+            "key": "g8-ch05-q10",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "x = −3 නම් 5 − 2x හි අගය කීයද?",
+            "promptEn": "If x = −3, find 5 − 2x.",
+            "answer": "11",
+            "explanation": "5 − 2(−3) = 5 + 6 = 11.",
+            "explanationEn": "5 − 2(−3) = 5 + 6 = 11.",
+            "learningOutcome": "Substitute integers into expressions"
+        },
+        {
+            "key": "g8-ch05-q11",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "p = 2, q = −1, r = 3 නම් 2p − 3q + r හි අගය කීයද?",
+            "promptEn": "If p = 2, q = −1 and r = 3, find 2p − 3q + r.",
+            "answer": "10",
+            "explanation": "4 + 3 + 3 = 10.",
+            "explanationEn": "4 + 3 + 3 = 10.",
+            "learningOutcome": "Substitute integers into expressions"
+        },
+        {
+            "key": "g8-ch05-q12",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "3(x + 2) = 3x + 6 වේ.",
+            "promptEn": "3(x + 2) = 3x + 6.",
+            "correct": 0,
+            "explanation": "වරහන තුළ පද දෙකම 3 න් ගුණ කරයි.",
+            "explanationEn": "Both terms inside the bracket are multiplied by 3.",
+            "learningOutcome": "Multiply an expression by a number"
+        },
+        {
+            "key": "g8-ch05-q13",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "−(x − 4) = −x − 4 වේ.",
+            "promptEn": "−(x − 4) = −x − 4.",
+            "correct": 1,
+            "explanation": "−(x − 4) = −x + 4.",
+            "explanationEn": "−(x − 4) = −x + 4.",
+            "learningOutcome": "Multiply an expression by a number"
+        },
+        {
+            "key": "g8-ch05-q14",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "x = 4 නම් x(x − 1) හි අගය කීයද?",
+            "promptEn": "If x = 4, find x(x − 1).",
+            "answer": "12",
+            "explanation": "4 × 3 = 12.",
+            "explanationEn": "4 × 3 = 12.",
+            "learningOutcome": "Substitute into expressions"
+        },
+        {
+            "key": "g8-ch05-q15",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "3x(x + 2) − x² සුළු කළ විට කුමක්ද?",
+            "promptEn": "Simplify 3x(x + 2) − x².",
+            "options": [
+                "2x² + 6x",
+                "3x² + 6x",
+                "2x² + 2x",
+                "4x² + 6x"
+            ],
+            "optionsEn": [
+                "2x² + 6x",
+                "3x² + 6x",
+                "2x² + 2x",
+                "4x² + 6x"
+            ],
+            "correct": 0,
+            "explanation": "3x² + 6x − x² = 2x² + 6x.",
+            "explanationEn": "3x² + 6x − x² = 2x² + 6x.",
+            "learningOutcome": "Simplify algebraic expressions"
+        },
+        {
+            "key": "g8-ch05-g001",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4(x + 4)",
+            "promptEn": "Expand 4(x + 4)",
+            "options": [
+                "4x + 4",
+                "x + 16",
+                "4x + 16",
+                "8x"
+            ],
+            "optionsEn": [
+                "4x + 4",
+                "x + 16",
+                "4x + 16",
+                "8x"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4x + 16",
+            "explanationEn": "Correct answer: 4x + 16",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g002",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x = 9 නම් 2x + 11",
+            "promptEn": "If x = 9, 2x + 11 = ?",
+            "options": [
+                "30",
+                "39",
+                "29",
+                "27"
+            ],
+            "optionsEn": [
+                "30",
+                "39",
+                "29",
+                "27"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 29",
+            "explanationEn": "Correct answer: 29",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g003",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5(x + 12)",
+            "promptEn": "Expand 5(x + 12)",
+            "options": [
+                "x + 60",
+                "5x + 60",
+                "17x",
+                "5x + 12"
+            ],
+            "optionsEn": [
+                "x + 60",
+                "5x + 60",
+                "17x",
+                "5x + 12"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5x + 60",
+            "explanationEn": "Correct answer: 5x + 60",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g004",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5(x + 5)",
+            "promptEn": "Expand 5(x + 5)",
+            "options": [
+                "10x",
+                "5x + 25",
+                "x + 25",
+                "5x + 5"
+            ],
+            "optionsEn": [
+                "10x",
+                "5x + 25",
+                "x + 25",
+                "5x + 5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5x + 25",
+            "explanationEn": "Correct answer: 5x + 25",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g005",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3x + 10x",
+            "promptEn": "Simplify 3x + 10x",
+            "options": [
+                "13x",
+                "310x",
+                "30x",
+                "13x²"
+            ],
+            "optionsEn": [
+                "13x",
+                "310x",
+                "30x",
+                "13x²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 13x",
+            "explanationEn": "Correct answer: 13x",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g006",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3(x + 10)",
+            "promptEn": "Expand 3(x + 10)",
+            "options": [
+                "3x + 10",
+                "13x",
+                "x + 30",
+                "3x + 30"
+            ],
+            "optionsEn": [
+                "3x + 10",
+                "13x",
+                "x + 30",
+                "3x + 30"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3x + 30",
+            "explanationEn": "Correct answer: 3x + 30",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g007",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5x + 5x",
+            "promptEn": "Simplify 5x + 5x",
+            "options": [
+                "25x",
+                "10x²",
+                "55x",
+                "10x"
+            ],
+            "optionsEn": [
+                "25x",
+                "10x²",
+                "55x",
+                "10x"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10x",
+            "explanationEn": "Correct answer: 10x",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g008",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4x + 4x",
+            "promptEn": "Simplify 4x + 4x",
+            "options": [
+                "44x",
+                "8x",
+                "8x²",
+                "16x"
+            ],
+            "optionsEn": [
+                "44x",
+                "8x",
+                "8x²",
+                "16x"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8x",
+            "explanationEn": "Correct answer: 8x",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g009",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6x + 10x",
+            "promptEn": "Simplify 6x + 10x",
+            "options": [
+                "60x",
+                "610x",
+                "16x",
+                "16x²"
+            ],
+            "optionsEn": [
+                "60x",
+                "610x",
+                "16x",
+                "16x²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 16x",
+            "explanationEn": "Correct answer: 16x",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g010",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5x + 10x",
+            "promptEn": "Simplify 5x + 10x",
+            "options": [
+                "50x",
+                "15x²",
+                "15x",
+                "510x"
+            ],
+            "optionsEn": [
+                "50x",
+                "15x²",
+                "15x",
+                "510x"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 15x",
+            "explanationEn": "Correct answer: 15x",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g011",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7(x + 3)",
+            "promptEn": "Expand 7(x + 3)",
+            "options": [
+                "10x",
+                "x + 21",
+                "7x + 21",
+                "7x + 3"
+            ],
+            "optionsEn": [
+                "10x",
+                "x + 21",
+                "7x + 21",
+                "7x + 3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 7x + 21",
+            "explanationEn": "Correct answer: 7x + 21",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g012",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5x + 11x",
+            "promptEn": "Simplify 5x + 11x",
+            "options": [
+                "16x²",
+                "16x",
+                "55x",
+                "511x"
+            ],
+            "optionsEn": [
+                "16x²",
+                "16x",
+                "55x",
+                "511x"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 16x",
+            "explanationEn": "Correct answer: 16x",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g013",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7(x + 7)",
+            "promptEn": "Expand 7(x + 7)",
+            "options": [
+                "7x + 49",
+                "7x + 7",
+                "x + 49",
+                "14x"
+            ],
+            "optionsEn": [
+                "7x + 49",
+                "7x + 7",
+                "x + 49",
+                "14x"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7x + 49",
+            "explanationEn": "Correct answer: 7x + 49",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g014",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6(x + 12)",
+            "promptEn": "Expand 6(x + 12)",
+            "options": [
+                "6x + 72",
+                "18x",
+                "6x + 12",
+                "x + 72"
+            ],
+            "optionsEn": [
+                "6x + 72",
+                "18x",
+                "6x + 12",
+                "x + 72"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 6x + 72",
+            "explanationEn": "Correct answer: 6x + 72",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g015",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2(x + 3)",
+            "promptEn": "Expand 2(x + 3)",
+            "options": [
+                "2x + 3",
+                "x + 6",
+                "2x + 6",
+                "5x"
+            ],
+            "optionsEn": [
+                "2x + 3",
+                "x + 6",
+                "2x + 6",
+                "5x"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2x + 6",
+            "explanationEn": "Correct answer: 2x + 6",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g016",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6(x + 6)",
+            "promptEn": "Expand 6(x + 6)",
+            "options": [
+                "12x",
+                "6x + 36",
+                "6x + 6",
+                "x + 36"
+            ],
+            "optionsEn": [
+                "12x",
+                "6x + 36",
+                "6x + 6",
+                "x + 36"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6x + 36",
+            "explanationEn": "Correct answer: 6x + 36",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g017",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3(x + 6)",
+            "promptEn": "Expand 3(x + 6)",
+            "options": [
+                "3x + 18",
+                "3x + 6",
+                "x + 18",
+                "9x"
+            ],
+            "optionsEn": [
+                "3x + 18",
+                "3x + 6",
+                "x + 18",
+                "9x"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3x + 18",
+            "explanationEn": "Correct answer: 3x + 18",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g018",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6x + 5x",
+            "promptEn": "Simplify 6x + 5x",
+            "options": [
+                "30x",
+                "11x",
+                "11x²",
+                "65x"
+            ],
+            "optionsEn": [
+                "30x",
+                "11x",
+                "11x²",
+                "65x"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 11x",
+            "explanationEn": "Correct answer: 11x",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g019",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x = 7 නම් 6x + 5",
+            "promptEn": "If x = 7, 6x + 5 = ?",
+            "options": [
+                "48",
+                "57",
+                "47",
+                "45"
+            ],
+            "optionsEn": [
+                "48",
+                "57",
+                "47",
+                "45"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 47",
+            "explanationEn": "Correct answer: 47",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g020",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x = 4 නම් 3x + 6",
+            "promptEn": "If x = 4, 3x + 6 = ?",
+            "options": [
+                "19",
+                "16",
+                "21",
+                "18"
+            ],
+            "optionsEn": [
+                "19",
+                "16",
+                "21",
+                "18"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 18",
+            "explanationEn": "Correct answer: 18",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g021",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3(x + 7)",
+            "promptEn": "Expand 3(x + 7)",
+            "options": [
+                "10x",
+                "3x + 21",
+                "x + 21",
+                "3x + 7"
+            ],
+            "optionsEn": [
+                "10x",
+                "3x + 21",
+                "x + 21",
+                "3x + 7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3x + 21",
+            "explanationEn": "Correct answer: 3x + 21",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g022",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6x + 3x",
+            "promptEn": "Simplify 6x + 3x",
+            "options": [
+                "18x",
+                "63x",
+                "9x",
+                "9x²"
+            ],
+            "optionsEn": [
+                "18x",
+                "63x",
+                "9x",
+                "9x²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9x",
+            "explanationEn": "Correct answer: 9x",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g023",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4(x + 12)",
+            "promptEn": "Expand 4(x + 12)",
+            "options": [
+                "x + 48",
+                "16x",
+                "4x + 12",
+                "4x + 48"
+            ],
+            "optionsEn": [
+                "x + 48",
+                "16x",
+                "4x + 12",
+                "4x + 48"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4x + 48",
+            "explanationEn": "Correct answer: 4x + 48",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g024",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6(x + 8)",
+            "promptEn": "Expand 6(x + 8)",
+            "options": [
+                "6x + 48",
+                "14x",
+                "6x + 8",
+                "x + 48"
+            ],
+            "optionsEn": [
+                "6x + 48",
+                "14x",
+                "6x + 8",
+                "x + 48"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 6x + 48",
+            "explanationEn": "Correct answer: 6x + 48",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g025",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4(x + 9)",
+            "promptEn": "Expand 4(x + 9)",
+            "options": [
+                "13x",
+                "4x + 36",
+                "x + 36",
+                "4x + 9"
+            ],
+            "optionsEn": [
+                "13x",
+                "4x + 36",
+                "x + 36",
+                "4x + 9"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4x + 36",
+            "explanationEn": "Correct answer: 4x + 36",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g026",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7(x + 1)",
+            "promptEn": "Expand 7(x + 1)",
+            "options": [
+                "7x + 7",
+                "8x",
+                "x + 7",
+                "7x + 1"
+            ],
+            "optionsEn": [
+                "7x + 7",
+                "8x",
+                "x + 7",
+                "7x + 1"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7x + 7",
+            "explanationEn": "Correct answer: 7x + 7",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g027",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x = 6 නම් 5x + 1",
+            "promptEn": "If x = 6, 5x + 1 = ?",
+            "options": [
+                "31",
+                "41",
+                "32",
+                "29"
+            ],
+            "optionsEn": [
+                "31",
+                "41",
+                "32",
+                "29"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 31",
+            "explanationEn": "Correct answer: 31",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g028",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5x + 3x",
+            "promptEn": "Simplify 5x + 3x",
+            "options": [
+                "8x",
+                "8x²",
+                "53x",
+                "15x"
+            ],
+            "optionsEn": [
+                "8x",
+                "8x²",
+                "53x",
+                "15x"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8x",
+            "explanationEn": "Correct answer: 8x",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g029",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2(x + 11)",
+            "promptEn": "Expand 2(x + 11)",
+            "options": [
+                "2x + 22",
+                "2x + 11",
+                "13x",
+                "x + 22"
+            ],
+            "optionsEn": [
+                "2x + 22",
+                "2x + 11",
+                "13x",
+                "x + 22"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2x + 22",
+            "explanationEn": "Correct answer: 2x + 22",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g030",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x = 5 නම් 7x + 11",
+            "promptEn": "If x = 5, 7x + 11 = ?",
+            "options": [
+                "56",
+                "44",
+                "46",
+                "47"
+            ],
+            "optionsEn": [
+                "56",
+                "44",
+                "46",
+                "47"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 46",
+            "explanationEn": "Correct answer: 46",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g031",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5(x + 4)",
+            "promptEn": "Expand 5(x + 4)",
+            "options": [
+                "5x + 4",
+                "5x + 20",
+                "9x",
+                "x + 20"
+            ],
+            "optionsEn": [
+                "5x + 4",
+                "5x + 20",
+                "9x",
+                "x + 20"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5x + 20",
+            "explanationEn": "Correct answer: 5x + 20",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g032",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4x + 10x",
+            "promptEn": "Simplify 4x + 10x",
+            "options": [
+                "14x",
+                "40x",
+                "410x",
+                "14x²"
+            ],
+            "optionsEn": [
+                "14x",
+                "40x",
+                "410x",
+                "14x²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 14x",
+            "explanationEn": "Correct answer: 14x",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g8-ch05-g033",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2(x + 2)",
+            "promptEn": "Expand 2(x + 2)",
+            "options": [
+                "2x + 2",
+                "4x",
+                "2x + 4",
+                "x + 4"
+            ],
+            "optionsEn": [
+                "2x + 2",
+                "4x",
+                "2x + 4",
+                "x + 4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2x + 4",
+            "explanationEn": "Correct answer: 2x + 4",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        }
+    ]
 }

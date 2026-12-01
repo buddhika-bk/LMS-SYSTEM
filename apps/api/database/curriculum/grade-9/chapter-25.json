@@ -1,219 +1,444 @@
 {
- "number": 25,
- "part": 3,
- "title": "බහුඅස්‍රවල කෝණ",
- "titleEn": "Angles of Polygons",
- "outcomes": [
-  "බහුඅස්‍රයක අභ්‍යන්තර කෝණ ආශ්‍රිත ජ්‍යාමිතික ගැටලු විසඳීම",
-  "බහුඅස්‍රයක බාහිර කෝණ ආශ්‍රිත ජ්‍යාමිතික ගැටලු විසඳීම",
-  "සවිධි බහුඅස්‍ර ආශ්‍රිත ගැටලු විසඳීම"
- ],
- "outcomesEn": [
-  "Solve problems on the interior angles of a polygon",
-  "Solve problems on the exterior angles of a polygon",
-  "Solve problems on regular polygons"
- ],
- "questions": [
-  {
-   "key": "g9-ch25-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "පංචාස්‍රයක අභ්‍යන්තර කෝණවල එකතුව අංශක කීයද?",
-   "promptEn": "What is the sum of the interior angles of a pentagon, in degrees?",
-   "answer": "540",
-   "explanation": "(5 − 2) × 180 = 540°.",
-   "explanationEn": "(5 − 2) × 180 = 540°.",
-   "learningOutcome": "Find the interior angle sum"
-  },
-  {
-   "key": "g9-ch25-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "ෂඩස්‍රයක අභ්‍යන්තර කෝණවල එකතුව අංශක කීයද?",
-   "promptEn": "What is the sum of the interior angles of a hexagon, in degrees?",
-   "answer": "720",
-   "explanation": "(6 − 2) × 180 = 720°.",
-   "explanationEn": "(6 − 2) × 180 = 720°.",
-   "learningOutcome": "Find the interior angle sum"
-  },
-  {
-   "key": "g9-ch25-q03",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "ඕනෑම උත්තල බහුඅස්‍රයක බාහිර කෝණවල එකතුව අංශක කීයද?",
-   "promptEn": "What is the sum of the exterior angles of any convex polygon, in degrees?",
-   "answer": "360",
-   "explanation": "බාහිර කෝණ එකතුව සෑම විටම 360°.",
-   "explanationEn": "The exterior angles always add to 360°.",
-   "learningOutcome": "Find the exterior angle sum"
-  },
-  {
-   "key": "g9-ch25-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සවිධි අෂ්ටාස්‍රයක එක් බාහිර කෝණයක් අංශක කීයද?",
-   "promptEn": "What is each exterior angle of a regular octagon, in degrees?",
-   "answer": "45",
-   "explanation": "360 ÷ 8 = 45°.",
-   "explanationEn": "360 ÷ 8 = 45°.",
-   "learningOutcome": "Solve problems on regular polygons"
-  },
-  {
-   "key": "g9-ch25-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සවිධි ෂඩස්‍රයක එක් අභ්‍යන්තර කෝණයක් අංශක කීයද?",
-   "promptEn": "What is each interior angle of a regular hexagon, in degrees?",
-   "answer": "120",
-   "explanation": "720 ÷ 6 = 120° (හෝ 180 − 60).",
-   "explanationEn": "720 ÷ 6 = 120° (or 180 − 60).",
-   "learningOutcome": "Solve problems on regular polygons"
-  },
-  {
-   "key": "g9-ch25-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "සවිධි බහුඅස්‍රයක එක් බාහිර කෝණයක් 30° නම් පාද කීයක් තිබේද?",
-   "promptEn": "Each exterior angle of a regular polygon is 30°. How many sides does it have?",
-   "answer": "12",
-   "explanation": "360 ÷ 30 = 12.",
-   "explanationEn": "360 ÷ 30 = 12.",
-   "learningOutcome": "Solve problems on regular polygons"
-  },
-  {
-   "key": "g9-ch25-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "සවිධි බහුඅස්‍රයක එක් අභ්‍යන්තර කෝණයක් 140° නම් පාද කීයක් තිබේද?",
-   "promptEn": "Each interior angle of a regular polygon is 140°. How many sides does it have?",
-   "answer": "9",
-   "explanation": "බාහිර කෝණය 40°. 360 ÷ 40 = 9.",
-   "explanationEn": "The exterior angle is 40°, and 360 ÷ 40 = 9.",
-   "learningOutcome": "Solve problems on regular polygons"
-  },
-  {
-   "key": "g9-ch25-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "අභ්‍යන්තර කෝණ එකතුව 1440° වන බහුඅස්‍රයකට පාද කීයක් තිබේද?",
-   "promptEn": "A polygon's interior angles add to 1440°. How many sides does it have?",
-   "answer": "10",
-   "explanation": "(n − 2) × 180 = 1440 → n − 2 = 8 → n = 10.",
-   "explanationEn": "(n − 2) × 180 = 1440, so n − 2 = 8 and n = 10.",
-   "learningOutcome": "Find the interior angle sum"
-  },
-  {
-   "key": "g9-ch25-q09",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පාද n ක් ඇති බහුඅස්‍රයක අභ්‍යන්තර කෝණවල එකතුව සඳහා සූත්‍රය කුමක්ද?",
-   "promptEn": "What is the formula for the interior angle sum of an n-sided polygon?",
-   "options": [
-    "(n − 2) × 180°",
-    "n × 180°",
-    "(n − 1) × 180°",
-    "360° ÷ n"
-   ],
-   "optionsEn": [
-    "(n − 2) × 180°",
-    "n × 180°",
-    "(n − 1) × 180°",
-    "360° ÷ n"
-   ],
-   "correct": 0,
-   "explanation": "බහුඅස්‍රය ත්‍රිකෝණ n − 2 කට බෙදේ.",
-   "explanationEn": "The polygon splits into n − 2 triangles.",
-   "learningOutcome": "Find the interior angle sum"
-  },
-  {
-   "key": "g9-ch25-q10",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "බහුඅස්‍රයක ශීර්ෂයක අභ්‍යන්තර හා බාහිර කෝණවල එකතුව 180° වේ.",
-   "promptEn": "At each vertex of a polygon, the interior and exterior angles add to 180°.",
-   "correct": 0,
-   "explanation": "ඒවා සරල රේඛාවක් මත පිහිටයි.",
-   "explanationEn": "They lie on a straight line.",
-   "learningOutcome": "Find exterior angles"
-  },
-  {
-   "key": "g9-ch25-q11",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "පාද ගණන වැඩි වන විට බහුඅස්‍රයක බාහිර කෝණවල එකතුව වැඩි වේ.",
-   "promptEn": "The exterior angle sum of a polygon grows as the number of sides grows.",
-   "correct": 1,
-   "explanation": "බාහිර කෝණ එකතුව සෑම විටම 360° යි.",
-   "explanationEn": "The exterior angle sum is always 360°.",
-   "learningOutcome": "Find the exterior angle sum"
-  },
-  {
-   "key": "g9-ch25-q12",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පංචාස්‍රයක කෝණ හතරක් 100°, 110°, 120° හා 90° නම් පස්වන කෝණය කීයද?",
-   "promptEn": "Four angles of a pentagon are 100°, 110°, 120° and 90°. What is the fifth?",
-   "options": [
-    "120°",
-    "100°",
-    "80°",
-    "140°"
-   ],
-   "optionsEn": [
-    "120°",
-    "100°",
-    "80°",
-    "140°"
-   ],
-   "correct": 0,
-   "explanation": "540 − 420 = 120°.",
-   "explanationEn": "540 − 420 = 120°.",
-   "learningOutcome": "Solve problems on interior angles"
-  },
-  {
-   "key": "g9-ch25-q13",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "සවිධි බහුඅස්‍රයක අභ්‍යන්තර කෝණය බාහිර කෝණය මෙන් 3 ගුණයකි. පාද කීයක් තිබේද?",
-   "promptEn": "The interior angle of a regular polygon is 3 times its exterior angle. How many sides does it have?",
-   "options": [
-    "8",
-    "6",
-    "10",
-    "12"
-   ],
-   "optionsEn": [
-    "8",
-    "6",
-    "10",
-    "12"
-   ],
-   "correct": 0,
-   "explanation": "බාහිර x, අභ්‍යන්තර 3x. 4x = 180 → x = 45. 360 ÷ 45 = 8.",
-   "explanationEn": "Exterior x, interior 3x: 4x = 180, x = 45, and 360 ÷ 45 = 8.",
-   "learningOutcome": "Solve problems on regular polygons"
-  },
-  {
-   "key": "g9-ch25-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "අභ්‍යන්තර කෝණයක් 100° වන සවිධි බහුඅස්‍රයක් පැවතිය නොහැක.",
-   "promptEn": "A regular polygon with interior angles of 100° cannot exist.",
-   "correct": 0,
-   "explanation": "බාහිර කෝණය 80°. 360 ÷ 80 = 4.5, පූර්ණ සංඛ්‍යාවක් නොවේ.",
-   "explanationEn": "The exterior angle would be 80°, and 360 ÷ 80 = 4.5 is not a whole number.",
-   "learningOutcome": "Solve problems on regular polygons"
-  },
-  {
-   "key": "g9-ch25-q15",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සවිධි දශාස්‍රයක (පාද 10) එක් අභ්‍යන්තර කෝණයක් අංශක කීයද?",
-   "promptEn": "What is each interior angle of a regular decagon (10 sides), in degrees?",
-   "answer": "144",
-   "explanation": "බාහිර 36°. 180 − 36 = 144°.",
-   "explanationEn": "Exterior 36°, so interior 180 − 36 = 144°.",
-   "learningOutcome": "Solve problems on regular polygons"
-  }
- ]
+    "number": 25,
+    "part": 3,
+    "title": "බහුඅස්‍රවල කෝණ",
+    "titleEn": "Angles of Polygons",
+    "outcomes": [
+        "බහුඅස්‍රයක අභ්‍යන්තර කෝණ ආශ්‍රිත ජ්‍යාමිතික ගැටලු විසඳීම",
+        "බහුඅස්‍රයක බාහිර කෝණ ආශ්‍රිත ජ්‍යාමිතික ගැටලු විසඳීම",
+        "සවිධි බහුඅස්‍ර ආශ්‍රිත ගැටලු විසඳීම"
+    ],
+    "outcomesEn": [
+        "Solve problems on the interior angles of a polygon",
+        "Solve problems on the exterior angles of a polygon",
+        "Solve problems on regular polygons"
+    ],
+    "questions": [
+        {
+            "key": "g9-ch25-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "පංචාස්‍රයක අභ්‍යන්තර කෝණවල එකතුව අංශක කීයද?",
+            "promptEn": "What is the sum of the interior angles of a pentagon, in degrees?",
+            "answer": "540",
+            "explanation": "(5 − 2) × 180 = 540°.",
+            "explanationEn": "(5 − 2) × 180 = 540°.",
+            "learningOutcome": "Find the interior angle sum"
+        },
+        {
+            "key": "g9-ch25-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "ෂඩස්‍රයක අභ්‍යන්තර කෝණවල එකතුව අංශක කීයද?",
+            "promptEn": "What is the sum of the interior angles of a hexagon, in degrees?",
+            "answer": "720",
+            "explanation": "(6 − 2) × 180 = 720°.",
+            "explanationEn": "(6 − 2) × 180 = 720°.",
+            "learningOutcome": "Find the interior angle sum"
+        },
+        {
+            "key": "g9-ch25-q03",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "ඕනෑම උත්තල බහුඅස්‍රයක බාහිර කෝණවල එකතුව අංශක කීයද?",
+            "promptEn": "What is the sum of the exterior angles of any convex polygon, in degrees?",
+            "answer": "360",
+            "explanation": "බාහිර කෝණ එකතුව සෑම විටම 360°.",
+            "explanationEn": "The exterior angles always add to 360°.",
+            "learningOutcome": "Find the exterior angle sum"
+        },
+        {
+            "key": "g9-ch25-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සවිධි අෂ්ටාස්‍රයක එක් බාහිර කෝණයක් අංශක කීයද?",
+            "promptEn": "What is each exterior angle of a regular octagon, in degrees?",
+            "answer": "45",
+            "explanation": "360 ÷ 8 = 45°.",
+            "explanationEn": "360 ÷ 8 = 45°.",
+            "learningOutcome": "Solve problems on regular polygons"
+        },
+        {
+            "key": "g9-ch25-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සවිධි ෂඩස්‍රයක එක් අභ්‍යන්තර කෝණයක් අංශක කීයද?",
+            "promptEn": "What is each interior angle of a regular hexagon, in degrees?",
+            "answer": "120",
+            "explanation": "720 ÷ 6 = 120° (හෝ 180 − 60).",
+            "explanationEn": "720 ÷ 6 = 120° (or 180 − 60).",
+            "learningOutcome": "Solve problems on regular polygons"
+        },
+        {
+            "key": "g9-ch25-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "සවිධි බහුඅස්‍රයක එක් බාහිර කෝණයක් 30° නම් පාද කීයක් තිබේද?",
+            "promptEn": "Each exterior angle of a regular polygon is 30°. How many sides does it have?",
+            "answer": "12",
+            "explanation": "360 ÷ 30 = 12.",
+            "explanationEn": "360 ÷ 30 = 12.",
+            "learningOutcome": "Solve problems on regular polygons"
+        },
+        {
+            "key": "g9-ch25-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "සවිධි බහුඅස්‍රයක එක් අභ්‍යන්තර කෝණයක් 140° නම් පාද කීයක් තිබේද?",
+            "promptEn": "Each interior angle of a regular polygon is 140°. How many sides does it have?",
+            "answer": "9",
+            "explanation": "බාහිර කෝණය 40°. 360 ÷ 40 = 9.",
+            "explanationEn": "The exterior angle is 40°, and 360 ÷ 40 = 9.",
+            "learningOutcome": "Solve problems on regular polygons"
+        },
+        {
+            "key": "g9-ch25-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "අභ්‍යන්තර කෝණ එකතුව 1440° වන බහුඅස්‍රයකට පාද කීයක් තිබේද?",
+            "promptEn": "A polygon's interior angles add to 1440°. How many sides does it have?",
+            "answer": "10",
+            "explanation": "(n − 2) × 180 = 1440 → n − 2 = 8 → n = 10.",
+            "explanationEn": "(n − 2) × 180 = 1440, so n − 2 = 8 and n = 10.",
+            "learningOutcome": "Find the interior angle sum"
+        },
+        {
+            "key": "g9-ch25-q09",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පාද n ක් ඇති බහුඅස්‍රයක අභ්‍යන්තර කෝණවල එකතුව සඳහා සූත්‍රය කුමක්ද?",
+            "promptEn": "What is the formula for the interior angle sum of an n-sided polygon?",
+            "options": [
+                "(n − 2) × 180°",
+                "n × 180°",
+                "(n − 1) × 180°",
+                "360° ÷ n"
+            ],
+            "optionsEn": [
+                "(n − 2) × 180°",
+                "n × 180°",
+                "(n − 1) × 180°",
+                "360° ÷ n"
+            ],
+            "correct": 0,
+            "explanation": "බහුඅස්‍රය ත්‍රිකෝණ n − 2 කට බෙදේ.",
+            "explanationEn": "The polygon splits into n − 2 triangles.",
+            "learningOutcome": "Find the interior angle sum"
+        },
+        {
+            "key": "g9-ch25-q10",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "බහුඅස්‍රයක ශීර්ෂයක අභ්‍යන්තර හා බාහිර කෝණවල එකතුව 180° වේ.",
+            "promptEn": "At each vertex of a polygon, the interior and exterior angles add to 180°.",
+            "correct": 0,
+            "explanation": "ඒවා සරල රේඛාවක් මත පිහිටයි.",
+            "explanationEn": "They lie on a straight line.",
+            "learningOutcome": "Find exterior angles"
+        },
+        {
+            "key": "g9-ch25-q11",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "පාද ගණන වැඩි වන විට බහුඅස්‍රයක බාහිර කෝණවල එකතුව වැඩි වේ.",
+            "promptEn": "The exterior angle sum of a polygon grows as the number of sides grows.",
+            "correct": 1,
+            "explanation": "බාහිර කෝණ එකතුව සෑම විටම 360° යි.",
+            "explanationEn": "The exterior angle sum is always 360°.",
+            "learningOutcome": "Find the exterior angle sum"
+        },
+        {
+            "key": "g9-ch25-q12",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පංචාස්‍රයක කෝණ හතරක් 100°, 110°, 120° හා 90° නම් පස්වන කෝණය කීයද?",
+            "promptEn": "Four angles of a pentagon are 100°, 110°, 120° and 90°. What is the fifth?",
+            "options": [
+                "120°",
+                "100°",
+                "80°",
+                "140°"
+            ],
+            "optionsEn": [
+                "120°",
+                "100°",
+                "80°",
+                "140°"
+            ],
+            "correct": 0,
+            "explanation": "540 − 420 = 120°.",
+            "explanationEn": "540 − 420 = 120°.",
+            "learningOutcome": "Solve problems on interior angles"
+        },
+        {
+            "key": "g9-ch25-q13",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "සවිධි බහුඅස්‍රයක අභ්‍යන්තර කෝණය බාහිර කෝණය මෙන් 3 ගුණයකි. පාද කීයක් තිබේද?",
+            "promptEn": "The interior angle of a regular polygon is 3 times its exterior angle. How many sides does it have?",
+            "options": [
+                "8",
+                "6",
+                "10",
+                "12"
+            ],
+            "optionsEn": [
+                "8",
+                "6",
+                "10",
+                "12"
+            ],
+            "correct": 0,
+            "explanation": "බාහිර x, අභ්‍යන්තර 3x. 4x = 180 → x = 45. 360 ÷ 45 = 8.",
+            "explanationEn": "Exterior x, interior 3x: 4x = 180, x = 45, and 360 ÷ 45 = 8.",
+            "learningOutcome": "Solve problems on regular polygons"
+        },
+        {
+            "key": "g9-ch25-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "අභ්‍යන්තර කෝණයක් 100° වන සවිධි බහුඅස්‍රයක් පැවතිය නොහැක.",
+            "promptEn": "A regular polygon with interior angles of 100° cannot exist.",
+            "correct": 0,
+            "explanation": "බාහිර කෝණය 80°. 360 ÷ 80 = 4.5, පූර්ණ සංඛ්‍යාවක් නොවේ.",
+            "explanationEn": "The exterior angle would be 80°, and 360 ÷ 80 = 4.5 is not a whole number.",
+            "learningOutcome": "Solve problems on regular polygons"
+        },
+        {
+            "key": "g9-ch25-q15",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සවිධි දශාස්‍රයක (පාද 10) එක් අභ්‍යන්තර කෝණයක් අංශක කීයද?",
+            "promptEn": "What is each interior angle of a regular decagon (10 sides), in degrees?",
+            "answer": "144",
+            "explanation": "බාහිර 36°. 180 − 36 = 144°.",
+            "explanationEn": "Exterior 36°, so interior 180 − 36 = 144°.",
+            "learningOutcome": "Solve problems on regular polygons"
+        },
+        {
+            "key": "g9-ch25-g001",
+            "generated": true,
+            "topic": "polygon",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 6 බහුඅස්‍රයේ අභ්‍යන්තර කෝණ එකතුව",
+            "promptEn": "Interior angle sum of a 6-sided polygon",
+            "options": [
+                "718°",
+                "730°",
+                "720°",
+                "721°"
+            ],
+            "optionsEn": [
+                "718°",
+                "730°",
+                "720°",
+                "721°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 720°",
+            "explanationEn": "Correct answer: 720°",
+            "learningOutcome": "Angles of Polygons: practice (polygon)"
+        },
+        {
+            "key": "g9-ch25-g002",
+            "generated": true,
+            "topic": "polygon",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 8 බහුඅස්‍රයේ අභ්‍යන්තර කෝණ එකතුව",
+            "promptEn": "Interior angle sum of a 8-sided polygon",
+            "options": [
+                "1080°",
+                "1188°",
+                "80°",
+                "1180°"
+            ],
+            "optionsEn": [
+                "1080°",
+                "1188°",
+                "80°",
+                "1180°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1080°",
+            "explanationEn": "Correct answer: 1080°",
+            "learningOutcome": "Angles of Polygons: practice (polygon)"
+        },
+        {
+            "key": "g9-ch25-g003",
+            "generated": true,
+            "topic": "polygon",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 9 බහුඅස්‍රයේ අභ්‍යන්තර කෝණ එකතුව",
+            "promptEn": "Interior angle sum of a 9-sided polygon",
+            "options": [
+                "1360°",
+                "1386°",
+                "260°",
+                "1260°"
+            ],
+            "optionsEn": [
+                "1360°",
+                "1386°",
+                "260°",
+                "1260°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1260°",
+            "explanationEn": "Correct answer: 1260°",
+            "learningOutcome": "Angles of Polygons: practice (polygon)"
+        },
+        {
+            "key": "g9-ch25-g004",
+            "generated": true,
+            "topic": "polygon",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 8 සවිධි බහුඅස්‍රයක බාහිර කෝණය",
+            "promptEn": "Exterior angle of a regular 8-gon",
+            "options": [
+                "55°",
+                "43°",
+                "46°",
+                "45°"
+            ],
+            "optionsEn": [
+                "55°",
+                "43°",
+                "46°",
+                "45°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 45°",
+            "explanationEn": "Correct answer: 45°",
+            "learningOutcome": "Angles of Polygons: practice (polygon)"
+        },
+        {
+            "key": "g9-ch25-g005",
+            "generated": true,
+            "topic": "polygon",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 10 බහුඅස්‍රයේ අභ්‍යන්තර කෝණ එකතුව",
+            "promptEn": "Interior angle sum of a 10-sided polygon",
+            "options": [
+                "1440°",
+                "1584°",
+                "440°",
+                "1540°"
+            ],
+            "optionsEn": [
+                "1440°",
+                "1584°",
+                "440°",
+                "1540°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1440°",
+            "explanationEn": "Correct answer: 1440°",
+            "learningOutcome": "Angles of Polygons: practice (polygon)"
+        },
+        {
+            "key": "g9-ch25-g006",
+            "generated": true,
+            "topic": "polygon",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 5 සවිධි බහුඅස්‍රයක බාහිර කෝණය",
+            "promptEn": "Exterior angle of a regular 5-gon",
+            "options": [
+                "82°",
+                "72°",
+                "70°",
+                "73°"
+            ],
+            "optionsEn": [
+                "82°",
+                "72°",
+                "70°",
+                "73°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 72°",
+            "explanationEn": "Correct answer: 72°",
+            "learningOutcome": "Angles of Polygons: practice (polygon)"
+        },
+        {
+            "key": "g9-ch25-g007",
+            "generated": true,
+            "topic": "polygon",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 12 සවිධි බහුඅස්‍රයක බාහිර කෝණය",
+            "promptEn": "Exterior angle of a regular 12-gon",
+            "options": [
+                "40°",
+                "28°",
+                "30°",
+                "31°"
+            ],
+            "optionsEn": [
+                "40°",
+                "28°",
+                "30°",
+                "31°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 30°",
+            "explanationEn": "Correct answer: 30°",
+            "learningOutcome": "Angles of Polygons: practice (polygon)"
+        },
+        {
+            "key": "g9-ch25-g008",
+            "generated": true,
+            "topic": "polygon",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 9 සවිධි බහුඅස්‍රයක බාහිර කෝණය",
+            "promptEn": "Exterior angle of a regular 9-gon",
+            "options": [
+                "41°",
+                "38°",
+                "50°",
+                "40°"
+            ],
+            "optionsEn": [
+                "41°",
+                "38°",
+                "50°",
+                "40°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 40°",
+            "explanationEn": "Correct answer: 40°",
+            "learningOutcome": "Angles of Polygons: practice (polygon)"
+        },
+        {
+            "key": "g9-ch25-g009",
+            "generated": true,
+            "topic": "polygon",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 12 බහුඅස්‍රයේ අභ්‍යන්තර කෝණ එකතුව",
+            "promptEn": "Interior angle sum of a 12-sided polygon",
+            "options": [
+                "800°",
+                "1800°",
+                "1980°",
+                "1900°"
+            ],
+            "optionsEn": [
+                "800°",
+                "1800°",
+                "1980°",
+                "1900°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1800°",
+            "explanationEn": "Correct answer: 1800°",
+            "learningOutcome": "Angles of Polygons: practice (polygon)"
+        }
+    ]
 }

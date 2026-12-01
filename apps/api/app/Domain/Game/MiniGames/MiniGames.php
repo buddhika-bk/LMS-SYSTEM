@@ -10,6 +10,7 @@ final class MiniGames
         'number_runner' => NumberRunner::class,
         'shape_builder' => ShapeBuilder::class,
         'strategy_arena' => StrategyArena::class,
+        'lesson_game' => LessonGame::class,
     ];
 
     public static function for(string $code): MiniGameDefinition

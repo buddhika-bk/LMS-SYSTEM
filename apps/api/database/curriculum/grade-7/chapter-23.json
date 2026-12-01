@@ -1,279 +1,504 @@
 {
- "number": 23,
- "part": 2,
- "title": "කාටීසීය තලය",
- "titleEn": "Cartesian Plane",
- "outcomes": [
-  "කාටීසීය තලය යනු කුමක්දැයි හඳුනා ගැනීම",
-  "කාටීසීය තලයක ලක්ෂ්‍යයක් එහි ඛණ්ඩාංක මඟින් හඳුනා ගැනීම",
-  "ඛණ්ඩාංක දී ඇති විට කාටීසීය තලයක ලක්ෂ්‍යයක් ලකුණු කිරීම"
- ],
- "outcomesEn": [
-  "Identify what a Cartesian plane is",
-  "Identify a point on a Cartesian plane by its coordinates",
-  "Plot a point on a Cartesian plane when its coordinates are given"
- ],
- "questions": [
-  {
-   "key": "g7-ch23-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "(3, 5) ලක්ෂ්‍යයේ x ඛණ්ඩාංකය කුමක්ද?",
-   "promptEn": "What is the x-coordinate of the point (3, 5)?",
-   "options": [
-    "3",
-    "5",
-    "8",
-    "15"
-   ],
-   "optionsEn": [
-    "3",
-    "5",
-    "8",
-    "15"
-   ],
-   "correct": 0,
-   "explanation": "ඛණ්ඩාංක යුගලයක පළමු සංඛ්‍යාව x ඛණ්ඩාංකයයි.",
-   "explanationEn": "The first number in a coordinate pair is the x-coordinate.",
-   "learningOutcome": "Identify coordinates"
-  },
-  {
-   "key": "g7-ch23-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "(3, 5) ලක්ෂ්‍යයේ y ඛණ්ඩාංකය කුමක්ද?",
-   "promptEn": "What is the y-coordinate of the point (3, 5)?",
-   "options": [
-    "5",
-    "3",
-    "8",
-    "2"
-   ],
-   "optionsEn": [
-    "5",
-    "3",
-    "8",
-    "2"
-   ],
-   "correct": 0,
-   "explanation": "දෙවන සංඛ්‍යාව y ඛණ්ඩාංකයයි.",
-   "explanationEn": "The second number is the y-coordinate.",
-   "learningOutcome": "Identify coordinates"
-  },
-  {
-   "key": "g7-ch23-q03",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "x අක්ෂය හා y අක්ෂය ඡේදනය වන ලක්ෂ්‍යය (මූල ලක්ෂ්‍යය) හි ඛණ්ඩාංක කුමක්ද?",
-   "promptEn": "What are the coordinates of the origin, where the x-axis and y-axis cross?",
-   "options": [
-    "(0, 0)",
-    "(1, 1)",
-    "(0, 1)",
-    "(1, 0)"
-   ],
-   "optionsEn": [
-    "(0, 0)",
-    "(1, 1)",
-    "(0, 1)",
-    "(1, 0)"
-   ],
-   "correct": 0,
-   "explanation": "මූල ලක්ෂ්‍යය (0, 0) වේ.",
-   "explanationEn": "The origin is (0, 0).",
-   "learningOutcome": "Identify a Cartesian plane"
-  },
-  {
-   "key": "g7-ch23-q04",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "(4, 2) ලක්ෂ්‍යය ලකුණු කිරීමට මූල ලක්ෂ්‍යයේ සිට කළ යුත්තේ කුමක්ද?",
-   "promptEn": "To plot (4, 2) from the origin, what do you do?",
-   "options": [
-    "දකුණට ඒකක 4 ක් ගොස් ඉහළට ඒකක 2 ක්",
-    "ඉහළට ඒකක 4 ක් ගොස් දකුණට ඒකක 2 ක්",
-    "දකුණට ඒකක 2 ක් පමණි",
-    "වමට ඒකක 4 ක් ගොස් පහළට ඒකක 2 ක්"
-   ],
-   "optionsEn": [
-    "Go 4 units right then 2 units up",
-    "Go 4 units up then 2 units right",
-    "Go only 2 units right",
-    "Go 4 units left then 2 units down"
-   ],
-   "correct": 0,
-   "explanation": "x ඛණ්ඩාංකය මුලින් (තිරස්ව), ඉන්පසු y ඛණ්ඩාංකය (සිරස්ව).",
-   "explanationEn": "Use the x-coordinate first (across), then the y-coordinate (up).",
-   "learningOutcome": "Plot a point"
-  },
-  {
-   "key": "g7-ch23-q05",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "(2, 6) හා (6, 2) එකම ලක්ෂ්‍යයයි.",
-   "promptEn": "(2, 6) and (6, 2) are the same point.",
-   "correct": 1,
-   "explanation": "ඛණ්ඩාංකවල පිළිවෙළ වැදගත්ය. ඒවා වෙනස් ලක්ෂ්‍ය දෙකකි.",
-   "explanationEn": "The order of coordinates matters; these are two different points.",
-   "learningOutcome": "Identify coordinates"
-  },
-  {
-   "key": "g7-ch23-q06",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "x අක්ෂය මත ඇති සෑම ලක්ෂ්‍යයකම y ඛණ්ඩාංකය 0 වේ.",
-   "promptEn": "Every point on the x-axis has y-coordinate 0.",
-   "correct": 0,
-   "explanation": "x අක්ෂය මත ලක්ෂ්‍ය ඉහළ හෝ පහළ නොයයි, එබැවින් y = 0.",
-   "explanationEn": "Points on the x-axis are not moved up or down, so y = 0.",
-   "learningOutcome": "Identify coordinates"
-  },
-  {
-   "key": "g7-ch23-q07",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පහත දැක්වෙන ලක්ෂ්‍ය අතරින් y අක්ෂය මත ඇත්තේ කුමක්ද?",
-   "promptEn": "Which point lies on the y-axis?",
-   "options": [
-    "(0, 4)",
-    "(4, 0)",
-    "(4, 4)",
-    "(1, 4)"
-   ],
-   "optionsEn": [
-    "(0, 4)",
-    "(4, 0)",
-    "(4, 4)",
-    "(1, 4)"
-   ],
-   "correct": 0,
-   "explanation": "y අක්ෂය මත ලක්ෂ්‍යවල x ඛණ්ඩාංකය 0 වේ.",
-   "explanationEn": "Points on the y-axis have x-coordinate 0.",
-   "learningOutcome": "Identify coordinates"
-  },
-  {
-   "key": "g7-ch23-q08",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "A (2, 3) හා B (7, 3) ලක්ෂ්‍ය අතර දුර ඒකක කීයද?",
-   "promptEn": "How many units apart are A (2, 3) and B (7, 3)?",
-   "answer": "5",
-   "explanation": "y ඛණ්ඩාංක සමාන නිසා තිරස් දුර 7 − 2 = 5.",
-   "explanationEn": "The y-coordinates match, so the horizontal distance is 7 − 2 = 5.",
-   "learningOutcome": "Use coordinates"
-  },
-  {
-   "key": "g7-ch23-q09",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "P (4, 1) හා Q (4, 6) ලක්ෂ්‍ය අතර දුර ඒකක කීයද?",
-   "promptEn": "How many units apart are P (4, 1) and Q (4, 6)?",
-   "answer": "5",
-   "explanation": "x ඛණ්ඩාංක සමාන නිසා සිරස් දුර 6 − 1 = 5.",
-   "explanationEn": "The x-coordinates match, so the vertical distance is 6 − 1 = 5.",
-   "learningOutcome": "Use coordinates"
-  },
-  {
-   "key": "g7-ch23-q10",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "ඍජුකෝණාස්‍රයක ශීර්ෂ තුනක් (1, 1), (5, 1) හා (5, 4) වේ. සිව්වන ශීර්ෂය කුමක්ද?",
-   "promptEn": "Three vertices of a rectangle are (1, 1), (5, 1) and (5, 4). What is the fourth vertex?",
-   "options": [
-    "(1, 4)",
-    "(4, 1)",
-    "(4, 5)",
-    "(5, 5)"
-   ],
-   "optionsEn": [
-    "(1, 4)",
-    "(4, 1)",
-    "(4, 5)",
-    "(5, 5)"
-   ],
-   "correct": 0,
-   "explanation": "සිව්වන ශීර්ෂයට පළමු ශීර්ෂයේ x (1) හා තුන්වන ශීර්ෂයේ y (4) ඇත.",
-   "explanationEn": "The fourth vertex takes x from (1, 1) and y from (5, 4): (1, 4).",
-   "learningOutcome": "Plot points on a Cartesian plane"
-  },
-  {
-   "key": "g7-ch23-q11",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "(1, 1), (5, 1), (5, 4) හා (1, 4) ශීර්ෂ ඇති ඍජුකෝණාස්‍රයේ වර්ගඵලය වර්ග ඒකක කීයද?",
-   "promptEn": "What is the area, in square units, of the rectangle with vertices (1, 1), (5, 1), (5, 4) and (1, 4)?",
-   "answer": "12",
-   "explanation": "දිග 5 − 1 = 4, පළල 4 − 1 = 3. 4 × 3 = 12.",
-   "explanationEn": "Length 5 − 1 = 4 and width 4 − 1 = 3, so 4 × 3 = 12.",
-   "learningOutcome": "Use coordinates"
-  },
-  {
-   "key": "g7-ch23-q12",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "කාටීසීය තලයේ තිරස් අක්ෂය හඳුන්වන්නේ කෙසේද?",
-   "promptEn": "What is the horizontal axis of a Cartesian plane called?",
-   "options": [
-    "x අක්ෂය",
-    "y අක්ෂය",
-    "මූල ලක්ෂ්‍යය",
-    "සමමිති අක්ෂය"
-   ],
-   "optionsEn": [
-    "x-axis",
-    "y-axis",
-    "Origin",
-    "Axis of symmetry"
-   ],
-   "correct": 0,
-   "explanation": "තිරස් අක්ෂය x අක්ෂය ද සිරස් අක්ෂය y අක්ෂය ද වේ.",
-   "explanationEn": "The horizontal axis is the x-axis and the vertical axis is the y-axis.",
-   "learningOutcome": "Identify a Cartesian plane"
-  },
-  {
-   "key": "g7-ch23-q13",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "(3, 3) ලක්ෂ්‍යය මූල ලක්ෂ්‍යයේ සිට දකුණට ඒකක 3 ක් හා ඉහළට ඒකක 3 ක් දුරින් පිහිටයි.",
-   "promptEn": "The point (3, 3) is 3 units right of and 3 units up from the origin.",
-   "correct": 0,
-   "explanation": "x = 3 (දකුණට) හා y = 3 (ඉහළට).",
-   "explanationEn": "x = 3 (right) and y = 3 (up).",
-   "learningOutcome": "Plot a point"
-  },
-  {
-   "key": "g7-ch23-q14",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "(6, 0) ලක්ෂ්‍යයේ y ඛණ්ඩාංකය කුමක්ද?",
-   "promptEn": "What is the y-coordinate of the point (6, 0)?",
-   "answer": "0",
-   "explanation": "දෙවන සංඛ්‍යාව 0 යි.",
-   "explanationEn": "The second number is 0.",
-   "learningOutcome": "Identify coordinates"
-  },
-  {
-   "key": "g7-ch23-q15",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "මූල ලක්ෂ්‍යයේ සිට දකුණට ඒකක 2 ක් හා ඉහළට ඒකක 7 ක් ගිය විට ලැබෙන ලක්ෂ්‍යය කුමක්ද?",
-   "promptEn": "Which point is reached by going 2 units right and 7 units up from the origin?",
-   "options": [
-    "(2, 7)",
-    "(7, 2)",
-    "(2, 2)",
-    "(7, 7)"
-   ],
-   "optionsEn": [
-    "(2, 7)",
-    "(7, 2)",
-    "(2, 2)",
-    "(7, 7)"
-   ],
-   "correct": 0,
-   "explanation": "x = 2, y = 7 → (2, 7).",
-   "explanationEn": "x = 2 and y = 7, giving (2, 7).",
-   "learningOutcome": "Plot a point"
-  }
- ]
+    "number": 23,
+    "part": 2,
+    "title": "කාටීසීය තලය",
+    "titleEn": "Cartesian Plane",
+    "outcomes": [
+        "කාටීසීය තලය යනු කුමක්දැයි හඳුනා ගැනීම",
+        "කාටීසීය තලයක ලක්ෂ්‍යයක් එහි ඛණ්ඩාංක මඟින් හඳුනා ගැනීම",
+        "ඛණ්ඩාංක දී ඇති විට කාටීසීය තලයක ලක්ෂ්‍යයක් ලකුණු කිරීම"
+    ],
+    "outcomesEn": [
+        "Identify what a Cartesian plane is",
+        "Identify a point on a Cartesian plane by its coordinates",
+        "Plot a point on a Cartesian plane when its coordinates are given"
+    ],
+    "questions": [
+        {
+            "key": "g7-ch23-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "(3, 5) ලක්ෂ්‍යයේ x ඛණ්ඩාංකය කුමක්ද?",
+            "promptEn": "What is the x-coordinate of the point (3, 5)?",
+            "options": [
+                "3",
+                "5",
+                "8",
+                "15"
+            ],
+            "optionsEn": [
+                "3",
+                "5",
+                "8",
+                "15"
+            ],
+            "correct": 0,
+            "explanation": "ඛණ්ඩාංක යුගලයක පළමු සංඛ්‍යාව x ඛණ්ඩාංකයයි.",
+            "explanationEn": "The first number in a coordinate pair is the x-coordinate.",
+            "learningOutcome": "Identify coordinates"
+        },
+        {
+            "key": "g7-ch23-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "(3, 5) ලක්ෂ්‍යයේ y ඛණ්ඩාංකය කුමක්ද?",
+            "promptEn": "What is the y-coordinate of the point (3, 5)?",
+            "options": [
+                "5",
+                "3",
+                "8",
+                "2"
+            ],
+            "optionsEn": [
+                "5",
+                "3",
+                "8",
+                "2"
+            ],
+            "correct": 0,
+            "explanation": "දෙවන සංඛ්‍යාව y ඛණ්ඩාංකයයි.",
+            "explanationEn": "The second number is the y-coordinate.",
+            "learningOutcome": "Identify coordinates"
+        },
+        {
+            "key": "g7-ch23-q03",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "x අක්ෂය හා y අක්ෂය ඡේදනය වන ලක්ෂ්‍යය (මූල ලක්ෂ්‍යය) හි ඛණ්ඩාංක කුමක්ද?",
+            "promptEn": "What are the coordinates of the origin, where the x-axis and y-axis cross?",
+            "options": [
+                "(0, 0)",
+                "(1, 1)",
+                "(0, 1)",
+                "(1, 0)"
+            ],
+            "optionsEn": [
+                "(0, 0)",
+                "(1, 1)",
+                "(0, 1)",
+                "(1, 0)"
+            ],
+            "correct": 0,
+            "explanation": "මූල ලක්ෂ්‍යය (0, 0) වේ.",
+            "explanationEn": "The origin is (0, 0).",
+            "learningOutcome": "Identify a Cartesian plane"
+        },
+        {
+            "key": "g7-ch23-q04",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(4, 2) ලක්ෂ්‍යය ලකුණු කිරීමට මූල ලක්ෂ්‍යයේ සිට කළ යුත්තේ කුමක්ද?",
+            "promptEn": "To plot (4, 2) from the origin, what do you do?",
+            "options": [
+                "දකුණට ඒකක 4 ක් ගොස් ඉහළට ඒකක 2 ක්",
+                "ඉහළට ඒකක 4 ක් ගොස් දකුණට ඒකක 2 ක්",
+                "දකුණට ඒකක 2 ක් පමණි",
+                "වමට ඒකක 4 ක් ගොස් පහළට ඒකක 2 ක්"
+            ],
+            "optionsEn": [
+                "Go 4 units right then 2 units up",
+                "Go 4 units up then 2 units right",
+                "Go only 2 units right",
+                "Go 4 units left then 2 units down"
+            ],
+            "correct": 0,
+            "explanation": "x ඛණ්ඩාංකය මුලින් (තිරස්ව), ඉන්පසු y ඛණ්ඩාංකය (සිරස්ව).",
+            "explanationEn": "Use the x-coordinate first (across), then the y-coordinate (up).",
+            "learningOutcome": "Plot a point"
+        },
+        {
+            "key": "g7-ch23-q05",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "(2, 6) හා (6, 2) එකම ලක්ෂ්‍යයයි.",
+            "promptEn": "(2, 6) and (6, 2) are the same point.",
+            "correct": 1,
+            "explanation": "ඛණ්ඩාංකවල පිළිවෙළ වැදගත්ය. ඒවා වෙනස් ලක්ෂ්‍ය දෙකකි.",
+            "explanationEn": "The order of coordinates matters; these are two different points.",
+            "learningOutcome": "Identify coordinates"
+        },
+        {
+            "key": "g7-ch23-q06",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "x අක්ෂය මත ඇති සෑම ලක්ෂ්‍යයකම y ඛණ්ඩාංකය 0 වේ.",
+            "promptEn": "Every point on the x-axis has y-coordinate 0.",
+            "correct": 0,
+            "explanation": "x අක්ෂය මත ලක්ෂ්‍ය ඉහළ හෝ පහළ නොයයි, එබැවින් y = 0.",
+            "explanationEn": "Points on the x-axis are not moved up or down, so y = 0.",
+            "learningOutcome": "Identify coordinates"
+        },
+        {
+            "key": "g7-ch23-q07",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පහත දැක්වෙන ලක්ෂ්‍ය අතරින් y අක්ෂය මත ඇත්තේ කුමක්ද?",
+            "promptEn": "Which point lies on the y-axis?",
+            "options": [
+                "(0, 4)",
+                "(4, 0)",
+                "(4, 4)",
+                "(1, 4)"
+            ],
+            "optionsEn": [
+                "(0, 4)",
+                "(4, 0)",
+                "(4, 4)",
+                "(1, 4)"
+            ],
+            "correct": 0,
+            "explanation": "y අක්ෂය මත ලක්ෂ්‍යවල x ඛණ්ඩාංකය 0 වේ.",
+            "explanationEn": "Points on the y-axis have x-coordinate 0.",
+            "learningOutcome": "Identify coordinates"
+        },
+        {
+            "key": "g7-ch23-q08",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "A (2, 3) හා B (7, 3) ලක්ෂ්‍ය අතර දුර ඒකක කීයද?",
+            "promptEn": "How many units apart are A (2, 3) and B (7, 3)?",
+            "answer": "5",
+            "explanation": "y ඛණ්ඩාංක සමාන නිසා තිරස් දුර 7 − 2 = 5.",
+            "explanationEn": "The y-coordinates match, so the horizontal distance is 7 − 2 = 5.",
+            "learningOutcome": "Use coordinates"
+        },
+        {
+            "key": "g7-ch23-q09",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "P (4, 1) හා Q (4, 6) ලක්ෂ්‍ය අතර දුර ඒකක කීයද?",
+            "promptEn": "How many units apart are P (4, 1) and Q (4, 6)?",
+            "answer": "5",
+            "explanation": "x ඛණ්ඩාංක සමාන නිසා සිරස් දුර 6 − 1 = 5.",
+            "explanationEn": "The x-coordinates match, so the vertical distance is 6 − 1 = 5.",
+            "learningOutcome": "Use coordinates"
+        },
+        {
+            "key": "g7-ch23-q10",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "ඍජුකෝණාස්‍රයක ශීර්ෂ තුනක් (1, 1), (5, 1) හා (5, 4) වේ. සිව්වන ශීර්ෂය කුමක්ද?",
+            "promptEn": "Three vertices of a rectangle are (1, 1), (5, 1) and (5, 4). What is the fourth vertex?",
+            "options": [
+                "(1, 4)",
+                "(4, 1)",
+                "(4, 5)",
+                "(5, 5)"
+            ],
+            "optionsEn": [
+                "(1, 4)",
+                "(4, 1)",
+                "(4, 5)",
+                "(5, 5)"
+            ],
+            "correct": 0,
+            "explanation": "සිව්වන ශීර්ෂයට පළමු ශීර්ෂයේ x (1) හා තුන්වන ශීර්ෂයේ y (4) ඇත.",
+            "explanationEn": "The fourth vertex takes x from (1, 1) and y from (5, 4): (1, 4).",
+            "learningOutcome": "Plot points on a Cartesian plane"
+        },
+        {
+            "key": "g7-ch23-q11",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "(1, 1), (5, 1), (5, 4) හා (1, 4) ශීර්ෂ ඇති ඍජුකෝණාස්‍රයේ වර්ගඵලය වර්ග ඒකක කීයද?",
+            "promptEn": "What is the area, in square units, of the rectangle with vertices (1, 1), (5, 1), (5, 4) and (1, 4)?",
+            "answer": "12",
+            "explanation": "දිග 5 − 1 = 4, පළල 4 − 1 = 3. 4 × 3 = 12.",
+            "explanationEn": "Length 5 − 1 = 4 and width 4 − 1 = 3, so 4 × 3 = 12.",
+            "learningOutcome": "Use coordinates"
+        },
+        {
+            "key": "g7-ch23-q12",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කාටීසීය තලයේ තිරස් අක්ෂය හඳුන්වන්නේ කෙසේද?",
+            "promptEn": "What is the horizontal axis of a Cartesian plane called?",
+            "options": [
+                "x අක්ෂය",
+                "y අක්ෂය",
+                "මූල ලක්ෂ්‍යය",
+                "සමමිති අක්ෂය"
+            ],
+            "optionsEn": [
+                "x-axis",
+                "y-axis",
+                "Origin",
+                "Axis of symmetry"
+            ],
+            "correct": 0,
+            "explanation": "තිරස් අක්ෂය x අක්ෂය ද සිරස් අක්ෂය y අක්ෂය ද වේ.",
+            "explanationEn": "The horizontal axis is the x-axis and the vertical axis is the y-axis.",
+            "learningOutcome": "Identify a Cartesian plane"
+        },
+        {
+            "key": "g7-ch23-q13",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "(3, 3) ලක්ෂ්‍යය මූල ලක්ෂ්‍යයේ සිට දකුණට ඒකක 3 ක් හා ඉහළට ඒකක 3 ක් දුරින් පිහිටයි.",
+            "promptEn": "The point (3, 3) is 3 units right of and 3 units up from the origin.",
+            "correct": 0,
+            "explanation": "x = 3 (දකුණට) හා y = 3 (ඉහළට).",
+            "explanationEn": "x = 3 (right) and y = 3 (up).",
+            "learningOutcome": "Plot a point"
+        },
+        {
+            "key": "g7-ch23-q14",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "(6, 0) ලක්ෂ්‍යයේ y ඛණ්ඩාංකය කුමක්ද?",
+            "promptEn": "What is the y-coordinate of the point (6, 0)?",
+            "answer": "0",
+            "explanation": "දෙවන සංඛ්‍යාව 0 යි.",
+            "explanationEn": "The second number is 0.",
+            "learningOutcome": "Identify coordinates"
+        },
+        {
+            "key": "g7-ch23-q15",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "මූල ලක්ෂ්‍යයේ සිට දකුණට ඒකක 2 ක් හා ඉහළට ඒකක 7 ක් ගිය විට ලැබෙන ලක්ෂ්‍යය කුමක්ද?",
+            "promptEn": "Which point is reached by going 2 units right and 7 units up from the origin?",
+            "options": [
+                "(2, 7)",
+                "(7, 2)",
+                "(2, 2)",
+                "(7, 7)"
+            ],
+            "optionsEn": [
+                "(2, 7)",
+                "(7, 2)",
+                "(2, 2)",
+                "(7, 7)"
+            ],
+            "correct": 0,
+            "explanation": "x = 2, y = 7 → (2, 7).",
+            "explanationEn": "x = 2 and y = 7, giving (2, 7).",
+            "learningOutcome": "Plot a point"
+        },
+        {
+            "key": "g7-ch23-g001",
+            "generated": true,
+            "topic": "cartesian",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(5, -1) පිහිටන චතුර්ථකය",
+            "promptEn": "Quadrant of (5, -1)",
+            "options": [
+                "5",
+                "4",
+                "2",
+                "7"
+            ],
+            "optionsEn": [
+                "5",
+                "4",
+                "2",
+                "7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Cartesian Plane: practice (cartesian)"
+        },
+        {
+            "key": "g7-ch23-g002",
+            "generated": true,
+            "topic": "cartesian",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(10, -12) සහ (0, 0) හි මධ්‍ය ලක්ෂ්‍යය",
+            "promptEn": "Midpoint of (0, 0) and (10, -12)",
+            "options": [
+                "(-5, 6)",
+                "(5, -6)",
+                "(-6, 5)",
+                "(10, -6)"
+            ],
+            "optionsEn": [
+                "(-5, 6)",
+                "(5, -6)",
+                "(-6, 5)",
+                "(10, -6)"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: (5, -6)",
+            "explanationEn": "Correct answer: (5, -6)",
+            "learningOutcome": "Cartesian Plane: practice (cartesian)"
+        },
+        {
+            "key": "g7-ch23-g003",
+            "generated": true,
+            "topic": "cartesian",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(-8, 6) සහ (0, 0) හි මධ්‍ය ලක්ෂ්‍යය",
+            "promptEn": "Midpoint of (0, 0) and (-8, 6)",
+            "options": [
+                "(-8, 3)",
+                "(3, -4)",
+                "(4, -3)",
+                "(-4, 3)"
+            ],
+            "optionsEn": [
+                "(-8, 3)",
+                "(3, -4)",
+                "(4, -3)",
+                "(-4, 3)"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: (-4, 3)",
+            "explanationEn": "Correct answer: (-4, 3)",
+            "learningOutcome": "Cartesian Plane: practice (cartesian)"
+        },
+        {
+            "key": "g7-ch23-g004",
+            "generated": true,
+            "topic": "cartesian",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(3, -1) පිහිටන චතුර්ථකය",
+            "promptEn": "Quadrant of (3, -1)",
+            "options": [
+                "2",
+                "5",
+                "7",
+                "4"
+            ],
+            "optionsEn": [
+                "2",
+                "5",
+                "7",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Cartesian Plane: practice (cartesian)"
+        },
+        {
+            "key": "g7-ch23-g005",
+            "generated": true,
+            "topic": "cartesian",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(2, -2) පිහිටන චතුර්ථකය",
+            "promptEn": "Quadrant of (2, -2)",
+            "options": [
+                "7",
+                "4",
+                "2",
+                "5"
+            ],
+            "optionsEn": [
+                "7",
+                "4",
+                "2",
+                "5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Cartesian Plane: practice (cartesian)"
+        },
+        {
+            "key": "g7-ch23-g006",
+            "generated": true,
+            "topic": "cartesian",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(-2, -1) පිහිටන චතුර්ථකය",
+            "promptEn": "Quadrant of (-2, -1)",
+            "options": [
+                "1",
+                "3",
+                "4",
+                "6"
+            ],
+            "optionsEn": [
+                "1",
+                "3",
+                "4",
+                "6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Cartesian Plane: practice (cartesian)"
+        },
+        {
+            "key": "g7-ch23-g007",
+            "generated": true,
+            "topic": "cartesian",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(2, 8) සහ (0, 0) හි මධ්‍ය ලක්ෂ්‍යය",
+            "promptEn": "Midpoint of (0, 0) and (2, 8)",
+            "options": [
+                "(2, 4)",
+                "(-1, -4)",
+                "(4, 1)",
+                "(1, 4)"
+            ],
+            "optionsEn": [
+                "(2, 4)",
+                "(-1, -4)",
+                "(4, 1)",
+                "(1, 4)"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: (1, 4)",
+            "explanationEn": "Correct answer: (1, 4)",
+            "learningOutcome": "Cartesian Plane: practice (cartesian)"
+        },
+        {
+            "key": "g7-ch23-g008",
+            "generated": true,
+            "topic": "cartesian",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(-4, 2) පිහිටන චතුර්ථකය",
+            "promptEn": "Quadrant of (-4, 2)",
+            "options": [
+                "2",
+                "5",
+                "3",
+                "0"
+            ],
+            "optionsEn": [
+                "2",
+                "5",
+                "3",
+                "0"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Cartesian Plane: practice (cartesian)"
+        },
+        {
+            "key": "g7-ch23-g009",
+            "generated": true,
+            "topic": "cartesian",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(-10, -2) සහ (0, 0) හි මධ්‍ය ලක්ෂ්‍යය",
+            "promptEn": "Midpoint of (0, 0) and (-10, -2)",
+            "options": [
+                "(-1, -5)",
+                "(-10, -1)",
+                "(5, 1)",
+                "(-5, -1)"
+            ],
+            "optionsEn": [
+                "(-1, -5)",
+                "(-10, -1)",
+                "(5, 1)",
+                "(-5, -1)"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: (-5, -1)",
+            "explanationEn": "Correct answer: (-5, -1)",
+            "learningOutcome": "Cartesian Plane: practice (cartesian)"
+        }
+    ]
 }

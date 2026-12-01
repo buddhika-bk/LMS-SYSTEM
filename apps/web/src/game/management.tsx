@@ -44,7 +44,7 @@ export function GameManagement({ data }: { data: Workspace }) {
         </select>
       </Field>
       <Button type="submit" disabled={busy || !grade}><Icon name="add" size={17} />{t(' ලෝකය සාදන්න', ' Create world')}</Button>
-      <p className="meta">{t('මට්ටම් 20ක් කෙටුම්පත් ලෙස සාදනු ලැබේ.', 'Creates 20 draft levels with the default question counts.')}</p>
+      <p className="meta">{t('ප්‍රශ්න 10 බැගින් මට්ටම් 100ක් කෙටුම්පත් ලෙස සාදනු ලැබේ.', 'Creates 100 draft levels of 10 questions each.')}</p>
     </form>}
     {!worlds ? <p role="status">{t('පූරණය වෙමින්…', 'Loading…')}</p> : worlds.length === 0
       ? <Empty icon="game" title={t('තවම ලෝක නැත', 'No worlds yet')}>{admin ? t('ඉහත ශ්‍රේණියක් තෝරා ලෝකයක් සාදන්න.', 'Choose a grade above to create one.') : t('පරිපාලකයා ලෝකයක් සෑදූ පසු මෙහි දිස් වේ.', 'Worlds appear here once an administrator creates them.')}</Empty>

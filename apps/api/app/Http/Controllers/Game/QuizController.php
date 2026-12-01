@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Game;
 use App\Domain\Game\GameAccess;
 use App\Domain\Game\GameProgress;
 use App\Domain\Game\QuizService;
+use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 
@@ -25,6 +26,8 @@ class QuizController
         $world = $game->worlds()->find($level->world_id) ?? abort(404);
         $profile = $game->profile($world);
 
+        // An earlier attempt whose 10 minutes ran out is submitted first; then a new attempt starts.
+        QuizService::closeOverdue($profile->id, $level->id);
         $attemptId = DB::transaction(function () use ($profile, $level, $key) {
             $profile = DB::table('student_game_profiles')->lockForUpdate()->find($profile->id);
             $open = DB::table('game_attempts')->where('profile_id', $profile->id)->where('level_id', $level->id)
@@ -48,15 +51,24 @@ class QuizController
     {
         $game = GameAccess::for($request->user());
         $game->requireStudent();
+        $attempt = $this->owned($game, $id);
+        QuizService::closeOverdue($attempt->profile_id, $attempt->level_id);
 
         return $this->presentById($game, $id);
     }
 
-    public function saveAnswer(Request $request, int $id, int $questionId): array
+    public function saveAnswer(Request $request, int $id, int $questionId): array|JsonResponse
     {
         $game = GameAccess::for($request->user());
         $game->requireStudent();
         $data = $request->validate(['answer' => 'present|nullable|string|max:200']);
+        $attempt = $this->owned($game, $id);
+        if (QuizService::isOverdue($attempt)) {
+            // Too late: submit with the answers saved in time, and tell the browser to show the result.
+            QuizService::closeOverdue($attempt->profile_id, $attempt->level_id);
+
+            return response()->json(['message' => 'Time is up. Your quiz was submitted automatically.', 'timeUp' => true], 409);
+        }
         DB::transaction(function () use ($game, $id, $questionId, $data) {
             QuizService::saveAnswer($this->owned($game, $id, true), $questionId, trim((string) $data['answer']));
         });

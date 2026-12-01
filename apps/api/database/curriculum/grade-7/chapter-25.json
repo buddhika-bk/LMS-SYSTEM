@@ -1,231 +1,456 @@
 {
- "number": 25,
- "part": 2,
- "title": "ඝන වස්තු",
- "titleEn": "Solids",
- "outcomes": [
-  "සමචතුරස්‍ර පාද පිරමිඩයක හා ත්‍රිකෝණාකාර ප්‍රිස්මයක ආකෘති සෑදීම",
-  "කොටු රූල් කඩදාසියක සමචතුරස්‍ර පාද පිරමිඩයක හා ත්‍රිකෝණාකාර ප්‍රිස්මයක ජාල ඇඳීම",
-  "දාර, ශීර්ෂ හා මුහුණත් ගණන සලකා ඔයිලර් සම්බන්ධය දැන ගැනීම"
- ],
- "outcomesEn": [
-  "Prepare models of a square pyramid and a triangular prism",
-  "Draw the nets of a square pyramid and a triangular prism on square ruled paper",
-  "Know Euler's relationship by considering the numbers of edges, vertices and faces"
- ],
- "questions": [
-  {
-   "key": "g7-ch25-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "සමචතුරස්‍ර පාද පිරමිඩයකට මුහුණත් කීයක් තිබේද?",
-   "promptEn": "How many faces does a square pyramid have?",
-   "answer": "5",
-   "explanation": "සමචතුරස්‍ර පාදම 1 ක් හා ත්‍රිකෝණාකාර මුහුණත් 4 ක් → 5.",
-   "explanationEn": "1 square base and 4 triangular faces make 5.",
-   "learningOutcome": "Count faces of a square pyramid"
-  },
-  {
-   "key": "g7-ch25-q02",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සමචතුරස්‍ර පාද පිරමිඩයකට ශීර්ෂ කීයක් තිබේද?",
-   "promptEn": "How many vertices does a square pyramid have?",
-   "answer": "5",
-   "explanation": "පාදමේ ශීර්ෂ 4 ක් හා ඉහළ ශීර්ෂ 1 ක් → 5.",
-   "explanationEn": "4 base vertices and 1 apex make 5.",
-   "learningOutcome": "Count vertices of a square pyramid"
-  },
-  {
-   "key": "g7-ch25-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සමචතුරස්‍ර පාද පිරමිඩයකට දාර කීයක් තිබේද?",
-   "promptEn": "How many edges does a square pyramid have?",
-   "answer": "8",
-   "explanation": "පාදමේ දාර 4 ක් හා ඉහළ ශීර්ෂයට යන දාර 4 ක් → 8.",
-   "explanationEn": "4 base edges and 4 edges up to the apex make 8.",
-   "learningOutcome": "Count edges of a square pyramid"
-  },
-  {
-   "key": "g7-ch25-q04",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "ත්‍රිකෝණාකාර ප්‍රිස්මයකට මුහුණත් කීයක් තිබේද?",
-   "promptEn": "How many faces does a triangular prism have?",
-   "answer": "5",
-   "explanation": "ත්‍රිකෝණාකාර මුහුණත් 2 ක් හා ඍජුකෝණාස්‍රාකාර මුහුණත් 3 ක් → 5.",
-   "explanationEn": "2 triangular faces and 3 rectangular faces make 5.",
-   "learningOutcome": "Count faces of a triangular prism"
-  },
-  {
-   "key": "g7-ch25-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ත්‍රිකෝණාකාර ප්‍රිස්මයකට ශීර්ෂ කීයක් තිබේද?",
-   "promptEn": "How many vertices does a triangular prism have?",
-   "answer": "6",
-   "explanation": "එක් එක් ත්‍රිකෝණාකාර අන්තයේ ශීර්ෂ 3 බැගින් → 6.",
-   "explanationEn": "3 vertices at each triangular end make 6.",
-   "learningOutcome": "Count vertices of a triangular prism"
-  },
-  {
-   "key": "g7-ch25-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ත්‍රිකෝණාකාර ප්‍රිස්මයකට දාර කීයක් තිබේද?",
-   "promptEn": "How many edges does a triangular prism have?",
-   "answer": "9",
-   "explanation": "ත්‍රිකෝණ දෙකේ දාර 3 + 3 ක් හා ඒවා යා කරන දාර 3 ක් → 9.",
-   "explanationEn": "3 + 3 edges on the triangles and 3 joining edges make 9.",
-   "learningOutcome": "Count edges of a triangular prism"
-  },
-  {
-   "key": "g7-ch25-q07",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "සමචතුරස්‍ර පාද පිරමිඩයක පාදම හැර අනෙක් මුහුණත්වල හැඩය කුමක්ද?",
-   "promptEn": "Apart from the base, what shape are the faces of a square pyramid?",
-   "options": [
-    "ත්‍රිකෝණ",
-    "සමචතුරස්‍ර",
-    "ඍජුකෝණාස්‍ර",
-    "වෘත්ත"
-   ],
-   "optionsEn": [
-    "Triangles",
-    "Squares",
-    "Rectangles",
-    "Circles"
-   ],
-   "correct": 0,
-   "explanation": "පාදම සමචතුරස්‍රයක් වන අතර අනෙක් මුහුණත් 4 ත්‍රිකෝණ වේ.",
-   "explanationEn": "The base is a square and the other 4 faces are triangles.",
-   "learningOutcome": "Identify faces of a square pyramid"
-  },
-  {
-   "key": "g7-ch25-q08",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ඔයිලර් සම්බන්ධය කුමක්ද? (F = මුහුණත්, V = ශීර්ෂ, E = දාර)",
-   "promptEn": "What is Euler's relationship? (F = faces, V = vertices, E = edges)",
-   "options": [
-    "F + V = E + 2",
-    "F + E = V + 2",
-    "F × V = E",
-    "F + V + E = 2"
-   ],
-   "optionsEn": [
-    "F + V = E + 2",
-    "F + E = V + 2",
-    "F × V = E",
-    "F + V + E = 2"
-   ],
-   "correct": 0,
-   "explanation": "උදා: ඝනකය 6 + 8 = 12 + 2.",
-   "explanationEn": "For example, a cube: 6 + 8 = 12 + 2.",
-   "learningOutcome": "Know Euler's relationship"
-  },
-  {
-   "key": "g7-ch25-q09",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "සමචතුරස්‍ර පාද පිරමිඩය ඔයිලර් සම්බන්ධය තෘප්ත කරයි.",
-   "promptEn": "A square pyramid satisfies Euler's relationship.",
-   "correct": 0,
-   "explanation": "F = 5, V = 5, E = 8. 5 + 5 = 8 + 2 = 10.",
-   "explanationEn": "F = 5, V = 5, E = 8, and 5 + 5 = 8 + 2 = 10.",
-   "learningOutcome": "Know Euler's relationship"
-  },
-  {
-   "key": "g7-ch25-q10",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ඝන වස්තුවක මුහුණත් 7 ක් හා ශීර්ෂ 10 ක් ඇත. ඔයිලර් සම්බන්ධය අනුව දාර කීයක් තිබේද?",
-   "promptEn": "A solid has 7 faces and 10 vertices. How many edges does it have, by Euler's relationship?",
-   "answer": "15",
-   "explanation": "F + V = E + 2 → 7 + 10 = E + 2 → E = 15.",
-   "explanationEn": "F + V = E + 2, so 7 + 10 = E + 2 and E = 15.",
-   "learningOutcome": "Apply Euler's relationship"
-  },
-  {
-   "key": "g7-ch25-q11",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "ත්‍රිකෝණාකාර ප්‍රිස්මයකට ත්‍රිකෝණාකාර මුහුණත් දෙකක් ඇත.",
-   "promptEn": "A triangular prism has two triangular faces.",
-   "correct": 0,
-   "explanation": "ප්‍රිස්මයේ අන්ත දෙකම සමාන ත්‍රිකෝණ වේ.",
-   "explanationEn": "Both ends of the prism are equal triangles.",
-   "learningOutcome": "Identify faces of a triangular prism"
-  },
-  {
-   "key": "g7-ch25-q12",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "සමචතුරස්‍ර පාද පිරමිඩයේ ජාලයක සමචතුරස්‍ර 2 ක් ඇත.",
-   "promptEn": "The net of a square pyramid has 2 squares.",
-   "correct": 1,
-   "explanation": "ජාලයේ සමචතුරස්‍ර 1 ක් (පාදම) හා ත්‍රිකෝණ 4 ක් ඇත.",
-   "explanationEn": "The net has 1 square (the base) and 4 triangles.",
-   "learningOutcome": "Draw nets of solids"
-  },
-  {
-   "key": "g7-ch25-q13",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ත්‍රිකෝණාකාර ප්‍රිස්මයක ජාලයක ඇති හැඩ මොනවාද?",
-   "promptEn": "Which shapes make up the net of a triangular prism?",
-   "options": [
-    "ත්‍රිකෝණ 2 ක් හා ඍජුකෝණාස්‍ර 3 ක්",
-    "ත්‍රිකෝණ 4 ක් හා සමචතුරස්‍ර 1 ක්",
-    "ඍජුකෝණාස්‍ර 6 ක්",
-    "ත්‍රිකෝණ 3 ක් හා ඍජුකෝණාස්‍ර 2 ක්"
-   ],
-   "optionsEn": [
-    "2 triangles and 3 rectangles",
-    "4 triangles and 1 square",
-    "6 rectangles",
-    "3 triangles and 2 rectangles"
-   ],
-   "correct": 0,
-   "explanation": "ප්‍රිස්මයේ මුහුණත් 5: ත්‍රිකෝණ 2 ක් හා ඍජුකෝණාස්‍ර 3 ක්.",
-   "explanationEn": "The prism has 5 faces: 2 triangles and 3 rectangles.",
-   "learningOutcome": "Draw nets of solids"
-  },
-  {
-   "key": "g7-ch25-q14",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "ඝනකයක් සඳහා F + V − E හි අගය කීයද?",
-   "promptEn": "What is F + V − E for a cube?",
-   "options": [
-    "2",
-    "0",
-    "4",
-    "26"
-   ],
-   "optionsEn": [
-    "2",
-    "0",
-    "4",
-    "26"
-   ],
-   "correct": 0,
-   "explanation": "6 + 8 − 12 = 2.",
-   "explanationEn": "6 + 8 − 12 = 2.",
-   "learningOutcome": "Know Euler's relationship"
-  },
-  {
-   "key": "g7-ch25-q15",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ත්‍රිකෝණාකාර ප්‍රිස්මයක හා සමචතුරස්‍ර පාද පිරමිඩයක දාර ගණන්වල එකතුව කීයද?",
-   "promptEn": "What is the total number of edges of a triangular prism and a square pyramid together?",
-   "answer": "17",
-   "explanation": "9 + 8 = 17.",
-   "explanationEn": "9 + 8 = 17.",
-   "learningOutcome": "Count edges of solids"
-  }
- ]
+    "number": 25,
+    "part": 2,
+    "title": "ඝන වස්තු",
+    "titleEn": "Solids",
+    "outcomes": [
+        "සමචතුරස්‍ර පාද පිරමිඩයක හා ත්‍රිකෝණාකාර ප්‍රිස්මයක ආකෘති සෑදීම",
+        "කොටු රූල් කඩදාසියක සමචතුරස්‍ර පාද පිරමිඩයක හා ත්‍රිකෝණාකාර ප්‍රිස්මයක ජාල ඇඳීම",
+        "දාර, ශීර්ෂ හා මුහුණත් ගණන සලකා ඔයිලර් සම්බන්ධය දැන ගැනීම"
+    ],
+    "outcomesEn": [
+        "Prepare models of a square pyramid and a triangular prism",
+        "Draw the nets of a square pyramid and a triangular prism on square ruled paper",
+        "Know Euler's relationship by considering the numbers of edges, vertices and faces"
+    ],
+    "questions": [
+        {
+            "key": "g7-ch25-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "සමචතුරස්‍ර පාද පිරමිඩයකට මුහුණත් කීයක් තිබේද?",
+            "promptEn": "How many faces does a square pyramid have?",
+            "answer": "5",
+            "explanation": "සමචතුරස්‍ර පාදම 1 ක් හා ත්‍රිකෝණාකාර මුහුණත් 4 ක් → 5.",
+            "explanationEn": "1 square base and 4 triangular faces make 5.",
+            "learningOutcome": "Count faces of a square pyramid"
+        },
+        {
+            "key": "g7-ch25-q02",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සමචතුරස්‍ර පාද පිරමිඩයකට ශීර්ෂ කීයක් තිබේද?",
+            "promptEn": "How many vertices does a square pyramid have?",
+            "answer": "5",
+            "explanation": "පාදමේ ශීර්ෂ 4 ක් හා ඉහළ ශීර්ෂ 1 ක් → 5.",
+            "explanationEn": "4 base vertices and 1 apex make 5.",
+            "learningOutcome": "Count vertices of a square pyramid"
+        },
+        {
+            "key": "g7-ch25-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සමචතුරස්‍ර පාද පිරමිඩයකට දාර කීයක් තිබේද?",
+            "promptEn": "How many edges does a square pyramid have?",
+            "answer": "8",
+            "explanation": "පාදමේ දාර 4 ක් හා ඉහළ ශීර්ෂයට යන දාර 4 ක් → 8.",
+            "explanationEn": "4 base edges and 4 edges up to the apex make 8.",
+            "learningOutcome": "Count edges of a square pyramid"
+        },
+        {
+            "key": "g7-ch25-q04",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "ත්‍රිකෝණාකාර ප්‍රිස්මයකට මුහුණත් කීයක් තිබේද?",
+            "promptEn": "How many faces does a triangular prism have?",
+            "answer": "5",
+            "explanation": "ත්‍රිකෝණාකාර මුහුණත් 2 ක් හා ඍජුකෝණාස්‍රාකාර මුහුණත් 3 ක් → 5.",
+            "explanationEn": "2 triangular faces and 3 rectangular faces make 5.",
+            "learningOutcome": "Count faces of a triangular prism"
+        },
+        {
+            "key": "g7-ch25-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණාකාර ප්‍රිස්මයකට ශීර්ෂ කීයක් තිබේද?",
+            "promptEn": "How many vertices does a triangular prism have?",
+            "answer": "6",
+            "explanation": "එක් එක් ත්‍රිකෝණාකාර අන්තයේ ශීර්ෂ 3 බැගින් → 6.",
+            "explanationEn": "3 vertices at each triangular end make 6.",
+            "learningOutcome": "Count vertices of a triangular prism"
+        },
+        {
+            "key": "g7-ch25-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණාකාර ප්‍රිස්මයකට දාර කීයක් තිබේද?",
+            "promptEn": "How many edges does a triangular prism have?",
+            "answer": "9",
+            "explanation": "ත්‍රිකෝණ දෙකේ දාර 3 + 3 ක් හා ඒවා යා කරන දාර 3 ක් → 9.",
+            "explanationEn": "3 + 3 edges on the triangles and 3 joining edges make 9.",
+            "learningOutcome": "Count edges of a triangular prism"
+        },
+        {
+            "key": "g7-ch25-q07",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "සමචතුරස්‍ර පාද පිරමිඩයක පාදම හැර අනෙක් මුහුණත්වල හැඩය කුමක්ද?",
+            "promptEn": "Apart from the base, what shape are the faces of a square pyramid?",
+            "options": [
+                "ත්‍රිකෝණ",
+                "සමචතුරස්‍ර",
+                "ඍජුකෝණාස්‍ර",
+                "වෘත්ත"
+            ],
+            "optionsEn": [
+                "Triangles",
+                "Squares",
+                "Rectangles",
+                "Circles"
+            ],
+            "correct": 0,
+            "explanation": "පාදම සමචතුරස්‍රයක් වන අතර අනෙක් මුහුණත් 4 ත්‍රිකෝණ වේ.",
+            "explanationEn": "The base is a square and the other 4 faces are triangles.",
+            "learningOutcome": "Identify faces of a square pyramid"
+        },
+        {
+            "key": "g7-ch25-q08",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඔයිලර් සම්බන්ධය කුමක්ද? (F = මුහුණත්, V = ශීර්ෂ, E = දාර)",
+            "promptEn": "What is Euler's relationship? (F = faces, V = vertices, E = edges)",
+            "options": [
+                "F + V = E + 2",
+                "F + E = V + 2",
+                "F × V = E",
+                "F + V + E = 2"
+            ],
+            "optionsEn": [
+                "F + V = E + 2",
+                "F + E = V + 2",
+                "F × V = E",
+                "F + V + E = 2"
+            ],
+            "correct": 0,
+            "explanation": "උදා: ඝනකය 6 + 8 = 12 + 2.",
+            "explanationEn": "For example, a cube: 6 + 8 = 12 + 2.",
+            "learningOutcome": "Know Euler's relationship"
+        },
+        {
+            "key": "g7-ch25-q09",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "සමචතුරස්‍ර පාද පිරමිඩය ඔයිලර් සම්බන්ධය තෘප්ත කරයි.",
+            "promptEn": "A square pyramid satisfies Euler's relationship.",
+            "correct": 0,
+            "explanation": "F = 5, V = 5, E = 8. 5 + 5 = 8 + 2 = 10.",
+            "explanationEn": "F = 5, V = 5, E = 8, and 5 + 5 = 8 + 2 = 10.",
+            "learningOutcome": "Know Euler's relationship"
+        },
+        {
+            "key": "g7-ch25-q10",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ඝන වස්තුවක මුහුණත් 7 ක් හා ශීර්ෂ 10 ක් ඇත. ඔයිලර් සම්බන්ධය අනුව දාර කීයක් තිබේද?",
+            "promptEn": "A solid has 7 faces and 10 vertices. How many edges does it have, by Euler's relationship?",
+            "answer": "15",
+            "explanation": "F + V = E + 2 → 7 + 10 = E + 2 → E = 15.",
+            "explanationEn": "F + V = E + 2, so 7 + 10 = E + 2 and E = 15.",
+            "learningOutcome": "Apply Euler's relationship"
+        },
+        {
+            "key": "g7-ch25-q11",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "ත්‍රිකෝණාකාර ප්‍රිස්මයකට ත්‍රිකෝණාකාර මුහුණත් දෙකක් ඇත.",
+            "promptEn": "A triangular prism has two triangular faces.",
+            "correct": 0,
+            "explanation": "ප්‍රිස්මයේ අන්ත දෙකම සමාන ත්‍රිකෝණ වේ.",
+            "explanationEn": "Both ends of the prism are equal triangles.",
+            "learningOutcome": "Identify faces of a triangular prism"
+        },
+        {
+            "key": "g7-ch25-q12",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "සමචතුරස්‍ර පාද පිරමිඩයේ ජාලයක සමචතුරස්‍ර 2 ක් ඇත.",
+            "promptEn": "The net of a square pyramid has 2 squares.",
+            "correct": 1,
+            "explanation": "ජාලයේ සමචතුරස්‍ර 1 ක් (පාදම) හා ත්‍රිකෝණ 4 ක් ඇත.",
+            "explanationEn": "The net has 1 square (the base) and 4 triangles.",
+            "learningOutcome": "Draw nets of solids"
+        },
+        {
+            "key": "g7-ch25-q13",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණාකාර ප්‍රිස්මයක ජාලයක ඇති හැඩ මොනවාද?",
+            "promptEn": "Which shapes make up the net of a triangular prism?",
+            "options": [
+                "ත්‍රිකෝණ 2 ක් හා ඍජුකෝණාස්‍ර 3 ක්",
+                "ත්‍රිකෝණ 4 ක් හා සමචතුරස්‍ර 1 ක්",
+                "ඍජුකෝණාස්‍ර 6 ක්",
+                "ත්‍රිකෝණ 3 ක් හා ඍජුකෝණාස්‍ර 2 ක්"
+            ],
+            "optionsEn": [
+                "2 triangles and 3 rectangles",
+                "4 triangles and 1 square",
+                "6 rectangles",
+                "3 triangles and 2 rectangles"
+            ],
+            "correct": 0,
+            "explanation": "ප්‍රිස්මයේ මුහුණත් 5: ත්‍රිකෝණ 2 ක් හා ඍජුකෝණාස්‍ර 3 ක්.",
+            "explanationEn": "The prism has 5 faces: 2 triangles and 3 rectangles.",
+            "learningOutcome": "Draw nets of solids"
+        },
+        {
+            "key": "g7-ch25-q14",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "ඝනකයක් සඳහා F + V − E හි අගය කීයද?",
+            "promptEn": "What is F + V − E for a cube?",
+            "options": [
+                "2",
+                "0",
+                "4",
+                "26"
+            ],
+            "optionsEn": [
+                "2",
+                "0",
+                "4",
+                "26"
+            ],
+            "correct": 0,
+            "explanation": "6 + 8 − 12 = 2.",
+            "explanationEn": "6 + 8 − 12 = 2.",
+            "learningOutcome": "Know Euler's relationship"
+        },
+        {
+            "key": "g7-ch25-q15",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ත්‍රිකෝණාකාර ප්‍රිස්මයක හා සමචතුරස්‍ර පාද පිරමිඩයක දාර ගණන්වල එකතුව කීයද?",
+            "promptEn": "What is the total number of edges of a triangular prism and a square pyramid together?",
+            "answer": "17",
+            "explanation": "9 + 8 = 17.",
+            "explanationEn": "9 + 8 = 17.",
+            "learningOutcome": "Count edges of solids"
+        },
+        {
+            "key": "g7-ch25-g001",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "චතුස්තලය: දාර කීයද?",
+            "promptEn": "How many edges does a tetrahedron have?",
+            "options": [
+                "4",
+                "6",
+                "9",
+                "7"
+            ],
+            "optionsEn": [
+                "4",
+                "6",
+                "9",
+                "7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g7-ch25-g002",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමචතුරස්‍ර පිරමීඩය: මුහුණත් කීයද?",
+            "promptEn": "How many faces does a square pyramid have?",
+            "options": [
+                "6",
+                "3",
+                "5",
+                "8"
+            ],
+            "optionsEn": [
+                "6",
+                "3",
+                "5",
+                "8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g7-ch25-g003",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණ ප්‍රිස්මය: දාර කීයද?",
+            "promptEn": "How many edges does a triangular prism have?",
+            "options": [
+                "7",
+                "12",
+                "9",
+                "10"
+            ],
+            "optionsEn": [
+                "7",
+                "12",
+                "9",
+                "10"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g7-ch25-g004",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "චතුස්තලය: ශීර්ෂ කීයද?",
+            "promptEn": "How many vertices does a tetrahedron have?",
+            "options": [
+                "2",
+                "7",
+                "5",
+                "4"
+            ],
+            "optionsEn": [
+                "2",
+                "7",
+                "5",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g7-ch25-g005",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමචතුරස්‍ර පිරමීඩය: දාර කීයද?",
+            "promptEn": "How many edges does a square pyramid have?",
+            "options": [
+                "6",
+                "9",
+                "8",
+                "11"
+            ],
+            "optionsEn": [
+                "6",
+                "9",
+                "8",
+                "11"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g7-ch25-g006",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණ ප්‍රිස්මය: ශීර්ෂ කීයද?",
+            "promptEn": "How many vertices does a triangular prism have?",
+            "options": [
+                "6",
+                "9",
+                "7",
+                "4"
+            ],
+            "optionsEn": [
+                "6",
+                "9",
+                "7",
+                "4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g7-ch25-g007",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඝනකය: ශීර්ෂ කීයද?",
+            "promptEn": "How many vertices does a cube have?",
+            "options": [
+                "8",
+                "9",
+                "6",
+                "11"
+            ],
+            "optionsEn": [
+                "8",
+                "9",
+                "6",
+                "11"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g7-ch25-g008",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඝනකය: මුහුණත් කීයද?",
+            "promptEn": "How many faces does a cube have?",
+            "options": [
+                "6",
+                "7",
+                "9",
+                "4"
+            ],
+            "optionsEn": [
+                "6",
+                "7",
+                "9",
+                "4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g7-ch25-g009",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඝනකය: දාර කීයද?",
+            "promptEn": "How many edges does a cube have?",
+            "options": [
+                "12",
+                "10",
+                "15",
+                "13"
+            ],
+            "optionsEn": [
+                "12",
+                "10",
+                "15",
+                "13"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Solids: practice (solids)"
+        }
+    ]
 }

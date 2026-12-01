@@ -1,293 +1,818 @@
 {
- "number": 14,
- "part": 2,
- "title": "සරල රේඛීය තල රූප",
- "titleEn": "Rectilinear Plane Figures",
- "outcomes": [
-  "බහුඅස්‍රයක් යනු කුමක්දැයි හඳුනා ගැනීම",
-  "උත්තල, අවතල හා සවිධි බහුඅස්‍ර හඳුනා ගැනීම",
-  "සුළුකෝණී, ඍජුකෝණී හා මහාකෝණී ත්‍රිකෝණ හඳුනා ගැනීම",
-  "සමපාද, සමද්විපාද හා විෂමපාද ත්‍රිකෝණ හඳුනා ගැනීම"
- ],
- "outcomesEn": [
-  "Identify what a polygon is",
-  "Identify convex, concave and regular polygons",
-  "Identify acute-angled, right-angled and obtuse-angled triangles",
-  "Identify equilateral, isosceles and scalene triangles"
- ],
- "questions": [
-  {
-   "key": "g7-ch14-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "සරල රේඛා ඛණ්ඩවලින් පමණක් වට වූ සංවෘත තල රූපයක් හඳුන්වන්නේ කෙසේද?",
-   "promptEn": "What is a closed plane figure bounded only by straight line segments called?",
-   "options": [
-    "බහුඅස්‍රයක්",
-    "වෘත්තයක්",
-    "වක්‍රයක්",
-    "ඝන වස්තුවක්"
-   ],
-   "optionsEn": [
-    "A polygon",
-    "A circle",
-    "A curve",
-    "A solid"
-   ],
-   "correct": 0,
-   "explanation": "සරල රේඛා ඛණ්ඩවලින් වට වූ සංවෘත රූප බහුඅස්‍ර වේ.",
-   "explanationEn": "Closed figures bounded by straight line segments are polygons.",
-   "learningOutcome": "Identify a polygon"
-  },
-  {
-   "key": "g7-ch14-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "පංචාස්‍රයකට පාද කීයක් තිබේද?",
-   "promptEn": "How many sides does a pentagon have?",
-   "answer": "5",
-   "explanation": "පංචාස්‍රයක පාද 5 කි.",
-   "explanationEn": "A pentagon has 5 sides.",
-   "learningOutcome": "Identify polygons"
-  },
-  {
-   "key": "g7-ch14-q03",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "ෂඩස්‍රයකට පාද කීයක් තිබේද?",
-   "promptEn": "How many sides does a hexagon have?",
-   "answer": "6",
-   "explanation": "ෂඩස්‍රයක පාද 6 කි.",
-   "explanationEn": "A hexagon has 6 sides.",
-   "learningOutcome": "Identify polygons"
-  },
-  {
-   "key": "g7-ch14-q04",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "සියලු පාද දිගින් සමාන වන අතර සියලු කෝණ විශාලත්වයෙන් සමාන වන බහුඅස්‍රයක් හඳුන්වන්නේ කෙසේද?",
-   "promptEn": "What is a polygon with all sides equal and all angles equal called?",
-   "options": [
-    "සවිධි බහුඅස්‍රයක්",
-    "අවතල බහුඅස්‍රයක්",
-    "විෂමපාද බහුඅස්‍රයක්",
-    "ත්‍රපීසියමක්"
-   ],
-   "optionsEn": [
-    "A regular polygon",
-    "A concave polygon",
-    "A scalene polygon",
-    "A trapezium"
-   ],
-   "correct": 0,
-   "explanation": "පාද හා කෝණ සියල්ල සමාන බහුඅස්‍ර සවිධි බහුඅස්‍ර වේ.",
-   "explanationEn": "Polygons with all sides and all angles equal are regular.",
-   "learningOutcome": "Identify regular polygons"
-  },
-  {
-   "key": "g7-ch14-q05",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "අභ්‍යන්තර කෝණයක් හෝ කිහිපයක් 180° ට වඩා විශාල වන බහුඅස්‍රයක් හඳුන්වන්නේ කෙසේද?",
-   "promptEn": "What is a polygon with one or more interior angles greater than 180° called?",
-   "options": [
-    "අවතල බහුඅස්‍රයක්",
-    "උත්තල බහුඅස්‍රයක්",
-    "සවිධි බහුඅස්‍රයක්",
-    "සමපාද ත්‍රිකෝණයක්"
-   ],
-   "optionsEn": [
-    "A concave polygon",
-    "A convex polygon",
-    "A regular polygon",
-    "An equilateral triangle"
-   ],
-   "correct": 0,
-   "explanation": "180° ට වඩා විශාල අභ්‍යන්තර කෝණයක් ඇති බහුඅස්‍ර අවතල වේ. සියලු කෝණ 180° ට අඩු නම් උත්තල වේ.",
-   "explanationEn": "A polygon with an interior angle over 180° is concave; if all are under 180° it is convex.",
-   "learningOutcome": "Identify convex and concave polygons"
-  },
-  {
-   "key": "g7-ch14-q06",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පාද තුනම දිගින් සමාන ත්‍රිකෝණයක් හඳුන්වන්නේ කෙසේද?",
-   "promptEn": "What is a triangle with all three sides equal called?",
-   "options": [
-    "සමපාද ත්‍රිකෝණය",
-    "සමද්විපාද ත්‍රිකෝණය",
-    "විෂමපාද ත්‍රිකෝණය",
-    "ඍජුකෝණී ත්‍රිකෝණය"
-   ],
-   "optionsEn": [
-    "Equilateral triangle",
-    "Isosceles triangle",
-    "Scalene triangle",
-    "Right-angled triangle"
-   ],
-   "correct": 0,
-   "explanation": "පාද තුනම සමාන ත්‍රිකෝණය සමපාද ත්‍රිකෝණයයි.",
-   "explanationEn": "A triangle with three equal sides is equilateral.",
-   "learningOutcome": "Identify equilateral triangles"
-  },
-  {
-   "key": "g7-ch14-q07",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පාද දෙකක් පමණක් දිගින් සමාන ත්‍රිකෝණයක් හඳුන්වන්නේ කෙසේද?",
-   "promptEn": "What is a triangle with exactly two equal sides called?",
-   "options": [
-    "සමද්විපාද ත්‍රිකෝණය",
-    "සමපාද ත්‍රිකෝණය",
-    "විෂමපාද ත්‍රිකෝණය",
-    "සුළුකෝණී ත්‍රිකෝණය"
-   ],
-   "optionsEn": [
-    "Isosceles triangle",
-    "Equilateral triangle",
-    "Scalene triangle",
-    "Acute-angled triangle"
-   ],
-   "correct": 0,
-   "explanation": "පාද දෙකක් සමාන ත්‍රිකෝණය සමද්විපාද ත්‍රිකෝණයයි.",
-   "explanationEn": "A triangle with two equal sides is isosceles.",
-   "learningOutcome": "Identify isosceles triangles"
-  },
-  {
-   "key": "g7-ch14-q08",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පාද 4 cm, 6 cm හා 7 cm වන ත්‍රිකෝණයක් කුමන වර්ගයේද?",
-   "promptEn": "What type of triangle has sides 4 cm, 6 cm and 7 cm?",
-   "options": [
-    "විෂමපාද ත්‍රිකෝණය",
-    "සමපාද ත්‍රිකෝණය",
-    "සමද්විපාද ත්‍රිකෝණය",
-    "ඍජුකෝණී ත්‍රිකෝණය පමණි"
-   ],
-   "optionsEn": [
-    "Scalene triangle",
-    "Equilateral triangle",
-    "Isosceles triangle",
-    "Only a right-angled triangle"
-   ],
-   "correct": 0,
-   "explanation": "පාද තුනම වෙනස් දිගින් යුත් ත්‍රිකෝණය විෂමපාද වේ.",
-   "explanationEn": "A triangle with three different side lengths is scalene.",
-   "learningOutcome": "Identify scalene triangles"
-  },
-  {
-   "key": "g7-ch14-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "එක් කෝණයක් 90° වන ත්‍රිකෝණයක් හඳුන්වන්නේ කෙසේද?",
-   "promptEn": "What is a triangle with one angle of 90° called?",
-   "options": [
-    "ඍජුකෝණී ත්‍රිකෝණය",
-    "සුළුකෝණී ත්‍රිකෝණය",
-    "මහාකෝණී ත්‍රිකෝණය",
-    "සමපාද ත්‍රිකෝණය"
-   ],
-   "optionsEn": [
-    "Right-angled triangle",
-    "Acute-angled triangle",
-    "Obtuse-angled triangle",
-    "Equilateral triangle"
-   ],
-   "correct": 0,
-   "explanation": "ඍජු කෝණයක් ඇති ත්‍රිකෝණය ඍජුකෝණී ත්‍රිකෝණයයි.",
-   "explanationEn": "A triangle with a right angle is right-angled.",
-   "learningOutcome": "Identify right-angled triangles"
-  },
-  {
-   "key": "g7-ch14-q10",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "කෝණ 40°, 30° හා 110° වන ත්‍රිකෝණයක් කුමන වර්ගයේද?",
-   "promptEn": "What type of triangle has angles 40°, 30° and 110°?",
-   "options": [
-    "මහාකෝණී ත්‍රිකෝණය",
-    "සුළුකෝණී ත්‍රිකෝණය",
-    "ඍජුකෝණී ත්‍රිකෝණය",
-    "සමපාද ත්‍රිකෝණය"
-   ],
-   "optionsEn": [
-    "Obtuse-angled triangle",
-    "Acute-angled triangle",
-    "Right-angled triangle",
-    "Equilateral triangle"
-   ],
-   "correct": 0,
-   "explanation": "110° මහා කෝණයක් ඇති නිසා මහාකෝණී ත්‍රිකෝණයකි.",
-   "explanationEn": "It has an obtuse angle of 110°, so it is obtuse-angled.",
-   "learningOutcome": "Identify obtuse-angled triangles"
-  },
-  {
-   "key": "g7-ch14-q11",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "සමපාද ත්‍රිකෝණයක සියලු කෝණ සමාන වේ.",
-   "promptEn": "All angles of an equilateral triangle are equal.",
-   "correct": 0,
-   "explanation": "සමපාද ත්‍රිකෝණයක කෝණ තුනම 60° බැගින් වේ.",
-   "explanationEn": "Each angle of an equilateral triangle is 60°.",
-   "learningOutcome": "Identify equilateral triangles"
-  },
-  {
-   "key": "g7-ch14-q12",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "ත්‍රිකෝණයකට මහා කෝණ දෙකක් තිබිය හැක.",
-   "promptEn": "A triangle can have two obtuse angles.",
-   "correct": 1,
-   "explanation": "ත්‍රිකෝණයක කෝණවල එකතුව 180° නිසා මහා කෝණ දෙකක් (එක් එක් 90° ට වැඩි) තිබිය නොහැක.",
-   "explanationEn": "The angles of a triangle add to 180°, so it cannot have two angles over 90°.",
-   "learningOutcome": "Identify triangles by angles"
-  },
-  {
-   "key": "g7-ch14-q13",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "සමචතුරස්‍රය සවිධි චතුරස්‍රයකි.",
-   "promptEn": "A square is a regular quadrilateral.",
-   "correct": 0,
-   "explanation": "සමචතුරස්‍රයක පාද 4 ම හා කෝණ 4 ම සමාන වේ.",
-   "explanationEn": "A square has 4 equal sides and 4 equal angles.",
-   "learningOutcome": "Identify regular polygons"
-  },
-  {
-   "key": "g7-ch14-q14",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "අෂ්ටාස්‍රයකට පාද කීයක් තිබේද?",
-   "promptEn": "How many sides does an octagon have?",
-   "answer": "8",
-   "explanation": "අෂ්ටාස්‍රයක පාද 8 කි.",
-   "explanationEn": "An octagon has 8 sides.",
-   "learningOutcome": "Identify polygons"
-  },
-  {
-   "key": "g7-ch14-q15",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "සියලු කෝණ 90° ට අඩු ත්‍රිකෝණයක් කුමන වර්ගයේද?",
-   "promptEn": "What type is a triangle whose angles are all less than 90°?",
-   "options": [
-    "සුළුකෝණී ත්‍රිකෝණය",
-    "මහාකෝණී ත්‍රිකෝණය",
-    "ඍජුකෝණී ත්‍රිකෝණය",
-    "පරාවර්ත ත්‍රිකෝණය"
-   ],
-   "optionsEn": [
-    "Acute-angled triangle",
-    "Obtuse-angled triangle",
-    "Right-angled triangle",
-    "Reflex triangle"
-   ],
-   "correct": 0,
-   "explanation": "කෝණ තුනම සුළු කෝණ වන ත්‍රිකෝණය සුළුකෝණී වේ.",
-   "explanationEn": "A triangle with three acute angles is acute-angled.",
-   "learningOutcome": "Identify acute-angled triangles"
-  }
- ]
+    "number": 14,
+    "part": 2,
+    "title": "සරල රේඛීය තල රූප",
+    "titleEn": "Rectilinear Plane Figures",
+    "outcomes": [
+        "බහුඅස්‍රයක් යනු කුමක්දැයි හඳුනා ගැනීම",
+        "උත්තල, අවතල හා සවිධි බහුඅස්‍ර හඳුනා ගැනීම",
+        "සුළුකෝණී, ඍජුකෝණී හා මහාකෝණී ත්‍රිකෝණ හඳුනා ගැනීම",
+        "සමපාද, සමද්විපාද හා විෂමපාද ත්‍රිකෝණ හඳුනා ගැනීම"
+    ],
+    "outcomesEn": [
+        "Identify what a polygon is",
+        "Identify convex, concave and regular polygons",
+        "Identify acute-angled, right-angled and obtuse-angled triangles",
+        "Identify equilateral, isosceles and scalene triangles"
+    ],
+    "questions": [
+        {
+            "key": "g7-ch14-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "සරල රේඛා ඛණ්ඩවලින් පමණක් වට වූ සංවෘත තල රූපයක් හඳුන්වන්නේ කෙසේද?",
+            "promptEn": "What is a closed plane figure bounded only by straight line segments called?",
+            "options": [
+                "බහුඅස්‍රයක්",
+                "වෘත්තයක්",
+                "වක්‍රයක්",
+                "ඝන වස්තුවක්"
+            ],
+            "optionsEn": [
+                "A polygon",
+                "A circle",
+                "A curve",
+                "A solid"
+            ],
+            "correct": 0,
+            "explanation": "සරල රේඛා ඛණ්ඩවලින් වට වූ සංවෘත රූප බහුඅස්‍ර වේ.",
+            "explanationEn": "Closed figures bounded by straight line segments are polygons.",
+            "learningOutcome": "Identify a polygon"
+        },
+        {
+            "key": "g7-ch14-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "පංචාස්‍රයකට පාද කීයක් තිබේද?",
+            "promptEn": "How many sides does a pentagon have?",
+            "answer": "5",
+            "explanation": "පංචාස්‍රයක පාද 5 කි.",
+            "explanationEn": "A pentagon has 5 sides.",
+            "learningOutcome": "Identify polygons"
+        },
+        {
+            "key": "g7-ch14-q03",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "ෂඩස්‍රයකට පාද කීයක් තිබේද?",
+            "promptEn": "How many sides does a hexagon have?",
+            "answer": "6",
+            "explanation": "ෂඩස්‍රයක පාද 6 කි.",
+            "explanationEn": "A hexagon has 6 sides.",
+            "learningOutcome": "Identify polygons"
+        },
+        {
+            "key": "g7-ch14-q04",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සියලු පාද දිගින් සමාන වන අතර සියලු කෝණ විශාලත්වයෙන් සමාන වන බහුඅස්‍රයක් හඳුන්වන්නේ කෙසේද?",
+            "promptEn": "What is a polygon with all sides equal and all angles equal called?",
+            "options": [
+                "සවිධි බහුඅස්‍රයක්",
+                "අවතල බහුඅස්‍රයක්",
+                "විෂමපාද බහුඅස්‍රයක්",
+                "ත්‍රපීසියමක්"
+            ],
+            "optionsEn": [
+                "A regular polygon",
+                "A concave polygon",
+                "A scalene polygon",
+                "A trapezium"
+            ],
+            "correct": 0,
+            "explanation": "පාද හා කෝණ සියල්ල සමාන බහුඅස්‍ර සවිධි බහුඅස්‍ර වේ.",
+            "explanationEn": "Polygons with all sides and all angles equal are regular.",
+            "learningOutcome": "Identify regular polygons"
+        },
+        {
+            "key": "g7-ch14-q05",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අභ්‍යන්තර කෝණයක් හෝ කිහිපයක් 180° ට වඩා විශාල වන බහුඅස්‍රයක් හඳුන්වන්නේ කෙසේද?",
+            "promptEn": "What is a polygon with one or more interior angles greater than 180° called?",
+            "options": [
+                "අවතල බහුඅස්‍රයක්",
+                "උත්තල බහුඅස්‍රයක්",
+                "සවිධි බහුඅස්‍රයක්",
+                "සමපාද ත්‍රිකෝණයක්"
+            ],
+            "optionsEn": [
+                "A concave polygon",
+                "A convex polygon",
+                "A regular polygon",
+                "An equilateral triangle"
+            ],
+            "correct": 0,
+            "explanation": "180° ට වඩා විශාල අභ්‍යන්තර කෝණයක් ඇති බහුඅස්‍ර අවතල වේ. සියලු කෝණ 180° ට අඩු නම් උත්තල වේ.",
+            "explanationEn": "A polygon with an interior angle over 180° is concave; if all are under 180° it is convex.",
+            "learningOutcome": "Identify convex and concave polygons"
+        },
+        {
+            "key": "g7-ch14-q06",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පාද තුනම දිගින් සමාන ත්‍රිකෝණයක් හඳුන්වන්නේ කෙසේද?",
+            "promptEn": "What is a triangle with all three sides equal called?",
+            "options": [
+                "සමපාද ත්‍රිකෝණය",
+                "සමද්විපාද ත්‍රිකෝණය",
+                "විෂමපාද ත්‍රිකෝණය",
+                "ඍජුකෝණී ත්‍රිකෝණය"
+            ],
+            "optionsEn": [
+                "Equilateral triangle",
+                "Isosceles triangle",
+                "Scalene triangle",
+                "Right-angled triangle"
+            ],
+            "correct": 0,
+            "explanation": "පාද තුනම සමාන ත්‍රිකෝණය සමපාද ත්‍රිකෝණයයි.",
+            "explanationEn": "A triangle with three equal sides is equilateral.",
+            "learningOutcome": "Identify equilateral triangles"
+        },
+        {
+            "key": "g7-ch14-q07",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පාද දෙකක් පමණක් දිගින් සමාන ත්‍රිකෝණයක් හඳුන්වන්නේ කෙසේද?",
+            "promptEn": "What is a triangle with exactly two equal sides called?",
+            "options": [
+                "සමද්විපාද ත්‍රිකෝණය",
+                "සමපාද ත්‍රිකෝණය",
+                "විෂමපාද ත්‍රිකෝණය",
+                "සුළුකෝණී ත්‍රිකෝණය"
+            ],
+            "optionsEn": [
+                "Isosceles triangle",
+                "Equilateral triangle",
+                "Scalene triangle",
+                "Acute-angled triangle"
+            ],
+            "correct": 0,
+            "explanation": "පාද දෙකක් සමාන ත්‍රිකෝණය සමද්විපාද ත්‍රිකෝණයයි.",
+            "explanationEn": "A triangle with two equal sides is isosceles.",
+            "learningOutcome": "Identify isosceles triangles"
+        },
+        {
+            "key": "g7-ch14-q08",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 4 cm, 6 cm හා 7 cm වන ත්‍රිකෝණයක් කුමන වර්ගයේද?",
+            "promptEn": "What type of triangle has sides 4 cm, 6 cm and 7 cm?",
+            "options": [
+                "විෂමපාද ත්‍රිකෝණය",
+                "සමපාද ත්‍රිකෝණය",
+                "සමද්විපාද ත්‍රිකෝණය",
+                "ඍජුකෝණී ත්‍රිකෝණය පමණි"
+            ],
+            "optionsEn": [
+                "Scalene triangle",
+                "Equilateral triangle",
+                "Isosceles triangle",
+                "Only a right-angled triangle"
+            ],
+            "correct": 0,
+            "explanation": "පාද තුනම වෙනස් දිගින් යුත් ත්‍රිකෝණය විෂමපාද වේ.",
+            "explanationEn": "A triangle with three different side lengths is scalene.",
+            "learningOutcome": "Identify scalene triangles"
+        },
+        {
+            "key": "g7-ch14-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එක් කෝණයක් 90° වන ත්‍රිකෝණයක් හඳුන්වන්නේ කෙසේද?",
+            "promptEn": "What is a triangle with one angle of 90° called?",
+            "options": [
+                "ඍජුකෝණී ත්‍රිකෝණය",
+                "සුළුකෝණී ත්‍රිකෝණය",
+                "මහාකෝණී ත්‍රිකෝණය",
+                "සමපාද ත්‍රිකෝණය"
+            ],
+            "optionsEn": [
+                "Right-angled triangle",
+                "Acute-angled triangle",
+                "Obtuse-angled triangle",
+                "Equilateral triangle"
+            ],
+            "correct": 0,
+            "explanation": "ඍජු කෝණයක් ඇති ත්‍රිකෝණය ඍජුකෝණී ත්‍රිකෝණයයි.",
+            "explanationEn": "A triangle with a right angle is right-angled.",
+            "learningOutcome": "Identify right-angled triangles"
+        },
+        {
+            "key": "g7-ch14-q10",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කෝණ 40°, 30° හා 110° වන ත්‍රිකෝණයක් කුමන වර්ගයේද?",
+            "promptEn": "What type of triangle has angles 40°, 30° and 110°?",
+            "options": [
+                "මහාකෝණී ත්‍රිකෝණය",
+                "සුළුකෝණී ත්‍රිකෝණය",
+                "ඍජුකෝණී ත්‍රිකෝණය",
+                "සමපාද ත්‍රිකෝණය"
+            ],
+            "optionsEn": [
+                "Obtuse-angled triangle",
+                "Acute-angled triangle",
+                "Right-angled triangle",
+                "Equilateral triangle"
+            ],
+            "correct": 0,
+            "explanation": "110° මහා කෝණයක් ඇති නිසා මහාකෝණී ත්‍රිකෝණයකි.",
+            "explanationEn": "It has an obtuse angle of 110°, so it is obtuse-angled.",
+            "learningOutcome": "Identify obtuse-angled triangles"
+        },
+        {
+            "key": "g7-ch14-q11",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "සමපාද ත්‍රිකෝණයක සියලු කෝණ සමාන වේ.",
+            "promptEn": "All angles of an equilateral triangle are equal.",
+            "correct": 0,
+            "explanation": "සමපාද ත්‍රිකෝණයක කෝණ තුනම 60° බැගින් වේ.",
+            "explanationEn": "Each angle of an equilateral triangle is 60°.",
+            "learningOutcome": "Identify equilateral triangles"
+        },
+        {
+            "key": "g7-ch14-q12",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයකට මහා කෝණ දෙකක් තිබිය හැක.",
+            "promptEn": "A triangle can have two obtuse angles.",
+            "correct": 1,
+            "explanation": "ත්‍රිකෝණයක කෝණවල එකතුව 180° නිසා මහා කෝණ දෙකක් (එක් එක් 90° ට වැඩි) තිබිය නොහැක.",
+            "explanationEn": "The angles of a triangle add to 180°, so it cannot have two angles over 90°.",
+            "learningOutcome": "Identify triangles by angles"
+        },
+        {
+            "key": "g7-ch14-q13",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "සමචතුරස්‍රය සවිධි චතුරස්‍රයකි.",
+            "promptEn": "A square is a regular quadrilateral.",
+            "correct": 0,
+            "explanation": "සමචතුරස්‍රයක පාද 4 ම හා කෝණ 4 ම සමාන වේ.",
+            "explanationEn": "A square has 4 equal sides and 4 equal angles.",
+            "learningOutcome": "Identify regular polygons"
+        },
+        {
+            "key": "g7-ch14-q14",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "අෂ්ටාස්‍රයකට පාද කීයක් තිබේද?",
+            "promptEn": "How many sides does an octagon have?",
+            "answer": "8",
+            "explanation": "අෂ්ටාස්‍රයක පාද 8 කි.",
+            "explanationEn": "An octagon has 8 sides.",
+            "learningOutcome": "Identify polygons"
+        },
+        {
+            "key": "g7-ch14-q15",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "සියලු කෝණ 90° ට අඩු ත්‍රිකෝණයක් කුමන වර්ගයේද?",
+            "promptEn": "What type is a triangle whose angles are all less than 90°?",
+            "options": [
+                "සුළුකෝණී ත්‍රිකෝණය",
+                "මහාකෝණී ත්‍රිකෝණය",
+                "ඍජුකෝණී ත්‍රිකෝණය",
+                "පරාවර්ත ත්‍රිකෝණය"
+            ],
+            "optionsEn": [
+                "Acute-angled triangle",
+                "Obtuse-angled triangle",
+                "Right-angled triangle",
+                "Reflex triangle"
+            ],
+            "correct": 0,
+            "explanation": "කෝණ තුනම සුළු කෝණ වන ත්‍රිකෝණය සුළුකෝණී වේ.",
+            "explanationEn": "A triangle with three acute angles is acute-angled.",
+            "learningOutcome": "Identify acute-angled triangles"
+        },
+        {
+            "key": "g7-ch14-g001",
+            "generated": true,
+            "topic": "planefig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර පාද යුගල එකක් පමණක්",
+            "promptEn": "Exactly one pair of parallel sides",
+            "options": [
+                "රොම්බසය",
+                "ත්‍රපීසියම",
+                "සමචතුරස්‍රය",
+                "සමාන්තරාස්‍රය"
+            ],
+            "optionsEn": [
+                "rhombus",
+                "trapezium",
+                "square",
+                "parallelogram"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: ත්‍රපීසියම",
+            "explanationEn": "Correct answer: trapezium",
+            "learningOutcome": "Rectilinear Plane Figures: practice (planefig)"
+        },
+        {
+            "key": "g7-ch14-g002",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 39°, 64°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 39° and 64°. Third angle?",
+            "options": [
+                "87°",
+                "77°",
+                "75°",
+                "78°"
+            ],
+            "optionsEn": [
+                "87°",
+                "77°",
+                "75°",
+                "78°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 77°",
+            "explanationEn": "Correct answer: 77°",
+            "learningOutcome": "Rectilinear Plane Figures: practice (triangles)"
+        },
+        {
+            "key": "g7-ch14-g003",
+            "generated": true,
+            "topic": "planefig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 15 cm සවිධි අෂ්ටාස්‍රයයේ පරිමිතිය",
+            "promptEn": "Perimeter of a regular octagon with side 15 cm",
+            "options": [
+                "118 cm",
+                "130 cm",
+                "120 cm",
+                "121 cm"
+            ],
+            "optionsEn": [
+                "118 cm",
+                "130 cm",
+                "120 cm",
+                "121 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 120 cm",
+            "explanationEn": "Correct answer: 120 cm",
+            "learningOutcome": "Rectilinear Plane Figures: practice (planefig)"
+        },
+        {
+            "key": "g7-ch14-g004",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 78°, 51°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 78° and 51°. Third angle?",
+            "options": [
+                "51°",
+                "61°",
+                "49°",
+                "52°"
+            ],
+            "optionsEn": [
+                "51°",
+                "61°",
+                "49°",
+                "52°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 51°",
+            "explanationEn": "Correct answer: 51°",
+            "learningOutcome": "Rectilinear Plane Figures: practice (triangles)"
+        },
+        {
+            "key": "g7-ch14-g005",
+            "generated": true,
+            "topic": "planefig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පංචාස්‍රයට පාද කීයද?",
+            "promptEn": "How many sides does a pentagon have?",
+            "options": [
+                "3",
+                "6",
+                "5",
+                "8"
+            ],
+            "optionsEn": [
+                "3",
+                "6",
+                "5",
+                "8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Rectilinear Plane Figures: practice (planefig)"
+        },
+        {
+            "key": "g7-ch14-g006",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 75° + 67°",
+            "promptEn": "Exterior angle opposite 75° and 67°?",
+            "options": [
+                "152°",
+                "143°",
+                "142°",
+                "140°"
+            ],
+            "optionsEn": [
+                "152°",
+                "143°",
+                "142°",
+                "140°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 142°",
+            "explanationEn": "Correct answer: 142°",
+            "learningOutcome": "Rectilinear Plane Figures: practice (triangles)"
+        },
+        {
+            "key": "g7-ch14-g007",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද තුනම සමාන ත්‍රිකෝණය",
+            "promptEn": "A triangle with three equal sides",
+            "options": [
+                "සෘජුකෝණී",
+                "විෂමපාද",
+                "සමපාද",
+                "සමද්විපාද"
+            ],
+            "optionsEn": [
+                "right-angled",
+                "scalene",
+                "equilateral",
+                "isosceles"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: සමපාද",
+            "explanationEn": "Correct answer: equilateral",
+            "learningOutcome": "Rectilinear Plane Figures: practice (triangles)"
+        },
+        {
+            "key": "g7-ch14-g008",
+            "generated": true,
+            "topic": "planefig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 4ම සමාන, කෝණ 90°",
+            "promptEn": "4 equal sides and 4 right angles",
+            "options": [
+                "රොම්බසය",
+                "ත්‍රපීසියම",
+                "සමචතුරස්‍රය",
+                "සෘජුකෝණාස්‍රය"
+            ],
+            "optionsEn": [
+                "rhombus",
+                "trapezium",
+                "square",
+                "rectangle"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: සමචතුරස්‍රය",
+            "explanationEn": "Correct answer: square",
+            "learningOutcome": "Rectilinear Plane Figures: practice (planefig)"
+        },
+        {
+            "key": "g7-ch14-g009",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 74° + 24°",
+            "promptEn": "Exterior angle opposite 74° and 24°?",
+            "options": [
+                "99°",
+                "98°",
+                "108°",
+                "96°"
+            ],
+            "optionsEn": [
+                "99°",
+                "98°",
+                "108°",
+                "96°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 98°",
+            "explanationEn": "Correct answer: 98°",
+            "learningOutcome": "Rectilinear Plane Figures: practice (triangles)"
+        },
+        {
+            "key": "g7-ch14-g010",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 58° + 23°",
+            "promptEn": "Exterior angle opposite 58° and 23°?",
+            "options": [
+                "82°",
+                "81°",
+                "79°",
+                "91°"
+            ],
+            "optionsEn": [
+                "82°",
+                "81°",
+                "79°",
+                "91°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 81°",
+            "explanationEn": "Correct answer: 81°",
+            "learningOutcome": "Rectilinear Plane Figures: practice (triangles)"
+        },
+        {
+            "key": "g7-ch14-g011",
+            "generated": true,
+            "topic": "planefig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 4ම සමාන, කෝණ 90° නොවේ",
+            "promptEn": "4 equal sides, angles not 90°",
+            "options": [
+                "සරුංගලය",
+                "රොම්බසය",
+                "සමචතුරස්‍රය",
+                "සෘජුකෝණාස්‍රය"
+            ],
+            "optionsEn": [
+                "kite",
+                "rhombus",
+                "square",
+                "rectangle"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: රොම්බසය",
+            "explanationEn": "Correct answer: rhombus",
+            "learningOutcome": "Rectilinear Plane Figures: practice (planefig)"
+        },
+        {
+            "key": "g7-ch14-g012",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 77° + 60°",
+            "promptEn": "Exterior angle opposite 77° and 60°?",
+            "options": [
+                "137°",
+                "135°",
+                "138°",
+                "147°"
+            ],
+            "optionsEn": [
+                "137°",
+                "135°",
+                "138°",
+                "147°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 137°",
+            "explanationEn": "Correct answer: 137°",
+            "learningOutcome": "Rectilinear Plane Figures: practice (triangles)"
+        },
+        {
+            "key": "g7-ch14-g013",
+            "generated": true,
+            "topic": "planefig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අෂ්ටාස්‍රයයේ විකර්ණ කීයද?",
+            "promptEn": "How many diagonals does an octagon have?",
+            "options": [
+                "21",
+                "18",
+                "30",
+                "20"
+            ],
+            "optionsEn": [
+                "21",
+                "18",
+                "30",
+                "20"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 20",
+            "explanationEn": "Correct answer: 20",
+            "learningOutcome": "Rectilinear Plane Figures: practice (planefig)"
+        },
+        {
+            "key": "g7-ch14-g014",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 35° + 77°",
+            "promptEn": "Exterior angle opposite 35° and 77°?",
+            "options": [
+                "112°",
+                "113°",
+                "110°",
+                "122°"
+            ],
+            "optionsEn": [
+                "112°",
+                "113°",
+                "110°",
+                "122°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 112°",
+            "explanationEn": "Correct answer: 112°",
+            "learningOutcome": "Rectilinear Plane Figures: practice (triangles)"
+        },
+        {
+            "key": "g7-ch14-g015",
+            "generated": true,
+            "topic": "planefig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයට පාද කීයද?",
+            "promptEn": "How many sides does a triangle have?",
+            "options": [
+                "6",
+                "4",
+                "1",
+                "3"
+            ],
+            "optionsEn": [
+                "6",
+                "4",
+                "1",
+                "3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Rectilinear Plane Figures: practice (planefig)"
+        },
+        {
+            "key": "g7-ch14-g016",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 37° + 64°",
+            "promptEn": "Exterior angle opposite 37° and 64°?",
+            "options": [
+                "99°",
+                "101°",
+                "111°",
+                "102°"
+            ],
+            "optionsEn": [
+                "99°",
+                "101°",
+                "111°",
+                "102°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 101°",
+            "explanationEn": "Correct answer: 101°",
+            "learningOutcome": "Rectilinear Plane Figures: practice (triangles)"
+        },
+        {
+            "key": "g7-ch14-g017",
+            "generated": true,
+            "topic": "planefig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ෂඩස්‍රයයේ විකර්ණ කීයද?",
+            "promptEn": "How many diagonals does a hexagon have?",
+            "options": [
+                "9",
+                "12",
+                "10",
+                "7"
+            ],
+            "optionsEn": [
+                "9",
+                "12",
+                "10",
+                "7"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Rectilinear Plane Figures: practice (planefig)"
+        },
+        {
+            "key": "g7-ch14-g018",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 41° + 61°",
+            "promptEn": "Exterior angle opposite 41° and 61°?",
+            "options": [
+                "112°",
+                "102°",
+                "100°",
+                "103°"
+            ],
+            "optionsEn": [
+                "112°",
+                "102°",
+                "100°",
+                "103°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 102°",
+            "explanationEn": "Correct answer: 102°",
+            "learningOutcome": "Rectilinear Plane Figures: practice (triangles)"
+        },
+        {
+            "key": "g7-ch14-g019",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 45°, 22°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 45° and 22°. Third angle?",
+            "options": [
+                "113°",
+                "114°",
+                "123°",
+                "111°"
+            ],
+            "optionsEn": [
+                "113°",
+                "114°",
+                "123°",
+                "111°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 113°",
+            "explanationEn": "Correct answer: 113°",
+            "learningOutcome": "Rectilinear Plane Figures: practice (triangles)"
+        },
+        {
+            "key": "g7-ch14-g020",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 64°, 31°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 64° and 31°. Third angle?",
+            "options": [
+                "86°",
+                "95°",
+                "85°",
+                "83°"
+            ],
+            "optionsEn": [
+                "86°",
+                "95°",
+                "85°",
+                "83°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 85°",
+            "explanationEn": "Correct answer: 85°",
+            "learningOutcome": "Rectilinear Plane Figures: practice (triangles)"
+        },
+        {
+            "key": "g7-ch14-g021",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 63°, 38°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 63° and 38°. Third angle?",
+            "options": [
+                "77°",
+                "80°",
+                "89°",
+                "79°"
+            ],
+            "optionsEn": [
+                "77°",
+                "80°",
+                "89°",
+                "79°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 79°",
+            "explanationEn": "Correct answer: 79°",
+            "learningOutcome": "Rectilinear Plane Figures: practice (triangles)"
+        }
+    ]
 }

@@ -40,9 +40,17 @@ export function QuizPlayer() {
   const dialog = useRef<HTMLDialogElement>(null)
   const pending = useRef(new Map<number, string>())
   const timer = useRef<number>(undefined)
+  // Countdown: the deadline is measured on this page's monotonic clock from the server's secondsLeft,
+  // so a wrong computer clock can't add time. The server refuses late answers either way.
+  const deadline = useRef(0)
+  const [remaining, setRemaining] = useState<number | null>(null)
+  const [timeUp, setTimeUp] = useState(false)
+  const autoSubmitted = useRef(false)
 
   useEffect(() => {
     api<QuizAttempt>(`/game/quiz-attempts/${Number(id)}`).then(result => {
+      deadline.current = performance.now() + result.secondsLeft * 1000
+      setRemaining(result.secondsLeft)
       setAttempt(result)
       setAnswers(Object.fromEntries(result.questions.filter(question => question.answer !== null).map(question => [question.id, question.answer!])))
       const firstOpen = result.questions.findIndex(question => !question.answer)
@@ -63,16 +71,52 @@ export function QuizPlayer() {
       setSaveState('saved')
       return true
     } catch (reason) {
+      const message = (reason as Error).message
+      if (/time is up/i.test(message)) {
+        // The server has submitted the quiz: show the result.
+        setTimeUp(true)
+        setAttempt(await api<QuizAttempt>(`/game/quiz-attempts/${Number(id)}`))
+        return false
+      }
       entries.forEach(([questionId, value]) => { if (!pending.current.has(questionId)) pending.current.set(questionId, value) })
       setSaveState('error')
-      setError((reason as Error).message)
+      setError(message)
       return false
     }
   }, [id])
 
+  const autoSubmit = useCallback(async () => {
+    if (autoSubmitted.current) return
+    autoSubmitted.current = true
+    setTimeUp(true)
+    dialog.current?.close()
+    await flush()
+    try {
+      setAttempt(await api<QuizAttempt>(`/game/quiz-attempts/${Number(id)}/submit`, 'POST', {}))
+    } catch {
+      // Already submitted by the server, or offline: load whatever the server has.
+      await api<QuizAttempt>(`/game/quiz-attempts/${Number(id)}`).then(setAttempt).catch(reason => setError((reason as Error).message))
+    }
+    window.scrollTo({ top: 0 })
+  }, [flush, id])
+
+  const running = attempt?.status === 'in_progress'
+  useEffect(() => {
+    if (!running) return
+    const tick = () => {
+      const left = Math.max(0, Math.ceil((deadline.current - performance.now()) / 1000))
+      setRemaining(left)
+      if (left === 0) void autoSubmit()
+    }
+    tick()
+    const interval = window.setInterval(tick, 1000)
+    return () => window.clearInterval(interval)
+  }, [running, autoSubmit])
+
   useEffect(() => () => { void flush() }, [flush])
 
   function answer(question: QuizQuestion, value: string) {
+    if (timeUp) return
     setAnswers(current => ({ ...current, [question.id]: value }))
     pending.current.set(question.id, value)
     setSaveState('saving')
@@ -98,6 +142,9 @@ export function QuizPlayer() {
 
   if (!attempt) return error ? <Notice>{error}</Notice> : <p role="status">{t('පූරණය වෙමින්…', 'Loading…')}</p>
   if (attempt.status === 'submitted') return <QuizResult attempt={attempt} />
+  const left = remaining ?? attempt.secondsLeft
+  const clock = `${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}`
+  const urgency = left <= 60 ? 'danger' : left <= 120 ? 'warning' : ''
 
   const question = attempt.questions[index]
   const answered = attempt.questions.filter(item => (answers[item.id] ?? '').trim() !== '').length
@@ -112,6 +159,16 @@ export function QuizPlayer() {
         {saveState === 'saving' ? t('සුරකිමින්…', 'Saving…') : saveState === 'saved' ? <><Icon name="check" size={15} /> {t('සුරැකිණි', 'Saved')}</> : saveState === 'error' ? t('සුරැකීම අසාර්ථකයි', 'Not saved') : ''}
       </span>
     </PageTitle>
+    <div className={`quiz-timer ${urgency}`} role="timer" aria-label={t(`ඉතිරි කාලය ${clock}`, `Time left ${clock}`)}>
+      <Icon name="clock" size={22} />
+      <div><span className="timer-label">{t('ඉතිරි කාලය', 'Time left')}</span><strong className="timer-clock">{clock}</strong></div>
+      <div className="timer-bar" aria-hidden="true"><span style={{ width: `${left / attempt.timeLimitSeconds * 100}%` }} /></div>
+      <span className="timer-note">{timeUp
+        ? t('කාලය අවසන්! ප්‍රශ්නාවලිය භාර දෙමින්…', 'Time is up! Submitting your quiz…')
+        : t(`උපරිම මිනිත්තු ${attempt.timeLimitSeconds / 60}යි. කාලය අවසන් වූ විට ස්වයංක්‍රීයව භාර දෙනු ලැබේ.`, `${attempt.timeLimitSeconds / 60} minutes maximum. Your quiz is submitted automatically when time runs out.`)}</span>
+    </div>
+    {/* Spoken only at milestones, not every second. */}
+    <p className="sr-only" aria-live="assertive">{[300, 60, 30].includes(left) ? t(`තව ${left >= 60 ? `මිනිත්තු ${left / 60}` : `තත්පර ${left}`}ක් ඉතිරියි`, `${left >= 60 ? `${left / 60} minute${left === 60 ? '' : 's'}` : `${left} seconds`} left`) : ''}</p>
     {error && <Notice>{error}</Notice>}
     <div className="quiz-layout">
       <section className="panel quiz-card" aria-labelledby="quiz-question">
@@ -156,7 +213,7 @@ export function QuizPlayer() {
         ? t(`ප්‍රශ්න ${unanswered}කට තවම පිළිතුරු නැත. පිළිතුරු නැති ප්‍රශ්නවලට ලකුණු නොලැබේ.`, `${unanswered} question${unanswered === 1 ? ' has' : 's have'} no answer yet. Unanswered questions score zero.`)
         : t('සියලු ප්‍රශ්නවලට පිළිතුරු දී ඇත. භාර දුන් පසු පිළිතුරු වෙනස් කළ නොහැක.', 'Every question has an answer. You can’t change answers after submitting.')}</p>
       <div className="form-actions">
-        <Button disabled={submitting} onClick={() => void submit()}>{submitting ? t('භාර දෙමින්…', 'Submitting…') : t('භාර දෙන්න', 'Submit')}</Button>
+        <Button disabled={submitting || timeUp} onClick={() => void submit()}>{submitting ? t('භාර දෙමින්…', 'Submitting…') : t('භාර දෙන්න', 'Submit')}</Button>
         <Button variant="outline" disabled={submitting} onClick={() => dialog.current?.close()}>{t('ආපසු යන්න', 'Keep working')}</Button>
       </div>
     </dialog>
@@ -184,6 +241,7 @@ function QuizResult({ attempt }: { attempt: QuizAttempt }) {
       <section className={`panel result-hero ${result.passed ? 'passed' : 'failed'}`}>
         <span className={`state-chip ${result.passed ? 'completed' : 'locked'}`}><Icon name={result.passed ? 'check' : 'alert'} size={15} /> {result.passed ? t('සමත්', 'Passed') : t('තවම සමත් නැත', 'Not passed yet')}</span>
         <RewardSummary rewards={result.rewards} achievements={attempt.newAchievements} />
+        {result.timedOut && <Notice tone="info">{t('කාලය අවසන් වූ නිසා ඔබ දුන් පිළිතුරු සමඟ ප්‍රශ්නාවලිය ස්වයංක්‍රීයව භාර දෙන ලදී.', 'Time ran out, so your quiz was submitted automatically with the answers you gave.')}</Notice>}
         <p className="result-score"><strong>{Math.round(result.percentage)}%</strong><span>{t(`ලකුණු ${result.score} / ${attempt.totalMarks}`, `${result.score} of ${attempt.totalMarks} marks`)}</span></p>
         <p>{result.passed
           ? (result.nextLevel ? t(`මට්ටම ${result.nextLevel.number} දැන් විවෘතයි!`, `Level ${result.nextLevel.number} is now unlocked!`) : t('ඔබ මෙම ලෝකයේ අවසාන මට්ටම සමත් වුණා!', 'You passed the final level of this world!'))

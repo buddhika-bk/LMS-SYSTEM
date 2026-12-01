@@ -1,233 +1,758 @@
 {
- "number": 6,
- "part": 1,
- "title": "කාලය",
- "titleEn": "Time",
- "outcomes": [
-  "මාස, අවුරුදු, දශක, ශතවර්ෂ හා සහස්‍ර කාලය මනින ඒකක ලෙස හඳුනා ගැනීම",
-  "අධික අවුරුද්දක් හඳුනා ගැනීම",
-  "කාලය මනින ඒකක අතර සම්බන්ධතා හඳුනා ගැනීම",
-  "කාල ඒකක එකතු කිරීම හා අඩු කිරීම"
- ],
- "outcomesEn": [
-  "Identify months, years, decades, centuries and millenniums as units of time",
-  "Identify a leap year",
-  "Identify the relationships between units of time",
-  "Add and subtract units of time"
- ],
- "questions": [
-  {
-   "key": "g7-ch06-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "දශකයක අවුරුදු කීයක් තිබේද?",
-   "promptEn": "How many years are there in a decade?",
-   "answer": "10",
-   "explanation": "දශකය = අවුරුදු 10.",
-   "explanationEn": "1 decade = 10 years.",
-   "learningOutcome": "Know units of time"
-  },
-  {
-   "key": "g7-ch06-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "ශතවර්ෂයක අවුරුදු කීයක් තිබේද?",
-   "promptEn": "How many years are there in a century?",
-   "answer": "100",
-   "explanation": "ශතවර්ෂය = අවුරුදු 100.",
-   "explanationEn": "1 century = 100 years.",
-   "learningOutcome": "Know units of time"
-  },
-  {
-   "key": "g7-ch06-q03",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "සහස්‍රයක අවුරුදු කීයක් තිබේද?",
-   "promptEn": "How many years are there in a millennium?",
-   "answer": "1000",
-   "explanation": "සහස්‍රය = අවුරුදු 1000.",
-   "explanationEn": "1 millennium = 1000 years.",
-   "learningOutcome": "Know units of time"
-  },
-  {
-   "key": "g7-ch06-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ශතවර්ෂයක දශක කීයක් තිබේද?",
-   "promptEn": "How many decades are there in a century?",
-   "answer": "10",
-   "explanation": "අවුරුදු 100 ÷ 10 = දශක 10.",
-   "explanationEn": "100 years ÷ 10 = 10 decades.",
-   "learningOutcome": "Relate units of time"
-  },
-  {
-   "key": "g7-ch06-q05",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පහත දැක්වෙන වර්ෂ අතරින් අධික අවුරුද්දක් කුමක්ද?",
-   "promptEn": "Which of these years is a leap year?",
-   "options": [
-    "2024",
-    "2023",
-    "2022",
-    "2021"
-   ],
-   "optionsEn": [
-    "2024",
-    "2023",
-    "2022",
-    "2021"
-   ],
-   "correct": 0,
-   "explanation": "4 න් ඉතිරි නැතිව බෙදෙන වර්ෂ (ශතවර්ෂ වර්ෂ හැර) අධික අවුරුදු වේ. 2024 ÷ 4 = 506.",
-   "explanationEn": "Years divisible by 4 (other than century years) are leap years. 2024 ÷ 4 = 506.",
-   "learningOutcome": "Identify a leap year"
-  },
-  {
-   "key": "g7-ch06-q06",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "පහත දැක්වෙන ශතවර්ෂ වර්ෂ අතරින් අධික අවුරුද්දක් කුමක්ද?",
-   "promptEn": "Which of these century years is a leap year?",
-   "options": [
-    "2000",
-    "1900",
-    "1800",
-    "2100"
-   ],
-   "optionsEn": [
-    "2000",
-    "1900",
-    "1800",
-    "2100"
-   ],
-   "correct": 0,
-   "explanation": "ශතවර්ෂ වර්ෂයක් අධික අවුරුද්දක් වන්නේ එය 400 න් බෙදේ නම් පමණි. 2000 ÷ 400 = 5.",
-   "explanationEn": "A century year is a leap year only if it divides by 400. 2000 ÷ 400 = 5.",
-   "learningOutcome": "Identify a leap year"
-  },
-  {
-   "key": "g7-ch06-q07",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "1900 අධික අවුරුද්දක් විය.",
-   "promptEn": "1900 was a leap year.",
-   "correct": 1,
-   "explanation": "1900, 400 න් ඉතිරි නැතිව නොබෙදේ. එබැවින් එය අධික අවුරුද්දක් නොවේ.",
-   "explanationEn": "1900 is not divisible by 400, so it was not a leap year.",
-   "learningOutcome": "Identify a leap year"
-  },
-  {
-   "key": "g7-ch06-q08",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "අවුරුදු 2 යි මාස 5 ක් මාසවලින් කීයද?",
-   "promptEn": "How many months are there in 2 years and 5 months?",
-   "answer": "29",
-   "explanation": "2 × 12 + 5 = 24 + 5 = 29.",
-   "explanationEn": "2 × 12 + 5 = 24 + 5 = 29.",
-   "learningOutcome": "Relate units of time"
-  },
-  {
-   "key": "g7-ch06-q09",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "පැය 3 මිනිත්තු 45 හා පැය 2 මිනිත්තු 30 එකතු කළ විට මුළු කාලය මිනිත්තුවලින් කීයද?",
-   "promptEn": "Add 3 hours 45 minutes and 2 hours 30 minutes. What is the total in minutes?",
-   "answer": "375",
-   "explanation": "මිනිත්තු 45 + 30 = 75 = පැය 1 මි. 15. පැය 3 + 2 + 1 = 6. පැය 6 මි. 15 = මිනිත්තු 375.",
-   "explanationEn": "45 + 30 = 75 minutes = 1 h 15 min. 3 + 2 + 1 = 6 hours. 6 h 15 min = 375 minutes.",
-   "learningOutcome": "Add units of time"
-  },
-  {
-   "key": "g7-ch06-q10",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "පැය 5 මිනිත්තු 10 න් පැය 2 මිනිත්තු 40 අඩු කළ විට ඉතිරිය මිනිත්තුවලින් කීයද?",
-   "promptEn": "Subtract 2 hours 40 minutes from 5 hours 10 minutes. What is left in minutes?",
-   "answer": "150",
-   "explanation": "පැය 5 මි. 10 = මි. 310, පැය 2 මි. 40 = මි. 160. 310 − 160 = 150 (පැය 2 මි. 30).",
-   "explanationEn": "5 h 10 min = 310 min and 2 h 40 min = 160 min. 310 − 160 = 150 (2 h 30 min).",
-   "learningOutcome": "Subtract units of time"
-  },
-  {
-   "key": "g7-ch06-q11",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "අවුරුදු 3 මාස 8 න් අවුරුදු 1 මාස 11 අඩු කළ විට ඉතිරිය මාසවලින් කීයද?",
-   "promptEn": "Subtract 1 year 11 months from 3 years 8 months. What is left in months?",
-   "answer": "21",
-   "explanation": "44 − 23 = 21 (අවුරුදු 1 මාස 9).",
-   "explanationEn": "44 − 23 = 21 months (1 year 9 months).",
-   "learningOutcome": "Subtract units of time"
-  },
-  {
-   "key": "g7-ch06-q12",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "21 වන ශතවර්ෂය ආරම්භ වූයේ කුමන වර්ෂයේද?",
-   "promptEn": "In which year did the 21st century begin?",
-   "options": [
-    "2001",
-    "2000",
-    "2100",
-    "2010"
-   ],
-   "optionsEn": [
-    "2001",
-    "2000",
-    "2100",
-    "2010"
-   ],
-   "correct": 0,
-   "explanation": "21 වන ශතවර්ෂය 2001 සිට 2100 දක්වා වේ.",
-   "explanationEn": "The 21st century runs from 2001 to 2100.",
-   "learningOutcome": "Know centuries"
-  },
-  {
-   "key": "g7-ch06-q13",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "අධික අවුරුද්දක පෙබරවාරි මාසයේ දින 29 ක් ඇත.",
-   "promptEn": "In a leap year, February has 29 days.",
-   "correct": 0,
-   "explanation": "සාමාන්‍ය අවුරුද්දේ පෙබරවාරියට දින 28 ක් ඇති අතර අධික අවුරුද්දේ දින 29 කි.",
-   "explanationEn": "February has 28 days in a normal year and 29 in a leap year.",
-   "learningOutcome": "Identify a leap year"
-  },
-  {
-   "key": "g7-ch06-q14",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සති 3 යි දින 4 ක් දිනවලින් කීයද?",
-   "promptEn": "How many days are there in 3 weeks and 4 days?",
-   "answer": "25",
-   "explanation": "3 × 7 + 4 = 25.",
-   "explanationEn": "3 × 7 + 4 = 25.",
-   "learningOutcome": "Relate units of time"
-  },
-  {
-   "key": "g7-ch06-q15",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "1948 සිට 2028 දක්වා කාලය දශක කීයක්ද?",
-   "promptEn": "How many decades are there from 1948 to 2028?",
-   "options": [
-    "8",
-    "80",
-    "7",
-    "9"
-   ],
-   "optionsEn": [
-    "8",
-    "80",
-    "7",
-    "9"
-   ],
-   "correct": 0,
-   "explanation": "2028 − 1948 = අවුරුදු 80 = දශක 8.",
-   "explanationEn": "2028 − 1948 = 80 years = 8 decades.",
-   "learningOutcome": "Relate units of time"
-  }
- ]
+    "number": 6,
+    "part": 1,
+    "title": "කාලය",
+    "titleEn": "Time",
+    "outcomes": [
+        "මාස, අවුරුදු, දශක, ශතවර්ෂ හා සහස්‍ර කාලය මනින ඒකක ලෙස හඳුනා ගැනීම",
+        "අධික අවුරුද්දක් හඳුනා ගැනීම",
+        "කාලය මනින ඒකක අතර සම්බන්ධතා හඳුනා ගැනීම",
+        "කාල ඒකක එකතු කිරීම හා අඩු කිරීම"
+    ],
+    "outcomesEn": [
+        "Identify months, years, decades, centuries and millenniums as units of time",
+        "Identify a leap year",
+        "Identify the relationships between units of time",
+        "Add and subtract units of time"
+    ],
+    "questions": [
+        {
+            "key": "g7-ch06-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "දශකයක අවුරුදු කීයක් තිබේද?",
+            "promptEn": "How many years are there in a decade?",
+            "answer": "10",
+            "explanation": "දශකය = අවුරුදු 10.",
+            "explanationEn": "1 decade = 10 years.",
+            "learningOutcome": "Know units of time"
+        },
+        {
+            "key": "g7-ch06-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "ශතවර්ෂයක අවුරුදු කීයක් තිබේද?",
+            "promptEn": "How many years are there in a century?",
+            "answer": "100",
+            "explanation": "ශතවර්ෂය = අවුරුදු 100.",
+            "explanationEn": "1 century = 100 years.",
+            "learningOutcome": "Know units of time"
+        },
+        {
+            "key": "g7-ch06-q03",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "සහස්‍රයක අවුරුදු කීයක් තිබේද?",
+            "promptEn": "How many years are there in a millennium?",
+            "answer": "1000",
+            "explanation": "සහස්‍රය = අවුරුදු 1000.",
+            "explanationEn": "1 millennium = 1000 years.",
+            "learningOutcome": "Know units of time"
+        },
+        {
+            "key": "g7-ch06-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ශතවර්ෂයක දශක කීයක් තිබේද?",
+            "promptEn": "How many decades are there in a century?",
+            "answer": "10",
+            "explanation": "අවුරුදු 100 ÷ 10 = දශක 10.",
+            "explanationEn": "100 years ÷ 10 = 10 decades.",
+            "learningOutcome": "Relate units of time"
+        },
+        {
+            "key": "g7-ch06-q05",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පහත දැක්වෙන වර්ෂ අතරින් අධික අවුරුද්දක් කුමක්ද?",
+            "promptEn": "Which of these years is a leap year?",
+            "options": [
+                "2024",
+                "2023",
+                "2022",
+                "2021"
+            ],
+            "optionsEn": [
+                "2024",
+                "2023",
+                "2022",
+                "2021"
+            ],
+            "correct": 0,
+            "explanation": "4 න් ඉතිරි නැතිව බෙදෙන වර්ෂ (ශතවර්ෂ වර්ෂ හැර) අධික අවුරුදු වේ. 2024 ÷ 4 = 506.",
+            "explanationEn": "Years divisible by 4 (other than century years) are leap years. 2024 ÷ 4 = 506.",
+            "learningOutcome": "Identify a leap year"
+        },
+        {
+            "key": "g7-ch06-q06",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "පහත දැක්වෙන ශතවර්ෂ වර්ෂ අතරින් අධික අවුරුද්දක් කුමක්ද?",
+            "promptEn": "Which of these century years is a leap year?",
+            "options": [
+                "2000",
+                "1900",
+                "1800",
+                "2100"
+            ],
+            "optionsEn": [
+                "2000",
+                "1900",
+                "1800",
+                "2100"
+            ],
+            "correct": 0,
+            "explanation": "ශතවර්ෂ වර්ෂයක් අධික අවුරුද්දක් වන්නේ එය 400 න් බෙදේ නම් පමණි. 2000 ÷ 400 = 5.",
+            "explanationEn": "A century year is a leap year only if it divides by 400. 2000 ÷ 400 = 5.",
+            "learningOutcome": "Identify a leap year"
+        },
+        {
+            "key": "g7-ch06-q07",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "1900 අධික අවුරුද්දක් විය.",
+            "promptEn": "1900 was a leap year.",
+            "correct": 1,
+            "explanation": "1900, 400 න් ඉතිරි නැතිව නොබෙදේ. එබැවින් එය අධික අවුරුද්දක් නොවේ.",
+            "explanationEn": "1900 is not divisible by 400, so it was not a leap year.",
+            "learningOutcome": "Identify a leap year"
+        },
+        {
+            "key": "g7-ch06-q08",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "අවුරුදු 2 යි මාස 5 ක් මාසවලින් කීයද?",
+            "promptEn": "How many months are there in 2 years and 5 months?",
+            "answer": "29",
+            "explanation": "2 × 12 + 5 = 24 + 5 = 29.",
+            "explanationEn": "2 × 12 + 5 = 24 + 5 = 29.",
+            "learningOutcome": "Relate units of time"
+        },
+        {
+            "key": "g7-ch06-q09",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "පැය 3 මිනිත්තු 45 හා පැය 2 මිනිත්තු 30 එකතු කළ විට මුළු කාලය මිනිත්තුවලින් කීයද?",
+            "promptEn": "Add 3 hours 45 minutes and 2 hours 30 minutes. What is the total in minutes?",
+            "answer": "375",
+            "explanation": "මිනිත්තු 45 + 30 = 75 = පැය 1 මි. 15. පැය 3 + 2 + 1 = 6. පැය 6 මි. 15 = මිනිත්තු 375.",
+            "explanationEn": "45 + 30 = 75 minutes = 1 h 15 min. 3 + 2 + 1 = 6 hours. 6 h 15 min = 375 minutes.",
+            "learningOutcome": "Add units of time"
+        },
+        {
+            "key": "g7-ch06-q10",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "පැය 5 මිනිත්තු 10 න් පැය 2 මිනිත්තු 40 අඩු කළ විට ඉතිරිය මිනිත්තුවලින් කීයද?",
+            "promptEn": "Subtract 2 hours 40 minutes from 5 hours 10 minutes. What is left in minutes?",
+            "answer": "150",
+            "explanation": "පැය 5 මි. 10 = මි. 310, පැය 2 මි. 40 = මි. 160. 310 − 160 = 150 (පැය 2 මි. 30).",
+            "explanationEn": "5 h 10 min = 310 min and 2 h 40 min = 160 min. 310 − 160 = 150 (2 h 30 min).",
+            "learningOutcome": "Subtract units of time"
+        },
+        {
+            "key": "g7-ch06-q11",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "අවුරුදු 3 මාස 8 න් අවුරුදු 1 මාස 11 අඩු කළ විට ඉතිරිය මාසවලින් කීයද?",
+            "promptEn": "Subtract 1 year 11 months from 3 years 8 months. What is left in months?",
+            "answer": "21",
+            "explanation": "44 − 23 = 21 (අවුරුදු 1 මාස 9).",
+            "explanationEn": "44 − 23 = 21 months (1 year 9 months).",
+            "learningOutcome": "Subtract units of time"
+        },
+        {
+            "key": "g7-ch06-q12",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "21 වන ශතවර්ෂය ආරම්භ වූයේ කුමන වර්ෂයේද?",
+            "promptEn": "In which year did the 21st century begin?",
+            "options": [
+                "2001",
+                "2000",
+                "2100",
+                "2010"
+            ],
+            "optionsEn": [
+                "2001",
+                "2000",
+                "2100",
+                "2010"
+            ],
+            "correct": 0,
+            "explanation": "21 වන ශතවර්ෂය 2001 සිට 2100 දක්වා වේ.",
+            "explanationEn": "The 21st century runs from 2001 to 2100.",
+            "learningOutcome": "Know centuries"
+        },
+        {
+            "key": "g7-ch06-q13",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "අධික අවුරුද්දක පෙබරවාරි මාසයේ දින 29 ක් ඇත.",
+            "promptEn": "In a leap year, February has 29 days.",
+            "correct": 0,
+            "explanation": "සාමාන්‍ය අවුරුද්දේ පෙබරවාරියට දින 28 ක් ඇති අතර අධික අවුරුද්දේ දින 29 කි.",
+            "explanationEn": "February has 28 days in a normal year and 29 in a leap year.",
+            "learningOutcome": "Identify a leap year"
+        },
+        {
+            "key": "g7-ch06-q14",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සති 3 යි දින 4 ක් දිනවලින් කීයද?",
+            "promptEn": "How many days are there in 3 weeks and 4 days?",
+            "answer": "25",
+            "explanation": "3 × 7 + 4 = 25.",
+            "explanationEn": "3 × 7 + 4 = 25.",
+            "learningOutcome": "Relate units of time"
+        },
+        {
+            "key": "g7-ch06-q15",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "1948 සිට 2028 දක්වා කාලය දශක කීයක්ද?",
+            "promptEn": "How many decades are there from 1948 to 2028?",
+            "options": [
+                "8",
+                "80",
+                "7",
+                "9"
+            ],
+            "optionsEn": [
+                "8",
+                "80",
+                "7",
+                "9"
+            ],
+            "correct": 0,
+            "explanation": "2028 − 1948 = අවුරුදු 80 = දශක 8.",
+            "explanationEn": "2028 − 1948 = 80 years = 8 decades.",
+            "learningOutcome": "Relate units of time"
+        },
+        {
+            "key": "g7-ch06-g001",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 h 15 min + 2 h 40 min",
+            "promptEn": "5 h 15 min + 2 h 40 min",
+            "options": [
+                "7 h 55 min",
+                "8 h 55 min",
+                "8 h 5 min",
+                "7 h 40 min"
+            ],
+            "optionsEn": [
+                "7 h 55 min",
+                "8 h 55 min",
+                "8 h 5 min",
+                "7 h 40 min"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7 h 55 min",
+            "explanationEn": "Correct answer: 7 h 55 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g7-ch06-g002",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 h 30 min + 2 h 45 min",
+            "promptEn": "1 h 30 min + 2 h 45 min",
+            "options": [
+                "4 h 15 min",
+                "4 h 0 min",
+                "4 h 25 min",
+                "5 h 15 min"
+            ],
+            "optionsEn": [
+                "4 h 15 min",
+                "4 h 0 min",
+                "4 h 25 min",
+                "5 h 15 min"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4 h 15 min",
+            "explanationEn": "Correct answer: 4 h 15 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g7-ch06-g003",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 h 25 min = ? min",
+            "promptEn": "4 h 25 min = ? min",
+            "options": [
+                "275 min",
+                "266 min",
+                "265 min",
+                "263 min"
+            ],
+            "optionsEn": [
+                "275 min",
+                "266 min",
+                "265 min",
+                "263 min"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 265 min",
+            "explanationEn": "Correct answer: 265 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g7-ch06-g004",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 h 40 min = ? min",
+            "promptEn": "5 h 40 min = ? min",
+            "options": [
+                "340 min",
+                "350 min",
+                "341 min",
+                "338 min"
+            ],
+            "optionsEn": [
+                "340 min",
+                "350 min",
+                "341 min",
+                "338 min"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 340 min",
+            "explanationEn": "Correct answer: 340 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g7-ch06-g005",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 h 50 min = ? min",
+            "promptEn": "4 h 50 min = ? min",
+            "options": [
+                "291 min",
+                "300 min",
+                "290 min",
+                "288 min"
+            ],
+            "optionsEn": [
+                "291 min",
+                "300 min",
+                "290 min",
+                "288 min"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 290 min",
+            "explanationEn": "Correct answer: 290 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g7-ch06-g006",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 h 35 min + 2 h 35 min",
+            "promptEn": "3 h 35 min + 2 h 35 min",
+            "options": [
+                "6 h 10 min",
+                "6 h 20 min",
+                "5 h 55 min",
+                "7 h 10 min"
+            ],
+            "optionsEn": [
+                "6 h 10 min",
+                "6 h 20 min",
+                "5 h 55 min",
+                "7 h 10 min"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 6 h 10 min",
+            "explanationEn": "Correct answer: 6 h 10 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g7-ch06-g007",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 h 40 min = ? min",
+            "promptEn": "3 h 40 min = ? min",
+            "options": [
+                "218 min",
+                "220 min",
+                "221 min",
+                "230 min"
+            ],
+            "optionsEn": [
+                "218 min",
+                "220 min",
+                "221 min",
+                "230 min"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 220 min",
+            "explanationEn": "Correct answer: 220 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g7-ch06-g008",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 h 55 min = ? min",
+            "promptEn": "2 h 55 min = ? min",
+            "options": [
+                "185 min",
+                "176 min",
+                "173 min",
+                "175 min"
+            ],
+            "optionsEn": [
+                "185 min",
+                "176 min",
+                "173 min",
+                "175 min"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 175 min",
+            "explanationEn": "Correct answer: 175 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g7-ch06-g009",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 h 40 min + 1 h 25 min",
+            "promptEn": "1 h 40 min + 1 h 25 min",
+            "options": [
+                "3 h 15 min",
+                "4 h 5 min",
+                "3 h 5 min",
+                "2 h 50 min"
+            ],
+            "optionsEn": [
+                "3 h 15 min",
+                "4 h 5 min",
+                "3 h 5 min",
+                "2 h 50 min"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3 h 5 min",
+            "explanationEn": "Correct answer: 3 h 5 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g7-ch06-g010",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "14:35 = ?",
+            "promptEn": "14:35 in 12-hour time?",
+            "options": [
+                "12:35 p.m.",
+                "2:35 a.m.",
+                "2:35 p.m.",
+                "4:35 p.m."
+            ],
+            "optionsEn": [
+                "12:35 p.m.",
+                "2:35 a.m.",
+                "2:35 p.m.",
+                "4:35 p.m."
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2:35 p.m.",
+            "explanationEn": "Correct answer: 2:35 p.m.",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g7-ch06-g011",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 h 30 min + 2 h 35 min",
+            "promptEn": "2 h 30 min + 2 h 35 min",
+            "options": [
+                "6 h 5 min",
+                "5 h 5 min",
+                "5 h 15 min",
+                "4 h 50 min"
+            ],
+            "optionsEn": [
+                "6 h 5 min",
+                "5 h 5 min",
+                "5 h 15 min",
+                "4 h 50 min"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5 h 5 min",
+            "explanationEn": "Correct answer: 5 h 5 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g7-ch06-g012",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 h 30 min + 1 h 5 min",
+            "promptEn": "3 h 30 min + 1 h 5 min",
+            "options": [
+                "4 h 45 min",
+                "4 h 20 min",
+                "5 h 35 min",
+                "4 h 35 min"
+            ],
+            "optionsEn": [
+                "4 h 45 min",
+                "4 h 20 min",
+                "5 h 35 min",
+                "4 h 35 min"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4 h 35 min",
+            "explanationEn": "Correct answer: 4 h 35 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g7-ch06-g013",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 h 45 min + 2 h 25 min",
+            "promptEn": "4 h 45 min + 2 h 25 min",
+            "options": [
+                "7 h 20 min",
+                "6 h 55 min",
+                "8 h 10 min",
+                "7 h 10 min"
+            ],
+            "optionsEn": [
+                "7 h 20 min",
+                "6 h 55 min",
+                "8 h 10 min",
+                "7 h 10 min"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7 h 10 min",
+            "explanationEn": "Correct answer: 7 h 10 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g7-ch06-g014",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 h 40 min + 3 h 40 min",
+            "promptEn": "2 h 40 min + 3 h 40 min",
+            "options": [
+                "6 h 30 min",
+                "7 h 20 min",
+                "6 h 5 min",
+                "6 h 20 min"
+            ],
+            "optionsEn": [
+                "6 h 30 min",
+                "7 h 20 min",
+                "6 h 5 min",
+                "6 h 20 min"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6 h 20 min",
+            "explanationEn": "Correct answer: 6 h 20 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g7-ch06-g015",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 h 45 min + 1 h 10 min",
+            "promptEn": "3 h 45 min + 1 h 10 min",
+            "options": [
+                "5 h 55 min",
+                "5 h 5 min",
+                "4 h 40 min",
+                "4 h 55 min"
+            ],
+            "optionsEn": [
+                "5 h 55 min",
+                "5 h 5 min",
+                "4 h 40 min",
+                "4 h 55 min"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4 h 55 min",
+            "explanationEn": "Correct answer: 4 h 55 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g7-ch06-g016",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 h 5 min = ? min",
+            "promptEn": "3 h 5 min = ? min",
+            "options": [
+                "186 min",
+                "183 min",
+                "185 min",
+                "195 min"
+            ],
+            "optionsEn": [
+                "186 min",
+                "183 min",
+                "185 min",
+                "195 min"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 185 min",
+            "explanationEn": "Correct answer: 185 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g7-ch06-g017",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 h 30 min + 1 h 15 min",
+            "promptEn": "4 h 30 min + 1 h 15 min",
+            "options": [
+                "6 h 45 min",
+                "5 h 45 min",
+                "5 h 30 min",
+                "5 h 55 min"
+            ],
+            "optionsEn": [
+                "6 h 45 min",
+                "5 h 45 min",
+                "5 h 30 min",
+                "5 h 55 min"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5 h 45 min",
+            "explanationEn": "Correct answer: 5 h 45 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g7-ch06-g018",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 h 35 min + 3 h 45 min",
+            "promptEn": "5 h 35 min + 3 h 45 min",
+            "options": [
+                "9 h 5 min",
+                "9 h 30 min",
+                "9 h 20 min",
+                "10 h 20 min"
+            ],
+            "optionsEn": [
+                "9 h 5 min",
+                "9 h 30 min",
+                "9 h 20 min",
+                "10 h 20 min"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9 h 20 min",
+            "explanationEn": "Correct answer: 9 h 20 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g7-ch06-g019",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 h 10 min + 2 h 20 min",
+            "promptEn": "5 h 10 min + 2 h 20 min",
+            "options": [
+                "7 h 40 min",
+                "7 h 30 min",
+                "7 h 15 min",
+                "8 h 30 min"
+            ],
+            "optionsEn": [
+                "7 h 40 min",
+                "7 h 30 min",
+                "7 h 15 min",
+                "8 h 30 min"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 7 h 30 min",
+            "explanationEn": "Correct answer: 7 h 30 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g7-ch06-g020",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 h 15 min + 1 h 5 min",
+            "promptEn": "2 h 15 min + 1 h 5 min",
+            "options": [
+                "4 h 20 min",
+                "3 h 30 min",
+                "3 h 20 min",
+                "3 h 5 min"
+            ],
+            "optionsEn": [
+                "4 h 20 min",
+                "3 h 30 min",
+                "3 h 20 min",
+                "3 h 5 min"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3 h 20 min",
+            "explanationEn": "Correct answer: 3 h 20 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g7-ch06-g021",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 h 30 min + 2 h 15 min",
+            "promptEn": "4 h 30 min + 2 h 15 min",
+            "options": [
+                "7 h 45 min",
+                "6 h 45 min",
+                "6 h 55 min",
+                "6 h 30 min"
+            ],
+            "optionsEn": [
+                "7 h 45 min",
+                "6 h 45 min",
+                "6 h 55 min",
+                "6 h 30 min"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6 h 45 min",
+            "explanationEn": "Correct answer: 6 h 45 min",
+            "learningOutcome": "Time: practice (time)"
+        }
+    ]
 }

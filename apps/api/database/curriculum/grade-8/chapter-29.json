@@ -1,243 +1,768 @@
 {
- "number": 29,
- "part": 2,
- "title": "සම්භාවිතාව",
- "titleEn": "Probability",
- "outcomes": [
-  "සසම්භාවී පරීක්ෂණයක ප්‍රතිඵලයක සාර්ථකත්ව භාගය හඳුනා ගැනීම",
-  "සිද්ධියක පරීක්ෂණාත්මක සම්භාවිතාව හඳුනා ගැනීම",
-  "සිද්ධියක න්‍යායික සම්භාවිතාව හඳුනා ගැනීම"
- ],
- "outcomesEn": [
-  "Identify the fraction of success of an outcome of a random experiment",
-  "Identify the experimental probability of an event",
-  "Identify the theoretical probability of an event"
- ],
- "questions": [
-  {
-   "key": "g8-ch29-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "කාසියක් උඩ දැමූ විට සිරස ලැබීමේ න්‍යායික සම්භාවිතාව කීයද?",
-   "promptEn": "What is the theoretical probability of getting heads when a coin is tossed?",
-   "answer": "1/2",
-   "explanation": "ප්‍රතිඵල 2 න් 1 ක්: 1/2.",
-   "explanationEn": "1 of 2 equally likely outcomes: 1/2.",
-   "learningOutcome": "Find theoretical probability"
-  },
-  {
-   "key": "g8-ch29-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "දාදු කැටයක් දැමූ විට 3 ලැබීමේ න්‍යායික සම්භාවිතාව කීයද?",
-   "promptEn": "What is the theoretical probability of rolling a 3 on a die?",
-   "answer": "1/6",
-   "explanation": "ප්‍රතිඵල 6 න් 1 ක්: 1/6.",
-   "explanationEn": "1 of 6 outcomes: 1/6.",
-   "learningOutcome": "Find theoretical probability"
-  },
-  {
-   "key": "g8-ch29-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "දාදු කැටයක් දැමූ විට ඉරට්ටේ සංඛ්‍යාවක් ලැබීමේ සම්භාවිතාව කීයද?",
-   "promptEn": "What is the probability of rolling an even number on a die?",
-   "answer": "1/2",
-   "explanation": "2, 4, 6 → 3/6 = 1/2.",
-   "explanationEn": "2, 4, 6 gives 3/6 = 1/2.",
-   "learningOutcome": "Find theoretical probability"
-  },
-  {
-   "key": "g8-ch29-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "රතු බෝල 3 ක් හා නිල් බෝල 5 ක් ඇති මල්ලකින් නොබලා බෝලයක් ගත් විට රතු බෝලයක් ලැබීමේ සම්භාවිතාව කීයද?",
-   "promptEn": "A bag holds 3 red and 5 blue balls. What is the probability of picking a red ball without looking?",
-   "answer": "3/8",
-   "explanation": "රතු 3, මුළු 8: 3/8.",
-   "explanationEn": "3 red out of 8: 3/8.",
-   "learningOutcome": "Find theoretical probability"
-  },
-  {
-   "key": "g8-ch29-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "කාසියක් 50 වරක් උඩ දැමූ විට සිරස 23 වරක් ලැබුණි. සිරස ලැබීමේ පරීක්ෂණාත්මක සම්භාවිතාව කීයද?",
-   "promptEn": "A coin was tossed 50 times and gave heads 23 times. What is the experimental probability of heads?",
-   "answer": "23/50",
-   "explanation": "සිරස වාර 23 ÷ මුළු වාර 50 = 23/50.",
-   "explanationEn": "23 heads ÷ 50 tosses = 23/50.",
-   "learningOutcome": "Find experimental probability"
-  },
-  {
-   "key": "g8-ch29-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "දාදු කැටයක් 60 වරක් දැමූ විට 6 ලැබුණේ 12 වරකි. 6 ලැබීමේ පරීක්ෂණාත්මක සම්භාවිතාව සරලම ආකාරයෙන් කීයද?",
-   "promptEn": "A die was rolled 60 times and showed 6 twelve times. What is the experimental probability of a 6, in simplest form?",
-   "answer": "1/5",
-   "explanation": "12/60 = 1/5.",
-   "explanationEn": "12/60 = 1/5.",
-   "learningOutcome": "Find experimental probability"
-  },
-  {
-   "key": "g8-ch29-q07",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "නියත වශයෙන්ම සිදුවන සිද්ධියක සම්භාවිතාව කීයද?",
-   "promptEn": "What is the probability of an event that is certain to happen?",
-   "options": [
-    "1",
-    "0",
-    "1/2",
-    "100"
-   ],
-   "optionsEn": [
-    "1",
-    "0",
-    "1/2",
-    "100"
-   ],
-   "correct": 0,
-   "explanation": "නියත සිද්ධියක සම්භාවිතාව 1, සිදුවිය නොහැකි සිද්ධියක 0.",
-   "explanationEn": "A certain event has probability 1; an impossible one has 0.",
-   "learningOutcome": "Understand probability"
-  },
-  {
-   "key": "g8-ch29-q08",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "දාදු කැටයක් දැමූ විට 7 ලැබීමේ සම්භාවිතාව කීයද?",
-   "promptEn": "What is the probability of rolling a 7 on a normal die?",
-   "options": [
-    "0",
-    "1/7",
-    "1/6",
-    "1"
-   ],
-   "optionsEn": [
-    "0",
-    "1/7",
-    "1/6",
-    "1"
-   ],
-   "correct": 0,
-   "explanation": "දාදු කැටයේ 7 නැති නිසා එය සිදුවිය නොහැක.",
-   "explanationEn": "There is no 7 on a die, so it is impossible.",
-   "learningOutcome": "Understand probability"
-  },
-  {
-   "key": "g8-ch29-q09",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "සම්භාවිතාවක අගය 0 හා 1 අතර (දෙකම ඇතුළුව) පිහිටයි.",
-   "promptEn": "A probability lies between 0 and 1 inclusive.",
-   "correct": 0,
-   "explanation": "0 = සිදුවිය නොහැකි, 1 = නියත.",
-   "explanationEn": "0 means impossible and 1 means certain.",
-   "learningOutcome": "Understand probability"
-  },
-  {
-   "key": "g8-ch29-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "කාසියක් 10 වරක් උඩ දැමූ විට සෑම විටම සිරස හරියටම 5 වරක් ලැබේ.",
-   "promptEn": "Tossing a coin 10 times always gives exactly 5 heads.",
-   "correct": 1,
-   "explanation": "න්‍යායික සම්භාවිතාව 1/2 වුවද, පරීක්ෂණාත්මක ප්‍රතිඵල වෙනස් විය හැක.",
-   "explanationEn": "The theoretical probability is 1/2, but actual results vary.",
-   "learningOutcome": "Compare experimental and theoretical probability"
-  },
-  {
-   "key": "g8-ch29-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "1 සිට 10 දක්වා අංක ලියූ කාඩ්පත් 10 කින් එකක් ගත් විට 3 හි ගුණාකාරයක් ලැබීමේ සම්භාවිතාව කීයද?",
-   "promptEn": "A card is picked from cards numbered 1 to 10. What is the probability of a multiple of 3?",
-   "options": [
-    "3/10",
-    "1/3",
-    "3/7",
-    "1/10"
-   ],
-   "optionsEn": [
-    "3/10",
-    "1/3",
-    "3/7",
-    "1/10"
-   ],
-   "correct": 0,
-   "explanation": "3, 6, 9 → 3/10.",
-   "explanationEn": "3, 6 and 9 give 3/10.",
-   "learningOutcome": "Find theoretical probability"
-  },
-  {
-   "key": "g8-ch29-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "කාසියක් ඉතා විශාල වාර ගණනක් උඩ දැමූ විට සිරස ලැබීමේ පරීක්ෂණාත්මක සම්භාවිතාව කුමන අගයකට ළං වේද?",
-   "promptEn": "If a coin is tossed a very large number of times, the experimental probability of heads gets close to which value?",
-   "options": [
-    "1/2",
-    "0",
-    "1",
-    "1/4"
-   ],
-   "optionsEn": [
-    "1/2",
-    "0",
-    "1",
-    "1/4"
-   ],
-   "correct": 0,
-   "explanation": "පරීක්ෂණ වාර වැඩි වන විට පරීක්ෂණාත්මක සම්භාවිතාව න්‍යායික සම්භාවිතාවට ළං වේ.",
-   "explanationEn": "With more trials, experimental probability approaches the theoretical value.",
-   "learningOutcome": "Compare experimental and theoretical probability"
-  },
-  {
-   "key": "g8-ch29-q13",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "දාදු කැටයක් දැමූ විට 4 ට වඩා විශාල සංඛ්‍යාවක් ලැබීමේ සම්භාවිතාව සරලම ආකාරයෙන් කීයද?",
-   "promptEn": "What is the probability, in simplest form, of rolling a number greater than 4 on a die?",
-   "answer": "1/3",
-   "explanation": "5, 6 → 2/6 = 1/3.",
-   "explanationEn": "5 and 6 give 2/6 = 1/3.",
-   "learningOutcome": "Find theoretical probability"
-  },
-  {
-   "key": "g8-ch29-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "සිද්ධියක් සිදුවීමේ සම්භාවිතාව 2/5 නම් එය සිදු නොවීමේ සම්භාවිතාව 3/5 වේ.",
-   "promptEn": "If the probability of an event is 2/5, the probability that it does not happen is 3/5.",
-   "correct": 0,
-   "explanation": "1 − 2/5 = 3/5.",
-   "explanationEn": "1 − 2/5 = 3/5.",
-   "learningOutcome": "Understand probability"
-  },
-  {
-   "key": "g8-ch29-q15",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "සතියේ දින 7 න් අහඹු ලෙස දිනයක් තෝරා ගත් විට එය සති අන්තයේ දිනයක් (සෙනසුරාදා හෝ ඉරිදා) වීමේ සම්භාවිතාව කීයද?",
-   "promptEn": "A day of the week is chosen at random. What is the probability it is a weekend day (Saturday or Sunday)?",
-   "options": [
-    "2/7",
-    "1/7",
-    "5/7",
-    "1/2"
-   ],
-   "optionsEn": [
-    "2/7",
-    "1/7",
-    "5/7",
-    "1/2"
-   ],
-   "correct": 0,
-   "explanation": "දින 7 න් 2 ක්: 2/7.",
-   "explanationEn": "2 of 7 days: 2/7.",
-   "learningOutcome": "Find theoretical probability"
-  }
- ]
+    "number": 29,
+    "part": 2,
+    "title": "සම්භාවිතාව",
+    "titleEn": "Probability",
+    "outcomes": [
+        "සසම්භාවී පරීක්ෂණයක ප්‍රතිඵලයක සාර්ථකත්ව භාගය හඳුනා ගැනීම",
+        "සිද්ධියක පරීක්ෂණාත්මක සම්භාවිතාව හඳුනා ගැනීම",
+        "සිද්ධියක න්‍යායික සම්භාවිතාව හඳුනා ගැනීම"
+    ],
+    "outcomesEn": [
+        "Identify the fraction of success of an outcome of a random experiment",
+        "Identify the experimental probability of an event",
+        "Identify the theoretical probability of an event"
+    ],
+    "questions": [
+        {
+            "key": "g8-ch29-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "කාසියක් උඩ දැමූ විට සිරස ලැබීමේ න්‍යායික සම්භාවිතාව කීයද?",
+            "promptEn": "What is the theoretical probability of getting heads when a coin is tossed?",
+            "answer": "1/2",
+            "explanation": "ප්‍රතිඵල 2 න් 1 ක්: 1/2.",
+            "explanationEn": "1 of 2 equally likely outcomes: 1/2.",
+            "learningOutcome": "Find theoretical probability"
+        },
+        {
+            "key": "g8-ch29-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "දාදු කැටයක් දැමූ විට 3 ලැබීමේ න්‍යායික සම්භාවිතාව කීයද?",
+            "promptEn": "What is the theoretical probability of rolling a 3 on a die?",
+            "answer": "1/6",
+            "explanation": "ප්‍රතිඵල 6 න් 1 ක්: 1/6.",
+            "explanationEn": "1 of 6 outcomes: 1/6.",
+            "learningOutcome": "Find theoretical probability"
+        },
+        {
+            "key": "g8-ch29-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක් දැමූ විට ඉරට්ටේ සංඛ්‍යාවක් ලැබීමේ සම්භාවිතාව කීයද?",
+            "promptEn": "What is the probability of rolling an even number on a die?",
+            "answer": "1/2",
+            "explanation": "2, 4, 6 → 3/6 = 1/2.",
+            "explanationEn": "2, 4, 6 gives 3/6 = 1/2.",
+            "learningOutcome": "Find theoretical probability"
+        },
+        {
+            "key": "g8-ch29-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "රතු බෝල 3 ක් හා නිල් බෝල 5 ක් ඇති මල්ලකින් නොබලා බෝලයක් ගත් විට රතු බෝලයක් ලැබීමේ සම්භාවිතාව කීයද?",
+            "promptEn": "A bag holds 3 red and 5 blue balls. What is the probability of picking a red ball without looking?",
+            "answer": "3/8",
+            "explanation": "රතු 3, මුළු 8: 3/8.",
+            "explanationEn": "3 red out of 8: 3/8.",
+            "learningOutcome": "Find theoretical probability"
+        },
+        {
+            "key": "g8-ch29-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "කාසියක් 50 වරක් උඩ දැමූ විට සිරස 23 වරක් ලැබුණි. සිරස ලැබීමේ පරීක්ෂණාත්මක සම්භාවිතාව කීයද?",
+            "promptEn": "A coin was tossed 50 times and gave heads 23 times. What is the experimental probability of heads?",
+            "answer": "23/50",
+            "explanation": "සිරස වාර 23 ÷ මුළු වාර 50 = 23/50.",
+            "explanationEn": "23 heads ÷ 50 tosses = 23/50.",
+            "learningOutcome": "Find experimental probability"
+        },
+        {
+            "key": "g8-ch29-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "දාදු කැටයක් 60 වරක් දැමූ විට 6 ලැබුණේ 12 වරකි. 6 ලැබීමේ පරීක්ෂණාත්මක සම්භාවිතාව සරලම ආකාරයෙන් කීයද?",
+            "promptEn": "A die was rolled 60 times and showed 6 twelve times. What is the experimental probability of a 6, in simplest form?",
+            "answer": "1/5",
+            "explanation": "12/60 = 1/5.",
+            "explanationEn": "12/60 = 1/5.",
+            "learningOutcome": "Find experimental probability"
+        },
+        {
+            "key": "g8-ch29-q07",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "නියත වශයෙන්ම සිදුවන සිද්ධියක සම්භාවිතාව කීයද?",
+            "promptEn": "What is the probability of an event that is certain to happen?",
+            "options": [
+                "1",
+                "0",
+                "1/2",
+                "100"
+            ],
+            "optionsEn": [
+                "1",
+                "0",
+                "1/2",
+                "100"
+            ],
+            "correct": 0,
+            "explanation": "නියත සිද්ධියක සම්භාවිතාව 1, සිදුවිය නොහැකි සිද්ධියක 0.",
+            "explanationEn": "A certain event has probability 1; an impossible one has 0.",
+            "learningOutcome": "Understand probability"
+        },
+        {
+            "key": "g8-ch29-q08",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "දාදු කැටයක් දැමූ විට 7 ලැබීමේ සම්භාවිතාව කීයද?",
+            "promptEn": "What is the probability of rolling a 7 on a normal die?",
+            "options": [
+                "0",
+                "1/7",
+                "1/6",
+                "1"
+            ],
+            "optionsEn": [
+                "0",
+                "1/7",
+                "1/6",
+                "1"
+            ],
+            "correct": 0,
+            "explanation": "දාදු කැටයේ 7 නැති නිසා එය සිදුවිය නොහැක.",
+            "explanationEn": "There is no 7 on a die, so it is impossible.",
+            "learningOutcome": "Understand probability"
+        },
+        {
+            "key": "g8-ch29-q09",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "සම්භාවිතාවක අගය 0 හා 1 අතර (දෙකම ඇතුළුව) පිහිටයි.",
+            "promptEn": "A probability lies between 0 and 1 inclusive.",
+            "correct": 0,
+            "explanation": "0 = සිදුවිය නොහැකි, 1 = නියත.",
+            "explanationEn": "0 means impossible and 1 means certain.",
+            "learningOutcome": "Understand probability"
+        },
+        {
+            "key": "g8-ch29-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "කාසියක් 10 වරක් උඩ දැමූ විට සෑම විටම සිරස හරියටම 5 වරක් ලැබේ.",
+            "promptEn": "Tossing a coin 10 times always gives exactly 5 heads.",
+            "correct": 1,
+            "explanation": "න්‍යායික සම්භාවිතාව 1/2 වුවද, පරීක්ෂණාත්මක ප්‍රතිඵල වෙනස් විය හැක.",
+            "explanationEn": "The theoretical probability is 1/2, but actual results vary.",
+            "learningOutcome": "Compare experimental and theoretical probability"
+        },
+        {
+            "key": "g8-ch29-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 සිට 10 දක්වා අංක ලියූ කාඩ්පත් 10 කින් එකක් ගත් විට 3 හි ගුණාකාරයක් ලැබීමේ සම්භාවිතාව කීයද?",
+            "promptEn": "A card is picked from cards numbered 1 to 10. What is the probability of a multiple of 3?",
+            "options": [
+                "3/10",
+                "1/3",
+                "3/7",
+                "1/10"
+            ],
+            "optionsEn": [
+                "3/10",
+                "1/3",
+                "3/7",
+                "1/10"
+            ],
+            "correct": 0,
+            "explanation": "3, 6, 9 → 3/10.",
+            "explanationEn": "3, 6 and 9 give 3/10.",
+            "learningOutcome": "Find theoretical probability"
+        },
+        {
+            "key": "g8-ch29-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "කාසියක් ඉතා විශාල වාර ගණනක් උඩ දැමූ විට සිරස ලැබීමේ පරීක්ෂණාත්මක සම්භාවිතාව කුමන අගයකට ළං වේද?",
+            "promptEn": "If a coin is tossed a very large number of times, the experimental probability of heads gets close to which value?",
+            "options": [
+                "1/2",
+                "0",
+                "1",
+                "1/4"
+            ],
+            "optionsEn": [
+                "1/2",
+                "0",
+                "1",
+                "1/4"
+            ],
+            "correct": 0,
+            "explanation": "පරීක්ෂණ වාර වැඩි වන විට පරීක්ෂණාත්මක සම්භාවිතාව න්‍යායික සම්භාවිතාවට ළං වේ.",
+            "explanationEn": "With more trials, experimental probability approaches the theoretical value.",
+            "learningOutcome": "Compare experimental and theoretical probability"
+        },
+        {
+            "key": "g8-ch29-q13",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "දාදු කැටයක් දැමූ විට 4 ට වඩා විශාල සංඛ්‍යාවක් ලැබීමේ සම්භාවිතාව සරලම ආකාරයෙන් කීයද?",
+            "promptEn": "What is the probability, in simplest form, of rolling a number greater than 4 on a die?",
+            "answer": "1/3",
+            "explanation": "5, 6 → 2/6 = 1/3.",
+            "explanationEn": "5 and 6 give 2/6 = 1/3.",
+            "learningOutcome": "Find theoretical probability"
+        },
+        {
+            "key": "g8-ch29-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "සිද්ධියක් සිදුවීමේ සම්භාවිතාව 2/5 නම් එය සිදු නොවීමේ සම්භාවිතාව 3/5 වේ.",
+            "promptEn": "If the probability of an event is 2/5, the probability that it does not happen is 3/5.",
+            "correct": 0,
+            "explanation": "1 − 2/5 = 3/5.",
+            "explanationEn": "1 − 2/5 = 3/5.",
+            "learningOutcome": "Understand probability"
+        },
+        {
+            "key": "g8-ch29-q15",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සතියේ දින 7 න් අහඹු ලෙස දිනයක් තෝරා ගත් විට එය සති අන්තයේ දිනයක් (සෙනසුරාදා හෝ ඉරිදා) වීමේ සම්භාවිතාව කීයද?",
+            "promptEn": "A day of the week is chosen at random. What is the probability it is a weekend day (Saturday or Sunday)?",
+            "options": [
+                "2/7",
+                "1/7",
+                "5/7",
+                "1/2"
+            ],
+            "optionsEn": [
+                "2/7",
+                "1/7",
+                "5/7",
+                "1/2"
+            ],
+            "correct": 0,
+            "explanation": "දින 7 න් 2 ක්: 2/7.",
+            "explanationEn": "2 of 7 days: 2/7.",
+            "learningOutcome": "Find theoretical probability"
+        },
+        {
+            "key": "g8-ch29-g001",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කාඩ් 10 කින් රතු 1 ක්. P(රතු)",
+            "promptEn": "1 red cards out of 10. P(red)",
+            "options": [
+                "1/11",
+                "2/10",
+                "10",
+                "1/10"
+            ],
+            "optionsEn": [
+                "1/11",
+                "2/10",
+                "10",
+                "1/10"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/10",
+            "explanationEn": "Correct answer: 1/10",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g8-ch29-g002",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අකුරු 10 න් ස්වර 5. P(ස්වර)",
+            "promptEn": "5 vowels among 10 letters. P(vowel)",
+            "options": [
+                "1/2",
+                "2/2",
+                "1/3",
+                "2"
+            ],
+            "optionsEn": [
+                "1/2",
+                "2/2",
+                "1/3",
+                "2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g8-ch29-g003",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කාඩ් 10 කින් රතු 5 ක්. P(රතු)",
+            "promptEn": "5 red cards out of 10. P(red)",
+            "options": [
+                "1/3",
+                "1/2",
+                "2",
+                "2/2"
+            ],
+            "optionsEn": [
+                "1/3",
+                "1/2",
+                "2",
+                "2/2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g8-ch29-g004",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කාසියක් උඩ දැමූ විට \"සිරස\"",
+            "promptEn": "P(heads) when tossing a coin",
+            "options": [
+                "2",
+                "1/2",
+                "2/2",
+                "1/3"
+            ],
+            "optionsEn": [
+                "2",
+                "1/2",
+                "2/2",
+                "1/3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g8-ch29-g005",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "රතු බෝල 5, නිල් බෝල 8. P(නිල්)",
+            "promptEn": "5 red and 8 blue balls. P(blue)",
+            "options": [
+                "13/8",
+                "8/13",
+                "8/14",
+                "9/13"
+            ],
+            "optionsEn": [
+                "13/8",
+                "8/13",
+                "8/14",
+                "9/13"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8/13",
+            "explanationEn": "Correct answer: 8/13",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g8-ch29-g006",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක ඉරට්ටේ සංඛ්‍යාවක්",
+            "promptEn": "P(an even number on a die)",
+            "options": [
+                "2",
+                "1/3",
+                "2/2",
+                "1/2"
+            ],
+            "optionsEn": [
+                "2",
+                "1/3",
+                "2/2",
+                "1/2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g8-ch29-g007",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක 1 ට වඩා වැඩි අගයක්",
+            "promptEn": "P(a die shows more than 1)",
+            "options": [
+                "6/6",
+                "6/5",
+                "5/7",
+                "5/6"
+            ],
+            "optionsEn": [
+                "6/6",
+                "6/5",
+                "5/7",
+                "5/6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5/6",
+            "explanationEn": "Correct answer: 5/6",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g8-ch29-g008",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "රතු බෝල 3, නිල් බෝල 6. P(නිල්)",
+            "promptEn": "3 red and 6 blue balls. P(blue)",
+            "options": [
+                "3/2",
+                "3/3",
+                "2/3",
+                "2/4"
+            ],
+            "optionsEn": [
+                "3/2",
+                "3/3",
+                "2/3",
+                "2/4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2/3",
+            "explanationEn": "Correct answer: 2/3",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g8-ch29-g009",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අකුරු 9 න් ස්වර 4. P(ස්වර)",
+            "promptEn": "4 vowels among 9 letters. P(vowel)",
+            "options": [
+                "4/10",
+                "9/4",
+                "5/9",
+                "4/9"
+            ],
+            "optionsEn": [
+                "4/10",
+                "9/4",
+                "5/9",
+                "4/9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4/9",
+            "explanationEn": "Correct answer: 4/9",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g8-ch29-g010",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අකුරු 8 න් ස්වර 3. P(ස්වර)",
+            "promptEn": "3 vowels among 8 letters. P(vowel)",
+            "options": [
+                "3/8",
+                "4/8",
+                "8/3",
+                "3/9"
+            ],
+            "optionsEn": [
+                "3/8",
+                "4/8",
+                "8/3",
+                "3/9"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3/8",
+            "explanationEn": "Correct answer: 3/8",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g8-ch29-g011",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අකුරු 6 න් ස්වර 1. P(ස්වර)",
+            "promptEn": "1 vowels among 6 letters. P(vowel)",
+            "options": [
+                "2/6",
+                "1/6",
+                "1/7",
+                "6"
+            ],
+            "optionsEn": [
+                "2/6",
+                "1/6",
+                "1/7",
+                "6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/6",
+            "explanationEn": "Correct answer: 1/6",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g8-ch29-g012",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කාඩ් 10 කින් රතු 2 ක්. P(රතු)",
+            "promptEn": "2 red cards out of 10. P(red)",
+            "options": [
+                "5",
+                "1/5",
+                "2/5",
+                "1/6"
+            ],
+            "optionsEn": [
+                "5",
+                "1/5",
+                "2/5",
+                "1/6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/5",
+            "explanationEn": "Correct answer: 1/5",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g8-ch29-g013",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක 3 ට වඩා වැඩි අගයක්",
+            "promptEn": "P(a die shows more than 3)",
+            "options": [
+                "1/3",
+                "1/2",
+                "2",
+                "2/2"
+            ],
+            "optionsEn": [
+                "1/3",
+                "1/2",
+                "2",
+                "2/2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g8-ch29-g014",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "රතු බෝල 4, නිල් බෝල 7. P(නිල්)",
+            "promptEn": "4 red and 7 blue balls. P(blue)",
+            "options": [
+                "8/11",
+                "7/11",
+                "7/12",
+                "11/7"
+            ],
+            "optionsEn": [
+                "8/11",
+                "7/11",
+                "7/12",
+                "11/7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 7/11",
+            "explanationEn": "Correct answer: 7/11",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g8-ch29-g015",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක 2 ට වඩා වැඩි අගයක්",
+            "promptEn": "P(a die shows more than 2)",
+            "options": [
+                "3/2",
+                "2/4",
+                "3/3",
+                "2/3"
+            ],
+            "optionsEn": [
+                "3/2",
+                "2/4",
+                "3/3",
+                "2/3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2/3",
+            "explanationEn": "Correct answer: 2/3",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g8-ch29-g016",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "රතු බෝල 2, නිල් බෝල 5. P(නිල්)",
+            "promptEn": "2 red and 5 blue balls. P(blue)",
+            "options": [
+                "5/8",
+                "5/7",
+                "6/7",
+                "7/5"
+            ],
+            "optionsEn": [
+                "5/8",
+                "5/7",
+                "6/7",
+                "7/5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5/7",
+            "explanationEn": "Correct answer: 5/7",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g8-ch29-g017",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක 4 ට වඩා වැඩි අගයක්",
+            "promptEn": "P(a die shows more than 4)",
+            "options": [
+                "2/3",
+                "3",
+                "1/4",
+                "1/3"
+            ],
+            "optionsEn": [
+                "2/3",
+                "3",
+                "1/4",
+                "1/3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/3",
+            "explanationEn": "Correct answer: 1/3",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g8-ch29-g018",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කාඩ් 10 කින් රතු 3 ක්. P(රතු)",
+            "promptEn": "3 red cards out of 10. P(red)",
+            "options": [
+                "4/10",
+                "10/3",
+                "3/11",
+                "3/10"
+            ],
+            "optionsEn": [
+                "4/10",
+                "10/3",
+                "3/11",
+                "3/10"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3/10",
+            "explanationEn": "Correct answer: 3/10",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g8-ch29-g019",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක 5 ට වඩා වැඩි අගයක්",
+            "promptEn": "P(a die shows more than 5)",
+            "options": [
+                "1/7",
+                "2/6",
+                "6",
+                "1/6"
+            ],
+            "optionsEn": [
+                "1/7",
+                "2/6",
+                "6",
+                "1/6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/6",
+            "explanationEn": "Correct answer: 1/6",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g8-ch29-g020",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කාඩ් 10 කින් රතු 4 ක්. P(රතු)",
+            "promptEn": "4 red cards out of 10. P(red)",
+            "options": [
+                "5/2",
+                "2/5",
+                "3/5",
+                "2/6"
+            ],
+            "optionsEn": [
+                "5/2",
+                "2/5",
+                "3/5",
+                "2/6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2/5",
+            "explanationEn": "Correct answer: 2/5",
+            "learningOutcome": "Probability: practice (probability)"
+        },
+        {
+            "key": "g8-ch29-g021",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අකුරු 7 න් ස්වර 2. P(ස්වර)",
+            "promptEn": "2 vowels among 7 letters. P(vowel)",
+            "options": [
+                "7/2",
+                "3/7",
+                "2/7",
+                "2/8"
+            ],
+            "optionsEn": [
+                "7/2",
+                "3/7",
+                "2/7",
+                "2/8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2/7",
+            "explanationEn": "Correct answer: 2/7",
+            "learningOutcome": "Probability: practice (probability)"
+        }
+    ]
 }

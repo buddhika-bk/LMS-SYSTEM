@@ -31,20 +31,21 @@ class FoundationTest extends TestCase
         $this->getJson('/api/v1/game/dashboard')->assertUnauthorized();
     }
 
-    public function test_seed_creates_grade_six_world_with_twenty_configurable_levels_and_catalogue(): void
+    public function test_seed_creates_grade_six_world_with_a_hundred_configurable_levels_and_catalogue(): void
     {
         $world = DB::table('game_worlds')->sole();
         $this->assertSame(6, (int) $world->grade);
         $this->assertSame('Wonderwood Discovery Island', $world->name);
         $counts = DB::table('game_levels')->where('world_id', $world->id)->orderBy('level_number')->pluck('question_count')->all();
-        $this->assertSame([10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25, 27, 29, 31, 33, 35], array_map('intval', $counts));
-        $this->assertSame(20, DB::table('game_levels')->where('status', 'draft')->count());
-        $this->assertSame(10, DB::table('game_mini_games')->count());
+        $this->assertSame(array_fill(0, 100, 10), array_map('intval', $counts), '100 levels of 10 questions');
+        $this->assertSame(100, DB::table('game_levels')->where('status', 'draft')->count());
+        $this->assertSame([52, 250], array_map('intval', DB::table('game_levels')->whereIn('level_number', [1, 100])->orderBy('level_number')->pluck('xp_reward')->all()));
+        $this->assertSame(11, DB::table('game_mini_games')->count(), 'Ten original games plus the lesson game.');
         $this->assertTrue(DB::table('game_avatar_items')->where('is_starter', true)->whereIn('item_code', ['base_male', 'base_female'])->count() === 2);
 
         $this->seed(GameSeeder::class);
         $this->assertSame(1, DB::table('game_worlds')->count());
-        $this->assertSame(20, DB::table('game_levels')->count());
+        $this->assertSame(100, DB::table('game_levels')->count());
     }
 
     public function test_student_dashboard_creates_one_grade_profile_and_tracks_the_current_level(): void
@@ -114,7 +115,7 @@ class FoundationTest extends TestCase
         // Teacher: grades of own classes, with configuration counts.
         $this->actingAs($this->demo('teacher'))->getJson('/api/v1/game/worlds')->assertOk()
             ->assertJsonCount(1, 'worlds')->assertJsonPath('worlds.0.status', 'published')
-            ->assertJsonPath('worlds.0.levelCount', 20)->assertJsonPath('worlds.0.publishedLevelCount', 0);
+            ->assertJsonPath('worlds.0.levelCount', 100)->assertJsonPath('worlds.0.publishedLevelCount', 0);
 
         // Admin: every world in own institution, never another tenant's.
         $this->actingAs($this->demo('admin'))->getJson('/api/v1/game/worlds')->assertOk()

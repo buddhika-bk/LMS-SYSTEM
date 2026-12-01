@@ -1,301 +1,526 @@
 {
- "number": 10,
- "part": 1,
- "title": "තේරීම",
- "titleEn": "Selecting",
- "outcomes": [
-  "එකතුවක ඇති අයිතම පොදු ලක්ෂණ ඇති කාණ්ඩවලට වෙන් කිරීම",
-  "කාණ්ඩයක පොදු ලක්ෂණ අනුව එම කාණ්ඩය නම් කිරීම"
- ],
- "outcomesEn": [
-  "Separate items in a collection into groups that have common characteristics",
-  "Name the group according to the common characteristics of the group"
- ],
- "questions": [
-  {
-   "key": "g6-ch10-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "2, 4, 6, 8 යන සංඛ්‍යාවල පොදු ලක්ෂණය කුමක්ද?",
-   "promptEn": "What do the numbers 2, 4, 6 and 8 have in common?",
-   "options": [
-    "ඉරට්ටේ සංඛ්‍යා වීම",
-    "ඔත්තේ සංඛ්‍යා වීම",
-    "ප්‍රථමක සංඛ්‍යා වීම",
-    "10 ට වඩා විශාල වීම"
-   ],
-   "optionsEn": [
-    "They are even numbers",
-    "They are odd numbers",
-    "They are prime numbers",
-    "They are greater than 10"
-   ],
-   "correct": 0,
-   "explanation": "2, 4, 6, 8 සියල්ල 2 න් ඉතිරි නැතිව බෙදේ. එනම් ඉරට්ටේ සංඛ්‍යාය.",
-   "explanationEn": "2, 4, 6 and 8 all divide by 2 exactly, so they are even numbers.",
-   "learningOutcome": "Name a group by its common characteristic"
-  },
-  {
-   "key": "g6-ch10-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "අඹ, කෙසෙල්, පැපොල්, අන්නාසි යන කාණ්ඩයට වඩාත් ගැළපෙන නම කුමක්ද?",
-   "promptEn": "Which name best fits the group mango, banana, papaya, pineapple?",
-   "options": [
-    "පලතුරු",
-    "එළවළු",
-    "ධාන්‍ය",
-    "මල්"
-   ],
-   "optionsEn": [
-    "Fruits",
-    "Vegetables",
-    "Grains",
-    "Flowers"
-   ],
-   "correct": 0,
-   "explanation": "මේ සියල්ල පලතුරු වේ.",
-   "explanationEn": "All of these are fruits.",
-   "learningOutcome": "Name a group by its common characteristic"
-  },
-  {
-   "key": "g6-ch10-q03",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පහත දැක්වෙන කාණ්ඩයට අයත් නොවන්නේ කුමක්ද? 5, 15, 25, 32",
-   "promptEn": "Which number does not belong to the group? 5, 15, 25, 32",
-   "options": [
-    "32",
-    "5",
-    "15",
-    "25"
-   ],
-   "optionsEn": [
-    "32",
-    "5",
-    "15",
-    "25"
-   ],
-   "correct": 0,
-   "explanation": "5, 15, 25 යන සංඛ්‍යා 5 න් බෙදේ. 32, 5 න් ඉතිරි නැතිව නොබෙදේ.",
-   "explanationEn": "5, 15 and 25 are multiples of 5. 32 is not.",
-   "learningOutcome": "Separate items by common characteristics"
-  },
-  {
-   "key": "g6-ch10-q04",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පහත දැක්වෙන කාණ්ඩයට අයත් නොවන්නේ කුමක්ද? බල්ලා, පූසා, එළදෙන, අඹ",
-   "promptEn": "Which item does not belong to the group? dog, cat, cow, mango",
-   "options": [
-    "අඹ",
-    "බල්ලා",
-    "පූසා",
-    "එළදෙන"
-   ],
-   "optionsEn": [
-    "Mango",
-    "Dog",
-    "Cat",
-    "Cow"
-   ],
-   "correct": 0,
-   "explanation": "බල්ලා, පූසා, එළදෙන සතුන් ය. අඹ පලතුරකි.",
-   "explanationEn": "Dog, cat and cow are animals. Mango is a fruit.",
-   "learningOutcome": "Separate items by common characteristics"
-  },
-  {
-   "key": "g6-ch10-q05",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ත්‍රිකෝණය, සමචතුරස්‍රය, ඍජුකෝණාස්‍රය, වෘත්තය යන හැඩ අතරින් සරල රේඛාවලින් පමණක් සෑදී නැති හැඩය කුමක්ද?",
-   "promptEn": "Among triangle, square, rectangle and circle, which shape is not made only of straight lines?",
-   "options": [
-    "වෘත්තය",
-    "ත්‍රිකෝණය",
-    "සමචතුරස්‍රය",
-    "ඍජුකෝණාස්‍රය"
-   ],
-   "optionsEn": [
-    "Circle",
-    "Triangle",
-    "Square",
-    "Rectangle"
-   ],
-   "correct": 0,
-   "explanation": "වෘත්තය වක්‍ර රේඛාවකින් සෑදේ. අනෙක් හැඩ සරල රේඛා ඛණ්ඩවලින් සෑදේ.",
-   "explanationEn": "A circle is made of a curved line; the others are made of straight line segments.",
-   "learningOutcome": "Separate items by common characteristics"
-  },
-  {
-   "key": "g6-ch10-q06",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "1, 3, 5, 7, 9 කාණ්ඩය නම් කිරීමට වඩාත් සුදුසු නම කුමක්ද?",
-   "promptEn": "Which name best describes the group 1, 3, 5, 7, 9?",
-   "options": [
-    "10 ට අඩු ඔත්තේ සංඛ්‍යා",
-    "10 ට අඩු ඉරට්ටේ සංඛ්‍යා",
-    "3 හි ගුණාකාර",
-    "ප්‍රථමක සංඛ්‍යා"
-   ],
-   "optionsEn": [
-    "Odd numbers less than 10",
-    "Even numbers less than 10",
-    "Multiples of 3",
-    "Prime numbers"
-   ],
-   "correct": 0,
-   "explanation": "මේ සියල්ල 10 ට අඩු ඔත්තේ සංඛ්‍යා වේ. 1 හා 9 ප්‍රථමක නොවේ.",
-   "explanationEn": "These are all the odd numbers less than 10. 1 and 9 are not prime.",
-   "learningOutcome": "Name a group by its common characteristic"
-  },
-  {
-   "key": "g6-ch10-q07",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "රතු, කොළ, නිල්, කහ යන කාණ්ඩය \"වර්ණ\" ලෙස නම් කළ හැක.",
-   "promptEn": "The group red, green, blue, yellow can be named \"colours\".",
-   "correct": 0,
-   "explanation": "මේ සියල්ල වර්ණ වේ.",
-   "explanationEn": "All of these are colours.",
-   "learningOutcome": "Name a group by its common characteristic"
-  },
-  {
-   "key": "g6-ch10-q08",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "10, 20, 35, 40 යන සියලු සංඛ්‍යා 10 හි ගුණාකාර වේ.",
-   "promptEn": "10, 20, 35 and 40 are all multiples of 10.",
-   "correct": 1,
-   "explanation": "35, 10 න් ඉතිරි නැතිව නොබෙදේ. එය 10 හි ගුණාකාරයක් නොවේ.",
-   "explanationEn": "35 does not divide by 10 exactly, so it is not a multiple of 10.",
-   "learningOutcome": "Check a common characteristic"
-  },
-  {
-   "key": "g6-ch10-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "12, 7, 20, 15, 8, 3 යන සංඛ්‍යා ඉරට්ටේ හා ඔත්තේ ලෙස කාණ්ඩ කළ විට ඉරට්ටේ කාණ්ඩය කුමක්ද?",
-   "promptEn": "12, 7, 20, 15, 8, 3 are sorted into even and odd numbers. Which is the even group?",
-   "options": [
-    "12, 20, 8",
-    "7, 15, 3",
-    "12, 7, 20",
-    "20, 15, 8"
-   ],
-   "optionsEn": [
-    "12, 20, 8",
-    "7, 15, 3",
-    "12, 7, 20",
-    "20, 15, 8"
-   ],
-   "correct": 0,
-   "explanation": "2 න් බෙදෙන සංඛ්‍යා: 12, 20, 8.",
-   "explanationEn": "The numbers divisible by 2 are 12, 20 and 8.",
-   "learningOutcome": "Separate items into groups"
-  },
-  {
-   "key": "g6-ch10-q10",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "1 සිට 20 දක්වා පූර්ණ සංඛ්‍යා අතරින් 5 හි ගුණාකාර කාණ්ඩයේ සංඛ්‍යා කීයක් තිබේද?",
-   "promptEn": "Among the whole numbers from 1 to 20, how many are in the group \"multiples of 5\"?",
-   "answer": "4",
-   "explanation": "5, 10, 15, 20 → සංඛ්‍යා 4 කි.",
-   "explanationEn": "5, 10, 15 and 20 make 4 numbers.",
-   "learningOutcome": "Separate items into groups"
-  },
-  {
-   "key": "g6-ch10-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "කෝප්පය, පිඟාන, හැන්ද, තැටිය යන කාණ්ඩයට අයත් කළ හැකි තවත් අයිතමයක් කුමක්ද?",
-   "promptEn": "Which item could also belong to the group cup, plate, spoon, dish?",
-   "options": [
-    "බඳුන",
-    "පැන්සල",
-    "පාපැදිය",
-    "මල"
-   ],
-   "optionsEn": [
-    "Bowl",
-    "Pencil",
-    "Bicycle",
-    "Flower"
-   ],
-   "correct": 0,
-   "explanation": "මේ කාණ්ඩය මුළුතැන්ගෙයි ආහාර භාජන හා උපකරණ වේ. බඳුන ද එයට අයත්ය.",
-   "explanationEn": "The group is kitchen and eating utensils. A bowl also belongs.",
-   "learningOutcome": "Recognise common characteristics"
-  },
-  {
-   "key": "g6-ch10-q12",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "එක ම අයිතම එකතුවක් විවිධ පොදු ලක්ෂණ අනුව විවිධ ආකාරවලට කාණ්ඩ කළ හැක.",
-   "promptEn": "The same collection of items can be grouped in different ways using different common characteristics.",
-   "correct": 0,
-   "explanation": "උදාහරණයක් ලෙස හැඩ වර්ණය අනුව හෝ පැති ගණන අනුව කාණ්ඩ කළ හැක.",
-   "explanationEn": "For example, shapes can be grouped by colour or by number of sides.",
-   "learningOutcome": "Separate items into groups"
-  },
-  {
-   "key": "g6-ch10-q13",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "4, 9, 16, 25 යන සංඛ්‍යාවල පොදු ලක්ෂණය කුමක්ද?",
-   "promptEn": "What do the numbers 4, 9, 16 and 25 have in common?",
-   "options": [
-    "ඒවා සමචතුරස්‍ර සංඛ්‍යා වේ",
-    "ඒවා ඉරට්ටේ සංඛ්‍යා වේ",
-    "ඒවා ප්‍රථමක සංඛ්‍යා වේ",
-    "ඒවා 4 හි ගුණාකාර වේ"
-   ],
-   "optionsEn": [
-    "They are square numbers",
-    "They are even numbers",
-    "They are prime numbers",
-    "They are multiples of 4"
-   ],
-   "correct": 0,
-   "explanation": "4 = 2 × 2, 9 = 3 × 3, 16 = 4 × 4, 25 = 5 × 5. මේවා සමචතුරස්‍ර සංඛ්‍යා ය.",
-   "explanationEn": "4 = 2 × 2, 9 = 3 × 3, 16 = 4 × 4 and 25 = 5 × 5, so they are square numbers.",
-   "learningOutcome": "Name a group by its common characteristic"
-  },
-  {
-   "key": "g6-ch10-q14",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "1 සිට 30 දක්වා පූර්ණ සංඛ්‍යා අතරින් 2 හි ද 3 හි ද ගුණාකාර වන සංඛ්‍යා කීයක් තිබේද?",
-   "promptEn": "Among the whole numbers from 1 to 30, how many are multiples of both 2 and 3?",
-   "answer": "5",
-   "explanation": "2 හි ද 3 හි ද ගුණාකාර වන්නේ 6 හි ගුණාකාරයි: 6, 12, 18, 24, 30 → 5.",
-   "explanationEn": "Multiples of both 2 and 3 are multiples of 6: 6, 12, 18, 24 and 30, so 5 numbers.",
-   "learningOutcome": "Separate items using two characteristics"
-  },
-  {
-   "key": "g6-ch10-q15",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "වාහන කාණ්ඩයක් \"රෝද දෙකේ\" හා \"රෝද හතරේ\" ලෙස වෙන් කෙරේ. \"රෝද දෙකේ\" කාණ්ඩයට අයත් වන්නේ කුමක්ද?",
-   "promptEn": "Vehicles are grouped as \"two-wheeled\" and \"four-wheeled\". Which belongs to the two-wheeled group?",
-   "options": [
-    "මෝටර් සයිකලය",
-    "මෝටර් රථය",
-    "වෑන් රථය",
-    "ජීප් රථය"
-   ],
-   "optionsEn": [
-    "Motorcycle",
-    "Car",
-    "Van",
-    "Jeep"
-   ],
-   "correct": 0,
-   "explanation": "මෝටර් සයිකලයට රෝද 2 ක් ඇත. අනෙක් වාහනවලට රෝද 4 ක් ඇත.",
-   "explanationEn": "A motorcycle has 2 wheels; the others have 4.",
-   "learningOutcome": "Separate items into groups"
-  }
- ]
+    "number": 10,
+    "part": 1,
+    "title": "තේරීම",
+    "titleEn": "Selecting",
+    "outcomes": [
+        "එකතුවක ඇති අයිතම පොදු ලක්ෂණ ඇති කාණ්ඩවලට වෙන් කිරීම",
+        "කාණ්ඩයක පොදු ලක්ෂණ අනුව එම කාණ්ඩය නම් කිරීම"
+    ],
+    "outcomesEn": [
+        "Separate items in a collection into groups that have common characteristics",
+        "Name the group according to the common characteristics of the group"
+    ],
+    "questions": [
+        {
+            "key": "g6-ch10-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "2, 4, 6, 8 යන සංඛ්‍යාවල පොදු ලක්ෂණය කුමක්ද?",
+            "promptEn": "What do the numbers 2, 4, 6 and 8 have in common?",
+            "options": [
+                "ඉරට්ටේ සංඛ්‍යා වීම",
+                "ඔත්තේ සංඛ්‍යා වීම",
+                "ප්‍රථමක සංඛ්‍යා වීම",
+                "10 ට වඩා විශාල වීම"
+            ],
+            "optionsEn": [
+                "They are even numbers",
+                "They are odd numbers",
+                "They are prime numbers",
+                "They are greater than 10"
+            ],
+            "correct": 0,
+            "explanation": "2, 4, 6, 8 සියල්ල 2 න් ඉතිරි නැතිව බෙදේ. එනම් ඉරට්ටේ සංඛ්‍යාය.",
+            "explanationEn": "2, 4, 6 and 8 all divide by 2 exactly, so they are even numbers.",
+            "learningOutcome": "Name a group by its common characteristic"
+        },
+        {
+            "key": "g6-ch10-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "අඹ, කෙසෙල්, පැපොල්, අන්නාසි යන කාණ්ඩයට වඩාත් ගැළපෙන නම කුමක්ද?",
+            "promptEn": "Which name best fits the group mango, banana, papaya, pineapple?",
+            "options": [
+                "පලතුරු",
+                "එළවළු",
+                "ධාන්‍ය",
+                "මල්"
+            ],
+            "optionsEn": [
+                "Fruits",
+                "Vegetables",
+                "Grains",
+                "Flowers"
+            ],
+            "correct": 0,
+            "explanation": "මේ සියල්ල පලතුරු වේ.",
+            "explanationEn": "All of these are fruits.",
+            "learningOutcome": "Name a group by its common characteristic"
+        },
+        {
+            "key": "g6-ch10-q03",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පහත දැක්වෙන කාණ්ඩයට අයත් නොවන්නේ කුමක්ද? 5, 15, 25, 32",
+            "promptEn": "Which number does not belong to the group? 5, 15, 25, 32",
+            "options": [
+                "32",
+                "5",
+                "15",
+                "25"
+            ],
+            "optionsEn": [
+                "32",
+                "5",
+                "15",
+                "25"
+            ],
+            "correct": 0,
+            "explanation": "5, 15, 25 යන සංඛ්‍යා 5 න් බෙදේ. 32, 5 න් ඉතිරි නැතිව නොබෙදේ.",
+            "explanationEn": "5, 15 and 25 are multiples of 5. 32 is not.",
+            "learningOutcome": "Separate items by common characteristics"
+        },
+        {
+            "key": "g6-ch10-q04",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පහත දැක්වෙන කාණ්ඩයට අයත් නොවන්නේ කුමක්ද? බල්ලා, පූසා, එළදෙන, අඹ",
+            "promptEn": "Which item does not belong to the group? dog, cat, cow, mango",
+            "options": [
+                "අඹ",
+                "බල්ලා",
+                "පූසා",
+                "එළදෙන"
+            ],
+            "optionsEn": [
+                "Mango",
+                "Dog",
+                "Cat",
+                "Cow"
+            ],
+            "correct": 0,
+            "explanation": "බල්ලා, පූසා, එළදෙන සතුන් ය. අඹ පලතුරකි.",
+            "explanationEn": "Dog, cat and cow are animals. Mango is a fruit.",
+            "learningOutcome": "Separate items by common characteristics"
+        },
+        {
+            "key": "g6-ch10-q05",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණය, සමචතුරස්‍රය, ඍජුකෝණාස්‍රය, වෘත්තය යන හැඩ අතරින් සරල රේඛාවලින් පමණක් සෑදී නැති හැඩය කුමක්ද?",
+            "promptEn": "Among triangle, square, rectangle and circle, which shape is not made only of straight lines?",
+            "options": [
+                "වෘත්තය",
+                "ත්‍රිකෝණය",
+                "සමචතුරස්‍රය",
+                "ඍජුකෝණාස්‍රය"
+            ],
+            "optionsEn": [
+                "Circle",
+                "Triangle",
+                "Square",
+                "Rectangle"
+            ],
+            "correct": 0,
+            "explanation": "වෘත්තය වක්‍ර රේඛාවකින් සෑදේ. අනෙක් හැඩ සරල රේඛා ඛණ්ඩවලින් සෑදේ.",
+            "explanationEn": "A circle is made of a curved line; the others are made of straight line segments.",
+            "learningOutcome": "Separate items by common characteristics"
+        },
+        {
+            "key": "g6-ch10-q06",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1, 3, 5, 7, 9 කාණ්ඩය නම් කිරීමට වඩාත් සුදුසු නම කුමක්ද?",
+            "promptEn": "Which name best describes the group 1, 3, 5, 7, 9?",
+            "options": [
+                "10 ට අඩු ඔත්තේ සංඛ්‍යා",
+                "10 ට අඩු ඉරට්ටේ සංඛ්‍යා",
+                "3 හි ගුණාකාර",
+                "ප්‍රථමක සංඛ්‍යා"
+            ],
+            "optionsEn": [
+                "Odd numbers less than 10",
+                "Even numbers less than 10",
+                "Multiples of 3",
+                "Prime numbers"
+            ],
+            "correct": 0,
+            "explanation": "මේ සියල්ල 10 ට අඩු ඔත්තේ සංඛ්‍යා වේ. 1 හා 9 ප්‍රථමක නොවේ.",
+            "explanationEn": "These are all the odd numbers less than 10. 1 and 9 are not prime.",
+            "learningOutcome": "Name a group by its common characteristic"
+        },
+        {
+            "key": "g6-ch10-q07",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "රතු, කොළ, නිල්, කහ යන කාණ්ඩය \"වර්ණ\" ලෙස නම් කළ හැක.",
+            "promptEn": "The group red, green, blue, yellow can be named \"colours\".",
+            "correct": 0,
+            "explanation": "මේ සියල්ල වර්ණ වේ.",
+            "explanationEn": "All of these are colours.",
+            "learningOutcome": "Name a group by its common characteristic"
+        },
+        {
+            "key": "g6-ch10-q08",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "10, 20, 35, 40 යන සියලු සංඛ්‍යා 10 හි ගුණාකාර වේ.",
+            "promptEn": "10, 20, 35 and 40 are all multiples of 10.",
+            "correct": 1,
+            "explanation": "35, 10 න් ඉතිරි නැතිව නොබෙදේ. එය 10 හි ගුණාකාරයක් නොවේ.",
+            "explanationEn": "35 does not divide by 10 exactly, so it is not a multiple of 10.",
+            "learningOutcome": "Check a common characteristic"
+        },
+        {
+            "key": "g6-ch10-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12, 7, 20, 15, 8, 3 යන සංඛ්‍යා ඉරට්ටේ හා ඔත්තේ ලෙස කාණ්ඩ කළ විට ඉරට්ටේ කාණ්ඩය කුමක්ද?",
+            "promptEn": "12, 7, 20, 15, 8, 3 are sorted into even and odd numbers. Which is the even group?",
+            "options": [
+                "12, 20, 8",
+                "7, 15, 3",
+                "12, 7, 20",
+                "20, 15, 8"
+            ],
+            "optionsEn": [
+                "12, 20, 8",
+                "7, 15, 3",
+                "12, 7, 20",
+                "20, 15, 8"
+            ],
+            "correct": 0,
+            "explanation": "2 න් බෙදෙන සංඛ්‍යා: 12, 20, 8.",
+            "explanationEn": "The numbers divisible by 2 are 12, 20 and 8.",
+            "learningOutcome": "Separate items into groups"
+        },
+        {
+            "key": "g6-ch10-q10",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "1 සිට 20 දක්වා පූර්ණ සංඛ්‍යා අතරින් 5 හි ගුණාකාර කාණ්ඩයේ සංඛ්‍යා කීයක් තිබේද?",
+            "promptEn": "Among the whole numbers from 1 to 20, how many are in the group \"multiples of 5\"?",
+            "answer": "4",
+            "explanation": "5, 10, 15, 20 → සංඛ්‍යා 4 කි.",
+            "explanationEn": "5, 10, 15 and 20 make 4 numbers.",
+            "learningOutcome": "Separate items into groups"
+        },
+        {
+            "key": "g6-ch10-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කෝප්පය, පිඟාන, හැන්ද, තැටිය යන කාණ්ඩයට අයත් කළ හැකි තවත් අයිතමයක් කුමක්ද?",
+            "promptEn": "Which item could also belong to the group cup, plate, spoon, dish?",
+            "options": [
+                "බඳුන",
+                "පැන්සල",
+                "පාපැදිය",
+                "මල"
+            ],
+            "optionsEn": [
+                "Bowl",
+                "Pencil",
+                "Bicycle",
+                "Flower"
+            ],
+            "correct": 0,
+            "explanation": "මේ කාණ්ඩය මුළුතැන්ගෙයි ආහාර භාජන හා උපකරණ වේ. බඳුන ද එයට අයත්ය.",
+            "explanationEn": "The group is kitchen and eating utensils. A bowl also belongs.",
+            "learningOutcome": "Recognise common characteristics"
+        },
+        {
+            "key": "g6-ch10-q12",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "එක ම අයිතම එකතුවක් විවිධ පොදු ලක්ෂණ අනුව විවිධ ආකාරවලට කාණ්ඩ කළ හැක.",
+            "promptEn": "The same collection of items can be grouped in different ways using different common characteristics.",
+            "correct": 0,
+            "explanation": "උදාහරණයක් ලෙස හැඩ වර්ණය අනුව හෝ පැති ගණන අනුව කාණ්ඩ කළ හැක.",
+            "explanationEn": "For example, shapes can be grouped by colour or by number of sides.",
+            "learningOutcome": "Separate items into groups"
+        },
+        {
+            "key": "g6-ch10-q13",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "4, 9, 16, 25 යන සංඛ්‍යාවල පොදු ලක්ෂණය කුමක්ද?",
+            "promptEn": "What do the numbers 4, 9, 16 and 25 have in common?",
+            "options": [
+                "ඒවා සමචතුරස්‍ර සංඛ්‍යා වේ",
+                "ඒවා ඉරට්ටේ සංඛ්‍යා වේ",
+                "ඒවා ප්‍රථමක සංඛ්‍යා වේ",
+                "ඒවා 4 හි ගුණාකාර වේ"
+            ],
+            "optionsEn": [
+                "They are square numbers",
+                "They are even numbers",
+                "They are prime numbers",
+                "They are multiples of 4"
+            ],
+            "correct": 0,
+            "explanation": "4 = 2 × 2, 9 = 3 × 3, 16 = 4 × 4, 25 = 5 × 5. මේවා සමචතුරස්‍ර සංඛ්‍යා ය.",
+            "explanationEn": "4 = 2 × 2, 9 = 3 × 3, 16 = 4 × 4 and 25 = 5 × 5, so they are square numbers.",
+            "learningOutcome": "Name a group by its common characteristic"
+        },
+        {
+            "key": "g6-ch10-q14",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "1 සිට 30 දක්වා පූර්ණ සංඛ්‍යා අතරින් 2 හි ද 3 හි ද ගුණාකාර වන සංඛ්‍යා කීයක් තිබේද?",
+            "promptEn": "Among the whole numbers from 1 to 30, how many are multiples of both 2 and 3?",
+            "answer": "5",
+            "explanation": "2 හි ද 3 හි ද ගුණාකාර වන්නේ 6 හි ගුණාකාරයි: 6, 12, 18, 24, 30 → 5.",
+            "explanationEn": "Multiples of both 2 and 3 are multiples of 6: 6, 12, 18, 24 and 30, so 5 numbers.",
+            "learningOutcome": "Separate items using two characteristics"
+        },
+        {
+            "key": "g6-ch10-q15",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "වාහන කාණ්ඩයක් \"රෝද දෙකේ\" හා \"රෝද හතරේ\" ලෙස වෙන් කෙරේ. \"රෝද දෙකේ\" කාණ්ඩයට අයත් වන්නේ කුමක්ද?",
+            "promptEn": "Vehicles are grouped as \"two-wheeled\" and \"four-wheeled\". Which belongs to the two-wheeled group?",
+            "options": [
+                "මෝටර් සයිකලය",
+                "මෝටර් රථය",
+                "වෑන් රථය",
+                "ජීප් රථය"
+            ],
+            "optionsEn": [
+                "Motorcycle",
+                "Car",
+                "Van",
+                "Jeep"
+            ],
+            "correct": 0,
+            "explanation": "මෝටර් සයිකලයට රෝද 2 ක් ඇත. අනෙක් වාහනවලට රෝද 4 ක් ඇත.",
+            "explanationEn": "A motorcycle has 2 wheels; the others have 4.",
+            "learningOutcome": "Separate items into groups"
+        },
+        {
+            "key": "g6-ch10-g001",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "A = {1, 2, 3, 9}. n(A)?",
+            "promptEn": "A = {1, 2, 3, 5}. n(A)?",
+            "options": [
+                "7",
+                "5",
+                "2",
+                "4"
+            ],
+            "optionsEn": [
+                "7",
+                "5",
+                "2",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Selecting: practice (sets)"
+        },
+        {
+            "key": "g6-ch10-g002",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "{2, 4, 6} ∩ {4, 6, 8}",
+            "promptEn": "{2, 4, 6} ∩ {4, 6, 8}",
+            "options": [
+                "{6}",
+                "{4, 6}",
+                "{2, 4, 6, 8}",
+                "{2, 8}"
+            ],
+            "optionsEn": [
+                "{6}",
+                "{4, 6}",
+                "{2, 4, 6, 8}",
+                "{2, 8}"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: {4, 6}",
+            "explanationEn": "Correct answer: {4, 6}",
+            "learningOutcome": "Selecting: practice (sets)"
+        },
+        {
+            "key": "g6-ch10-g003",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "A = {1, 2, 3, 7}. n(A)?",
+            "promptEn": "A = {1, 2, 3, 4}. n(A)?",
+            "options": [
+                "7",
+                "2",
+                "4",
+                "5"
+            ],
+            "optionsEn": [
+                "7",
+                "2",
+                "4",
+                "5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Selecting: practice (sets)"
+        },
+        {
+            "key": "g6-ch10-g004",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 9, n(B) = 8, n(A∩B) = 4. n(A∪B)?",
+            "promptEn": "n(A) = 9, n(B) = 8, n(A∩B) = 4. n(A∪B)?",
+            "options": [
+                "14",
+                "11",
+                "16",
+                "13"
+            ],
+            "optionsEn": [
+                "14",
+                "11",
+                "16",
+                "13"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 13",
+            "explanationEn": "Correct answer: 13",
+            "learningOutcome": "Selecting: practice (sets)"
+        },
+        {
+            "key": "g6-ch10-g005",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "A = {1, 2, 3, 5}. n(A)?",
+            "promptEn": "A = {1, 2, 3, 6}. n(A)?",
+            "options": [
+                "4",
+                "2",
+                "5",
+                "7"
+            ],
+            "optionsEn": [
+                "4",
+                "2",
+                "5",
+                "7"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Selecting: practice (sets)"
+        },
+        {
+            "key": "g6-ch10-g006",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 13, n(B) = 13, n(A∩B) = 9. n(A∪B)?",
+            "promptEn": "n(A) = 13, n(B) = 13, n(A∩B) = 9. n(A∪B)?",
+            "options": [
+                "15",
+                "18",
+                "20",
+                "17"
+            ],
+            "optionsEn": [
+                "15",
+                "18",
+                "20",
+                "17"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 17",
+            "explanationEn": "Correct answer: 17",
+            "learningOutcome": "Selecting: practice (sets)"
+        },
+        {
+            "key": "g6-ch10-g007",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "A = {1, 2, 3, 9}. n(A)?",
+            "promptEn": "A = {1, 2, 3, 9}. n(A)?",
+            "options": [
+                "4",
+                "2",
+                "5",
+                "7"
+            ],
+            "optionsEn": [
+                "4",
+                "2",
+                "5",
+                "7"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Selecting: practice (sets)"
+        },
+        {
+            "key": "g6-ch10-g008",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "A = {1, 2, 3, 7}. n(A)?",
+            "promptEn": "A = {1, 2, 3, 7}. n(A)?",
+            "options": [
+                "7",
+                "4",
+                "5",
+                "2"
+            ],
+            "optionsEn": [
+                "7",
+                "4",
+                "5",
+                "2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Selecting: practice (sets)"
+        },
+        {
+            "key": "g6-ch10-g009",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 7, n(B) = 7, n(A∩B) = 5. n(A∪B)?",
+            "promptEn": "n(A) = 7, n(B) = 7, n(A∩B) = 5. n(A∪B)?",
+            "options": [
+                "7",
+                "10",
+                "9",
+                "12"
+            ],
+            "optionsEn": [
+                "7",
+                "10",
+                "9",
+                "12"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Selecting: practice (sets)"
+        }
+    ]
 }

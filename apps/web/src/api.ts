@@ -5,6 +5,7 @@ export type User = { id: number; name: string; email: string; role: Role; locale
 export type Topic = {
   id: number; title: string; subtitle: string; description: string; slug: string; chapter: string; grade: number
   page: number; reading: string; example: string; mastery: number; minutes: number; sourceTitle?: string | null
+  titleEn?: string | null; chapterNumber?: number | null
 }
 export type Assignment = {
   id: number; title: string; description: string; status: string; classId: number; className: string
@@ -60,10 +61,13 @@ export type TutorResult = {
 
 export class ApiError extends Error {
   status: number
+  /** Validation messages per field (Laravel's "errors"), e.g. { "parent.phone": ["…"] }. */
+  fields: Record<string, string[]>
 
-  constructor(status: number, message: string) {
+  constructor(status: number, message: string, fields: Record<string, string[]> = {}) {
     super(message)
     this.status = status
+    this.fields = fields
   }
 }
 
@@ -94,12 +98,18 @@ export async function api<T>(path: string, method = 'GET', body?: object, extraH
   }
   const result = await response.json().catch(() => null)
   if (response.status === 419) csrfToken = ''
+  if (response.status === 401 && !path.startsWith('/auth/')) {
+    // The sign-in session ended (idle timeout or signed out elsewhere): let the app return to the sign-in page.
+    csrfToken = ''
+    window.dispatchEvent(new CustomEvent('session-expired'))
+    throw new ApiError(401, english ? 'Your session has ended. Please sign in again.' : 'ඔබේ පිවිසුම් කාලය අවසන්. කරුණාකර නැවත පිවිසෙන්න.')
+  }
   if (!response.ok) {
     const fields = result?.errors as Record<string, string[]> | undefined
     const message = response.status >= 500
       ? (english ? 'The service is unavailable. Try again.' : 'සේවාවට සම්බන්ධ වීමට නොහැකි වුණා. නැවත උත්සාහ කරන්න.')
       : (fields && Object.values(fields)[0]?.[0]) || result?.message || (english ? 'Could not complete this action.' : 'මෙම ක්‍රියාව සම්පූර්ණ කිරීමට නොහැකි වුණා.')
-    throw new ApiError(response.status, message)
+    throw new ApiError(response.status, message, fields ?? {})
   }
   if (result?.csrfToken) csrfToken = result.csrfToken
   if (path === '/auth/logout') csrfToken = ''

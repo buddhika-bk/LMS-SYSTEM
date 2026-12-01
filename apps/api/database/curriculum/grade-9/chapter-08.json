@@ -1,243 +1,1368 @@
 {
- "number": 8,
- "part": 1,
- "title": "සරල රේඛා, සමාන්තර රේඛා ආශ්‍රිත කෝණ",
- "titleEn": "Angles Related to Straight Lines and Parallel Lines",
- "outcomes": [
-  "සරල රේඛාවක් තවත් සරල රේඛාවකට හමු වීමෙන් හෝ ඡේදනය වීමෙන් සෑදෙන බද්ධ / ප්‍රතිමුඛ කෝණ ආශ්‍රිත ප්‍රමේය හඳුනා ගැනීම හා භාවිතය",
-  "තීර්යක් රේඛාවක් සරල රේඛා දෙකක් ඡේදනය කිරීමෙන් සෑදෙන කෝණ හඳුනා ගැනීම",
-  "සමාන්තර රේඛා හා තීර්යක් රේඛාවක් ආශ්‍රිත ප්‍රමේය හඳුනා ගැනීම හා ගැටලු විසඳීම"
- ],
- "outcomesEn": [
-  "Identify and use theorems on adjacent and vertically opposite angles",
-  "Identify angles formed when a transversal crosses two lines",
-  "Identify and use theorems on parallel lines and a transversal"
- ],
- "questions": [
-  {
-   "key": "g9-ch08-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "සමාන්තර රේඛා දෙකක් තීර්යක් රේඛාවකින් ඡේදනය කළ විට ඒකාන්තර කෝණ ගැන කුමක් සත්‍යද?",
-   "promptEn": "When a transversal crosses two parallel lines, what is true about alternate angles?",
-   "options": [
-    "ඒවා සමාන වේ",
-    "එකතුව 90°",
-    "එකතුව 360°",
-    "එකක් අනෙකේ දෙගුණයකි"
-   ],
-   "optionsEn": [
-    "They are equal",
-    "They add to 90°",
-    "They add to 360°",
-    "One is double the other"
-   ],
-   "correct": 0,
-   "explanation": "සමාන්තර රේඛාවල ඒකාන්තර කෝණ සමාන වේ.",
-   "explanationEn": "Alternate angles on parallel lines are equal.",
-   "learningOutcome": "Use theorems on parallel lines"
-  },
-  {
-   "key": "g9-ch08-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "සමාන්තර රේඛා දෙකක් තීර්යක් රේඛාවකින් ඡේදනය කළ විට අනුරූප කෝණ ගැන කුමක් සත්‍යද?",
-   "promptEn": "When a transversal crosses two parallel lines, what is true about corresponding angles?",
-   "options": [
-    "ඒවා සමාන වේ",
-    "එකතුව 180°",
-    "එකතුව 90°",
-    "ඒවා සෑම විටම ඍජු කෝණ ය"
-   ],
-   "optionsEn": [
-    "They are equal",
-    "They add to 180°",
-    "They add to 90°",
-    "They are always right angles"
-   ],
-   "correct": 0,
-   "explanation": "සමාන්තර රේඛාවල අනුරූප කෝණ සමාන වේ.",
-   "explanationEn": "Corresponding angles on parallel lines are equal.",
-   "learningOutcome": "Use theorems on parallel lines"
-  },
-  {
-   "key": "g9-ch08-q03",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "සමාන්තර රේඛා දෙකක් අතර තීර්යක් රේඛාවේ එකම පැත්තේ ඇති මිත්‍ර කෝණ (අභ්‍යන්තර කෝණ) ගැන කුමක් සත්‍යද?",
-   "promptEn": "For parallel lines, what is true about the co-interior (allied) angles on the same side of the transversal?",
-   "options": [
-    "එකතුව 180°",
-    "සමාන වේ",
-    "එකතුව 90°",
-    "එකතුව 360°"
-   ],
-   "optionsEn": [
-    "They add to 180°",
-    "They are equal",
-    "They add to 90°",
-    "They add to 360°"
-   ],
-   "correct": 0,
-   "explanation": "මිත්‍ර කෝණ පරිපූරක වේ.",
-   "explanationEn": "Co-interior angles are supplementary.",
-   "learningOutcome": "Use theorems on parallel lines"
-  },
-  {
-   "key": "g9-ch08-q04",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "සමාන්තර රේඛා දෙකක් තීර්යක් රේඛාවකින් ඡේදනය වේ. එක් ඒකාන්තර කෝණයක් 65° නම් අනෙක් ඒකාන්තර කෝණය අංශක කීයද?",
-   "promptEn": "A transversal crosses two parallel lines. One alternate angle is 65°. Find the other alternate angle.",
-   "answer": "65",
-   "explanation": "ඒකාන්තර කෝණ සමාන වේ.",
-   "explanationEn": "Alternate angles are equal.",
-   "learningOutcome": "Use theorems on parallel lines"
-  },
-  {
-   "key": "g9-ch08-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සමාන්තර රේඛා දෙකක මිත්‍ර කෝණ යුගලයකින් එකක් 110° නම් අනෙක අංශක කීයද?",
-   "promptEn": "One of a pair of co-interior angles on parallel lines is 110°. Find the other.",
-   "answer": "70",
-   "explanation": "180 − 110 = 70°.",
-   "explanationEn": "180 − 110 = 70°.",
-   "learningOutcome": "Use theorems on parallel lines"
-  },
-  {
-   "key": "g9-ch08-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සමාන්තර රේඛා දෙකක එක් අනුරූප කෝණයක් 3x° ද අනෙක 75° ද වේ. x කීයද?",
-   "promptEn": "Corresponding angles on parallel lines are 3x° and 75°. Find x.",
-   "answer": "25",
-   "explanation": "3x = 75 → x = 25.",
-   "explanationEn": "3x = 75, so x = 25.",
-   "learningOutcome": "Solve problems on parallel lines"
-  },
-  {
-   "key": "g9-ch08-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "සමාන්තර රේඛා දෙකක මිත්‍ර කෝණ (2x + 10)° හා (x + 20)° වේ. x කීයද?",
-   "promptEn": "Co-interior angles on parallel lines are (2x + 10)° and (x + 20)°. Find x.",
-   "answer": "50",
-   "explanation": "3x + 30 = 180 → x = 50.",
-   "explanationEn": "3x + 30 = 180, so x = 50.",
-   "learningOutcome": "Solve problems on parallel lines"
-  },
-  {
-   "key": "g9-ch08-q08",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සරල රේඛා දෙකක් ඡේදනය වී එක් කෝණයක් 72° වේ. ප්‍රතිමුඛ කෝණය අංශක කීයද?",
-   "promptEn": "Two straight lines cross and one angle is 72°. Find the vertically opposite angle.",
-   "answer": "72",
-   "explanation": "ප්‍රතිමුඛ කෝණ සමාන වේ.",
-   "explanationEn": "Vertically opposite angles are equal.",
-   "learningOutcome": "Use theorems on vertically opposite angles"
-  },
-  {
-   "key": "g9-ch08-q09",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "සරල රේඛාවක් මත ලක්ෂ්‍යයක බද්ධ කෝණ දෙකක් (x + 30)° හා (2x)° වේ. x කීයද?",
-   "promptEn": "Two adjacent angles on a straight line are (x + 30)° and 2x°. Find x.",
-   "answer": "50",
-   "explanation": "3x + 30 = 180 → x = 50.",
-   "explanationEn": "3x + 30 = 180, so x = 50.",
-   "learningOutcome": "Use theorems on adjacent angles"
-  },
-  {
-   "key": "g9-ch08-q10",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "රේඛා දෙකක් සමාන්තර වන්නේ නම් ඒවායේ ඒකාන්තර කෝණ සමාන වේ.",
-   "promptEn": "If two lines are parallel, their alternate angles are equal.",
-   "correct": 0,
-   "explanation": "මෙය සමාන්තර රේඛා පිළිබඳ ප්‍රමේයයකි.",
-   "explanationEn": "This is a theorem on parallel lines.",
-   "learningOutcome": "Use theorems on parallel lines"
-  },
-  {
-   "key": "g9-ch08-q11",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "සමාන්තර රේඛාවල අනුරූප කෝණවල එකතුව සෑම විටම 180° වේ.",
-   "promptEn": "Corresponding angles on parallel lines always add to 180°.",
-   "correct": 1,
-   "explanation": "අනුරූප කෝණ සමාන වේ. එකතුව 180° වන්නේ මිත්‍ර කෝණවල ය.",
-   "explanationEn": "Corresponding angles are equal; it is co-interior angles that add to 180°.",
-   "learningOutcome": "Use theorems on parallel lines"
-  },
-  {
-   "key": "g9-ch08-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "තීර්යක් රේඛාවකින් සෑදෙන ඒකාන්තර කෝණ යුගලයක් සමාන නම් රේඛා දෙක ගැන කුමක් කිව හැකිද?",
-   "promptEn": "If a pair of alternate angles made by a transversal are equal, what can be said about the two lines?",
-   "options": [
-    "ඒවා සමාන්තර වේ",
-    "ඒවා ලම්බ වේ",
-    "ඒවා ඡේදනය වේ",
-    "කිසිවක් කිව නොහැක"
-   ],
-   "optionsEn": [
-    "They are parallel",
-    "They are perpendicular",
-    "They intersect",
-    "Nothing can be said"
-   ],
-   "correct": 0,
-   "explanation": "ඒකාන්තර කෝණ සමාන නම් රේඛා සමාන්තර වේ (විලෝම ප්‍රමේයය).",
-   "explanationEn": "Equal alternate angles mean the lines are parallel (the converse theorem).",
-   "learningOutcome": "Identify parallel lines from angles"
-  },
-  {
-   "key": "g9-ch08-q13",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "මිත්‍ර කෝණ යුගලයක එකතුව 175° නම් රේඛා දෙක සමාන්තර නොවේ.",
-   "promptEn": "If a pair of co-interior angles adds to 175°, the two lines are not parallel.",
-   "correct": 0,
-   "explanation": "සමාන්තර රේඛාවල මිත්‍ර කෝණ එකතුව 180° විය යුතුය.",
-   "explanationEn": "For parallel lines co-interior angles must add to 180°.",
-   "learningOutcome": "Identify parallel lines from angles"
-  },
-  {
-   "key": "g9-ch08-q14",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "AB ∥ CD වේ. තීර්යක් රේඛාව AB සමඟ 48° කෝණයක් සාදයි. CD මත එම පැත්තේ ඇති මිත්‍ර කෝණය අංශක කීයද?",
-   "promptEn": "AB ∥ CD. A transversal makes a 48° angle with AB. Find the co-interior angle on CD on the same side.",
-   "answer": "132",
-   "explanation": "180 − 48 = 132°.",
-   "explanationEn": "180 − 48 = 132°.",
-   "learningOutcome": "Solve problems on parallel lines"
-  },
-  {
-   "key": "g9-ch08-q15",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "සරල රේඛාවක එක් පැත්තක ලක්ෂ්‍යයක් වටා ඇති කෝණවල එකතුව කීයද?",
-   "promptEn": "What is the sum of the angles at a point on one side of a straight line?",
-   "options": [
-    "180°",
-    "90°",
-    "360°",
-    "270°"
-   ],
-   "optionsEn": [
-    "180°",
-    "90°",
-    "360°",
-    "270°"
-   ],
-   "correct": 0,
-   "explanation": "සරල රේඛාවක එක් පැත්තක කෝණ එකතුව 180°.",
-   "explanationEn": "Angles on one side of a straight line add to 180°.",
-   "learningOutcome": "Use theorems on adjacent angles"
-  }
- ]
+    "number": 8,
+    "part": 1,
+    "title": "සරල රේඛා, සමාන්තර රේඛා ආශ්‍රිත කෝණ",
+    "titleEn": "Angles Related to Straight Lines and Parallel Lines",
+    "outcomes": [
+        "සරල රේඛාවක් තවත් සරල රේඛාවකට හමු වීමෙන් හෝ ඡේදනය වීමෙන් සෑදෙන බද්ධ / ප්‍රතිමුඛ කෝණ ආශ්‍රිත ප්‍රමේය හඳුනා ගැනීම හා භාවිතය",
+        "තීර්යක් රේඛාවක් සරල රේඛා දෙකක් ඡේදනය කිරීමෙන් සෑදෙන කෝණ හඳුනා ගැනීම",
+        "සමාන්තර රේඛා හා තීර්යක් රේඛාවක් ආශ්‍රිත ප්‍රමේය හඳුනා ගැනීම හා ගැටලු විසඳීම"
+    ],
+    "outcomesEn": [
+        "Identify and use theorems on adjacent and vertically opposite angles",
+        "Identify angles formed when a transversal crosses two lines",
+        "Identify and use theorems on parallel lines and a transversal"
+    ],
+    "questions": [
+        {
+            "key": "g9-ch08-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "සමාන්තර රේඛා දෙකක් තීර්යක් රේඛාවකින් ඡේදනය කළ විට ඒකාන්තර කෝණ ගැන කුමක් සත්‍යද?",
+            "promptEn": "When a transversal crosses two parallel lines, what is true about alternate angles?",
+            "options": [
+                "ඒවා සමාන වේ",
+                "එකතුව 90°",
+                "එකතුව 360°",
+                "එකක් අනෙකේ දෙගුණයකි"
+            ],
+            "optionsEn": [
+                "They are equal",
+                "They add to 90°",
+                "They add to 360°",
+                "One is double the other"
+            ],
+            "correct": 0,
+            "explanation": "සමාන්තර රේඛාවල ඒකාන්තර කෝණ සමාන වේ.",
+            "explanationEn": "Alternate angles on parallel lines are equal.",
+            "learningOutcome": "Use theorems on parallel lines"
+        },
+        {
+            "key": "g9-ch08-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "සමාන්තර රේඛා දෙකක් තීර්යක් රේඛාවකින් ඡේදනය කළ විට අනුරූප කෝණ ගැන කුමක් සත්‍යද?",
+            "promptEn": "When a transversal crosses two parallel lines, what is true about corresponding angles?",
+            "options": [
+                "ඒවා සමාන වේ",
+                "එකතුව 180°",
+                "එකතුව 90°",
+                "ඒවා සෑම විටම ඍජු කෝණ ය"
+            ],
+            "optionsEn": [
+                "They are equal",
+                "They add to 180°",
+                "They add to 90°",
+                "They are always right angles"
+            ],
+            "correct": 0,
+            "explanation": "සමාන්තර රේඛාවල අනුරූප කෝණ සමාන වේ.",
+            "explanationEn": "Corresponding angles on parallel lines are equal.",
+            "learningOutcome": "Use theorems on parallel lines"
+        },
+        {
+            "key": "g9-ch08-q03",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා දෙකක් අතර තීර්යක් රේඛාවේ එකම පැත්තේ ඇති මිත්‍ර කෝණ (අභ්‍යන්තර කෝණ) ගැන කුමක් සත්‍යද?",
+            "promptEn": "For parallel lines, what is true about the co-interior (allied) angles on the same side of the transversal?",
+            "options": [
+                "එකතුව 180°",
+                "සමාන වේ",
+                "එකතුව 90°",
+                "එකතුව 360°"
+            ],
+            "optionsEn": [
+                "They add to 180°",
+                "They are equal",
+                "They add to 90°",
+                "They add to 360°"
+            ],
+            "correct": 0,
+            "explanation": "මිත්‍ර කෝණ පරිපූරක වේ.",
+            "explanationEn": "Co-interior angles are supplementary.",
+            "learningOutcome": "Use theorems on parallel lines"
+        },
+        {
+            "key": "g9-ch08-q04",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "සමාන්තර රේඛා දෙකක් තීර්යක් රේඛාවකින් ඡේදනය වේ. එක් ඒකාන්තර කෝණයක් 65° නම් අනෙක් ඒකාන්තර කෝණය අංශක කීයද?",
+            "promptEn": "A transversal crosses two parallel lines. One alternate angle is 65°. Find the other alternate angle.",
+            "answer": "65",
+            "explanation": "ඒකාන්තර කෝණ සමාන වේ.",
+            "explanationEn": "Alternate angles are equal.",
+            "learningOutcome": "Use theorems on parallel lines"
+        },
+        {
+            "key": "g9-ch08-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා දෙකක මිත්‍ර කෝණ යුගලයකින් එකක් 110° නම් අනෙක අංශක කීයද?",
+            "promptEn": "One of a pair of co-interior angles on parallel lines is 110°. Find the other.",
+            "answer": "70",
+            "explanation": "180 − 110 = 70°.",
+            "explanationEn": "180 − 110 = 70°.",
+            "learningOutcome": "Use theorems on parallel lines"
+        },
+        {
+            "key": "g9-ch08-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා දෙකක එක් අනුරූප කෝණයක් 3x° ද අනෙක 75° ද වේ. x කීයද?",
+            "promptEn": "Corresponding angles on parallel lines are 3x° and 75°. Find x.",
+            "answer": "25",
+            "explanation": "3x = 75 → x = 25.",
+            "explanationEn": "3x = 75, so x = 25.",
+            "learningOutcome": "Solve problems on parallel lines"
+        },
+        {
+            "key": "g9-ch08-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "සමාන්තර රේඛා දෙකක මිත්‍ර කෝණ (2x + 10)° හා (x + 20)° වේ. x කීයද?",
+            "promptEn": "Co-interior angles on parallel lines are (2x + 10)° and (x + 20)°. Find x.",
+            "answer": "50",
+            "explanation": "3x + 30 = 180 → x = 50.",
+            "explanationEn": "3x + 30 = 180, so x = 50.",
+            "learningOutcome": "Solve problems on parallel lines"
+        },
+        {
+            "key": "g9-ch08-q08",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සරල රේඛා දෙකක් ඡේදනය වී එක් කෝණයක් 72° වේ. ප්‍රතිමුඛ කෝණය අංශක කීයද?",
+            "promptEn": "Two straight lines cross and one angle is 72°. Find the vertically opposite angle.",
+            "answer": "72",
+            "explanation": "ප්‍රතිමුඛ කෝණ සමාන වේ.",
+            "explanationEn": "Vertically opposite angles are equal.",
+            "learningOutcome": "Use theorems on vertically opposite angles"
+        },
+        {
+            "key": "g9-ch08-q09",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "සරල රේඛාවක් මත ලක්ෂ්‍යයක බද්ධ කෝණ දෙකක් (x + 30)° හා (2x)° වේ. x කීයද?",
+            "promptEn": "Two adjacent angles on a straight line are (x + 30)° and 2x°. Find x.",
+            "answer": "50",
+            "explanation": "3x + 30 = 180 → x = 50.",
+            "explanationEn": "3x + 30 = 180, so x = 50.",
+            "learningOutcome": "Use theorems on adjacent angles"
+        },
+        {
+            "key": "g9-ch08-q10",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "රේඛා දෙකක් සමාන්තර වන්නේ නම් ඒවායේ ඒකාන්තර කෝණ සමාන වේ.",
+            "promptEn": "If two lines are parallel, their alternate angles are equal.",
+            "correct": 0,
+            "explanation": "මෙය සමාන්තර රේඛා පිළිබඳ ප්‍රමේයයකි.",
+            "explanationEn": "This is a theorem on parallel lines.",
+            "learningOutcome": "Use theorems on parallel lines"
+        },
+        {
+            "key": "g9-ch08-q11",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛාවල අනුරූප කෝණවල එකතුව සෑම විටම 180° වේ.",
+            "promptEn": "Corresponding angles on parallel lines always add to 180°.",
+            "correct": 1,
+            "explanation": "අනුරූප කෝණ සමාන වේ. එකතුව 180° වන්නේ මිත්‍ර කෝණවල ය.",
+            "explanationEn": "Corresponding angles are equal; it is co-interior angles that add to 180°.",
+            "learningOutcome": "Use theorems on parallel lines"
+        },
+        {
+            "key": "g9-ch08-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "තීර්යක් රේඛාවකින් සෑදෙන ඒකාන්තර කෝණ යුගලයක් සමාන නම් රේඛා දෙක ගැන කුමක් කිව හැකිද?",
+            "promptEn": "If a pair of alternate angles made by a transversal are equal, what can be said about the two lines?",
+            "options": [
+                "ඒවා සමාන්තර වේ",
+                "ඒවා ලම්බ වේ",
+                "ඒවා ඡේදනය වේ",
+                "කිසිවක් කිව නොහැක"
+            ],
+            "optionsEn": [
+                "They are parallel",
+                "They are perpendicular",
+                "They intersect",
+                "Nothing can be said"
+            ],
+            "correct": 0,
+            "explanation": "ඒකාන්තර කෝණ සමාන නම් රේඛා සමාන්තර වේ (විලෝම ප්‍රමේයය).",
+            "explanationEn": "Equal alternate angles mean the lines are parallel (the converse theorem).",
+            "learningOutcome": "Identify parallel lines from angles"
+        },
+        {
+            "key": "g9-ch08-q13",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "මිත්‍ර කෝණ යුගලයක එකතුව 175° නම් රේඛා දෙක සමාන්තර නොවේ.",
+            "promptEn": "If a pair of co-interior angles adds to 175°, the two lines are not parallel.",
+            "correct": 0,
+            "explanation": "සමාන්තර රේඛාවල මිත්‍ර කෝණ එකතුව 180° විය යුතුය.",
+            "explanationEn": "For parallel lines co-interior angles must add to 180°.",
+            "learningOutcome": "Identify parallel lines from angles"
+        },
+        {
+            "key": "g9-ch08-q14",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "AB ∥ CD වේ. තීර්යක් රේඛාව AB සමඟ 48° කෝණයක් සාදයි. CD මත එම පැත්තේ ඇති මිත්‍ර කෝණය අංශක කීයද?",
+            "promptEn": "AB ∥ CD. A transversal makes a 48° angle with AB. Find the co-interior angle on CD on the same side.",
+            "answer": "132",
+            "explanation": "180 − 48 = 132°.",
+            "explanationEn": "180 − 48 = 132°.",
+            "learningOutcome": "Solve problems on parallel lines"
+        },
+        {
+            "key": "g9-ch08-q15",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සරල රේඛාවක එක් පැත්තක ලක්ෂ්‍යයක් වටා ඇති කෝණවල එකතුව කීයද?",
+            "promptEn": "What is the sum of the angles at a point on one side of a straight line?",
+            "options": [
+                "180°",
+                "90°",
+                "360°",
+                "270°"
+            ],
+            "optionsEn": [
+                "180°",
+                "90°",
+                "360°",
+                "270°"
+            ],
+            "correct": 0,
+            "explanation": "සරල රේඛාවක එක් පැත්තක කෝණ එකතුව 180°.",
+            "explanationEn": "Angles on one side of a straight line add to 180°.",
+            "learningOutcome": "Use theorems on adjacent angles"
+        },
+        {
+            "key": "g9-ch08-g001",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 122°. අනුරූප කෝණය?",
+            "promptEn": "Parallel lines: one angle is 122°. The corresponding angle?",
+            "options": [
+                "120°",
+                "122°",
+                "132°",
+                "123°"
+            ],
+            "optionsEn": [
+                "120°",
+                "122°",
+                "132°",
+                "123°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 122°",
+            "explanationEn": "Correct answer: 122°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g002",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 41°. මිත්‍ර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 41°. The co-interior angle?",
+            "options": [
+                "137°",
+                "139°",
+                "140°",
+                "149°"
+            ],
+            "optionsEn": [
+                "137°",
+                "139°",
+                "140°",
+                "149°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 139°",
+            "explanationEn": "Correct answer: 139°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g003",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 98°. ඒකාන්තර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 98°. The alternate angle?",
+            "options": [
+                "108°",
+                "98°",
+                "96°",
+                "99°"
+            ],
+            "optionsEn": [
+                "108°",
+                "98°",
+                "96°",
+                "99°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 98°",
+            "explanationEn": "Correct answer: 98°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g004",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 142°. අනුරූප කෝණය?",
+            "promptEn": "Parallel lines: one angle is 142°. The corresponding angle?",
+            "options": [
+                "140°",
+                "143°",
+                "152°",
+                "142°"
+            ],
+            "optionsEn": [
+                "140°",
+                "143°",
+                "152°",
+                "142°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 142°",
+            "explanationEn": "Correct answer: 142°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g005",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 74°. ඒකාන්තර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 74°. The alternate angle?",
+            "options": [
+                "84°",
+                "75°",
+                "72°",
+                "74°"
+            ],
+            "optionsEn": [
+                "84°",
+                "75°",
+                "72°",
+                "74°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 74°",
+            "explanationEn": "Correct answer: 74°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g006",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 103°. ඒකාන්තර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 103°. The alternate angle?",
+            "options": [
+                "101°",
+                "103°",
+                "104°",
+                "113°"
+            ],
+            "optionsEn": [
+                "101°",
+                "103°",
+                "104°",
+                "113°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 103°",
+            "explanationEn": "Correct answer: 103°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g007",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 37°. මිත්‍ර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 37°. The co-interior angle?",
+            "options": [
+                "141°",
+                "153°",
+                "144°",
+                "143°"
+            ],
+            "optionsEn": [
+                "141°",
+                "153°",
+                "144°",
+                "143°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 143°",
+            "explanationEn": "Correct answer: 143°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g008",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 73°. ඒකාන්තර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 73°. The alternate angle?",
+            "options": [
+                "74°",
+                "83°",
+                "73°",
+                "71°"
+            ],
+            "optionsEn": [
+                "74°",
+                "83°",
+                "73°",
+                "71°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 73°",
+            "explanationEn": "Correct answer: 73°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g009",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 47°. ඒකාන්තර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 47°. The alternate angle?",
+            "options": [
+                "47°",
+                "57°",
+                "45°",
+                "48°"
+            ],
+            "optionsEn": [
+                "47°",
+                "57°",
+                "45°",
+                "48°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 47°",
+            "explanationEn": "Correct answer: 47°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g010",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 62°. ඒකාන්තර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 62°. The alternate angle?",
+            "options": [
+                "60°",
+                "63°",
+                "72°",
+                "62°"
+            ],
+            "optionsEn": [
+                "60°",
+                "63°",
+                "72°",
+                "62°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 62°",
+            "explanationEn": "Correct answer: 62°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g011",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 124°. අනුරූප කෝණය?",
+            "promptEn": "Parallel lines: one angle is 124°. The corresponding angle?",
+            "options": [
+                "122°",
+                "124°",
+                "125°",
+                "134°"
+            ],
+            "optionsEn": [
+                "122°",
+                "124°",
+                "125°",
+                "134°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 124°",
+            "explanationEn": "Correct answer: 124°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g012",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 96°. මිත්‍ර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 96°. The co-interior angle?",
+            "options": [
+                "85°",
+                "82°",
+                "94°",
+                "84°"
+            ],
+            "optionsEn": [
+                "85°",
+                "82°",
+                "94°",
+                "84°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 84°",
+            "explanationEn": "Correct answer: 84°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g013",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 66°. ඒකාන්තර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 66°. The alternate angle?",
+            "options": [
+                "67°",
+                "76°",
+                "66°",
+                "64°"
+            ],
+            "optionsEn": [
+                "67°",
+                "76°",
+                "66°",
+                "64°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 66°",
+            "explanationEn": "Correct answer: 66°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g014",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 144°. ඒකාන්තර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 144°. The alternate angle?",
+            "options": [
+                "144°",
+                "142°",
+                "145°",
+                "154°"
+            ],
+            "optionsEn": [
+                "144°",
+                "142°",
+                "145°",
+                "154°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 144°",
+            "explanationEn": "Correct answer: 144°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g015",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 83°. ඒකාන්තර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 83°. The alternate angle?",
+            "options": [
+                "93°",
+                "81°",
+                "83°",
+                "84°"
+            ],
+            "optionsEn": [
+                "93°",
+                "81°",
+                "83°",
+                "84°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 83°",
+            "explanationEn": "Correct answer: 83°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g016",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 91°. මිත්‍ර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 91°. The co-interior angle?",
+            "options": [
+                "89°",
+                "99°",
+                "90°",
+                "87°"
+            ],
+            "optionsEn": [
+                "89°",
+                "99°",
+                "90°",
+                "87°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 89°",
+            "explanationEn": "Correct answer: 89°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g017",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 38°. අනුරූප කෝණය?",
+            "promptEn": "Parallel lines: one angle is 38°. The corresponding angle?",
+            "options": [
+                "48°",
+                "36°",
+                "39°",
+                "38°"
+            ],
+            "optionsEn": [
+                "48°",
+                "36°",
+                "39°",
+                "38°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 38°",
+            "explanationEn": "Correct answer: 38°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g018",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 36°. අනුරූප කෝණය?",
+            "promptEn": "Parallel lines: one angle is 36°. The corresponding angle?",
+            "options": [
+                "37°",
+                "36°",
+                "46°",
+                "34°"
+            ],
+            "optionsEn": [
+                "37°",
+                "36°",
+                "46°",
+                "34°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 36°",
+            "explanationEn": "Correct answer: 36°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g019",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 108°. මිත්‍ර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 108°. The co-interior angle?",
+            "options": [
+                "70°",
+                "72°",
+                "73°",
+                "82°"
+            ],
+            "optionsEn": [
+                "70°",
+                "72°",
+                "73°",
+                "82°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 72°",
+            "explanationEn": "Correct answer: 72°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g020",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 134°. මිත්‍ර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 134°. The co-interior angle?",
+            "options": [
+                "47°",
+                "44°",
+                "56°",
+                "46°"
+            ],
+            "optionsEn": [
+                "47°",
+                "44°",
+                "56°",
+                "46°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 46°",
+            "explanationEn": "Correct answer: 46°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g021",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 139°. අනුරූප කෝණය?",
+            "promptEn": "Parallel lines: one angle is 139°. The corresponding angle?",
+            "options": [
+                "137°",
+                "139°",
+                "140°",
+                "149°"
+            ],
+            "optionsEn": [
+                "137°",
+                "139°",
+                "140°",
+                "149°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 139°",
+            "explanationEn": "Correct answer: 139°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g022",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 78°. මිත්‍ර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 78°. The co-interior angle?",
+            "options": [
+                "102°",
+                "100°",
+                "103°",
+                "112°"
+            ],
+            "optionsEn": [
+                "102°",
+                "100°",
+                "103°",
+                "112°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 102°",
+            "explanationEn": "Correct answer: 102°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g023",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 104°. ඒකාන්තර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 104°. The alternate angle?",
+            "options": [
+                "105°",
+                "114°",
+                "104°",
+                "102°"
+            ],
+            "optionsEn": [
+                "105°",
+                "114°",
+                "104°",
+                "102°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 104°",
+            "explanationEn": "Correct answer: 104°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g024",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 137°. මිත්‍ර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 137°. The co-interior angle?",
+            "options": [
+                "53°",
+                "44°",
+                "43°",
+                "41°"
+            ],
+            "optionsEn": [
+                "53°",
+                "44°",
+                "43°",
+                "41°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 43°",
+            "explanationEn": "Correct answer: 43°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g025",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 128°. අනුරූප කෝණය?",
+            "promptEn": "Parallel lines: one angle is 128°. The corresponding angle?",
+            "options": [
+                "129°",
+                "126°",
+                "128°",
+                "138°"
+            ],
+            "optionsEn": [
+                "129°",
+                "126°",
+                "128°",
+                "138°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 128°",
+            "explanationEn": "Correct answer: 128°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g026",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 125°. ඒකාන්තර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 125°. The alternate angle?",
+            "options": [
+                "135°",
+                "125°",
+                "123°",
+                "126°"
+            ],
+            "optionsEn": [
+                "135°",
+                "125°",
+                "123°",
+                "126°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 125°",
+            "explanationEn": "Correct answer: 125°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g027",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 114°. ඒකාන්තර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 114°. The alternate angle?",
+            "options": [
+                "114°",
+                "115°",
+                "112°",
+                "124°"
+            ],
+            "optionsEn": [
+                "114°",
+                "115°",
+                "112°",
+                "124°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 114°",
+            "explanationEn": "Correct answer: 114°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g028",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 123°. අනුරූප කෝණය?",
+            "promptEn": "Parallel lines: one angle is 123°. The corresponding angle?",
+            "options": [
+                "123°",
+                "121°",
+                "124°",
+                "133°"
+            ],
+            "optionsEn": [
+                "123°",
+                "121°",
+                "124°",
+                "133°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 123°",
+            "explanationEn": "Correct answer: 123°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g029",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 58°. ඒකාන්තර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 58°. The alternate angle?",
+            "options": [
+                "58°",
+                "59°",
+                "56°",
+                "68°"
+            ],
+            "optionsEn": [
+                "58°",
+                "59°",
+                "56°",
+                "68°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 58°",
+            "explanationEn": "Correct answer: 58°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g030",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 77°. අනුරූප කෝණය?",
+            "promptEn": "Parallel lines: one angle is 77°. The corresponding angle?",
+            "options": [
+                "77°",
+                "87°",
+                "78°",
+                "75°"
+            ],
+            "optionsEn": [
+                "77°",
+                "87°",
+                "78°",
+                "75°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 77°",
+            "explanationEn": "Correct answer: 77°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g031",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 53°. අනුරූප කෝණය?",
+            "promptEn": "Parallel lines: one angle is 53°. The corresponding angle?",
+            "options": [
+                "51°",
+                "54°",
+                "63°",
+                "53°"
+            ],
+            "optionsEn": [
+                "51°",
+                "54°",
+                "63°",
+                "53°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 53°",
+            "explanationEn": "Correct answer: 53°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g032",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 120°. මිත්‍ර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 120°. The co-interior angle?",
+            "options": [
+                "61°",
+                "58°",
+                "70°",
+                "60°"
+            ],
+            "optionsEn": [
+                "61°",
+                "58°",
+                "70°",
+                "60°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 60°",
+            "explanationEn": "Correct answer: 60°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g033",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 44°. මිත්‍ර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 44°. The co-interior angle?",
+            "options": [
+                "136°",
+                "134°",
+                "146°",
+                "137°"
+            ],
+            "optionsEn": [
+                "136°",
+                "134°",
+                "146°",
+                "137°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 136°",
+            "explanationEn": "Correct answer: 136°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g034",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 65°. ඒකාන්තර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 65°. The alternate angle?",
+            "options": [
+                "75°",
+                "65°",
+                "66°",
+                "63°"
+            ],
+            "optionsEn": [
+                "75°",
+                "65°",
+                "66°",
+                "63°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 65°",
+            "explanationEn": "Correct answer: 65°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g035",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 76°. මිත්‍ර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 76°. The co-interior angle?",
+            "options": [
+                "104°",
+                "114°",
+                "102°",
+                "105°"
+            ],
+            "optionsEn": [
+                "104°",
+                "114°",
+                "102°",
+                "105°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 104°",
+            "explanationEn": "Correct answer: 104°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g036",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 68°. අනුරූප කෝණය?",
+            "promptEn": "Parallel lines: one angle is 68°. The corresponding angle?",
+            "options": [
+                "66°",
+                "68°",
+                "78°",
+                "69°"
+            ],
+            "optionsEn": [
+                "66°",
+                "68°",
+                "78°",
+                "69°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 68°",
+            "explanationEn": "Correct answer: 68°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g037",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 43°. අනුරූප කෝණය?",
+            "promptEn": "Parallel lines: one angle is 43°. The corresponding angle?",
+            "options": [
+                "53°",
+                "44°",
+                "41°",
+                "43°"
+            ],
+            "optionsEn": [
+                "53°",
+                "44°",
+                "41°",
+                "43°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 43°",
+            "explanationEn": "Correct answer: 43°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g038",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 107°. අනුරූප කෝණය?",
+            "promptEn": "Parallel lines: one angle is 107°. The corresponding angle?",
+            "options": [
+                "107°",
+                "105°",
+                "117°",
+                "108°"
+            ],
+            "optionsEn": [
+                "107°",
+                "105°",
+                "117°",
+                "108°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 107°",
+            "explanationEn": "Correct answer: 107°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g039",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 85°. අනුරූප කෝණය?",
+            "promptEn": "Parallel lines: one angle is 85°. The corresponding angle?",
+            "options": [
+                "95°",
+                "86°",
+                "83°",
+                "85°"
+            ],
+            "optionsEn": [
+                "95°",
+                "86°",
+                "83°",
+                "85°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 85°",
+            "explanationEn": "Correct answer: 85°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g040",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 141°. ඒකාන්තර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 141°. The alternate angle?",
+            "options": [
+                "151°",
+                "139°",
+                "141°",
+                "142°"
+            ],
+            "optionsEn": [
+                "151°",
+                "139°",
+                "141°",
+                "142°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 141°",
+            "explanationEn": "Correct answer: 141°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g041",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 76°. ඒකාන්තර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 76°. The alternate angle?",
+            "options": [
+                "86°",
+                "74°",
+                "77°",
+                "76°"
+            ],
+            "optionsEn": [
+                "86°",
+                "74°",
+                "77°",
+                "76°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 76°",
+            "explanationEn": "Correct answer: 76°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g042",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 106°. ඒකාන්තර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 106°. The alternate angle?",
+            "options": [
+                "104°",
+                "107°",
+                "106°",
+                "116°"
+            ],
+            "optionsEn": [
+                "104°",
+                "107°",
+                "106°",
+                "116°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 106°",
+            "explanationEn": "Correct answer: 106°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g043",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 49°. අනුරූප කෝණය?",
+            "promptEn": "Parallel lines: one angle is 49°. The corresponding angle?",
+            "options": [
+                "50°",
+                "49°",
+                "47°",
+                "59°"
+            ],
+            "optionsEn": [
+                "50°",
+                "49°",
+                "47°",
+                "59°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 49°",
+            "explanationEn": "Correct answer: 49°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g044",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 57°. මිත්‍ර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 57°. The co-interior angle?",
+            "options": [
+                "124°",
+                "121°",
+                "133°",
+                "123°"
+            ],
+            "optionsEn": [
+                "124°",
+                "121°",
+                "133°",
+                "123°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 123°",
+            "explanationEn": "Correct answer: 123°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        },
+        {
+            "key": "g9-ch08-g045",
+            "generated": true,
+            "topic": "parallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තර රේඛා: කෝණය 110°. මිත්‍ර කෝණය?",
+            "promptEn": "Parallel lines: one angle is 110°. The co-interior angle?",
+            "options": [
+                "70°",
+                "68°",
+                "80°",
+                "71°"
+            ],
+            "optionsEn": [
+                "70°",
+                "68°",
+                "80°",
+                "71°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 70°",
+            "explanationEn": "Correct answer: 70°",
+            "learningOutcome": "Angles Related to Straight Lines and Parallel Lines: practice (parallel)"
+        }
+    ]
 }

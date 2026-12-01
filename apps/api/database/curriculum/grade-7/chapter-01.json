@@ -1,255 +1,2055 @@
 {
- "number": 1,
- "part": 1,
- "title": "සමමිතිය",
- "titleEn": "Symmetry",
- "outcomes": [
-  "ද්විපාර්ශ්වික සමමිතිය ඇති තල රූප හඳුනා ගැනීම",
-  "ද්විපාර්ශ්වික සමමිතික රූපයක සමමිති අක්ෂ ඇඳීම",
-  "කොටු රූල් කඩදාසි මත ද්විපාර්ශ්වික සමමිතික රූප නිර්මාණය කිරීම"
- ],
- "outcomesEn": [
-  "Identify plane figures with bilateral symmetry",
-  "Draw the axes of symmetry of a bilaterally symmetric figure",
-  "Create bilaterally symmetric figures on square ruled paper"
- ],
- "questions": [
-  {
-   "key": "g7-ch01-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "රූපයක් සරල රේඛාවක් ඔස්සේ නැමූ විට කොටස් දෙක එකිනෙක මත හරියටම සමපාත වේ නම්, එම රූපයට ඇත්තේ කුමක්ද?",
-   "promptEn": "If a figure is folded along a straight line and the two parts fit exactly on each other, what does the figure have?",
-   "options": [
-    "ද්විපාර්ශ්වික සමමිතිය",
-    "පරිමිතිය",
-    "වර්ගඵලය",
-    "සමාන්තර පාද"
-   ],
-   "optionsEn": [
-    "Bilateral symmetry",
-    "A perimeter",
-    "An area",
-    "Parallel sides"
-   ],
-   "correct": 0,
-   "explanation": "නැමූ විට කොටස් දෙක සමපාත වන රූප ද්විපාර්ශ්වික සමමිතික රූප වේ.",
-   "explanationEn": "Figures whose two halves match when folded have bilateral symmetry.",
-   "learningOutcome": "Identify bilateral symmetry"
-  },
-  {
-   "key": "g7-ch01-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "රූපයක් සමමිතික කොටස් දෙකකට බෙදෙන නැමුම් රේඛාව හඳුන්වන්නේ කෙසේද?",
-   "promptEn": "What is the fold line that divides a figure into two symmetric parts called?",
-   "options": [
-    "සමමිති අක්ෂය",
-    "විෂ්කම්භය",
-    "පාදය",
-    "විකර්ණය නොවන රේඛාව"
-   ],
-   "optionsEn": [
-    "Axis of symmetry",
-    "Diameter",
-    "Base",
-    "Non-diagonal line"
-   ],
-   "correct": 0,
-   "explanation": "රූපය සමමිතික කොටස් දෙකකට බෙදන රේඛාව සමමිති අක්ෂයයි.",
-   "explanationEn": "The line that splits a figure into two matching halves is the axis of symmetry.",
-   "learningOutcome": "Identify an axis of symmetry"
-  },
-  {
-   "key": "g7-ch01-q03",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "සමචතුරස්‍රයකට සමමිති අක්ෂ කීයක් තිබේද?",
-   "promptEn": "How many axes of symmetry does a square have?",
-   "answer": "4",
-   "explanation": "සම්මුඛ පාදවල මධ්‍ය ලක්ෂ්‍ය හරහා අක්ෂ 2 ක් හා විකර්ණ 2 ක් → 4.",
-   "explanationEn": "Two axes through the midpoints of opposite sides and two diagonals make 4.",
-   "learningOutcome": "Draw axes of symmetry"
-  },
-  {
-   "key": "g7-ch01-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "(සමචතුරස්‍රයක් නොවන) ඍජුකෝණාස්‍රයකට සමමිති අක්ෂ කීයක් තිබේද?",
-   "promptEn": "How many axes of symmetry does a rectangle (that is not a square) have?",
-   "answer": "2",
-   "explanation": "සම්මුඛ පාදවල මධ්‍ය ලක්ෂ්‍ය යා කරන රේඛා 2 පමණි. විකර්ණ සමමිති අක්ෂ නොවේ.",
-   "explanationEn": "Only the 2 lines joining midpoints of opposite sides. The diagonals are not axes of symmetry.",
-   "learningOutcome": "Draw axes of symmetry"
-  },
-  {
-   "key": "g7-ch01-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සමපාද ත්‍රිකෝණයකට සමමිති අක්ෂ කීයක් තිබේද?",
-   "promptEn": "How many axes of symmetry does an equilateral triangle have?",
-   "answer": "3",
-   "explanation": "එක් එක් ශීර්ෂයේ සිට සම්මුඛ පාදයේ මධ්‍ය ලක්ෂ්‍යයට රේඛාවක් → 3.",
-   "explanationEn": "One line from each vertex to the midpoint of the opposite side gives 3.",
-   "learningOutcome": "Draw axes of symmetry"
-  },
-  {
-   "key": "g7-ch01-q06",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පහත දැක්වෙන ඉංග්‍රීසි කැපිටල් අකුරු අතරින් සිරස් සමමිති අක්ෂයක් ඇත්තේ කුමකටද?",
-   "promptEn": "Which capital English letter has a vertical axis of symmetry?",
-   "options": [
-    "A",
-    "F",
-    "G",
-    "J"
-   ],
-   "optionsEn": [
-    "A",
-    "F",
-    "G",
-    "J"
-   ],
-   "correct": 0,
-   "explanation": "A අකුර මැදින් සිරස්ව නැමූ විට කොටස් දෙක සමපාත වේ.",
-   "explanationEn": "Folding A down the middle makes both halves match.",
-   "learningOutcome": "Identify bilateral symmetry"
-  },
-  {
-   "key": "g7-ch01-q07",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පහත දැක්වෙන ඉංග්‍රීසි කැපිටල් අකුරු අතරින් සමමිති අක්ෂයක් නොමැත්තේ කුමකටද?",
-   "promptEn": "Which capital English letter has no axis of symmetry?",
-   "options": [
-    "R",
-    "H",
-    "O",
-    "X"
-   ],
-   "optionsEn": [
-    "R",
-    "H",
-    "O",
-    "X"
-   ],
-   "correct": 0,
-   "explanation": "R අකුරට සමමිති අක්ෂයක් නැත. H, O, X වලට සමමිති අක්ෂ ඇත.",
-   "explanationEn": "R has no axis of symmetry. H, O and X all have axes of symmetry.",
-   "learningOutcome": "Identify bilateral symmetry"
-  },
-  {
-   "key": "g7-ch01-q08",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "වෘත්තයකට සමමිති අක්ෂ අනන්ත ගණනක් ඇත.",
-   "promptEn": "A circle has infinitely many axes of symmetry.",
-   "correct": 0,
-   "explanation": "කේන්ද්‍රය හරහා යන ඕනෑම විෂ්කම්භයක් සමමිති අක්ෂයකි.",
-   "explanationEn": "Any diameter through the centre is an axis of symmetry.",
-   "learningOutcome": "Identify axes of symmetry"
-  },
-  {
-   "key": "g7-ch01-q09",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "සමාන්තරාස්‍රයක (ඍජුකෝණාස්‍රයක් නොවන) විකර්ණ සමමිති අක්ෂ වේ.",
-   "promptEn": "The diagonals of a parallelogram (that is not a rectangle) are axes of symmetry.",
-   "correct": 1,
-   "explanation": "සාමාන්‍ය සමාන්තරාස්‍රයක් විකර්ණය ඔස්සේ නැමූ විට කොටස් සමපාත නොවේ. එයට සමමිති අක්ෂ නැත.",
-   "explanationEn": "Folding a general parallelogram along a diagonal does not make the halves match. It has no axis of symmetry.",
-   "learningOutcome": "Identify bilateral symmetry"
-  },
-  {
-   "key": "g7-ch01-q10",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සමද්විපාද ත්‍රිකෝණයකට (සමපාද නොවන) සමමිති අක්ෂ කීයක් තිබේද?",
-   "promptEn": "How many axes of symmetry does an isosceles triangle (not equilateral) have?",
-   "answer": "1",
-   "explanation": "සමාන පාද දෙක හමු වන ශීර්ෂයේ සිට ඉතිරි පාදයේ මධ්‍ය ලක්ෂ්‍යයට ඇති රේඛාව පමණි.",
-   "explanationEn": "Only the line from the vertex between the equal sides to the midpoint of the third side.",
-   "learningOutcome": "Draw axes of symmetry"
-  },
-  {
-   "key": "g7-ch01-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පහත දැක්වෙන ඒවා අතරින් ද්විපාර්ශ්වික සමමිතිය ඇත්තේ කුමකටද?",
-   "promptEn": "Which of the following has bilateral symmetry?",
-   "options": [
-    "සමනළයෙකුගේ රූපය",
-    "අහඹු ලෙස ඉරිතැලුණු ගලක්",
-    "ඉරුණු කඩදාසි කැබැල්ලක්",
-    "අවිධිමත් කොළ ගොඩක්"
-   ],
-   "optionsEn": [
-    "A picture of a butterfly",
-    "A randomly cracked stone",
-    "A torn piece of paper",
-    "An untidy pile of leaves"
-   ],
-   "correct": 0,
-   "explanation": "සමනළයාගේ වම් හා දකුණු පැති එකිනෙකට සමමිතිකයි.",
-   "explanationEn": "A butterfly's left and right sides mirror each other.",
-   "learningOutcome": "Identify bilateral symmetry"
-  },
-  {
-   "key": "g7-ch01-q12",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "සමමිතික රූපයක සමමිති අක්ෂයේ දෙපැත්තේ ඇති කොටස් දෙක හැඩයෙන් හා ප්‍රමාණයෙන් සමාන වේ.",
-   "promptEn": "In a symmetric figure, the two parts on either side of the axis of symmetry are equal in shape and size.",
-   "correct": 0,
-   "explanation": "ඒ නිසා නැමූ විට කොටස් දෙක සමපාත වේ.",
-   "explanationEn": "That is why the two parts fit together when folded.",
-   "learningOutcome": "Identify bilateral symmetry"
-  },
-  {
-   "key": "g7-ch01-q13",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "කොටු රූල් කඩදාසියක සිරස් සමමිති අක්ෂයට කොටු 3 ක් වමින් ලක්ෂ්‍යයක් ඇත. රූපය සමමිතික කිරීමට අනුරූප ලක්ෂ්‍යය ලකුණු කළ යුත්තේ කොහේද?",
-   "promptEn": "On square ruled paper, a point is 3 squares to the left of a vertical axis of symmetry. Where must the matching point go to make the figure symmetric?",
-   "options": [
-    "අක්ෂයට කොටු 3 ක් දකුණින්",
-    "අක්ෂයට කොටු 6 ක් දකුණින්",
-    "අක්ෂය මත",
-    "අක්ෂයට කොටු 3 ක් වමින්"
-   ],
-   "optionsEn": [
-    "3 squares to the right of the axis",
-    "6 squares to the right of the axis",
-    "On the axis",
-    "3 squares to the left of the axis"
-   ],
-   "correct": 0,
-   "explanation": "අනුරූප ලක්ෂ්‍යය අක්ෂයේ අනෙක් පැත්තේ එම දුරින්ම පිහිටයි.",
-   "explanationEn": "The matching point is the same distance away on the other side of the axis.",
-   "learningOutcome": "Create symmetric figures on square ruled paper"
-  },
-  {
-   "key": "g7-ch01-q14",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "සවිධි ෂඩස්‍රයකට (සමාන පාද 6 ක් ඇති) සමමිති අක්ෂ කීයක් තිබේද?",
-   "promptEn": "How many axes of symmetry does a regular hexagon (6 equal sides) have?",
-   "answer": "6",
-   "explanation": "සම්මුඛ ශීර්ෂ යා කරන අක්ෂ 3 ක් හා සම්මුඛ පාදවල මධ්‍ය ලක්ෂ්‍ය යා කරන අක්ෂ 3 ක් → 6.",
-   "explanationEn": "3 axes join opposite vertices and 3 join midpoints of opposite sides, making 6.",
-   "learningOutcome": "Draw axes of symmetry"
-  },
-  {
-   "key": "g7-ch01-q15",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "සෑම ත්‍රපීසියමකටම සමමිති අක්ෂයක් ඇත.",
-   "promptEn": "Every trapezium has an axis of symmetry.",
-   "correct": 1,
-   "explanation": "සමද්විපාද ත්‍රපීසියමකට පමණක් සමමිති අක්ෂයක් ඇත. අනෙක් ත්‍රපීසියම්වලට නැත.",
-   "explanationEn": "Only an isosceles trapezium has an axis of symmetry; other trapeziums do not.",
-   "learningOutcome": "Identify bilateral symmetry"
-  }
- ]
+    "number": 1,
+    "part": 1,
+    "title": "සමමිතිය",
+    "titleEn": "Symmetry",
+    "outcomes": [
+        "ද්විපාර්ශ්වික සමමිතිය ඇති තල රූප හඳුනා ගැනීම",
+        "ද්විපාර්ශ්වික සමමිතික රූපයක සමමිති අක්ෂ ඇඳීම",
+        "කොටු රූල් කඩදාසි මත ද්විපාර්ශ්වික සමමිතික රූප නිර්මාණය කිරීම"
+    ],
+    "outcomesEn": [
+        "Identify plane figures with bilateral symmetry",
+        "Draw the axes of symmetry of a bilaterally symmetric figure",
+        "Create bilaterally symmetric figures on square ruled paper"
+    ],
+    "questions": [
+        {
+            "key": "g7-ch01-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "රූපයක් සරල රේඛාවක් ඔස්සේ නැමූ විට කොටස් දෙක එකිනෙක මත හරියටම සමපාත වේ නම්, එම රූපයට ඇත්තේ කුමක්ද?",
+            "promptEn": "If a figure is folded along a straight line and the two parts fit exactly on each other, what does the figure have?",
+            "options": [
+                "ද්විපාර්ශ්වික සමමිතිය",
+                "පරිමිතිය",
+                "වර්ගඵලය",
+                "සමාන්තර පාද"
+            ],
+            "optionsEn": [
+                "Bilateral symmetry",
+                "A perimeter",
+                "An area",
+                "Parallel sides"
+            ],
+            "correct": 0,
+            "explanation": "නැමූ විට කොටස් දෙක සමපාත වන රූප ද්විපාර්ශ්වික සමමිතික රූප වේ.",
+            "explanationEn": "Figures whose two halves match when folded have bilateral symmetry.",
+            "learningOutcome": "Identify bilateral symmetry"
+        },
+        {
+            "key": "g7-ch01-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "රූපයක් සමමිතික කොටස් දෙකකට බෙදෙන නැමුම් රේඛාව හඳුන්වන්නේ කෙසේද?",
+            "promptEn": "What is the fold line that divides a figure into two symmetric parts called?",
+            "options": [
+                "සමමිති අක්ෂය",
+                "විෂ්කම්භය",
+                "පාදය",
+                "විකර්ණය නොවන රේඛාව"
+            ],
+            "optionsEn": [
+                "Axis of symmetry",
+                "Diameter",
+                "Base",
+                "Non-diagonal line"
+            ],
+            "correct": 0,
+            "explanation": "රූපය සමමිතික කොටස් දෙකකට බෙදන රේඛාව සමමිති අක්ෂයයි.",
+            "explanationEn": "The line that splits a figure into two matching halves is the axis of symmetry.",
+            "learningOutcome": "Identify an axis of symmetry"
+        },
+        {
+            "key": "g7-ch01-q03",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "සමචතුරස්‍රයකට සමමිති අක්ෂ කීයක් තිබේද?",
+            "promptEn": "How many axes of symmetry does a square have?",
+            "answer": "4",
+            "explanation": "සම්මුඛ පාදවල මධ්‍ය ලක්ෂ්‍ය හරහා අක්ෂ 2 ක් හා විකර්ණ 2 ක් → 4.",
+            "explanationEn": "Two axes through the midpoints of opposite sides and two diagonals make 4.",
+            "learningOutcome": "Draw axes of symmetry"
+        },
+        {
+            "key": "g7-ch01-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "(සමචතුරස්‍රයක් නොවන) ඍජුකෝණාස්‍රයකට සමමිති අක්ෂ කීයක් තිබේද?",
+            "promptEn": "How many axes of symmetry does a rectangle (that is not a square) have?",
+            "answer": "2",
+            "explanation": "සම්මුඛ පාදවල මධ්‍ය ලක්ෂ්‍ය යා කරන රේඛා 2 පමණි. විකර්ණ සමමිති අක්ෂ නොවේ.",
+            "explanationEn": "Only the 2 lines joining midpoints of opposite sides. The diagonals are not axes of symmetry.",
+            "learningOutcome": "Draw axes of symmetry"
+        },
+        {
+            "key": "g7-ch01-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සමපාද ත්‍රිකෝණයකට සමමිති අක්ෂ කීයක් තිබේද?",
+            "promptEn": "How many axes of symmetry does an equilateral triangle have?",
+            "answer": "3",
+            "explanation": "එක් එක් ශීර්ෂයේ සිට සම්මුඛ පාදයේ මධ්‍ය ලක්ෂ්‍යයට රේඛාවක් → 3.",
+            "explanationEn": "One line from each vertex to the midpoint of the opposite side gives 3.",
+            "learningOutcome": "Draw axes of symmetry"
+        },
+        {
+            "key": "g7-ch01-q06",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පහත දැක්වෙන ඉංග්‍රීසි කැපිටල් අකුරු අතරින් සිරස් සමමිති අක්ෂයක් ඇත්තේ කුමකටද?",
+            "promptEn": "Which capital English letter has a vertical axis of symmetry?",
+            "options": [
+                "A",
+                "F",
+                "G",
+                "J"
+            ],
+            "optionsEn": [
+                "A",
+                "F",
+                "G",
+                "J"
+            ],
+            "correct": 0,
+            "explanation": "A අකුර මැදින් සිරස්ව නැමූ විට කොටස් දෙක සමපාත වේ.",
+            "explanationEn": "Folding A down the middle makes both halves match.",
+            "learningOutcome": "Identify bilateral symmetry"
+        },
+        {
+            "key": "g7-ch01-q07",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පහත දැක්වෙන ඉංග්‍රීසි කැපිටල් අකුරු අතරින් සමමිති අක්ෂයක් නොමැත්තේ කුමකටද?",
+            "promptEn": "Which capital English letter has no axis of symmetry?",
+            "options": [
+                "R",
+                "H",
+                "O",
+                "X"
+            ],
+            "optionsEn": [
+                "R",
+                "H",
+                "O",
+                "X"
+            ],
+            "correct": 0,
+            "explanation": "R අකුරට සමමිති අක්ෂයක් නැත. H, O, X වලට සමමිති අක්ෂ ඇත.",
+            "explanationEn": "R has no axis of symmetry. H, O and X all have axes of symmetry.",
+            "learningOutcome": "Identify bilateral symmetry"
+        },
+        {
+            "key": "g7-ch01-q08",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "වෘත්තයකට සමමිති අක්ෂ අනන්ත ගණනක් ඇත.",
+            "promptEn": "A circle has infinitely many axes of symmetry.",
+            "correct": 0,
+            "explanation": "කේන්ද්‍රය හරහා යන ඕනෑම විෂ්කම්භයක් සමමිති අක්ෂයකි.",
+            "explanationEn": "Any diameter through the centre is an axis of symmetry.",
+            "learningOutcome": "Identify axes of symmetry"
+        },
+        {
+            "key": "g7-ch01-q09",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයක (ඍජුකෝණාස්‍රයක් නොවන) විකර්ණ සමමිති අක්ෂ වේ.",
+            "promptEn": "The diagonals of a parallelogram (that is not a rectangle) are axes of symmetry.",
+            "correct": 1,
+            "explanation": "සාමාන්‍ය සමාන්තරාස්‍රයක් විකර්ණය ඔස්සේ නැමූ විට කොටස් සමපාත නොවේ. එයට සමමිති අක්ෂ නැත.",
+            "explanationEn": "Folding a general parallelogram along a diagonal does not make the halves match. It has no axis of symmetry.",
+            "learningOutcome": "Identify bilateral symmetry"
+        },
+        {
+            "key": "g7-ch01-q10",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සමද්විපාද ත්‍රිකෝණයකට (සමපාද නොවන) සමමිති අක්ෂ කීයක් තිබේද?",
+            "promptEn": "How many axes of symmetry does an isosceles triangle (not equilateral) have?",
+            "answer": "1",
+            "explanation": "සමාන පාද දෙක හමු වන ශීර්ෂයේ සිට ඉතිරි පාදයේ මධ්‍ය ලක්ෂ්‍යයට ඇති රේඛාව පමණි.",
+            "explanationEn": "Only the line from the vertex between the equal sides to the midpoint of the third side.",
+            "learningOutcome": "Draw axes of symmetry"
+        },
+        {
+            "key": "g7-ch01-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පහත දැක්වෙන ඒවා අතරින් ද්විපාර්ශ්වික සමමිතිය ඇත්තේ කුමකටද?",
+            "promptEn": "Which of the following has bilateral symmetry?",
+            "options": [
+                "සමනළයෙකුගේ රූපය",
+                "අහඹු ලෙස ඉරිතැලුණු ගලක්",
+                "ඉරුණු කඩදාසි කැබැල්ලක්",
+                "අවිධිමත් කොළ ගොඩක්"
+            ],
+            "optionsEn": [
+                "A picture of a butterfly",
+                "A randomly cracked stone",
+                "A torn piece of paper",
+                "An untidy pile of leaves"
+            ],
+            "correct": 0,
+            "explanation": "සමනළයාගේ වම් හා දකුණු පැති එකිනෙකට සමමිතිකයි.",
+            "explanationEn": "A butterfly's left and right sides mirror each other.",
+            "learningOutcome": "Identify bilateral symmetry"
+        },
+        {
+            "key": "g7-ch01-q12",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "සමමිතික රූපයක සමමිති අක්ෂයේ දෙපැත්තේ ඇති කොටස් දෙක හැඩයෙන් හා ප්‍රමාණයෙන් සමාන වේ.",
+            "promptEn": "In a symmetric figure, the two parts on either side of the axis of symmetry are equal in shape and size.",
+            "correct": 0,
+            "explanation": "ඒ නිසා නැමූ විට කොටස් දෙක සමපාත වේ.",
+            "explanationEn": "That is why the two parts fit together when folded.",
+            "learningOutcome": "Identify bilateral symmetry"
+        },
+        {
+            "key": "g7-ch01-q13",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "කොටු රූල් කඩදාසියක සිරස් සමමිති අක්ෂයට කොටු 3 ක් වමින් ලක්ෂ්‍යයක් ඇත. රූපය සමමිතික කිරීමට අනුරූප ලක්ෂ්‍යය ලකුණු කළ යුත්තේ කොහේද?",
+            "promptEn": "On square ruled paper, a point is 3 squares to the left of a vertical axis of symmetry. Where must the matching point go to make the figure symmetric?",
+            "options": [
+                "අක්ෂයට කොටු 3 ක් දකුණින්",
+                "අක්ෂයට කොටු 6 ක් දකුණින්",
+                "අක්ෂය මත",
+                "අක්ෂයට කොටු 3 ක් වමින්"
+            ],
+            "optionsEn": [
+                "3 squares to the right of the axis",
+                "6 squares to the right of the axis",
+                "On the axis",
+                "3 squares to the left of the axis"
+            ],
+            "correct": 0,
+            "explanation": "අනුරූප ලක්ෂ්‍යය අක්ෂයේ අනෙක් පැත්තේ එම දුරින්ම පිහිටයි.",
+            "explanationEn": "The matching point is the same distance away on the other side of the axis.",
+            "learningOutcome": "Create symmetric figures on square ruled paper"
+        },
+        {
+            "key": "g7-ch01-q14",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "සවිධි ෂඩස්‍රයකට (සමාන පාද 6 ක් ඇති) සමමිති අක්ෂ කීයක් තිබේද?",
+            "promptEn": "How many axes of symmetry does a regular hexagon (6 equal sides) have?",
+            "answer": "6",
+            "explanation": "සම්මුඛ ශීර්ෂ යා කරන අක්ෂ 3 ක් හා සම්මුඛ පාදවල මධ්‍ය ලක්ෂ්‍ය යා කරන අක්ෂ 3 ක් → 6.",
+            "explanationEn": "3 axes join opposite vertices and 3 join midpoints of opposite sides, making 6.",
+            "learningOutcome": "Draw axes of symmetry"
+        },
+        {
+            "key": "g7-ch01-q15",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "සෑම ත්‍රපීසියමකටම සමමිති අක්ෂයක් ඇත.",
+            "promptEn": "Every trapezium has an axis of symmetry.",
+            "correct": 1,
+            "explanation": "සමද්විපාද ත්‍රපීසියමකට පමණක් සමමිති අක්ෂයක් ඇත. අනෙක් ත්‍රපීසියම්වලට නැත.",
+            "explanationEn": "Only an isosceles trapezium has an axis of symmetry; other trapeziums do not.",
+            "learningOutcome": "Identify bilateral symmetry"
+        },
+        {
+            "key": "g7-ch01-g001",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමද්විපාද ත්‍රිකෝණය: සමමිති අක්ෂ කීයද?",
+            "promptEn": "Lines of symmetry of an isosceles triangle?",
+            "options": [
+                "2",
+                "3",
+                "1",
+                "4"
+            ],
+            "optionsEn": [
+                "2",
+                "3",
+                "1",
+                "4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g002",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමද්විපාද ත්‍රිකෝණය: භ්‍රමණ සමමිති ගණය?",
+            "promptEn": "Order of rotational symmetry of an isosceles triangle?",
+            "options": [
+                "3",
+                "4",
+                "1",
+                "2"
+            ],
+            "optionsEn": [
+                "3",
+                "4",
+                "1",
+                "2"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g003",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'X' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'X'",
+            "options": [
+                "3",
+                "2",
+                "0",
+                "5"
+            ],
+            "optionsEn": [
+                "3",
+                "2",
+                "0",
+                "5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g004",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සවිධි ෂඩස්‍රය: භ්‍රමණ සමමිති ගණය?",
+            "promptEn": "Order of rotational symmetry of a regular hexagon?",
+            "options": [
+                "9",
+                "4",
+                "7",
+                "6"
+            ],
+            "optionsEn": [
+                "9",
+                "4",
+                "7",
+                "6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g005",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමචතුරස්‍රය: භ්‍රමණ සමමිති ගණය?",
+            "promptEn": "Order of rotational symmetry of a square?",
+            "options": [
+                "5",
+                "7",
+                "2",
+                "4"
+            ],
+            "optionsEn": [
+                "5",
+                "7",
+                "2",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g006",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමපාද ත්‍රිකෝණය: සමමිති අක්ෂ කීයද?",
+            "promptEn": "Lines of symmetry of an equilateral triangle?",
+            "options": [
+                "4",
+                "1",
+                "3",
+                "6"
+            ],
+            "optionsEn": [
+                "4",
+                "1",
+                "3",
+                "6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g007",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'F' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'F'",
+            "options": [
+                "1",
+                "0",
+                "3",
+                "2"
+            ],
+            "optionsEn": [
+                "1",
+                "0",
+                "3",
+                "2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g008",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'E' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'E'",
+            "options": [
+                "3",
+                "2",
+                "4",
+                "1"
+            ],
+            "optionsEn": [
+                "3",
+                "2",
+                "4",
+                "1"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g009",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමචතුරස්‍රය: සමමිති අක්ෂ කීයද?",
+            "promptEn": "Lines of symmetry of a square?",
+            "options": [
+                "4",
+                "7",
+                "5",
+                "2"
+            ],
+            "optionsEn": [
+                "4",
+                "7",
+                "5",
+                "2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g010",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සෘජුකෝණාස්‍රය: භ්‍රමණ සමමිති ගණය?",
+            "promptEn": "Order of rotational symmetry of a rectangle?",
+            "options": [
+                "0",
+                "3",
+                "2",
+                "5"
+            ],
+            "optionsEn": [
+                "0",
+                "3",
+                "2",
+                "5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g011",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'H' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'H'",
+            "options": [
+                "2",
+                "5",
+                "0",
+                "3"
+            ],
+            "optionsEn": [
+                "2",
+                "5",
+                "0",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g012",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සවිධි ෂඩස්‍රය: සමමිති අක්ෂ කීයද?",
+            "promptEn": "Lines of symmetry of a regular hexagon?",
+            "options": [
+                "9",
+                "6",
+                "4",
+                "7"
+            ],
+            "optionsEn": [
+                "9",
+                "6",
+                "4",
+                "7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g013",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'Z' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'Z'",
+            "options": [
+                "2",
+                "1",
+                "0",
+                "3"
+            ],
+            "optionsEn": [
+                "2",
+                "1",
+                "0",
+                "3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g014",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'A' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'A'",
+            "options": [
+                "3",
+                "4",
+                "2",
+                "1"
+            ],
+            "optionsEn": [
+                "3",
+                "4",
+                "2",
+                "1"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g015",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමපාද ත්‍රිකෝණය: භ්‍රමණ සමමිති ගණය?",
+            "promptEn": "Order of rotational symmetry of an equilateral triangle?",
+            "options": [
+                "6",
+                "3",
+                "4",
+                "1"
+            ],
+            "optionsEn": [
+                "6",
+                "3",
+                "4",
+                "1"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g016",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'M' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'M'",
+            "options": [
+                "2",
+                "3",
+                "4",
+                "1"
+            ],
+            "optionsEn": [
+                "2",
+                "3",
+                "4",
+                "1"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g017",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "රොම්බසය: සමමිති අක්ෂ කීයද?",
+            "promptEn": "Lines of symmetry of a rhombus?",
+            "options": [
+                "3",
+                "0",
+                "2",
+                "5"
+            ],
+            "optionsEn": [
+                "3",
+                "0",
+                "2",
+                "5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g018",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "රොම්බසය: භ්‍රමණ සමමිති ගණය?",
+            "promptEn": "Order of rotational symmetry of a rhombus?",
+            "options": [
+                "3",
+                "2",
+                "0",
+                "5"
+            ],
+            "optionsEn": [
+                "3",
+                "2",
+                "0",
+                "5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g019",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සෘජුකෝණාස්‍රය: සමමිති අක්ෂ කීයද?",
+            "promptEn": "Lines of symmetry of a rectangle?",
+            "options": [
+                "0",
+                "3",
+                "2",
+                "5"
+            ],
+            "optionsEn": [
+                "0",
+                "3",
+                "2",
+                "5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g020",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'O' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'O'",
+            "options": [
+                "5",
+                "2",
+                "0",
+                "3"
+            ],
+            "optionsEn": [
+                "5",
+                "2",
+                "0",
+                "3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g021",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'N' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'N'",
+            "options": [
+                "1",
+                "2",
+                "0",
+                "3"
+            ],
+            "optionsEn": [
+                "1",
+                "2",
+                "0",
+                "3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g022",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'T' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'T'",
+            "options": [
+                "4",
+                "1",
+                "3",
+                "2"
+            ],
+            "optionsEn": [
+                "4",
+                "1",
+                "3",
+                "2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g023",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'J' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'J'",
+            "options": [
+                "1",
+                "3",
+                "0",
+                "2"
+            ],
+            "optionsEn": [
+                "1",
+                "3",
+                "0",
+                "2"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g024",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සරුංගලය: භ්‍රමණ සමමිති ගණය?",
+            "promptEn": "Order of rotational symmetry of a kite?",
+            "options": [
+                "3",
+                "4",
+                "1",
+                "2"
+            ],
+            "optionsEn": [
+                "3",
+                "4",
+                "1",
+                "2"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g025",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමමිති අක්ෂ 4 ක් ඇති සවිධි බහුඅස්‍රයක පාද ගණන?",
+            "promptEn": "A regular polygon has 4 lines of symmetry. How many sides?",
+            "options": [
+                "4",
+                "2",
+                "5",
+                "7"
+            ],
+            "optionsEn": [
+                "4",
+                "2",
+                "5",
+                "7"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g026",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමද්විපාද තුන්නාසය: භ්‍රමණ සමමිති ගණය?",
+            "promptEn": "Order of rotational symmetry of an isosceles trapezium?",
+            "options": [
+                "1",
+                "3",
+                "2",
+                "4"
+            ],
+            "optionsEn": [
+                "1",
+                "3",
+                "2",
+                "4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g027",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සවිධි දසාස්‍රය: භ්‍රමණ සමමිති ගණය?",
+            "promptEn": "Order of rotational symmetry of a regular decagon?",
+            "options": [
+                "10",
+                "13",
+                "11",
+                "8"
+            ],
+            "optionsEn": [
+                "10",
+                "13",
+                "11",
+                "8"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g028",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සවිධි පංචාස්‍රය: සමමිති අක්ෂ කීයද?",
+            "promptEn": "Lines of symmetry of a regular pentagon?",
+            "options": [
+                "5",
+                "3",
+                "6",
+                "8"
+            ],
+            "optionsEn": [
+                "5",
+                "3",
+                "6",
+                "8"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g029",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 12 ක සවිධි බහුඅස්‍රයක සමමිති අක්ෂ?",
+            "promptEn": "Lines of symmetry of a regular polygon with 12 sides?",
+            "options": [
+                "13",
+                "10",
+                "12",
+                "15"
+            ],
+            "optionsEn": [
+                "13",
+                "10",
+                "12",
+                "15"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g030",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමද්විපාද තුන්නාසය: සමමිති අක්ෂ කීයද?",
+            "promptEn": "Lines of symmetry of an isosceles trapezium?",
+            "options": [
+                "1",
+                "4",
+                "3",
+                "2"
+            ],
+            "optionsEn": [
+                "1",
+                "4",
+                "3",
+                "2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g031",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රය: භ්‍රමණ සමමිති ගණය?",
+            "promptEn": "Order of rotational symmetry of a parallelogram?",
+            "options": [
+                "5",
+                "2",
+                "0",
+                "3"
+            ],
+            "optionsEn": [
+                "5",
+                "2",
+                "0",
+                "3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g032",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමමිති අක්ෂ 6 ක් ඇති සවිධි බහුඅස්‍රයක පාද ගණන?",
+            "promptEn": "A regular polygon has 6 lines of symmetry. How many sides?",
+            "options": [
+                "9",
+                "7",
+                "4",
+                "6"
+            ],
+            "optionsEn": [
+                "9",
+                "7",
+                "4",
+                "6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g033",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 6 ක සවිධි බහුඅස්‍රයක සමමිති අක්ෂ?",
+            "promptEn": "Lines of symmetry of a regular polygon with 6 sides?",
+            "options": [
+                "4",
+                "7",
+                "6",
+                "9"
+            ],
+            "optionsEn": [
+                "4",
+                "7",
+                "6",
+                "9"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g034",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 5 ක සවිධි බහුඅස්‍රයක සමමිති අක්ෂ?",
+            "promptEn": "Lines of symmetry of a regular polygon with 5 sides?",
+            "options": [
+                "8",
+                "5",
+                "6",
+                "3"
+            ],
+            "optionsEn": [
+                "8",
+                "5",
+                "6",
+                "3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g035",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'C' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'C'",
+            "options": [
+                "3",
+                "1",
+                "2",
+                "4"
+            ],
+            "optionsEn": [
+                "3",
+                "1",
+                "2",
+                "4"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g036",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමමිති අක්ෂ 5 ක් ඇති සවිධි බහුඅස්‍රයක පාද ගණන?",
+            "promptEn": "A regular polygon has 5 lines of symmetry. How many sides?",
+            "options": [
+                "3",
+                "8",
+                "6",
+                "5"
+            ],
+            "optionsEn": [
+                "3",
+                "8",
+                "6",
+                "5"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g037",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමමිති අක්ෂ 10 ක් ඇති සවිධි බහුඅස්‍රයක පාද ගණන?",
+            "promptEn": "A regular polygon has 10 lines of symmetry. How many sides?",
+            "options": [
+                "10",
+                "13",
+                "8",
+                "11"
+            ],
+            "optionsEn": [
+                "10",
+                "13",
+                "8",
+                "11"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g038",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමමිති අක්ෂ 12 ක් ඇති සවිධි බහුඅස්‍රයක පාද ගණන?",
+            "promptEn": "A regular polygon has 12 lines of symmetry. How many sides?",
+            "options": [
+                "13",
+                "10",
+                "15",
+                "12"
+            ],
+            "optionsEn": [
+                "13",
+                "10",
+                "15",
+                "12"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g039",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 10 ක සවිධි බහුඅස්‍රයක සමමිති අක්ෂ?",
+            "promptEn": "Lines of symmetry of a regular polygon with 10 sides?",
+            "options": [
+                "13",
+                "8",
+                "11",
+                "10"
+            ],
+            "optionsEn": [
+                "13",
+                "8",
+                "11",
+                "10"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g040",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමමිති අක්ෂ 9 ක් ඇති සවිධි බහුඅස්‍රයක පාද ගණන?",
+            "promptEn": "A regular polygon has 9 lines of symmetry. How many sides?",
+            "options": [
+                "10",
+                "12",
+                "7",
+                "9"
+            ],
+            "optionsEn": [
+                "10",
+                "12",
+                "7",
+                "9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g041",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂමපාද ත්‍රිකෝණය: සමමිති අක්ෂ කීයද?",
+            "promptEn": "Lines of symmetry of a scalene triangle?",
+            "options": [
+                "1",
+                "0",
+                "3",
+                "2"
+            ],
+            "optionsEn": [
+                "1",
+                "0",
+                "3",
+                "2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g042",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමමිති අක්ෂ 7 ක් ඇති සවිධි බහුඅස්‍රයක පාද ගණන?",
+            "promptEn": "A regular polygon has 7 lines of symmetry. How many sides?",
+            "options": [
+                "8",
+                "5",
+                "10",
+                "7"
+            ],
+            "optionsEn": [
+                "8",
+                "5",
+                "10",
+                "7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g043",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 7 ක සවිධි බහුඅස්‍රයක සමමිති අක්ෂ?",
+            "promptEn": "Lines of symmetry of a regular polygon with 7 sides?",
+            "options": [
+                "10",
+                "8",
+                "5",
+                "7"
+            ],
+            "optionsEn": [
+                "10",
+                "8",
+                "5",
+                "7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g044",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමමිති අක්ෂ 3 ක් ඇති සවිධි බහුඅස්‍රයක පාද ගණන?",
+            "promptEn": "A regular polygon has 3 lines of symmetry. How many sides?",
+            "options": [
+                "4",
+                "6",
+                "3",
+                "1"
+            ],
+            "optionsEn": [
+                "4",
+                "6",
+                "3",
+                "1"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g045",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'I' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'I'",
+            "options": [
+                "5",
+                "2",
+                "0",
+                "3"
+            ],
+            "optionsEn": [
+                "5",
+                "2",
+                "0",
+                "3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g046",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 11 ක සවිධි බහුඅස්‍රයක සමමිති අක්ෂ?",
+            "promptEn": "Lines of symmetry of a regular polygon with 11 sides?",
+            "options": [
+                "9",
+                "11",
+                "14",
+                "12"
+            ],
+            "optionsEn": [
+                "9",
+                "11",
+                "14",
+                "12"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 11",
+            "explanationEn": "Correct answer: 11",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g047",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සරුංගලය: සමමිති අක්ෂ කීයද?",
+            "promptEn": "Lines of symmetry of a kite?",
+            "options": [
+                "2",
+                "1",
+                "3",
+                "4"
+            ],
+            "optionsEn": [
+                "2",
+                "1",
+                "3",
+                "4"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g048",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'K' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'K'",
+            "options": [
+                "4",
+                "2",
+                "3",
+                "1"
+            ],
+            "optionsEn": [
+                "4",
+                "2",
+                "3",
+                "1"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g049",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'D' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'D'",
+            "options": [
+                "1",
+                "4",
+                "2",
+                "3"
+            ],
+            "optionsEn": [
+                "1",
+                "4",
+                "2",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g050",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂමපාද ත්‍රිකෝණය: භ්‍රමණ සමමිති ගණය?",
+            "promptEn": "Order of rotational symmetry of a scalene triangle?",
+            "options": [
+                "3",
+                "2",
+                "1",
+                "4"
+            ],
+            "optionsEn": [
+                "3",
+                "2",
+                "1",
+                "4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g051",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සවිධි දසාස්‍රය: සමමිති අක්ෂ කීයද?",
+            "promptEn": "Lines of symmetry of a regular decagon?",
+            "options": [
+                "8",
+                "11",
+                "10",
+                "13"
+            ],
+            "optionsEn": [
+                "8",
+                "11",
+                "10",
+                "13"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g052",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සවිධි පංචාස්‍රය: භ්‍රමණ සමමිති ගණය?",
+            "promptEn": "Order of rotational symmetry of a regular pentagon?",
+            "options": [
+                "5",
+                "6",
+                "8",
+                "3"
+            ],
+            "optionsEn": [
+                "5",
+                "6",
+                "8",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g053",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමමිති අක්ෂ 11 ක් ඇති සවිධි බහුඅස්‍රයක පාද ගණන?",
+            "promptEn": "A regular polygon has 11 lines of symmetry. How many sides?",
+            "options": [
+                "11",
+                "9",
+                "12",
+                "14"
+            ],
+            "optionsEn": [
+                "11",
+                "9",
+                "12",
+                "14"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 11",
+            "explanationEn": "Correct answer: 11",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g054",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 9 ක සවිධි බහුඅස්‍රයක සමමිති අක්ෂ?",
+            "promptEn": "Lines of symmetry of a regular polygon with 9 sides?",
+            "options": [
+                "12",
+                "7",
+                "10",
+                "9"
+            ],
+            "optionsEn": [
+                "12",
+                "7",
+                "10",
+                "9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g055",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'S' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'S'",
+            "options": [
+                "3",
+                "0",
+                "2",
+                "1"
+            ],
+            "optionsEn": [
+                "3",
+                "0",
+                "2",
+                "1"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g056",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 8 ක සවිධි බහුඅස්‍රයක සමමිති අක්ෂ?",
+            "promptEn": "Lines of symmetry of a regular polygon with 8 sides?",
+            "options": [
+                "6",
+                "8",
+                "11",
+                "9"
+            ],
+            "optionsEn": [
+                "6",
+                "8",
+                "11",
+                "9"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g057",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'L' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'L'",
+            "options": [
+                "2",
+                "1",
+                "3",
+                "0"
+            ],
+            "optionsEn": [
+                "2",
+                "1",
+                "3",
+                "0"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g058",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සවිධි අෂ්ටාස්‍රය: සමමිති අක්ෂ කීයද?",
+            "promptEn": "Lines of symmetry of a regular octagon?",
+            "options": [
+                "6",
+                "9",
+                "8",
+                "11"
+            ],
+            "optionsEn": [
+                "6",
+                "9",
+                "8",
+                "11"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g059",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'R' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'R'",
+            "options": [
+                "0",
+                "1",
+                "2",
+                "3"
+            ],
+            "optionsEn": [
+                "0",
+                "1",
+                "2",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g060",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 4 ක සවිධි බහුඅස්‍රයක සමමිති අක්ෂ?",
+            "promptEn": "Lines of symmetry of a regular polygon with 4 sides?",
+            "options": [
+                "5",
+                "7",
+                "2",
+                "4"
+            ],
+            "optionsEn": [
+                "5",
+                "7",
+                "2",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g061",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'Y' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'Y'",
+            "options": [
+                "4",
+                "2",
+                "3",
+                "1"
+            ],
+            "optionsEn": [
+                "4",
+                "2",
+                "3",
+                "1"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g062",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'G' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'G'",
+            "options": [
+                "2",
+                "1",
+                "0",
+                "3"
+            ],
+            "optionsEn": [
+                "2",
+                "1",
+                "0",
+                "3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g063",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 3 ක සවිධි බහුඅස්‍රයක සමමිති අක්ෂ?",
+            "promptEn": "Lines of symmetry of a regular polygon with 3 sides?",
+            "options": [
+                "6",
+                "3",
+                "4",
+                "1"
+            ],
+            "optionsEn": [
+                "6",
+                "3",
+                "4",
+                "1"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g064",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමමිති අක්ෂ 8 ක් ඇති සවිධි බහුඅස්‍රයක පාද ගණන?",
+            "promptEn": "A regular polygon has 8 lines of symmetry. How many sides?",
+            "options": [
+                "9",
+                "8",
+                "11",
+                "6"
+            ],
+            "optionsEn": [
+                "9",
+                "8",
+                "11",
+                "6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g065",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'Q' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'Q'",
+            "options": [
+                "3",
+                "1",
+                "0",
+                "2"
+            ],
+            "optionsEn": [
+                "3",
+                "1",
+                "0",
+                "2"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g066",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'U' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'U'",
+            "options": [
+                "4",
+                "3",
+                "1",
+                "2"
+            ],
+            "optionsEn": [
+                "4",
+                "3",
+                "1",
+                "2"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g067",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සවිධි අෂ්ටාස්‍රය: භ්‍රමණ සමමිති ගණය?",
+            "promptEn": "Order of rotational symmetry of a regular octagon?",
+            "options": [
+                "8",
+                "11",
+                "6",
+                "9"
+            ],
+            "optionsEn": [
+                "8",
+                "11",
+                "6",
+                "9"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g068",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රය: සමමිති අක්ෂ කීයද?",
+            "promptEn": "Lines of symmetry of a parallelogram?",
+            "options": [
+                "3",
+                "0",
+                "2",
+                "1"
+            ],
+            "optionsEn": [
+                "3",
+                "0",
+                "2",
+                "1"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g069",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'W' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'W'",
+            "options": [
+                "2",
+                "1",
+                "3",
+                "4"
+            ],
+            "optionsEn": [
+                "2",
+                "1",
+                "3",
+                "4"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g070",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'P' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'P'",
+            "options": [
+                "1",
+                "0",
+                "2",
+                "3"
+            ],
+            "optionsEn": [
+                "1",
+                "0",
+                "2",
+                "3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g071",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'V' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'V'",
+            "options": [
+                "3",
+                "4",
+                "2",
+                "1"
+            ],
+            "optionsEn": [
+                "3",
+                "4",
+                "2",
+                "1"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g7-ch01-g072",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'B' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'B'",
+            "options": [
+                "1",
+                "2",
+                "4",
+                "3"
+            ],
+            "optionsEn": [
+                "1",
+                "2",
+                "4",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        }
+    ]
 }

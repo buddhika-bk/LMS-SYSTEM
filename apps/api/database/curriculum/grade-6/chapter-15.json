@@ -1,219 +1,1644 @@
 {
- "number": 15,
- "part": 2,
- "title": "දිග",
- "titleEn": "Length",
- "outcomes": [
-  "දිග මැනීමට භාවිත කරන ඒකක හඳුනා ගැනීම",
-  "දිග මනින විවිධ ඒකක අතර සම්බන්ධය හඳුනා ගැනීම",
-  "සරල රේඛීය තල රූපයක පරිමිතිය සෙවීම"
- ],
- "outcomesEn": [
-  "Identify the units that are used to measure length",
-  "Identify the relationship between the different units of measuring length",
-  "Find the perimeter of a rectilinear plane figure"
- ],
- "questions": [
-  {
-   "key": "g6-ch15-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "මීටරයක සෙන්ටිමීටර කීයක් තිබේද?",
-   "promptEn": "How many centimetres are there in one metre?",
-   "answer": "100",
-   "explanation": "1 m = 100 cm.",
-   "explanationEn": "1 m = 100 cm.",
-   "learningOutcome": "Know relationships between units of length"
-  },
-  {
-   "key": "g6-ch15-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "සෙන්ටිමීටරයක මිලිමීටර කීයක් තිබේද?",
-   "promptEn": "How many millimetres are there in one centimetre?",
-   "answer": "10",
-   "explanation": "1 cm = 10 mm.",
-   "explanationEn": "1 cm = 10 mm.",
-   "learningOutcome": "Know relationships between units of length"
-  },
-  {
-   "key": "g6-ch15-q03",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "කිලෝමීටරයක මීටර කීයක් තිබේද?",
-   "promptEn": "How many metres are there in one kilometre?",
-   "answer": "1000",
-   "explanation": "1 km = 1000 m.",
-   "explanationEn": "1 km = 1000 m.",
-   "learningOutcome": "Know relationships between units of length"
-  },
-  {
-   "key": "g6-ch15-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "3 m 25 cm සෙන්ටිමීටරවලින් කීයද?",
-   "promptEn": "How many centimetres is 3 m 25 cm?",
-   "answer": "325",
-   "explanation": "3 m = 300 cm. 300 + 25 = 325 cm.",
-   "explanationEn": "3 m = 300 cm, and 300 + 25 = 325 cm.",
-   "learningOutcome": "Convert between units of length"
-  },
-  {
-   "key": "g6-ch15-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "45 mm සෙන්ටිමීටරවලින් කීයද?",
-   "promptEn": "How many centimetres is 45 mm?",
-   "answer": "4.5",
-   "explanation": "10 mm = 1 cm. 45 ÷ 10 = 4.5 cm.",
-   "explanationEn": "10 mm = 1 cm, so 45 ÷ 10 = 4.5 cm.",
-   "learningOutcome": "Convert between units of length"
-  },
-  {
-   "key": "g6-ch15-q06",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "ගම් දෙකක් අතර දුර මැනීමට වඩාත් සුදුසු ඒකකය කුමක්ද?",
-   "promptEn": "Which unit is most suitable for measuring the distance between two villages?",
-   "options": [
-    "කිලෝමීටර",
-    "සෙන්ටිමීටර",
-    "මිලිමීටර",
-    "මීටර"
-   ],
-   "optionsEn": [
-    "Kilometres",
-    "Centimetres",
-    "Millimetres",
-    "Metres"
-   ],
-   "correct": 0,
-   "explanation": "විශාල දුර මැනීමට කිලෝමීටර භාවිත කරයි.",
-   "explanationEn": "Large distances are measured in kilometres.",
-   "learningOutcome": "Choose suitable units of length"
-  },
-  {
-   "key": "g6-ch15-q07",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පැන්සලක දිග මැනීමට වඩාත් සුදුසු ඒකකය කුමක්ද?",
-   "promptEn": "Which unit is most suitable for measuring the length of a pencil?",
-   "options": [
-    "සෙන්ටිමීටර",
-    "කිලෝමීටර",
-    "මීටර",
-    "ලීටර"
-   ],
-   "optionsEn": [
-    "Centimetres",
-    "Kilometres",
-    "Metres",
-    "Litres"
-   ],
-   "correct": 0,
-   "explanation": "පැන්සලක් වැනි කුඩා දිගක් සෙන්ටිමීටරවලින් මනී.",
-   "explanationEn": "A short length like a pencil is measured in centimetres.",
-   "learningOutcome": "Choose suitable units of length"
-  },
-  {
-   "key": "g6-ch15-q08",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "දිග 7 cm හා පළල 4 cm වන ඍජුකෝණාස්‍රයක පරිමිතිය කීයද? (cm වලින්)",
-   "promptEn": "What is the perimeter of a rectangle 7 cm long and 4 cm wide, in cm?",
-   "answer": "22",
-   "explanation": "පරිමිතිය = 7 + 4 + 7 + 4 = 22 cm.",
-   "explanationEn": "Perimeter = 7 + 4 + 7 + 4 = 22 cm.",
-   "learningOutcome": "Find the perimeter of a rectangle"
-  },
-  {
-   "key": "g6-ch15-q09",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "පාදයක දිග 9 cm වන සමචතුරස්‍රයක පරිමිතිය කීයද? (cm වලින්)",
-   "promptEn": "What is the perimeter of a square with sides of 9 cm, in cm?",
-   "answer": "36",
-   "explanation": "පරිමිතිය = 4 × 9 = 36 cm.",
-   "explanationEn": "Perimeter = 4 × 9 = 36 cm.",
-   "learningOutcome": "Find the perimeter of a square"
-  },
-  {
-   "key": "g6-ch15-q10",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "පාද 5 cm, 6 cm හා 8 cm වන ත්‍රිකෝණයක පරිමිතිය කීයද? (cm වලින්)",
-   "promptEn": "A triangle has sides of 5 cm, 6 cm and 8 cm. What is its perimeter in cm?",
-   "answer": "19",
-   "explanation": "පරිමිතිය = 5 + 6 + 8 = 19 cm.",
-   "explanationEn": "Perimeter = 5 + 6 + 8 = 19 cm.",
-   "learningOutcome": "Find the perimeter of a rectilinear figure"
-  },
-  {
-   "key": "g6-ch15-q11",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "2 km = 2000 m වේ.",
-   "promptEn": "2 km = 2000 m.",
-   "correct": 0,
-   "explanation": "1 km = 1000 m නිසා 2 km = 2000 m.",
-   "explanationEn": "1 km = 1000 m, so 2 km = 2000 m.",
-   "learningOutcome": "Convert between units of length"
-  },
-  {
-   "key": "g6-ch15-q12",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "1 m 5 cm = 150 cm වේ.",
-   "promptEn": "1 m 5 cm = 150 cm.",
-   "correct": 1,
-   "explanation": "1 m 5 cm = 100 cm + 5 cm = 105 cm.",
-   "explanationEn": "1 m 5 cm = 100 cm + 5 cm = 105 cm.",
-   "learningOutcome": "Convert between units of length"
-  },
-  {
-   "key": "g6-ch15-q13",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පරිමිතිය යනු කුමක්ද?",
-   "promptEn": "What is perimeter?",
-   "options": [
-    "තල රූපයක මායිම වටා ඇති මුළු දිග",
-    "තල රූපයක් ආවරණය කරන ඉඩ",
-    "රූපයක පාද ගණන",
-    "රූපයක උස"
-   ],
-   "optionsEn": [
-    "The total length around the boundary of a plane figure",
-    "The space a plane figure covers",
-    "The number of sides of a figure",
-    "The height of a figure"
-   ],
-   "correct": 0,
-   "explanation": "පරිමිතිය යනු මායිම වටා ඇති සියලු පාදවල දිගවල එකතුවයි.",
-   "explanationEn": "Perimeter is the sum of the lengths of all sides around the boundary.",
-   "learningOutcome": "Understand perimeter"
-  },
-  {
-   "key": "g6-ch15-q14",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "දිග 12 m හා පළල 8 m වන ඍජුකෝණාස්‍රාකාර බිම් කැබැල්ලක් වටා එක් වටයක් වැටක් ගැසීමට අවශ්‍ය කම්බි දිග කීයද? (m වලින්)",
-   "promptEn": "A rectangular plot is 12 m long and 8 m wide. How many metres of wire are needed to go once around it?",
-   "answer": "40",
-   "explanation": "පරිමිතිය = 12 + 8 + 12 + 8 = 40 m.",
-   "explanationEn": "Perimeter = 12 + 8 + 12 + 8 = 40 m.",
-   "learningOutcome": "Solve problems using perimeter"
-  },
-  {
-   "key": "g6-ch15-q15",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "පරිමිතිය 28 cm වන සමචතුරස්‍රයක එක් පාදයක දිග කීයද? (cm වලින්)",
-   "promptEn": "A square has a perimeter of 28 cm. How long is one side in cm?",
-   "answer": "7",
-   "explanation": "පාද හතර සමාන නිසා 28 ÷ 4 = 7 cm.",
-   "explanationEn": "The four sides are equal, so 28 ÷ 4 = 7 cm.",
-   "learningOutcome": "Solve problems using perimeter"
-  }
- ]
+    "number": 15,
+    "part": 2,
+    "title": "දිග",
+    "titleEn": "Length",
+    "outcomes": [
+        "දිග මැනීමට භාවිත කරන ඒකක හඳුනා ගැනීම",
+        "දිග මනින විවිධ ඒකක අතර සම්බන්ධය හඳුනා ගැනීම",
+        "සරල රේඛීය තල රූපයක පරිමිතිය සෙවීම"
+    ],
+    "outcomesEn": [
+        "Identify the units that are used to measure length",
+        "Identify the relationship between the different units of measuring length",
+        "Find the perimeter of a rectilinear plane figure"
+    ],
+    "questions": [
+        {
+            "key": "g6-ch15-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "මීටරයක සෙන්ටිමීටර කීයක් තිබේද?",
+            "promptEn": "How many centimetres are there in one metre?",
+            "answer": "100",
+            "explanation": "1 m = 100 cm.",
+            "explanationEn": "1 m = 100 cm.",
+            "learningOutcome": "Know relationships between units of length"
+        },
+        {
+            "key": "g6-ch15-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "සෙන්ටිමීටරයක මිලිමීටර කීයක් තිබේද?",
+            "promptEn": "How many millimetres are there in one centimetre?",
+            "answer": "10",
+            "explanation": "1 cm = 10 mm.",
+            "explanationEn": "1 cm = 10 mm.",
+            "learningOutcome": "Know relationships between units of length"
+        },
+        {
+            "key": "g6-ch15-q03",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "කිලෝමීටරයක මීටර කීයක් තිබේද?",
+            "promptEn": "How many metres are there in one kilometre?",
+            "answer": "1000",
+            "explanation": "1 km = 1000 m.",
+            "explanationEn": "1 km = 1000 m.",
+            "learningOutcome": "Know relationships between units of length"
+        },
+        {
+            "key": "g6-ch15-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "3 m 25 cm සෙන්ටිමීටරවලින් කීයද?",
+            "promptEn": "How many centimetres is 3 m 25 cm?",
+            "answer": "325",
+            "explanation": "3 m = 300 cm. 300 + 25 = 325 cm.",
+            "explanationEn": "3 m = 300 cm, and 300 + 25 = 325 cm.",
+            "learningOutcome": "Convert between units of length"
+        },
+        {
+            "key": "g6-ch15-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "45 mm සෙන්ටිමීටරවලින් කීයද?",
+            "promptEn": "How many centimetres is 45 mm?",
+            "answer": "4.5",
+            "explanation": "10 mm = 1 cm. 45 ÷ 10 = 4.5 cm.",
+            "explanationEn": "10 mm = 1 cm, so 45 ÷ 10 = 4.5 cm.",
+            "learningOutcome": "Convert between units of length"
+        },
+        {
+            "key": "g6-ch15-q06",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "ගම් දෙකක් අතර දුර මැනීමට වඩාත් සුදුසු ඒකකය කුමක්ද?",
+            "promptEn": "Which unit is most suitable for measuring the distance between two villages?",
+            "options": [
+                "කිලෝමීටර",
+                "සෙන්ටිමීටර",
+                "මිලිමීටර",
+                "මීටර"
+            ],
+            "optionsEn": [
+                "Kilometres",
+                "Centimetres",
+                "Millimetres",
+                "Metres"
+            ],
+            "correct": 0,
+            "explanation": "විශාල දුර මැනීමට කිලෝමීටර භාවිත කරයි.",
+            "explanationEn": "Large distances are measured in kilometres.",
+            "learningOutcome": "Choose suitable units of length"
+        },
+        {
+            "key": "g6-ch15-q07",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පැන්සලක දිග මැනීමට වඩාත් සුදුසු ඒකකය කුමක්ද?",
+            "promptEn": "Which unit is most suitable for measuring the length of a pencil?",
+            "options": [
+                "සෙන්ටිමීටර",
+                "කිලෝමීටර",
+                "මීටර",
+                "ලීටර"
+            ],
+            "optionsEn": [
+                "Centimetres",
+                "Kilometres",
+                "Metres",
+                "Litres"
+            ],
+            "correct": 0,
+            "explanation": "පැන්සලක් වැනි කුඩා දිගක් සෙන්ටිමීටරවලින් මනී.",
+            "explanationEn": "A short length like a pencil is measured in centimetres.",
+            "learningOutcome": "Choose suitable units of length"
+        },
+        {
+            "key": "g6-ch15-q08",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "දිග 7 cm හා පළල 4 cm වන ඍජුකෝණාස්‍රයක පරිමිතිය කීයද? (cm වලින්)",
+            "promptEn": "What is the perimeter of a rectangle 7 cm long and 4 cm wide, in cm?",
+            "answer": "22",
+            "explanation": "පරිමිතිය = 7 + 4 + 7 + 4 = 22 cm.",
+            "explanationEn": "Perimeter = 7 + 4 + 7 + 4 = 22 cm.",
+            "learningOutcome": "Find the perimeter of a rectangle"
+        },
+        {
+            "key": "g6-ch15-q09",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "පාදයක දිග 9 cm වන සමචතුරස්‍රයක පරිමිතිය කීයද? (cm වලින්)",
+            "promptEn": "What is the perimeter of a square with sides of 9 cm, in cm?",
+            "answer": "36",
+            "explanation": "පරිමිතිය = 4 × 9 = 36 cm.",
+            "explanationEn": "Perimeter = 4 × 9 = 36 cm.",
+            "learningOutcome": "Find the perimeter of a square"
+        },
+        {
+            "key": "g6-ch15-q10",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "පාද 5 cm, 6 cm හා 8 cm වන ත්‍රිකෝණයක පරිමිතිය කීයද? (cm වලින්)",
+            "promptEn": "A triangle has sides of 5 cm, 6 cm and 8 cm. What is its perimeter in cm?",
+            "answer": "19",
+            "explanation": "පරිමිතිය = 5 + 6 + 8 = 19 cm.",
+            "explanationEn": "Perimeter = 5 + 6 + 8 = 19 cm.",
+            "learningOutcome": "Find the perimeter of a rectilinear figure"
+        },
+        {
+            "key": "g6-ch15-q11",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "2 km = 2000 m වේ.",
+            "promptEn": "2 km = 2000 m.",
+            "correct": 0,
+            "explanation": "1 km = 1000 m නිසා 2 km = 2000 m.",
+            "explanationEn": "1 km = 1000 m, so 2 km = 2000 m.",
+            "learningOutcome": "Convert between units of length"
+        },
+        {
+            "key": "g6-ch15-q12",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "1 m 5 cm = 150 cm වේ.",
+            "promptEn": "1 m 5 cm = 150 cm.",
+            "correct": 1,
+            "explanation": "1 m 5 cm = 100 cm + 5 cm = 105 cm.",
+            "explanationEn": "1 m 5 cm = 100 cm + 5 cm = 105 cm.",
+            "learningOutcome": "Convert between units of length"
+        },
+        {
+            "key": "g6-ch15-q13",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමිතිය යනු කුමක්ද?",
+            "promptEn": "What is perimeter?",
+            "options": [
+                "තල රූපයක මායිම වටා ඇති මුළු දිග",
+                "තල රූපයක් ආවරණය කරන ඉඩ",
+                "රූපයක පාද ගණන",
+                "රූපයක උස"
+            ],
+            "optionsEn": [
+                "The total length around the boundary of a plane figure",
+                "The space a plane figure covers",
+                "The number of sides of a figure",
+                "The height of a figure"
+            ],
+            "correct": 0,
+            "explanation": "පරිමිතිය යනු මායිම වටා ඇති සියලු පාදවල දිගවල එකතුවයි.",
+            "explanationEn": "Perimeter is the sum of the lengths of all sides around the boundary.",
+            "learningOutcome": "Understand perimeter"
+        },
+        {
+            "key": "g6-ch15-q14",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "දිග 12 m හා පළල 8 m වන ඍජුකෝණාස්‍රාකාර බිම් කැබැල්ලක් වටා එක් වටයක් වැටක් ගැසීමට අවශ්‍ය කම්බි දිග කීයද? (m වලින්)",
+            "promptEn": "A rectangular plot is 12 m long and 8 m wide. How many metres of wire are needed to go once around it?",
+            "answer": "40",
+            "explanation": "පරිමිතිය = 12 + 8 + 12 + 8 = 40 m.",
+            "explanationEn": "Perimeter = 12 + 8 + 12 + 8 = 40 m.",
+            "learningOutcome": "Solve problems using perimeter"
+        },
+        {
+            "key": "g6-ch15-q15",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "පරිමිතිය 28 cm වන සමචතුරස්‍රයක එක් පාදයක දිග කීයද? (cm වලින්)",
+            "promptEn": "A square has a perimeter of 28 cm. How long is one side in cm?",
+            "answer": "7",
+            "explanation": "පාද හතර සමාන නිසා 28 ÷ 4 = 7 cm.",
+            "explanationEn": "The four sides are equal, so 28 ÷ 4 = 7 cm.",
+            "learningOutcome": "Solve problems using perimeter"
+        },
+        {
+            "key": "g6-ch15-g001",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "19000 m = ? km",
+            "promptEn": "19000 m = ? km",
+            "options": [
+                "20",
+                "22",
+                "19",
+                "17"
+            ],
+            "optionsEn": [
+                "20",
+                "22",
+                "19",
+                "17"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 19",
+            "explanationEn": "Correct answer: 19",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g002",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "380 mm = ? cm",
+            "promptEn": "380 mm = ? cm",
+            "options": [
+                "48",
+                "39",
+                "36",
+                "38"
+            ],
+            "optionsEn": [
+                "48",
+                "39",
+                "36",
+                "38"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 38",
+            "explanationEn": "Correct answer: 38",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g003",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "250 mm = ? cm",
+            "promptEn": "250 mm = ? cm",
+            "options": [
+                "26",
+                "23",
+                "35",
+                "25"
+            ],
+            "optionsEn": [
+                "26",
+                "23",
+                "35",
+                "25"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 25",
+            "explanationEn": "Correct answer: 25",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g004",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "72000 m = ? km",
+            "promptEn": "72000 m = ? km",
+            "options": [
+                "70",
+                "73",
+                "72",
+                "82"
+            ],
+            "optionsEn": [
+                "70",
+                "73",
+                "72",
+                "82"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 72",
+            "explanationEn": "Correct answer: 72",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g005",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "44 m = ? cm",
+            "promptEn": "44 m = ? cm",
+            "options": [
+                "4500",
+                "4840",
+                "3400",
+                "4400"
+            ],
+            "optionsEn": [
+                "4500",
+                "4840",
+                "3400",
+                "4400"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4400",
+            "explanationEn": "Correct answer: 4400",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g006",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "870 mm = ? cm",
+            "promptEn": "870 mm = ? cm",
+            "options": [
+                "85",
+                "87",
+                "88",
+                "97"
+            ],
+            "optionsEn": [
+                "85",
+                "87",
+                "88",
+                "97"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 87",
+            "explanationEn": "Correct answer: 87",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g007",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15000 m = ? km",
+            "promptEn": "15000 m = ? km",
+            "options": [
+                "13",
+                "15",
+                "18",
+                "16"
+            ],
+            "optionsEn": [
+                "13",
+                "15",
+                "18",
+                "16"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 15",
+            "explanationEn": "Correct answer: 15",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g008",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "43 m = ? cm",
+            "promptEn": "43 m = ? cm",
+            "options": [
+                "4730",
+                "4400",
+                "4300",
+                "3300"
+            ],
+            "optionsEn": [
+                "4730",
+                "4400",
+                "4300",
+                "3300"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4300",
+            "explanationEn": "Correct answer: 4300",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g009",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "210 mm = ? cm",
+            "promptEn": "210 mm = ? cm",
+            "options": [
+                "31",
+                "22",
+                "21",
+                "19"
+            ],
+            "optionsEn": [
+                "31",
+                "22",
+                "21",
+                "19"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 21",
+            "explanationEn": "Correct answer: 21",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g010",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "670 mm = ? cm",
+            "promptEn": "670 mm = ? cm",
+            "options": [
+                "77",
+                "65",
+                "68",
+                "67"
+            ],
+            "optionsEn": [
+                "77",
+                "65",
+                "68",
+                "67"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 67",
+            "explanationEn": "Correct answer: 67",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g011",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "64 l = ? ml",
+            "promptEn": "64 l = ? ml",
+            "options": [
+                "70400",
+                "64100",
+                "64000",
+                "63000"
+            ],
+            "optionsEn": [
+                "70400",
+                "64100",
+                "64000",
+                "63000"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 64000",
+            "explanationEn": "Correct answer: 64000",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g012",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15 m = ? cm",
+            "promptEn": "15 m = ? cm",
+            "options": [
+                "1650",
+                "1500",
+                "500",
+                "1600"
+            ],
+            "optionsEn": [
+                "1650",
+                "1500",
+                "500",
+                "1600"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1500",
+            "explanationEn": "Correct answer: 1500",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g013",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "37 m = ? cm",
+            "promptEn": "37 m = ? cm",
+            "options": [
+                "3800",
+                "2700",
+                "3700",
+                "4070"
+            ],
+            "optionsEn": [
+                "3800",
+                "2700",
+                "3700",
+                "4070"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3700",
+            "explanationEn": "Correct answer: 3700",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g014",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "95000 m = ? km",
+            "promptEn": "95000 m = ? km",
+            "options": [
+                "96",
+                "105",
+                "93",
+                "95"
+            ],
+            "optionsEn": [
+                "96",
+                "105",
+                "93",
+                "95"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 95",
+            "explanationEn": "Correct answer: 95",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g015",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "26000 m = ? km",
+            "promptEn": "26000 m = ? km",
+            "options": [
+                "24",
+                "27",
+                "26",
+                "36"
+            ],
+            "optionsEn": [
+                "24",
+                "27",
+                "26",
+                "36"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 26",
+            "explanationEn": "Correct answer: 26",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g016",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "59 m = ? cm",
+            "promptEn": "59 m = ? cm",
+            "options": [
+                "4900",
+                "6000",
+                "5900",
+                "6490"
+            ],
+            "optionsEn": [
+                "4900",
+                "6000",
+                "5900",
+                "6490"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5900",
+            "explanationEn": "Correct answer: 5900",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g017",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "590 mm = ? cm",
+            "promptEn": "590 mm = ? cm",
+            "options": [
+                "60",
+                "57",
+                "69",
+                "59"
+            ],
+            "optionsEn": [
+                "60",
+                "57",
+                "69",
+                "59"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 59",
+            "explanationEn": "Correct answer: 59",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g018",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "24 m = ? cm",
+            "promptEn": "24 m = ? cm",
+            "options": [
+                "1400",
+                "2400",
+                "2640",
+                "2500"
+            ],
+            "optionsEn": [
+                "1400",
+                "2400",
+                "2640",
+                "2500"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2400",
+            "explanationEn": "Correct answer: 2400",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g019",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "85 l = ? ml",
+            "promptEn": "85 l = ? ml",
+            "options": [
+                "84000",
+                "85100",
+                "85000",
+                "93500"
+            ],
+            "optionsEn": [
+                "84000",
+                "85100",
+                "85000",
+                "93500"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 85000",
+            "explanationEn": "Correct answer: 85000",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g020",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "42000 m = ? km",
+            "promptEn": "42000 m = ? km",
+            "options": [
+                "40",
+                "43",
+                "42",
+                "52"
+            ],
+            "optionsEn": [
+                "40",
+                "43",
+                "42",
+                "52"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 42",
+            "explanationEn": "Correct answer: 42",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g021",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "45 l = ? ml",
+            "promptEn": "45 l = ? ml",
+            "options": [
+                "44000",
+                "45100",
+                "49500",
+                "45000"
+            ],
+            "optionsEn": [
+                "44000",
+                "45100",
+                "49500",
+                "45000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 45000",
+            "explanationEn": "Correct answer: 45000",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g022",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "39 m = ? cm",
+            "promptEn": "39 m = ? cm",
+            "options": [
+                "4000",
+                "4290",
+                "2900",
+                "3900"
+            ],
+            "optionsEn": [
+                "4000",
+                "4290",
+                "2900",
+                "3900"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3900",
+            "explanationEn": "Correct answer: 3900",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g023",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9000 m = ? km",
+            "promptEn": "9000 m = ? km",
+            "options": [
+                "10",
+                "9",
+                "7",
+                "12"
+            ],
+            "optionsEn": [
+                "10",
+                "9",
+                "7",
+                "12"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g024",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "49000 m = ? km",
+            "promptEn": "49000 m = ? km",
+            "options": [
+                "47",
+                "50",
+                "49",
+                "59"
+            ],
+            "optionsEn": [
+                "47",
+                "50",
+                "49",
+                "59"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 49",
+            "explanationEn": "Correct answer: 49",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g025",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "50 mm = ? cm",
+            "promptEn": "50 mm = ? cm",
+            "options": [
+                "6",
+                "5",
+                "3",
+                "8"
+            ],
+            "optionsEn": [
+                "6",
+                "5",
+                "3",
+                "8"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g026",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2000 m = ? km",
+            "promptEn": "2000 m = ? km",
+            "options": [
+                "3",
+                "0",
+                "5",
+                "2"
+            ],
+            "optionsEn": [
+                "3",
+                "0",
+                "5",
+                "2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g027",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "73 m = ? cm",
+            "promptEn": "73 m = ? cm",
+            "options": [
+                "8030",
+                "7400",
+                "6300",
+                "7300"
+            ],
+            "optionsEn": [
+                "8030",
+                "7400",
+                "6300",
+                "7300"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7300",
+            "explanationEn": "Correct answer: 7300",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g028",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "16000 m = ? km",
+            "promptEn": "16000 m = ? km",
+            "options": [
+                "14",
+                "17",
+                "16",
+                "19"
+            ],
+            "optionsEn": [
+                "14",
+                "17",
+                "16",
+                "19"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 16",
+            "explanationEn": "Correct answer: 16",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g029",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "740 mm = ? cm",
+            "promptEn": "740 mm = ? cm",
+            "options": [
+                "72",
+                "84",
+                "75",
+                "74"
+            ],
+            "optionsEn": [
+                "72",
+                "84",
+                "75",
+                "74"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 74",
+            "explanationEn": "Correct answer: 74",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g030",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "78000 m = ? km",
+            "promptEn": "78000 m = ? km",
+            "options": [
+                "76",
+                "78",
+                "88",
+                "79"
+            ],
+            "optionsEn": [
+                "76",
+                "78",
+                "88",
+                "79"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 78",
+            "explanationEn": "Correct answer: 78",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g031",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 l = ? ml",
+            "promptEn": "10 l = ? ml",
+            "options": [
+                "10100",
+                "11000",
+                "9000",
+                "10000"
+            ],
+            "optionsEn": [
+                "10100",
+                "11000",
+                "9000",
+                "10000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10000",
+            "explanationEn": "Correct answer: 10000",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g032",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "27000 m = ? km",
+            "promptEn": "27000 m = ? km",
+            "options": [
+                "28",
+                "25",
+                "37",
+                "27"
+            ],
+            "optionsEn": [
+                "28",
+                "25",
+                "37",
+                "27"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 27",
+            "explanationEn": "Correct answer: 27",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g033",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11 m = ? cm",
+            "promptEn": "11 m = ? cm",
+            "options": [
+                "1210",
+                "1200",
+                "100",
+                "1100"
+            ],
+            "optionsEn": [
+                "1210",
+                "1200",
+                "100",
+                "1100"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1100",
+            "explanationEn": "Correct answer: 1100",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g034",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "830 mm = ? cm",
+            "promptEn": "830 mm = ? cm",
+            "options": [
+                "93",
+                "84",
+                "83",
+                "81"
+            ],
+            "optionsEn": [
+                "93",
+                "84",
+                "83",
+                "81"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 83",
+            "explanationEn": "Correct answer: 83",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g035",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "850 mm = ? cm",
+            "promptEn": "850 mm = ? cm",
+            "options": [
+                "86",
+                "95",
+                "85",
+                "83"
+            ],
+            "optionsEn": [
+                "86",
+                "95",
+                "85",
+                "83"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 85",
+            "explanationEn": "Correct answer: 85",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g036",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "80 mm = ? cm",
+            "promptEn": "80 mm = ? cm",
+            "options": [
+                "6",
+                "11",
+                "9",
+                "8"
+            ],
+            "optionsEn": [
+                "6",
+                "11",
+                "9",
+                "8"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g037",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "21000 m = ? km",
+            "promptEn": "21000 m = ? km",
+            "options": [
+                "22",
+                "21",
+                "31",
+                "19"
+            ],
+            "optionsEn": [
+                "22",
+                "21",
+                "31",
+                "19"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 21",
+            "explanationEn": "Correct answer: 21",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g038",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "17000 m = ? km",
+            "promptEn": "17000 m = ? km",
+            "options": [
+                "18",
+                "15",
+                "20",
+                "17"
+            ],
+            "optionsEn": [
+                "18",
+                "15",
+                "20",
+                "17"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 17",
+            "explanationEn": "Correct answer: 17",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g039",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "71 l = ? ml",
+            "promptEn": "71 l = ? ml",
+            "options": [
+                "71100",
+                "70000",
+                "71000",
+                "78100"
+            ],
+            "optionsEn": [
+                "71100",
+                "70000",
+                "71000",
+                "78100"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 71000",
+            "explanationEn": "Correct answer: 71000",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g040",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "230 mm = ? cm",
+            "promptEn": "230 mm = ? cm",
+            "options": [
+                "23",
+                "24",
+                "21",
+                "33"
+            ],
+            "optionsEn": [
+                "23",
+                "24",
+                "21",
+                "33"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 23",
+            "explanationEn": "Correct answer: 23",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g041",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "23 l = ? ml",
+            "promptEn": "23 l = ? ml",
+            "options": [
+                "23100",
+                "23000",
+                "22000",
+                "25300"
+            ],
+            "optionsEn": [
+                "23100",
+                "23000",
+                "22000",
+                "25300"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 23000",
+            "explanationEn": "Correct answer: 23000",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g042",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "57 m = ? cm",
+            "promptEn": "57 m = ? cm",
+            "options": [
+                "4700",
+                "5800",
+                "6270",
+                "5700"
+            ],
+            "optionsEn": [
+                "4700",
+                "5800",
+                "6270",
+                "5700"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5700",
+            "explanationEn": "Correct answer: 5700",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g043",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "430 mm = ? cm",
+            "promptEn": "430 mm = ? cm",
+            "options": [
+                "43",
+                "44",
+                "41",
+                "53"
+            ],
+            "optionsEn": [
+                "43",
+                "44",
+                "41",
+                "53"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 43",
+            "explanationEn": "Correct answer: 43",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g044",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "84 m = ? cm",
+            "promptEn": "84 m = ? cm",
+            "options": [
+                "8500",
+                "9240",
+                "8400",
+                "7400"
+            ],
+            "optionsEn": [
+                "8500",
+                "9240",
+                "8400",
+                "7400"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8400",
+            "explanationEn": "Correct answer: 8400",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g045",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "32 m = ? cm",
+            "promptEn": "32 m = ? cm",
+            "options": [
+                "3300",
+                "3520",
+                "2200",
+                "3200"
+            ],
+            "optionsEn": [
+                "3300",
+                "3520",
+                "2200",
+                "3200"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3200",
+            "explanationEn": "Correct answer: 3200",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g046",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 l = ? ml",
+            "promptEn": "2 l = ? ml",
+            "options": [
+                "2100",
+                "2200",
+                "1000",
+                "2000"
+            ],
+            "optionsEn": [
+                "2100",
+                "2200",
+                "1000",
+                "2000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2000",
+            "explanationEn": "Correct answer: 2000",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g047",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "820 mm = ? cm",
+            "promptEn": "820 mm = ? cm",
+            "options": [
+                "80",
+                "92",
+                "83",
+                "82"
+            ],
+            "optionsEn": [
+                "80",
+                "92",
+                "83",
+                "82"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 82",
+            "explanationEn": "Correct answer: 82",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g048",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "57000 m = ? km",
+            "promptEn": "57000 m = ? km",
+            "options": [
+                "55",
+                "57",
+                "58",
+                "67"
+            ],
+            "optionsEn": [
+                "55",
+                "57",
+                "58",
+                "67"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 57",
+            "explanationEn": "Correct answer: 57",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g049",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "88 m = ? cm",
+            "promptEn": "88 m = ? cm",
+            "options": [
+                "8800",
+                "9680",
+                "7800",
+                "8900"
+            ],
+            "optionsEn": [
+                "8800",
+                "9680",
+                "7800",
+                "8900"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8800",
+            "explanationEn": "Correct answer: 8800",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g050",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "31000 m = ? km",
+            "promptEn": "31000 m = ? km",
+            "options": [
+                "29",
+                "32",
+                "31",
+                "41"
+            ],
+            "optionsEn": [
+                "29",
+                "32",
+                "31",
+                "41"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 31",
+            "explanationEn": "Correct answer: 31",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g051",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "750 mm = ? cm",
+            "promptEn": "750 mm = ? cm",
+            "options": [
+                "73",
+                "85",
+                "76",
+                "75"
+            ],
+            "optionsEn": [
+                "73",
+                "85",
+                "76",
+                "75"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 75",
+            "explanationEn": "Correct answer: 75",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g052",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "22 m = ? cm",
+            "promptEn": "22 m = ? cm",
+            "options": [
+                "2200",
+                "2300",
+                "2420",
+                "1200"
+            ],
+            "optionsEn": [
+                "2200",
+                "2300",
+                "2420",
+                "1200"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2200",
+            "explanationEn": "Correct answer: 2200",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g053",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 l = ? ml",
+            "promptEn": "12 l = ? ml",
+            "options": [
+                "12100",
+                "12000",
+                "11000",
+                "13200"
+            ],
+            "optionsEn": [
+                "12100",
+                "12000",
+                "11000",
+                "13200"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 12000",
+            "explanationEn": "Correct answer: 12000",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g054",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "87 m = ? cm",
+            "promptEn": "87 m = ? cm",
+            "options": [
+                "8800",
+                "7700",
+                "8700",
+                "9570"
+            ],
+            "optionsEn": [
+                "8800",
+                "7700",
+                "8700",
+                "9570"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8700",
+            "explanationEn": "Correct answer: 8700",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g055",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "70 l = ? ml",
+            "promptEn": "70 l = ? ml",
+            "options": [
+                "70100",
+                "70000",
+                "77000",
+                "69000"
+            ],
+            "optionsEn": [
+                "70100",
+                "70000",
+                "77000",
+                "69000"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 70000",
+            "explanationEn": "Correct answer: 70000",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g056",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "49 m = ? cm",
+            "promptEn": "49 m = ? cm",
+            "options": [
+                "5000",
+                "4900",
+                "5390",
+                "3900"
+            ],
+            "optionsEn": [
+                "5000",
+                "4900",
+                "5390",
+                "3900"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4900",
+            "explanationEn": "Correct answer: 4900",
+            "learningOutcome": "Length: practice (length)"
+        },
+        {
+            "key": "g6-ch15-g057",
+            "generated": true,
+            "topic": "length",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "610 mm = ? cm",
+            "promptEn": "610 mm = ? cm",
+            "options": [
+                "59",
+                "71",
+                "62",
+                "61"
+            ],
+            "optionsEn": [
+                "59",
+                "71",
+                "62",
+                "61"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 61",
+            "explanationEn": "Correct answer: 61",
+            "learningOutcome": "Length: practice (length)"
+        }
+    ]
 }

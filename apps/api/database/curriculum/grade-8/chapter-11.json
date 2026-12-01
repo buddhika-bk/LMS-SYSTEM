@@ -1,243 +1,468 @@
 {
- "number": 11,
- "part": 1,
- "title": "සමමිතිය",
- "titleEn": "Symmetry",
- "outcomes": [
-  "තල රූපයක භ්‍රමණ සමමිතිය හඳුනා ගැනීම",
-  "භ්‍රමණ සමමිතිය ඇති තල රූපයක භ්‍රමණ සමමිති ගණය සෙවීම",
-  "ද්විපාර්ශ්වික සමමිති අක්ෂ ගණන හා භ්‍රමණ සමමිති ගණය අතර සම්බන්ධය සෙවීම"
- ],
- "outcomesEn": [
-  "Identify the rotational symmetry of a plane figure",
-  "Find the order of rotational symmetry of a plane figure",
-  "Find the relationship between the number of axes of bilateral symmetry and the order of rotational symmetry"
- ],
- "questions": [
-  {
-   "key": "g8-ch11-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "සමචතුරස්‍රයක භ්‍රමණ සමමිති ගණය කීයද?",
-   "promptEn": "What is the order of rotational symmetry of a square?",
-   "answer": "4",
-   "explanation": "සම්පූර්ණ භ්‍රමණයකදී මුල් පිහිටීමට සමාන වන අවස්ථා 4 කි (90°, 180°, 270°, 360°).",
-   "explanationEn": "In one full turn it looks the same 4 times (90°, 180°, 270°, 360°).",
-   "learningOutcome": "Find the order of rotational symmetry"
-  },
-  {
-   "key": "g8-ch11-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "සමපාද ත්‍රිකෝණයක භ්‍රමණ සමමිති ගණය කීයද?",
-   "promptEn": "What is the order of rotational symmetry of an equilateral triangle?",
-   "answer": "3",
-   "explanation": "120°, 240°, 360° → 3.",
-   "explanationEn": "120°, 240° and 360°: order 3.",
-   "learningOutcome": "Find the order of rotational symmetry"
-  },
-  {
-   "key": "g8-ch11-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "(සමචතුරස්‍රයක් නොවන) ඍජුකෝණාස්‍රයක භ්‍රමණ සමමිති ගණය කීයද?",
-   "promptEn": "What is the order of rotational symmetry of a rectangle that is not a square?",
-   "answer": "2",
-   "explanation": "180° හා 360° → 2.",
-   "explanationEn": "180° and 360°: order 2.",
-   "learningOutcome": "Find the order of rotational symmetry"
-  },
-  {
-   "key": "g8-ch11-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සවිධි ෂඩස්‍රයක භ්‍රමණ සමමිති ගණය කීයද?",
-   "promptEn": "What is the order of rotational symmetry of a regular hexagon?",
-   "answer": "6",
-   "explanation": "60° බැගින් භ්‍රමණය කළ විට 6 වරක් සමපාත වේ.",
-   "explanationEn": "Turning by 60° each time, it matches 6 times.",
-   "learningOutcome": "Find the order of rotational symmetry"
-  },
-  {
-   "key": "g8-ch11-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "(සමචතුරස්‍රයක් නොවන) රොම්බසයක භ්‍රමණ සමමිති ගණය කීයද?",
-   "promptEn": "What is the order of rotational symmetry of a rhombus that is not a square?",
-   "answer": "2",
-   "explanation": "180° හා 360° → 2.",
-   "explanationEn": "180° and 360°: order 2.",
-   "learningOutcome": "Find the order of rotational symmetry"
-  },
-  {
-   "key": "g8-ch11-q06",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "රූපයක් එහි කේන්ද්‍රය වටා සම්පූර්ණ භ්‍රමණයකට වඩා අඩු කෝණයකින් කරකැවූ විට මුල් රූපය මෙන් පෙනේ නම් එයට ඇත්තේ කුමක්ද?",
-   "promptEn": "If a figure looks the same after turning about its centre by less than a full turn, what does it have?",
-   "options": [
-    "භ්‍රමණ සමමිතිය",
-    "ද්විපාර්ශ්වික සමමිතිය පමණි",
-    "සමාන්තර පාද",
-    "පරිමිතිය"
-   ],
-   "optionsEn": [
-    "Rotational symmetry",
-    "Only bilateral symmetry",
-    "Parallel sides",
-    "A perimeter"
-   ],
-   "correct": 0,
-   "explanation": "සම්පූර්ණ භ්‍රමණයට පෙර සමපාත වන රූපවලට භ්‍රමණ සමමිතිය ඇත.",
-   "explanationEn": "A figure that matches itself before a full turn has rotational symmetry.",
-   "learningOutcome": "Identify rotational symmetry"
-  },
-  {
-   "key": "g8-ch11-q07",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පහත දැක්වෙන ඉංග්‍රීසි කැපිටල් අකුරු අතරින් භ්‍රමණ සමමිතිය ඇත්තේ කුමකටද?",
-   "promptEn": "Which capital English letter has rotational symmetry?",
-   "options": [
-    "S",
-    "A",
-    "T",
-    "E"
-   ],
-   "optionsEn": [
-    "S",
-    "A",
-    "T",
-    "E"
-   ],
-   "correct": 0,
-   "explanation": "S අකුර 180° කින් කරකැවූ විට එලෙසම පෙනේ.",
-   "explanationEn": "S looks the same after a 180° turn.",
-   "learningOutcome": "Identify rotational symmetry"
-  },
-  {
-   "key": "g8-ch11-q08",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "සමචතුරස්‍රයට සමමිති අක්ෂ 4 ක් හා භ්‍රමණ සමමිති ගණය 4 ක් ඇත.",
-   "promptEn": "A square has 4 axes of symmetry and order of rotational symmetry 4.",
-   "correct": 0,
-   "explanation": "සවිධි බහුඅස්‍රවල අක්ෂ ගණන භ්‍රමණ ගණයට සමාන වේ.",
-   "explanationEn": "For regular polygons, the number of axes equals the order of rotation.",
-   "learningOutcome": "Relate bilateral and rotational symmetry"
-  },
-  {
-   "key": "g8-ch11-q09",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "සමද්විපාද ත්‍රිකෝණයකට (සමපාද නොවන) 1 ට වැඩි භ්‍රමණ සමමිති ගණයක් ඇත.",
-   "promptEn": "An isosceles triangle (not equilateral) has rotational symmetry of order greater than 1.",
-   "correct": 1,
-   "explanation": "එය 360° කින් පමණක් සමපාත වේ. එහි භ්‍රමණ සමමිතියක් නැත (ගණය 1).",
-   "explanationEn": "It only matches after a full 360° turn, so it has no rotational symmetry (order 1).",
-   "learningOutcome": "Identify rotational symmetry"
-  },
-  {
-   "key": "g8-ch11-q10",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "සමාන්තරාස්‍රයකට (ඍජුකෝණාස්‍ර හෝ රොම්බස නොවන) සමමිති අක්ෂ ගණන හා භ්‍රමණ සමමිති ගණය කුමක්ද?",
-   "promptEn": "For a parallelogram (not a rectangle or rhombus), what are the number of axes of symmetry and the order of rotation?",
-   "options": [
-    "අක්ෂ 0, ගණය 2",
-    "අක්ෂ 2, ගණය 2",
-    "අක්ෂ 0, ගණය 1",
-    "අක්ෂ 1, ගණය 2"
-   ],
-   "optionsEn": [
-    "0 axes, order 2",
-    "2 axes, order 2",
-    "0 axes, order 1",
-    "1 axis, order 2"
-   ],
-   "correct": 0,
-   "explanation": "සමාන්තරාස්‍රයට සමමිති අක්ෂ නැති නමුත් 180° කින් සමපාත වේ.",
-   "explanationEn": "It has no axes of symmetry but matches after 180°.",
-   "learningOutcome": "Relate bilateral and rotational symmetry"
-  },
-  {
-   "key": "g8-ch11-q11",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "සවිධි අෂ්ටාස්‍රයක (සමාන පාද 8) භ්‍රමණ සමමිති ගණය කීයද?",
-   "promptEn": "What is the order of rotational symmetry of a regular octagon?",
-   "answer": "8",
-   "explanation": "360 ÷ 45 = 8.",
-   "explanationEn": "360 ÷ 45 = 8.",
-   "learningOutcome": "Find the order of rotational symmetry"
-  },
-  {
-   "key": "g8-ch11-q12",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "භ්‍රමණ සමමිති ගණය 5 වන රූපයක් අවම වශයෙන් කුමන කෝණයකින් කරකැවූ විට මුල් රූපය මෙන් පෙනේද? (අංශක)",
-   "promptEn": "A figure has rotational symmetry of order 5. What is the smallest turn (in degrees) that makes it look the same?",
-   "answer": "72",
-   "explanation": "360 ÷ 5 = 72°.",
-   "explanationEn": "360 ÷ 5 = 72°.",
-   "learningOutcome": "Find the order of rotational symmetry"
-  },
-  {
-   "key": "g8-ch11-q13",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "වෘත්තයකට අසීමිත භ්‍රමණ සමමිති ගණයක් ඇත.",
-   "promptEn": "A circle has rotational symmetry of infinite order.",
-   "correct": 0,
-   "explanation": "ඕනෑම කෝණයකින් කරකැවූ විට වෘත්තය එලෙසම පෙනේ.",
-   "explanationEn": "A circle looks the same after any turn.",
-   "learningOutcome": "Identify rotational symmetry"
-  },
-  {
-   "key": "g8-ch11-q14",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "භ්‍රමණ සමමිති ගණය 3 වන, සමමිති අක්ෂ 3 ක් ඇති රූපය කුමක්ද?",
-   "promptEn": "Which figure has rotational order 3 and 3 axes of symmetry?",
-   "options": [
-    "සමපාද ත්‍රිකෝණය",
-    "සමචතුරස්‍රය",
-    "ඍජුකෝණාස්‍රය",
-    "සමද්විපාද ත්‍රිකෝණය"
-   ],
-   "optionsEn": [
-    "Equilateral triangle",
-    "Square",
-    "Rectangle",
-    "Isosceles triangle"
-   ],
-   "correct": 0,
-   "explanation": "සමපාද ත්‍රිකෝණයට අක්ෂ 3 ක් හා ගණය 3 ක් ඇත.",
-   "explanationEn": "An equilateral triangle has 3 axes and order 3.",
-   "learningOutcome": "Relate bilateral and rotational symmetry"
-  },
-  {
-   "key": "g8-ch11-q15",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "H අකුරේ භ්‍රමණ සමමිති ගණය කීයද?",
-   "promptEn": "What is the order of rotational symmetry of the letter H?",
-   "options": [
-    "2",
-    "1",
-    "4",
-    "3"
-   ],
-   "optionsEn": [
-    "2",
-    "1",
-    "4",
-    "3"
-   ],
-   "correct": 0,
-   "explanation": "H අකුර 180° හා 360° දී සමපාත වේ.",
-   "explanationEn": "H matches at 180° and 360°.",
-   "learningOutcome": "Find the order of rotational symmetry"
-  }
- ]
+    "number": 11,
+    "part": 1,
+    "title": "සමමිතිය",
+    "titleEn": "Symmetry",
+    "outcomes": [
+        "තල රූපයක භ්‍රමණ සමමිතිය හඳුනා ගැනීම",
+        "භ්‍රමණ සමමිතිය ඇති තල රූපයක භ්‍රමණ සමමිති ගණය සෙවීම",
+        "ද්විපාර්ශ්වික සමමිති අක්ෂ ගණන හා භ්‍රමණ සමමිති ගණය අතර සම්බන්ධය සෙවීම"
+    ],
+    "outcomesEn": [
+        "Identify the rotational symmetry of a plane figure",
+        "Find the order of rotational symmetry of a plane figure",
+        "Find the relationship between the number of axes of bilateral symmetry and the order of rotational symmetry"
+    ],
+    "questions": [
+        {
+            "key": "g8-ch11-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "සමචතුරස්‍රයක භ්‍රමණ සමමිති ගණය කීයද?",
+            "promptEn": "What is the order of rotational symmetry of a square?",
+            "answer": "4",
+            "explanation": "සම්පූර්ණ භ්‍රමණයකදී මුල් පිහිටීමට සමාන වන අවස්ථා 4 කි (90°, 180°, 270°, 360°).",
+            "explanationEn": "In one full turn it looks the same 4 times (90°, 180°, 270°, 360°).",
+            "learningOutcome": "Find the order of rotational symmetry"
+        },
+        {
+            "key": "g8-ch11-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "සමපාද ත්‍රිකෝණයක භ්‍රමණ සමමිති ගණය කීයද?",
+            "promptEn": "What is the order of rotational symmetry of an equilateral triangle?",
+            "answer": "3",
+            "explanation": "120°, 240°, 360° → 3.",
+            "explanationEn": "120°, 240° and 360°: order 3.",
+            "learningOutcome": "Find the order of rotational symmetry"
+        },
+        {
+            "key": "g8-ch11-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "(සමචතුරස්‍රයක් නොවන) ඍජුකෝණාස්‍රයක භ්‍රමණ සමමිති ගණය කීයද?",
+            "promptEn": "What is the order of rotational symmetry of a rectangle that is not a square?",
+            "answer": "2",
+            "explanation": "180° හා 360° → 2.",
+            "explanationEn": "180° and 360°: order 2.",
+            "learningOutcome": "Find the order of rotational symmetry"
+        },
+        {
+            "key": "g8-ch11-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සවිධි ෂඩස්‍රයක භ්‍රමණ සමමිති ගණය කීයද?",
+            "promptEn": "What is the order of rotational symmetry of a regular hexagon?",
+            "answer": "6",
+            "explanation": "60° බැගින් භ්‍රමණය කළ විට 6 වරක් සමපාත වේ.",
+            "explanationEn": "Turning by 60° each time, it matches 6 times.",
+            "learningOutcome": "Find the order of rotational symmetry"
+        },
+        {
+            "key": "g8-ch11-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "(සමචතුරස්‍රයක් නොවන) රොම්බසයක භ්‍රමණ සමමිති ගණය කීයද?",
+            "promptEn": "What is the order of rotational symmetry of a rhombus that is not a square?",
+            "answer": "2",
+            "explanation": "180° හා 360° → 2.",
+            "explanationEn": "180° and 360°: order 2.",
+            "learningOutcome": "Find the order of rotational symmetry"
+        },
+        {
+            "key": "g8-ch11-q06",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "රූපයක් එහි කේන්ද්‍රය වටා සම්පූර්ණ භ්‍රමණයකට වඩා අඩු කෝණයකින් කරකැවූ විට මුල් රූපය මෙන් පෙනේ නම් එයට ඇත්තේ කුමක්ද?",
+            "promptEn": "If a figure looks the same after turning about its centre by less than a full turn, what does it have?",
+            "options": [
+                "භ්‍රමණ සමමිතිය",
+                "ද්විපාර්ශ්වික සමමිතිය පමණි",
+                "සමාන්තර පාද",
+                "පරිමිතිය"
+            ],
+            "optionsEn": [
+                "Rotational symmetry",
+                "Only bilateral symmetry",
+                "Parallel sides",
+                "A perimeter"
+            ],
+            "correct": 0,
+            "explanation": "සම්පූර්ණ භ්‍රමණයට පෙර සමපාත වන රූපවලට භ්‍රමණ සමමිතිය ඇත.",
+            "explanationEn": "A figure that matches itself before a full turn has rotational symmetry.",
+            "learningOutcome": "Identify rotational symmetry"
+        },
+        {
+            "key": "g8-ch11-q07",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පහත දැක්වෙන ඉංග්‍රීසි කැපිටල් අකුරු අතරින් භ්‍රමණ සමමිතිය ඇත්තේ කුමකටද?",
+            "promptEn": "Which capital English letter has rotational symmetry?",
+            "options": [
+                "S",
+                "A",
+                "T",
+                "E"
+            ],
+            "optionsEn": [
+                "S",
+                "A",
+                "T",
+                "E"
+            ],
+            "correct": 0,
+            "explanation": "S අකුර 180° කින් කරකැවූ විට එලෙසම පෙනේ.",
+            "explanationEn": "S looks the same after a 180° turn.",
+            "learningOutcome": "Identify rotational symmetry"
+        },
+        {
+            "key": "g8-ch11-q08",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "සමචතුරස්‍රයට සමමිති අක්ෂ 4 ක් හා භ්‍රමණ සමමිති ගණය 4 ක් ඇත.",
+            "promptEn": "A square has 4 axes of symmetry and order of rotational symmetry 4.",
+            "correct": 0,
+            "explanation": "සවිධි බහුඅස්‍රවල අක්ෂ ගණන භ්‍රමණ ගණයට සමාන වේ.",
+            "explanationEn": "For regular polygons, the number of axes equals the order of rotation.",
+            "learningOutcome": "Relate bilateral and rotational symmetry"
+        },
+        {
+            "key": "g8-ch11-q09",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "සමද්විපාද ත්‍රිකෝණයකට (සමපාද නොවන) 1 ට වැඩි භ්‍රමණ සමමිති ගණයක් ඇත.",
+            "promptEn": "An isosceles triangle (not equilateral) has rotational symmetry of order greater than 1.",
+            "correct": 1,
+            "explanation": "එය 360° කින් පමණක් සමපාත වේ. එහි භ්‍රමණ සමමිතියක් නැත (ගණය 1).",
+            "explanationEn": "It only matches after a full 360° turn, so it has no rotational symmetry (order 1).",
+            "learningOutcome": "Identify rotational symmetry"
+        },
+        {
+            "key": "g8-ch11-q10",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයකට (ඍජුකෝණාස්‍ර හෝ රොම්බස නොවන) සමමිති අක්ෂ ගණන හා භ්‍රමණ සමමිති ගණය කුමක්ද?",
+            "promptEn": "For a parallelogram (not a rectangle or rhombus), what are the number of axes of symmetry and the order of rotation?",
+            "options": [
+                "අක්ෂ 0, ගණය 2",
+                "අක්ෂ 2, ගණය 2",
+                "අක්ෂ 0, ගණය 1",
+                "අක්ෂ 1, ගණය 2"
+            ],
+            "optionsEn": [
+                "0 axes, order 2",
+                "2 axes, order 2",
+                "0 axes, order 1",
+                "1 axis, order 2"
+            ],
+            "correct": 0,
+            "explanation": "සමාන්තරාස්‍රයට සමමිති අක්ෂ නැති නමුත් 180° කින් සමපාත වේ.",
+            "explanationEn": "It has no axes of symmetry but matches after 180°.",
+            "learningOutcome": "Relate bilateral and rotational symmetry"
+        },
+        {
+            "key": "g8-ch11-q11",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "සවිධි අෂ්ටාස්‍රයක (සමාන පාද 8) භ්‍රමණ සමමිති ගණය කීයද?",
+            "promptEn": "What is the order of rotational symmetry of a regular octagon?",
+            "answer": "8",
+            "explanation": "360 ÷ 45 = 8.",
+            "explanationEn": "360 ÷ 45 = 8.",
+            "learningOutcome": "Find the order of rotational symmetry"
+        },
+        {
+            "key": "g8-ch11-q12",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "භ්‍රමණ සමමිති ගණය 5 වන රූපයක් අවම වශයෙන් කුමන කෝණයකින් කරකැවූ විට මුල් රූපය මෙන් පෙනේද? (අංශක)",
+            "promptEn": "A figure has rotational symmetry of order 5. What is the smallest turn (in degrees) that makes it look the same?",
+            "answer": "72",
+            "explanation": "360 ÷ 5 = 72°.",
+            "explanationEn": "360 ÷ 5 = 72°.",
+            "learningOutcome": "Find the order of rotational symmetry"
+        },
+        {
+            "key": "g8-ch11-q13",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "වෘත්තයකට අසීමිත භ්‍රමණ සමමිති ගණයක් ඇත.",
+            "promptEn": "A circle has rotational symmetry of infinite order.",
+            "correct": 0,
+            "explanation": "ඕනෑම කෝණයකින් කරකැවූ විට වෘත්තය එලෙසම පෙනේ.",
+            "explanationEn": "A circle looks the same after any turn.",
+            "learningOutcome": "Identify rotational symmetry"
+        },
+        {
+            "key": "g8-ch11-q14",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "භ්‍රමණ සමමිති ගණය 3 වන, සමමිති අක්ෂ 3 ක් ඇති රූපය කුමක්ද?",
+            "promptEn": "Which figure has rotational order 3 and 3 axes of symmetry?",
+            "options": [
+                "සමපාද ත්‍රිකෝණය",
+                "සමචතුරස්‍රය",
+                "ඍජුකෝණාස්‍රය",
+                "සමද්විපාද ත්‍රිකෝණය"
+            ],
+            "optionsEn": [
+                "Equilateral triangle",
+                "Square",
+                "Rectangle",
+                "Isosceles triangle"
+            ],
+            "correct": 0,
+            "explanation": "සමපාද ත්‍රිකෝණයට අක්ෂ 3 ක් හා ගණය 3 ක් ඇත.",
+            "explanationEn": "An equilateral triangle has 3 axes and order 3.",
+            "learningOutcome": "Relate bilateral and rotational symmetry"
+        },
+        {
+            "key": "g8-ch11-q15",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "H අකුරේ භ්‍රමණ සමමිති ගණය කීයද?",
+            "promptEn": "What is the order of rotational symmetry of the letter H?",
+            "options": [
+                "2",
+                "1",
+                "4",
+                "3"
+            ],
+            "optionsEn": [
+                "2",
+                "1",
+                "4",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "H අකුර 180° හා 360° දී සමපාත වේ.",
+            "explanationEn": "H matches at 180° and 360°.",
+            "learningOutcome": "Find the order of rotational symmetry"
+        },
+        {
+            "key": "g8-ch11-g001",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සවිධි ෂඩස්‍රය: භ්‍රමණ සමමිති ගණය?",
+            "promptEn": "Order of rotational symmetry of a regular hexagon?",
+            "options": [
+                "9",
+                "4",
+                "6",
+                "7"
+            ],
+            "optionsEn": [
+                "9",
+                "4",
+                "6",
+                "7"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g8-ch11-g002",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමද්විපාද ත්‍රිකෝණය: භ්‍රමණ සමමිති ගණය?",
+            "promptEn": "Order of rotational symmetry of an isosceles triangle?",
+            "options": [
+                "1",
+                "4",
+                "3",
+                "2"
+            ],
+            "optionsEn": [
+                "1",
+                "4",
+                "3",
+                "2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g8-ch11-g003",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'E' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'E'",
+            "options": [
+                "2",
+                "1",
+                "4",
+                "3"
+            ],
+            "optionsEn": [
+                "2",
+                "1",
+                "4",
+                "3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g8-ch11-g004",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'M' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'M'",
+            "options": [
+                "3",
+                "4",
+                "1",
+                "2"
+            ],
+            "optionsEn": [
+                "3",
+                "4",
+                "1",
+                "2"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g8-ch11-g005",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සවිධි ෂඩස්‍රය: සමමිති අක්ෂ කීයද?",
+            "promptEn": "Lines of symmetry of a regular hexagon?",
+            "options": [
+                "9",
+                "4",
+                "6",
+                "7"
+            ],
+            "optionsEn": [
+                "9",
+                "4",
+                "6",
+                "7"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g8-ch11-g006",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමචතුරස්‍රය: භ්‍රමණ සමමිති ගණය?",
+            "promptEn": "Order of rotational symmetry of a square?",
+            "options": [
+                "2",
+                "7",
+                "5",
+                "4"
+            ],
+            "optionsEn": [
+                "2",
+                "7",
+                "5",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g8-ch11-g007",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "'F' අකුරේ සමමිති අක්ෂ",
+            "promptEn": "Lines of symmetry in the letter 'F'",
+            "options": [
+                "1",
+                "3",
+                "0",
+                "2"
+            ],
+            "optionsEn": [
+                "1",
+                "3",
+                "0",
+                "2"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g8-ch11-g008",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමචතුරස්‍රය: සමමිති අක්ෂ කීයද?",
+            "promptEn": "Lines of symmetry of a square?",
+            "options": [
+                "2",
+                "4",
+                "7",
+                "5"
+            ],
+            "optionsEn": [
+                "2",
+                "4",
+                "7",
+                "5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        },
+        {
+            "key": "g8-ch11-g009",
+            "generated": true,
+            "topic": "symmetry",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමද්විපාද ත්‍රිකෝණය: සමමිති අක්ෂ කීයද?",
+            "promptEn": "Lines of symmetry of an isosceles triangle?",
+            "options": [
+                "4",
+                "2",
+                "1",
+                "3"
+            ],
+            "optionsEn": [
+                "4",
+                "2",
+                "1",
+                "3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Symmetry: practice (symmetry)"
+        }
+    ]
 }

@@ -1,255 +1,780 @@
 {
- "number": 16,
- "part": 2,
- "title": "අනුපාත",
- "titleEn": "Ratios",
- "outcomes": [
-  "අනුපාතයක් භාගයක් ලෙස නිරූපණය කිරීම",
-  "සංයුක්ත අනුපාත සෙවීම",
-  "සංයුක්ත අනුපාත ආශ්‍රිත ගැටලු විසඳීම"
- ],
- "outcomesEn": [
-  "Represent a ratio as a fraction",
-  "Determine continued ratios",
-  "Solve problems involving continued ratios"
- ],
- "questions": [
-  {
-   "key": "g8-ch16-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "A : B = 2 : 3 නම් A, B හි භාගයක් ලෙස කුමක්ද?",
-   "promptEn": "If A : B = 2 : 3, what fraction of B is A?",
-   "options": [
-    "2/3",
-    "3/2",
-    "2/5",
-    "3/5"
-   ],
-   "optionsEn": [
-    "2/3",
-    "3/2",
-    "2/5",
-    "3/5"
-   ],
-   "correct": 0,
-   "explanation": "A/B = 2/3.",
-   "explanationEn": "A/B = 2/3.",
-   "learningOutcome": "Represent a ratio as a fraction"
-  },
-  {
-   "key": "g8-ch16-q02",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "A : B = 2 : 3 නම් A, මුළු ප්‍රමාණයේ (A + B) භාගයක් ලෙස කුමක්ද?",
-   "promptEn": "If A : B = 2 : 3, what fraction of the total (A + B) is A?",
-   "options": [
-    "2/5",
-    "2/3",
-    "3/5",
-    "1/2"
-   ],
-   "optionsEn": [
-    "2/5",
-    "2/3",
-    "3/5",
-    "1/2"
-   ],
-   "correct": 0,
-   "explanation": "මුළු කොටස් 5, A ට 2: 2/5.",
-   "explanationEn": "There are 5 parts in total and A has 2: 2/5.",
-   "learningOutcome": "Represent a ratio as a fraction"
-  },
-  {
-   "key": "g8-ch16-q03",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "A : B = 2 : 3 හා B : C = 3 : 4 නම් A : B : C කුමක්ද?",
-   "promptEn": "If A : B = 2 : 3 and B : C = 3 : 4, what is A : B : C?",
-   "options": [
-    "2 : 3 : 4",
-    "2 : 4 : 3",
-    "3 : 4 : 2",
-    "4 : 3 : 2"
-   ],
-   "optionsEn": [
-    "2 : 3 : 4",
-    "2 : 4 : 3",
-    "3 : 4 : 2",
-    "4 : 3 : 2"
-   ],
-   "correct": 0,
-   "explanation": "B හි අගය දෙකේම 3 නිසා A : B : C = 2 : 3 : 4.",
-   "explanationEn": "B is 3 in both ratios, so A : B : C = 2 : 3 : 4.",
-   "learningOutcome": "Determine continued ratios"
-  },
-  {
-   "key": "g8-ch16-q04",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "A : B = 1 : 2 හා B : C = 3 : 4 නම් A : B : C කුමක්ද?",
-   "promptEn": "If A : B = 1 : 2 and B : C = 3 : 4, what is A : B : C?",
-   "options": [
-    "3 : 6 : 8",
-    "1 : 2 : 4",
-    "1 : 3 : 4",
-    "3 : 2 : 4"
-   ],
-   "optionsEn": [
-    "3 : 6 : 8",
-    "1 : 2 : 4",
-    "1 : 3 : 4",
-    "3 : 2 : 4"
-   ],
-   "correct": 0,
-   "explanation": "B සමාන කිරීමට: A : B = 3 : 6, B : C = 6 : 8. A : B : C = 3 : 6 : 8.",
-   "explanationEn": "Make B equal: A : B = 3 : 6 and B : C = 6 : 8, so 3 : 6 : 8.",
-   "learningOutcome": "Determine continued ratios"
-  },
-  {
-   "key": "g8-ch16-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "රුපියල් 900 ක් A, B, C අතර 2 : 3 : 4 අනුපාතයට බෙදූ විට C ට ලැබෙන මුදල කීයද? (රුපියල්)",
-   "promptEn": "Rs. 900 is shared among A, B and C in the ratio 2 : 3 : 4. How much does C get? (rupees)",
-   "answer": "400",
-   "explanation": "කොටස් 9. 900 ÷ 9 = 100. C = 4 × 100 = 400.",
-   "explanationEn": "9 parts; 900 ÷ 9 = 100, so C gets 4 × 100 = 400.",
-   "learningOutcome": "Solve problems with continued ratios"
-  },
-  {
-   "key": "g8-ch16-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "A : B : C = 1 : 2 : 3 හා B = 10 නම් A + B + C කීයද?",
-   "promptEn": "If A : B : C = 1 : 2 : 3 and B = 10, find A + B + C.",
-   "answer": "30",
-   "explanation": "එක් කොටසක් 5. A = 5, B = 10, C = 15. එකතුව 30.",
-   "explanationEn": "One part is 5, so A = 5, B = 10, C = 15 and the total is 30.",
-   "learningOutcome": "Solve problems with continued ratios"
-  },
-  {
-   "key": "g8-ch16-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "සිමෙන්ති : වැලි : ගල් = 1 : 2 : 4 අනුපාතයට කොන්ක්‍රීට් මිශ්‍ර කරයි. මුළු බාල්දි 35 ක් නම් ගල් බාල්දි කීයද?",
-   "promptEn": "Concrete is mixed as cement : sand : stones = 1 : 2 : 4. If there are 35 buckets in all, how many are stones?",
-   "answer": "20",
-   "explanation": "කොටස් 7. 35 ÷ 7 = 5. ගල් 4 × 5 = 20.",
-   "explanationEn": "7 parts; 35 ÷ 7 = 5, so stones = 4 × 5 = 20.",
-   "learningOutcome": "Solve problems with continued ratios"
-  },
-  {
-   "key": "g8-ch16-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "A : B = 3 : 4 හා B : C = 2 : 5 නම් A : C හි A ට අනුරූප අගය C = 10 විට කීයද?",
-   "promptEn": "If A : B = 3 : 4 and B : C = 2 : 5, and C = 10, what is A?",
-   "answer": "3",
-   "explanation": "B : C = 4 : 10 → A : B : C = 3 : 4 : 10. C = 10 නම් A = 3.",
-   "explanationEn": "B : C = 4 : 10, so A : B : C = 3 : 4 : 10. With C = 10, A = 3.",
-   "learningOutcome": "Determine continued ratios"
-  },
-  {
-   "key": "g8-ch16-q09",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "2 : 3 : 5 සංයුක්ත අනුපාතයකි.",
-   "promptEn": "2 : 3 : 5 is a continued ratio.",
-   "correct": 0,
-   "explanation": "රාශි තුනක් හෝ වැඩි ගණනක් අතර අනුපාතය සංයුක්ත අනුපාතයකි.",
-   "explanationEn": "A ratio between three or more quantities is a continued ratio.",
-   "learningOutcome": "Determine continued ratios"
-  },
-  {
-   "key": "g8-ch16-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "4 : 6 : 8 හි සරලම ආකාරය 2 : 3 : 5 වේ.",
-   "promptEn": "The simplest form of 4 : 6 : 8 is 2 : 3 : 5.",
-   "correct": 1,
-   "explanation": "2 න් බෙදූ විට 2 : 3 : 4.",
-   "explanationEn": "Dividing by 2 gives 2 : 3 : 4.",
-   "learningOutcome": "Simplify continued ratios"
-  },
-  {
-   "key": "g8-ch16-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "6 : 9 : 15 සරලම ආකාරයෙන් ලියූ විට කුමක්ද?",
-   "promptEn": "Write 6 : 9 : 15 in its simplest form.",
-   "options": [
-    "2 : 3 : 5",
-    "3 : 4 : 5",
-    "6 : 9 : 15",
-    "1 : 2 : 3"
-   ],
-   "optionsEn": [
-    "2 : 3 : 5",
-    "3 : 4 : 5",
-    "6 : 9 : 15",
-    "1 : 2 : 3"
-   ],
-   "correct": 0,
-   "explanation": "3 න් බෙදූ විට 2 : 3 : 5.",
-   "explanationEn": "Dividing by 3 gives 2 : 3 : 5.",
-   "learningOutcome": "Simplify continued ratios"
-  },
-  {
-   "key": "g8-ch16-q12",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "පිරිමි : ගැහැනු = 3 : 5 වන පන්තියක ළමයින් 40 ක් සිටී. පිරිමි ළමයින් කී දෙනෙක්ද?",
-   "promptEn": "A class of 40 has boys : girls = 3 : 5. How many boys are there?",
-   "answer": "15",
-   "explanation": "40 × 3/8 = 15.",
-   "explanationEn": "40 × 3/8 = 15.",
-   "learningOutcome": "Represent a ratio as a fraction"
-  },
-  {
-   "key": "g8-ch16-q13",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "A : B : C = 2 : 5 : 3 නම් B, මුළු ප්‍රමාණයේ ප්‍රතිශතයක් ලෙස කීයද?",
-   "promptEn": "If A : B : C = 2 : 5 : 3, what percentage of the total is B?",
-   "options": [
-    "50%",
-    "5%",
-    "30%",
-    "25%"
-   ],
-   "optionsEn": [
-    "50%",
-    "5%",
-    "30%",
-    "25%"
-   ],
-   "correct": 0,
-   "explanation": "B = 5/10 = 50%.",
-   "explanationEn": "B = 5/10 = 50%.",
-   "learningOutcome": "Represent a ratio as a fraction"
-  },
-  {
-   "key": "g8-ch16-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "සංයුක්ත අනුපාතයක සියලු පද එකම සංඛ්‍යාවකින් ගුණ කළ විට අනුපාතය වෙනස් නොවේ.",
-   "promptEn": "Multiplying every term of a continued ratio by the same number does not change the ratio.",
-   "correct": 0,
-   "explanation": "උදා: 1 : 2 : 3 = 2 : 4 : 6.",
-   "explanationEn": "For example 1 : 2 : 3 = 2 : 4 : 6.",
-   "learningOutcome": "Simplify continued ratios"
-  },
-  {
-   "key": "g8-ch16-q15",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "අඹ, දොඩම්, කෙසෙල් 3 : 2 : 5 අනුපාතයට ඇත. දොඩම් 8 ක් නම් කෙසෙල් කීයද?",
-   "promptEn": "Mangoes, oranges and bananas are in the ratio 3 : 2 : 5. If there are 8 oranges, how many bananas are there?",
-   "answer": "20",
-   "explanation": "2 කොටස් = 8, එක් කොටසක් 4. කෙසෙල් 5 × 4 = 20.",
-   "explanationEn": "2 parts = 8, so one part is 4 and bananas = 5 × 4 = 20.",
-   "learningOutcome": "Solve problems with continued ratios"
-  }
- ]
+    "number": 16,
+    "part": 2,
+    "title": "අනුපාත",
+    "titleEn": "Ratios",
+    "outcomes": [
+        "අනුපාතයක් භාගයක් ලෙස නිරූපණය කිරීම",
+        "සංයුක්ත අනුපාත සෙවීම",
+        "සංයුක්ත අනුපාත ආශ්‍රිත ගැටලු විසඳීම"
+    ],
+    "outcomesEn": [
+        "Represent a ratio as a fraction",
+        "Determine continued ratios",
+        "Solve problems involving continued ratios"
+    ],
+    "questions": [
+        {
+            "key": "g8-ch16-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "A : B = 2 : 3 නම් A, B හි භාගයක් ලෙස කුමක්ද?",
+            "promptEn": "If A : B = 2 : 3, what fraction of B is A?",
+            "options": [
+                "2/3",
+                "3/2",
+                "2/5",
+                "3/5"
+            ],
+            "optionsEn": [
+                "2/3",
+                "3/2",
+                "2/5",
+                "3/5"
+            ],
+            "correct": 0,
+            "explanation": "A/B = 2/3.",
+            "explanationEn": "A/B = 2/3.",
+            "learningOutcome": "Represent a ratio as a fraction"
+        },
+        {
+            "key": "g8-ch16-q02",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "A : B = 2 : 3 නම් A, මුළු ප්‍රමාණයේ (A + B) භාගයක් ලෙස කුමක්ද?",
+            "promptEn": "If A : B = 2 : 3, what fraction of the total (A + B) is A?",
+            "options": [
+                "2/5",
+                "2/3",
+                "3/5",
+                "1/2"
+            ],
+            "optionsEn": [
+                "2/5",
+                "2/3",
+                "3/5",
+                "1/2"
+            ],
+            "correct": 0,
+            "explanation": "මුළු කොටස් 5, A ට 2: 2/5.",
+            "explanationEn": "There are 5 parts in total and A has 2: 2/5.",
+            "learningOutcome": "Represent a ratio as a fraction"
+        },
+        {
+            "key": "g8-ch16-q03",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "A : B = 2 : 3 හා B : C = 3 : 4 නම් A : B : C කුමක්ද?",
+            "promptEn": "If A : B = 2 : 3 and B : C = 3 : 4, what is A : B : C?",
+            "options": [
+                "2 : 3 : 4",
+                "2 : 4 : 3",
+                "3 : 4 : 2",
+                "4 : 3 : 2"
+            ],
+            "optionsEn": [
+                "2 : 3 : 4",
+                "2 : 4 : 3",
+                "3 : 4 : 2",
+                "4 : 3 : 2"
+            ],
+            "correct": 0,
+            "explanation": "B හි අගය දෙකේම 3 නිසා A : B : C = 2 : 3 : 4.",
+            "explanationEn": "B is 3 in both ratios, so A : B : C = 2 : 3 : 4.",
+            "learningOutcome": "Determine continued ratios"
+        },
+        {
+            "key": "g8-ch16-q04",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "A : B = 1 : 2 හා B : C = 3 : 4 නම් A : B : C කුමක්ද?",
+            "promptEn": "If A : B = 1 : 2 and B : C = 3 : 4, what is A : B : C?",
+            "options": [
+                "3 : 6 : 8",
+                "1 : 2 : 4",
+                "1 : 3 : 4",
+                "3 : 2 : 4"
+            ],
+            "optionsEn": [
+                "3 : 6 : 8",
+                "1 : 2 : 4",
+                "1 : 3 : 4",
+                "3 : 2 : 4"
+            ],
+            "correct": 0,
+            "explanation": "B සමාන කිරීමට: A : B = 3 : 6, B : C = 6 : 8. A : B : C = 3 : 6 : 8.",
+            "explanationEn": "Make B equal: A : B = 3 : 6 and B : C = 6 : 8, so 3 : 6 : 8.",
+            "learningOutcome": "Determine continued ratios"
+        },
+        {
+            "key": "g8-ch16-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "රුපියල් 900 ක් A, B, C අතර 2 : 3 : 4 අනුපාතයට බෙදූ විට C ට ලැබෙන මුදල කීයද? (රුපියල්)",
+            "promptEn": "Rs. 900 is shared among A, B and C in the ratio 2 : 3 : 4. How much does C get? (rupees)",
+            "answer": "400",
+            "explanation": "කොටස් 9. 900 ÷ 9 = 100. C = 4 × 100 = 400.",
+            "explanationEn": "9 parts; 900 ÷ 9 = 100, so C gets 4 × 100 = 400.",
+            "learningOutcome": "Solve problems with continued ratios"
+        },
+        {
+            "key": "g8-ch16-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "A : B : C = 1 : 2 : 3 හා B = 10 නම් A + B + C කීයද?",
+            "promptEn": "If A : B : C = 1 : 2 : 3 and B = 10, find A + B + C.",
+            "answer": "30",
+            "explanation": "එක් කොටසක් 5. A = 5, B = 10, C = 15. එකතුව 30.",
+            "explanationEn": "One part is 5, so A = 5, B = 10, C = 15 and the total is 30.",
+            "learningOutcome": "Solve problems with continued ratios"
+        },
+        {
+            "key": "g8-ch16-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "සිමෙන්ති : වැලි : ගල් = 1 : 2 : 4 අනුපාතයට කොන්ක්‍රීට් මිශ්‍ර කරයි. මුළු බාල්දි 35 ක් නම් ගල් බාල්දි කීයද?",
+            "promptEn": "Concrete is mixed as cement : sand : stones = 1 : 2 : 4. If there are 35 buckets in all, how many are stones?",
+            "answer": "20",
+            "explanation": "කොටස් 7. 35 ÷ 7 = 5. ගල් 4 × 5 = 20.",
+            "explanationEn": "7 parts; 35 ÷ 7 = 5, so stones = 4 × 5 = 20.",
+            "learningOutcome": "Solve problems with continued ratios"
+        },
+        {
+            "key": "g8-ch16-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "A : B = 3 : 4 හා B : C = 2 : 5 නම් A : C හි A ට අනුරූප අගය C = 10 විට කීයද?",
+            "promptEn": "If A : B = 3 : 4 and B : C = 2 : 5, and C = 10, what is A?",
+            "answer": "3",
+            "explanation": "B : C = 4 : 10 → A : B : C = 3 : 4 : 10. C = 10 නම් A = 3.",
+            "explanationEn": "B : C = 4 : 10, so A : B : C = 3 : 4 : 10. With C = 10, A = 3.",
+            "learningOutcome": "Determine continued ratios"
+        },
+        {
+            "key": "g8-ch16-q09",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "2 : 3 : 5 සංයුක්ත අනුපාතයකි.",
+            "promptEn": "2 : 3 : 5 is a continued ratio.",
+            "correct": 0,
+            "explanation": "රාශි තුනක් හෝ වැඩි ගණනක් අතර අනුපාතය සංයුක්ත අනුපාතයකි.",
+            "explanationEn": "A ratio between three or more quantities is a continued ratio.",
+            "learningOutcome": "Determine continued ratios"
+        },
+        {
+            "key": "g8-ch16-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "4 : 6 : 8 හි සරලම ආකාරය 2 : 3 : 5 වේ.",
+            "promptEn": "The simplest form of 4 : 6 : 8 is 2 : 3 : 5.",
+            "correct": 1,
+            "explanation": "2 න් බෙදූ විට 2 : 3 : 4.",
+            "explanationEn": "Dividing by 2 gives 2 : 3 : 4.",
+            "learningOutcome": "Simplify continued ratios"
+        },
+        {
+            "key": "g8-ch16-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 : 9 : 15 සරලම ආකාරයෙන් ලියූ විට කුමක්ද?",
+            "promptEn": "Write 6 : 9 : 15 in its simplest form.",
+            "options": [
+                "2 : 3 : 5",
+                "3 : 4 : 5",
+                "6 : 9 : 15",
+                "1 : 2 : 3"
+            ],
+            "optionsEn": [
+                "2 : 3 : 5",
+                "3 : 4 : 5",
+                "6 : 9 : 15",
+                "1 : 2 : 3"
+            ],
+            "correct": 0,
+            "explanation": "3 න් බෙදූ විට 2 : 3 : 5.",
+            "explanationEn": "Dividing by 3 gives 2 : 3 : 5.",
+            "learningOutcome": "Simplify continued ratios"
+        },
+        {
+            "key": "g8-ch16-q12",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "පිරිමි : ගැහැනු = 3 : 5 වන පන්තියක ළමයින් 40 ක් සිටී. පිරිමි ළමයින් කී දෙනෙක්ද?",
+            "promptEn": "A class of 40 has boys : girls = 3 : 5. How many boys are there?",
+            "answer": "15",
+            "explanation": "40 × 3/8 = 15.",
+            "explanationEn": "40 × 3/8 = 15.",
+            "learningOutcome": "Represent a ratio as a fraction"
+        },
+        {
+            "key": "g8-ch16-q13",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "A : B : C = 2 : 5 : 3 නම් B, මුළු ප්‍රමාණයේ ප්‍රතිශතයක් ලෙස කීයද?",
+            "promptEn": "If A : B : C = 2 : 5 : 3, what percentage of the total is B?",
+            "options": [
+                "50%",
+                "5%",
+                "30%",
+                "25%"
+            ],
+            "optionsEn": [
+                "50%",
+                "5%",
+                "30%",
+                "25%"
+            ],
+            "correct": 0,
+            "explanation": "B = 5/10 = 50%.",
+            "explanationEn": "B = 5/10 = 50%.",
+            "learningOutcome": "Represent a ratio as a fraction"
+        },
+        {
+            "key": "g8-ch16-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "සංයුක්ත අනුපාතයක සියලු පද එකම සංඛ්‍යාවකින් ගුණ කළ විට අනුපාතය වෙනස් නොවේ.",
+            "promptEn": "Multiplying every term of a continued ratio by the same number does not change the ratio.",
+            "correct": 0,
+            "explanation": "උදා: 1 : 2 : 3 = 2 : 4 : 6.",
+            "explanationEn": "For example 1 : 2 : 3 = 2 : 4 : 6.",
+            "learningOutcome": "Simplify continued ratios"
+        },
+        {
+            "key": "g8-ch16-q15",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "අඹ, දොඩම්, කෙසෙල් 3 : 2 : 5 අනුපාතයට ඇත. දොඩම් 8 ක් නම් කෙසෙල් කීයද?",
+            "promptEn": "Mangoes, oranges and bananas are in the ratio 3 : 2 : 5. If there are 8 oranges, how many bananas are there?",
+            "answer": "20",
+            "explanation": "2 කොටස් = 8, එක් කොටසක් 4. කෙසෙල් 5 × 4 = 20.",
+            "explanationEn": "2 parts = 8, so one part is 4 and bananas = 5 × 4 = 20.",
+            "learningOutcome": "Solve problems with continued ratios"
+        },
+        {
+            "key": "g8-ch16-g001",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 180, 1 : 2 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 180 in 1 : 2. Larger part?",
+            "options": [
+                "121",
+                "130",
+                "118",
+                "120"
+            ],
+            "optionsEn": [
+                "121",
+                "130",
+                "118",
+                "120"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 120",
+            "explanationEn": "Correct answer: 120",
+            "learningOutcome": "Ratios: practice (ratio)"
+        },
+        {
+            "key": "g8-ch16-g002",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 240, 1 : 5 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 240 in 1 : 5. Larger part?",
+            "options": [
+                "200",
+                "198",
+                "210",
+                "201"
+            ],
+            "optionsEn": [
+                "200",
+                "198",
+                "210",
+                "201"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 200",
+            "explanationEn": "Correct answer: 200",
+            "learningOutcome": "Ratios: practice (ratio)"
+        },
+        {
+            "key": "g8-ch16-g003",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "20 : 8 සරල කරන්න",
+            "promptEn": "Simplify 20 : 8",
+            "options": [
+                "5 : 2",
+                "3 : 1",
+                "2 : 5",
+                "10 : 3"
+            ],
+            "optionsEn": [
+                "5 : 2",
+                "3 : 1",
+                "2 : 5",
+                "10 : 3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5 : 2",
+            "explanationEn": "Correct answer: 5 : 2",
+            "learningOutcome": "Ratios: practice (ratio)"
+        },
+        {
+            "key": "g8-ch16-g004",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 240, 3 : 5 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 240 in 3 : 5. Larger part?",
+            "options": [
+                "148",
+                "160",
+                "151",
+                "150"
+            ],
+            "optionsEn": [
+                "148",
+                "160",
+                "151",
+                "150"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 150",
+            "explanationEn": "Correct answer: 150",
+            "learningOutcome": "Ratios: practice (ratio)"
+        },
+        {
+            "key": "g8-ch16-g005",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "30 : 36 සරල කරන්න",
+            "promptEn": "Simplify 30 : 36",
+            "options": [
+                "6 : 5",
+                "10 : 7",
+                "1 : 1",
+                "5 : 6"
+            ],
+            "optionsEn": [
+                "6 : 5",
+                "10 : 7",
+                "1 : 1",
+                "5 : 6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5 : 6",
+            "explanationEn": "Correct answer: 5 : 6",
+            "learningOutcome": "Ratios: practice (ratio)"
+        },
+        {
+            "key": "g8-ch16-g006",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 : 25 සරල කරන්න",
+            "promptEn": "Simplify 10 : 25",
+            "options": [
+                "2 : 5",
+                "3 : 5",
+                "5 : 2",
+                "2 : 3"
+            ],
+            "optionsEn": [
+                "2 : 5",
+                "3 : 5",
+                "5 : 2",
+                "2 : 3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2 : 5",
+            "explanationEn": "Correct answer: 2 : 5",
+            "learningOutcome": "Ratios: practice (ratio)"
+        },
+        {
+            "key": "g8-ch16-g007",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 : 4 සරල කරන්න",
+            "promptEn": "Simplify 8 : 4",
+            "options": [
+                "5 : 2",
+                "2 : 1",
+                "1 : 2",
+                "8 : 3"
+            ],
+            "optionsEn": [
+                "5 : 2",
+                "2 : 1",
+                "1 : 2",
+                "8 : 3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2 : 1",
+            "explanationEn": "Correct answer: 2 : 1",
+            "learningOutcome": "Ratios: practice (ratio)"
+        },
+        {
+            "key": "g8-ch16-g008",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 : 15 සරල කරන්න",
+            "promptEn": "Simplify 3 : 15",
+            "options": [
+                "2 : 5",
+                "1 : 3",
+                "5 : 1",
+                "1 : 5"
+            ],
+            "optionsEn": [
+                "2 : 5",
+                "1 : 3",
+                "5 : 1",
+                "1 : 5"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1 : 5",
+            "explanationEn": "Correct answer: 1 : 5",
+            "learningOutcome": "Ratios: practice (ratio)"
+        },
+        {
+            "key": "g8-ch16-g009",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 : 20 සරල කරන්න",
+            "promptEn": "Simplify 12 : 20",
+            "options": [
+                "4 : 5",
+                "5 : 3",
+                "1 : 1",
+                "3 : 5"
+            ],
+            "optionsEn": [
+                "4 : 5",
+                "5 : 3",
+                "1 : 1",
+                "3 : 5"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3 : 5",
+            "explanationEn": "Correct answer: 3 : 5",
+            "learningOutcome": "Ratios: practice (ratio)"
+        },
+        {
+            "key": "g8-ch16-g010",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 250, 2 : 3 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 250 in 2 : 3. Larger part?",
+            "options": [
+                "150",
+                "160",
+                "151",
+                "148"
+            ],
+            "optionsEn": [
+                "150",
+                "160",
+                "151",
+                "148"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 150",
+            "explanationEn": "Correct answer: 150",
+            "learningOutcome": "Ratios: practice (ratio)"
+        },
+        {
+            "key": "g8-ch16-g011",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 : 24 සරල කරන්න",
+            "promptEn": "Simplify 12 : 24",
+            "options": [
+                "3 : 4",
+                "1 : 2",
+                "2 : 1",
+                "4 : 5"
+            ],
+            "optionsEn": [
+                "3 : 4",
+                "1 : 2",
+                "2 : 1",
+                "4 : 5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1 : 2",
+            "explanationEn": "Correct answer: 1 : 2",
+            "learningOutcome": "Ratios: practice (ratio)"
+        },
+        {
+            "key": "g8-ch16-g012",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 280, 3 : 4 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 280 in 3 : 4. Larger part?",
+            "options": [
+                "161",
+                "160",
+                "158",
+                "170"
+            ],
+            "optionsEn": [
+                "161",
+                "160",
+                "158",
+                "170"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 160",
+            "explanationEn": "Correct answer: 160",
+            "learningOutcome": "Ratios: practice (ratio)"
+        },
+        {
+            "key": "g8-ch16-g013",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 150, 2 : 1 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 150 in 2 : 1. Larger part?",
+            "options": [
+                "100",
+                "98",
+                "110",
+                "101"
+            ],
+            "optionsEn": [
+                "100",
+                "98",
+                "110",
+                "101"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 100",
+            "explanationEn": "Correct answer: 100",
+            "learningOutcome": "Ratios: practice (ratio)"
+        },
+        {
+            "key": "g8-ch16-g014",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15 : 18 සරල කරන්න",
+            "promptEn": "Simplify 15 : 18",
+            "options": [
+                "5 : 6",
+                "10 : 7",
+                "1 : 1",
+                "6 : 5"
+            ],
+            "optionsEn": [
+                "5 : 6",
+                "10 : 7",
+                "1 : 1",
+                "6 : 5"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5 : 6",
+            "explanationEn": "Correct answer: 5 : 6",
+            "learningOutcome": "Ratios: practice (ratio)"
+        },
+        {
+            "key": "g8-ch16-g015",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 140, 3 : 4 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 140 in 3 : 4. Larger part?",
+            "options": [
+                "80",
+                "81",
+                "90",
+                "78"
+            ],
+            "optionsEn": [
+                "80",
+                "81",
+                "90",
+                "78"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 80",
+            "explanationEn": "Correct answer: 80",
+            "learningOutcome": "Ratios: practice (ratio)"
+        },
+        {
+            "key": "g8-ch16-g016",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 280, 5 : 2 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 280 in 5 : 2. Larger part?",
+            "options": [
+                "210",
+                "201",
+                "198",
+                "200"
+            ],
+            "optionsEn": [
+                "210",
+                "201",
+                "198",
+                "200"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 200",
+            "explanationEn": "Correct answer: 200",
+            "learningOutcome": "Ratios: practice (ratio)"
+        },
+        {
+            "key": "g8-ch16-g017",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 : 6 සරල කරන්න",
+            "promptEn": "Simplify 2 : 6",
+            "options": [
+                "1 : 3",
+                "1 : 2",
+                "2 : 3",
+                "3 : 1"
+            ],
+            "optionsEn": [
+                "1 : 3",
+                "1 : 2",
+                "2 : 3",
+                "3 : 1"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1 : 3",
+            "explanationEn": "Correct answer: 1 : 3",
+            "learningOutcome": "Ratios: practice (ratio)"
+        },
+        {
+            "key": "g8-ch16-g018",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 : 15 සරල කරන්න",
+            "promptEn": "Simplify 12 : 15",
+            "options": [
+                "5 : 4",
+                "1 : 1",
+                "4 : 5",
+                "4 : 3"
+            ],
+            "optionsEn": [
+                "5 : 4",
+                "1 : 1",
+                "4 : 5",
+                "4 : 3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4 : 5",
+            "explanationEn": "Correct answer: 4 : 5",
+            "learningOutcome": "Ratios: practice (ratio)"
+        },
+        {
+            "key": "g8-ch16-g019",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 210, 3 : 4 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 210 in 3 : 4. Larger part?",
+            "options": [
+                "120",
+                "130",
+                "121",
+                "118"
+            ],
+            "optionsEn": [
+                "120",
+                "130",
+                "121",
+                "118"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 120",
+            "explanationEn": "Correct answer: 120",
+            "learningOutcome": "Ratios: practice (ratio)"
+        },
+        {
+            "key": "g8-ch16-g020",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 300, 1 : 5 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 300 in 1 : 5. Larger part?",
+            "options": [
+                "250",
+                "260",
+                "251",
+                "248"
+            ],
+            "optionsEn": [
+                "250",
+                "260",
+                "251",
+                "248"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 250",
+            "explanationEn": "Correct answer: 250",
+            "learningOutcome": "Ratios: practice (ratio)"
+        },
+        {
+            "key": "g8-ch16-g021",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "20 : 25 සරල කරන්න",
+            "promptEn": "Simplify 20 : 25",
+            "options": [
+                "5 : 4",
+                "4 : 3",
+                "4 : 5",
+                "1 : 1"
+            ],
+            "optionsEn": [
+                "5 : 4",
+                "4 : 3",
+                "4 : 5",
+                "1 : 1"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4 : 5",
+            "explanationEn": "Correct answer: 4 : 5",
+            "learningOutcome": "Ratios: practice (ratio)"
+        }
+    ]
 }

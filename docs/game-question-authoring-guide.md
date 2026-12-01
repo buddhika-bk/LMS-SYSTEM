@@ -83,7 +83,7 @@ The authoring screen shows a grade only to teachers who have a class in that gra
 
 ## 7. Starter content for Grades 8–11 (draft)
 
-Every grade now has the same structure as Grade 6: 20 levels in textbook lesson order, 15 bilingual drafts per chapter, and a mix of multiple choice, true/false and numeric questions. Where a grade has more than 20 chapters, small neighbouring chapters share a level.
+Every grade has 15 hand-written bilingual drafts per chapter, a mix of multiple choice, true/false and numeric questions. Since 2026-12-01 each grade has 100 levels (2–7 per lesson, ending with a review level) of 10 questions each; the planner adds bilingual multiple-choice questions generated from the lesson topics (`"generated": true`) so every level has a pool of 12. See [game-lesson-games.md](game-lesson-games.md).
 
 | Grade | Chapters | Textbooks | Two-chapter levels | Drafts |
 | --- | --- | --- | --- | --- |
@@ -104,3 +104,22 @@ The author must teach a class in that grade to see the drafts on screen. Running
 - Some Sinhala lesson titles were not taken from a Sinhala book: Grade 10 chapters 19–32 and all of Grade 11 use standard Sinhala textbook terms, written from the English books (the Sinhala Parts II/III were not downloaded). Compare them with your Sinhala-medium book and correct them in the drafts.
 - Numeric answers are marked exactly. Where a question needs rounding, the prompt says so, for example "to 2 decimal places".
 - Questions that rely on a diagram in the textbook were rewritten to give the facts in words.
+
+## 8. Making the first levels playable quickly
+
+To open the first levels of a grade from its imported textbook questions without approving them one by one, an administrator runs:
+
+```powershell
+php artisan game:ready-levels <grade> --levels=1-5 --institution=<id> --reviewer=<administrator id> --textbook-only
+```
+
+For each listed level, the command:
+1. approves the level's imported textbook drafts;
+2. with `--textbook-only`, unlinks any other questions from the level's quiz (they stay in the question bank);
+3. signs off the curriculum mapping, but only if the checklist passes;
+4. adds a bonus game if the level has none, rotating through the games allowed for that grade;
+5. publishes the level, and publishes the world if it was still a draft.
+
+Every step is recorded in the audit log under the named administrator. Running it again changes nothing. Teachers can still edit, unlink or archive any of these questions afterwards.
+
+**Current state (2026-11-29, local database):** levels 1–5 of Grades 6–11 are published and use only textbook questions (690 approved). Grade 11 has only one bonus game, Strategy Arena, for all five levels, because it is the only active game for Grade 11. Levels 6–20 are still drafts.

@@ -1,251 +1,476 @@
 {
- "number": 17,
- "part": 1,
- "title": "සමාන්තරාස්‍ර II",
- "titleEn": "Parallelograms II",
- "outcomes": [
-  "චතුරස්‍රයක් සමාන්තරාස්‍රයක් වීමට තෘප්ත විය යුතු අවස්ථා හඳුනා ගැනීම"
- ],
- "outcomesEn": [
-  "Identify the conditions for a quadrilateral to be a parallelogram"
- ],
- "questions": [
-  {
-   "key": "g10-ch17-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "චතුරස්‍රයක සම්මුඛ පාද යුගල දෙකම සමාන නම් එය කුමක්ද?",
-   "promptEn": "If both pairs of opposite sides of a quadrilateral are equal, what is it?",
-   "options": [
-    "සමාන්තරාස්‍රයක්",
-    "ත්‍රපීසියමක්",
-    "කයිට් එකක්",
-    "ත්‍රිකෝණයක්"
-   ],
-   "optionsEn": [
-    "A parallelogram",
-    "A trapezium",
-    "A kite",
-    "A triangle"
-   ],
-   "correct": 0,
-   "explanation": "සම්මුඛ පාද සමාන නම් චතුරස්‍රය සමාන්තරාස්‍රයකි.",
-   "explanationEn": "If opposite sides are equal, the quadrilateral is a parallelogram.",
-   "learningOutcome": "Identify conditions for a parallelogram"
-  },
-  {
-   "key": "g10-ch17-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "චතුරස්‍රයක සම්මුඛ කෝණ යුගල දෙකම සමාන නම් එය කුමක්ද?",
-   "promptEn": "If both pairs of opposite angles of a quadrilateral are equal, what is it?",
-   "options": [
-    "සමාන්තරාස්‍රයක්",
-    "ත්‍රපීසියමක්",
-    "කයිට් එකක්",
-    "අවතල චතුරස්‍රයක්"
-   ],
-   "optionsEn": [
-    "A parallelogram",
-    "A trapezium",
-    "A kite",
-    "A concave quadrilateral"
-   ],
-   "correct": 0,
-   "explanation": "සම්මුඛ කෝණ සමාන නම් සමාන්තරාස්‍රයකි.",
-   "explanationEn": "Equal opposite angles mean it is a parallelogram.",
-   "learningOutcome": "Identify conditions for a parallelogram"
-  },
-  {
-   "key": "g10-ch17-q03",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "චතුරස්‍රයක විකර්ණ එකිනෙක සමච්ඡේදනය කරයි නම් එය කුමක්ද?",
-   "promptEn": "If the diagonals of a quadrilateral bisect each other, what is it?",
-   "options": [
-    "සමාන්තරාස්‍රයක්",
-    "ත්‍රපීසියමක්",
-    "කයිට් එකක් පමණි",
-    "ඕනෑම චතුරස්‍රයක්"
-   ],
-   "optionsEn": [
-    "A parallelogram",
-    "A trapezium",
-    "Only a kite",
-    "Any quadrilateral"
-   ],
-   "correct": 0,
-   "explanation": "විකර්ණ සමච්ඡේදනය වීම සමාන්තරාස්‍රයක අවස්ථාවකි.",
-   "explanationEn": "Diagonals that bisect each other make a parallelogram.",
-   "learningOutcome": "Identify conditions for a parallelogram"
-  },
-  {
-   "key": "g10-ch17-q04",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "චතුරස්‍රයක එක් සම්මුඛ පාද යුගලයක් සමාන හා සමාන්තර නම් එය කුමක්ද?",
-   "promptEn": "If one pair of opposite sides of a quadrilateral is equal and parallel, what is it?",
-   "options": [
-    "සමාන්තරාස්‍රයක්",
-    "ත්‍රපීසියමක්",
-    "කයිට් එකක්",
-    "රොම්බසයක් පමණි"
-   ],
-   "optionsEn": [
-    "A parallelogram",
-    "A trapezium",
-    "A kite",
-    "Only a rhombus"
-   ],
-   "correct": 0,
-   "explanation": "එක් පාද යුගලයක් සමාන හා සමාන්තර වීම ප්‍රමාණවත්ය.",
-   "explanationEn": "One pair of sides equal and parallel is enough.",
-   "learningOutcome": "Identify conditions for a parallelogram"
-  },
-  {
-   "key": "g10-ch17-q05",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "එක් සම්මුඛ පාද යුගලයක් පමණක් සමාන්තර චතුරස්‍රයක් සමාන්තරාස්‍රයක් වේ.",
-   "promptEn": "A quadrilateral with only one pair of parallel sides is a parallelogram.",
-   "correct": 1,
-   "explanation": "එය ත්‍රපීසියමකි.",
-   "explanationEn": "It is a trapezium.",
-   "learningOutcome": "Identify conditions for a parallelogram"
-  },
-  {
-   "key": "g10-ch17-q06",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "විකර්ණ එකිනෙක සමච්ඡේදනය කරන චතුරස්‍රයක් සමාන්තරාස්‍රයකි.",
-   "promptEn": "A quadrilateral whose diagonals bisect each other is a parallelogram.",
-   "correct": 0,
-   "explanation": "එය සමාන්තරාස්‍රයක් හඳුනා ගන්නා ප්‍රමේයයකි.",
-   "explanationEn": "That is one of the parallelogram theorems.",
-   "learningOutcome": "Identify conditions for a parallelogram"
-  },
-  {
-   "key": "g10-ch17-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "PQRS චතුරස්‍රයේ PQ = SR = 7 cm හා PS = QR = 4 cm වේ. එහි පරිමිතිය කීයද? (cm)",
-   "promptEn": "In quadrilateral PQRS, PQ = SR = 7 cm and PS = QR = 4 cm. Find its perimeter. (cm)",
-   "answer": "22",
-   "explanation": "7 + 4 + 7 + 4 = 22.",
-   "explanationEn": "7 + 4 + 7 + 4 = 22.",
-   "learningOutcome": "Use conditions for a parallelogram"
-  },
-  {
-   "key": "g10-ch17-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ABCD චතුරස්‍රයේ ∠A = ∠C = 75° හා ∠B = ∠D වේ. ∠B අංශක කීයද?",
-   "promptEn": "In quadrilateral ABCD, ∠A = ∠C = 75° and ∠B = ∠D. Find ∠B.",
-   "answer": "105",
-   "explanation": "2∠B = 360 − 150 = 210 → ∠B = 105°.",
-   "explanationEn": "2∠B = 360 − 150 = 210, so ∠B = 105°.",
-   "learningOutcome": "Use conditions for a parallelogram"
-  },
-  {
-   "key": "g10-ch17-q09",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ABCD චතුරස්‍රයේ විකර්ණ O හිදී හමු වේ. AO = 5, OC = 5, BO = x + 2 හා OD = 2x − 1 නම්, ABCD සමාන්තරාස්‍රයක් වීමට x කීයද?",
-   "promptEn": "The diagonals of ABCD meet at O with AO = 5, OC = 5, BO = x + 2 and OD = 2x − 1. For ABCD to be a parallelogram, find x.",
-   "answer": "3",
-   "explanation": "x + 2 = 2x − 1 → x = 3.",
-   "explanationEn": "x + 2 = 2x − 1, so x = 3.",
-   "learningOutcome": "Use conditions for a parallelogram"
-  },
-  {
-   "key": "g10-ch17-q10",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "ඍජුකෝණාස්‍රයක් සමාන්තරාස්‍රයක් වන්නේ ඇයි?",
-   "promptEn": "Why is a rectangle a parallelogram?",
-   "options": [
-    "එහි සම්මුඛ පාද සමාන හා සමාන්තර නිසා",
-    "එහි කෝණ ඍජු කෝණ නිසා පමණි",
-    "එහි විකර්ණ ලම්බ නිසා",
-    "එහි පාද හතරම සමාන නිසා"
-   ],
-   "optionsEn": [
-    "Its opposite sides are equal and parallel",
-    "Only because its angles are right angles",
-    "Its diagonals are perpendicular",
-    "All four sides are equal"
-   ],
-   "correct": 0,
-   "explanation": "ඍජුකෝණාස්‍රයට සමාන්තරාස්‍රයක ලක්ෂණ ඇත.",
-   "explanationEn": "A rectangle has all the properties of a parallelogram.",
-   "learningOutcome": "Identify conditions for a parallelogram"
-  },
-  {
-   "key": "g10-ch17-q11",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "සම්මුඛ කෝණ යුගල දෙකම සමාන චතුරස්‍රයක සම්මුඛ පාද සමාන්තර වේ.",
-   "promptEn": "In a quadrilateral with both pairs of opposite angles equal, the opposite sides are parallel.",
-   "correct": 0,
-   "explanation": "එවැනි චතුරස්‍රයක් සමාන්තරාස්‍රයක් වේ.",
-   "explanationEn": "Such a quadrilateral is a parallelogram.",
-   "learningOutcome": "Identify conditions for a parallelogram"
-  },
-  {
-   "key": "g10-ch17-q12",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පහත දැක්වෙන ඒවා අතරින් චතුරස්‍රයක් සමාන්තරාස්‍රයක් බව පෙන්වීමට ප්‍රමාණවත් නොවන්නේ කුමක්ද?",
-   "promptEn": "Which is NOT enough to show a quadrilateral is a parallelogram?",
-   "options": [
-    "එක් සම්මුඛ පාද යුගලයක් සමාන වීම පමණක්",
-    "සම්මුඛ පාද යුගල දෙකම සමාන වීම",
-    "විකර්ණ එකිනෙක සමච්ඡේදනය වීම",
-    "සම්මුඛ කෝණ යුගල දෙකම සමාන වීම"
-   ],
-   "optionsEn": [
-    "Only one pair of opposite sides equal",
-    "Both pairs of opposite sides equal",
-    "Diagonals bisect each other",
-    "Both pairs of opposite angles equal"
-   ],
-   "correct": 0,
-   "explanation": "එක් පාද යුගලයක් සමාන වීම පමණක් ප්‍රමාණවත් නොවේ (සමාන්තර ද විය යුතුය).",
-   "explanationEn": "One pair of equal sides alone is not enough; they must also be parallel.",
-   "learningOutcome": "Identify conditions for a parallelogram"
-  },
-  {
-   "key": "g10-ch17-q13",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සමාන්තරාස්‍රයක කෝණ තුනක එකතුව 290° නම් හතරවන කෝණය අංශක කීයද?",
-   "promptEn": "Three angles of a parallelogram add to 290°. Find the fourth angle.",
-   "answer": "70",
-   "explanation": "360 − 290 = 70°.",
-   "explanationEn": "360 − 290 = 70°.",
-   "learningOutcome": "Use conditions for a parallelogram"
-  },
-  {
-   "key": "g10-ch17-q14",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "සමචතුරස්‍රයක් සමාන්තරාස්‍රයකි.",
-   "promptEn": "A square is a parallelogram.",
-   "correct": 0,
-   "explanation": "එහි සම්මුඛ පාද සමාන හා සමාන්තර ය.",
-   "explanationEn": "Its opposite sides are equal and parallel.",
-   "learningOutcome": "Identify conditions for a parallelogram"
-  },
-  {
-   "key": "g10-ch17-q15",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ABCD චතුරස්‍රයේ AB ∥ DC හා AB = DC = 8 cm වේ. AD = 5 cm නම් BC කීයද? (cm)",
-   "promptEn": "In ABCD, AB ∥ DC and AB = DC = 8 cm. If AD = 5 cm, find BC. (cm)",
-   "answer": "5",
-   "explanation": "එක් යුගලයක් සමාන හා සමාන්තර නිසා සමාන්තරාස්‍රයකි. BC = AD.",
-   "explanationEn": "One pair is equal and parallel, so it is a parallelogram and BC = AD.",
-   "learningOutcome": "Use conditions for a parallelogram"
-  }
- ]
+    "number": 17,
+    "part": 1,
+    "title": "සමාන්තරාස්‍ර II",
+    "titleEn": "Parallelograms II",
+    "outcomes": [
+        "චතුරස්‍රයක් සමාන්තරාස්‍රයක් වීමට තෘප්ත විය යුතු අවස්ථා හඳුනා ගැනීම"
+    ],
+    "outcomesEn": [
+        "Identify the conditions for a quadrilateral to be a parallelogram"
+    ],
+    "questions": [
+        {
+            "key": "g10-ch17-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "චතුරස්‍රයක සම්මුඛ පාද යුගල දෙකම සමාන නම් එය කුමක්ද?",
+            "promptEn": "If both pairs of opposite sides of a quadrilateral are equal, what is it?",
+            "options": [
+                "සමාන්තරාස්‍රයක්",
+                "ත්‍රපීසියමක්",
+                "කයිට් එකක්",
+                "ත්‍රිකෝණයක්"
+            ],
+            "optionsEn": [
+                "A parallelogram",
+                "A trapezium",
+                "A kite",
+                "A triangle"
+            ],
+            "correct": 0,
+            "explanation": "සම්මුඛ පාද සමාන නම් චතුරස්‍රය සමාන්තරාස්‍රයකි.",
+            "explanationEn": "If opposite sides are equal, the quadrilateral is a parallelogram.",
+            "learningOutcome": "Identify conditions for a parallelogram"
+        },
+        {
+            "key": "g10-ch17-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "චතුරස්‍රයක සම්මුඛ කෝණ යුගල දෙකම සමාන නම් එය කුමක්ද?",
+            "promptEn": "If both pairs of opposite angles of a quadrilateral are equal, what is it?",
+            "options": [
+                "සමාන්තරාස්‍රයක්",
+                "ත්‍රපීසියමක්",
+                "කයිට් එකක්",
+                "අවතල චතුරස්‍රයක්"
+            ],
+            "optionsEn": [
+                "A parallelogram",
+                "A trapezium",
+                "A kite",
+                "A concave quadrilateral"
+            ],
+            "correct": 0,
+            "explanation": "සම්මුඛ කෝණ සමාන නම් සමාන්තරාස්‍රයකි.",
+            "explanationEn": "Equal opposite angles mean it is a parallelogram.",
+            "learningOutcome": "Identify conditions for a parallelogram"
+        },
+        {
+            "key": "g10-ch17-q03",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "චතුරස්‍රයක විකර්ණ එකිනෙක සමච්ඡේදනය කරයි නම් එය කුමක්ද?",
+            "promptEn": "If the diagonals of a quadrilateral bisect each other, what is it?",
+            "options": [
+                "සමාන්තරාස්‍රයක්",
+                "ත්‍රපීසියමක්",
+                "කයිට් එකක් පමණි",
+                "ඕනෑම චතුරස්‍රයක්"
+            ],
+            "optionsEn": [
+                "A parallelogram",
+                "A trapezium",
+                "Only a kite",
+                "Any quadrilateral"
+            ],
+            "correct": 0,
+            "explanation": "විකර්ණ සමච්ඡේදනය වීම සමාන්තරාස්‍රයක අවස්ථාවකි.",
+            "explanationEn": "Diagonals that bisect each other make a parallelogram.",
+            "learningOutcome": "Identify conditions for a parallelogram"
+        },
+        {
+            "key": "g10-ch17-q04",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "චතුරස්‍රයක එක් සම්මුඛ පාද යුගලයක් සමාන හා සමාන්තර නම් එය කුමක්ද?",
+            "promptEn": "If one pair of opposite sides of a quadrilateral is equal and parallel, what is it?",
+            "options": [
+                "සමාන්තරාස්‍රයක්",
+                "ත්‍රපීසියමක්",
+                "කයිට් එකක්",
+                "රොම්බසයක් පමණි"
+            ],
+            "optionsEn": [
+                "A parallelogram",
+                "A trapezium",
+                "A kite",
+                "Only a rhombus"
+            ],
+            "correct": 0,
+            "explanation": "එක් පාද යුගලයක් සමාන හා සමාන්තර වීම ප්‍රමාණවත්ය.",
+            "explanationEn": "One pair of sides equal and parallel is enough.",
+            "learningOutcome": "Identify conditions for a parallelogram"
+        },
+        {
+            "key": "g10-ch17-q05",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "එක් සම්මුඛ පාද යුගලයක් පමණක් සමාන්තර චතුරස්‍රයක් සමාන්තරාස්‍රයක් වේ.",
+            "promptEn": "A quadrilateral with only one pair of parallel sides is a parallelogram.",
+            "correct": 1,
+            "explanation": "එය ත්‍රපීසියමකි.",
+            "explanationEn": "It is a trapezium.",
+            "learningOutcome": "Identify conditions for a parallelogram"
+        },
+        {
+            "key": "g10-ch17-q06",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "විකර්ණ එකිනෙක සමච්ඡේදනය කරන චතුරස්‍රයක් සමාන්තරාස්‍රයකි.",
+            "promptEn": "A quadrilateral whose diagonals bisect each other is a parallelogram.",
+            "correct": 0,
+            "explanation": "එය සමාන්තරාස්‍රයක් හඳුනා ගන්නා ප්‍රමේයයකි.",
+            "explanationEn": "That is one of the parallelogram theorems.",
+            "learningOutcome": "Identify conditions for a parallelogram"
+        },
+        {
+            "key": "g10-ch17-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "PQRS චතුරස්‍රයේ PQ = SR = 7 cm හා PS = QR = 4 cm වේ. එහි පරිමිතිය කීයද? (cm)",
+            "promptEn": "In quadrilateral PQRS, PQ = SR = 7 cm and PS = QR = 4 cm. Find its perimeter. (cm)",
+            "answer": "22",
+            "explanation": "7 + 4 + 7 + 4 = 22.",
+            "explanationEn": "7 + 4 + 7 + 4 = 22.",
+            "learningOutcome": "Use conditions for a parallelogram"
+        },
+        {
+            "key": "g10-ch17-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ABCD චතුරස්‍රයේ ∠A = ∠C = 75° හා ∠B = ∠D වේ. ∠B අංශක කීයද?",
+            "promptEn": "In quadrilateral ABCD, ∠A = ∠C = 75° and ∠B = ∠D. Find ∠B.",
+            "answer": "105",
+            "explanation": "2∠B = 360 − 150 = 210 → ∠B = 105°.",
+            "explanationEn": "2∠B = 360 − 150 = 210, so ∠B = 105°.",
+            "learningOutcome": "Use conditions for a parallelogram"
+        },
+        {
+            "key": "g10-ch17-q09",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ABCD චතුරස්‍රයේ විකර්ණ O හිදී හමු වේ. AO = 5, OC = 5, BO = x + 2 හා OD = 2x − 1 නම්, ABCD සමාන්තරාස්‍රයක් වීමට x කීයද?",
+            "promptEn": "The diagonals of ABCD meet at O with AO = 5, OC = 5, BO = x + 2 and OD = 2x − 1. For ABCD to be a parallelogram, find x.",
+            "answer": "3",
+            "explanation": "x + 2 = 2x − 1 → x = 3.",
+            "explanationEn": "x + 2 = 2x − 1, so x = 3.",
+            "learningOutcome": "Use conditions for a parallelogram"
+        },
+        {
+            "key": "g10-ch17-q10",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "ඍජුකෝණාස්‍රයක් සමාන්තරාස්‍රයක් වන්නේ ඇයි?",
+            "promptEn": "Why is a rectangle a parallelogram?",
+            "options": [
+                "එහි සම්මුඛ පාද සමාන හා සමාන්තර නිසා",
+                "එහි කෝණ ඍජු කෝණ නිසා පමණි",
+                "එහි විකර්ණ ලම්බ නිසා",
+                "එහි පාද හතරම සමාන නිසා"
+            ],
+            "optionsEn": [
+                "Its opposite sides are equal and parallel",
+                "Only because its angles are right angles",
+                "Its diagonals are perpendicular",
+                "All four sides are equal"
+            ],
+            "correct": 0,
+            "explanation": "ඍජුකෝණාස්‍රයට සමාන්තරාස්‍රයක ලක්ෂණ ඇත.",
+            "explanationEn": "A rectangle has all the properties of a parallelogram.",
+            "learningOutcome": "Identify conditions for a parallelogram"
+        },
+        {
+            "key": "g10-ch17-q11",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "සම්මුඛ කෝණ යුගල දෙකම සමාන චතුරස්‍රයක සම්මුඛ පාද සමාන්තර වේ.",
+            "promptEn": "In a quadrilateral with both pairs of opposite angles equal, the opposite sides are parallel.",
+            "correct": 0,
+            "explanation": "එවැනි චතුරස්‍රයක් සමාන්තරාස්‍රයක් වේ.",
+            "explanationEn": "Such a quadrilateral is a parallelogram.",
+            "learningOutcome": "Identify conditions for a parallelogram"
+        },
+        {
+            "key": "g10-ch17-q12",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පහත දැක්වෙන ඒවා අතරින් චතුරස්‍රයක් සමාන්තරාස්‍රයක් බව පෙන්වීමට ප්‍රමාණවත් නොවන්නේ කුමක්ද?",
+            "promptEn": "Which is NOT enough to show a quadrilateral is a parallelogram?",
+            "options": [
+                "එක් සම්මුඛ පාද යුගලයක් සමාන වීම පමණක්",
+                "සම්මුඛ පාද යුගල දෙකම සමාන වීම",
+                "විකර්ණ එකිනෙක සමච්ඡේදනය වීම",
+                "සම්මුඛ කෝණ යුගල දෙකම සමාන වීම"
+            ],
+            "optionsEn": [
+                "Only one pair of opposite sides equal",
+                "Both pairs of opposite sides equal",
+                "Diagonals bisect each other",
+                "Both pairs of opposite angles equal"
+            ],
+            "correct": 0,
+            "explanation": "එක් පාද යුගලයක් සමාන වීම පමණක් ප්‍රමාණවත් නොවේ (සමාන්තර ද විය යුතුය).",
+            "explanationEn": "One pair of equal sides alone is not enough; they must also be parallel.",
+            "learningOutcome": "Identify conditions for a parallelogram"
+        },
+        {
+            "key": "g10-ch17-q13",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයක කෝණ තුනක එකතුව 290° නම් හතරවන කෝණය අංශක කීයද?",
+            "promptEn": "Three angles of a parallelogram add to 290°. Find the fourth angle.",
+            "answer": "70",
+            "explanation": "360 − 290 = 70°.",
+            "explanationEn": "360 − 290 = 70°.",
+            "learningOutcome": "Use conditions for a parallelogram"
+        },
+        {
+            "key": "g10-ch17-q14",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "සමචතුරස්‍රයක් සමාන්තරාස්‍රයකි.",
+            "promptEn": "A square is a parallelogram.",
+            "correct": 0,
+            "explanation": "එහි සම්මුඛ පාද සමාන හා සමාන්තර ය.",
+            "explanationEn": "Its opposite sides are equal and parallel.",
+            "learningOutcome": "Identify conditions for a parallelogram"
+        },
+        {
+            "key": "g10-ch17-q15",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ABCD චතුරස්‍රයේ AB ∥ DC හා AB = DC = 8 cm වේ. AD = 5 cm නම් BC කීයද? (cm)",
+            "promptEn": "In ABCD, AB ∥ DC and AB = DC = 8 cm. If AD = 5 cm, find BC. (cm)",
+            "answer": "5",
+            "explanation": "එක් යුගලයක් සමාන හා සමාන්තර නිසා සමාන්තරාස්‍රයකි. BC = AD.",
+            "explanationEn": "One pair is equal and parallel, so it is a parallelogram and BC = AD.",
+            "learningOutcome": "Use conditions for a parallelogram"
+        },
+        {
+            "key": "g10-ch17-g001",
+            "generated": true,
+            "topic": "parallelogram",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයේ කෝණයක් 124°. යාබද කෝණය?",
+            "promptEn": "Parallelogram: one angle 124°. Adjacent angle?",
+            "options": [
+                "57°",
+                "56°",
+                "54°",
+                "66°"
+            ],
+            "optionsEn": [
+                "57°",
+                "56°",
+                "54°",
+                "66°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 56°",
+            "explanationEn": "Correct answer: 56°",
+            "learningOutcome": "Parallelograms II: practice (parallelogram)"
+        },
+        {
+            "key": "g10-ch17-g002",
+            "generated": true,
+            "topic": "parallelogram",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයේ කෝණයක් 70°. සම්මුඛ කෝණය?",
+            "promptEn": "Parallelogram: one angle 70°. Opposite angle?",
+            "options": [
+                "80°",
+                "70°",
+                "68°",
+                "71°"
+            ],
+            "optionsEn": [
+                "80°",
+                "70°",
+                "68°",
+                "71°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 70°",
+            "explanationEn": "Correct answer: 70°",
+            "learningOutcome": "Parallelograms II: practice (parallelogram)"
+        },
+        {
+            "key": "g10-ch17-g003",
+            "generated": true,
+            "topic": "parallelogram",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයේ කෝණයක් 107°. යාබද කෝණය?",
+            "promptEn": "Parallelogram: one angle 107°. Adjacent angle?",
+            "options": [
+                "71°",
+                "74°",
+                "83°",
+                "73°"
+            ],
+            "optionsEn": [
+                "71°",
+                "74°",
+                "83°",
+                "73°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 73°",
+            "explanationEn": "Correct answer: 73°",
+            "learningOutcome": "Parallelograms II: practice (parallelogram)"
+        },
+        {
+            "key": "g10-ch17-g004",
+            "generated": true,
+            "topic": "parallelogram",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයේ කෝණයක් 113°. යාබද කෝණය?",
+            "promptEn": "Parallelogram: one angle 113°. Adjacent angle?",
+            "options": [
+                "77°",
+                "68°",
+                "67°",
+                "65°"
+            ],
+            "optionsEn": [
+                "77°",
+                "68°",
+                "67°",
+                "65°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 67°",
+            "explanationEn": "Correct answer: 67°",
+            "learningOutcome": "Parallelograms II: practice (parallelogram)"
+        },
+        {
+            "key": "g10-ch17-g005",
+            "generated": true,
+            "topic": "parallelogram",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයේ කෝණයක් 59°. යාබද කෝණය?",
+            "promptEn": "Parallelogram: one angle 59°. Adjacent angle?",
+            "options": [
+                "119°",
+                "131°",
+                "122°",
+                "121°"
+            ],
+            "optionsEn": [
+                "119°",
+                "131°",
+                "122°",
+                "121°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 121°",
+            "explanationEn": "Correct answer: 121°",
+            "learningOutcome": "Parallelograms II: practice (parallelogram)"
+        },
+        {
+            "key": "g10-ch17-g006",
+            "generated": true,
+            "topic": "parallelogram",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයේ කෝණයක් 97°. සම්මුඛ කෝණය?",
+            "promptEn": "Parallelogram: one angle 97°. Opposite angle?",
+            "options": [
+                "98°",
+                "107°",
+                "95°",
+                "97°"
+            ],
+            "optionsEn": [
+                "98°",
+                "107°",
+                "95°",
+                "97°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 97°",
+            "explanationEn": "Correct answer: 97°",
+            "learningOutcome": "Parallelograms II: practice (parallelogram)"
+        },
+        {
+            "key": "g10-ch17-g007",
+            "generated": true,
+            "topic": "parallelogram",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයේ කෝණයක් 103°. යාබද කෝණය?",
+            "promptEn": "Parallelogram: one angle 103°. Adjacent angle?",
+            "options": [
+                "77°",
+                "78°",
+                "87°",
+                "75°"
+            ],
+            "optionsEn": [
+                "77°",
+                "78°",
+                "87°",
+                "75°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 77°",
+            "explanationEn": "Correct answer: 77°",
+            "learningOutcome": "Parallelograms II: practice (parallelogram)"
+        },
+        {
+            "key": "g10-ch17-g008",
+            "generated": true,
+            "topic": "parallelogram",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයේ කෝණයක් 117°. යාබද කෝණය?",
+            "promptEn": "Parallelogram: one angle 117°. Adjacent angle?",
+            "options": [
+                "64°",
+                "63°",
+                "73°",
+                "61°"
+            ],
+            "optionsEn": [
+                "64°",
+                "63°",
+                "73°",
+                "61°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 63°",
+            "explanationEn": "Correct answer: 63°",
+            "learningOutcome": "Parallelograms II: practice (parallelogram)"
+        },
+        {
+            "key": "g10-ch17-g009",
+            "generated": true,
+            "topic": "parallelogram",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයේ කෝණයක් 70°. යාබද කෝණය?",
+            "promptEn": "Parallelogram: one angle 70°. Adjacent angle?",
+            "options": [
+                "108°",
+                "120°",
+                "111°",
+                "110°"
+            ],
+            "optionsEn": [
+                "108°",
+                "120°",
+                "111°",
+                "110°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 110°",
+            "explanationEn": "Correct answer: 110°",
+            "learningOutcome": "Parallelograms II: practice (parallelogram)"
+        }
+    ]
 }

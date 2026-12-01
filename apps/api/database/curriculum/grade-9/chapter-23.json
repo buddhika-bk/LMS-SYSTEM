@@ -1,219 +1,1344 @@
 {
- "number": 23,
- "part": 3,
- "title": "වර්ගඵලය",
- "titleEn": "Area",
- "outcomes": [
-  "සමාන්තරාස්‍රයක වර්ගඵලය සෙවීම",
-  "ත්‍රපීසියමක වර්ගඵලය සෙවීම",
-  "වෘත්තයක වර්ගඵලය සෙවීම"
- ],
- "outcomesEn": [
-  "Find the area of a parallelogram",
-  "Find the area of a trapezium",
-  "Find the area of a circle"
- ],
- "questions": [
-  {
-   "key": "g9-ch23-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "පාදම 9 cm හා ලම්බ උස 5 cm වන සමාන්තරාස්‍රයක වර්ගඵලය කීයද? (cm²)",
-   "promptEn": "Find the area of a parallelogram with base 9 cm and perpendicular height 5 cm. (cm²)",
-   "answer": "45",
-   "explanation": "පාදම × උස = 9 × 5 = 45 cm².",
-   "explanationEn": "Base × height = 9 × 5 = 45 cm².",
-   "learningOutcome": "Find the area of a parallelogram"
-  },
-  {
-   "key": "g9-ch23-q02",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සමාන්තර පාද 6 cm හා 10 cm ද උස 4 cm ද වන ත්‍රපීසියමක වර්ගඵලය කීයද? (cm²)",
-   "promptEn": "A trapezium has parallel sides 6 cm and 10 cm and height 4 cm. Find its area. (cm²)",
-   "answer": "32",
-   "explanation": "1/2 × (6 + 10) × 4 = 32 cm².",
-   "explanationEn": "1/2 × (6 + 10) × 4 = 32 cm².",
-   "learningOutcome": "Find the area of a trapezium"
-  },
-  {
-   "key": "g9-ch23-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "අරය 7 cm වන වෘත්තයක වර්ගඵලය කීයද? (π = 22/7, cm²)",
-   "promptEn": "Find the area of a circle of radius 7 cm. (π = 22/7, cm²)",
-   "answer": "154",
-   "explanation": "22/7 × 7 × 7 = 154 cm².",
-   "explanationEn": "22/7 × 7 × 7 = 154 cm².",
-   "learningOutcome": "Find the area of a circle"
-  },
-  {
-   "key": "g9-ch23-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "අරය 14 cm වන වෘත්තයක වර්ගඵලය කීයද? (π = 22/7, cm²)",
-   "promptEn": "Find the area of a circle of radius 14 cm. (π = 22/7, cm²)",
-   "answer": "616",
-   "explanation": "22/7 × 14 × 14 = 616 cm².",
-   "explanationEn": "22/7 × 14 × 14 = 616 cm².",
-   "learningOutcome": "Find the area of a circle"
-  },
-  {
-   "key": "g9-ch23-q05",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "අරය 7 cm වන අර්ධ වෘත්තයක වර්ගඵලය කීයද? (π = 22/7, cm²)",
-   "promptEn": "Find the area of a semicircle of radius 7 cm. (π = 22/7, cm²)",
-   "answer": "77",
-   "explanation": "154 ÷ 2 = 77 cm².",
-   "explanationEn": "154 ÷ 2 = 77 cm².",
-   "learningOutcome": "Find the area of a circle"
-  },
-  {
-   "key": "g9-ch23-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "වර්ගඵලය 60 cm² වන සමාන්තරාස්‍රයක පාදම 12 cm නම් ලම්බ උස කීයද? (cm)",
-   "promptEn": "A parallelogram has area 60 cm² and base 12 cm. Find its height. (cm)",
-   "answer": "5",
-   "explanation": "60 ÷ 12 = 5 cm.",
-   "explanationEn": "60 ÷ 12 = 5 cm.",
-   "learningOutcome": "Find the area of a parallelogram"
-  },
-  {
-   "key": "g9-ch23-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "වර්ගඵලය 45 cm² වන ත්‍රපීසියමක සමාන්තර පාද 7 cm හා 8 cm නම් උස කීයද? (cm)",
-   "promptEn": "A trapezium has area 45 cm² and parallel sides 7 cm and 8 cm. Find its height. (cm)",
-   "answer": "6",
-   "explanation": "1/2 × 15 × h = 45 → h = 6.",
-   "explanationEn": "1/2 × 15 × h = 45, so h = 6.",
-   "learningOutcome": "Find the area of a trapezium"
-  },
-  {
-   "key": "g9-ch23-q08",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "වෘත්තයක වර්ගඵලය සඳහා සූත්‍රය කුමක්ද?",
-   "promptEn": "What is the formula for the area of a circle?",
-   "options": [
-    "πr²",
-    "2πr",
-    "πd",
-    "2πr²"
-   ],
-   "optionsEn": [
-    "πr²",
-    "2πr",
-    "πd",
-    "2πr²"
-   ],
-   "correct": 0,
-   "explanation": "වර්ගඵලය = πr².",
-   "explanationEn": "Area = πr².",
-   "learningOutcome": "Find the area of a circle"
-  },
-  {
-   "key": "g9-ch23-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ත්‍රපීසියමක වර්ගඵලය සඳහා සූත්‍රය කුමක්ද? (a, b = සමාන්තර පාද, h = උස)",
-   "promptEn": "What is the formula for the area of a trapezium? (a, b = parallel sides, h = height)",
-   "options": [
-    "1/2 (a + b) h",
-    "(a + b) h",
-    "1/2 ab h",
-    "a × b"
-   ],
-   "optionsEn": [
-    "1/2 (a + b) h",
-    "(a + b) h",
-    "1/2 ab h",
-    "a × b"
-   ],
-   "correct": 0,
-   "explanation": "සමාන්තර පාදවල එකතුවෙන් අඩක් × උස.",
-   "explanationEn": "Half the sum of the parallel sides × height.",
-   "learningOutcome": "Find the area of a trapezium"
-  },
-  {
-   "key": "g9-ch23-q10",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "සමාන්තරාස්‍රයක වර්ගඵලය = පාදම × ලම්බ උස වේ.",
-   "promptEn": "The area of a parallelogram = base × perpendicular height.",
-   "correct": 0,
-   "explanation": "ඇල පාදය නොව ලම්බ උස භාවිත කළ යුතුය.",
-   "explanationEn": "Use the perpendicular height, not the slanting side.",
-   "learningOutcome": "Find the area of a parallelogram"
-  },
-  {
-   "key": "g9-ch23-q11",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "අරය දෙගුණ කළ විට වෘත්තයක වර්ගඵලය ද දෙගුණ වේ.",
-   "promptEn": "Doubling the radius doubles the area of a circle.",
-   "correct": 1,
-   "explanation": "වර්ගඵලය r² ට සමානුපාතිකයි. අරය දෙගුණ කළ විට වර්ගඵලය හතර ගුණ වේ.",
-   "explanationEn": "Area depends on r², so doubling the radius makes it four times larger.",
-   "learningOutcome": "Find the area of a circle"
-  },
-  {
-   "key": "g9-ch23-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "14 cm × 14 cm සමචතුරස්‍රයක් තුළ ඇඳිය හැකි විශාලතම වෘත්තයේ වර්ගඵලය කීයද? (π = 22/7)",
-   "promptEn": "What is the area of the largest circle that fits in a 14 cm × 14 cm square? (π = 22/7)",
-   "options": [
-    "154 cm²",
-    "616 cm²",
-    "196 cm²",
-    "44 cm²"
-   ],
-   "optionsEn": [
-    "154 cm²",
-    "616 cm²",
-    "196 cm²",
-    "44 cm²"
-   ],
-   "correct": 0,
-   "explanation": "විෂ්කම්භය 14 cm, අරය 7 cm. 22/7 × 49 = 154.",
-   "explanationEn": "Diameter 14 cm, radius 7 cm: 22/7 × 49 = 154.",
-   "learningOutcome": "Find the area of a circle"
-  },
-  {
-   "key": "g9-ch23-q13",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "14 cm × 14 cm සමචතුරස්‍රයකින් එය තුළ ඇති විශාලතම වෘත්තය ඉවත් කළ විට ඉතිරි වර්ගඵලය කීයද? (π = 22/7, cm²)",
-   "promptEn": "The largest circle is cut from a 14 cm × 14 cm square. What area is left? (π = 22/7, cm²)",
-   "answer": "42",
-   "explanation": "196 − 154 = 42 cm².",
-   "explanationEn": "196 − 154 = 42 cm².",
-   "learningOutcome": "Find areas of composite figures"
-  },
-  {
-   "key": "g9-ch23-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "එකම පාදම හා එකම උස ඇති සමාන්තරාස්‍රයක හා ඍජුකෝණාස්‍රයක වර්ගඵල සමාන වේ.",
-   "promptEn": "A parallelogram and a rectangle with the same base and height have equal areas.",
-   "correct": 0,
-   "explanation": "දෙකේම වර්ගඵලය පාදම × උස.",
-   "explanationEn": "Both areas are base × height.",
-   "learningOutcome": "Find the area of a parallelogram"
-  },
-  {
-   "key": "g9-ch23-q15",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "පාදම 15 m හා ලම්බ උස 8 m වන සමාන්තරාස්‍රාකාර බිමක වර්ගඵලය කීයද? (m²)",
-   "promptEn": "Find the area of a parallelogram-shaped plot with base 15 m and height 8 m. (m²)",
-   "answer": "120",
-   "explanation": "15 × 8 = 120 m².",
-   "explanationEn": "15 × 8 = 120 m².",
-   "learningOutcome": "Find the area of a parallelogram"
-  }
- ]
+    "number": 23,
+    "part": 3,
+    "title": "වර්ගඵලය",
+    "titleEn": "Area",
+    "outcomes": [
+        "සමාන්තරාස්‍රයක වර්ගඵලය සෙවීම",
+        "ත්‍රපීසියමක වර්ගඵලය සෙවීම",
+        "වෘත්තයක වර්ගඵලය සෙවීම"
+    ],
+    "outcomesEn": [
+        "Find the area of a parallelogram",
+        "Find the area of a trapezium",
+        "Find the area of a circle"
+    ],
+    "questions": [
+        {
+            "key": "g9-ch23-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "පාදම 9 cm හා ලම්බ උස 5 cm වන සමාන්තරාස්‍රයක වර්ගඵලය කීයද? (cm²)",
+            "promptEn": "Find the area of a parallelogram with base 9 cm and perpendicular height 5 cm. (cm²)",
+            "answer": "45",
+            "explanation": "පාදම × උස = 9 × 5 = 45 cm².",
+            "explanationEn": "Base × height = 9 × 5 = 45 cm².",
+            "learningOutcome": "Find the area of a parallelogram"
+        },
+        {
+            "key": "g9-ch23-q02",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සමාන්තර පාද 6 cm හා 10 cm ද උස 4 cm ද වන ත්‍රපීසියමක වර්ගඵලය කීයද? (cm²)",
+            "promptEn": "A trapezium has parallel sides 6 cm and 10 cm and height 4 cm. Find its area. (cm²)",
+            "answer": "32",
+            "explanation": "1/2 × (6 + 10) × 4 = 32 cm².",
+            "explanationEn": "1/2 × (6 + 10) × 4 = 32 cm².",
+            "learningOutcome": "Find the area of a trapezium"
+        },
+        {
+            "key": "g9-ch23-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "අරය 7 cm වන වෘත්තයක වර්ගඵලය කීයද? (π = 22/7, cm²)",
+            "promptEn": "Find the area of a circle of radius 7 cm. (π = 22/7, cm²)",
+            "answer": "154",
+            "explanation": "22/7 × 7 × 7 = 154 cm².",
+            "explanationEn": "22/7 × 7 × 7 = 154 cm².",
+            "learningOutcome": "Find the area of a circle"
+        },
+        {
+            "key": "g9-ch23-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "අරය 14 cm වන වෘත්තයක වර්ගඵලය කීයද? (π = 22/7, cm²)",
+            "promptEn": "Find the area of a circle of radius 14 cm. (π = 22/7, cm²)",
+            "answer": "616",
+            "explanation": "22/7 × 14 × 14 = 616 cm².",
+            "explanationEn": "22/7 × 14 × 14 = 616 cm².",
+            "learningOutcome": "Find the area of a circle"
+        },
+        {
+            "key": "g9-ch23-q05",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "අරය 7 cm වන අර්ධ වෘත්තයක වර්ගඵලය කීයද? (π = 22/7, cm²)",
+            "promptEn": "Find the area of a semicircle of radius 7 cm. (π = 22/7, cm²)",
+            "answer": "77",
+            "explanation": "154 ÷ 2 = 77 cm².",
+            "explanationEn": "154 ÷ 2 = 77 cm².",
+            "learningOutcome": "Find the area of a circle"
+        },
+        {
+            "key": "g9-ch23-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "වර්ගඵලය 60 cm² වන සමාන්තරාස්‍රයක පාදම 12 cm නම් ලම්බ උස කීයද? (cm)",
+            "promptEn": "A parallelogram has area 60 cm² and base 12 cm. Find its height. (cm)",
+            "answer": "5",
+            "explanation": "60 ÷ 12 = 5 cm.",
+            "explanationEn": "60 ÷ 12 = 5 cm.",
+            "learningOutcome": "Find the area of a parallelogram"
+        },
+        {
+            "key": "g9-ch23-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "වර්ගඵලය 45 cm² වන ත්‍රපීසියමක සමාන්තර පාද 7 cm හා 8 cm නම් උස කීයද? (cm)",
+            "promptEn": "A trapezium has area 45 cm² and parallel sides 7 cm and 8 cm. Find its height. (cm)",
+            "answer": "6",
+            "explanation": "1/2 × 15 × h = 45 → h = 6.",
+            "explanationEn": "1/2 × 15 × h = 45, so h = 6.",
+            "learningOutcome": "Find the area of a trapezium"
+        },
+        {
+            "key": "g9-ch23-q08",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "වෘත්තයක වර්ගඵලය සඳහා සූත්‍රය කුමක්ද?",
+            "promptEn": "What is the formula for the area of a circle?",
+            "options": [
+                "πr²",
+                "2πr",
+                "πd",
+                "2πr²"
+            ],
+            "optionsEn": [
+                "πr²",
+                "2πr",
+                "πd",
+                "2πr²"
+            ],
+            "correct": 0,
+            "explanation": "වර්ගඵලය = πr².",
+            "explanationEn": "Area = πr².",
+            "learningOutcome": "Find the area of a circle"
+        },
+        {
+            "key": "g9-ch23-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රපීසියමක වර්ගඵලය සඳහා සූත්‍රය කුමක්ද? (a, b = සමාන්තර පාද, h = උස)",
+            "promptEn": "What is the formula for the area of a trapezium? (a, b = parallel sides, h = height)",
+            "options": [
+                "1/2 (a + b) h",
+                "(a + b) h",
+                "1/2 ab h",
+                "a × b"
+            ],
+            "optionsEn": [
+                "1/2 (a + b) h",
+                "(a + b) h",
+                "1/2 ab h",
+                "a × b"
+            ],
+            "correct": 0,
+            "explanation": "සමාන්තර පාදවල එකතුවෙන් අඩක් × උස.",
+            "explanationEn": "Half the sum of the parallel sides × height.",
+            "learningOutcome": "Find the area of a trapezium"
+        },
+        {
+            "key": "g9-ch23-q10",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "සමාන්තරාස්‍රයක වර්ගඵලය = පාදම × ලම්බ උස වේ.",
+            "promptEn": "The area of a parallelogram = base × perpendicular height.",
+            "correct": 0,
+            "explanation": "ඇල පාදය නොව ලම්බ උස භාවිත කළ යුතුය.",
+            "explanationEn": "Use the perpendicular height, not the slanting side.",
+            "learningOutcome": "Find the area of a parallelogram"
+        },
+        {
+            "key": "g9-ch23-q11",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "අරය දෙගුණ කළ විට වෘත්තයක වර්ගඵලය ද දෙගුණ වේ.",
+            "promptEn": "Doubling the radius doubles the area of a circle.",
+            "correct": 1,
+            "explanation": "වර්ගඵලය r² ට සමානුපාතිකයි. අරය දෙගුණ කළ විට වර්ගඵලය හතර ගුණ වේ.",
+            "explanationEn": "Area depends on r², so doubling the radius makes it four times larger.",
+            "learningOutcome": "Find the area of a circle"
+        },
+        {
+            "key": "g9-ch23-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "14 cm × 14 cm සමචතුරස්‍රයක් තුළ ඇඳිය හැකි විශාලතම වෘත්තයේ වර්ගඵලය කීයද? (π = 22/7)",
+            "promptEn": "What is the area of the largest circle that fits in a 14 cm × 14 cm square? (π = 22/7)",
+            "options": [
+                "154 cm²",
+                "616 cm²",
+                "196 cm²",
+                "44 cm²"
+            ],
+            "optionsEn": [
+                "154 cm²",
+                "616 cm²",
+                "196 cm²",
+                "44 cm²"
+            ],
+            "correct": 0,
+            "explanation": "විෂ්කම්භය 14 cm, අරය 7 cm. 22/7 × 49 = 154.",
+            "explanationEn": "Diameter 14 cm, radius 7 cm: 22/7 × 49 = 154.",
+            "learningOutcome": "Find the area of a circle"
+        },
+        {
+            "key": "g9-ch23-q13",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "14 cm × 14 cm සමචතුරස්‍රයකින් එය තුළ ඇති විශාලතම වෘත්තය ඉවත් කළ විට ඉතිරි වර්ගඵලය කීයද? (π = 22/7, cm²)",
+            "promptEn": "The largest circle is cut from a 14 cm × 14 cm square. What area is left? (π = 22/7, cm²)",
+            "answer": "42",
+            "explanation": "196 − 154 = 42 cm².",
+            "explanationEn": "196 − 154 = 42 cm².",
+            "learningOutcome": "Find areas of composite figures"
+        },
+        {
+            "key": "g9-ch23-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "එකම පාදම හා එකම උස ඇති සමාන්තරාස්‍රයක හා ඍජුකෝණාස්‍රයක වර්ගඵල සමාන වේ.",
+            "promptEn": "A parallelogram and a rectangle with the same base and height have equal areas.",
+            "correct": 0,
+            "explanation": "දෙකේම වර්ගඵලය පාදම × උස.",
+            "explanationEn": "Both areas are base × height.",
+            "learningOutcome": "Find the area of a parallelogram"
+        },
+        {
+            "key": "g9-ch23-q15",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "පාදම 15 m හා ලම්බ උස 8 m වන සමාන්තරාස්‍රාකාර බිමක වර්ගඵලය කීයද? (m²)",
+            "promptEn": "Find the area of a parallelogram-shaped plot with base 15 m and height 8 m. (m²)",
+            "answer": "120",
+            "explanation": "15 × 8 = 120 m².",
+            "explanationEn": "15 × 8 = 120 m².",
+            "learningOutcome": "Find the area of a parallelogram"
+        },
+        {
+            "key": "g9-ch23-g001",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 13 cm, පළල 7 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 13 cm × 7 cm rectangle",
+            "options": [
+                "101 cm²",
+                "92 cm²",
+                "89 cm²",
+                "91 cm²"
+            ],
+            "optionsEn": [
+                "101 cm²",
+                "92 cm²",
+                "89 cm²",
+                "91 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 91 cm²",
+            "explanationEn": "Correct answer: 91 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g002",
+            "generated": true,
+            "topic": "circumference",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 42 cm වෘත්තයේ වර්ගඵලය (π = 22/7)",
+            "promptEn": "Area of a circle, radius 42 cm (π = 22/7)",
+            "options": [
+                "4544 cm²",
+                "5544 cm²",
+                "6098.4 cm²",
+                "5644 cm²"
+            ],
+            "optionsEn": [
+                "4544 cm²",
+                "5544 cm²",
+                "6098.4 cm²",
+                "5644 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5544 cm²",
+            "explanationEn": "Correct answer: 5544 cm²",
+            "learningOutcome": "Area: practice (circumference)"
+        },
+        {
+            "key": "g9-ch23-g003",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 8 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 8 cm",
+            "options": [
+                "74 cm²",
+                "62 cm²",
+                "65 cm²",
+                "64 cm²"
+            ],
+            "optionsEn": [
+                "74 cm²",
+                "62 cm²",
+                "65 cm²",
+                "64 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 64 cm²",
+            "explanationEn": "Correct answer: 64 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g004",
+            "generated": true,
+            "topic": "circumference",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 7 cm වෘත්තයේ පරිධිය (π = 22/7)",
+            "promptEn": "Circumference, radius 7 cm (π = 22/7)",
+            "options": [
+                "45 cm",
+                "44 cm",
+                "54 cm",
+                "42 cm"
+            ],
+            "optionsEn": [
+                "45 cm",
+                "44 cm",
+                "54 cm",
+                "42 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 44 cm",
+            "explanationEn": "Correct answer: 44 cm",
+            "learningOutcome": "Area: practice (circumference)"
+        },
+        {
+            "key": "g9-ch23-g005",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 11 cm, පළල 6 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 11 cm × 6 cm rectangle",
+            "options": [
+                "66 cm²",
+                "67 cm²",
+                "64 cm²",
+                "76 cm²"
+            ],
+            "optionsEn": [
+                "66 cm²",
+                "67 cm²",
+                "64 cm²",
+                "76 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 66 cm²",
+            "explanationEn": "Correct answer: 66 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g006",
+            "generated": true,
+            "topic": "circumference",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 21 cm වෘත්තයේ වර්ගඵලය (π = 22/7)",
+            "promptEn": "Area of a circle, radius 21 cm (π = 22/7)",
+            "options": [
+                "1386 cm²",
+                "386 cm²",
+                "1486 cm²",
+                "1524.6 cm²"
+            ],
+            "optionsEn": [
+                "1386 cm²",
+                "386 cm²",
+                "1486 cm²",
+                "1524.6 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1386 cm²",
+            "explanationEn": "Correct answer: 1386 cm²",
+            "learningOutcome": "Area: practice (circumference)"
+        },
+        {
+            "key": "g9-ch23-g007",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 13 cm, පළල 6 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 13 cm × 6 cm rectangle",
+            "options": [
+                "79 cm²",
+                "78 cm²",
+                "88 cm²",
+                "76 cm²"
+            ],
+            "optionsEn": [
+                "79 cm²",
+                "78 cm²",
+                "88 cm²",
+                "76 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 78 cm²",
+            "explanationEn": "Correct answer: 78 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g008",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 9 cm, පළල 9 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 9 cm × 9 cm rectangle",
+            "options": [
+                "81 cm²",
+                "79 cm²",
+                "82 cm²",
+                "91 cm²"
+            ],
+            "optionsEn": [
+                "81 cm²",
+                "79 cm²",
+                "82 cm²",
+                "91 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 81 cm²",
+            "explanationEn": "Correct answer: 81 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g009",
+            "generated": true,
+            "topic": "circumference",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 35 cm වෘත්තයේ වර්ගඵලය (π = 22/7)",
+            "promptEn": "Area of a circle, radius 35 cm (π = 22/7)",
+            "options": [
+                "4235 cm²",
+                "3950 cm²",
+                "3850 cm²",
+                "2850 cm²"
+            ],
+            "optionsEn": [
+                "4235 cm²",
+                "3950 cm²",
+                "3850 cm²",
+                "2850 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3850 cm²",
+            "explanationEn": "Correct answer: 3850 cm²",
+            "learningOutcome": "Area: practice (circumference)"
+        },
+        {
+            "key": "g9-ch23-g010",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 7 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 7 cm",
+            "options": [
+                "47 cm²",
+                "49 cm²",
+                "50 cm²",
+                "59 cm²"
+            ],
+            "optionsEn": [
+                "47 cm²",
+                "49 cm²",
+                "50 cm²",
+                "59 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 49 cm²",
+            "explanationEn": "Correct answer: 49 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g011",
+            "generated": true,
+            "topic": "circumference",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 28 cm වෘත්තයේ පරිධිය (π = 22/7)",
+            "promptEn": "Circumference, radius 28 cm (π = 22/7)",
+            "options": [
+                "186 cm",
+                "177 cm",
+                "174 cm",
+                "176 cm"
+            ],
+            "optionsEn": [
+                "186 cm",
+                "177 cm",
+                "174 cm",
+                "176 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 176 cm",
+            "explanationEn": "Correct answer: 176 cm",
+            "learningOutcome": "Area: practice (circumference)"
+        },
+        {
+            "key": "g9-ch23-g012",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 10 cm, උස 10 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 10 cm, height 10 cm. Area?",
+            "options": [
+                "60 cm²",
+                "48 cm²",
+                "50 cm²",
+                "51 cm²"
+            ],
+            "optionsEn": [
+                "60 cm²",
+                "48 cm²",
+                "50 cm²",
+                "51 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 50 cm²",
+            "explanationEn": "Correct answer: 50 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g013",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 22 cm, උස 10 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 22 cm, height 10 cm. Area?",
+            "options": [
+                "111 cm²",
+                "110 cm²",
+                "108 cm²",
+                "120 cm²"
+            ],
+            "optionsEn": [
+                "111 cm²",
+                "110 cm²",
+                "108 cm²",
+                "120 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 110 cm²",
+            "explanationEn": "Correct answer: 110 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g014",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 4 cm, පළල 12 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 4 cm × 12 cm rectangle",
+            "options": [
+                "58 cm²",
+                "49 cm²",
+                "48 cm²",
+                "46 cm²"
+            ],
+            "optionsEn": [
+                "58 cm²",
+                "49 cm²",
+                "48 cm²",
+                "46 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 48 cm²",
+            "explanationEn": "Correct answer: 48 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g015",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 22 cm, උස 9 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 22 cm, height 9 cm. Area?",
+            "options": [
+                "100 cm²",
+                "99 cm²",
+                "109 cm²",
+                "97 cm²"
+            ],
+            "optionsEn": [
+                "100 cm²",
+                "99 cm²",
+                "109 cm²",
+                "97 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 99 cm²",
+            "explanationEn": "Correct answer: 99 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g016",
+            "generated": true,
+            "topic": "circumference",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 14 cm වෘත්තයේ වර්ගඵලය (π = 22/7)",
+            "promptEn": "Area of a circle, radius 14 cm (π = 22/7)",
+            "options": [
+                "614 cm²",
+                "617 cm²",
+                "626 cm²",
+                "616 cm²"
+            ],
+            "optionsEn": [
+                "614 cm²",
+                "617 cm²",
+                "626 cm²",
+                "616 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 616 cm²",
+            "explanationEn": "Correct answer: 616 cm²",
+            "learningOutcome": "Area: practice (circumference)"
+        },
+        {
+            "key": "g9-ch23-g017",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 20 cm, උස 8 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 20 cm, height 8 cm. Area?",
+            "options": [
+                "81 cm²",
+                "80 cm²",
+                "90 cm²",
+                "78 cm²"
+            ],
+            "optionsEn": [
+                "81 cm²",
+                "80 cm²",
+                "90 cm²",
+                "78 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 80 cm²",
+            "explanationEn": "Correct answer: 80 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g018",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 30 cm, උස 2 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 30 cm, height 2 cm. Area?",
+            "options": [
+                "31 cm²",
+                "28 cm²",
+                "40 cm²",
+                "30 cm²"
+            ],
+            "optionsEn": [
+                "31 cm²",
+                "28 cm²",
+                "40 cm²",
+                "30 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 30 cm²",
+            "explanationEn": "Correct answer: 30 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g019",
+            "generated": true,
+            "topic": "circumference",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 42 cm වෘත්තයේ පරිධිය (π = 22/7)",
+            "promptEn": "Circumference, radius 42 cm (π = 22/7)",
+            "options": [
+                "262 cm",
+                "264 cm",
+                "274 cm",
+                "265 cm"
+            ],
+            "optionsEn": [
+                "262 cm",
+                "264 cm",
+                "274 cm",
+                "265 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 264 cm",
+            "explanationEn": "Correct answer: 264 cm",
+            "learningOutcome": "Area: practice (circumference)"
+        },
+        {
+            "key": "g9-ch23-g020",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 4 cm, පළල 8 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 4 cm × 8 cm rectangle",
+            "options": [
+                "32 cm²",
+                "30 cm²",
+                "42 cm²",
+                "33 cm²"
+            ],
+            "optionsEn": [
+                "32 cm²",
+                "30 cm²",
+                "42 cm²",
+                "33 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 32 cm²",
+            "explanationEn": "Correct answer: 32 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g021",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 11 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 11 cm",
+            "options": [
+                "122 cm²",
+                "119 cm²",
+                "121 cm²",
+                "131 cm²"
+            ],
+            "optionsEn": [
+                "122 cm²",
+                "119 cm²",
+                "121 cm²",
+                "131 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 121 cm²",
+            "explanationEn": "Correct answer: 121 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g022",
+            "generated": true,
+            "topic": "circumference",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 35 cm වෘත්තයේ පරිධිය (π = 22/7)",
+            "promptEn": "Circumference, radius 35 cm (π = 22/7)",
+            "options": [
+                "221 cm",
+                "230 cm",
+                "218 cm",
+                "220 cm"
+            ],
+            "optionsEn": [
+                "221 cm",
+                "230 cm",
+                "218 cm",
+                "220 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 220 cm",
+            "explanationEn": "Correct answer: 220 cm",
+            "learningOutcome": "Area: practice (circumference)"
+        },
+        {
+            "key": "g9-ch23-g023",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 5 cm, පළල 8 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 5 cm × 8 cm rectangle",
+            "options": [
+                "50 cm²",
+                "41 cm²",
+                "38 cm²",
+                "40 cm²"
+            ],
+            "optionsEn": [
+                "50 cm²",
+                "41 cm²",
+                "38 cm²",
+                "40 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 40 cm²",
+            "explanationEn": "Correct answer: 40 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g024",
+            "generated": true,
+            "topic": "circumference",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 7 cm වෘත්තයේ වර්ගඵලය (π = 22/7)",
+            "promptEn": "Area of a circle, radius 7 cm (π = 22/7)",
+            "options": [
+                "164 cm²",
+                "154 cm²",
+                "155 cm²",
+                "152 cm²"
+            ],
+            "optionsEn": [
+                "164 cm²",
+                "154 cm²",
+                "155 cm²",
+                "152 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 154 cm²",
+            "explanationEn": "Correct answer: 154 cm²",
+            "learningOutcome": "Area: practice (circumference)"
+        },
+        {
+            "key": "g9-ch23-g025",
+            "generated": true,
+            "topic": "circumference",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 14 cm වෘත්තයේ පරිධිය (π = 22/7)",
+            "promptEn": "Circumference, radius 14 cm (π = 22/7)",
+            "options": [
+                "88 cm",
+                "98 cm",
+                "86 cm",
+                "89 cm"
+            ],
+            "optionsEn": [
+                "88 cm",
+                "98 cm",
+                "86 cm",
+                "89 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 88 cm",
+            "explanationEn": "Correct answer: 88 cm",
+            "learningOutcome": "Area: practice (circumference)"
+        },
+        {
+            "key": "g9-ch23-g026",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 9 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 9 cm",
+            "options": [
+                "81 cm²",
+                "91 cm²",
+                "82 cm²",
+                "79 cm²"
+            ],
+            "optionsEn": [
+                "81 cm²",
+                "91 cm²",
+                "82 cm²",
+                "79 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 81 cm²",
+            "explanationEn": "Correct answer: 81 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g027",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 20 cm, උස 10 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 20 cm, height 10 cm. Area?",
+            "options": [
+                "110 cm²",
+                "101 cm²",
+                "100 cm²",
+                "98 cm²"
+            ],
+            "optionsEn": [
+                "110 cm²",
+                "101 cm²",
+                "100 cm²",
+                "98 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 100 cm²",
+            "explanationEn": "Correct answer: 100 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g028",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 6 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 6 cm",
+            "options": [
+                "46 cm²",
+                "37 cm²",
+                "36 cm²",
+                "34 cm²"
+            ],
+            "optionsEn": [
+                "46 cm²",
+                "37 cm²",
+                "36 cm²",
+                "34 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 36 cm²",
+            "explanationEn": "Correct answer: 36 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g029",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 16 cm, උස 3 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 16 cm, height 3 cm. Area?",
+            "options": [
+                "34 cm²",
+                "25 cm²",
+                "22 cm²",
+                "24 cm²"
+            ],
+            "optionsEn": [
+                "34 cm²",
+                "25 cm²",
+                "22 cm²",
+                "24 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 24 cm²",
+            "explanationEn": "Correct answer: 24 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g030",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 7 cm, පළල 10 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 7 cm × 10 cm rectangle",
+            "options": [
+                "80 cm²",
+                "70 cm²",
+                "71 cm²",
+                "68 cm²"
+            ],
+            "optionsEn": [
+                "80 cm²",
+                "70 cm²",
+                "71 cm²",
+                "68 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 70 cm²",
+            "explanationEn": "Correct answer: 70 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g031",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 30 cm, උස 4 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 30 cm, height 4 cm. Area?",
+            "options": [
+                "61 cm²",
+                "70 cm²",
+                "60 cm²",
+                "58 cm²"
+            ],
+            "optionsEn": [
+                "61 cm²",
+                "70 cm²",
+                "60 cm²",
+                "58 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 60 cm²",
+            "explanationEn": "Correct answer: 60 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g032",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 2 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 2 cm",
+            "options": [
+                "2 cm²",
+                "7 cm²",
+                "5 cm²",
+                "4 cm²"
+            ],
+            "optionsEn": [
+                "2 cm²",
+                "7 cm²",
+                "5 cm²",
+                "4 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4 cm²",
+            "explanationEn": "Correct answer: 4 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g033",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 10 cm, පළල 5 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 10 cm × 5 cm rectangle",
+            "options": [
+                "50 cm²",
+                "51 cm²",
+                "48 cm²",
+                "60 cm²"
+            ],
+            "optionsEn": [
+                "50 cm²",
+                "51 cm²",
+                "48 cm²",
+                "60 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 50 cm²",
+            "explanationEn": "Correct answer: 50 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g034",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 3 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 3 cm",
+            "options": [
+                "10 cm²",
+                "7 cm²",
+                "9 cm²",
+                "12 cm²"
+            ],
+            "optionsEn": [
+                "10 cm²",
+                "7 cm²",
+                "9 cm²",
+                "12 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9 cm²",
+            "explanationEn": "Correct answer: 9 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g035",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 14 cm, පළල 12 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 14 cm × 12 cm rectangle",
+            "options": [
+                "169 cm²",
+                "168 cm²",
+                "178 cm²",
+                "166 cm²"
+            ],
+            "optionsEn": [
+                "169 cm²",
+                "168 cm²",
+                "178 cm²",
+                "166 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 168 cm²",
+            "explanationEn": "Correct answer: 168 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g036",
+            "generated": true,
+            "topic": "circumference",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 21 cm වෘත්තයේ පරිධිය (π = 22/7)",
+            "promptEn": "Circumference, radius 21 cm (π = 22/7)",
+            "options": [
+                "132 cm",
+                "130 cm",
+                "142 cm",
+                "133 cm"
+            ],
+            "optionsEn": [
+                "132 cm",
+                "130 cm",
+                "142 cm",
+                "133 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 132 cm",
+            "explanationEn": "Correct answer: 132 cm",
+            "learningOutcome": "Area: practice (circumference)"
+        },
+        {
+            "key": "g9-ch23-g037",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 15 cm, පළල 6 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 15 cm × 6 cm rectangle",
+            "options": [
+                "90 cm²",
+                "88 cm²",
+                "100 cm²",
+                "91 cm²"
+            ],
+            "optionsEn": [
+                "90 cm²",
+                "88 cm²",
+                "100 cm²",
+                "91 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 90 cm²",
+            "explanationEn": "Correct answer: 90 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g038",
+            "generated": true,
+            "topic": "circumference",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 28 cm වෘත්තයේ වර්ගඵලය (π = 22/7)",
+            "promptEn": "Area of a circle, radius 28 cm (π = 22/7)",
+            "options": [
+                "2464 cm²",
+                "2564 cm²",
+                "1464 cm²",
+                "2710.4 cm²"
+            ],
+            "optionsEn": [
+                "2464 cm²",
+                "2564 cm²",
+                "1464 cm²",
+                "2710.4 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2464 cm²",
+            "explanationEn": "Correct answer: 2464 cm²",
+            "learningOutcome": "Area: practice (circumference)"
+        },
+        {
+            "key": "g9-ch23-g039",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 16 cm, උස 2 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 16 cm, height 2 cm. Area?",
+            "options": [
+                "16 cm²",
+                "17 cm²",
+                "19 cm²",
+                "14 cm²"
+            ],
+            "optionsEn": [
+                "16 cm²",
+                "17 cm²",
+                "19 cm²",
+                "14 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 16 cm²",
+            "explanationEn": "Correct answer: 16 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g040",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 15 cm, පළල 11 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 15 cm × 11 cm rectangle",
+            "options": [
+                "166 cm²",
+                "175 cm²",
+                "163 cm²",
+                "165 cm²"
+            ],
+            "optionsEn": [
+                "166 cm²",
+                "175 cm²",
+                "163 cm²",
+                "165 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 165 cm²",
+            "explanationEn": "Correct answer: 165 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g041",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 3 cm, පළල 8 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 3 cm × 8 cm rectangle",
+            "options": [
+                "25 cm²",
+                "22 cm²",
+                "34 cm²",
+                "24 cm²"
+            ],
+            "optionsEn": [
+                "25 cm²",
+                "22 cm²",
+                "34 cm²",
+                "24 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 24 cm²",
+            "explanationEn": "Correct answer: 24 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g042",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 12 cm, පළල 7 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 12 cm × 7 cm rectangle",
+            "options": [
+                "82 cm²",
+                "94 cm²",
+                "84 cm²",
+                "85 cm²"
+            ],
+            "optionsEn": [
+                "82 cm²",
+                "94 cm²",
+                "84 cm²",
+                "85 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 84 cm²",
+            "explanationEn": "Correct answer: 84 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g043",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 6 cm, පළල 3 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 6 cm × 3 cm rectangle",
+            "options": [
+                "19 cm²",
+                "16 cm²",
+                "21 cm²",
+                "18 cm²"
+            ],
+            "optionsEn": [
+                "19 cm²",
+                "16 cm²",
+                "21 cm²",
+                "18 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 18 cm²",
+            "explanationEn": "Correct answer: 18 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g044",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 14 cm, පළල 6 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 14 cm × 6 cm rectangle",
+            "options": [
+                "84 cm²",
+                "94 cm²",
+                "82 cm²",
+                "85 cm²"
+            ],
+            "optionsEn": [
+                "84 cm²",
+                "94 cm²",
+                "82 cm²",
+                "85 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 84 cm²",
+            "explanationEn": "Correct answer: 84 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g9-ch23-g045",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 15 cm, පළල 12 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 15 cm × 12 cm rectangle",
+            "options": [
+                "180 cm²",
+                "178 cm²",
+                "181 cm²",
+                "190 cm²"
+            ],
+            "optionsEn": [
+                "180 cm²",
+                "178 cm²",
+                "181 cm²",
+                "190 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 180 cm²",
+            "explanationEn": "Correct answer: 180 cm²",
+            "learningOutcome": "Area: practice (area)"
+        }
+    ]
 }

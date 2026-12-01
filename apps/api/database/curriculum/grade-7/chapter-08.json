@@ -1,231 +1,756 @@
 {
- "number": 8,
- "part": 1,
- "title": "සදිශ සංඛ්‍යා",
- "titleEn": "Directed Numbers",
- "outcomes": [
-  "සදිශ සංඛ්‍යා යනු මොනවාදැයි හඳුනා ගැනීම",
-  "සංඛ්‍යා රේඛාව භාවිතයෙන් නිඛිල එකතු කිරීම",
-  "සංඛ්‍යා රේඛාව භාවිත නොකර සදිශ සංඛ්‍යා එකතු කිරීම"
- ],
- "outcomesEn": [
-  "Identify what directed numbers are",
-  "Add integers using the number line",
-  "Add directed numbers without using the number line"
- ],
- "questions": [
-  {
-   "key": "g7-ch08-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "(+5) + (+3) හි අගය කීයද?",
-   "promptEn": "Find (+5) + (+3).",
-   "answer": "8",
-   "explanation": "ධන සංඛ්‍යා දෙකක් එකතු කළ විට ධන පිළිතුරක් ලැබේ: 8.",
-   "explanationEn": "Adding two positive numbers gives a positive answer: 8.",
-   "learningOutcome": "Add directed numbers"
-  },
-  {
-   "key": "g7-ch08-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "(−4) + (−2) හි අගය කීයද?",
-   "promptEn": "Find (−4) + (−2).",
-   "answer": "-6",
-   "explanation": "සෘණ සංඛ්‍යා දෙකක් එකතු කළ විට සෘණ පිළිතුරක් ලැබේ: −6.",
-   "explanationEn": "Adding two negative numbers gives a negative answer: −6.",
-   "learningOutcome": "Add directed numbers"
-  },
-  {
-   "key": "g7-ch08-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "(+7) + (−3) හි අගය කීයද?",
-   "promptEn": "Find (+7) + (−3).",
-   "answer": "4",
-   "explanation": "සංඛ්‍යා රේඛාවේ +7 සිට වමට ඒකක 3 ක්: +4.",
-   "explanationEn": "From +7 move 3 units left on the number line: +4.",
-   "learningOutcome": "Add integers using the number line"
-  },
-  {
-   "key": "g7-ch08-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "(−8) + (+5) හි අගය කීයද?",
-   "promptEn": "Find (−8) + (+5).",
-   "answer": "-3",
-   "explanation": "−8 සිට දකුණට ඒකක 5 ක්: −3.",
-   "explanationEn": "From −8 move 5 units right: −3.",
-   "learningOutcome": "Add integers using the number line"
-  },
-  {
-   "key": "g7-ch08-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "(−6) + (+6) හි අගය කීයද?",
-   "promptEn": "Find (−6) + (+6).",
-   "answer": "0",
-   "explanation": "සංඛ්‍යාවක් හා එහි ප්‍රතිවිරුද්ධ සංඛ්‍යාව එකතු කළ විට 0 ලැබේ.",
-   "explanationEn": "A number added to its opposite gives 0.",
-   "learningOutcome": "Add directed numbers"
-  },
-  {
-   "key": "g7-ch08-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "(−3) + (+8) + (−7) හි අගය කීයද?",
-   "promptEn": "Find (−3) + (+8) + (−7).",
-   "answer": "-2",
-   "explanation": "(−3) + (+8) = +5. (+5) + (−7) = −2.",
-   "explanationEn": "(−3) + (+8) = +5, then (+5) + (−7) = −2.",
-   "learningOutcome": "Add directed numbers"
-  },
-  {
-   "key": "g7-ch08-q07",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "මුහුදු මට්ටමට මීටර 50 ක් පහළින් ඇති ස්ථානයක් සදිශ සංඛ්‍යාවකින් දක්වන්නේ කෙසේද?",
-   "promptEn": "How is a place 50 m below sea level shown as a directed number?",
-   "options": [
-    "−50 m",
-    "+50 m",
-    "50 m",
-    "0 m"
-   ],
-   "optionsEn": [
-    "−50 m",
-    "+50 m",
-    "50 m",
-    "0 m"
-   ],
-   "correct": 0,
-   "explanation": "මුහුදු මට්ටමට ඉහළ ධන ලෙසත් පහළ සෘණ ලෙසත් දක්වයි.",
-   "explanationEn": "Above sea level is positive and below is negative.",
-   "learningOutcome": "Identify directed numbers"
-  },
-  {
-   "key": "g7-ch08-q08",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "උෂ්ණත්වය −2 °C සිට අංශක 5 කින් ඉහළ ගියේය. නව උෂ්ණත්වය කීයද?",
-   "promptEn": "The temperature rose by 5 degrees from −2 °C. What is the new temperature?",
-   "options": [
-    "3 °C",
-    "−7 °C",
-    "7 °C",
-    "−3 °C"
-   ],
-   "optionsEn": [
-    "3 °C",
-    "−7 °C",
-    "7 °C",
-    "−3 °C"
-   ],
-   "correct": 0,
-   "explanation": "(−2) + (+5) = +3.",
-   "explanationEn": "(−2) + (+5) = +3.",
-   "learningOutcome": "Add directed numbers in context"
-  },
-  {
-   "key": "g7-ch08-q09",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "(+4) හා (−4) ප්‍රතිවිරුද්ධ සංඛ්‍යා වේ.",
-   "promptEn": "(+4) and (−4) are opposite numbers.",
-   "correct": 0,
-   "explanation": "ඒවා 0 සිට එකම දුරින් ප්‍රතිවිරුද්ධ දිශාවල ඇත.",
-   "explanationEn": "They are the same distance from 0 in opposite directions.",
-   "learningOutcome": "Identify directed numbers"
-  },
-  {
-   "key": "g7-ch08-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "(−5) + (−3) = (+8) වේ.",
-   "promptEn": "(−5) + (−3) = (+8).",
-   "correct": 1,
-   "explanation": "සෘණ සංඛ්‍යා දෙකක එකතුව සෘණ වේ: −8.",
-   "explanationEn": "The sum of two negative numbers is negative: −8.",
-   "learningOutcome": "Add directed numbers"
-  },
-  {
-   "key": "g7-ch08-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ජලාශයක ජල මට්ටම පළමු දිනයේ cm 12 කින් අඩු වී (−12) දෙවන දිනයේ cm 5 කින් වැඩි විය (+5). දින දෙකේ වෙනස කීයද?",
-   "promptEn": "A reservoir's water level fell by 12 cm (−12) on day 1 and rose by 5 cm (+5) on day 2. What is the total change?",
-   "options": [
-    "−7 cm",
-    "+7 cm",
-    "−17 cm",
-    "+17 cm"
-   ],
-   "optionsEn": [
-    "−7 cm",
-    "+7 cm",
-    "−17 cm",
-    "+17 cm"
-   ],
-   "correct": 0,
-   "explanation": "(−12) + (+5) = −7. ජල මට්ටම cm 7 කින් අඩු විය.",
-   "explanationEn": "(−12) + (+5) = −7, so the level fell by 7 cm overall.",
-   "learningOutcome": "Add directed numbers in context"
-  },
-  {
-   "key": "g7-ch08-q12",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "(+15) + (−9) + (−10) හි අගය කීයද?",
-   "promptEn": "Find (+15) + (−9) + (−10).",
-   "answer": "-4",
-   "explanation": "(+15) + (−9) = +6. (+6) + (−10) = −4.",
-   "explanationEn": "(+15) + (−9) = +6, then (+6) + (−10) = −4.",
-   "learningOutcome": "Add directed numbers"
-  },
-  {
-   "key": "g7-ch08-q13",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "(−7) + ? = (+2). හිස් තැනට සුදුසු සංඛ්‍යාව කුමක්ද?",
-   "promptEn": "(−7) + ? = (+2). What number goes in the blank?",
-   "options": [
-    "+9",
-    "−9",
-    "+5",
-    "−5"
-   ],
-   "optionsEn": [
-    "+9",
-    "−9",
-    "+5",
-    "−5"
-   ],
-   "correct": 0,
-   "explanation": "−7 සිට +2 දක්වා දකුණට ඒකක 9 කි: +9.",
-   "explanationEn": "From −7 to +2 is 9 units to the right: +9.",
-   "learningOutcome": "Add integers using the number line"
-  },
-  {
-   "key": "g7-ch08-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "ධන සංඛ්‍යාවක් හා සෘණ සංඛ්‍යාවක් එකතු කළ විට පිළිතුර සෑම විටම සෘණ වේ.",
-   "promptEn": "Adding a positive number and a negative number always gives a negative answer.",
-   "correct": 1,
-   "explanation": "උදා: (+7) + (−3) = +4 (ධන). පිළිතුරේ ලකුණ රඳා පවතින්නේ විශාල අගයක් ඇති සංඛ්‍යාව මතය.",
-   "explanationEn": "For example (+7) + (−3) = +4, which is positive. The sign depends on which number is larger in size.",
-   "learningOutcome": "Add directed numbers"
-  },
-  {
-   "key": "g7-ch08-q15",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "(+9) + (−9) + (+4) හි අගය කීයද?",
-   "promptEn": "Find (+9) + (−9) + (+4).",
-   "answer": "4",
-   "explanation": "(+9) + (−9) = 0. 0 + 4 = 4.",
-   "explanationEn": "(+9) + (−9) = 0, then 0 + 4 = 4.",
-   "learningOutcome": "Add directed numbers"
-  }
- ]
+    "number": 8,
+    "part": 1,
+    "title": "සදිශ සංඛ්‍යා",
+    "titleEn": "Directed Numbers",
+    "outcomes": [
+        "සදිශ සංඛ්‍යා යනු මොනවාදැයි හඳුනා ගැනීම",
+        "සංඛ්‍යා රේඛාව භාවිතයෙන් නිඛිල එකතු කිරීම",
+        "සංඛ්‍යා රේඛාව භාවිත නොකර සදිශ සංඛ්‍යා එකතු කිරීම"
+    ],
+    "outcomesEn": [
+        "Identify what directed numbers are",
+        "Add integers using the number line",
+        "Add directed numbers without using the number line"
+    ],
+    "questions": [
+        {
+            "key": "g7-ch08-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "(+5) + (+3) හි අගය කීයද?",
+            "promptEn": "Find (+5) + (+3).",
+            "answer": "8",
+            "explanation": "ධන සංඛ්‍යා දෙකක් එකතු කළ විට ධන පිළිතුරක් ලැබේ: 8.",
+            "explanationEn": "Adding two positive numbers gives a positive answer: 8.",
+            "learningOutcome": "Add directed numbers"
+        },
+        {
+            "key": "g7-ch08-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "(−4) + (−2) හි අගය කීයද?",
+            "promptEn": "Find (−4) + (−2).",
+            "answer": "-6",
+            "explanation": "සෘණ සංඛ්‍යා දෙකක් එකතු කළ විට සෘණ පිළිතුරක් ලැබේ: −6.",
+            "explanationEn": "Adding two negative numbers gives a negative answer: −6.",
+            "learningOutcome": "Add directed numbers"
+        },
+        {
+            "key": "g7-ch08-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "(+7) + (−3) හි අගය කීයද?",
+            "promptEn": "Find (+7) + (−3).",
+            "answer": "4",
+            "explanation": "සංඛ්‍යා රේඛාවේ +7 සිට වමට ඒකක 3 ක්: +4.",
+            "explanationEn": "From +7 move 3 units left on the number line: +4.",
+            "learningOutcome": "Add integers using the number line"
+        },
+        {
+            "key": "g7-ch08-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "(−8) + (+5) හි අගය කීයද?",
+            "promptEn": "Find (−8) + (+5).",
+            "answer": "-3",
+            "explanation": "−8 සිට දකුණට ඒකක 5 ක්: −3.",
+            "explanationEn": "From −8 move 5 units right: −3.",
+            "learningOutcome": "Add integers using the number line"
+        },
+        {
+            "key": "g7-ch08-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "(−6) + (+6) හි අගය කීයද?",
+            "promptEn": "Find (−6) + (+6).",
+            "answer": "0",
+            "explanation": "සංඛ්‍යාවක් හා එහි ප්‍රතිවිරුද්ධ සංඛ්‍යාව එකතු කළ විට 0 ලැබේ.",
+            "explanationEn": "A number added to its opposite gives 0.",
+            "learningOutcome": "Add directed numbers"
+        },
+        {
+            "key": "g7-ch08-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "(−3) + (+8) + (−7) හි අගය කීයද?",
+            "promptEn": "Find (−3) + (+8) + (−7).",
+            "answer": "-2",
+            "explanation": "(−3) + (+8) = +5. (+5) + (−7) = −2.",
+            "explanationEn": "(−3) + (+8) = +5, then (+5) + (−7) = −2.",
+            "learningOutcome": "Add directed numbers"
+        },
+        {
+            "key": "g7-ch08-q07",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "මුහුදු මට්ටමට මීටර 50 ක් පහළින් ඇති ස්ථානයක් සදිශ සංඛ්‍යාවකින් දක්වන්නේ කෙසේද?",
+            "promptEn": "How is a place 50 m below sea level shown as a directed number?",
+            "options": [
+                "−50 m",
+                "+50 m",
+                "50 m",
+                "0 m"
+            ],
+            "optionsEn": [
+                "−50 m",
+                "+50 m",
+                "50 m",
+                "0 m"
+            ],
+            "correct": 0,
+            "explanation": "මුහුදු මට්ටමට ඉහළ ධන ලෙසත් පහළ සෘණ ලෙසත් දක්වයි.",
+            "explanationEn": "Above sea level is positive and below is negative.",
+            "learningOutcome": "Identify directed numbers"
+        },
+        {
+            "key": "g7-ch08-q08",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "උෂ්ණත්වය −2 °C සිට අංශක 5 කින් ඉහළ ගියේය. නව උෂ්ණත්වය කීයද?",
+            "promptEn": "The temperature rose by 5 degrees from −2 °C. What is the new temperature?",
+            "options": [
+                "3 °C",
+                "−7 °C",
+                "7 °C",
+                "−3 °C"
+            ],
+            "optionsEn": [
+                "3 °C",
+                "−7 °C",
+                "7 °C",
+                "−3 °C"
+            ],
+            "correct": 0,
+            "explanation": "(−2) + (+5) = +3.",
+            "explanationEn": "(−2) + (+5) = +3.",
+            "learningOutcome": "Add directed numbers in context"
+        },
+        {
+            "key": "g7-ch08-q09",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "(+4) හා (−4) ප්‍රතිවිරුද්ධ සංඛ්‍යා වේ.",
+            "promptEn": "(+4) and (−4) are opposite numbers.",
+            "correct": 0,
+            "explanation": "ඒවා 0 සිට එකම දුරින් ප්‍රතිවිරුද්ධ දිශාවල ඇත.",
+            "explanationEn": "They are the same distance from 0 in opposite directions.",
+            "learningOutcome": "Identify directed numbers"
+        },
+        {
+            "key": "g7-ch08-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "(−5) + (−3) = (+8) වේ.",
+            "promptEn": "(−5) + (−3) = (+8).",
+            "correct": 1,
+            "explanation": "සෘණ සංඛ්‍යා දෙකක එකතුව සෘණ වේ: −8.",
+            "explanationEn": "The sum of two negative numbers is negative: −8.",
+            "learningOutcome": "Add directed numbers"
+        },
+        {
+            "key": "g7-ch08-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ජලාශයක ජල මට්ටම පළමු දිනයේ cm 12 කින් අඩු වී (−12) දෙවන දිනයේ cm 5 කින් වැඩි විය (+5). දින දෙකේ වෙනස කීයද?",
+            "promptEn": "A reservoir's water level fell by 12 cm (−12) on day 1 and rose by 5 cm (+5) on day 2. What is the total change?",
+            "options": [
+                "−7 cm",
+                "+7 cm",
+                "−17 cm",
+                "+17 cm"
+            ],
+            "optionsEn": [
+                "−7 cm",
+                "+7 cm",
+                "−17 cm",
+                "+17 cm"
+            ],
+            "correct": 0,
+            "explanation": "(−12) + (+5) = −7. ජල මට්ටම cm 7 කින් අඩු විය.",
+            "explanationEn": "(−12) + (+5) = −7, so the level fell by 7 cm overall.",
+            "learningOutcome": "Add directed numbers in context"
+        },
+        {
+            "key": "g7-ch08-q12",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "(+15) + (−9) + (−10) හි අගය කීයද?",
+            "promptEn": "Find (+15) + (−9) + (−10).",
+            "answer": "-4",
+            "explanation": "(+15) + (−9) = +6. (+6) + (−10) = −4.",
+            "explanationEn": "(+15) + (−9) = +6, then (+6) + (−10) = −4.",
+            "learningOutcome": "Add directed numbers"
+        },
+        {
+            "key": "g7-ch08-q13",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "(−7) + ? = (+2). හිස් තැනට සුදුසු සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "(−7) + ? = (+2). What number goes in the blank?",
+            "options": [
+                "+9",
+                "−9",
+                "+5",
+                "−5"
+            ],
+            "optionsEn": [
+                "+9",
+                "−9",
+                "+5",
+                "−5"
+            ],
+            "correct": 0,
+            "explanation": "−7 සිට +2 දක්වා දකුණට ඒකක 9 කි: +9.",
+            "explanationEn": "From −7 to +2 is 9 units to the right: +9.",
+            "learningOutcome": "Add integers using the number line"
+        },
+        {
+            "key": "g7-ch08-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "ධන සංඛ්‍යාවක් හා සෘණ සංඛ්‍යාවක් එකතු කළ විට පිළිතුර සෑම විටම සෘණ වේ.",
+            "promptEn": "Adding a positive number and a negative number always gives a negative answer.",
+            "correct": 1,
+            "explanation": "උදා: (+7) + (−3) = +4 (ධන). පිළිතුරේ ලකුණ රඳා පවතින්නේ විශාල අගයක් ඇති සංඛ්‍යාව මතය.",
+            "explanationEn": "For example (+7) + (−3) = +4, which is positive. The sign depends on which number is larger in size.",
+            "learningOutcome": "Add directed numbers"
+        },
+        {
+            "key": "g7-ch08-q15",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "(+9) + (−9) + (+4) හි අගය කීයද?",
+            "promptEn": "Find (+9) + (−9) + (+4).",
+            "answer": "4",
+            "explanation": "(+9) + (−9) = 0. 0 + 4 = 4.",
+            "explanationEn": "(+9) + (−9) = 0, then 0 + 4 = 4.",
+            "learningOutcome": "Add directed numbers"
+        },
+        {
+            "key": "g7-ch08-g001",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 − 9",
+            "promptEn": "9 − 9",
+            "options": [
+                "3",
+                "0",
+                "2",
+                "1"
+            ],
+            "optionsEn": [
+                "3",
+                "0",
+                "2",
+                "1"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Directed Numbers: practice (integers)"
+        },
+        {
+            "key": "g7-ch08-g002",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 × 14",
+            "promptEn": "9 × 14",
+            "options": [
+                "136",
+                "124",
+                "127",
+                "126"
+            ],
+            "optionsEn": [
+                "136",
+                "124",
+                "127",
+                "126"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 126",
+            "explanationEn": "Correct answer: 126",
+            "learningOutcome": "Directed Numbers: practice (integers)"
+        },
+        {
+            "key": "g7-ch08-g003",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(−5) × 5",
+            "promptEn": "(−5) × 5",
+            "options": [
+                "−27",
+                "−15",
+                "−25",
+                "−24"
+            ],
+            "optionsEn": [
+                "−27",
+                "−15",
+                "−25",
+                "−24"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: −25",
+            "explanationEn": "Correct answer: −25",
+            "learningOutcome": "Directed Numbers: practice (integers)"
+        },
+        {
+            "key": "g7-ch08-g004",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(−5) − (−9)",
+            "promptEn": "(−5) − (−9)",
+            "options": [
+                "4",
+                "7",
+                "5",
+                "2"
+            ],
+            "optionsEn": [
+                "4",
+                "7",
+                "5",
+                "2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Directed Numbers: practice (integers)"
+        },
+        {
+            "key": "g7-ch08-g005",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(−15) − 4",
+            "promptEn": "(−15) − 4",
+            "options": [
+                "−19",
+                "−18",
+                "−21",
+                "−16"
+            ],
+            "optionsEn": [
+                "−19",
+                "−18",
+                "−21",
+                "−16"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: −19",
+            "explanationEn": "Correct answer: −19",
+            "learningOutcome": "Directed Numbers: practice (integers)"
+        },
+        {
+            "key": "g7-ch08-g006",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "0 − (−8)",
+            "promptEn": "0 − (−8)",
+            "options": [
+                "11",
+                "8",
+                "6",
+                "9"
+            ],
+            "optionsEn": [
+                "11",
+                "8",
+                "6",
+                "9"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Directed Numbers: practice (integers)"
+        },
+        {
+            "key": "g7-ch08-g007",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11 + 6",
+            "promptEn": "11 + 6",
+            "options": [
+                "20",
+                "17",
+                "15",
+                "18"
+            ],
+            "optionsEn": [
+                "20",
+                "17",
+                "15",
+                "18"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 17",
+            "explanationEn": "Correct answer: 17",
+            "learningOutcome": "Directed Numbers: practice (integers)"
+        },
+        {
+            "key": "g7-ch08-g008",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(−3) × 14",
+            "promptEn": "(−3) × 14",
+            "options": [
+                "−44",
+                "−41",
+                "−42",
+                "−32"
+            ],
+            "optionsEn": [
+                "−44",
+                "−41",
+                "−42",
+                "−32"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: −42",
+            "explanationEn": "Correct answer: −42",
+            "learningOutcome": "Directed Numbers: practice (integers)"
+        },
+        {
+            "key": "g7-ch08-g009",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 − (−3)",
+            "promptEn": "3 − (−3)",
+            "options": [
+                "9",
+                "4",
+                "7",
+                "6"
+            ],
+            "optionsEn": [
+                "9",
+                "4",
+                "7",
+                "6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Directed Numbers: practice (integers)"
+        },
+        {
+            "key": "g7-ch08-g010",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(−3) − 5",
+            "promptEn": "(−3) − 5",
+            "options": [
+                "−5",
+                "−7",
+                "−10",
+                "−8"
+            ],
+            "optionsEn": [
+                "−5",
+                "−7",
+                "−10",
+                "−8"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: −8",
+            "explanationEn": "Correct answer: −8",
+            "learningOutcome": "Directed Numbers: practice (integers)"
+        },
+        {
+            "key": "g7-ch08-g011",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 + 12",
+            "promptEn": "5 + 12",
+            "options": [
+                "17",
+                "18",
+                "20",
+                "15"
+            ],
+            "optionsEn": [
+                "17",
+                "18",
+                "20",
+                "15"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 17",
+            "explanationEn": "Correct answer: 17",
+            "learningOutcome": "Directed Numbers: practice (integers)"
+        },
+        {
+            "key": "g7-ch08-g012",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(−11) − (−1)",
+            "promptEn": "(−11) − (−1)",
+            "options": [
+                "−10",
+                "−7",
+                "−12",
+                "−9"
+            ],
+            "optionsEn": [
+                "−10",
+                "−7",
+                "−12",
+                "−9"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: −10",
+            "explanationEn": "Correct answer: −10",
+            "learningOutcome": "Directed Numbers: practice (integers)"
+        },
+        {
+            "key": "g7-ch08-g013",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15 + (−1)",
+            "promptEn": "15 + (−1)",
+            "options": [
+                "14",
+                "17",
+                "12",
+                "15"
+            ],
+            "optionsEn": [
+                "14",
+                "17",
+                "12",
+                "15"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 14",
+            "explanationEn": "Correct answer: 14",
+            "learningOutcome": "Directed Numbers: practice (integers)"
+        },
+        {
+            "key": "g7-ch08-g014",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(−1) + 6",
+            "promptEn": "(−1) + 6",
+            "options": [
+                "6",
+                "8",
+                "5",
+                "3"
+            ],
+            "optionsEn": [
+                "6",
+                "8",
+                "5",
+                "3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Directed Numbers: practice (integers)"
+        },
+        {
+            "key": "g7-ch08-g015",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(−4) − (−11)",
+            "promptEn": "(−4) − (−11)",
+            "options": [
+                "8",
+                "10",
+                "7",
+                "5"
+            ],
+            "optionsEn": [
+                "8",
+                "10",
+                "7",
+                "5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Directed Numbers: practice (integers)"
+        },
+        {
+            "key": "g7-ch08-g016",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(−8) × (−3)",
+            "promptEn": "(−8) × (−3)",
+            "options": [
+                "22",
+                "24",
+                "25",
+                "34"
+            ],
+            "optionsEn": [
+                "22",
+                "24",
+                "25",
+                "34"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 24",
+            "explanationEn": "Correct answer: 24",
+            "learningOutcome": "Directed Numbers: practice (integers)"
+        },
+        {
+            "key": "g7-ch08-g017",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(−9) × 3",
+            "promptEn": "(−9) × 3",
+            "options": [
+                "−17",
+                "−26",
+                "−27",
+                "−29"
+            ],
+            "optionsEn": [
+                "−17",
+                "−26",
+                "−27",
+                "−29"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: −27",
+            "explanationEn": "Correct answer: −27",
+            "learningOutcome": "Directed Numbers: practice (integers)"
+        },
+        {
+            "key": "g7-ch08-g018",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(−15) + 14",
+            "promptEn": "(−15) + 14",
+            "options": [
+                "−3",
+                "0",
+                "2",
+                "−1"
+            ],
+            "optionsEn": [
+                "−3",
+                "0",
+                "2",
+                "−1"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: −1",
+            "explanationEn": "Correct answer: −1",
+            "learningOutcome": "Directed Numbers: practice (integers)"
+        },
+        {
+            "key": "g7-ch08-g019",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 × 14",
+            "promptEn": "6 × 14",
+            "options": [
+                "85",
+                "84",
+                "82",
+                "94"
+            ],
+            "optionsEn": [
+                "85",
+                "84",
+                "82",
+                "94"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 84",
+            "explanationEn": "Correct answer: 84",
+            "learningOutcome": "Directed Numbers: practice (integers)"
+        },
+        {
+            "key": "g7-ch08-g020",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 × 2",
+            "promptEn": "4 × 2",
+            "options": [
+                "8",
+                "11",
+                "9",
+                "6"
+            ],
+            "optionsEn": [
+                "8",
+                "11",
+                "9",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Directed Numbers: practice (integers)"
+        },
+        {
+            "key": "g7-ch08-g021",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(−1) − 12",
+            "promptEn": "(−1) − 12",
+            "options": [
+                "−15",
+                "−10",
+                "−12",
+                "−13"
+            ],
+            "optionsEn": [
+                "−15",
+                "−10",
+                "−12",
+                "−13"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: −13",
+            "explanationEn": "Correct answer: −13",
+            "learningOutcome": "Directed Numbers: practice (integers)"
+        }
+    ]
 }

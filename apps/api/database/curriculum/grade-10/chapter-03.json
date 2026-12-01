@@ -1,217 +1,3892 @@
 {
- "number": 3,
- "part": 1,
- "title": "භාග",
- "titleEn": "Fractions",
- "outcomes": [
-  "භාග යෙදෙන අවස්ථා හඳුනා ගැනීම",
-  "භාග ආශ්‍රිත ගැටලු විසඳීම"
- ],
- "outcomesEn": [
-  "Identify situations in which fractions are applied",
-  "Solve problems involving fractions"
- ],
- "questions": [
-  {
-   "key": "g10-ch03-q01",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ඉඩමකින් 1/3 ක පොල් ද 1/4 ක කෙසෙල් ද වවා ඇත. වගා කර ඇත්තේ ඉඩමේ කවර භාගයක්ද?",
-   "promptEn": "1/3 of a plot has coconuts and 1/4 has bananas. What fraction of the plot is cultivated?",
-   "answer": "7/12",
-   "explanation": "4/12 + 3/12 = 7/12.",
-   "explanationEn": "4/12 + 3/12 = 7/12.",
-   "learningOutcome": "Solve problems involving fractions"
-  },
-  {
-   "key": "g10-ch03-q02",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ඉඩමකින් 1/3 ක පොල් ද 1/4 ක කෙසෙල් ද වවා ඇත. වගා නොකළ භාගය කීයද?",
-   "promptEn": "1/3 of a plot has coconuts and 1/4 has bananas. What fraction is not cultivated?",
-   "answer": "5/12",
-   "explanation": "1 − 7/12 = 5/12.",
-   "explanationEn": "1 − 7/12 = 5/12.",
-   "learningOutcome": "Solve problems involving fractions"
-  },
-  {
-   "key": "g10-ch03-q03",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "වැටුපකින් 2/5 ක් කෑමට ද ඉතිරියෙන් 1/3 ක් ගමනට ද වැය කළ පසු රුපියල් 12 000 ක් ඉතිරි විය. මුළු වැටුප කීයද? (රුපියල්)",
-   "promptEn": "2/5 of a wage goes on food and 1/3 of the remainder on travel, leaving Rs. 12 000. What is the wage? (rupees)",
-   "answer": "30000",
-   "explanation": "ඉතිරිය 3/5, ගමන 1/5, ඉතිරි 2/5 = 12 000. වැටුප 30 000.",
-   "explanationEn": "Remainder 3/5, travel 1/5, left 2/5 = 12 000, so the wage is 30 000.",
-   "learningOutcome": "Solve problems involving fractions"
-  },
-  {
-   "key": "g10-ch03-q04",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ටැංකියකින් 3/8 ක් පිරී ඇත. තවත් ලීටර 50 ක් දැමූ විට ටැංකියෙන් 5/8 ක් පිරේ. ටැංකියේ ධාරිතාව ලීටර කීයද?",
-   "promptEn": "A tank is 3/8 full. After adding 50 litres it is 5/8 full. What is its capacity in litres?",
-   "answer": "200",
-   "explanation": "2/8 = 50 → සම්පූර්ණය = 200.",
-   "explanationEn": "2/8 = 50, so the whole is 200.",
-   "learningOutcome": "Solve problems involving fractions"
-  },
-  {
-   "key": "g10-ch03-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "චොකලට් කැබලි 10 කින් 2/5 ක් නිමල් ද ඉතිරියෙන් 1/2 ක් කමල් ද ගත්තේය. කමල් ගත් කැබලි ගණන කීයද?",
-   "promptEn": "Nimal took 2/5 of 10 chocolate pieces and Kamal took 1/2 of the rest. How many pieces did Kamal take?",
-   "answer": "3",
-   "explanation": "නිමල් 4, ඉතිරි 6, කමල් 3.",
-   "explanationEn": "Nimal 4, remainder 6, Kamal 3.",
-   "learningOutcome": "Solve problems involving fractions"
-  },
-  {
-   "key": "g10-ch03-q06",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "කාර්යයක් කිරීමට A ට දින 6 ක් ද B ට දින 3 ක් ද ගත වේ. දෙදෙනාම එකට දිනකදී කරන කොටස කුමක්ද?",
-   "promptEn": "A takes 6 days and B takes 3 days to do a job alone. What fraction do they do together in one day?",
-   "options": [
-    "1/2",
-    "1/9",
-    "2/9",
-    "1/3"
-   ],
-   "optionsEn": [
-    "1/2",
-    "1/9",
-    "2/9",
-    "1/3"
-   ],
-   "correct": 0,
-   "explanation": "1/6 + 1/3 = 3/6 = 1/2.",
-   "explanationEn": "1/6 + 1/3 = 3/6 = 1/2.",
-   "learningOutcome": "Solve problems involving fractions"
-  },
-  {
-   "key": "g10-ch03-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "කාර්යයක් කිරීමට A ට දින 6 ක් ද B ට දින 3 ක් ද ගත වේ. දෙදෙනාම එකට කළ විට දින කීයක් ගත වේද?",
-   "promptEn": "A takes 6 days and B takes 3 days to do a job alone. How many days do they take working together?",
-   "answer": "2",
-   "explanation": "දිනකට 1/2. එබැවින් දින 2.",
-   "explanationEn": "They do 1/2 per day, so 2 days.",
-   "learningOutcome": "Solve problems involving fractions"
-  },
-  {
-   "key": "g10-ch03-q08",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "රුපියල් 900 න් 2/3 ක් රුපියල් 600 කි.",
-   "promptEn": "2/3 of Rs. 900 is Rs. 600.",
-   "correct": 0,
-   "explanation": "900 × 2/3 = 600.",
-   "explanationEn": "900 × 2/3 = 600.",
-   "learningOutcome": "Solve problems involving fractions"
-  },
-  {
-   "key": "g10-ch03-q09",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "සංඛ්‍යාවකින් 3/4 ක් 24 නම් සංඛ්‍යාව 18 වේ.",
-   "promptEn": "If 3/4 of a number is 24, the number is 18.",
-   "correct": 1,
-   "explanation": "24 ÷ 3/4 = 32.",
-   "explanationEn": "24 ÷ 3/4 = 32.",
-   "learningOutcome": "Solve problems involving fractions"
-  },
-  {
-   "key": "g10-ch03-q10",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සංඛ්‍යාවකින් 3/4 ක් 24 නම් සංඛ්‍යාව කීයද?",
-   "promptEn": "3/4 of a number is 24. What is the number?",
-   "answer": "32",
-   "explanation": "24 × 4/3 = 32.",
-   "explanationEn": "24 × 4/3 = 32.",
-   "learningOutcome": "Solve problems involving fractions"
-  },
-  {
-   "key": "g10-ch03-q11",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "දවසේ පැය 24 න් 1/3 ක් නින්දට ද 1/4 ක් පාසලට ද වැය වේ. ඉතිරි කාලය පැය කීයද?",
-   "promptEn": "1/3 of a 24-hour day is spent sleeping and 1/4 at school. How many hours are left?",
-   "options": [
-    "10",
-    "14",
-    "8",
-    "6"
-   ],
-   "optionsEn": [
-    "10",
-    "14",
-    "8",
-    "6"
-   ],
-   "correct": 0,
-   "explanation": "නින්ද 8, පාසල 6. 24 − 14 = 10.",
-   "explanationEn": "Sleep 8 and school 6, so 24 − 14 = 10.",
-   "learningOutcome": "Solve problems involving fractions"
-  },
-  {
-   "key": "g10-ch03-q12",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "1/2 + 1/3 + 1/6 = 1 වේ.",
-   "promptEn": "1/2 + 1/3 + 1/6 = 1.",
-   "correct": 0,
-   "explanation": "3/6 + 2/6 + 1/6 = 6/6 = 1.",
-   "explanationEn": "3/6 + 2/6 + 1/6 = 6/6 = 1.",
-   "learningOutcome": "Solve problems involving fractions"
-  },
-  {
-   "key": "g10-ch03-q13",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පන්තියක ළමයින්ගෙන් 3/5 ක් ගැහැනු ළමයින් ය. ගැහැනු ළමයින් 24 ක් නම් මුළු ළමයින් ගණන කීයද?",
-   "promptEn": "3/5 of a class are girls. If there are 24 girls, how many children are there?",
-   "options": [
-    "40",
-    "30",
-    "36",
-    "60"
-   ],
-   "optionsEn": [
-    "40",
-    "30",
-    "36",
-    "60"
-   ],
-   "correct": 0,
-   "explanation": "24 ÷ 3/5 = 40.",
-   "explanationEn": "24 ÷ 3/5 = 40.",
-   "learningOutcome": "Solve problems involving fractions"
-  },
-  {
-   "key": "g10-ch03-q14",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "රුපියල් 4 800 ක් සහෝදරයන් තිදෙනා අතර බෙදූ විට ලොකු අයට 1/2 ක් ද දෙවැන්නාට 1/3 ක් ද ලැබුණි. බාලයාට ලැබුණු මුදල කීයද? (රුපියල්)",
-   "promptEn": "Rs. 4 800 is shared by three brothers: the eldest gets 1/2 and the second 1/3. How much does the youngest get? (rupees)",
-   "answer": "800",
-   "explanation": "බාලයාට 1 − 1/2 − 1/3 = 1/6. 4800 × 1/6 = 800.",
-   "explanationEn": "The youngest gets 1 − 1/2 − 1/3 = 1/6, and 4800 × 1/6 = 800.",
-   "learningOutcome": "Solve problems involving fractions"
-  },
-  {
-   "key": "g10-ch03-q15",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "2 1/4 kg සීනි, 3/4 kg බැගින් පැකට්වලට දැමූ විට පැකට් කීයක් ලැබේද?",
-   "promptEn": "2 1/4 kg of sugar is packed into 3/4 kg packets. How many packets are there?",
-   "answer": "3",
-   "explanation": "9/4 ÷ 3/4 = 3.",
-   "explanationEn": "9/4 ÷ 3/4 = 3.",
-   "learningOutcome": "Solve problems involving fractions"
-  }
- ]
+    "number": 3,
+    "part": 1,
+    "title": "භාග",
+    "titleEn": "Fractions",
+    "outcomes": [
+        "භාග යෙදෙන අවස්ථා හඳුනා ගැනීම",
+        "භාග ආශ්‍රිත ගැටලු විසඳීම"
+    ],
+    "outcomesEn": [
+        "Identify situations in which fractions are applied",
+        "Solve problems involving fractions"
+    ],
+    "questions": [
+        {
+            "key": "g10-ch03-q01",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ඉඩමකින් 1/3 ක පොල් ද 1/4 ක කෙසෙල් ද වවා ඇත. වගා කර ඇත්තේ ඉඩමේ කවර භාගයක්ද?",
+            "promptEn": "1/3 of a plot has coconuts and 1/4 has bananas. What fraction of the plot is cultivated?",
+            "answer": "7/12",
+            "explanation": "4/12 + 3/12 = 7/12.",
+            "explanationEn": "4/12 + 3/12 = 7/12.",
+            "learningOutcome": "Solve problems involving fractions"
+        },
+        {
+            "key": "g10-ch03-q02",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ඉඩමකින් 1/3 ක පොල් ද 1/4 ක කෙසෙල් ද වවා ඇත. වගා නොකළ භාගය කීයද?",
+            "promptEn": "1/3 of a plot has coconuts and 1/4 has bananas. What fraction is not cultivated?",
+            "answer": "5/12",
+            "explanation": "1 − 7/12 = 5/12.",
+            "explanationEn": "1 − 7/12 = 5/12.",
+            "learningOutcome": "Solve problems involving fractions"
+        },
+        {
+            "key": "g10-ch03-q03",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "වැටුපකින් 2/5 ක් කෑමට ද ඉතිරියෙන් 1/3 ක් ගමනට ද වැය කළ පසු රුපියල් 12 000 ක් ඉතිරි විය. මුළු වැටුප කීයද? (රුපියල්)",
+            "promptEn": "2/5 of a wage goes on food and 1/3 of the remainder on travel, leaving Rs. 12 000. What is the wage? (rupees)",
+            "answer": "30000",
+            "explanation": "ඉතිරිය 3/5, ගමන 1/5, ඉතිරි 2/5 = 12 000. වැටුප 30 000.",
+            "explanationEn": "Remainder 3/5, travel 1/5, left 2/5 = 12 000, so the wage is 30 000.",
+            "learningOutcome": "Solve problems involving fractions"
+        },
+        {
+            "key": "g10-ch03-q04",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ටැංකියකින් 3/8 ක් පිරී ඇත. තවත් ලීටර 50 ක් දැමූ විට ටැංකියෙන් 5/8 ක් පිරේ. ටැංකියේ ධාරිතාව ලීටර කීයද?",
+            "promptEn": "A tank is 3/8 full. After adding 50 litres it is 5/8 full. What is its capacity in litres?",
+            "answer": "200",
+            "explanation": "2/8 = 50 → සම්පූර්ණය = 200.",
+            "explanationEn": "2/8 = 50, so the whole is 200.",
+            "learningOutcome": "Solve problems involving fractions"
+        },
+        {
+            "key": "g10-ch03-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "චොකලට් කැබලි 10 කින් 2/5 ක් නිමල් ද ඉතිරියෙන් 1/2 ක් කමල් ද ගත්තේය. කමල් ගත් කැබලි ගණන කීයද?",
+            "promptEn": "Nimal took 2/5 of 10 chocolate pieces and Kamal took 1/2 of the rest. How many pieces did Kamal take?",
+            "answer": "3",
+            "explanation": "නිමල් 4, ඉතිරි 6, කමල් 3.",
+            "explanationEn": "Nimal 4, remainder 6, Kamal 3.",
+            "learningOutcome": "Solve problems involving fractions"
+        },
+        {
+            "key": "g10-ch03-q06",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කාර්යයක් කිරීමට A ට දින 6 ක් ද B ට දින 3 ක් ද ගත වේ. දෙදෙනාම එකට දිනකදී කරන කොටස කුමක්ද?",
+            "promptEn": "A takes 6 days and B takes 3 days to do a job alone. What fraction do they do together in one day?",
+            "options": [
+                "1/2",
+                "1/9",
+                "2/9",
+                "1/3"
+            ],
+            "optionsEn": [
+                "1/2",
+                "1/9",
+                "2/9",
+                "1/3"
+            ],
+            "correct": 0,
+            "explanation": "1/6 + 1/3 = 3/6 = 1/2.",
+            "explanationEn": "1/6 + 1/3 = 3/6 = 1/2.",
+            "learningOutcome": "Solve problems involving fractions"
+        },
+        {
+            "key": "g10-ch03-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "කාර්යයක් කිරීමට A ට දින 6 ක් ද B ට දින 3 ක් ද ගත වේ. දෙදෙනාම එකට කළ විට දින කීයක් ගත වේද?",
+            "promptEn": "A takes 6 days and B takes 3 days to do a job alone. How many days do they take working together?",
+            "answer": "2",
+            "explanation": "දිනකට 1/2. එබැවින් දින 2.",
+            "explanationEn": "They do 1/2 per day, so 2 days.",
+            "learningOutcome": "Solve problems involving fractions"
+        },
+        {
+            "key": "g10-ch03-q08",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "රුපියල් 900 න් 2/3 ක් රුපියල් 600 කි.",
+            "promptEn": "2/3 of Rs. 900 is Rs. 600.",
+            "correct": 0,
+            "explanation": "900 × 2/3 = 600.",
+            "explanationEn": "900 × 2/3 = 600.",
+            "learningOutcome": "Solve problems involving fractions"
+        },
+        {
+            "key": "g10-ch03-q09",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "සංඛ්‍යාවකින් 3/4 ක් 24 නම් සංඛ්‍යාව 18 වේ.",
+            "promptEn": "If 3/4 of a number is 24, the number is 18.",
+            "correct": 1,
+            "explanation": "24 ÷ 3/4 = 32.",
+            "explanationEn": "24 ÷ 3/4 = 32.",
+            "learningOutcome": "Solve problems involving fractions"
+        },
+        {
+            "key": "g10-ch03-q10",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සංඛ්‍යාවකින් 3/4 ක් 24 නම් සංඛ්‍යාව කීයද?",
+            "promptEn": "3/4 of a number is 24. What is the number?",
+            "answer": "32",
+            "explanation": "24 × 4/3 = 32.",
+            "explanationEn": "24 × 4/3 = 32.",
+            "learningOutcome": "Solve problems involving fractions"
+        },
+        {
+            "key": "g10-ch03-q11",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "දවසේ පැය 24 න් 1/3 ක් නින්දට ද 1/4 ක් පාසලට ද වැය වේ. ඉතිරි කාලය පැය කීයද?",
+            "promptEn": "1/3 of a 24-hour day is spent sleeping and 1/4 at school. How many hours are left?",
+            "options": [
+                "10",
+                "14",
+                "8",
+                "6"
+            ],
+            "optionsEn": [
+                "10",
+                "14",
+                "8",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "නින්ද 8, පාසල 6. 24 − 14 = 10.",
+            "explanationEn": "Sleep 8 and school 6, so 24 − 14 = 10.",
+            "learningOutcome": "Solve problems involving fractions"
+        },
+        {
+            "key": "g10-ch03-q12",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "1/2 + 1/3 + 1/6 = 1 වේ.",
+            "promptEn": "1/2 + 1/3 + 1/6 = 1.",
+            "correct": 0,
+            "explanation": "3/6 + 2/6 + 1/6 = 6/6 = 1.",
+            "explanationEn": "3/6 + 2/6 + 1/6 = 6/6 = 1.",
+            "learningOutcome": "Solve problems involving fractions"
+        },
+        {
+            "key": "g10-ch03-q13",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්තියක ළමයින්ගෙන් 3/5 ක් ගැහැනු ළමයින් ය. ගැහැනු ළමයින් 24 ක් නම් මුළු ළමයින් ගණන කීයද?",
+            "promptEn": "3/5 of a class are girls. If there are 24 girls, how many children are there?",
+            "options": [
+                "40",
+                "30",
+                "36",
+                "60"
+            ],
+            "optionsEn": [
+                "40",
+                "30",
+                "36",
+                "60"
+            ],
+            "correct": 0,
+            "explanation": "24 ÷ 3/5 = 40.",
+            "explanationEn": "24 ÷ 3/5 = 40.",
+            "learningOutcome": "Solve problems involving fractions"
+        },
+        {
+            "key": "g10-ch03-q14",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "රුපියල් 4 800 ක් සහෝදරයන් තිදෙනා අතර බෙදූ විට ලොකු අයට 1/2 ක් ද දෙවැන්නාට 1/3 ක් ද ලැබුණි. බාලයාට ලැබුණු මුදල කීයද? (රුපියල්)",
+            "promptEn": "Rs. 4 800 is shared by three brothers: the eldest gets 1/2 and the second 1/3. How much does the youngest get? (rupees)",
+            "answer": "800",
+            "explanation": "බාලයාට 1 − 1/2 − 1/3 = 1/6. 4800 × 1/6 = 800.",
+            "explanationEn": "The youngest gets 1 − 1/2 − 1/3 = 1/6, and 4800 × 1/6 = 800.",
+            "learningOutcome": "Solve problems involving fractions"
+        },
+        {
+            "key": "g10-ch03-q15",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "2 1/4 kg සීනි, 3/4 kg බැගින් පැකට්වලට දැමූ විට පැකට් කීයක් ලැබේද?",
+            "promptEn": "2 1/4 kg of sugar is packed into 3/4 kg packets. How many packets are there?",
+            "answer": "3",
+            "explanation": "9/4 ÷ 3/4 = 3.",
+            "explanationEn": "9/4 ÷ 3/4 = 3.",
+            "learningOutcome": "Solve problems involving fractions"
+        },
+        {
+            "key": "g10-ch03-g001",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8/36 සරල කරන්න",
+            "promptEn": "Simplify 8/36",
+            "options": [
+                "2/9",
+                "9/2",
+                "2/10",
+                "3/9"
+            ],
+            "optionsEn": [
+                "2/9",
+                "9/2",
+                "2/10",
+                "3/9"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2/9",
+            "explanationEn": "Correct answer: 2/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g002",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/5 × 2/5",
+            "promptEn": "2/5 × 2/5",
+            "options": [
+                "5/25",
+                "4/26",
+                "4/25",
+                "25/4"
+            ],
+            "optionsEn": [
+                "5/25",
+                "4/26",
+                "4/25",
+                "25/4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4/25",
+            "explanationEn": "Correct answer: 4/25",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g003",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/4 + 1/4",
+            "promptEn": "2/4 + 1/4",
+            "options": [
+                "4/3",
+                "3/5",
+                "4/4",
+                "3/4"
+            ],
+            "optionsEn": [
+                "4/3",
+                "3/5",
+                "4/4",
+                "3/4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3/4",
+            "explanationEn": "Correct answer: 3/4",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g004",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1/4 × 1/4",
+            "promptEn": "1/4 × 1/4",
+            "options": [
+                "16",
+                "1/17",
+                "1/16",
+                "2/16"
+            ],
+            "optionsEn": [
+                "16",
+                "1/17",
+                "1/16",
+                "2/16"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/16",
+            "explanationEn": "Correct answer: 1/16",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g005",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1/3 + 1/3",
+            "promptEn": "1/3 + 1/3",
+            "options": [
+                "2/4",
+                "2/3",
+                "3/3",
+                "3/2"
+            ],
+            "optionsEn": [
+                "2/4",
+                "2/3",
+                "3/3",
+                "3/2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2/3",
+            "explanationEn": "Correct answer: 2/3",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g006",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/6 × 2/6",
+            "promptEn": "2/6 × 2/6",
+            "options": [
+                "9",
+                "1/9",
+                "2/9",
+                "1/10"
+            ],
+            "optionsEn": [
+                "9",
+                "1/9",
+                "2/9",
+                "1/10"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/9",
+            "explanationEn": "Correct answer: 1/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g007",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/9 − 2/9",
+            "promptEn": "4/9 − 2/9",
+            "options": [
+                "2/9",
+                "9/2",
+                "3/9",
+                "2/10"
+            ],
+            "optionsEn": [
+                "2/9",
+                "9/2",
+                "3/9",
+                "2/10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2/9",
+            "explanationEn": "Correct answer: 2/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g008",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5/9 × 1/9",
+            "promptEn": "5/9 × 1/9",
+            "options": [
+                "6/81",
+                "5/82",
+                "5/81",
+                "81/5"
+            ],
+            "optionsEn": [
+                "6/81",
+                "5/82",
+                "5/81",
+                "81/5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5/81",
+            "explanationEn": "Correct answer: 5/81",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g009",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/6 + 1/6",
+            "promptEn": "2/6 + 1/6",
+            "options": [
+                "1/3",
+                "2",
+                "2/2",
+                "1/2"
+            ],
+            "optionsEn": [
+                "1/3",
+                "2",
+                "2/2",
+                "1/2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g010",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "20/32 සරල කරන්න",
+            "promptEn": "Simplify 20/32",
+            "options": [
+                "5/8",
+                "5/9",
+                "8/5",
+                "6/8"
+            ],
+            "optionsEn": [
+                "5/8",
+                "5/9",
+                "8/5",
+                "6/8"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5/8",
+            "explanationEn": "Correct answer: 5/8",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g011",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/4 − 1/4",
+            "promptEn": "2/4 − 1/4",
+            "options": [
+                "1/4",
+                "2/4",
+                "4",
+                "1/5"
+            ],
+            "optionsEn": [
+                "1/4",
+                "2/4",
+                "4",
+                "1/5"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/4",
+            "explanationEn": "Correct answer: 1/4",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g012",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1/4 + 1/4",
+            "promptEn": "1/4 + 1/4",
+            "options": [
+                "1/3",
+                "1/2",
+                "2",
+                "2/2"
+            ],
+            "optionsEn": [
+                "1/3",
+                "1/2",
+                "2",
+                "2/2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g013",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/8 සරල කරන්න",
+            "promptEn": "Simplify 4/8",
+            "options": [
+                "1/3",
+                "2/2",
+                "2",
+                "1/2"
+            ],
+            "optionsEn": [
+                "1/3",
+                "2/2",
+                "2",
+                "1/2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g014",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/6 + 1/6",
+            "promptEn": "4/6 + 1/6",
+            "options": [
+                "5/7",
+                "6/6",
+                "6/5",
+                "5/6"
+            ],
+            "optionsEn": [
+                "5/7",
+                "6/6",
+                "6/5",
+                "5/6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5/6",
+            "explanationEn": "Correct answer: 5/6",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g015",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5/9 + 2/9",
+            "promptEn": "5/9 + 2/9",
+            "options": [
+                "9/7",
+                "8/9",
+                "7/10",
+                "7/9"
+            ],
+            "optionsEn": [
+                "9/7",
+                "8/9",
+                "7/10",
+                "7/9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7/9",
+            "explanationEn": "Correct answer: 7/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g016",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/7 × 2/7",
+            "promptEn": "4/7 × 2/7",
+            "options": [
+                "9/49",
+                "49/8",
+                "8/50",
+                "8/49"
+            ],
+            "optionsEn": [
+                "9/49",
+                "49/8",
+                "8/50",
+                "8/49"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8/49",
+            "explanationEn": "Correct answer: 8/49",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g017",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/5 + 1/5",
+            "promptEn": "2/5 + 1/5",
+            "options": [
+                "4/5",
+                "3/5",
+                "5/3",
+                "3/6"
+            ],
+            "optionsEn": [
+                "4/5",
+                "3/5",
+                "5/3",
+                "3/6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3/5",
+            "explanationEn": "Correct answer: 3/5",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g018",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7/8 − 4/8",
+            "promptEn": "7/8 − 4/8",
+            "options": [
+                "3/8",
+                "3/9",
+                "4/8",
+                "8/3"
+            ],
+            "optionsEn": [
+                "3/8",
+                "3/9",
+                "4/8",
+                "8/3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3/8",
+            "explanationEn": "Correct answer: 3/8",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g019",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/5 − 1/5",
+            "promptEn": "3/5 − 1/5",
+            "options": [
+                "2/6",
+                "3/5",
+                "5/2",
+                "2/5"
+            ],
+            "optionsEn": [
+                "2/6",
+                "3/5",
+                "5/2",
+                "2/5"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2/5",
+            "explanationEn": "Correct answer: 2/5",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g020",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/8 + 1/8",
+            "promptEn": "4/8 + 1/8",
+            "options": [
+                "5/8",
+                "8/5",
+                "6/8",
+                "5/9"
+            ],
+            "optionsEn": [
+                "5/8",
+                "8/5",
+                "6/8",
+                "5/9"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5/8",
+            "explanationEn": "Correct answer: 5/8",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g021",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5/8 + 1/8",
+            "promptEn": "5/8 + 1/8",
+            "options": [
+                "4/3",
+                "3/5",
+                "4/4",
+                "3/4"
+            ],
+            "optionsEn": [
+                "4/3",
+                "3/5",
+                "4/4",
+                "3/4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3/4",
+            "explanationEn": "Correct answer: 3/4",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g022",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6/8 × 1/8",
+            "promptEn": "6/8 × 1/8",
+            "options": [
+                "3/32",
+                "4/32",
+                "32/3",
+                "3/33"
+            ],
+            "optionsEn": [
+                "3/32",
+                "4/32",
+                "32/3",
+                "3/33"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3/32",
+            "explanationEn": "Correct answer: 3/32",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g023",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/8 − 1/8",
+            "promptEn": "2/8 − 1/8",
+            "options": [
+                "1/9",
+                "8",
+                "1/8",
+                "2/8"
+            ],
+            "optionsEn": [
+                "1/9",
+                "8",
+                "1/8",
+                "2/8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/8",
+            "explanationEn": "Correct answer: 1/8",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g024",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/21 සරල කරන්න",
+            "promptEn": "Simplify 3/21",
+            "options": [
+                "7",
+                "1/8",
+                "2/7",
+                "1/7"
+            ],
+            "optionsEn": [
+                "7",
+                "1/8",
+                "2/7",
+                "1/7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/7",
+            "explanationEn": "Correct answer: 1/7",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g025",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/4 − 1/4",
+            "promptEn": "3/4 − 1/4",
+            "options": [
+                "1/2",
+                "2",
+                "1/3",
+                "2/2"
+            ],
+            "optionsEn": [
+                "1/2",
+                "2",
+                "1/3",
+                "2/2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g026",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/5 × 1/5",
+            "promptEn": "3/5 × 1/5",
+            "options": [
+                "3/25",
+                "4/25",
+                "25/3",
+                "3/26"
+            ],
+            "optionsEn": [
+                "3/25",
+                "4/25",
+                "25/3",
+                "3/26"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3/25",
+            "explanationEn": "Correct answer: 3/25",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g027",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/6 × 1/6",
+            "promptEn": "2/6 × 1/6",
+            "options": [
+                "1/18",
+                "18",
+                "2/18",
+                "1/19"
+            ],
+            "optionsEn": [
+                "1/18",
+                "18",
+                "2/18",
+                "1/19"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/18",
+            "explanationEn": "Correct answer: 1/18",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g028",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1/7 × 5/7",
+            "promptEn": "1/7 × 5/7",
+            "options": [
+                "6/49",
+                "5/50",
+                "49/5",
+                "5/49"
+            ],
+            "optionsEn": [
+                "6/49",
+                "5/50",
+                "49/5",
+                "5/49"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5/49",
+            "explanationEn": "Correct answer: 5/49",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g029",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/5 − 3/5",
+            "promptEn": "4/5 − 3/5",
+            "options": [
+                "2/5",
+                "5",
+                "1/5",
+                "1/6"
+            ],
+            "optionsEn": [
+                "2/5",
+                "5",
+                "1/5",
+                "1/6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/5",
+            "explanationEn": "Correct answer: 1/5",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g030",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/5 − 1/5",
+            "promptEn": "4/5 − 1/5",
+            "options": [
+                "3/6",
+                "3/5",
+                "4/5",
+                "5/3"
+            ],
+            "optionsEn": [
+                "3/6",
+                "3/5",
+                "4/5",
+                "5/3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3/5",
+            "explanationEn": "Correct answer: 3/5",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g031",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7/9 × 1/9",
+            "promptEn": "7/9 × 1/9",
+            "options": [
+                "81/7",
+                "7/82",
+                "8/81",
+                "7/81"
+            ],
+            "optionsEn": [
+                "81/7",
+                "7/82",
+                "8/81",
+                "7/81"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7/81",
+            "explanationEn": "Correct answer: 7/81",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g032",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/3 − 1/3",
+            "promptEn": "2/3 − 1/3",
+            "options": [
+                "1/3",
+                "2/3",
+                "3",
+                "1/4"
+            ],
+            "optionsEn": [
+                "1/3",
+                "2/3",
+                "3",
+                "1/4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/3",
+            "explanationEn": "Correct answer: 1/3",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g033",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1/6 × 1/6",
+            "promptEn": "1/6 × 1/6",
+            "options": [
+                "1/36",
+                "1/37",
+                "36",
+                "2/36"
+            ],
+            "optionsEn": [
+                "1/36",
+                "1/37",
+                "36",
+                "2/36"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/36",
+            "explanationEn": "Correct answer: 1/36",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g034",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/5 − 1/5",
+            "promptEn": "2/5 − 1/5",
+            "options": [
+                "2/5",
+                "1/5",
+                "5",
+                "1/6"
+            ],
+            "optionsEn": [
+                "2/5",
+                "1/5",
+                "5",
+                "1/6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/5",
+            "explanationEn": "Correct answer: 1/5",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g035",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/7 + 1/7",
+            "promptEn": "4/7 + 1/7",
+            "options": [
+                "7/5",
+                "6/7",
+                "5/8",
+                "5/7"
+            ],
+            "optionsEn": [
+                "7/5",
+                "6/7",
+                "5/8",
+                "5/7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5/7",
+            "explanationEn": "Correct answer: 5/7",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g036",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/8 + 4/8",
+            "promptEn": "2/8 + 4/8",
+            "options": [
+                "4/3",
+                "3/4",
+                "3/5",
+                "4/4"
+            ],
+            "optionsEn": [
+                "4/3",
+                "3/4",
+                "3/5",
+                "4/4"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3/4",
+            "explanationEn": "Correct answer: 3/4",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g037",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15/21 සරල කරන්න",
+            "promptEn": "Simplify 15/21",
+            "options": [
+                "7/5",
+                "5/7",
+                "5/8",
+                "6/7"
+            ],
+            "optionsEn": [
+                "7/5",
+                "5/7",
+                "5/8",
+                "6/7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5/7",
+            "explanationEn": "Correct answer: 5/7",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g038",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/8 × 2/8",
+            "promptEn": "4/8 × 2/8",
+            "options": [
+                "1/9",
+                "8",
+                "1/8",
+                "2/8"
+            ],
+            "optionsEn": [
+                "1/9",
+                "8",
+                "1/8",
+                "2/8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/8",
+            "explanationEn": "Correct answer: 1/8",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g039",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8/20 සරල කරන්න",
+            "promptEn": "Simplify 8/20",
+            "options": [
+                "2/6",
+                "5/2",
+                "3/5",
+                "2/5"
+            ],
+            "optionsEn": [
+                "2/6",
+                "5/2",
+                "3/5",
+                "2/5"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2/5",
+            "explanationEn": "Correct answer: 2/5",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g040",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/4 × 1/4",
+            "promptEn": "2/4 × 1/4",
+            "options": [
+                "2/8",
+                "1/9",
+                "8",
+                "1/8"
+            ],
+            "optionsEn": [
+                "2/8",
+                "1/9",
+                "8",
+                "1/8"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/8",
+            "explanationEn": "Correct answer: 1/8",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g041",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/7 − 3/7",
+            "promptEn": "4/7 − 3/7",
+            "options": [
+                "1/8",
+                "1/7",
+                "2/7",
+                "7"
+            ],
+            "optionsEn": [
+                "1/8",
+                "1/7",
+                "2/7",
+                "7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/7",
+            "explanationEn": "Correct answer: 1/7",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g042",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1/3 × 1/3",
+            "promptEn": "1/3 × 1/3",
+            "options": [
+                "1/9",
+                "2/9",
+                "9",
+                "1/10"
+            ],
+            "optionsEn": [
+                "1/9",
+                "2/9",
+                "9",
+                "1/10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/9",
+            "explanationEn": "Correct answer: 1/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g043",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/9 − 2/9",
+            "promptEn": "3/9 − 2/9",
+            "options": [
+                "1/9",
+                "9",
+                "2/9",
+                "1/10"
+            ],
+            "optionsEn": [
+                "1/9",
+                "9",
+                "2/9",
+                "1/10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/9",
+            "explanationEn": "Correct answer: 1/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g044",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/6 − 2/6",
+            "promptEn": "3/6 − 2/6",
+            "options": [
+                "1/6",
+                "1/7",
+                "2/6",
+                "6"
+            ],
+            "optionsEn": [
+                "1/6",
+                "1/7",
+                "2/6",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/6",
+            "explanationEn": "Correct answer: 1/6",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g045",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/9 + 2/9",
+            "promptEn": "2/9 + 2/9",
+            "options": [
+                "4/10",
+                "5/9",
+                "9/4",
+                "4/9"
+            ],
+            "optionsEn": [
+                "4/10",
+                "5/9",
+                "9/4",
+                "4/9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4/9",
+            "explanationEn": "Correct answer: 4/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g046",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/7 × 1/7",
+            "promptEn": "3/7 × 1/7",
+            "options": [
+                "3/49",
+                "3/50",
+                "4/49",
+                "49/3"
+            ],
+            "optionsEn": [
+                "3/49",
+                "3/50",
+                "4/49",
+                "49/3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3/49",
+            "explanationEn": "Correct answer: 3/49",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g047",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/7 + 3/7",
+            "promptEn": "2/7 + 3/7",
+            "options": [
+                "7/5",
+                "6/7",
+                "5/7",
+                "5/8"
+            ],
+            "optionsEn": [
+                "7/5",
+                "6/7",
+                "5/7",
+                "5/8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5/7",
+            "explanationEn": "Correct answer: 5/7",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g048",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/6 − 2/6",
+            "promptEn": "4/6 − 2/6",
+            "options": [
+                "3",
+                "2/3",
+                "1/4",
+                "1/3"
+            ],
+            "optionsEn": [
+                "3",
+                "2/3",
+                "1/4",
+                "1/3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/3",
+            "explanationEn": "Correct answer: 1/3",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g049",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "16/32 සරල කරන්න",
+            "promptEn": "Simplify 16/32",
+            "options": [
+                "1/3",
+                "2/2",
+                "2",
+                "1/2"
+            ],
+            "optionsEn": [
+                "1/3",
+                "2/2",
+                "2",
+                "1/2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g050",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/6 × 3/6",
+            "promptEn": "2/6 × 3/6",
+            "options": [
+                "1/6",
+                "2/6",
+                "1/7",
+                "6"
+            ],
+            "optionsEn": [
+                "1/6",
+                "2/6",
+                "1/7",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/6",
+            "explanationEn": "Correct answer: 1/6",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g051",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12/21 සරල කරන්න",
+            "promptEn": "Simplify 12/21",
+            "options": [
+                "4/8",
+                "5/7",
+                "7/4",
+                "4/7"
+            ],
+            "optionsEn": [
+                "4/8",
+                "5/7",
+                "7/4",
+                "4/7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4/7",
+            "explanationEn": "Correct answer: 4/7",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g052",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/12 සරල කරන්න",
+            "promptEn": "Simplify 4/12",
+            "options": [
+                "1/3",
+                "2/3",
+                "3",
+                "1/4"
+            ],
+            "optionsEn": [
+                "1/3",
+                "2/3",
+                "3",
+                "1/4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/3",
+            "explanationEn": "Correct answer: 1/3",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g053",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/9 + 2/9",
+            "promptEn": "4/9 + 2/9",
+            "options": [
+                "2/3",
+                "3/2",
+                "2/4",
+                "3/3"
+            ],
+            "optionsEn": [
+                "2/3",
+                "3/2",
+                "2/4",
+                "3/3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2/3",
+            "explanationEn": "Correct answer: 2/3",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g054",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5/7 − 2/7",
+            "promptEn": "5/7 − 2/7",
+            "options": [
+                "4/7",
+                "7/3",
+                "3/8",
+                "3/7"
+            ],
+            "optionsEn": [
+                "4/7",
+                "7/3",
+                "3/8",
+                "3/7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3/7",
+            "explanationEn": "Correct answer: 3/7",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g055",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/6 සරල කරන්න",
+            "promptEn": "Simplify 2/6",
+            "options": [
+                "1/3",
+                "3",
+                "2/3",
+                "1/4"
+            ],
+            "optionsEn": [
+                "1/3",
+                "3",
+                "2/3",
+                "1/4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/3",
+            "explanationEn": "Correct answer: 1/3",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g056",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/7 + 2/7",
+            "promptEn": "2/7 + 2/7",
+            "options": [
+                "5/7",
+                "4/8",
+                "7/4",
+                "4/7"
+            ],
+            "optionsEn": [
+                "5/7",
+                "4/8",
+                "7/4",
+                "4/7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4/7",
+            "explanationEn": "Correct answer: 4/7",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g057",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/18 සරල කරන්න",
+            "promptEn": "Simplify 2/18",
+            "options": [
+                "9",
+                "1/10",
+                "1/9",
+                "2/9"
+            ],
+            "optionsEn": [
+                "9",
+                "1/10",
+                "1/9",
+                "2/9"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/9",
+            "explanationEn": "Correct answer: 1/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g058",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/5 + 2/5",
+            "promptEn": "2/5 + 2/5",
+            "options": [
+                "5/5",
+                "4/6",
+                "4/5",
+                "5/4"
+            ],
+            "optionsEn": [
+                "5/5",
+                "4/6",
+                "4/5",
+                "5/4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4/5",
+            "explanationEn": "Correct answer: 4/5",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g059",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "14/18 සරල කරන්න",
+            "promptEn": "Simplify 14/18",
+            "options": [
+                "7/10",
+                "9/7",
+                "8/9",
+                "7/9"
+            ],
+            "optionsEn": [
+                "7/10",
+                "9/7",
+                "8/9",
+                "7/9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7/9",
+            "explanationEn": "Correct answer: 7/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g060",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8/24 සරල කරන්න",
+            "promptEn": "Simplify 8/24",
+            "options": [
+                "1/3",
+                "3",
+                "1/4",
+                "2/3"
+            ],
+            "optionsEn": [
+                "1/3",
+                "3",
+                "1/4",
+                "2/3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/3",
+            "explanationEn": "Correct answer: 1/3",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g061",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/9 × 4/9",
+            "promptEn": "2/9 × 4/9",
+            "options": [
+                "8/82",
+                "81/8",
+                "9/81",
+                "8/81"
+            ],
+            "optionsEn": [
+                "8/82",
+                "81/8",
+                "9/81",
+                "8/81"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8/81",
+            "explanationEn": "Correct answer: 8/81",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g062",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1/9 × 1/9",
+            "promptEn": "1/9 × 1/9",
+            "options": [
+                "2/81",
+                "81",
+                "1/81",
+                "1/82"
+            ],
+            "optionsEn": [
+                "2/81",
+                "81",
+                "1/81",
+                "1/82"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/81",
+            "explanationEn": "Correct answer: 1/81",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g063",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/6 + 2/6",
+            "promptEn": "3/6 + 2/6",
+            "options": [
+                "6/6",
+                "5/7",
+                "5/6",
+                "6/5"
+            ],
+            "optionsEn": [
+                "6/6",
+                "5/7",
+                "5/6",
+                "6/5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5/6",
+            "explanationEn": "Correct answer: 5/6",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g064",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/7 − 1/7",
+            "promptEn": "3/7 − 1/7",
+            "options": [
+                "2/7",
+                "2/8",
+                "7/2",
+                "3/7"
+            ],
+            "optionsEn": [
+                "2/7",
+                "2/8",
+                "7/2",
+                "3/7"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2/7",
+            "explanationEn": "Correct answer: 2/7",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g065",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "21/27 සරල කරන්න",
+            "promptEn": "Simplify 21/27",
+            "options": [
+                "8/9",
+                "7/9",
+                "7/10",
+                "9/7"
+            ],
+            "optionsEn": [
+                "8/9",
+                "7/9",
+                "7/10",
+                "9/7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 7/9",
+            "explanationEn": "Correct answer: 7/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g066",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10/16 සරල කරන්න",
+            "promptEn": "Simplify 10/16",
+            "options": [
+                "5/9",
+                "5/8",
+                "6/8",
+                "8/5"
+            ],
+            "optionsEn": [
+                "5/9",
+                "5/8",
+                "6/8",
+                "8/5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5/8",
+            "explanationEn": "Correct answer: 5/8",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g067",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6/24 සරල කරන්න",
+            "promptEn": "Simplify 6/24",
+            "options": [
+                "2/4",
+                "1/4",
+                "4",
+                "1/5"
+            ],
+            "optionsEn": [
+                "2/4",
+                "1/4",
+                "4",
+                "1/5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/4",
+            "explanationEn": "Correct answer: 1/4",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g068",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/9 සරල කරන්න",
+            "promptEn": "Simplify 3/9",
+            "options": [
+                "3",
+                "2/3",
+                "1/3",
+                "1/4"
+            ],
+            "optionsEn": [
+                "3",
+                "2/3",
+                "1/3",
+                "1/4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/3",
+            "explanationEn": "Correct answer: 1/3",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g069",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/14 සරල කරන්න",
+            "promptEn": "Simplify 2/14",
+            "options": [
+                "1/8",
+                "1/7",
+                "2/7",
+                "7"
+            ],
+            "optionsEn": [
+                "1/8",
+                "1/7",
+                "2/7",
+                "7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/7",
+            "explanationEn": "Correct answer: 1/7",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g070",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8/16 සරල කරන්න",
+            "promptEn": "Simplify 8/16",
+            "options": [
+                "1/3",
+                "2/2",
+                "2",
+                "1/2"
+            ],
+            "optionsEn": [
+                "1/3",
+                "2/2",
+                "2",
+                "1/2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g071",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5/9 − 3/9",
+            "promptEn": "5/9 − 3/9",
+            "options": [
+                "2/9",
+                "9/2",
+                "3/9",
+                "2/10"
+            ],
+            "optionsEn": [
+                "2/9",
+                "9/2",
+                "3/9",
+                "2/10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2/9",
+            "explanationEn": "Correct answer: 2/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g072",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6/7 − 4/7",
+            "promptEn": "6/7 − 4/7",
+            "options": [
+                "3/7",
+                "7/2",
+                "2/7",
+                "2/8"
+            ],
+            "optionsEn": [
+                "3/7",
+                "7/2",
+                "2/7",
+                "2/8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2/7",
+            "explanationEn": "Correct answer: 2/7",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g073",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1/5 × 2/5",
+            "promptEn": "1/5 × 2/5",
+            "options": [
+                "2/26",
+                "2/25",
+                "3/25",
+                "25/2"
+            ],
+            "optionsEn": [
+                "2/26",
+                "2/25",
+                "3/25",
+                "25/2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2/25",
+            "explanationEn": "Correct answer: 2/25",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g074",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/16 සරල කරන්න",
+            "promptEn": "Simplify 4/16",
+            "options": [
+                "4",
+                "1/4",
+                "2/4",
+                "1/5"
+            ],
+            "optionsEn": [
+                "4",
+                "1/4",
+                "2/4",
+                "1/5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/4",
+            "explanationEn": "Correct answer: 1/4",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g075",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/6 − 1/6",
+            "promptEn": "2/6 − 1/6",
+            "options": [
+                "1/6",
+                "1/7",
+                "6",
+                "2/6"
+            ],
+            "optionsEn": [
+                "1/6",
+                "1/7",
+                "6",
+                "2/6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/6",
+            "explanationEn": "Correct answer: 1/6",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g076",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/7 + 2/7",
+            "promptEn": "4/7 + 2/7",
+            "options": [
+                "7/7",
+                "7/6",
+                "6/8",
+                "6/7"
+            ],
+            "optionsEn": [
+                "7/7",
+                "7/6",
+                "6/8",
+                "6/7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6/7",
+            "explanationEn": "Correct answer: 6/7",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g077",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/6 − 1/6",
+            "promptEn": "3/6 − 1/6",
+            "options": [
+                "1/4",
+                "2/3",
+                "1/3",
+                "3"
+            ],
+            "optionsEn": [
+                "1/4",
+                "2/3",
+                "1/3",
+                "3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/3",
+            "explanationEn": "Correct answer: 1/3",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g078",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1/6 + 1/6",
+            "promptEn": "1/6 + 1/6",
+            "options": [
+                "1/4",
+                "1/3",
+                "2/3",
+                "3"
+            ],
+            "optionsEn": [
+                "1/4",
+                "1/3",
+                "2/3",
+                "3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/3",
+            "explanationEn": "Correct answer: 1/3",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g079",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1/8 + 3/8",
+            "promptEn": "1/8 + 3/8",
+            "options": [
+                "2",
+                "2/2",
+                "1/3",
+                "1/2"
+            ],
+            "optionsEn": [
+                "2",
+                "2/2",
+                "1/3",
+                "1/2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g080",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/9 + 1/9",
+            "promptEn": "4/9 + 1/9",
+            "options": [
+                "6/9",
+                "5/10",
+                "9/5",
+                "5/9"
+            ],
+            "optionsEn": [
+                "6/9",
+                "5/10",
+                "9/5",
+                "5/9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5/9",
+            "explanationEn": "Correct answer: 5/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g081",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/10 සරල කරන්න",
+            "promptEn": "Simplify 4/10",
+            "options": [
+                "5/2",
+                "3/5",
+                "2/5",
+                "2/6"
+            ],
+            "optionsEn": [
+                "5/2",
+                "3/5",
+                "2/5",
+                "2/6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2/5",
+            "explanationEn": "Correct answer: 2/5",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g082",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9/21 සරල කරන්න",
+            "promptEn": "Simplify 9/21",
+            "options": [
+                "4/7",
+                "3/8",
+                "3/7",
+                "7/3"
+            ],
+            "optionsEn": [
+                "4/7",
+                "3/8",
+                "3/7",
+                "7/3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3/7",
+            "explanationEn": "Correct answer: 3/7",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g083",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/7 × 3/7",
+            "promptEn": "2/7 × 3/7",
+            "options": [
+                "7/49",
+                "6/50",
+                "49/6",
+                "6/49"
+            ],
+            "optionsEn": [
+                "7/49",
+                "6/50",
+                "49/6",
+                "6/49"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6/49",
+            "explanationEn": "Correct answer: 6/49",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g084",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1/4 + 2/4",
+            "promptEn": "1/4 + 2/4",
+            "options": [
+                "3/5",
+                "4/3",
+                "3/4",
+                "4/4"
+            ],
+            "optionsEn": [
+                "3/5",
+                "4/3",
+                "3/4",
+                "4/4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3/4",
+            "explanationEn": "Correct answer: 3/4",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g085",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/8 − 2/8",
+            "promptEn": "4/8 − 2/8",
+            "options": [
+                "2/4",
+                "1/5",
+                "1/4",
+                "4"
+            ],
+            "optionsEn": [
+                "2/4",
+                "1/5",
+                "1/4",
+                "4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/4",
+            "explanationEn": "Correct answer: 1/4",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g086",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "16/36 සරල කරන්න",
+            "promptEn": "Simplify 16/36",
+            "options": [
+                "9/4",
+                "4/10",
+                "4/9",
+                "5/9"
+            ],
+            "optionsEn": [
+                "9/4",
+                "4/10",
+                "4/9",
+                "5/9"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4/9",
+            "explanationEn": "Correct answer: 4/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g087",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/5 − 2/5",
+            "promptEn": "3/5 − 2/5",
+            "options": [
+                "2/5",
+                "1/5",
+                "5",
+                "1/6"
+            ],
+            "optionsEn": [
+                "2/5",
+                "1/5",
+                "5",
+                "1/6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/5",
+            "explanationEn": "Correct answer: 1/5",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g088",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/9 × 3/9",
+            "promptEn": "2/9 × 3/9",
+            "options": [
+                "2/28",
+                "3/27",
+                "27/2",
+                "2/27"
+            ],
+            "optionsEn": [
+                "2/28",
+                "3/27",
+                "27/2",
+                "2/27"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2/27",
+            "explanationEn": "Correct answer: 2/27",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g089",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1/4 × 2/4",
+            "promptEn": "1/4 × 2/4",
+            "options": [
+                "2/8",
+                "1/9",
+                "1/8",
+                "8"
+            ],
+            "optionsEn": [
+                "2/8",
+                "1/9",
+                "1/8",
+                "8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/8",
+            "explanationEn": "Correct answer: 1/8",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g090",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/9 + 1/9",
+            "promptEn": "2/9 + 1/9",
+            "options": [
+                "1/4",
+                "1/3",
+                "2/3",
+                "3"
+            ],
+            "optionsEn": [
+                "1/4",
+                "1/3",
+                "2/3",
+                "3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/3",
+            "explanationEn": "Correct answer: 1/3",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g091",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/6 + 1/6",
+            "promptEn": "3/6 + 1/6",
+            "options": [
+                "3/2",
+                "2/4",
+                "2/3",
+                "3/3"
+            ],
+            "optionsEn": [
+                "3/2",
+                "2/4",
+                "2/3",
+                "3/3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2/3",
+            "explanationEn": "Correct answer: 2/3",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g092",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6/9 × 2/9",
+            "promptEn": "6/9 × 2/9",
+            "options": [
+                "4/27",
+                "4/28",
+                "5/27",
+                "27/4"
+            ],
+            "optionsEn": [
+                "4/27",
+                "4/28",
+                "5/27",
+                "27/4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4/27",
+            "explanationEn": "Correct answer: 4/27",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g093",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12/32 සරල කරන්න",
+            "promptEn": "Simplify 12/32",
+            "options": [
+                "3/8",
+                "3/9",
+                "8/3",
+                "4/8"
+            ],
+            "optionsEn": [
+                "3/8",
+                "3/9",
+                "8/3",
+                "4/8"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3/8",
+            "explanationEn": "Correct answer: 3/8",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g094",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7/8 − 3/8",
+            "promptEn": "7/8 − 3/8",
+            "options": [
+                "2",
+                "1/2",
+                "2/2",
+                "1/3"
+            ],
+            "optionsEn": [
+                "2",
+                "1/2",
+                "2/2",
+                "1/3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g095",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1/9 × 3/9",
+            "promptEn": "1/9 × 3/9",
+            "options": [
+                "2/27",
+                "1/28",
+                "27",
+                "1/27"
+            ],
+            "optionsEn": [
+                "2/27",
+                "1/28",
+                "27",
+                "1/27"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/27",
+            "explanationEn": "Correct answer: 1/27",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g096",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/6 × 1/6",
+            "promptEn": "4/6 × 1/6",
+            "options": [
+                "9",
+                "1/10",
+                "2/9",
+                "1/9"
+            ],
+            "optionsEn": [
+                "9",
+                "1/10",
+                "2/9",
+                "1/9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/9",
+            "explanationEn": "Correct answer: 1/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g097",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5/7 − 1/7",
+            "promptEn": "5/7 − 1/7",
+            "options": [
+                "4/7",
+                "5/7",
+                "4/8",
+                "7/4"
+            ],
+            "optionsEn": [
+                "4/7",
+                "5/7",
+                "4/8",
+                "7/4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4/7",
+            "explanationEn": "Correct answer: 4/7",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g098",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "24/32 සරල කරන්න",
+            "promptEn": "Simplify 24/32",
+            "options": [
+                "4/4",
+                "3/4",
+                "3/5",
+                "4/3"
+            ],
+            "optionsEn": [
+                "4/4",
+                "3/4",
+                "3/5",
+                "4/3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3/4",
+            "explanationEn": "Correct answer: 3/4",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g099",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6/9 − 2/9",
+            "promptEn": "6/9 − 2/9",
+            "options": [
+                "9/4",
+                "4/10",
+                "5/9",
+                "4/9"
+            ],
+            "optionsEn": [
+                "9/4",
+                "4/10",
+                "5/9",
+                "4/9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4/9",
+            "explanationEn": "Correct answer: 4/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g100",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1/5 + 3/5",
+            "promptEn": "1/5 + 3/5",
+            "options": [
+                "4/6",
+                "5/4",
+                "4/5",
+                "5/5"
+            ],
+            "optionsEn": [
+                "4/6",
+                "5/4",
+                "4/5",
+                "5/5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4/5",
+            "explanationEn": "Correct answer: 4/5",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g101",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1/7 × 2/7",
+            "promptEn": "1/7 × 2/7",
+            "options": [
+                "49/2",
+                "2/50",
+                "3/49",
+                "2/49"
+            ],
+            "optionsEn": [
+                "49/2",
+                "2/50",
+                "3/49",
+                "2/49"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2/49",
+            "explanationEn": "Correct answer: 2/49",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g102",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "16/28 සරල කරන්න",
+            "promptEn": "Simplify 16/28",
+            "options": [
+                "4/7",
+                "4/8",
+                "5/7",
+                "7/4"
+            ],
+            "optionsEn": [
+                "4/7",
+                "4/8",
+                "5/7",
+                "7/4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4/7",
+            "explanationEn": "Correct answer: 4/7",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g103",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5/8 − 2/8",
+            "promptEn": "5/8 − 2/8",
+            "options": [
+                "8/3",
+                "3/8",
+                "3/9",
+                "4/8"
+            ],
+            "optionsEn": [
+                "8/3",
+                "3/8",
+                "3/9",
+                "4/8"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3/8",
+            "explanationEn": "Correct answer: 3/8",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g104",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1/7 × 1/7",
+            "promptEn": "1/7 × 1/7",
+            "options": [
+                "1/49",
+                "2/49",
+                "1/50",
+                "49"
+            ],
+            "optionsEn": [
+                "1/49",
+                "2/49",
+                "1/50",
+                "49"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/49",
+            "explanationEn": "Correct answer: 1/49",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g105",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6/8 + 1/8",
+            "promptEn": "6/8 + 1/8",
+            "options": [
+                "7/8",
+                "7/9",
+                "8/7",
+                "8/8"
+            ],
+            "optionsEn": [
+                "7/8",
+                "7/9",
+                "8/7",
+                "8/8"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7/8",
+            "explanationEn": "Correct answer: 7/8",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g106",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/8 − 1/8",
+            "promptEn": "3/8 − 1/8",
+            "options": [
+                "1/4",
+                "1/5",
+                "4",
+                "2/4"
+            ],
+            "optionsEn": [
+                "1/4",
+                "1/5",
+                "4",
+                "2/4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/4",
+            "explanationEn": "Correct answer: 1/4",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g107",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1/9 + 6/9",
+            "promptEn": "1/9 + 6/9",
+            "options": [
+                "8/9",
+                "9/7",
+                "7/9",
+                "7/10"
+            ],
+            "optionsEn": [
+                "8/9",
+                "9/7",
+                "7/9",
+                "7/10"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 7/9",
+            "explanationEn": "Correct answer: 7/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g108",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/9 + 3/9",
+            "promptEn": "4/9 + 3/9",
+            "options": [
+                "8/9",
+                "9/7",
+                "7/10",
+                "7/9"
+            ],
+            "optionsEn": [
+                "8/9",
+                "9/7",
+                "7/10",
+                "7/9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7/9",
+            "explanationEn": "Correct answer: 7/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g109",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/9 − 1/9",
+            "promptEn": "4/9 − 1/9",
+            "options": [
+                "1/4",
+                "3",
+                "2/3",
+                "1/3"
+            ],
+            "optionsEn": [
+                "1/4",
+                "3",
+                "2/3",
+                "1/3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/3",
+            "explanationEn": "Correct answer: 1/3",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g110",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/9 × 4/9",
+            "promptEn": "4/9 × 4/9",
+            "options": [
+                "17/81",
+                "81/16",
+                "16/82",
+                "16/81"
+            ],
+            "optionsEn": [
+                "17/81",
+                "81/16",
+                "16/82",
+                "16/81"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 16/81",
+            "explanationEn": "Correct answer: 16/81",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g111",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12/28 සරල කරන්න",
+            "promptEn": "Simplify 12/28",
+            "options": [
+                "4/7",
+                "3/7",
+                "7/3",
+                "3/8"
+            ],
+            "optionsEn": [
+                "4/7",
+                "3/7",
+                "7/3",
+                "3/8"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3/7",
+            "explanationEn": "Correct answer: 3/7",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g112",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5/8 + 2/8",
+            "promptEn": "5/8 + 2/8",
+            "options": [
+                "8/8",
+                "8/7",
+                "7/9",
+                "7/8"
+            ],
+            "optionsEn": [
+                "8/8",
+                "8/7",
+                "7/9",
+                "7/8"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7/8",
+            "explanationEn": "Correct answer: 7/8",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g113",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7/9 − 6/9",
+            "promptEn": "7/9 − 6/9",
+            "options": [
+                "1/10",
+                "2/9",
+                "9",
+                "1/9"
+            ],
+            "optionsEn": [
+                "1/10",
+                "2/9",
+                "9",
+                "1/9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/9",
+            "explanationEn": "Correct answer: 1/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g114",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/6 − 1/6",
+            "promptEn": "4/6 − 1/6",
+            "options": [
+                "1/3",
+                "1/2",
+                "2/2",
+                "2"
+            ],
+            "optionsEn": [
+                "1/3",
+                "1/2",
+                "2/2",
+                "2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g115",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8/12 සරල කරන්න",
+            "promptEn": "Simplify 8/12",
+            "options": [
+                "3/3",
+                "3/2",
+                "2/3",
+                "2/4"
+            ],
+            "optionsEn": [
+                "3/3",
+                "3/2",
+                "2/3",
+                "2/4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2/3",
+            "explanationEn": "Correct answer: 2/3",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g116",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6/8 − 5/8",
+            "promptEn": "6/8 − 5/8",
+            "options": [
+                "8",
+                "2/8",
+                "1/8",
+                "1/9"
+            ],
+            "optionsEn": [
+                "8",
+                "2/8",
+                "1/8",
+                "1/9"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/8",
+            "explanationEn": "Correct answer: 1/8",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g117",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/24 සරල කරන්න",
+            "promptEn": "Simplify 4/24",
+            "options": [
+                "2/6",
+                "1/7",
+                "1/6",
+                "6"
+            ],
+            "optionsEn": [
+                "2/6",
+                "1/7",
+                "1/6",
+                "6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/6",
+            "explanationEn": "Correct answer: 1/6",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g118",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6/9 × 1/9",
+            "promptEn": "6/9 × 1/9",
+            "options": [
+                "2/27",
+                "2/28",
+                "27/2",
+                "3/27"
+            ],
+            "optionsEn": [
+                "2/27",
+                "2/28",
+                "27/2",
+                "3/27"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2/27",
+            "explanationEn": "Correct answer: 2/27",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g119",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/5 × 1/5",
+            "promptEn": "2/5 × 1/5",
+            "options": [
+                "2/25",
+                "2/26",
+                "25/2",
+                "3/25"
+            ],
+            "optionsEn": [
+                "2/25",
+                "2/26",
+                "25/2",
+                "3/25"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2/25",
+            "explanationEn": "Correct answer: 2/25",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g120",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/8 සරල කරන්න",
+            "promptEn": "Simplify 2/8",
+            "options": [
+                "2/4",
+                "1/5",
+                "4",
+                "1/4"
+            ],
+            "optionsEn": [
+                "2/4",
+                "1/5",
+                "4",
+                "1/4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/4",
+            "explanationEn": "Correct answer: 1/4",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g121",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/16 සරල කරන්න",
+            "promptEn": "Simplify 2/16",
+            "options": [
+                "1/8",
+                "8",
+                "1/9",
+                "2/8"
+            ],
+            "optionsEn": [
+                "1/8",
+                "8",
+                "1/9",
+                "2/8"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/8",
+            "explanationEn": "Correct answer: 1/8",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g122",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12/24 සරල කරන්න",
+            "promptEn": "Simplify 12/24",
+            "options": [
+                "1/2",
+                "1/3",
+                "2",
+                "2/2"
+            ],
+            "optionsEn": [
+                "1/2",
+                "1/3",
+                "2",
+                "2/2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g123",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6/16 සරල කරන්න",
+            "promptEn": "Simplify 6/16",
+            "options": [
+                "3/8",
+                "8/3",
+                "3/9",
+                "4/8"
+            ],
+            "optionsEn": [
+                "3/8",
+                "8/3",
+                "3/9",
+                "4/8"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3/8",
+            "explanationEn": "Correct answer: 3/8",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g124",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7/9 − 3/9",
+            "promptEn": "7/9 − 3/9",
+            "options": [
+                "5/9",
+                "4/10",
+                "9/4",
+                "4/9"
+            ],
+            "optionsEn": [
+                "5/9",
+                "4/10",
+                "9/4",
+                "4/9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4/9",
+            "explanationEn": "Correct answer: 4/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g125",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "16/24 සරල කරන්න",
+            "promptEn": "Simplify 16/24",
+            "options": [
+                "3/3",
+                "3/2",
+                "2/4",
+                "2/3"
+            ],
+            "optionsEn": [
+                "3/3",
+                "3/2",
+                "2/4",
+                "2/3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2/3",
+            "explanationEn": "Correct answer: 2/3",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g126",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5/7 × 1/7",
+            "promptEn": "5/7 × 1/7",
+            "options": [
+                "5/49",
+                "49/5",
+                "6/49",
+                "5/50"
+            ],
+            "optionsEn": [
+                "5/49",
+                "49/5",
+                "6/49",
+                "5/50"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5/49",
+            "explanationEn": "Correct answer: 5/49",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g127",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "18/24 සරල කරන්න",
+            "promptEn": "Simplify 18/24",
+            "options": [
+                "4/4",
+                "3/4",
+                "4/3",
+                "3/5"
+            ],
+            "optionsEn": [
+                "4/4",
+                "3/4",
+                "4/3",
+                "3/5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3/4",
+            "explanationEn": "Correct answer: 3/4",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g128",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6/12 සරල කරන්න",
+            "promptEn": "Simplify 6/12",
+            "options": [
+                "2/2",
+                "1/2",
+                "1/3",
+                "2"
+            ],
+            "optionsEn": [
+                "2/2",
+                "1/2",
+                "1/3",
+                "2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g129",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6/9 − 1/9",
+            "promptEn": "6/9 − 1/9",
+            "options": [
+                "6/9",
+                "5/10",
+                "5/9",
+                "9/5"
+            ],
+            "optionsEn": [
+                "6/9",
+                "5/10",
+                "5/9",
+                "9/5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5/9",
+            "explanationEn": "Correct answer: 5/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g130",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4/9 + 4/9",
+            "promptEn": "4/9 + 4/9",
+            "options": [
+                "9/9",
+                "8/9",
+                "8/10",
+                "9/8"
+            ],
+            "optionsEn": [
+                "9/9",
+                "8/9",
+                "8/10",
+                "9/8"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8/9",
+            "explanationEn": "Correct answer: 8/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g131",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/6 × 2/6",
+            "promptEn": "3/6 × 2/6",
+            "options": [
+                "6",
+                "1/6",
+                "2/6",
+                "1/7"
+            ],
+            "optionsEn": [
+                "6",
+                "1/6",
+                "2/6",
+                "1/7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/6",
+            "explanationEn": "Correct answer: 1/6",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g132",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1/5 + 2/5",
+            "promptEn": "1/5 + 2/5",
+            "options": [
+                "3/6",
+                "4/5",
+                "3/5",
+                "5/3"
+            ],
+            "optionsEn": [
+                "3/6",
+                "4/5",
+                "3/5",
+                "5/3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3/5",
+            "explanationEn": "Correct answer: 3/5",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g133",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1/6 × 4/6",
+            "promptEn": "1/6 × 4/6",
+            "options": [
+                "2/9",
+                "9",
+                "1/9",
+                "1/10"
+            ],
+            "optionsEn": [
+                "2/9",
+                "9",
+                "1/9",
+                "1/10"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/9",
+            "explanationEn": "Correct answer: 1/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g134",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12/27 සරල කරන්න",
+            "promptEn": "Simplify 12/27",
+            "options": [
+                "4/10",
+                "5/9",
+                "4/9",
+                "9/4"
+            ],
+            "optionsEn": [
+                "4/10",
+                "5/9",
+                "4/9",
+                "9/4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4/9",
+            "explanationEn": "Correct answer: 4/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g135",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6/8 − 1/8",
+            "promptEn": "6/8 − 1/8",
+            "options": [
+                "8/5",
+                "5/8",
+                "5/9",
+                "6/8"
+            ],
+            "optionsEn": [
+                "8/5",
+                "5/8",
+                "5/9",
+                "6/8"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5/8",
+            "explanationEn": "Correct answer: 5/8",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g136",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8/28 සරල කරන්න",
+            "promptEn": "Simplify 8/28",
+            "options": [
+                "3/7",
+                "2/7",
+                "7/2",
+                "2/8"
+            ],
+            "optionsEn": [
+                "3/7",
+                "2/7",
+                "7/2",
+                "2/8"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2/7",
+            "explanationEn": "Correct answer: 2/7",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g137",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6/14 සරල කරන්න",
+            "promptEn": "Simplify 6/14",
+            "options": [
+                "3/7",
+                "4/7",
+                "3/8",
+                "7/3"
+            ],
+            "optionsEn": [
+                "3/7",
+                "4/7",
+                "3/8",
+                "7/3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3/7",
+            "explanationEn": "Correct answer: 3/7",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g138",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10/14 සරල කරන්න",
+            "promptEn": "Simplify 10/14",
+            "options": [
+                "6/7",
+                "5/7",
+                "7/5",
+                "5/8"
+            ],
+            "optionsEn": [
+                "6/7",
+                "5/7",
+                "7/5",
+                "5/8"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5/7",
+            "explanationEn": "Correct answer: 5/7",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g139",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "20/36 සරල කරන්න",
+            "promptEn": "Simplify 20/36",
+            "options": [
+                "9/5",
+                "5/9",
+                "5/10",
+                "6/9"
+            ],
+            "optionsEn": [
+                "9/5",
+                "5/9",
+                "5/10",
+                "6/9"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5/9",
+            "explanationEn": "Correct answer: 5/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g140",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/7 × 2/7",
+            "promptEn": "2/7 × 2/7",
+            "options": [
+                "4/49",
+                "5/49",
+                "4/50",
+                "49/4"
+            ],
+            "optionsEn": [
+                "4/49",
+                "5/49",
+                "4/50",
+                "49/4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4/49",
+            "explanationEn": "Correct answer: 4/49",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g141",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2/7 × 1/7",
+            "promptEn": "2/7 × 1/7",
+            "options": [
+                "2/49",
+                "3/49",
+                "49/2",
+                "2/50"
+            ],
+            "optionsEn": [
+                "2/49",
+                "3/49",
+                "49/2",
+                "2/50"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2/49",
+            "explanationEn": "Correct answer: 2/49",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g142",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5/7 + 1/7",
+            "promptEn": "5/7 + 1/7",
+            "options": [
+                "7/7",
+                "6/8",
+                "6/7",
+                "7/6"
+            ],
+            "optionsEn": [
+                "7/7",
+                "6/8",
+                "6/7",
+                "7/6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6/7",
+            "explanationEn": "Correct answer: 6/7",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g143",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/12 සරල කරන්න",
+            "promptEn": "Simplify 3/12",
+            "options": [
+                "1/4",
+                "4",
+                "1/5",
+                "2/4"
+            ],
+            "optionsEn": [
+                "1/4",
+                "4",
+                "1/5",
+                "2/4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/4",
+            "explanationEn": "Correct answer: 1/4",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g144",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/7 + 2/7",
+            "promptEn": "3/7 + 2/7",
+            "options": [
+                "6/7",
+                "5/7",
+                "7/5",
+                "5/8"
+            ],
+            "optionsEn": [
+                "6/7",
+                "5/7",
+                "7/5",
+                "5/8"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5/7",
+            "explanationEn": "Correct answer: 5/7",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g145",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/27 සරල කරන්න",
+            "promptEn": "Simplify 3/27",
+            "options": [
+                "1/10",
+                "9",
+                "2/9",
+                "1/9"
+            ],
+            "optionsEn": [
+                "1/10",
+                "9",
+                "2/9",
+                "1/9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/9",
+            "explanationEn": "Correct answer: 1/9",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g146",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/8 + 1/8",
+            "promptEn": "3/8 + 1/8",
+            "options": [
+                "2",
+                "2/2",
+                "1/2",
+                "1/3"
+            ],
+            "optionsEn": [
+                "2",
+                "2/2",
+                "1/2",
+                "1/3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Fractions: practice (fractions)"
+        },
+        {
+            "key": "g10-ch03-g147",
+            "generated": true,
+            "topic": "fractions",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/5 + 1/5",
+            "promptEn": "3/5 + 1/5",
+            "options": [
+                "5/5",
+                "5/4",
+                "4/5",
+                "4/6"
+            ],
+            "optionsEn": [
+                "5/5",
+                "5/4",
+                "4/5",
+                "4/6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4/5",
+            "explanationEn": "Correct answer: 4/5",
+            "learningOutcome": "Fractions: practice (fractions)"
+        }
+    ]
 }

@@ -1,267 +1,492 @@
 {
- "number": 23,
- "part": 2,
- "title": "වෘත්තය",
- "titleEn": "Circle",
- "outcomes": [
-  "වෘත්තයකට අසීමිත සමමිති අක්ෂ ඇති බව හඳුනා ගැනීම",
-  "වෘත්තයක ජ්‍යායක් හඳුනා ගැනීම",
-  "වෘත්තයක චාපය, වෘත්ත ඛණ්ඩය හා කේන්ද්‍රික ඛණ්ඩය හඳුනා ගැනීම"
- ],
- "outcomesEn": [
-  "Identify that a circle has infinitely many axes of symmetry",
-  "Identify a chord of a circle",
-  "Identify an arc, a segment and a sector of a circle"
- ],
- "questions": [
-  {
-   "key": "g8-ch23-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "වෘත්තය මත ලක්ෂ්‍ය දෙකක් යා කරන සරල රේඛා ඛණ්ඩය හඳුන්වන්නේ කෙසේද?",
-   "promptEn": "What is a straight line segment joining two points on a circle called?",
-   "options": [
-    "ජ්‍යාය",
-    "අරය",
-    "චාපය",
-    "කේන්ද්‍රික ඛණ්ඩය"
-   ],
-   "optionsEn": [
-    "Chord",
-    "Radius",
-    "Arc",
-    "Sector"
-   ],
-   "correct": 0,
-   "explanation": "වෘත්තය මත ලක්ෂ්‍ය දෙකක් යා කරන රේඛා ඛණ්ඩය ජ්‍යායකි.",
-   "explanationEn": "A segment joining two points on a circle is a chord.",
-   "learningOutcome": "Identify a chord"
-  },
-  {
-   "key": "g8-ch23-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "වෘත්තයේ පරිධියෙන් කොටසක් හඳුන්වන්නේ කෙසේද?",
-   "promptEn": "What is part of the circumference of a circle called?",
-   "options": [
-    "චාපය",
-    "ජ්‍යාය",
-    "විෂ්කම්භය",
-    "අරය"
-   ],
-   "optionsEn": [
-    "Arc",
-    "Chord",
-    "Diameter",
-    "Radius"
-   ],
-   "correct": 0,
-   "explanation": "පරිධියේ කොටසක් චාපයකි.",
-   "explanationEn": "A part of the circumference is an arc.",
-   "learningOutcome": "Identify an arc"
-  },
-  {
-   "key": "g8-ch23-q03",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "අරයන් දෙකක් හා ඒවා අතර චාපයකින් වට වූ ප්‍රදේශය හඳුන්වන්නේ කෙසේද?",
-   "promptEn": "What is the region bounded by two radii and the arc between them called?",
-   "options": [
-    "කේන්ද්‍රික ඛණ්ඩය",
-    "වෘත්ත ඛණ්ඩය",
-    "ජ්‍යාය",
-    "චාපය"
-   ],
-   "optionsEn": [
-    "Sector",
-    "Segment",
-    "Chord",
-    "Arc"
-   ],
-   "correct": 0,
-   "explanation": "අරයන් දෙකකින් හා චාපයකින් වට වූ ප්‍රදේශය කේන්ද්‍රික ඛණ්ඩයකි (පීසා කැබැල්ලක් වැනි).",
-   "explanationEn": "The region between two radii and an arc is a sector, like a pizza slice.",
-   "learningOutcome": "Identify a sector"
-  },
-  {
-   "key": "g8-ch23-q04",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ජ්‍යායක් හා චාපයකින් වට වූ ප්‍රදේශය හඳුන්වන්නේ කෙසේද?",
-   "promptEn": "What is the region bounded by a chord and an arc called?",
-   "options": [
-    "වෘත්ත ඛණ්ඩය",
-    "කේන්ද්‍රික ඛණ්ඩය",
-    "අරය",
-    "විෂ්කම්භය"
-   ],
-   "optionsEn": [
-    "Segment",
-    "Sector",
-    "Radius",
-    "Diameter"
-   ],
-   "correct": 0,
-   "explanation": "ජ්‍යායකින් හා චාපයකින් වට වූ ප්‍රදේශය වෘත්ත ඛණ්ඩයකි.",
-   "explanationEn": "The region between a chord and an arc is a segment.",
-   "learningOutcome": "Identify a segment"
-  },
-  {
-   "key": "g8-ch23-q05",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "වෘත්තයකට ඇති සමමිති අක්ෂ ගණන කීයද?",
-   "promptEn": "How many axes of symmetry does a circle have?",
-   "options": [
-    "අසීමිත ගණනක්",
-    "1",
-    "2",
-    "4"
-   ],
-   "optionsEn": [
-    "Infinitely many",
-    "1",
-    "2",
-    "4"
-   ],
-   "correct": 0,
-   "explanation": "කේන්ද්‍රය හරහා යන ඕනෑම විෂ්කම්භයක් සමමිති අක්ෂයකි.",
-   "explanationEn": "Every diameter through the centre is an axis of symmetry.",
-   "learningOutcome": "Identify the axes of symmetry of a circle"
-  },
-  {
-   "key": "g8-ch23-q06",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "විෂ්කම්භය වෘත්තයක දිගම ජ්‍යායයි.",
-   "promptEn": "The diameter is the longest chord of a circle.",
-   "correct": 0,
-   "explanation": "කේන්ද්‍රය හරහා යන ජ්‍යාය දිගම ජ්‍යායයි.",
-   "explanationEn": "The chord through the centre is the longest.",
-   "learningOutcome": "Identify a chord"
-  },
-  {
-   "key": "g8-ch23-q07",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "අරය වෘත්තයක ජ්‍යායකි.",
-   "promptEn": "A radius is a chord of a circle.",
-   "correct": 1,
-   "explanation": "අරය කේන්ද්‍රයේ සිට වෘත්තයට යයි. ජ්‍යායක කෙළවර දෙකම වෘත්තය මත තිබිය යුතුය.",
-   "explanationEn": "A radius goes from the centre to the circle; both ends of a chord must be on the circle.",
-   "learningOutcome": "Identify a chord"
-  },
-  {
-   "key": "g8-ch23-q08",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "අරය 7 cm වන වෘත්තයක දිගම ජ්‍යායේ දිග කීයද? (cm)",
-   "promptEn": "A circle has radius 7 cm. How long is its longest chord? (cm)",
-   "answer": "14",
-   "explanation": "දිගම ජ්‍යාය විෂ්කම්භයයි: 2 × 7 = 14 cm.",
-   "explanationEn": "The longest chord is the diameter: 2 × 7 = 14 cm.",
-   "learningOutcome": "Identify a chord"
-  },
-  {
-   "key": "g8-ch23-q09",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "කේන්ද්‍රයේ කෝණය 90° වන කේන්ද්‍රික ඛණ්ඩයක් වෘත්තයේ භාගයක් ලෙස කීයද?",
-   "promptEn": "A sector has a 90° angle at the centre. What fraction of the circle is it?",
-   "answer": "1/4",
-   "explanation": "90 ÷ 360 = 1/4.",
-   "explanationEn": "90 ÷ 360 = 1/4.",
-   "learningOutcome": "Identify a sector"
-  },
-  {
-   "key": "g8-ch23-q10",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "වෘත්තයක් සමාන කේන්ද්‍රික ඛණ්ඩ 8 කට බෙදූ විට එක් ඛණ්ඩයක කේන්ද්‍ර කෝණය අංශක කීයද?",
-   "promptEn": "A circle is divided into 8 equal sectors. What is the angle at the centre of each sector, in degrees?",
-   "answer": "45",
-   "explanation": "360 ÷ 8 = 45°.",
-   "explanationEn": "360 ÷ 8 = 45°.",
-   "learningOutcome": "Identify a sector"
-  },
-  {
-   "key": "g8-ch23-q11",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "කේන්ද්‍ර කෝණය 120° වන කේන්ද්‍රික ඛණ්ඩ කීයක් එකතු කළ විට සම්පූර්ණ වෘත්තයක් ලැබේද?",
-   "promptEn": "How many sectors with a 120° centre angle make a full circle?",
-   "answer": "3",
-   "explanation": "360 ÷ 120 = 3.",
-   "explanationEn": "360 ÷ 120 = 3.",
-   "learningOutcome": "Identify a sector"
-  },
-  {
-   "key": "g8-ch23-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "අර්ධ වෘත්තයක් යනු කුමක්ද?",
-   "promptEn": "What is a semicircle?",
-   "options": [
-    "විෂ්කම්භයකින් වෘත්තය බෙදූ විට ලැබෙන කොටසකි",
-    "අරයකින් වට වූ කොටසකි",
-    "කුඩා චාපයකි",
-    "ඕනෑම ජ්‍යායකි"
-   ],
-   "optionsEn": [
-    "Half a circle cut off by a diameter",
-    "A region bounded by one radius",
-    "A small arc",
-    "Any chord"
-   ],
-   "correct": 0,
-   "explanation": "විෂ්කම්භය වෘත්තය සමාන කොටස් දෙකකට (අර්ධ වෘත්ත) බෙදයි.",
-   "explanationEn": "A diameter splits the circle into two equal halves, the semicircles.",
-   "learningOutcome": "Identify parts of a circle"
-  },
-  {
-   "key": "g8-ch23-q13",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "විෂ්කම්භය නොවන ජ්‍යායකින් වෘත්තය අසමාන ඛණ්ඩ දෙකකට බෙදේ.",
-   "promptEn": "A chord that is not a diameter divides a circle into two unequal segments.",
-   "correct": 0,
-   "explanation": "කුඩා (සුළු) ඛණ්ඩයක් හා විශාල (මහා) ඛණ්ඩයක් ලැබේ.",
-   "explanationEn": "It makes a minor and a major segment.",
-   "learningOutcome": "Identify a segment"
-  },
-  {
-   "key": "g8-ch23-q14",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "වෘත්තයක කේන්ද්‍රය වටා ඇති මුළු කෝණය අංශක කීයද?",
-   "promptEn": "What is the total angle around the centre of a circle, in degrees?",
-   "answer": "360",
-   "explanation": "කේන්ද්‍රය වටා සම්පූර්ණ භ්‍රමණය 360°.",
-   "explanationEn": "A full turn around the centre is 360°.",
-   "learningOutcome": "Identify a sector"
-  },
-  {
-   "key": "g8-ch23-q15",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පීසා එකක එක් කැබැල්ලක් වෘත්තයේ කුමන කොටසට උදාහරණයක්ද?",
-   "promptEn": "A slice of pizza is an example of which part of a circle?",
-   "options": [
-    "කේන්ද්‍රික ඛණ්ඩය",
-    "වෘත්ත ඛණ්ඩය",
-    "ජ්‍යාය",
-    "විෂ්කම්භය"
-   ],
-   "optionsEn": [
-    "Sector",
-    "Segment",
-    "Chord",
-    "Diameter"
-   ],
-   "correct": 0,
-   "explanation": "කැබැල්ල අරයන් දෙකකින් හා චාපයකින් වට වේ.",
-   "explanationEn": "The slice is bounded by two radii and an arc.",
-   "learningOutcome": "Identify a sector"
-  }
- ]
+    "number": 23,
+    "part": 2,
+    "title": "වෘත්තය",
+    "titleEn": "Circle",
+    "outcomes": [
+        "වෘත්තයකට අසීමිත සමමිති අක්ෂ ඇති බව හඳුනා ගැනීම",
+        "වෘත්තයක ජ්‍යායක් හඳුනා ගැනීම",
+        "වෘත්තයක චාපය, වෘත්ත ඛණ්ඩය හා කේන්ද්‍රික ඛණ්ඩය හඳුනා ගැනීම"
+    ],
+    "outcomesEn": [
+        "Identify that a circle has infinitely many axes of symmetry",
+        "Identify a chord of a circle",
+        "Identify an arc, a segment and a sector of a circle"
+    ],
+    "questions": [
+        {
+            "key": "g8-ch23-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "වෘත්තය මත ලක්ෂ්‍ය දෙකක් යා කරන සරල රේඛා ඛණ්ඩය හඳුන්වන්නේ කෙසේද?",
+            "promptEn": "What is a straight line segment joining two points on a circle called?",
+            "options": [
+                "ජ්‍යාය",
+                "අරය",
+                "චාපය",
+                "කේන්ද්‍රික ඛණ්ඩය"
+            ],
+            "optionsEn": [
+                "Chord",
+                "Radius",
+                "Arc",
+                "Sector"
+            ],
+            "correct": 0,
+            "explanation": "වෘත්තය මත ලක්ෂ්‍ය දෙකක් යා කරන රේඛා ඛණ්ඩය ජ්‍යායකි.",
+            "explanationEn": "A segment joining two points on a circle is a chord.",
+            "learningOutcome": "Identify a chord"
+        },
+        {
+            "key": "g8-ch23-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "වෘත්තයේ පරිධියෙන් කොටසක් හඳුන්වන්නේ කෙසේද?",
+            "promptEn": "What is part of the circumference of a circle called?",
+            "options": [
+                "චාපය",
+                "ජ්‍යාය",
+                "විෂ්කම්භය",
+                "අරය"
+            ],
+            "optionsEn": [
+                "Arc",
+                "Chord",
+                "Diameter",
+                "Radius"
+            ],
+            "correct": 0,
+            "explanation": "පරිධියේ කොටසක් චාපයකි.",
+            "explanationEn": "A part of the circumference is an arc.",
+            "learningOutcome": "Identify an arc"
+        },
+        {
+            "key": "g8-ch23-q03",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරයන් දෙකක් හා ඒවා අතර චාපයකින් වට වූ ප්‍රදේශය හඳුන්වන්නේ කෙසේද?",
+            "promptEn": "What is the region bounded by two radii and the arc between them called?",
+            "options": [
+                "කේන්ද්‍රික ඛණ්ඩය",
+                "වෘත්ත ඛණ්ඩය",
+                "ජ්‍යාය",
+                "චාපය"
+            ],
+            "optionsEn": [
+                "Sector",
+                "Segment",
+                "Chord",
+                "Arc"
+            ],
+            "correct": 0,
+            "explanation": "අරයන් දෙකකින් හා චාපයකින් වට වූ ප්‍රදේශය කේන්ද්‍රික ඛණ්ඩයකි (පීසා කැබැල්ලක් වැනි).",
+            "explanationEn": "The region between two radii and an arc is a sector, like a pizza slice.",
+            "learningOutcome": "Identify a sector"
+        },
+        {
+            "key": "g8-ch23-q04",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ජ්‍යායක් හා චාපයකින් වට වූ ප්‍රදේශය හඳුන්වන්නේ කෙසේද?",
+            "promptEn": "What is the region bounded by a chord and an arc called?",
+            "options": [
+                "වෘත්ත ඛණ්ඩය",
+                "කේන්ද්‍රික ඛණ්ඩය",
+                "අරය",
+                "විෂ්කම්භය"
+            ],
+            "optionsEn": [
+                "Segment",
+                "Sector",
+                "Radius",
+                "Diameter"
+            ],
+            "correct": 0,
+            "explanation": "ජ්‍යායකින් හා චාපයකින් වට වූ ප්‍රදේශය වෘත්ත ඛණ්ඩයකි.",
+            "explanationEn": "The region between a chord and an arc is a segment.",
+            "learningOutcome": "Identify a segment"
+        },
+        {
+            "key": "g8-ch23-q05",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "වෘත්තයකට ඇති සමමිති අක්ෂ ගණන කීයද?",
+            "promptEn": "How many axes of symmetry does a circle have?",
+            "options": [
+                "අසීමිත ගණනක්",
+                "1",
+                "2",
+                "4"
+            ],
+            "optionsEn": [
+                "Infinitely many",
+                "1",
+                "2",
+                "4"
+            ],
+            "correct": 0,
+            "explanation": "කේන්ද්‍රය හරහා යන ඕනෑම විෂ්කම්භයක් සමමිති අක්ෂයකි.",
+            "explanationEn": "Every diameter through the centre is an axis of symmetry.",
+            "learningOutcome": "Identify the axes of symmetry of a circle"
+        },
+        {
+            "key": "g8-ch23-q06",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "විෂ්කම්භය වෘත්තයක දිගම ජ්‍යායයි.",
+            "promptEn": "The diameter is the longest chord of a circle.",
+            "correct": 0,
+            "explanation": "කේන්ද්‍රය හරහා යන ජ්‍යාය දිගම ජ්‍යායයි.",
+            "explanationEn": "The chord through the centre is the longest.",
+            "learningOutcome": "Identify a chord"
+        },
+        {
+            "key": "g8-ch23-q07",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "අරය වෘත්තයක ජ්‍යායකි.",
+            "promptEn": "A radius is a chord of a circle.",
+            "correct": 1,
+            "explanation": "අරය කේන්ද්‍රයේ සිට වෘත්තයට යයි. ජ්‍යායක කෙළවර දෙකම වෘත්තය මත තිබිය යුතුය.",
+            "explanationEn": "A radius goes from the centre to the circle; both ends of a chord must be on the circle.",
+            "learningOutcome": "Identify a chord"
+        },
+        {
+            "key": "g8-ch23-q08",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "අරය 7 cm වන වෘත්තයක දිගම ජ්‍යායේ දිග කීයද? (cm)",
+            "promptEn": "A circle has radius 7 cm. How long is its longest chord? (cm)",
+            "answer": "14",
+            "explanation": "දිගම ජ්‍යාය විෂ්කම්භයයි: 2 × 7 = 14 cm.",
+            "explanationEn": "The longest chord is the diameter: 2 × 7 = 14 cm.",
+            "learningOutcome": "Identify a chord"
+        },
+        {
+            "key": "g8-ch23-q09",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "කේන්ද්‍රයේ කෝණය 90° වන කේන්ද්‍රික ඛණ්ඩයක් වෘත්තයේ භාගයක් ලෙස කීයද?",
+            "promptEn": "A sector has a 90° angle at the centre. What fraction of the circle is it?",
+            "answer": "1/4",
+            "explanation": "90 ÷ 360 = 1/4.",
+            "explanationEn": "90 ÷ 360 = 1/4.",
+            "learningOutcome": "Identify a sector"
+        },
+        {
+            "key": "g8-ch23-q10",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "වෘත්තයක් සමාන කේන්ද්‍රික ඛණ්ඩ 8 කට බෙදූ විට එක් ඛණ්ඩයක කේන්ද්‍ර කෝණය අංශක කීයද?",
+            "promptEn": "A circle is divided into 8 equal sectors. What is the angle at the centre of each sector, in degrees?",
+            "answer": "45",
+            "explanation": "360 ÷ 8 = 45°.",
+            "explanationEn": "360 ÷ 8 = 45°.",
+            "learningOutcome": "Identify a sector"
+        },
+        {
+            "key": "g8-ch23-q11",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "කේන්ද්‍ර කෝණය 120° වන කේන්ද්‍රික ඛණ්ඩ කීයක් එකතු කළ විට සම්පූර්ණ වෘත්තයක් ලැබේද?",
+            "promptEn": "How many sectors with a 120° centre angle make a full circle?",
+            "answer": "3",
+            "explanation": "360 ÷ 120 = 3.",
+            "explanationEn": "360 ÷ 120 = 3.",
+            "learningOutcome": "Identify a sector"
+        },
+        {
+            "key": "g8-ch23-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "අර්ධ වෘත්තයක් යනු කුමක්ද?",
+            "promptEn": "What is a semicircle?",
+            "options": [
+                "විෂ්කම්භයකින් වෘත්තය බෙදූ විට ලැබෙන කොටසකි",
+                "අරයකින් වට වූ කොටසකි",
+                "කුඩා චාපයකි",
+                "ඕනෑම ජ්‍යායකි"
+            ],
+            "optionsEn": [
+                "Half a circle cut off by a diameter",
+                "A region bounded by one radius",
+                "A small arc",
+                "Any chord"
+            ],
+            "correct": 0,
+            "explanation": "විෂ්කම්භය වෘත්තය සමාන කොටස් දෙකකට (අර්ධ වෘත්ත) බෙදයි.",
+            "explanationEn": "A diameter splits the circle into two equal halves, the semicircles.",
+            "learningOutcome": "Identify parts of a circle"
+        },
+        {
+            "key": "g8-ch23-q13",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "විෂ්කම්භය නොවන ජ්‍යායකින් වෘත්තය අසමාන ඛණ්ඩ දෙකකට බෙදේ.",
+            "promptEn": "A chord that is not a diameter divides a circle into two unequal segments.",
+            "correct": 0,
+            "explanation": "කුඩා (සුළු) ඛණ්ඩයක් හා විශාල (මහා) ඛණ්ඩයක් ලැබේ.",
+            "explanationEn": "It makes a minor and a major segment.",
+            "learningOutcome": "Identify a segment"
+        },
+        {
+            "key": "g8-ch23-q14",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "වෘත්තයක කේන්ද්‍රය වටා ඇති මුළු කෝණය අංශක කීයද?",
+            "promptEn": "What is the total angle around the centre of a circle, in degrees?",
+            "answer": "360",
+            "explanation": "කේන්ද්‍රය වටා සම්පූර්ණ භ්‍රමණය 360°.",
+            "explanationEn": "A full turn around the centre is 360°.",
+            "learningOutcome": "Identify a sector"
+        },
+        {
+            "key": "g8-ch23-q15",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පීසා එකක එක් කැබැල්ලක් වෘත්තයේ කුමන කොටසට උදාහරණයක්ද?",
+            "promptEn": "A slice of pizza is an example of which part of a circle?",
+            "options": [
+                "කේන්ද්‍රික ඛණ්ඩය",
+                "වෘත්ත ඛණ්ඩය",
+                "ජ්‍යාය",
+                "විෂ්කම්භය"
+            ],
+            "optionsEn": [
+                "Sector",
+                "Segment",
+                "Chord",
+                "Diameter"
+            ],
+            "correct": 0,
+            "explanation": "කැබැල්ල අරයන් දෙකකින් හා චාපයකින් වට වේ.",
+            "explanationEn": "The slice is bounded by two radii and an arc.",
+            "learningOutcome": "Identify a sector"
+        },
+        {
+            "key": "g8-ch23-g001",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 26 cm නම් අරය?",
+            "promptEn": "Diameter 26 cm. Radius?",
+            "options": [
+                "11 cm",
+                "14 cm",
+                "13 cm",
+                "16 cm"
+            ],
+            "optionsEn": [
+                "11 cm",
+                "14 cm",
+                "13 cm",
+                "16 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 13 cm",
+            "explanationEn": "Correct answer: 13 cm",
+            "learningOutcome": "Circle: practice (circle)"
+        },
+        {
+            "key": "g8-ch23-g002",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 24 cm නම් අරය?",
+            "promptEn": "Diameter 24 cm. Radius?",
+            "options": [
+                "10 cm",
+                "13 cm",
+                "15 cm",
+                "12 cm"
+            ],
+            "optionsEn": [
+                "10 cm",
+                "13 cm",
+                "15 cm",
+                "12 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 12 cm",
+            "explanationEn": "Correct answer: 12 cm",
+            "learningOutcome": "Circle: practice (circle)"
+        },
+        {
+            "key": "g8-ch23-g003",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කේන්ද්‍රය හරහා යන ජ්‍යාය?",
+            "promptEn": "A chord through the centre is a…",
+            "options": [
+                "චාපය",
+                "ස්පර්ශකය",
+                "අරය",
+                "විෂ්කම්භය"
+            ],
+            "optionsEn": [
+                "arc",
+                "tangent",
+                "radius",
+                "diameter"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: විෂ්කම්භය",
+            "explanationEn": "Correct answer: diameter",
+            "learningOutcome": "Circle: practice (circle)"
+        },
+        {
+            "key": "g8-ch23-g004",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 8 cm නම් අරය?",
+            "promptEn": "Diameter 8 cm. Radius?",
+            "options": [
+                "5 cm",
+                "7 cm",
+                "2 cm",
+                "4 cm"
+            ],
+            "optionsEn": [
+                "5 cm",
+                "7 cm",
+                "2 cm",
+                "4 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4 cm",
+            "explanationEn": "Correct answer: 4 cm",
+            "learningOutcome": "Circle: practice (circle)"
+        },
+        {
+            "key": "g8-ch23-g005",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "වෘත්තයේ දාරයේ කොටසක්?",
+            "promptEn": "Part of the edge of a circle?",
+            "options": [
+                "අරය",
+                "ජ්‍යාය",
+                "චාපය",
+                "කේන්ද්‍රය"
+            ],
+            "optionsEn": [
+                "radius",
+                "chord",
+                "arc",
+                "centre"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: චාපය",
+            "explanationEn": "Correct answer: arc",
+            "learningOutcome": "Circle: practice (circle)"
+        },
+        {
+            "key": "g8-ch23-g006",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 4 cm නම් අරය?",
+            "promptEn": "Diameter 4 cm. Radius?",
+            "options": [
+                "0 cm",
+                "3 cm",
+                "2 cm",
+                "5 cm"
+            ],
+            "optionsEn": [
+                "0 cm",
+                "3 cm",
+                "2 cm",
+                "5 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2 cm",
+            "explanationEn": "Correct answer: 2 cm",
+            "learningOutcome": "Circle: practice (circle)"
+        },
+        {
+            "key": "g8-ch23-g007",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 11 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 11 cm. Diameter?",
+            "options": [
+                "20 cm",
+                "22 cm",
+                "32 cm",
+                "23 cm"
+            ],
+            "optionsEn": [
+                "20 cm",
+                "22 cm",
+                "32 cm",
+                "23 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 22 cm",
+            "explanationEn": "Correct answer: 22 cm",
+            "learningOutcome": "Circle: practice (circle)"
+        },
+        {
+            "key": "g8-ch23-g008",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 2 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 2 cm. Diameter?",
+            "options": [
+                "2 cm",
+                "4 cm",
+                "7 cm",
+                "5 cm"
+            ],
+            "optionsEn": [
+                "2 cm",
+                "4 cm",
+                "7 cm",
+                "5 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4 cm",
+            "explanationEn": "Correct answer: 4 cm",
+            "learningOutcome": "Circle: practice (circle)"
+        },
+        {
+            "key": "g8-ch23-g009",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 13 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 13 cm. Diameter?",
+            "options": [
+                "27 cm",
+                "26 cm",
+                "36 cm",
+                "24 cm"
+            ],
+            "optionsEn": [
+                "27 cm",
+                "26 cm",
+                "36 cm",
+                "24 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 26 cm",
+            "explanationEn": "Correct answer: 26 cm",
+            "learningOutcome": "Circle: practice (circle)"
+        }
+    ]
 }

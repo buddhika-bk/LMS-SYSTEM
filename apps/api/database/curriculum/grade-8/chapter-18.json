@@ -1,233 +1,458 @@
 {
- "number": 18,
- "part": 2,
- "title": "ප්‍රතිශත",
- "titleEn": "Percentages",
- "outcomes": [
-  "භාගයක් ප්‍රතිශතයක් ලෙස හා ප්‍රතිශතයක් භාගයක් ලෙස ප්‍රකාශ කිරීම",
-  "අනුපාත හා ප්‍රතිශත අතර සම්බන්ධය දැන ගැනීම",
-  "දී ඇති ප්‍රමාණයකින් ප්‍රතිශතයක් සෙවීම",
-  "ප්‍රතිශතයක් හා අනුරූප ප්‍රමාණය දී ඇති විට මුළු ප්‍රමාණය සෙවීම"
- ],
- "outcomesEn": [
-  "Express a fraction as a percentage and a percentage as a fraction",
-  "Know the relationship between ratios and percentages",
-  "Calculate a percentage of a given quantity",
-  "Find the total quantity when a percentage and its amount are given"
- ],
- "questions": [
-  {
-   "key": "g8-ch18-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "3/8 ප්‍රතිශතයක් ලෙස කීයද? (සංඛ්‍යාව පමණක්)",
-   "promptEn": "Write 3/8 as a percentage. (Number only)",
-   "answer": "37.5",
-   "explanation": "3/8 × 100 = 37.5%.",
-   "explanationEn": "3/8 × 100 = 37.5%.",
-   "learningOutcome": "Express a fraction as a percentage"
-  },
-  {
-   "key": "g8-ch18-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "40% සරලම භාගයක් ලෙස කුමක්ද?",
-   "promptEn": "Write 40% as a fraction in simplest form.",
-   "options": [
-    "2/5",
-    "4/10",
-    "40/10",
-    "1/4"
-   ],
-   "optionsEn": [
-    "2/5",
-    "4/10",
-    "40/10",
-    "1/4"
-   ],
-   "correct": 0,
-   "explanation": "40/100 = 2/5.",
-   "explanationEn": "40/100 = 2/5.",
-   "learningOutcome": "Express a percentage as a fraction"
-  },
-  {
-   "key": "g8-ch18-q03",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "රුපියල් 800 න් 25% ක් කීයද? (රුපියල්)",
-   "promptEn": "What is 25% of Rs. 800? (rupees)",
-   "answer": "200",
-   "explanation": "800 × 25/100 = 200.",
-   "explanationEn": "800 × 25/100 = 200.",
-   "learningOutcome": "Calculate a percentage of a quantity"
-  },
-  {
-   "key": "g8-ch18-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "450 න් 12% ක් කීයද?",
-   "promptEn": "What is 12% of 450?",
-   "answer": "54",
-   "explanation": "450 × 12/100 = 54.",
-   "explanationEn": "450 × 12/100 = 54.",
-   "learningOutcome": "Calculate a percentage of a quantity"
-  },
-  {
-   "key": "g8-ch18-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සංඛ්‍යාවකින් 20% ක් 30 නම් සංඛ්‍යාව කීයද?",
-   "promptEn": "20% of a number is 30. What is the number?",
-   "answer": "150",
-   "explanation": "1% = 30 ÷ 20 = 1.5. 100% = 150.",
-   "explanationEn": "1% = 30 ÷ 20 = 1.5, so 100% = 150.",
-   "learningOutcome": "Find the total from a percentage"
-  },
-  {
-   "key": "g8-ch18-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "පාසලක සිසුන්ගෙන් 15% ක්, එනම් සිසුන් 90 ක් ක්‍රීඩා සමාජයේ සිටී. පාසලේ මුළු සිසුන් ගණන කීයද?",
-   "promptEn": "15% of a school's students, that is 90 students, are in the sports club. How many students are in the school?",
-   "answer": "600",
-   "explanation": "90 ÷ 15 × 100 = 600.",
-   "explanationEn": "90 ÷ 15 × 100 = 600.",
-   "learningOutcome": "Find the total from a percentage"
-  },
-  {
-   "key": "g8-ch18-q07",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "A : B = 1 : 3 නම් A, මුළු ප්‍රමාණයේ ප්‍රතිශතයක් ලෙස කීයද?",
-   "promptEn": "If A : B = 1 : 3, what percentage of the total is A?",
-   "options": [
-    "25%",
-    "33%",
-    "75%",
-    "30%"
-   ],
-   "optionsEn": [
-    "25%",
-    "33%",
-    "75%",
-    "30%"
-   ],
-   "correct": 0,
-   "explanation": "A = 1/4 = 25%.",
-   "explanationEn": "A = 1/4 = 25%.",
-   "learningOutcome": "Relate ratios and percentages"
-  },
-  {
-   "key": "g8-ch18-q08",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පන්තියක ගැහැනු ළමයින් 60% ක් වේ. පිරිමි : ගැහැනු අනුපාතය කුමක්ද?",
-   "promptEn": "60% of a class are girls. What is the ratio boys : girls?",
-   "options": [
-    "2 : 3",
-    "3 : 2",
-    "3 : 5",
-    "2 : 5"
-   ],
-   "optionsEn": [
-    "2 : 3",
-    "3 : 2",
-    "3 : 5",
-    "2 : 5"
-   ],
-   "correct": 0,
-   "explanation": "පිරිමි 40%, ගැහැනු 60%. 40 : 60 = 2 : 3.",
-   "explanationEn": "Boys are 40% and girls 60%: 40 : 60 = 2 : 3.",
-   "learningOutcome": "Relate ratios and percentages"
-  },
-  {
-   "key": "g8-ch18-q09",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "1/4 = 25% වේ.",
-   "promptEn": "1/4 = 25%.",
-   "correct": 0,
-   "explanation": "1/4 × 100 = 25.",
-   "explanationEn": "1/4 × 100 = 25.",
-   "learningOutcome": "Express a fraction as a percentage"
-  },
-  {
-   "key": "g8-ch18-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "200 න් 10% ක් 2 වේ.",
-   "promptEn": "10% of 200 is 2.",
-   "correct": 1,
-   "explanation": "200 × 10/100 = 20.",
-   "explanationEn": "200 × 10/100 = 20.",
-   "learningOutcome": "Calculate a percentage of a quantity"
-  },
-  {
-   "key": "g8-ch18-q11",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ලකුණු 60 කින් 48 ක් ලැබූ සිසුවෙකුගේ ප්‍රතිශතය කීයද? (සංඛ්‍යාව පමණක්)",
-   "promptEn": "A student scored 48 out of 60. What is the percentage? (Number only)",
-   "answer": "80",
-   "explanation": "48/60 × 100 = 80%.",
-   "explanationEn": "48/60 × 100 = 80%.",
-   "learningOutcome": "Express a fraction as a percentage"
-  },
-  {
-   "key": "g8-ch18-q12",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "රුපියල් 2 500 ක වැටුපකින් 8% ක් ඉතිරි කළේය. ඉතිරි කළ මුදල කීයද? (රුපියල්)",
-   "promptEn": "8% of a Rs. 2 500 wage is saved. How much is saved? (rupees)",
-   "answer": "200",
-   "explanation": "2500 × 8/100 = 200.",
-   "explanationEn": "2500 × 8/100 = 200.",
-   "learningOutcome": "Calculate a percentage of a quantity"
-  },
-  {
-   "key": "g8-ch18-q13",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "සංඛ්‍යාවකින් 35% ක් 70 නම් සංඛ්‍යාවෙන් 50% ක් කීයද?",
-   "promptEn": "35% of a number is 70. What is 50% of the number?",
-   "options": [
-    "100",
-    "200",
-    "35",
-    "140"
-   ],
-   "optionsEn": [
-    "100",
-    "200",
-    "35",
-    "140"
-   ],
-   "correct": 0,
-   "explanation": "සංඛ්‍යාව 200. 50% = 100.",
-   "explanationEn": "The number is 200, so 50% is 100.",
-   "learningOutcome": "Find the total from a percentage"
-  },
-  {
-   "key": "g8-ch18-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "150% = 3/2 වේ.",
-   "promptEn": "150% = 3/2.",
-   "correct": 0,
-   "explanation": "150/100 = 3/2.",
-   "explanationEn": "150/100 = 3/2.",
-   "learningOutcome": "Express a percentage as a fraction"
-  },
-  {
-   "key": "g8-ch18-q15",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "වගාවකින් පැළ 250 කින් 4% ක් මිය ගියේය. ජීවත් වූ පැළ ගණන කීයද?",
-   "promptEn": "4% of 250 plants died. How many plants survived?",
-   "answer": "240",
-   "explanation": "මිය ගිය 10. ජීවත් වූ 250 − 10 = 240.",
-   "explanationEn": "10 died, so 250 − 10 = 240 survived.",
-   "learningOutcome": "Calculate a percentage of a quantity"
-  }
- ]
+    "number": 18,
+    "part": 2,
+    "title": "ප්‍රතිශත",
+    "titleEn": "Percentages",
+    "outcomes": [
+        "භාගයක් ප්‍රතිශතයක් ලෙස හා ප්‍රතිශතයක් භාගයක් ලෙස ප්‍රකාශ කිරීම",
+        "අනුපාත හා ප්‍රතිශත අතර සම්බන්ධය දැන ගැනීම",
+        "දී ඇති ප්‍රමාණයකින් ප්‍රතිශතයක් සෙවීම",
+        "ප්‍රතිශතයක් හා අනුරූප ප්‍රමාණය දී ඇති විට මුළු ප්‍රමාණය සෙවීම"
+    ],
+    "outcomesEn": [
+        "Express a fraction as a percentage and a percentage as a fraction",
+        "Know the relationship between ratios and percentages",
+        "Calculate a percentage of a given quantity",
+        "Find the total quantity when a percentage and its amount are given"
+    ],
+    "questions": [
+        {
+            "key": "g8-ch18-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "3/8 ප්‍රතිශතයක් ලෙස කීයද? (සංඛ්‍යාව පමණක්)",
+            "promptEn": "Write 3/8 as a percentage. (Number only)",
+            "answer": "37.5",
+            "explanation": "3/8 × 100 = 37.5%.",
+            "explanationEn": "3/8 × 100 = 37.5%.",
+            "learningOutcome": "Express a fraction as a percentage"
+        },
+        {
+            "key": "g8-ch18-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "40% සරලම භාගයක් ලෙස කුමක්ද?",
+            "promptEn": "Write 40% as a fraction in simplest form.",
+            "options": [
+                "2/5",
+                "4/10",
+                "40/10",
+                "1/4"
+            ],
+            "optionsEn": [
+                "2/5",
+                "4/10",
+                "40/10",
+                "1/4"
+            ],
+            "correct": 0,
+            "explanation": "40/100 = 2/5.",
+            "explanationEn": "40/100 = 2/5.",
+            "learningOutcome": "Express a percentage as a fraction"
+        },
+        {
+            "key": "g8-ch18-q03",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "රුපියල් 800 න් 25% ක් කීයද? (රුපියල්)",
+            "promptEn": "What is 25% of Rs. 800? (rupees)",
+            "answer": "200",
+            "explanation": "800 × 25/100 = 200.",
+            "explanationEn": "800 × 25/100 = 200.",
+            "learningOutcome": "Calculate a percentage of a quantity"
+        },
+        {
+            "key": "g8-ch18-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "450 න් 12% ක් කීයද?",
+            "promptEn": "What is 12% of 450?",
+            "answer": "54",
+            "explanation": "450 × 12/100 = 54.",
+            "explanationEn": "450 × 12/100 = 54.",
+            "learningOutcome": "Calculate a percentage of a quantity"
+        },
+        {
+            "key": "g8-ch18-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සංඛ්‍යාවකින් 20% ක් 30 නම් සංඛ්‍යාව කීයද?",
+            "promptEn": "20% of a number is 30. What is the number?",
+            "answer": "150",
+            "explanation": "1% = 30 ÷ 20 = 1.5. 100% = 150.",
+            "explanationEn": "1% = 30 ÷ 20 = 1.5, so 100% = 150.",
+            "learningOutcome": "Find the total from a percentage"
+        },
+        {
+            "key": "g8-ch18-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "පාසලක සිසුන්ගෙන් 15% ක්, එනම් සිසුන් 90 ක් ක්‍රීඩා සමාජයේ සිටී. පාසලේ මුළු සිසුන් ගණන කීයද?",
+            "promptEn": "15% of a school's students, that is 90 students, are in the sports club. How many students are in the school?",
+            "answer": "600",
+            "explanation": "90 ÷ 15 × 100 = 600.",
+            "explanationEn": "90 ÷ 15 × 100 = 600.",
+            "learningOutcome": "Find the total from a percentage"
+        },
+        {
+            "key": "g8-ch18-q07",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "A : B = 1 : 3 නම් A, මුළු ප්‍රමාණයේ ප්‍රතිශතයක් ලෙස කීයද?",
+            "promptEn": "If A : B = 1 : 3, what percentage of the total is A?",
+            "options": [
+                "25%",
+                "33%",
+                "75%",
+                "30%"
+            ],
+            "optionsEn": [
+                "25%",
+                "33%",
+                "75%",
+                "30%"
+            ],
+            "correct": 0,
+            "explanation": "A = 1/4 = 25%.",
+            "explanationEn": "A = 1/4 = 25%.",
+            "learningOutcome": "Relate ratios and percentages"
+        },
+        {
+            "key": "g8-ch18-q08",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්තියක ගැහැනු ළමයින් 60% ක් වේ. පිරිමි : ගැහැනු අනුපාතය කුමක්ද?",
+            "promptEn": "60% of a class are girls. What is the ratio boys : girls?",
+            "options": [
+                "2 : 3",
+                "3 : 2",
+                "3 : 5",
+                "2 : 5"
+            ],
+            "optionsEn": [
+                "2 : 3",
+                "3 : 2",
+                "3 : 5",
+                "2 : 5"
+            ],
+            "correct": 0,
+            "explanation": "පිරිමි 40%, ගැහැනු 60%. 40 : 60 = 2 : 3.",
+            "explanationEn": "Boys are 40% and girls 60%: 40 : 60 = 2 : 3.",
+            "learningOutcome": "Relate ratios and percentages"
+        },
+        {
+            "key": "g8-ch18-q09",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "1/4 = 25% වේ.",
+            "promptEn": "1/4 = 25%.",
+            "correct": 0,
+            "explanation": "1/4 × 100 = 25.",
+            "explanationEn": "1/4 × 100 = 25.",
+            "learningOutcome": "Express a fraction as a percentage"
+        },
+        {
+            "key": "g8-ch18-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "200 න් 10% ක් 2 වේ.",
+            "promptEn": "10% of 200 is 2.",
+            "correct": 1,
+            "explanation": "200 × 10/100 = 20.",
+            "explanationEn": "200 × 10/100 = 20.",
+            "learningOutcome": "Calculate a percentage of a quantity"
+        },
+        {
+            "key": "g8-ch18-q11",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ලකුණු 60 කින් 48 ක් ලැබූ සිසුවෙකුගේ ප්‍රතිශතය කීයද? (සංඛ්‍යාව පමණක්)",
+            "promptEn": "A student scored 48 out of 60. What is the percentage? (Number only)",
+            "answer": "80",
+            "explanation": "48/60 × 100 = 80%.",
+            "explanationEn": "48/60 × 100 = 80%.",
+            "learningOutcome": "Express a fraction as a percentage"
+        },
+        {
+            "key": "g8-ch18-q12",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "රුපියල් 2 500 ක වැටුපකින් 8% ක් ඉතිරි කළේය. ඉතිරි කළ මුදල කීයද? (රුපියල්)",
+            "promptEn": "8% of a Rs. 2 500 wage is saved. How much is saved? (rupees)",
+            "answer": "200",
+            "explanation": "2500 × 8/100 = 200.",
+            "explanationEn": "2500 × 8/100 = 200.",
+            "learningOutcome": "Calculate a percentage of a quantity"
+        },
+        {
+            "key": "g8-ch18-q13",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "සංඛ්‍යාවකින් 35% ක් 70 නම් සංඛ්‍යාවෙන් 50% ක් කීයද?",
+            "promptEn": "35% of a number is 70. What is 50% of the number?",
+            "options": [
+                "100",
+                "200",
+                "35",
+                "140"
+            ],
+            "optionsEn": [
+                "100",
+                "200",
+                "35",
+                "140"
+            ],
+            "correct": 0,
+            "explanation": "සංඛ්‍යාව 200. 50% = 100.",
+            "explanationEn": "The number is 200, so 50% is 100.",
+            "learningOutcome": "Find the total from a percentage"
+        },
+        {
+            "key": "g8-ch18-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "150% = 3/2 වේ.",
+            "promptEn": "150% = 3/2.",
+            "correct": 0,
+            "explanation": "150/100 = 3/2.",
+            "explanationEn": "150/100 = 3/2.",
+            "learningOutcome": "Express a percentage as a fraction"
+        },
+        {
+            "key": "g8-ch18-q15",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "වගාවකින් පැළ 250 කින් 4% ක් මිය ගියේය. ජීවත් වූ පැළ ගණන කීයද?",
+            "promptEn": "4% of 250 plants died. How many plants survived?",
+            "answer": "240",
+            "explanation": "මිය ගිය 10. ජීවත් වූ 250 − 10 = 240.",
+            "explanationEn": "10 died, so 250 − 10 = 240 survived.",
+            "learningOutcome": "Calculate a percentage of a quantity"
+        },
+        {
+            "key": "g8-ch18-g001",
+            "generated": true,
+            "topic": "percentage",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/4 = ?%",
+            "promptEn": "3/4 as a percentage",
+            "options": [
+                "85%",
+                "76%",
+                "73%",
+                "75%"
+            ],
+            "optionsEn": [
+                "85%",
+                "76%",
+                "73%",
+                "75%"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 75%",
+            "explanationEn": "Correct answer: 75%",
+            "learningOutcome": "Percentages: practice (percentage)"
+        },
+        {
+            "key": "g8-ch18-g002",
+            "generated": true,
+            "topic": "percentage",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 180 ක් 5% කින් වැඩි කළ විට",
+            "promptEn": "Rs. 180 increased by 5%",
+            "options": [
+                "189",
+                "187",
+                "190",
+                "199"
+            ],
+            "optionsEn": [
+                "189",
+                "187",
+                "190",
+                "199"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 189",
+            "explanationEn": "Correct answer: 189",
+            "learningOutcome": "Percentages: practice (percentage)"
+        },
+        {
+            "key": "g8-ch18-g003",
+            "generated": true,
+            "topic": "percentage",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "320 න් 10%",
+            "promptEn": "10% of 320",
+            "options": [
+                "42",
+                "30",
+                "33",
+                "32"
+            ],
+            "optionsEn": [
+                "42",
+                "30",
+                "33",
+                "32"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 32",
+            "explanationEn": "Correct answer: 32",
+            "learningOutcome": "Percentages: practice (percentage)"
+        },
+        {
+            "key": "g8-ch18-g004",
+            "generated": true,
+            "topic": "percentage",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 120 ක් 12% කින් වැඩි කළ විට",
+            "promptEn": "Rs. 120 increased by 12%",
+            "options": [
+                "132.4",
+                "144.4",
+                "135.4",
+                "134.4"
+            ],
+            "optionsEn": [
+                "132.4",
+                "144.4",
+                "135.4",
+                "134.4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 134.4",
+            "explanationEn": "Correct answer: 134.4",
+            "learningOutcome": "Percentages: practice (percentage)"
+        },
+        {
+            "key": "g8-ch18-g005",
+            "generated": true,
+            "topic": "percentage",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 40 ක් 50% කින් වැඩි කළ විට",
+            "promptEn": "Rs. 40 increased by 50%",
+            "options": [
+                "61",
+                "58",
+                "60",
+                "70"
+            ],
+            "optionsEn": [
+                "61",
+                "58",
+                "60",
+                "70"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 60",
+            "explanationEn": "Correct answer: 60",
+            "learningOutcome": "Percentages: practice (percentage)"
+        },
+        {
+            "key": "g8-ch18-g006",
+            "generated": true,
+            "topic": "percentage",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 340 ක් 15% කින් වැඩි කළ විට",
+            "promptEn": "Rs. 340 increased by 15%",
+            "options": [
+                "389",
+                "401",
+                "391",
+                "392"
+            ],
+            "optionsEn": [
+                "389",
+                "401",
+                "391",
+                "392"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 391",
+            "explanationEn": "Correct answer: 391",
+            "learningOutcome": "Percentages: practice (percentage)"
+        },
+        {
+            "key": "g8-ch18-g007",
+            "generated": true,
+            "topic": "percentage",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "200 න් 20%",
+            "promptEn": "20% of 200",
+            "options": [
+                "38",
+                "40",
+                "41",
+                "50"
+            ],
+            "optionsEn": [
+                "38",
+                "40",
+                "41",
+                "50"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 40",
+            "explanationEn": "Correct answer: 40",
+            "learningOutcome": "Percentages: practice (percentage)"
+        },
+        {
+            "key": "g8-ch18-g008",
+            "generated": true,
+            "topic": "percentage",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 60 ක් 5% කින් වැඩි කළ විට",
+            "promptEn": "Rs. 60 increased by 5%",
+            "options": [
+                "73",
+                "61",
+                "63",
+                "64"
+            ],
+            "optionsEn": [
+                "73",
+                "61",
+                "63",
+                "64"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 63",
+            "explanationEn": "Correct answer: 63",
+            "learningOutcome": "Percentages: practice (percentage)"
+        },
+        {
+            "key": "g8-ch18-g009",
+            "generated": true,
+            "topic": "percentage",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "220 න් 12%",
+            "promptEn": "12% of 220",
+            "options": [
+                "24.4",
+                "26.4",
+                "27.4",
+                "36.4"
+            ],
+            "optionsEn": [
+                "24.4",
+                "26.4",
+                "27.4",
+                "36.4"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 26.4",
+            "explanationEn": "Correct answer: 26.4",
+            "learningOutcome": "Percentages: practice (percentage)"
+        }
+    ]
 }

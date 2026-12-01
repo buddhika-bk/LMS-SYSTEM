@@ -1,227 +1,1502 @@
 {
- "number": 8,
- "part": 1,
- "title": "සමාන්තර රේඛා අතර තල රූපවල වර්ගඵලය",
- "titleEn": "Areas of Plane Figures between Parallel Lines",
- "outcomes": [
-  "එකම පාදය මත හා එකම සමාන්තර රේඛා යුගලය අතර ත්‍රිකෝණ හා සමාන්තරාස්‍රවල වර්ගඵල අතර සම්බන්ධතා"
- ],
- "outcomesEn": [
-  "Use the theorems on areas of triangles and parallelograms on the same base and between the same parallel lines"
- ],
- "questions": [
-  {
-   "key": "g11-ch08-q01",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "එකම පාදය මත හා එකම සමාන්තර රේඛා අතර ඇති සමාන්තරාස්‍ර වර්ගඵලයෙන් සමාන වේ.",
-   "promptEn": "Parallelograms on the same base and between the same parallel lines are equal in area.",
-   "correct": 0,
-   "explanation": "මෙය ප්‍රමේයයකි.",
-   "explanationEn": "This is a theorem.",
-   "learningOutcome": "Use the parallelogram area theorem"
-  },
-  {
-   "key": "g11-ch08-q02",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "එකම පාදය මත හා එකම සමාන්තර රේඛා අතර ඇති ත්‍රිකෝණ වර්ගඵලයෙන් සමාන වේ.",
-   "promptEn": "Triangles on the same base and between the same parallel lines are equal in area.",
-   "correct": 0,
-   "explanation": "පාදය හා උස සමාන ය.",
-   "explanationEn": "They have the same base and height.",
-   "learningOutcome": "Use the triangle area theorem"
-  },
-  {
-   "key": "g11-ch08-q03",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "එකම පාදය මත හා එකම සමාන්තර රේඛා අතර ත්‍රිකෝණයක වර්ගඵලය සමාන්තරාස්‍රයේ වර්ගඵලයට සමාන වේ.",
-   "promptEn": "A triangle on the same base and between the same parallels as a parallelogram has the same area as it.",
-   "correct": 1,
-   "explanation": "ත්‍රිකෝණයේ වර්ගඵලය සමාන්තරාස්‍රයේ අඩකි.",
-   "explanationEn": "The triangle has half the area of the parallelogram.",
-   "learningOutcome": "Relate triangle and parallelogram areas"
-  },
-  {
-   "key": "g11-ch08-q04",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "සමාන්තරාස්‍රයක වර්ගඵලය 40 cm² යි. එම පාදය මත හා එම සමාන්තර රේඛා අතර ත්‍රිකෝණයක වර්ගඵලය කීයද? (cm²)",
-   "promptEn": "A parallelogram has area 40 cm². What is the area of a triangle on the same base and between the same parallels? (cm²)",
-   "answer": "20",
-   "explanation": "40 ÷ 2 = 20.",
-   "explanationEn": "40 ÷ 2 = 20.",
-   "learningOutcome": "Relate triangle and parallelogram areas"
-  },
-  {
-   "key": "g11-ch08-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ABCD සමාන්තරාස්‍රයේ AB = 10 cm හා AB හා DC අතර දුර 6 cm. එහි වර්ගඵලය කීයද? (cm²)",
-   "promptEn": "In parallelogram ABCD, AB = 10 cm and the distance between AB and DC is 6 cm. Find its area. (cm²)",
-   "answer": "60",
-   "explanation": "පාදය × උස = 60.",
-   "explanationEn": "Base × height = 60.",
-   "learningOutcome": "Find the area of a parallelogram"
-  },
-  {
-   "key": "g11-ch08-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ABCD සමාන්තරාස්‍රයේ වර්ගඵලය 60 cm² යි. DC මත P ලක්ෂ්‍යයකි. APB ත්‍රිකෝණයේ වර්ගඵලය කීයද? (cm²)",
-   "promptEn": "Parallelogram ABCD has area 60 cm². P is any point on DC. Find the area of triangle APB. (cm²)",
-   "answer": "30",
-   "explanation": "APB ත්‍රිකෝණය AB මත හා එම සමාන්තර රේඛා අතර.",
-   "explanationEn": "Triangle APB is on AB and between the same parallels.",
-   "learningOutcome": "Relate triangle and parallelogram areas"
-  },
-  {
-   "key": "g11-ch08-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ABCD සමාන්තරාස්‍රයේ වර්ගඵලය 60 cm² හා P යනු DC මත ලක්ෂ්‍යයකි. APD හා BPC ත්‍රිකෝණවල වර්ගඵලවල එකතුව කීයද? (cm²)",
-   "promptEn": "Parallelogram ABCD has area 60 cm² and P is on DC. Find the total area of triangles APD and BPC. (cm²)",
-   "answer": "30",
-   "explanation": "60 − 30 = 30.",
-   "explanationEn": "60 − 30 = 30.",
-   "learningOutcome": "Relate triangle and parallelogram areas"
-  },
-  {
-   "key": "g11-ch08-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ABC ත්‍රිකෝණයේ BC හි මධ්‍ය ලක්ෂ්‍යය D යි. ABC හි වර්ගඵලය 48 cm² නම් ABD හි වර්ගඵලය කීයද? (cm²)",
-   "promptEn": "D is the midpoint of BC in triangle ABC, whose area is 48 cm². Find the area of triangle ABD. (cm²)",
-   "answer": "24",
-   "explanation": "මධ්‍යස්ථය ත්‍රිකෝණය සමාන වර්ගඵල දෙකකට බෙදයි.",
-   "explanationEn": "A median splits a triangle into two equal areas.",
-   "learningOutcome": "Use the triangle area theorem"
-  },
-  {
-   "key": "g11-ch08-q09",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "AB ∥ DC වූ ABCD චතුරස්‍රයේ ABC ත්‍රිකෝණයේ වර්ගඵලය 25 cm² නම් ABD ත්‍රිකෝණයේ වර්ගඵලය කීයද? (cm²)",
-   "promptEn": "In quadrilateral ABCD with AB ∥ DC, triangle ABC has area 25 cm². Find the area of triangle ABD. (cm²)",
-   "answer": "25",
-   "explanation": "එකම පාදය AB මත හා එකම සමාන්තර රේඛා අතර.",
-   "explanationEn": "Same base AB, between the same parallels.",
-   "learningOutcome": "Use the triangle area theorem"
-  },
-  {
-   "key": "g11-ch08-q10",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "සමාන්තරාස්‍රයක වර්ගඵලය සඳහා සූත්‍රය කුමක්ද?",
-   "promptEn": "What is the formula for the area of a parallelogram?",
-   "options": [
-    "පාදය × ලම්බ උස",
-    "½ × පාදය × උස",
-    "පාද දෙකේ ගුණිතය",
-    "පරිමිතිය × උස"
-   ],
-   "optionsEn": [
-    "Base × perpendicular height",
-    "½ × base × height",
-    "Product of two sides",
-    "Perimeter × height"
-   ],
-   "correct": 0,
-   "explanation": "පාදය × ලම්බ උස.",
-   "explanationEn": "Base × perpendicular height.",
-   "learningOutcome": "Find the area of a parallelogram"
-  },
-  {
-   "key": "g11-ch08-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "එකම පාදය මත හා එකම සමාන්තර රේඛා අතර ත්‍රිකෝණයක හා සමාන්තරාස්‍රයක වර්ගඵල අතර අනුපාතය කුමක්ද?",
-   "promptEn": "What is the ratio of the area of a triangle to a parallelogram on the same base and between the same parallels?",
-   "options": [
-    "1 : 2",
-    "1 : 1",
-    "2 : 1",
-    "1 : 3"
-   ],
-   "optionsEn": [
-    "1 : 2",
-    "1 : 1",
-    "2 : 1",
-    "1 : 3"
-   ],
-   "correct": 0,
-   "explanation": "ත්‍රිකෝණය සමාන්තරාස්‍රයේ අඩකි.",
-   "explanationEn": "The triangle is half the parallelogram.",
-   "learningOutcome": "Relate triangle and parallelogram areas"
-  },
-  {
-   "key": "g11-ch08-q12",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "සමාන්තරාස්‍රයක විකර්ණයකින් එය බෙදෙන්නේ කෙසේද?",
-   "promptEn": "How does a diagonal divide a parallelogram?",
-   "options": [
-    "වර්ගඵලයෙන් සමාන ත්‍රිකෝණ දෙකකට",
-    "සමාන නොවන කොටස් දෙකකට",
-    "ත්‍රිකෝණ හතරකට",
-    "සෘජුකෝණාස්‍ර දෙකකට"
-   ],
-   "optionsEn": [
-    "Into two triangles of equal area",
-    "Into two unequal parts",
-    "Into four triangles",
-    "Into two rectangles"
-   ],
-   "correct": 0,
-   "explanation": "ත්‍රිකෝණ දෙක අංගසම වේ.",
-   "explanationEn": "The two triangles are congruent.",
-   "learningOutcome": "Find the area of a parallelogram"
-  },
-  {
-   "key": "g11-ch08-q13",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "ABCD සමාන්තරාස්‍රයේ AB = 12 cm හා AB සිට DC දුර 5 cm. AD = 10 cm නම් AD හා BC අතර දුර කීයද?",
-   "promptEn": "In parallelogram ABCD, AB = 12 cm and the distance from AB to DC is 5 cm. If AD = 10 cm, find the distance between AD and BC.",
-   "options": [
-    "6 cm",
-    "5 cm",
-    "12 cm",
-    "8 cm"
-   ],
-   "optionsEn": [
-    "6 cm",
-    "5 cm",
-    "12 cm",
-    "8 cm"
-   ],
-   "correct": 0,
-   "explanation": "වර්ගඵලය 60 = 10 × h → h = 6.",
-   "explanationEn": "Area 60 = 10 × h, so h = 6.",
-   "learningOutcome": "Find the area of a parallelogram"
-  },
-  {
-   "key": "g11-ch08-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "එකම පාදය මත හා එකම පැත්තේ වර්ගඵලයෙන් සමාන ත්‍රිකෝණ එකම සමාන්තර රේඛා අතර පිහිටයි.",
-   "promptEn": "Triangles of equal area on the same base and on the same side lie between the same parallel lines.",
-   "correct": 0,
-   "explanation": "මෙය ප්‍රමේයයේ විලෝමයයි.",
-   "explanationEn": "This is the converse of the theorem.",
-   "learningOutcome": "Use the converse theorem"
-  },
-  {
-   "key": "g11-ch08-q15",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ත්‍රිකෝණයක වර්ගඵලය 18 cm² හා පාදය 6 cm නම් උස කීයද? (cm)",
-   "promptEn": "A triangle has area 18 cm² and base 6 cm. Find its height. (cm)",
-   "answer": "6",
-   "explanation": "½ × 6 × h = 18 → h = 6.",
-   "explanationEn": "½ × 6 × h = 18, so h = 6.",
-   "learningOutcome": "Use the triangle area theorem"
-  }
- ]
+    "number": 8,
+    "part": 1,
+    "title": "සමාන්තර රේඛා අතර තල රූපවල වර්ගඵලය",
+    "titleEn": "Areas of Plane Figures between Parallel Lines",
+    "outcomes": [
+        "එකම පාදය මත හා එකම සමාන්තර රේඛා යුගලය අතර ත්‍රිකෝණ හා සමාන්තරාස්‍රවල වර්ගඵල අතර සම්බන්ධතා"
+    ],
+    "outcomesEn": [
+        "Use the theorems on areas of triangles and parallelograms on the same base and between the same parallel lines"
+    ],
+    "questions": [
+        {
+            "key": "g11-ch08-q01",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "එකම පාදය මත හා එකම සමාන්තර රේඛා අතර ඇති සමාන්තරාස්‍ර වර්ගඵලයෙන් සමාන වේ.",
+            "promptEn": "Parallelograms on the same base and between the same parallel lines are equal in area.",
+            "correct": 0,
+            "explanation": "මෙය ප්‍රමේයයකි.",
+            "explanationEn": "This is a theorem.",
+            "learningOutcome": "Use the parallelogram area theorem"
+        },
+        {
+            "key": "g11-ch08-q02",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "එකම පාදය මත හා එකම සමාන්තර රේඛා අතර ඇති ත්‍රිකෝණ වර්ගඵලයෙන් සමාන වේ.",
+            "promptEn": "Triangles on the same base and between the same parallel lines are equal in area.",
+            "correct": 0,
+            "explanation": "පාදය හා උස සමාන ය.",
+            "explanationEn": "They have the same base and height.",
+            "learningOutcome": "Use the triangle area theorem"
+        },
+        {
+            "key": "g11-ch08-q03",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "එකම පාදය මත හා එකම සමාන්තර රේඛා අතර ත්‍රිකෝණයක වර්ගඵලය සමාන්තරාස්‍රයේ වර්ගඵලයට සමාන වේ.",
+            "promptEn": "A triangle on the same base and between the same parallels as a parallelogram has the same area as it.",
+            "correct": 1,
+            "explanation": "ත්‍රිකෝණයේ වර්ගඵලය සමාන්තරාස්‍රයේ අඩකි.",
+            "explanationEn": "The triangle has half the area of the parallelogram.",
+            "learningOutcome": "Relate triangle and parallelogram areas"
+        },
+        {
+            "key": "g11-ch08-q04",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "සමාන්තරාස්‍රයක වර්ගඵලය 40 cm² යි. එම පාදය මත හා එම සමාන්තර රේඛා අතර ත්‍රිකෝණයක වර්ගඵලය කීයද? (cm²)",
+            "promptEn": "A parallelogram has area 40 cm². What is the area of a triangle on the same base and between the same parallels? (cm²)",
+            "answer": "20",
+            "explanation": "40 ÷ 2 = 20.",
+            "explanationEn": "40 ÷ 2 = 20.",
+            "learningOutcome": "Relate triangle and parallelogram areas"
+        },
+        {
+            "key": "g11-ch08-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ABCD සමාන්තරාස්‍රයේ AB = 10 cm හා AB හා DC අතර දුර 6 cm. එහි වර්ගඵලය කීයද? (cm²)",
+            "promptEn": "In parallelogram ABCD, AB = 10 cm and the distance between AB and DC is 6 cm. Find its area. (cm²)",
+            "answer": "60",
+            "explanation": "පාදය × උස = 60.",
+            "explanationEn": "Base × height = 60.",
+            "learningOutcome": "Find the area of a parallelogram"
+        },
+        {
+            "key": "g11-ch08-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ABCD සමාන්තරාස්‍රයේ වර්ගඵලය 60 cm² යි. DC මත P ලක්ෂ්‍යයකි. APB ත්‍රිකෝණයේ වර්ගඵලය කීයද? (cm²)",
+            "promptEn": "Parallelogram ABCD has area 60 cm². P is any point on DC. Find the area of triangle APB. (cm²)",
+            "answer": "30",
+            "explanation": "APB ත්‍රිකෝණය AB මත හා එම සමාන්තර රේඛා අතර.",
+            "explanationEn": "Triangle APB is on AB and between the same parallels.",
+            "learningOutcome": "Relate triangle and parallelogram areas"
+        },
+        {
+            "key": "g11-ch08-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ABCD සමාන්තරාස්‍රයේ වර්ගඵලය 60 cm² හා P යනු DC මත ලක්ෂ්‍යයකි. APD හා BPC ත්‍රිකෝණවල වර්ගඵලවල එකතුව කීයද? (cm²)",
+            "promptEn": "Parallelogram ABCD has area 60 cm² and P is on DC. Find the total area of triangles APD and BPC. (cm²)",
+            "answer": "30",
+            "explanation": "60 − 30 = 30.",
+            "explanationEn": "60 − 30 = 30.",
+            "learningOutcome": "Relate triangle and parallelogram areas"
+        },
+        {
+            "key": "g11-ch08-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ABC ත්‍රිකෝණයේ BC හි මධ්‍ය ලක්ෂ්‍යය D යි. ABC හි වර්ගඵලය 48 cm² නම් ABD හි වර්ගඵලය කීයද? (cm²)",
+            "promptEn": "D is the midpoint of BC in triangle ABC, whose area is 48 cm². Find the area of triangle ABD. (cm²)",
+            "answer": "24",
+            "explanation": "මධ්‍යස්ථය ත්‍රිකෝණය සමාන වර්ගඵල දෙකකට බෙදයි.",
+            "explanationEn": "A median splits a triangle into two equal areas.",
+            "learningOutcome": "Use the triangle area theorem"
+        },
+        {
+            "key": "g11-ch08-q09",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "AB ∥ DC වූ ABCD චතුරස්‍රයේ ABC ත්‍රිකෝණයේ වර්ගඵලය 25 cm² නම් ABD ත්‍රිකෝණයේ වර්ගඵලය කීයද? (cm²)",
+            "promptEn": "In quadrilateral ABCD with AB ∥ DC, triangle ABC has area 25 cm². Find the area of triangle ABD. (cm²)",
+            "answer": "25",
+            "explanation": "එකම පාදය AB මත හා එකම සමාන්තර රේඛා අතර.",
+            "explanationEn": "Same base AB, between the same parallels.",
+            "learningOutcome": "Use the triangle area theorem"
+        },
+        {
+            "key": "g11-ch08-q10",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "සමාන්තරාස්‍රයක වර්ගඵලය සඳහා සූත්‍රය කුමක්ද?",
+            "promptEn": "What is the formula for the area of a parallelogram?",
+            "options": [
+                "පාදය × ලම්බ උස",
+                "½ × පාදය × උස",
+                "පාද දෙකේ ගුණිතය",
+                "පරිමිතිය × උස"
+            ],
+            "optionsEn": [
+                "Base × perpendicular height",
+                "½ × base × height",
+                "Product of two sides",
+                "Perimeter × height"
+            ],
+            "correct": 0,
+            "explanation": "පාදය × ලම්බ උස.",
+            "explanationEn": "Base × perpendicular height.",
+            "learningOutcome": "Find the area of a parallelogram"
+        },
+        {
+            "key": "g11-ch08-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදය මත හා එකම සමාන්තර රේඛා අතර ත්‍රිකෝණයක හා සමාන්තරාස්‍රයක වර්ගඵල අතර අනුපාතය කුමක්ද?",
+            "promptEn": "What is the ratio of the area of a triangle to a parallelogram on the same base and between the same parallels?",
+            "options": [
+                "1 : 2",
+                "1 : 1",
+                "2 : 1",
+                "1 : 3"
+            ],
+            "optionsEn": [
+                "1 : 2",
+                "1 : 1",
+                "2 : 1",
+                "1 : 3"
+            ],
+            "correct": 0,
+            "explanation": "ත්‍රිකෝණය සමාන්තරාස්‍රයේ අඩකි.",
+            "explanationEn": "The triangle is half the parallelogram.",
+            "learningOutcome": "Relate triangle and parallelogram areas"
+        },
+        {
+            "key": "g11-ch08-q12",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයක විකර්ණයකින් එය බෙදෙන්නේ කෙසේද?",
+            "promptEn": "How does a diagonal divide a parallelogram?",
+            "options": [
+                "වර්ගඵලයෙන් සමාන ත්‍රිකෝණ දෙකකට",
+                "සමාන නොවන කොටස් දෙකකට",
+                "ත්‍රිකෝණ හතරකට",
+                "සෘජුකෝණාස්‍ර දෙකකට"
+            ],
+            "optionsEn": [
+                "Into two triangles of equal area",
+                "Into two unequal parts",
+                "Into four triangles",
+                "Into two rectangles"
+            ],
+            "correct": 0,
+            "explanation": "ත්‍රිකෝණ දෙක අංගසම වේ.",
+            "explanationEn": "The two triangles are congruent.",
+            "learningOutcome": "Find the area of a parallelogram"
+        },
+        {
+            "key": "g11-ch08-q13",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "ABCD සමාන්තරාස්‍රයේ AB = 12 cm හා AB සිට DC දුර 5 cm. AD = 10 cm නම් AD හා BC අතර දුර කීයද?",
+            "promptEn": "In parallelogram ABCD, AB = 12 cm and the distance from AB to DC is 5 cm. If AD = 10 cm, find the distance between AD and BC.",
+            "options": [
+                "6 cm",
+                "5 cm",
+                "12 cm",
+                "8 cm"
+            ],
+            "optionsEn": [
+                "6 cm",
+                "5 cm",
+                "12 cm",
+                "8 cm"
+            ],
+            "correct": 0,
+            "explanation": "වර්ගඵලය 60 = 10 × h → h = 6.",
+            "explanationEn": "Area 60 = 10 × h, so h = 6.",
+            "learningOutcome": "Find the area of a parallelogram"
+        },
+        {
+            "key": "g11-ch08-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "එකම පාදය මත හා එකම පැත්තේ වර්ගඵලයෙන් සමාන ත්‍රිකෝණ එකම සමාන්තර රේඛා අතර පිහිටයි.",
+            "promptEn": "Triangles of equal area on the same base and on the same side lie between the same parallel lines.",
+            "correct": 0,
+            "explanation": "මෙය ප්‍රමේයයේ විලෝමයයි.",
+            "explanationEn": "This is the converse of the theorem.",
+            "learningOutcome": "Use the converse theorem"
+        },
+        {
+            "key": "g11-ch08-q15",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක වර්ගඵලය 18 cm² හා පාදය 6 cm නම් උස කීයද? (cm)",
+            "promptEn": "A triangle has area 18 cm² and base 6 cm. Find its height. (cm)",
+            "answer": "6",
+            "explanation": "½ × 6 × h = 18 → h = 6.",
+            "explanationEn": "½ × 6 × h = 18, so h = 6.",
+            "learningOutcome": "Use the triangle area theorem"
+        },
+        {
+            "key": "g11-ch08-g001",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 70. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 70. Triangle area?",
+            "options": [
+                "45 cm²",
+                "35 cm²",
+                "33 cm²",
+                "36 cm²"
+            ],
+            "optionsEn": [
+                "45 cm²",
+                "35 cm²",
+                "33 cm²",
+                "36 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 35 cm²",
+            "explanationEn": "Correct answer: 35 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g002",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 52. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 52. Triangle area?",
+            "options": [
+                "27 cm²",
+                "24 cm²",
+                "26 cm²",
+                "36 cm²"
+            ],
+            "optionsEn": [
+                "27 cm²",
+                "24 cm²",
+                "26 cm²",
+                "36 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 26 cm²",
+            "explanationEn": "Correct answer: 26 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g003",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 94. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 94. Triangle area?",
+            "options": [
+                "57 cm²",
+                "48 cm²",
+                "47 cm²",
+                "45 cm²"
+            ],
+            "optionsEn": [
+                "57 cm²",
+                "48 cm²",
+                "47 cm²",
+                "45 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 47 cm²",
+            "explanationEn": "Correct answer: 47 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g004",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 38. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 38. Triangle area?",
+            "options": [
+                "22 cm²",
+                "19 cm²",
+                "20 cm²",
+                "17 cm²"
+            ],
+            "optionsEn": [
+                "22 cm²",
+                "19 cm²",
+                "20 cm²",
+                "17 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 19 cm²",
+            "explanationEn": "Correct answer: 19 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g005",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 40. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 40. Triangle area?",
+            "options": [
+                "18 cm²",
+                "20 cm²",
+                "21 cm²",
+                "30 cm²"
+            ],
+            "optionsEn": [
+                "18 cm²",
+                "20 cm²",
+                "21 cm²",
+                "30 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 20 cm²",
+            "explanationEn": "Correct answer: 20 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g006",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 44. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 44. Triangle area?",
+            "options": [
+                "22 cm²",
+                "20 cm²",
+                "23 cm²",
+                "32 cm²"
+            ],
+            "optionsEn": [
+                "22 cm²",
+                "20 cm²",
+                "23 cm²",
+                "32 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 22 cm²",
+            "explanationEn": "Correct answer: 22 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g007",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 22. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 22. Triangle area?",
+            "options": [
+                "14 cm²",
+                "12 cm²",
+                "11 cm²",
+                "9 cm²"
+            ],
+            "optionsEn": [
+                "14 cm²",
+                "12 cm²",
+                "11 cm²",
+                "9 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 11 cm²",
+            "explanationEn": "Correct answer: 11 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g008",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 76. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 76. Triangle area?",
+            "options": [
+                "38 cm²",
+                "36 cm²",
+                "48 cm²",
+                "39 cm²"
+            ],
+            "optionsEn": [
+                "38 cm²",
+                "36 cm²",
+                "48 cm²",
+                "39 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 38 cm²",
+            "explanationEn": "Correct answer: 38 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g009",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 24. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 24. Triangle area?",
+            "options": [
+                "12 cm²",
+                "10 cm²",
+                "15 cm²",
+                "13 cm²"
+            ],
+            "optionsEn": [
+                "12 cm²",
+                "10 cm²",
+                "15 cm²",
+                "13 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 12 cm²",
+            "explanationEn": "Correct answer: 12 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g010",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 54. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 54. Triangle area?",
+            "options": [
+                "28 cm²",
+                "27 cm²",
+                "25 cm²",
+                "37 cm²"
+            ],
+            "optionsEn": [
+                "28 cm²",
+                "27 cm²",
+                "25 cm²",
+                "37 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 27 cm²",
+            "explanationEn": "Correct answer: 27 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g011",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 66. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 66. Triangle area?",
+            "options": [
+                "31 cm²",
+                "34 cm²",
+                "43 cm²",
+                "33 cm²"
+            ],
+            "optionsEn": [
+                "31 cm²",
+                "34 cm²",
+                "43 cm²",
+                "33 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 33 cm²",
+            "explanationEn": "Correct answer: 33 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g012",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 28. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 28. Triangle area?",
+            "options": [
+                "17 cm²",
+                "15 cm²",
+                "12 cm²",
+                "14 cm²"
+            ],
+            "optionsEn": [
+                "17 cm²",
+                "15 cm²",
+                "12 cm²",
+                "14 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 14 cm²",
+            "explanationEn": "Correct answer: 14 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g013",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 78. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 78. Triangle area?",
+            "options": [
+                "49 cm²",
+                "40 cm²",
+                "39 cm²",
+                "37 cm²"
+            ],
+            "optionsEn": [
+                "49 cm²",
+                "40 cm²",
+                "39 cm²",
+                "37 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 39 cm²",
+            "explanationEn": "Correct answer: 39 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g014",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 68. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 68. Triangle area?",
+            "options": [
+                "44 cm²",
+                "34 cm²",
+                "32 cm²",
+                "35 cm²"
+            ],
+            "optionsEn": [
+                "44 cm²",
+                "34 cm²",
+                "32 cm²",
+                "35 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 34 cm²",
+            "explanationEn": "Correct answer: 34 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g015",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 88. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 88. Triangle area?",
+            "options": [
+                "44 cm²",
+                "54 cm²",
+                "45 cm²",
+                "42 cm²"
+            ],
+            "optionsEn": [
+                "44 cm²",
+                "54 cm²",
+                "45 cm²",
+                "42 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 44 cm²",
+            "explanationEn": "Correct answer: 44 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g016",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 26. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 26. Triangle area?",
+            "options": [
+                "14 cm²",
+                "16 cm²",
+                "11 cm²",
+                "13 cm²"
+            ],
+            "optionsEn": [
+                "14 cm²",
+                "16 cm²",
+                "11 cm²",
+                "13 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 13 cm²",
+            "explanationEn": "Correct answer: 13 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g017",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 64. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 64. Triangle area?",
+            "options": [
+                "42 cm²",
+                "33 cm²",
+                "30 cm²",
+                "32 cm²"
+            ],
+            "optionsEn": [
+                "42 cm²",
+                "33 cm²",
+                "30 cm²",
+                "32 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 32 cm²",
+            "explanationEn": "Correct answer: 32 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g018",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 32. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 32. Triangle area?",
+            "options": [
+                "16 cm²",
+                "14 cm²",
+                "17 cm²",
+                "19 cm²"
+            ],
+            "optionsEn": [
+                "16 cm²",
+                "14 cm²",
+                "17 cm²",
+                "19 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 16 cm²",
+            "explanationEn": "Correct answer: 16 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g019",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 58. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 58. Triangle area?",
+            "options": [
+                "39 cm²",
+                "30 cm²",
+                "29 cm²",
+                "27 cm²"
+            ],
+            "optionsEn": [
+                "39 cm²",
+                "30 cm²",
+                "29 cm²",
+                "27 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 29 cm²",
+            "explanationEn": "Correct answer: 29 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g020",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 62. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 62. Triangle area?",
+            "options": [
+                "32 cm²",
+                "41 cm²",
+                "31 cm²",
+                "29 cm²"
+            ],
+            "optionsEn": [
+                "32 cm²",
+                "41 cm²",
+                "31 cm²",
+                "29 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 31 cm²",
+            "explanationEn": "Correct answer: 31 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g021",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 48. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 48. Triangle area?",
+            "options": [
+                "24 cm²",
+                "34 cm²",
+                "22 cm²",
+                "25 cm²"
+            ],
+            "optionsEn": [
+                "24 cm²",
+                "34 cm²",
+                "22 cm²",
+                "25 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 24 cm²",
+            "explanationEn": "Correct answer: 24 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g022",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 46. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 46. Triangle area?",
+            "options": [
+                "33 cm²",
+                "24 cm²",
+                "23 cm²",
+                "21 cm²"
+            ],
+            "optionsEn": [
+                "33 cm²",
+                "24 cm²",
+                "23 cm²",
+                "21 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 23 cm²",
+            "explanationEn": "Correct answer: 23 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g023",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 116. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 116. Triangle area?",
+            "options": [
+                "56 cm²",
+                "59 cm²",
+                "58 cm²",
+                "68 cm²"
+            ],
+            "optionsEn": [
+                "56 cm²",
+                "59 cm²",
+                "58 cm²",
+                "68 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 58 cm²",
+            "explanationEn": "Correct answer: 58 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g024",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 98. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 98. Triangle area?",
+            "options": [
+                "50 cm²",
+                "47 cm²",
+                "49 cm²",
+                "59 cm²"
+            ],
+            "optionsEn": [
+                "50 cm²",
+                "47 cm²",
+                "49 cm²",
+                "59 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 49 cm²",
+            "explanationEn": "Correct answer: 49 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g025",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 108. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 108. Triangle area?",
+            "options": [
+                "54 cm²",
+                "64 cm²",
+                "55 cm²",
+                "52 cm²"
+            ],
+            "optionsEn": [
+                "54 cm²",
+                "64 cm²",
+                "55 cm²",
+                "52 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 54 cm²",
+            "explanationEn": "Correct answer: 54 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g026",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 104. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 104. Triangle area?",
+            "options": [
+                "53 cm²",
+                "62 cm²",
+                "52 cm²",
+                "50 cm²"
+            ],
+            "optionsEn": [
+                "53 cm²",
+                "62 cm²",
+                "52 cm²",
+                "50 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 52 cm²",
+            "explanationEn": "Correct answer: 52 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g027",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 102. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 102. Triangle area?",
+            "options": [
+                "61 cm²",
+                "49 cm²",
+                "52 cm²",
+                "51 cm²"
+            ],
+            "optionsEn": [
+                "61 cm²",
+                "49 cm²",
+                "52 cm²",
+                "51 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 51 cm²",
+            "explanationEn": "Correct answer: 51 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g028",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 42. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 42. Triangle area?",
+            "options": [
+                "31 cm²",
+                "22 cm²",
+                "19 cm²",
+                "21 cm²"
+            ],
+            "optionsEn": [
+                "31 cm²",
+                "22 cm²",
+                "19 cm²",
+                "21 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 21 cm²",
+            "explanationEn": "Correct answer: 21 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g029",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 84. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 84. Triangle area?",
+            "options": [
+                "42 cm²",
+                "43 cm²",
+                "40 cm²",
+                "52 cm²"
+            ],
+            "optionsEn": [
+                "42 cm²",
+                "43 cm²",
+                "40 cm²",
+                "52 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 42 cm²",
+            "explanationEn": "Correct answer: 42 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g030",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 60. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 60. Triangle area?",
+            "options": [
+                "31 cm²",
+                "40 cm²",
+                "30 cm²",
+                "28 cm²"
+            ],
+            "optionsEn": [
+                "31 cm²",
+                "40 cm²",
+                "30 cm²",
+                "28 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 30 cm²",
+            "explanationEn": "Correct answer: 30 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g031",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 34. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 34. Triangle area?",
+            "options": [
+                "15 cm²",
+                "20 cm²",
+                "17 cm²",
+                "18 cm²"
+            ],
+            "optionsEn": [
+                "15 cm²",
+                "20 cm²",
+                "17 cm²",
+                "18 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 17 cm²",
+            "explanationEn": "Correct answer: 17 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g032",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 114. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 114. Triangle area?",
+            "options": [
+                "57 cm²",
+                "67 cm²",
+                "55 cm²",
+                "58 cm²"
+            ],
+            "optionsEn": [
+                "57 cm²",
+                "67 cm²",
+                "55 cm²",
+                "58 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 57 cm²",
+            "explanationEn": "Correct answer: 57 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g033",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 92. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 92. Triangle area?",
+            "options": [
+                "47 cm²",
+                "46 cm²",
+                "44 cm²",
+                "56 cm²"
+            ],
+            "optionsEn": [
+                "47 cm²",
+                "46 cm²",
+                "44 cm²",
+                "56 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 46 cm²",
+            "explanationEn": "Correct answer: 46 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g034",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 56. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 56. Triangle area?",
+            "options": [
+                "38 cm²",
+                "28 cm²",
+                "29 cm²",
+                "26 cm²"
+            ],
+            "optionsEn": [
+                "38 cm²",
+                "28 cm²",
+                "29 cm²",
+                "26 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 28 cm²",
+            "explanationEn": "Correct answer: 28 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g035",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 118. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 118. Triangle area?",
+            "options": [
+                "60 cm²",
+                "57 cm²",
+                "59 cm²",
+                "69 cm²"
+            ],
+            "optionsEn": [
+                "60 cm²",
+                "57 cm²",
+                "59 cm²",
+                "69 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 59 cm²",
+            "explanationEn": "Correct answer: 59 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g036",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 74. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 74. Triangle area?",
+            "options": [
+                "35 cm²",
+                "37 cm²",
+                "38 cm²",
+                "47 cm²"
+            ],
+            "optionsEn": [
+                "35 cm²",
+                "37 cm²",
+                "38 cm²",
+                "47 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 37 cm²",
+            "explanationEn": "Correct answer: 37 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g037",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 100. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 100. Triangle area?",
+            "options": [
+                "50 cm²",
+                "51 cm²",
+                "48 cm²",
+                "60 cm²"
+            ],
+            "optionsEn": [
+                "50 cm²",
+                "51 cm²",
+                "48 cm²",
+                "60 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 50 cm²",
+            "explanationEn": "Correct answer: 50 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g038",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 90. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 90. Triangle area?",
+            "options": [
+                "45 cm²",
+                "46 cm²",
+                "43 cm²",
+                "55 cm²"
+            ],
+            "optionsEn": [
+                "45 cm²",
+                "46 cm²",
+                "43 cm²",
+                "55 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 45 cm²",
+            "explanationEn": "Correct answer: 45 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g039",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 96. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 96. Triangle area?",
+            "options": [
+                "46 cm²",
+                "48 cm²",
+                "58 cm²",
+                "49 cm²"
+            ],
+            "optionsEn": [
+                "46 cm²",
+                "48 cm²",
+                "58 cm²",
+                "49 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 48 cm²",
+            "explanationEn": "Correct answer: 48 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g040",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 50. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 50. Triangle area?",
+            "options": [
+                "35 cm²",
+                "23 cm²",
+                "25 cm²",
+                "26 cm²"
+            ],
+            "optionsEn": [
+                "35 cm²",
+                "23 cm²",
+                "25 cm²",
+                "26 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 25 cm²",
+            "explanationEn": "Correct answer: 25 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g041",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 72. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 72. Triangle area?",
+            "options": [
+                "34 cm²",
+                "46 cm²",
+                "36 cm²",
+                "37 cm²"
+            ],
+            "optionsEn": [
+                "34 cm²",
+                "46 cm²",
+                "36 cm²",
+                "37 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 36 cm²",
+            "explanationEn": "Correct answer: 36 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g042",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 110. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 110. Triangle area?",
+            "options": [
+                "53 cm²",
+                "65 cm²",
+                "55 cm²",
+                "56 cm²"
+            ],
+            "optionsEn": [
+                "53 cm²",
+                "65 cm²",
+                "55 cm²",
+                "56 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 55 cm²",
+            "explanationEn": "Correct answer: 55 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g043",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 30. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 30. Triangle area?",
+            "options": [
+                "15 cm²",
+                "13 cm²",
+                "18 cm²",
+                "16 cm²"
+            ],
+            "optionsEn": [
+                "15 cm²",
+                "13 cm²",
+                "18 cm²",
+                "16 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 15 cm²",
+            "explanationEn": "Correct answer: 15 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g044",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 20. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 20. Triangle area?",
+            "options": [
+                "11 cm²",
+                "13 cm²",
+                "10 cm²",
+                "8 cm²"
+            ],
+            "optionsEn": [
+                "11 cm²",
+                "13 cm²",
+                "10 cm²",
+                "8 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10 cm²",
+            "explanationEn": "Correct answer: 10 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g045",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 36. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 36. Triangle area?",
+            "options": [
+                "21 cm²",
+                "16 cm²",
+                "19 cm²",
+                "18 cm²"
+            ],
+            "optionsEn": [
+                "21 cm²",
+                "16 cm²",
+                "19 cm²",
+                "18 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 18 cm²",
+            "explanationEn": "Correct answer: 18 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g046",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 120. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 120. Triangle area?",
+            "options": [
+                "58 cm²",
+                "70 cm²",
+                "61 cm²",
+                "60 cm²"
+            ],
+            "optionsEn": [
+                "58 cm²",
+                "70 cm²",
+                "61 cm²",
+                "60 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 60 cm²",
+            "explanationEn": "Correct answer: 60 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g047",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 112. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 112. Triangle area?",
+            "options": [
+                "57 cm²",
+                "54 cm²",
+                "66 cm²",
+                "56 cm²"
+            ],
+            "optionsEn": [
+                "57 cm²",
+                "54 cm²",
+                "66 cm²",
+                "56 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 56 cm²",
+            "explanationEn": "Correct answer: 56 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g048",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 86. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 86. Triangle area?",
+            "options": [
+                "43 cm²",
+                "41 cm²",
+                "44 cm²",
+                "53 cm²"
+            ],
+            "optionsEn": [
+                "43 cm²",
+                "41 cm²",
+                "44 cm²",
+                "53 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 43 cm²",
+            "explanationEn": "Correct answer: 43 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g049",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 106. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 106. Triangle area?",
+            "options": [
+                "54 cm²",
+                "63 cm²",
+                "53 cm²",
+                "51 cm²"
+            ],
+            "optionsEn": [
+                "54 cm²",
+                "63 cm²",
+                "53 cm²",
+                "51 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 53 cm²",
+            "explanationEn": "Correct answer: 53 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g050",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 80. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 80. Triangle area?",
+            "options": [
+                "50 cm²",
+                "41 cm²",
+                "40 cm²",
+                "38 cm²"
+            ],
+            "optionsEn": [
+                "50 cm²",
+                "41 cm²",
+                "40 cm²",
+                "38 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 40 cm²",
+            "explanationEn": "Correct answer: 40 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        },
+        {
+            "key": "g11-ch08-g051",
+            "generated": true,
+            "topic": "areaparallel",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා සමාන්තර අතර සමාන්තරාස්‍රයේ වර්ගඵලය 82. ත්‍රිකෝණය?",
+            "promptEn": "Same base, same parallels: parallelogram area 82. Triangle area?",
+            "options": [
+                "41 cm²",
+                "51 cm²",
+                "39 cm²",
+                "42 cm²"
+            ],
+            "optionsEn": [
+                "41 cm²",
+                "51 cm²",
+                "39 cm²",
+                "42 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 41 cm²",
+            "explanationEn": "Correct answer: 41 cm²",
+            "learningOutcome": "Areas of Plane Figures between Parallel Lines: practice (areaparallel)"
+        }
+    ]
 }

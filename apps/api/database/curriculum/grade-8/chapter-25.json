@@ -1,291 +1,816 @@
 {
- "number": 25,
- "part": 2,
- "title": "සංඛ්‍යා රේඛාව හා කාටීසීය තලය",
- "titleEn": "Number Line and Cartesian Plane",
- "outcomes": [
-  "භාග හා එක් දශමස්ථානයක් ඇති දශම සංඛ්‍යා රේඛාව මත නිරූපණය කිරීම හා සංසන්දනය කිරීම",
-  "එක් නොදන්නාවක් ඇති අසමානතාවක නොදන්නාවට ගත හැකි අගයන් සංඛ්‍යා රේඛාව මත නිරූපණය කිරීම",
-  "x හා y ඛණ්ඩාංක ඇසුරෙන් ඛණ්ඩාංක තලයේ ලක්ෂ්‍ය හඳුනා ගැනීම හා අක්ෂයකට සමාන්තර රේඛාවක ලක්ෂ්‍යවල ඛණ්ඩාංකවල ස්වභාවය හඳුනා ගැනීම"
- ],
- "outcomesEn": [
-  "Represent and compare fractions and one-place decimals on a number line",
-  "Represent on a number line the values the unknown in an inequality can take",
-  "Identify points by coordinates and the coordinates of points on a line parallel to an axis"
- ],
- "questions": [
-  {
-   "key": "g8-ch25-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "සංඛ්‍යා රේඛාවේ 0 හා 1 අතර මැද ඇති සංඛ්‍යාව කුමක්ද?",
-   "promptEn": "Which number is halfway between 0 and 1 on a number line?",
-   "options": [
-    "0.5",
-    "0.1",
-    "1.5",
-    "0.25"
-   ],
-   "optionsEn": [
-    "0.5",
-    "0.1",
-    "1.5",
-    "0.25"
-   ],
-   "correct": 0,
-   "explanation": "0 හා 1 අතර මැද 1/2 = 0.5.",
-   "explanationEn": "Halfway between 0 and 1 is 1/2 = 0.5.",
-   "learningOutcome": "Represent decimals on a number line"
-  },
-  {
-   "key": "g8-ch25-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "සංඛ්‍යා රේඛාවේ −1.5 පිහිටන්නේ කොහේද?",
-   "promptEn": "Where is −1.5 on a number line?",
-   "options": [
-    "−1 හා −2 අතර මැද",
-    "1 හා 2 අතර",
-    "0 හා −1 අතර",
-    "−2 ට වමින්"
-   ],
-   "optionsEn": [
-    "Halfway between −1 and −2",
-    "Between 1 and 2",
-    "Between 0 and −1",
-    "Left of −2"
-   ],
-   "correct": 0,
-   "explanation": "−1.5 යනු −1 හා −2 අතර මැද ලක්ෂ්‍යයයි.",
-   "explanationEn": "−1.5 is halfway between −1 and −2.",
-   "learningOutcome": "Represent decimals on a number line"
-  },
-  {
-   "key": "g8-ch25-q03",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "x > 2 අසමානතාව සංඛ්‍යා රේඛාවේ නිරූපණය කරන්නේ කෙසේද?",
-   "promptEn": "How is x > 2 shown on a number line?",
-   "options": [
-    "2 මත හිස් රවුමක් හා දකුණට ඊතලයක්",
-    "2 මත කළු රවුමක් හා වමට ඊතලයක්",
-    "2 මත කළු රවුමක් පමණි",
-    "2 මත හිස් රවුමක් හා වමට ඊතලයක්"
-   ],
-   "optionsEn": [
-    "An open circle at 2 with an arrow to the right",
-    "A filled circle at 2 with an arrow to the left",
-    "Only a filled circle at 2",
-    "An open circle at 2 with an arrow to the left"
-   ],
-   "correct": 0,
-   "explanation": "2 අගය ඇතුළත් නොවන නිසා හිස් රවුමක්, 2 ට වඩා විශාල අගයන් දකුණට.",
-   "explanationEn": "2 itself is not included (open circle), and larger values lie to the right.",
-   "learningOutcome": "Represent inequalities on a number line"
-  },
-  {
-   "key": "g8-ch25-q04",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "x ≤ −1 අසමානතාව සංඛ්‍යා රේඛාවේ නිරූපණය කරන්නේ කෙසේද?",
-   "promptEn": "How is x ≤ −1 shown on a number line?",
-   "options": [
-    "−1 මත කළු රවුමක් හා වමට ඊතලයක්",
-    "−1 මත හිස් රවුමක් හා වමට ඊතලයක්",
-    "−1 මත කළු රවුමක් හා දකුණට ඊතලයක්",
-    "−1 මත හිස් රවුමක් හා දකුණට ඊතලයක්"
-   ],
-   "optionsEn": [
-    "A filled circle at −1 with an arrow to the left",
-    "An open circle at −1 with an arrow to the left",
-    "A filled circle at −1 with an arrow to the right",
-    "An open circle at −1 with an arrow to the right"
-   ],
-   "correct": 0,
-   "explanation": "−1 ඇතුළත් නිසා කළු රවුමක්, කුඩා අගයන් වමට.",
-   "explanationEn": "−1 is included (filled circle), and smaller values lie to the left.",
-   "learningOutcome": "Represent inequalities on a number line"
-  },
-  {
-   "key": "g8-ch25-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "x < 4 වන ධන පූර්ණ සංඛ්‍යා (1 සිට) කීයක් තිබේද?",
-   "promptEn": "How many positive whole numbers (from 1) satisfy x < 4?",
-   "answer": "3",
-   "explanation": "1, 2, 3 → 3.",
-   "explanationEn": "1, 2 and 3: 3 numbers.",
-   "learningOutcome": "Represent inequalities on a number line"
-  },
-  {
-   "key": "g8-ch25-q06",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "3/4 හා 0.7 අතරින් විශාල අගය කුමක්ද?",
-   "promptEn": "Which is greater, 3/4 or 0.7?",
-   "options": [
-    "3/4",
-    "0.7",
-    "දෙකම සමානයි",
-    "සැසඳිය නොහැක"
-   ],
-   "optionsEn": [
-    "3/4",
-    "0.7",
-    "They are equal",
-    "They cannot be compared"
-   ],
-   "correct": 0,
-   "explanation": "3/4 = 0.75 > 0.7.",
-   "explanationEn": "3/4 = 0.75 > 0.7.",
-   "learningOutcome": "Compare fractions and decimals on a number line"
-  },
-  {
-   "key": "g8-ch25-q07",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "(3, 0) ලක්ෂ්‍යය පිහිටන්නේ කොහේද?",
-   "promptEn": "Where does the point (3, 0) lie?",
-   "options": [
-    "x අක්ෂය මත",
-    "y අක්ෂය මත",
-    "මූල ලක්ෂ්‍යයේ",
-    "පළමු චතුර්ථකයේ ඇතුළත"
-   ],
-   "optionsEn": [
-    "On the x-axis",
-    "On the y-axis",
-    "At the origin",
-    "Inside the first quadrant"
-   ],
-   "correct": 0,
-   "explanation": "y ඛණ්ඩාංකය 0 නිසා x අක්ෂය මත.",
-   "explanationEn": "Its y-coordinate is 0, so it is on the x-axis.",
-   "learningOutcome": "Identify points on the coordinate plane"
-  },
-  {
-   "key": "g8-ch25-q08",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "(−2, 3) ලක්ෂ්‍යය කාටීසීය තලයේ කුමන චතුර්ථකයේද?",
-   "promptEn": "In which quadrant is the point (−2, 3)?",
-   "options": [
-    "දෙවන",
-    "පළමු",
-    "තුන්වන",
-    "හතරවන"
-   ],
-   "optionsEn": [
-    "Second",
-    "First",
-    "Third",
-    "Fourth"
-   ],
-   "correct": 0,
-   "explanation": "x සෘණ, y ධන → දෙවන චතුර්ථකය.",
-   "explanationEn": "x negative and y positive: the second quadrant.",
-   "learningOutcome": "Identify points on the coordinate plane"
-  },
-  {
-   "key": "g8-ch25-q09",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "(1, 4), (−3, 4), (5, 4) ලක්ෂ්‍ය සියල්ල පිහිටන රේඛාව ගැන නිවැරදි වන්නේ කුමක්ද?",
-   "promptEn": "The points (1, 4), (−3, 4) and (5, 4) lie on a line. Which is true?",
-   "options": [
-    "එය x අක්ෂයට සමාන්තරයි (y = 4)",
-    "එය y අක්ෂයට සමාන්තරයි",
-    "එය මූල ලක්ෂ්‍යය හරහා යයි",
-    "එය x අක්ෂයයි"
-   ],
-   "optionsEn": [
-    "It is parallel to the x-axis (y = 4)",
-    "It is parallel to the y-axis",
-    "It passes through the origin",
-    "It is the x-axis"
-   ],
-   "correct": 0,
-   "explanation": "සියලු ලක්ෂ්‍යවල y = 4 නිසා රේඛාව x අක්ෂයට සමාන්තරයි.",
-   "explanationEn": "All points have y = 4, so the line is parallel to the x-axis.",
-   "learningOutcome": "Identify lines parallel to an axis"
-  },
-  {
-   "key": "g8-ch25-q10",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "y අක්ෂයට සමාන්තර රේඛාවක ඇති සියලු ලක්ෂ්‍යවල x ඛණ්ඩාංකය සමාන වේ.",
-   "promptEn": "All points on a line parallel to the y-axis have the same x-coordinate.",
-   "correct": 0,
-   "explanation": "උදා: x = 2 රේඛාව මත (2, 0), (2, 5), (2, −3).",
-   "explanationEn": "For example, on x = 2: (2, 0), (2, 5), (2, −3).",
-   "learningOutcome": "Identify lines parallel to an axis"
-  },
-  {
-   "key": "g8-ch25-q11",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "(−4, −1) ලක්ෂ්‍යය පළමු චතුර්ථකයේ පිහිටයි.",
-   "promptEn": "The point (−4, −1) is in the first quadrant.",
-   "correct": 1,
-   "explanation": "x හා y දෙකම සෘණ නිසා තුන්වන චතුර්ථකයේ ය.",
-   "explanationEn": "Both coordinates are negative, so it is in the third quadrant.",
-   "learningOutcome": "Identify points on the coordinate plane"
-  },
-  {
-   "key": "g8-ch25-q12",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "(−3, 2) හා (4, 2) ලක්ෂ්‍ය අතර දුර ඒකක කීයද?",
-   "promptEn": "How many units apart are (−3, 2) and (4, 2)?",
-   "answer": "7",
-   "explanation": "4 − (−3) = 7.",
-   "explanationEn": "4 − (−3) = 7.",
-   "learningOutcome": "Use coordinates"
-  },
-  {
-   "key": "g8-ch25-q13",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "−2 < x ≤ 3 වන නිඛිල කීයක් තිබේද?",
-   "promptEn": "How many integers satisfy −2 < x ≤ 3?",
-   "answer": "5",
-   "explanation": "−1, 0, 1, 2, 3 → 5.",
-   "explanationEn": "−1, 0, 1, 2 and 3: 5 integers.",
-   "learningOutcome": "Represent inequalities on a number line"
-  },
-  {
-   "key": "g8-ch25-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "2/5 = 0.4 නිසා සංඛ්‍යා රේඛාවේ ඒවා එකම ලක්ෂ්‍යයයි.",
-   "promptEn": "Since 2/5 = 0.4, they are the same point on a number line.",
-   "correct": 0,
-   "explanation": "සමාන අගයන් එකම ලක්ෂ්‍යයෙන් නිරූපණය වේ.",
-   "explanationEn": "Equal values are shown by the same point.",
-   "learningOutcome": "Compare fractions and decimals on a number line"
-  },
-  {
-   "key": "g8-ch25-q15",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "x = −1 රේඛාව කුමන අක්ෂයට සමාන්තරද?",
-   "promptEn": "The line x = −1 is parallel to which axis?",
-   "options": [
-    "y අක්ෂය",
-    "x අක්ෂය",
-    "දෙකටම",
-    "කිසිවකට නැත"
-   ],
-   "optionsEn": [
-    "The y-axis",
-    "The x-axis",
-    "Both",
-    "Neither"
-   ],
-   "correct": 0,
-   "explanation": "x = −1 සිරස් රේඛාවක් නිසා y අක්ෂයට සමාන්තරයි.",
-   "explanationEn": "x = −1 is a vertical line, parallel to the y-axis.",
-   "learningOutcome": "Identify lines parallel to an axis"
-  }
- ]
+    "number": 25,
+    "part": 2,
+    "title": "සංඛ්‍යා රේඛාව හා කාටීසීය තලය",
+    "titleEn": "Number Line and Cartesian Plane",
+    "outcomes": [
+        "භාග හා එක් දශමස්ථානයක් ඇති දශම සංඛ්‍යා රේඛාව මත නිරූපණය කිරීම හා සංසන්දනය කිරීම",
+        "එක් නොදන්නාවක් ඇති අසමානතාවක නොදන්නාවට ගත හැකි අගයන් සංඛ්‍යා රේඛාව මත නිරූපණය කිරීම",
+        "x හා y ඛණ්ඩාංක ඇසුරෙන් ඛණ්ඩාංක තලයේ ලක්ෂ්‍ය හඳුනා ගැනීම හා අක්ෂයකට සමාන්තර රේඛාවක ලක්ෂ්‍යවල ඛණ්ඩාංකවල ස්වභාවය හඳුනා ගැනීම"
+    ],
+    "outcomesEn": [
+        "Represent and compare fractions and one-place decimals on a number line",
+        "Represent on a number line the values the unknown in an inequality can take",
+        "Identify points by coordinates and the coordinates of points on a line parallel to an axis"
+    ],
+    "questions": [
+        {
+            "key": "g8-ch25-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "සංඛ්‍යා රේඛාවේ 0 හා 1 අතර මැද ඇති සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "Which number is halfway between 0 and 1 on a number line?",
+            "options": [
+                "0.5",
+                "0.1",
+                "1.5",
+                "0.25"
+            ],
+            "optionsEn": [
+                "0.5",
+                "0.1",
+                "1.5",
+                "0.25"
+            ],
+            "correct": 0,
+            "explanation": "0 හා 1 අතර මැද 1/2 = 0.5.",
+            "explanationEn": "Halfway between 0 and 1 is 1/2 = 0.5.",
+            "learningOutcome": "Represent decimals on a number line"
+        },
+        {
+            "key": "g8-ch25-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "සංඛ්‍යා රේඛාවේ −1.5 පිහිටන්නේ කොහේද?",
+            "promptEn": "Where is −1.5 on a number line?",
+            "options": [
+                "−1 හා −2 අතර මැද",
+                "1 හා 2 අතර",
+                "0 හා −1 අතර",
+                "−2 ට වමින්"
+            ],
+            "optionsEn": [
+                "Halfway between −1 and −2",
+                "Between 1 and 2",
+                "Between 0 and −1",
+                "Left of −2"
+            ],
+            "correct": 0,
+            "explanation": "−1.5 යනු −1 හා −2 අතර මැද ලක්ෂ්‍යයයි.",
+            "explanationEn": "−1.5 is halfway between −1 and −2.",
+            "learningOutcome": "Represent decimals on a number line"
+        },
+        {
+            "key": "g8-ch25-q03",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x > 2 අසමානතාව සංඛ්‍යා රේඛාවේ නිරූපණය කරන්නේ කෙසේද?",
+            "promptEn": "How is x > 2 shown on a number line?",
+            "options": [
+                "2 මත හිස් රවුමක් හා දකුණට ඊතලයක්",
+                "2 මත කළු රවුමක් හා වමට ඊතලයක්",
+                "2 මත කළු රවුමක් පමණි",
+                "2 මත හිස් රවුමක් හා වමට ඊතලයක්"
+            ],
+            "optionsEn": [
+                "An open circle at 2 with an arrow to the right",
+                "A filled circle at 2 with an arrow to the left",
+                "Only a filled circle at 2",
+                "An open circle at 2 with an arrow to the left"
+            ],
+            "correct": 0,
+            "explanation": "2 අගය ඇතුළත් නොවන නිසා හිස් රවුමක්, 2 ට වඩා විශාල අගයන් දකුණට.",
+            "explanationEn": "2 itself is not included (open circle), and larger values lie to the right.",
+            "learningOutcome": "Represent inequalities on a number line"
+        },
+        {
+            "key": "g8-ch25-q04",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x ≤ −1 අසමානතාව සංඛ්‍යා රේඛාවේ නිරූපණය කරන්නේ කෙසේද?",
+            "promptEn": "How is x ≤ −1 shown on a number line?",
+            "options": [
+                "−1 මත කළු රවුමක් හා වමට ඊතලයක්",
+                "−1 මත හිස් රවුමක් හා වමට ඊතලයක්",
+                "−1 මත කළු රවුමක් හා දකුණට ඊතලයක්",
+                "−1 මත හිස් රවුමක් හා දකුණට ඊතලයක්"
+            ],
+            "optionsEn": [
+                "A filled circle at −1 with an arrow to the left",
+                "An open circle at −1 with an arrow to the left",
+                "A filled circle at −1 with an arrow to the right",
+                "An open circle at −1 with an arrow to the right"
+            ],
+            "correct": 0,
+            "explanation": "−1 ඇතුළත් නිසා කළු රවුමක්, කුඩා අගයන් වමට.",
+            "explanationEn": "−1 is included (filled circle), and smaller values lie to the left.",
+            "learningOutcome": "Represent inequalities on a number line"
+        },
+        {
+            "key": "g8-ch25-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "x < 4 වන ධන පූර්ණ සංඛ්‍යා (1 සිට) කීයක් තිබේද?",
+            "promptEn": "How many positive whole numbers (from 1) satisfy x < 4?",
+            "answer": "3",
+            "explanation": "1, 2, 3 → 3.",
+            "explanationEn": "1, 2 and 3: 3 numbers.",
+            "learningOutcome": "Represent inequalities on a number line"
+        },
+        {
+            "key": "g8-ch25-q06",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3/4 හා 0.7 අතරින් විශාල අගය කුමක්ද?",
+            "promptEn": "Which is greater, 3/4 or 0.7?",
+            "options": [
+                "3/4",
+                "0.7",
+                "දෙකම සමානයි",
+                "සැසඳිය නොහැක"
+            ],
+            "optionsEn": [
+                "3/4",
+                "0.7",
+                "They are equal",
+                "They cannot be compared"
+            ],
+            "correct": 0,
+            "explanation": "3/4 = 0.75 > 0.7.",
+            "explanationEn": "3/4 = 0.75 > 0.7.",
+            "learningOutcome": "Compare fractions and decimals on a number line"
+        },
+        {
+            "key": "g8-ch25-q07",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "(3, 0) ලක්ෂ්‍යය පිහිටන්නේ කොහේද?",
+            "promptEn": "Where does the point (3, 0) lie?",
+            "options": [
+                "x අක්ෂය මත",
+                "y අක්ෂය මත",
+                "මූල ලක්ෂ්‍යයේ",
+                "පළමු චතුර්ථකයේ ඇතුළත"
+            ],
+            "optionsEn": [
+                "On the x-axis",
+                "On the y-axis",
+                "At the origin",
+                "Inside the first quadrant"
+            ],
+            "correct": 0,
+            "explanation": "y ඛණ්ඩාංකය 0 නිසා x අක්ෂය මත.",
+            "explanationEn": "Its y-coordinate is 0, so it is on the x-axis.",
+            "learningOutcome": "Identify points on the coordinate plane"
+        },
+        {
+            "key": "g8-ch25-q08",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(−2, 3) ලක්ෂ්‍යය කාටීසීය තලයේ කුමන චතුර්ථකයේද?",
+            "promptEn": "In which quadrant is the point (−2, 3)?",
+            "options": [
+                "දෙවන",
+                "පළමු",
+                "තුන්වන",
+                "හතරවන"
+            ],
+            "optionsEn": [
+                "Second",
+                "First",
+                "Third",
+                "Fourth"
+            ],
+            "correct": 0,
+            "explanation": "x සෘණ, y ධන → දෙවන චතුර්ථකය.",
+            "explanationEn": "x negative and y positive: the second quadrant.",
+            "learningOutcome": "Identify points on the coordinate plane"
+        },
+        {
+            "key": "g8-ch25-q09",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "(1, 4), (−3, 4), (5, 4) ලක්ෂ්‍ය සියල්ල පිහිටන රේඛාව ගැන නිවැරදි වන්නේ කුමක්ද?",
+            "promptEn": "The points (1, 4), (−3, 4) and (5, 4) lie on a line. Which is true?",
+            "options": [
+                "එය x අක්ෂයට සමාන්තරයි (y = 4)",
+                "එය y අක්ෂයට සමාන්තරයි",
+                "එය මූල ලක්ෂ්‍යය හරහා යයි",
+                "එය x අක්ෂයයි"
+            ],
+            "optionsEn": [
+                "It is parallel to the x-axis (y = 4)",
+                "It is parallel to the y-axis",
+                "It passes through the origin",
+                "It is the x-axis"
+            ],
+            "correct": 0,
+            "explanation": "සියලු ලක්ෂ්‍යවල y = 4 නිසා රේඛාව x අක්ෂයට සමාන්තරයි.",
+            "explanationEn": "All points have y = 4, so the line is parallel to the x-axis.",
+            "learningOutcome": "Identify lines parallel to an axis"
+        },
+        {
+            "key": "g8-ch25-q10",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "y අක්ෂයට සමාන්තර රේඛාවක ඇති සියලු ලක්ෂ්‍යවල x ඛණ්ඩාංකය සමාන වේ.",
+            "promptEn": "All points on a line parallel to the y-axis have the same x-coordinate.",
+            "correct": 0,
+            "explanation": "උදා: x = 2 රේඛාව මත (2, 0), (2, 5), (2, −3).",
+            "explanationEn": "For example, on x = 2: (2, 0), (2, 5), (2, −3).",
+            "learningOutcome": "Identify lines parallel to an axis"
+        },
+        {
+            "key": "g8-ch25-q11",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "(−4, −1) ලක්ෂ්‍යය පළමු චතුර්ථකයේ පිහිටයි.",
+            "promptEn": "The point (−4, −1) is in the first quadrant.",
+            "correct": 1,
+            "explanation": "x හා y දෙකම සෘණ නිසා තුන්වන චතුර්ථකයේ ය.",
+            "explanationEn": "Both coordinates are negative, so it is in the third quadrant.",
+            "learningOutcome": "Identify points on the coordinate plane"
+        },
+        {
+            "key": "g8-ch25-q12",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "(−3, 2) හා (4, 2) ලක්ෂ්‍ය අතර දුර ඒකක කීයද?",
+            "promptEn": "How many units apart are (−3, 2) and (4, 2)?",
+            "answer": "7",
+            "explanation": "4 − (−3) = 7.",
+            "explanationEn": "4 − (−3) = 7.",
+            "learningOutcome": "Use coordinates"
+        },
+        {
+            "key": "g8-ch25-q13",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "−2 < x ≤ 3 වන නිඛිල කීයක් තිබේද?",
+            "promptEn": "How many integers satisfy −2 < x ≤ 3?",
+            "answer": "5",
+            "explanation": "−1, 0, 1, 2, 3 → 5.",
+            "explanationEn": "−1, 0, 1, 2 and 3: 5 integers.",
+            "learningOutcome": "Represent inequalities on a number line"
+        },
+        {
+            "key": "g8-ch25-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "2/5 = 0.4 නිසා සංඛ්‍යා රේඛාවේ ඒවා එකම ලක්ෂ්‍යයයි.",
+            "promptEn": "Since 2/5 = 0.4, they are the same point on a number line.",
+            "correct": 0,
+            "explanation": "සමාන අගයන් එකම ලක්ෂ්‍යයෙන් නිරූපණය වේ.",
+            "explanationEn": "Equal values are shown by the same point.",
+            "learningOutcome": "Compare fractions and decimals on a number line"
+        },
+        {
+            "key": "g8-ch25-q15",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "x = −1 රේඛාව කුමන අක්ෂයට සමාන්තරද?",
+            "promptEn": "The line x = −1 is parallel to which axis?",
+            "options": [
+                "y අක්ෂය",
+                "x අක්ෂය",
+                "දෙකටම",
+                "කිසිවකට නැත"
+            ],
+            "optionsEn": [
+                "The y-axis",
+                "The x-axis",
+                "Both",
+                "Neither"
+            ],
+            "correct": 0,
+            "explanation": "x = −1 සිරස් රේඛාවක් නිසා y අක්ෂයට සමාන්තරයි.",
+            "explanationEn": "x = −1 is a vertical line, parallel to the y-axis.",
+            "learningOutcome": "Identify lines parallel to an axis"
+        },
+        {
+            "key": "g8-ch25-g001",
+            "generated": true,
+            "topic": "cartesian",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(4, -4) පිහිටන චතුර්ථකය",
+            "promptEn": "Quadrant of (4, -4)",
+            "options": [
+                "5",
+                "7",
+                "2",
+                "4"
+            ],
+            "optionsEn": [
+                "5",
+                "7",
+                "2",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Number Line and Cartesian Plane: practice (cartesian)"
+        },
+        {
+            "key": "g8-ch25-g002",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(−6) × 7",
+            "promptEn": "(−6) × 7",
+            "options": [
+                "−44",
+                "−32",
+                "−42",
+                "−41"
+            ],
+            "optionsEn": [
+                "−44",
+                "−32",
+                "−42",
+                "−41"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: −42",
+            "explanationEn": "Correct answer: −42",
+            "learningOutcome": "Number Line and Cartesian Plane: practice (integers)"
+        },
+        {
+            "key": "g8-ch25-g003",
+            "generated": true,
+            "topic": "cartesian",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(6, -5) පිහිටන චතුර්ථකය",
+            "promptEn": "Quadrant of (6, -5)",
+            "options": [
+                "4",
+                "7",
+                "2",
+                "5"
+            ],
+            "optionsEn": [
+                "4",
+                "7",
+                "2",
+                "5"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Number Line and Cartesian Plane: practice (cartesian)"
+        },
+        {
+            "key": "g8-ch25-g004",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 + 5",
+            "promptEn": "9 + 5",
+            "options": [
+                "14",
+                "15",
+                "17",
+                "12"
+            ],
+            "optionsEn": [
+                "14",
+                "15",
+                "17",
+                "12"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 14",
+            "explanationEn": "Correct answer: 14",
+            "learningOutcome": "Number Line and Cartesian Plane: practice (integers)"
+        },
+        {
+            "key": "g8-ch25-g005",
+            "generated": true,
+            "topic": "cartesian",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(-4, -12) සහ (0, 0) හි මධ්‍ය ලක්ෂ්‍යය",
+            "promptEn": "Midpoint of (0, 0) and (-4, -12)",
+            "options": [
+                "(-4, -6)",
+                "(-6, -2)",
+                "(-2, -6)",
+                "(2, 6)"
+            ],
+            "optionsEn": [
+                "(-4, -6)",
+                "(-6, -2)",
+                "(-2, -6)",
+                "(2, 6)"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: (-2, -6)",
+            "explanationEn": "Correct answer: (-2, -6)",
+            "learningOutcome": "Number Line and Cartesian Plane: practice (cartesian)"
+        },
+        {
+            "key": "g8-ch25-g006",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "13 − (−12)",
+            "promptEn": "13 − (−12)",
+            "options": [
+                "25",
+                "26",
+                "23",
+                "35"
+            ],
+            "optionsEn": [
+                "25",
+                "26",
+                "23",
+                "35"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 25",
+            "explanationEn": "Correct answer: 25",
+            "learningOutcome": "Number Line and Cartesian Plane: practice (integers)"
+        },
+        {
+            "key": "g8-ch25-g007",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11 − (−11)",
+            "promptEn": "11 − (−11)",
+            "options": [
+                "23",
+                "22",
+                "20",
+                "32"
+            ],
+            "optionsEn": [
+                "23",
+                "22",
+                "20",
+                "32"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 22",
+            "explanationEn": "Correct answer: 22",
+            "learningOutcome": "Number Line and Cartesian Plane: practice (integers)"
+        },
+        {
+            "key": "g8-ch25-g008",
+            "generated": true,
+            "topic": "cartesian",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(8, 2) සහ (0, 0) හි මධ්‍ය ලක්ෂ්‍යය",
+            "promptEn": "Midpoint of (0, 0) and (8, 2)",
+            "options": [
+                "(4, 1)",
+                "(8, 1)",
+                "(-4, -1)",
+                "(1, 4)"
+            ],
+            "optionsEn": [
+                "(4, 1)",
+                "(8, 1)",
+                "(-4, -1)",
+                "(1, 4)"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: (4, 1)",
+            "explanationEn": "Correct answer: (4, 1)",
+            "learningOutcome": "Number Line and Cartesian Plane: practice (cartesian)"
+        },
+        {
+            "key": "g8-ch25-g009",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(−1) × (−11)",
+            "promptEn": "(−1) × (−11)",
+            "options": [
+                "11",
+                "14",
+                "9",
+                "12"
+            ],
+            "optionsEn": [
+                "11",
+                "14",
+                "9",
+                "12"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 11",
+            "explanationEn": "Correct answer: 11",
+            "learningOutcome": "Number Line and Cartesian Plane: practice (integers)"
+        },
+        {
+            "key": "g8-ch25-g010",
+            "generated": true,
+            "topic": "cartesian",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(12, 8) සහ (0, 0) හි මධ්‍ය ලක්ෂ්‍යය",
+            "promptEn": "Midpoint of (0, 0) and (12, 8)",
+            "options": [
+                "(4, 6)",
+                "(12, 4)",
+                "(6, 4)",
+                "(-6, -4)"
+            ],
+            "optionsEn": [
+                "(4, 6)",
+                "(12, 4)",
+                "(6, 4)",
+                "(-6, -4)"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: (6, 4)",
+            "explanationEn": "Correct answer: (6, 4)",
+            "learningOutcome": "Number Line and Cartesian Plane: practice (cartesian)"
+        },
+        {
+            "key": "g8-ch25-g011",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 − 1",
+            "promptEn": "1 − 1",
+            "options": [
+                "1",
+                "2",
+                "3",
+                "0"
+            ],
+            "optionsEn": [
+                "1",
+                "2",
+                "3",
+                "0"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Number Line and Cartesian Plane: practice (integers)"
+        },
+        {
+            "key": "g8-ch25-g012",
+            "generated": true,
+            "topic": "cartesian",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(2, -8) සහ (0, 0) හි මධ්‍ය ලක්ෂ්‍යය",
+            "promptEn": "Midpoint of (0, 0) and (2, -8)",
+            "options": [
+                "(-1, 4)",
+                "(2, -4)",
+                "(-4, 1)",
+                "(1, -4)"
+            ],
+            "optionsEn": [
+                "(-1, 4)",
+                "(2, -4)",
+                "(-4, 1)",
+                "(1, -4)"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: (1, -4)",
+            "explanationEn": "Correct answer: (1, -4)",
+            "learningOutcome": "Number Line and Cartesian Plane: practice (cartesian)"
+        },
+        {
+            "key": "g8-ch25-g013",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(−14) + 9",
+            "promptEn": "(−14) + 9",
+            "options": [
+                "−5",
+                "−2",
+                "−7",
+                "−4"
+            ],
+            "optionsEn": [
+                "−5",
+                "−2",
+                "−7",
+                "−4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: −5",
+            "explanationEn": "Correct answer: −5",
+            "learningOutcome": "Number Line and Cartesian Plane: practice (integers)"
+        },
+        {
+            "key": "g8-ch25-g014",
+            "generated": true,
+            "topic": "cartesian",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(-4, 2) පිහිටන චතුර්ථකය",
+            "promptEn": "Quadrant of (-4, 2)",
+            "options": [
+                "3",
+                "0",
+                "5",
+                "2"
+            ],
+            "optionsEn": [
+                "3",
+                "0",
+                "5",
+                "2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Number Line and Cartesian Plane: practice (cartesian)"
+        },
+        {
+            "key": "g8-ch25-g015",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 × 5",
+            "promptEn": "2 × 5",
+            "options": [
+                "13",
+                "10",
+                "8",
+                "11"
+            ],
+            "optionsEn": [
+                "13",
+                "10",
+                "8",
+                "11"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Number Line and Cartesian Plane: practice (integers)"
+        },
+        {
+            "key": "g8-ch25-g016",
+            "generated": true,
+            "topic": "cartesian",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(-5, -6) පිහිටන චතුර්ථකය",
+            "promptEn": "Quadrant of (-5, -6)",
+            "options": [
+                "6",
+                "4",
+                "1",
+                "3"
+            ],
+            "optionsEn": [
+                "6",
+                "4",
+                "1",
+                "3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Number Line and Cartesian Plane: practice (cartesian)"
+        },
+        {
+            "key": "g8-ch25-g017",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 + (−2)",
+            "promptEn": "12 + (−2)",
+            "options": [
+                "8",
+                "11",
+                "10",
+                "13"
+            ],
+            "optionsEn": [
+                "8",
+                "11",
+                "10",
+                "13"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Number Line and Cartesian Plane: practice (integers)"
+        },
+        {
+            "key": "g8-ch25-g018",
+            "generated": true,
+            "topic": "cartesian",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(-6, 3) පිහිටන චතුර්ථකය",
+            "promptEn": "Quadrant of (-6, 3)",
+            "options": [
+                "2",
+                "5",
+                "3",
+                "0"
+            ],
+            "optionsEn": [
+                "2",
+                "5",
+                "3",
+                "0"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Number Line and Cartesian Plane: practice (cartesian)"
+        },
+        {
+            "key": "g8-ch25-g019",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 + (−5)",
+            "promptEn": "6 + (−5)",
+            "options": [
+                "1",
+                "2",
+                "4",
+                "3"
+            ],
+            "optionsEn": [
+                "1",
+                "2",
+                "4",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Number Line and Cartesian Plane: practice (integers)"
+        },
+        {
+            "key": "g8-ch25-g020",
+            "generated": true,
+            "topic": "cartesian",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(2, 8) සහ (0, 0) හි මධ්‍ය ලක්ෂ්‍යය",
+            "promptEn": "Midpoint of (0, 0) and (2, 8)",
+            "options": [
+                "(-1, -4)",
+                "(4, 1)",
+                "(2, 4)",
+                "(1, 4)"
+            ],
+            "optionsEn": [
+                "(-1, -4)",
+                "(4, 1)",
+                "(2, 4)",
+                "(1, 4)"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: (1, 4)",
+            "explanationEn": "Correct answer: (1, 4)",
+            "learningOutcome": "Number Line and Cartesian Plane: practice (cartesian)"
+        },
+        {
+            "key": "g8-ch25-g021",
+            "generated": true,
+            "topic": "integers",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 + 1",
+            "promptEn": "6 + 1",
+            "options": [
+                "10",
+                "8",
+                "5",
+                "7"
+            ],
+            "optionsEn": [
+                "10",
+                "8",
+                "5",
+                "7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Number Line and Cartesian Plane: practice (integers)"
+        }
+    ]
 }

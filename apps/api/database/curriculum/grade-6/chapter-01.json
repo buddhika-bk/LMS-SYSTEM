@@ -1,301 +1,2426 @@
 {
- "number": 1,
- "part": 1,
- "title": "වෘත්ත",
- "titleEn": "Circles",
- "outcomes": [
-  "වෘත්තාකාර හැඩය ඇති වස්තු හඳුනා ගැනීම",
-  "වෘත්තාකාර හැඩය ඇති වස්තු භාවිතයෙන් මෝස්තර නිර්මාණය කිරීම"
- ],
- "outcomesEn": [
-  "Identify items which have the circular shape",
-  "Create circular designs using items which have the circular shape"
- ],
- "questions": [
-  {
-   "key": "g6-ch01-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පහත දැක්වෙන වස්තු අතරින් වෘත්තාකාර හැඩයක් ඇත්තේ කුමකද?",
-   "promptEn": "Which of the following items has a circular shape?",
-   "options": [
-    "රුපියල් පහේ කාසියක්",
-    "ගණිත පොතක්",
-    "ගඩොලක්",
-    "පැන්සල් පෙට්ටියක්"
-   ],
-   "optionsEn": [
-    "A five-rupee coin",
-    "A mathematics book",
-    "A brick",
-    "A pencil box"
-   ],
-   "correct": 0,
-   "explanation": "කාසියක මුහුණත වෘත්තාකාරයි. අනෙක් ඒවායේ මුහුණත් ඍජුකෝණාස්‍රාකාරයි.",
-   "explanationEn": "The face of a coin is circular. The others have rectangular faces.",
-   "learningOutcome": "Identify items with a circular shape"
-  },
-  {
-   "key": "g6-ch01-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පහත දැක්වෙන ඒවා අතරින් වෘත්තාකාර හැඩය නොමැති වස්තුව කුමක්ද?",
-   "promptEn": "Which of the following items does NOT have a circular shape?",
-   "options": [
-    "බයිසිකල් රෝදයක්",
-    "වළල්ලක්",
-    "ඔරලෝසු මුහුණතක්",
-    "කළු ලෑල්ලක්"
-   ],
-   "optionsEn": [
-    "A bicycle wheel",
-    "A bangle",
-    "A clock face",
-    "A blackboard"
-   ],
-   "correct": 3,
-   "explanation": "කළු ලෑල්ලක් සාමාන්‍යයෙන් ඍජුකෝණාස්‍රාකාරයි.",
-   "explanationEn": "A blackboard is usually rectangular.",
-   "learningOutcome": "Identify items with a circular shape"
-  },
-  {
-   "key": "g6-ch01-q03",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "වෘත්තයකට කොන් (මුළු) නොමැත.",
-   "promptEn": "A circle has no corners.",
-   "correct": 0,
-   "explanation": "වෘත්තය සම්පූර්ණයෙන් ම වක්‍ර රේඛාවකින් සෑදී ඇති නිසා කොන් නැත.",
-   "explanationEn": "A circle is made of one curved line, so it has no corners.",
-   "learningOutcome": "Recognise the properties of a circle"
-  },
-  {
-   "key": "g6-ch01-q04",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "වෘත්තයක් සරල රේඛා ඛණ්ඩ හතරකින් සෑදී ඇත.",
-   "promptEn": "A circle is made of four straight line segments.",
-   "correct": 1,
-   "explanation": "වෘත්තය සෑදී ඇත්තේ එක් වක්‍ර රේඛාවකිනි. සරල රේඛා ඛණ්ඩ හතරකින් සෑදෙන්නේ චතුරස්‍රයකි.",
-   "explanationEn": "A circle is made of one curved line. Four straight line segments make a quadrilateral.",
-   "learningOutcome": "Recognise the properties of a circle"
-  },
-  {
-   "key": "g6-ch01-q05",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "කඩදාසියක් මත වෘත්තයක් ඇඳීමට වඩාත් සුදුසු වන්නේ කුමක් වටේට ඇඳීමද?",
-   "promptEn": "Tracing around which item is best for drawing a circle on paper?",
-   "options": [
-    "කෝප්පයක පතුල",
-    "පොතක කවරය",
-    "රූලක දාරය",
-    "ත්‍රිකෝණාකාර ඇටවුමක්"
-   ],
-   "optionsEn": [
-    "The base of a cup",
-    "The cover of a book",
-    "The edge of a ruler",
-    "A triangular set square"
-   ],
-   "correct": 0,
-   "explanation": "කෝප්පයක පතුල වෘත්තාකාර නිසා එය වටේට ඇඳ වෘත්තයක් ලබා ගත හැක.",
-   "explanationEn": "The base of a cup is circular, so tracing around it gives a circle.",
-   "learningOutcome": "Draw circles using items with a circular shape"
-  },
-  {
-   "key": "g6-ch01-q06",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "සිලින්ඩරාකාර (රවුම්) කිරිපිටි ටින් එකක වෘත්තාකාර මුහුණත් කීයක් තිබේද?",
-   "promptEn": "How many circular faces does a cylindrical milk-powder tin have?",
-   "options": [
-    "1",
-    "2",
-    "3",
-    "4"
-   ],
-   "optionsEn": [
-    "1",
-    "2",
-    "3",
-    "4"
-   ],
-   "correct": 1,
-   "explanation": "ටින් එකේ පියන හා පතුල යන මුහුණත් දෙක වෘත්තාකාරයි.",
-   "explanationEn": "The lid and the base of the tin are the two circular faces.",
-   "learningOutcome": "Identify circular faces of everyday objects"
-  },
-  {
-   "key": "g6-ch01-q07",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "රුපියල් දහයේ කාසියක මුහුණත වෘත්තාකාර හැඩයක් ගනී.",
-   "promptEn": "The face of a ten-rupee coin has a circular shape.",
-   "correct": 0,
-   "explanation": "ශ්‍රී ලංකාවේ කාසිවල මුහුණත් වෘත්තාකාරයි.",
-   "explanationEn": "Sri Lankan coins have circular faces.",
-   "learningOutcome": "Identify items with a circular shape"
-  },
-  {
-   "key": "g6-ch01-q08",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පහත දැක්වෙන ඒවා අතරින් වෘත්තාකාර හැඩය ඇති කොටසක් සහිත වාහනය කුමක්ද?",
-   "promptEn": "Which part of a vehicle has a circular shape?",
-   "options": [
-    "රෝදය",
-    "වින්ඩ්ස්ක්‍රීනය",
-    "දොර",
-    "ආසනය"
-   ],
-   "optionsEn": [
-    "The wheel",
-    "The windscreen",
-    "The door",
-    "The seat"
-   ],
-   "correct": 0,
-   "explanation": "වාහනයක රෝද වෘත්තාකාරයි. එම නිසා ඒවා පහසුවෙන් කැරකේ.",
-   "explanationEn": "Wheels are circular, which lets them roll smoothly.",
-   "learningOutcome": "Identify items with a circular shape"
-  },
-  {
-   "key": "g6-ch01-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "එකම ප්‍රමාණයේ කාසි කිහිපයක් වටේට ඇඳ මෝස්තරයක් සැදූ විට ලැබෙන එක් එක් හැඩය කුමක්ද?",
-   "promptEn": "When you trace around several equal coins to make a design, what shape is each traced figure?",
-   "options": [
-    "වෘත්තය",
-    "සමචතුරස්‍රය",
-    "ත්‍රිකෝණය",
-    "ඍජුකෝණාස්‍රය"
-   ],
-   "optionsEn": [
-    "Circle",
-    "Square",
-    "Triangle",
-    "Rectangle"
-   ],
-   "correct": 0,
-   "explanation": "කාසියේ මුහුණත වෘත්තාකාර නිසා එය වටේට ඇඳීමෙන් වෘත්තයක් ලැබේ.",
-   "explanationEn": "Each coin face is circular, so each traced figure is a circle.",
-   "learningOutcome": "Create circular designs"
-  },
-  {
-   "key": "g6-ch01-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "පන්දුවක පෘෂ්ඨය මත ඇඳි රූපයක් තල රූපයකි.",
-   "promptEn": "A figure drawn on the surface of a ball is a plane figure.",
-   "correct": 1,
-   "explanation": "පන්දුවක පෘෂ්ඨය තලයක් (පැතලි) නොවන නිසා එය මත ඇඳි රූපය තල රූපයක් නොවේ.",
-   "explanationEn": "A ball's surface is not flat, so a figure drawn on it is not a plane figure.",
-   "learningOutcome": "Recognise circles as plane figures"
-  },
-  {
-   "key": "g6-ch01-q11",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පහත දැක්වෙන ආහාර අතරින් බොහෝ විට වෘත්තාකාර හැඩයක් ගන්නේ කුමක්ද?",
-   "promptEn": "Which of the following foods usually has a circular shape?",
-   "options": [
-    "රොටියක්",
-    "කිරිබත් කැබැල්ලක්",
-    "පාන් පෙත්තක්",
-    "කේක් කැබැල්ලක්"
-   ],
-   "optionsEn": [
-    "A roti",
-    "A piece of milk rice",
-    "A slice of bread",
-    "A piece of cake"
-   ],
-   "correct": 0,
-   "explanation": "රොටියක් සාමාන්‍යයෙන් වෘත්තාකාරව සාදනු ලැබේ. කිරිබත් කැබැල්ලක් බොහෝ විට දියමන්ති හෝ සමචතුරස්‍ර හැඩයයි.",
-   "explanationEn": "A roti is usually made circular. Milk rice pieces are usually diamond or square shaped.",
-   "learningOutcome": "Identify items with a circular shape"
-  },
-  {
-   "key": "g6-ch01-q12",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "වෘත්තාකාර ඔරලෝසු මුහුණතක ඉලක්කම් කීයක් සලකුණු කර ඇත්ද?",
-   "promptEn": "How many numbers are marked around a circular clock face?",
-   "options": [
-    "10",
-    "12",
-    "24",
-    "60"
-   ],
-   "optionsEn": [
-    "10",
-    "12",
-    "24",
-    "60"
-   ],
-   "correct": 1,
-   "explanation": "සාමාන්‍ය ඔරලෝසු මුහුණතක 1 සිට 12 දක්වා ඉලක්කම් ඇත.",
-   "explanationEn": "A normal clock face shows the numbers 1 to 12.",
-   "learningOutcome": "Relate circular objects to everyday use"
-  },
-  {
-   "key": "g6-ch01-q13",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "මුද්දක (ring) හැඩය වෘත්තාකාරයි.",
-   "promptEn": "A ring has a circular shape.",
-   "correct": 0,
-   "explanation": "මුද්දක් ඇඟිල්ල වටා යන වෘත්තාකාර හැඩයක් ගනී.",
-   "explanationEn": "A ring goes round the finger in a circular shape.",
-   "learningOutcome": "Identify items with a circular shape"
-  },
-  {
-   "key": "g6-ch01-q14",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "වෘත්තාකාර මෝස්තරයක් සෑදීමට භාවිත කළ හැකි හොඳම උපකරණ කට්ටලය කුමක්ද?",
-   "promptEn": "Which set of items is best for making a circular design?",
-   "options": [
-    "කාසි, වළලු සහ කෝප්ප",
-    "රූල, පොත සහ ගඩොල්",
-    "පැන්සල් පෙට්ටිය සහ රූල",
-    "පොත් සහ කඩදාසි කවර"
-   ],
-   "optionsEn": [
-    "Coins, bangles and cups",
-    "A ruler, a book and bricks",
-    "A pencil box and a ruler",
-    "Books and paper covers"
-   ],
-   "correct": 0,
-   "explanation": "කාසි, වළලු සහ කෝප්පවල වෘත්තාකාර දාර ඇති නිසා ඒවා වටේට ඇඳ වෘත්ත ලබා ගත හැක.",
-   "explanationEn": "Coins, bangles and cups have circular edges, so tracing around them gives circles.",
-   "learningOutcome": "Create circular designs"
-  },
-  {
-   "key": "g6-ch01-q15",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "එක සමාන කාසි 3 ක් එකිනෙක ස්පර්ශ වන සේ පේළියකට තබා වටේට ඇඳ ඇත. ලැබෙන වෘත්ත කීයද?",
-   "promptEn": "Three equal coins are placed in a row touching each other and traced around. How many circles are drawn?",
-   "options": [
-    "1",
-    "2",
-    "3",
-    "6"
-   ],
-   "optionsEn": [
-    "1",
-    "2",
-    "3",
-    "6"
-   ],
-   "correct": 2,
-   "explanation": "එක් එක් කාසිය වටේට එක් වෘත්තයක් ලැබෙන නිසා වෘත්ත 3 කි.",
-   "explanationEn": "Each coin gives one circle, so there are 3 circles.",
-   "learningOutcome": "Create circular designs"
-  }
- ]
+    "number": 1,
+    "part": 1,
+    "title": "වෘත්ත",
+    "titleEn": "Circles",
+    "outcomes": [
+        "වෘත්තාකාර හැඩය ඇති වස්තු හඳුනා ගැනීම",
+        "වෘත්තාකාර හැඩය ඇති වස්තු භාවිතයෙන් මෝස්තර නිර්මාණය කිරීම"
+    ],
+    "outcomesEn": [
+        "Identify items which have the circular shape",
+        "Create circular designs using items which have the circular shape"
+    ],
+    "questions": [
+        {
+            "key": "g6-ch01-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පහත දැක්වෙන වස්තු අතරින් වෘත්තාකාර හැඩයක් ඇත්තේ කුමකද?",
+            "promptEn": "Which of the following items has a circular shape?",
+            "options": [
+                "රුපියල් පහේ කාසියක්",
+                "ගණිත පොතක්",
+                "ගඩොලක්",
+                "පැන්සල් පෙට්ටියක්"
+            ],
+            "optionsEn": [
+                "A five-rupee coin",
+                "A mathematics book",
+                "A brick",
+                "A pencil box"
+            ],
+            "correct": 0,
+            "explanation": "කාසියක මුහුණත වෘත්තාකාරයි. අනෙක් ඒවායේ මුහුණත් ඍජුකෝණාස්‍රාකාරයි.",
+            "explanationEn": "The face of a coin is circular. The others have rectangular faces.",
+            "learningOutcome": "Identify items with a circular shape"
+        },
+        {
+            "key": "g6-ch01-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පහත දැක්වෙන ඒවා අතරින් වෘත්තාකාර හැඩය නොමැති වස්තුව කුමක්ද?",
+            "promptEn": "Which of the following items does NOT have a circular shape?",
+            "options": [
+                "බයිසිකල් රෝදයක්",
+                "වළල්ලක්",
+                "ඔරලෝසු මුහුණතක්",
+                "කළු ලෑල්ලක්"
+            ],
+            "optionsEn": [
+                "A bicycle wheel",
+                "A bangle",
+                "A clock face",
+                "A blackboard"
+            ],
+            "correct": 3,
+            "explanation": "කළු ලෑල්ලක් සාමාන්‍යයෙන් ඍජුකෝණාස්‍රාකාරයි.",
+            "explanationEn": "A blackboard is usually rectangular.",
+            "learningOutcome": "Identify items with a circular shape"
+        },
+        {
+            "key": "g6-ch01-q03",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "වෘත්තයකට කොන් (මුළු) නොමැත.",
+            "promptEn": "A circle has no corners.",
+            "correct": 0,
+            "explanation": "වෘත්තය සම්පූර්ණයෙන් ම වක්‍ර රේඛාවකින් සෑදී ඇති නිසා කොන් නැත.",
+            "explanationEn": "A circle is made of one curved line, so it has no corners.",
+            "learningOutcome": "Recognise the properties of a circle"
+        },
+        {
+            "key": "g6-ch01-q04",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "වෘත්තයක් සරල රේඛා ඛණ්ඩ හතරකින් සෑදී ඇත.",
+            "promptEn": "A circle is made of four straight line segments.",
+            "correct": 1,
+            "explanation": "වෘත්තය සෑදී ඇත්තේ එක් වක්‍ර රේඛාවකිනි. සරල රේඛා ඛණ්ඩ හතරකින් සෑදෙන්නේ චතුරස්‍රයකි.",
+            "explanationEn": "A circle is made of one curved line. Four straight line segments make a quadrilateral.",
+            "learningOutcome": "Recognise the properties of a circle"
+        },
+        {
+            "key": "g6-ch01-q05",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "කඩදාසියක් මත වෘත්තයක් ඇඳීමට වඩාත් සුදුසු වන්නේ කුමක් වටේට ඇඳීමද?",
+            "promptEn": "Tracing around which item is best for drawing a circle on paper?",
+            "options": [
+                "කෝප්පයක පතුල",
+                "පොතක කවරය",
+                "රූලක දාරය",
+                "ත්‍රිකෝණාකාර ඇටවුමක්"
+            ],
+            "optionsEn": [
+                "The base of a cup",
+                "The cover of a book",
+                "The edge of a ruler",
+                "A triangular set square"
+            ],
+            "correct": 0,
+            "explanation": "කෝප්පයක පතුල වෘත්තාකාර නිසා එය වටේට ඇඳ වෘත්තයක් ලබා ගත හැක.",
+            "explanationEn": "The base of a cup is circular, so tracing around it gives a circle.",
+            "learningOutcome": "Draw circles using items with a circular shape"
+        },
+        {
+            "key": "g6-ch01-q06",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සිලින්ඩරාකාර (රවුම්) කිරිපිටි ටින් එකක වෘත්තාකාර මුහුණත් කීයක් තිබේද?",
+            "promptEn": "How many circular faces does a cylindrical milk-powder tin have?",
+            "options": [
+                "1",
+                "2",
+                "3",
+                "4"
+            ],
+            "optionsEn": [
+                "1",
+                "2",
+                "3",
+                "4"
+            ],
+            "correct": 1,
+            "explanation": "ටින් එකේ පියන හා පතුල යන මුහුණත් දෙක වෘත්තාකාරයි.",
+            "explanationEn": "The lid and the base of the tin are the two circular faces.",
+            "learningOutcome": "Identify circular faces of everyday objects"
+        },
+        {
+            "key": "g6-ch01-q07",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "රුපියල් දහයේ කාසියක මුහුණත වෘත්තාකාර හැඩයක් ගනී.",
+            "promptEn": "The face of a ten-rupee coin has a circular shape.",
+            "correct": 0,
+            "explanation": "ශ්‍රී ලංකාවේ කාසිවල මුහුණත් වෘත්තාකාරයි.",
+            "explanationEn": "Sri Lankan coins have circular faces.",
+            "learningOutcome": "Identify items with a circular shape"
+        },
+        {
+            "key": "g6-ch01-q08",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පහත දැක්වෙන ඒවා අතරින් වෘත්තාකාර හැඩය ඇති කොටසක් සහිත වාහනය කුමක්ද?",
+            "promptEn": "Which part of a vehicle has a circular shape?",
+            "options": [
+                "රෝදය",
+                "වින්ඩ්ස්ක්‍රීනය",
+                "දොර",
+                "ආසනය"
+            ],
+            "optionsEn": [
+                "The wheel",
+                "The windscreen",
+                "The door",
+                "The seat"
+            ],
+            "correct": 0,
+            "explanation": "වාහනයක රෝද වෘත්තාකාරයි. එම නිසා ඒවා පහසුවෙන් කැරකේ.",
+            "explanationEn": "Wheels are circular, which lets them roll smoothly.",
+            "learningOutcome": "Identify items with a circular shape"
+        },
+        {
+            "key": "g6-ch01-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "එකම ප්‍රමාණයේ කාසි කිහිපයක් වටේට ඇඳ මෝස්තරයක් සැදූ විට ලැබෙන එක් එක් හැඩය කුමක්ද?",
+            "promptEn": "When you trace around several equal coins to make a design, what shape is each traced figure?",
+            "options": [
+                "වෘත්තය",
+                "සමචතුරස්‍රය",
+                "ත්‍රිකෝණය",
+                "ඍජුකෝණාස්‍රය"
+            ],
+            "optionsEn": [
+                "Circle",
+                "Square",
+                "Triangle",
+                "Rectangle"
+            ],
+            "correct": 0,
+            "explanation": "කාසියේ මුහුණත වෘත්තාකාර නිසා එය වටේට ඇඳීමෙන් වෘත්තයක් ලැබේ.",
+            "explanationEn": "Each coin face is circular, so each traced figure is a circle.",
+            "learningOutcome": "Create circular designs"
+        },
+        {
+            "key": "g6-ch01-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "පන්දුවක පෘෂ්ඨය මත ඇඳි රූපයක් තල රූපයකි.",
+            "promptEn": "A figure drawn on the surface of a ball is a plane figure.",
+            "correct": 1,
+            "explanation": "පන්දුවක පෘෂ්ඨය තලයක් (පැතලි) නොවන නිසා එය මත ඇඳි රූපය තල රූපයක් නොවේ.",
+            "explanationEn": "A ball's surface is not flat, so a figure drawn on it is not a plane figure.",
+            "learningOutcome": "Recognise circles as plane figures"
+        },
+        {
+            "key": "g6-ch01-q11",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පහත දැක්වෙන ආහාර අතරින් බොහෝ විට වෘත්තාකාර හැඩයක් ගන්නේ කුමක්ද?",
+            "promptEn": "Which of the following foods usually has a circular shape?",
+            "options": [
+                "රොටියක්",
+                "කිරිබත් කැබැල්ලක්",
+                "පාන් පෙත්තක්",
+                "කේක් කැබැල්ලක්"
+            ],
+            "optionsEn": [
+                "A roti",
+                "A piece of milk rice",
+                "A slice of bread",
+                "A piece of cake"
+            ],
+            "correct": 0,
+            "explanation": "රොටියක් සාමාන්‍යයෙන් වෘත්තාකාරව සාදනු ලැබේ. කිරිබත් කැබැල්ලක් බොහෝ විට දියමන්ති හෝ සමචතුරස්‍ර හැඩයයි.",
+            "explanationEn": "A roti is usually made circular. Milk rice pieces are usually diamond or square shaped.",
+            "learningOutcome": "Identify items with a circular shape"
+        },
+        {
+            "key": "g6-ch01-q12",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "වෘත්තාකාර ඔරලෝසු මුහුණතක ඉලක්කම් කීයක් සලකුණු කර ඇත්ද?",
+            "promptEn": "How many numbers are marked around a circular clock face?",
+            "options": [
+                "10",
+                "12",
+                "24",
+                "60"
+            ],
+            "optionsEn": [
+                "10",
+                "12",
+                "24",
+                "60"
+            ],
+            "correct": 1,
+            "explanation": "සාමාන්‍ය ඔරලෝසු මුහුණතක 1 සිට 12 දක්වා ඉලක්කම් ඇත.",
+            "explanationEn": "A normal clock face shows the numbers 1 to 12.",
+            "learningOutcome": "Relate circular objects to everyday use"
+        },
+        {
+            "key": "g6-ch01-q13",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "මුද්දක (ring) හැඩය වෘත්තාකාරයි.",
+            "promptEn": "A ring has a circular shape.",
+            "correct": 0,
+            "explanation": "මුද්දක් ඇඟිල්ල වටා යන වෘත්තාකාර හැඩයක් ගනී.",
+            "explanationEn": "A ring goes round the finger in a circular shape.",
+            "learningOutcome": "Identify items with a circular shape"
+        },
+        {
+            "key": "g6-ch01-q14",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "වෘත්තාකාර මෝස්තරයක් සෑදීමට භාවිත කළ හැකි හොඳම උපකරණ කට්ටලය කුමක්ද?",
+            "promptEn": "Which set of items is best for making a circular design?",
+            "options": [
+                "කාසි, වළලු සහ කෝප්ප",
+                "රූල, පොත සහ ගඩොල්",
+                "පැන්සල් පෙට්ටිය සහ රූල",
+                "පොත් සහ කඩදාසි කවර"
+            ],
+            "optionsEn": [
+                "Coins, bangles and cups",
+                "A ruler, a book and bricks",
+                "A pencil box and a ruler",
+                "Books and paper covers"
+            ],
+            "correct": 0,
+            "explanation": "කාසි, වළලු සහ කෝප්පවල වෘත්තාකාර දාර ඇති නිසා ඒවා වටේට ඇඳ වෘත්ත ලබා ගත හැක.",
+            "explanationEn": "Coins, bangles and cups have circular edges, so tracing around them gives circles.",
+            "learningOutcome": "Create circular designs"
+        },
+        {
+            "key": "g6-ch01-q15",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "එක සමාන කාසි 3 ක් එකිනෙක ස්පර්ශ වන සේ පේළියකට තබා වටේට ඇඳ ඇත. ලැබෙන වෘත්ත කීයද?",
+            "promptEn": "Three equal coins are placed in a row touching each other and traced around. How many circles are drawn?",
+            "options": [
+                "1",
+                "2",
+                "3",
+                "6"
+            ],
+            "optionsEn": [
+                "1",
+                "2",
+                "3",
+                "6"
+            ],
+            "correct": 2,
+            "explanation": "එක් එක් කාසිය වටේට එක් වෘත්තයක් ලැබෙන නිසා වෘත්ත 3 කි.",
+            "explanationEn": "Each coin gives one circle, so there are 3 circles.",
+            "learningOutcome": "Create circular designs"
+        },
+        {
+            "key": "g6-ch01-g001",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 7 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 7 cm. Diameter?",
+            "options": [
+                "15 cm",
+                "17 cm",
+                "14 cm",
+                "12 cm"
+            ],
+            "optionsEn": [
+                "15 cm",
+                "17 cm",
+                "14 cm",
+                "12 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 14 cm",
+            "explanationEn": "Correct answer: 14 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g002",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "වෘත්තයේ දාරයේ කොටසක්?",
+            "promptEn": "Part of the edge of a circle?",
+            "options": [
+                "අරය",
+                "චාපය",
+                "කේන්ද්‍රය",
+                "ජ්‍යාය"
+            ],
+            "optionsEn": [
+                "radius",
+                "arc",
+                "centre",
+                "chord"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: චාපය",
+            "explanationEn": "Correct answer: arc",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g003",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කේන්ද්‍රය හරහා යන ජ්‍යාය?",
+            "promptEn": "A chord through the centre is a…",
+            "options": [
+                "චාපය",
+                "අරය",
+                "ස්පර්ශකය",
+                "විෂ්කම්භය"
+            ],
+            "optionsEn": [
+                "arc",
+                "radius",
+                "tangent",
+                "diameter"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: විෂ්කම්භය",
+            "explanationEn": "Correct answer: diameter",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g004",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 22 cm නම් අරය?",
+            "promptEn": "Diameter 22 cm. Radius?",
+            "options": [
+                "9 cm",
+                "12 cm",
+                "11 cm",
+                "14 cm"
+            ],
+            "optionsEn": [
+                "9 cm",
+                "12 cm",
+                "11 cm",
+                "14 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 11 cm",
+            "explanationEn": "Correct answer: 11 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g005",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 10 cm නම් අරය?",
+            "promptEn": "Diameter 10 cm. Radius?",
+            "options": [
+                "8 cm",
+                "5 cm",
+                "3 cm",
+                "6 cm"
+            ],
+            "optionsEn": [
+                "8 cm",
+                "5 cm",
+                "3 cm",
+                "6 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5 cm",
+            "explanationEn": "Correct answer: 5 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g006",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 3 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 3 cm. Diameter?",
+            "options": [
+                "9 cm",
+                "4 cm",
+                "6 cm",
+                "7 cm"
+            ],
+            "optionsEn": [
+                "9 cm",
+                "4 cm",
+                "6 cm",
+                "7 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6 cm",
+            "explanationEn": "Correct answer: 6 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g007",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 4 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 4 cm. Diameter?",
+            "options": [
+                "11 cm",
+                "9 cm",
+                "6 cm",
+                "8 cm"
+            ],
+            "optionsEn": [
+                "11 cm",
+                "9 cm",
+                "6 cm",
+                "8 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8 cm",
+            "explanationEn": "Correct answer: 8 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g008",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 6 cm නම් අරය?",
+            "promptEn": "Diameter 6 cm. Radius?",
+            "options": [
+                "6 cm",
+                "4 cm",
+                "3 cm",
+                "1 cm"
+            ],
+            "optionsEn": [
+                "6 cm",
+                "4 cm",
+                "3 cm",
+                "1 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3 cm",
+            "explanationEn": "Correct answer: 3 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g009",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 10 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 10 cm. Diameter?",
+            "options": [
+                "21 cm",
+                "18 cm",
+                "30 cm",
+                "20 cm"
+            ],
+            "optionsEn": [
+                "21 cm",
+                "18 cm",
+                "30 cm",
+                "20 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 20 cm",
+            "explanationEn": "Correct answer: 20 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g010",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 24 cm වෘත්තයක් ඇඳීමට කවකටුව විවෘත කළ යුතු දුර?",
+            "promptEn": "To draw a circle of diameter 24 cm, open the compass to…",
+            "options": [
+                "13 cm",
+                "15 cm",
+                "10 cm",
+                "12 cm"
+            ],
+            "optionsEn": [
+                "13 cm",
+                "15 cm",
+                "10 cm",
+                "12 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 12 cm",
+            "explanationEn": "Correct answer: 12 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g011",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කේන්ද්‍රයේ සිට වෘත්තය මත ලක්ෂ්‍යයකට ඇති දුර?",
+            "promptEn": "The distance from the centre to any point on the circle is the…",
+            "options": [
+                "අරය",
+                "චාපය",
+                "විෂ්කම්භය",
+                "ජ්‍යාය"
+            ],
+            "optionsEn": [
+                "radius",
+                "arc",
+                "diameter",
+                "chord"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: අරය",
+            "explanationEn": "Correct answer: radius",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g012",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 62 cm වෘත්තයක් ඇඳීමට කවකටුව විවෘත කළ යුතු දුර?",
+            "promptEn": "To draw a circle of diameter 62 cm, open the compass to…",
+            "options": [
+                "31 cm",
+                "41 cm",
+                "32 cm",
+                "29 cm"
+            ],
+            "optionsEn": [
+                "31 cm",
+                "41 cm",
+                "32 cm",
+                "29 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 31 cm",
+            "explanationEn": "Correct answer: 31 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g013",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 60 cm වෘත්තයක් ඇඳීමට කවකටුව විවෘත කළ යුතු දුර?",
+            "promptEn": "To draw a circle of diameter 60 cm, open the compass to…",
+            "options": [
+                "40 cm",
+                "31 cm",
+                "30 cm",
+                "28 cm"
+            ],
+            "optionsEn": [
+                "40 cm",
+                "31 cm",
+                "30 cm",
+                "28 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 30 cm",
+            "explanationEn": "Correct answer: 30 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g014",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "වෘත්තයක මැද ලක්ෂ්‍යය?",
+            "promptEn": "The middle point of a circle is its…",
+            "options": [
+                "අරය",
+                "කේන්ද්‍රය",
+                "චාපය",
+                "ජ්‍යාය"
+            ],
+            "optionsEn": [
+                "radius",
+                "centre",
+                "arc",
+                "chord"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: කේන්ද්‍රය",
+            "explanationEn": "Correct answer: centre",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g015",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 28 cm වෘත්තයක් ඇඳීමට කවකටුව විවෘත කළ යුතු දුර?",
+            "promptEn": "To draw a circle of diameter 28 cm, open the compass to…",
+            "options": [
+                "17 cm",
+                "15 cm",
+                "12 cm",
+                "14 cm"
+            ],
+            "optionsEn": [
+                "17 cm",
+                "15 cm",
+                "12 cm",
+                "14 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 14 cm",
+            "explanationEn": "Correct answer: 14 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g016",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "වෘත්තය මත ලක්ෂ්‍ය දෙකක් යා කරන රේඛා ඛණ්ඩය?",
+            "promptEn": "A line segment joining two points on a circle is a…",
+            "options": [
+                "චාපය",
+                "ජ්‍යාය",
+                "කේන්ද්‍රය",
+                "අරය"
+            ],
+            "optionsEn": [
+                "arc",
+                "chord",
+                "centre",
+                "radius"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: ජ්‍යාය",
+            "explanationEn": "Correct answer: chord",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g017",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 34 cm නම් අරය?",
+            "promptEn": "Diameter 34 cm. Radius?",
+            "options": [
+                "17 cm",
+                "20 cm",
+                "18 cm",
+                "15 cm"
+            ],
+            "optionsEn": [
+                "17 cm",
+                "20 cm",
+                "18 cm",
+                "15 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 17 cm",
+            "explanationEn": "Correct answer: 17 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g018",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කවකටුව 5 cm ට විවෘත කර අඳින වෘත්තයේ විෂ්කම්භය?",
+            "promptEn": "A compass opened to 5 cm draws a circle. Its diameter?",
+            "options": [
+                "11 cm",
+                "13 cm",
+                "10 cm",
+                "8 cm"
+            ],
+            "optionsEn": [
+                "11 cm",
+                "13 cm",
+                "10 cm",
+                "8 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10 cm",
+            "explanationEn": "Correct answer: 10 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g019",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 80 cm වෘත්තයක් ඇඳීමට කවකටුව විවෘත කළ යුතු දුර?",
+            "promptEn": "To draw a circle of diameter 80 cm, open the compass to…",
+            "options": [
+                "50 cm",
+                "41 cm",
+                "38 cm",
+                "40 cm"
+            ],
+            "optionsEn": [
+                "50 cm",
+                "41 cm",
+                "38 cm",
+                "40 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 40 cm",
+            "explanationEn": "Correct answer: 40 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g020",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 6 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 6 cm. Diameter?",
+            "options": [
+                "15 cm",
+                "13 cm",
+                "12 cm",
+                "10 cm"
+            ],
+            "optionsEn": [
+                "15 cm",
+                "13 cm",
+                "12 cm",
+                "10 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 12 cm",
+            "explanationEn": "Correct answer: 12 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g021",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 62 cm නම් අරය?",
+            "promptEn": "Diameter 62 cm. Radius?",
+            "options": [
+                "32 cm",
+                "31 cm",
+                "29 cm",
+                "41 cm"
+            ],
+            "optionsEn": [
+                "32 cm",
+                "31 cm",
+                "29 cm",
+                "41 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 31 cm",
+            "explanationEn": "Correct answer: 31 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g022",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කවකටුව 21 cm ට විවෘත කර අඳින වෘත්තයේ විෂ්කම්භය?",
+            "promptEn": "A compass opened to 21 cm draws a circle. Its diameter?",
+            "options": [
+                "43 cm",
+                "40 cm",
+                "42 cm",
+                "52 cm"
+            ],
+            "optionsEn": [
+                "43 cm",
+                "40 cm",
+                "42 cm",
+                "52 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 42 cm",
+            "explanationEn": "Correct answer: 42 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g023",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කවකටුව 4 cm ට විවෘත කර අඳින වෘත්තයේ විෂ්කම්භය?",
+            "promptEn": "A compass opened to 4 cm draws a circle. Its diameter?",
+            "options": [
+                "11 cm",
+                "9 cm",
+                "6 cm",
+                "8 cm"
+            ],
+            "optionsEn": [
+                "11 cm",
+                "9 cm",
+                "6 cm",
+                "8 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8 cm",
+            "explanationEn": "Correct answer: 8 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g024",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කවකටුව 25 cm ට විවෘත කර අඳින වෘත්තයේ විෂ්කම්භය?",
+            "promptEn": "A compass opened to 25 cm draws a circle. Its diameter?",
+            "options": [
+                "48 cm",
+                "50 cm",
+                "51 cm",
+                "60 cm"
+            ],
+            "optionsEn": [
+                "48 cm",
+                "50 cm",
+                "51 cm",
+                "60 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 50 cm",
+            "explanationEn": "Correct answer: 50 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g025",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 78 cm නම් අරය?",
+            "promptEn": "Diameter 78 cm. Radius?",
+            "options": [
+                "49 cm",
+                "39 cm",
+                "37 cm",
+                "40 cm"
+            ],
+            "optionsEn": [
+                "49 cm",
+                "39 cm",
+                "37 cm",
+                "40 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 39 cm",
+            "explanationEn": "Correct answer: 39 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g026",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "වෘත්තයක දිගම ජ්‍යාය?",
+            "promptEn": "The longest chord of a circle is the…",
+            "options": [
+                "අරය",
+                "විෂ්කම්භය",
+                "කේන්ද්‍රය",
+                "චාපය"
+            ],
+            "optionsEn": [
+                "radius",
+                "diameter",
+                "centre",
+                "arc"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: විෂ්කම්භය",
+            "explanationEn": "Correct answer: diameter",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g027",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 64 cm නම් අරය?",
+            "promptEn": "Diameter 64 cm. Radius?",
+            "options": [
+                "33 cm",
+                "30 cm",
+                "42 cm",
+                "32 cm"
+            ],
+            "optionsEn": [
+                "33 cm",
+                "30 cm",
+                "42 cm",
+                "32 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 32 cm",
+            "explanationEn": "Correct answer: 32 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g028",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 52 cm වෘත්තයක් ඇඳීමට කවකටුව විවෘත කළ යුතු දුර?",
+            "promptEn": "To draw a circle of diameter 52 cm, open the compass to…",
+            "options": [
+                "36 cm",
+                "26 cm",
+                "24 cm",
+                "27 cm"
+            ],
+            "optionsEn": [
+                "36 cm",
+                "26 cm",
+                "24 cm",
+                "27 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 26 cm",
+            "explanationEn": "Correct answer: 26 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g029",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කවකටුව 23 cm ට විවෘත කර අඳින වෘත්තයේ විෂ්කම්භය?",
+            "promptEn": "A compass opened to 23 cm draws a circle. Its diameter?",
+            "options": [
+                "47 cm",
+                "46 cm",
+                "44 cm",
+                "56 cm"
+            ],
+            "optionsEn": [
+                "47 cm",
+                "46 cm",
+                "44 cm",
+                "56 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 46 cm",
+            "explanationEn": "Correct answer: 46 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g030",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 20 cm වෘත්තයක් ඇඳීමට කවකටුව විවෘත කළ යුතු දුර?",
+            "promptEn": "To draw a circle of diameter 20 cm, open the compass to…",
+            "options": [
+                "11 cm",
+                "13 cm",
+                "10 cm",
+                "8 cm"
+            ],
+            "optionsEn": [
+                "11 cm",
+                "13 cm",
+                "10 cm",
+                "8 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10 cm",
+            "explanationEn": "Correct answer: 10 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g031",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කවකටුව 22 cm ට විවෘත කර අඳින වෘත්තයේ විෂ්කම්භය?",
+            "promptEn": "A compass opened to 22 cm draws a circle. Its diameter?",
+            "options": [
+                "42 cm",
+                "54 cm",
+                "45 cm",
+                "44 cm"
+            ],
+            "optionsEn": [
+                "42 cm",
+                "54 cm",
+                "45 cm",
+                "44 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 44 cm",
+            "explanationEn": "Correct answer: 44 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g032",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කවකටුව 28 cm ට විවෘත කර අඳින වෘත්තයේ විෂ්කම්භය?",
+            "promptEn": "A compass opened to 28 cm draws a circle. Its diameter?",
+            "options": [
+                "56 cm",
+                "57 cm",
+                "54 cm",
+                "66 cm"
+            ],
+            "optionsEn": [
+                "56 cm",
+                "57 cm",
+                "54 cm",
+                "66 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 56 cm",
+            "explanationEn": "Correct answer: 56 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g033",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 22 cm වෘත්තයක් ඇඳීමට කවකටුව විවෘත කළ යුතු දුර?",
+            "promptEn": "To draw a circle of diameter 22 cm, open the compass to…",
+            "options": [
+                "12 cm",
+                "9 cm",
+                "11 cm",
+                "14 cm"
+            ],
+            "optionsEn": [
+                "12 cm",
+                "9 cm",
+                "11 cm",
+                "14 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 11 cm",
+            "explanationEn": "Correct answer: 11 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g034",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කවකටුව 10 cm ට විවෘත කර අඳින වෘත්තයේ විෂ්කම්භය?",
+            "promptEn": "A compass opened to 10 cm draws a circle. Its diameter?",
+            "options": [
+                "20 cm",
+                "30 cm",
+                "21 cm",
+                "18 cm"
+            ],
+            "optionsEn": [
+                "20 cm",
+                "30 cm",
+                "21 cm",
+                "18 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 20 cm",
+            "explanationEn": "Correct answer: 20 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g035",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කවකටුව 30 cm ට විවෘත කර අඳින වෘත්තයේ විෂ්කම්භය?",
+            "promptEn": "A compass opened to 30 cm draws a circle. Its diameter?",
+            "options": [
+                "61 cm",
+                "70 cm",
+                "60 cm",
+                "58 cm"
+            ],
+            "optionsEn": [
+                "61 cm",
+                "70 cm",
+                "60 cm",
+                "58 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 60 cm",
+            "explanationEn": "Correct answer: 60 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g036",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 2 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 2 cm. Diameter?",
+            "options": [
+                "5 cm",
+                "2 cm",
+                "4 cm",
+                "7 cm"
+            ],
+            "optionsEn": [
+                "5 cm",
+                "2 cm",
+                "4 cm",
+                "7 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4 cm",
+            "explanationEn": "Correct answer: 4 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g037",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කවකටුව 9 cm ට විවෘත කර අඳින වෘත්තයේ විෂ්කම්භය?",
+            "promptEn": "A compass opened to 9 cm draws a circle. Its diameter?",
+            "options": [
+                "19 cm",
+                "18 cm",
+                "21 cm",
+                "16 cm"
+            ],
+            "optionsEn": [
+                "19 cm",
+                "18 cm",
+                "21 cm",
+                "16 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 18 cm",
+            "explanationEn": "Correct answer: 18 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g038",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 22 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 22 cm. Diameter?",
+            "options": [
+                "45 cm",
+                "42 cm",
+                "54 cm",
+                "44 cm"
+            ],
+            "optionsEn": [
+                "45 cm",
+                "42 cm",
+                "54 cm",
+                "44 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 44 cm",
+            "explanationEn": "Correct answer: 44 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g039",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 8 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 8 cm. Diameter?",
+            "options": [
+                "19 cm",
+                "17 cm",
+                "14 cm",
+                "16 cm"
+            ],
+            "optionsEn": [
+                "19 cm",
+                "17 cm",
+                "14 cm",
+                "16 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 16 cm",
+            "explanationEn": "Correct answer: 16 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g040",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කවකටුව 18 cm ට විවෘත කර අඳින වෘත්තයේ විෂ්කම්භය?",
+            "promptEn": "A compass opened to 18 cm draws a circle. Its diameter?",
+            "options": [
+                "46 cm",
+                "34 cm",
+                "37 cm",
+                "36 cm"
+            ],
+            "optionsEn": [
+                "46 cm",
+                "34 cm",
+                "37 cm",
+                "36 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 36 cm",
+            "explanationEn": "Correct answer: 36 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g041",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 40 cm වෘත්තයක් ඇඳීමට කවකටුව විවෘත කළ යුතු දුර?",
+            "promptEn": "To draw a circle of diameter 40 cm, open the compass to…",
+            "options": [
+                "18 cm",
+                "20 cm",
+                "21 cm",
+                "30 cm"
+            ],
+            "optionsEn": [
+                "18 cm",
+                "20 cm",
+                "21 cm",
+                "30 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 20 cm",
+            "explanationEn": "Correct answer: 20 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g042",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 58 cm වෘත්තයක් ඇඳීමට කවකටුව විවෘත කළ යුතු දුර?",
+            "promptEn": "To draw a circle of diameter 58 cm, open the compass to…",
+            "options": [
+                "29 cm",
+                "30 cm",
+                "27 cm",
+                "39 cm"
+            ],
+            "optionsEn": [
+                "29 cm",
+                "30 cm",
+                "27 cm",
+                "39 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 29 cm",
+            "explanationEn": "Correct answer: 29 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g043",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 27 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 27 cm. Diameter?",
+            "options": [
+                "54 cm",
+                "55 cm",
+                "52 cm",
+                "64 cm"
+            ],
+            "optionsEn": [
+                "54 cm",
+                "55 cm",
+                "52 cm",
+                "64 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 54 cm",
+            "explanationEn": "Correct answer: 54 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g044",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 56 cm නම් අරය?",
+            "promptEn": "Diameter 56 cm. Radius?",
+            "options": [
+                "28 cm",
+                "26 cm",
+                "29 cm",
+                "38 cm"
+            ],
+            "optionsEn": [
+                "28 cm",
+                "26 cm",
+                "29 cm",
+                "38 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 28 cm",
+            "explanationEn": "Correct answer: 28 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g045",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 34 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 34 cm. Diameter?",
+            "options": [
+                "66 cm",
+                "78 cm",
+                "68 cm",
+                "69 cm"
+            ],
+            "optionsEn": [
+                "66 cm",
+                "78 cm",
+                "68 cm",
+                "69 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 68 cm",
+            "explanationEn": "Correct answer: 68 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g046",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කවකටුව 15 cm ට විවෘත කර අඳින වෘත්තයේ විෂ්කම්භය?",
+            "promptEn": "A compass opened to 15 cm draws a circle. Its diameter?",
+            "options": [
+                "28 cm",
+                "31 cm",
+                "40 cm",
+                "30 cm"
+            ],
+            "optionsEn": [
+                "28 cm",
+                "31 cm",
+                "40 cm",
+                "30 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 30 cm",
+            "explanationEn": "Correct answer: 30 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g047",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 35 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 35 cm. Diameter?",
+            "options": [
+                "70 cm",
+                "80 cm",
+                "71 cm",
+                "68 cm"
+            ],
+            "optionsEn": [
+                "70 cm",
+                "80 cm",
+                "71 cm",
+                "68 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 70 cm",
+            "explanationEn": "Correct answer: 70 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g048",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කවකටුව 16 cm ට විවෘත කර අඳින වෘත්තයේ විෂ්කම්භය?",
+            "promptEn": "A compass opened to 16 cm draws a circle. Its diameter?",
+            "options": [
+                "32 cm",
+                "33 cm",
+                "30 cm",
+                "42 cm"
+            ],
+            "optionsEn": [
+                "32 cm",
+                "33 cm",
+                "30 cm",
+                "42 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 32 cm",
+            "explanationEn": "Correct answer: 32 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g049",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 38 cm නම් අරය?",
+            "promptEn": "Diameter 38 cm. Radius?",
+            "options": [
+                "22 cm",
+                "20 cm",
+                "17 cm",
+                "19 cm"
+            ],
+            "optionsEn": [
+                "22 cm",
+                "20 cm",
+                "17 cm",
+                "19 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 19 cm",
+            "explanationEn": "Correct answer: 19 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g050",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 40 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 40 cm. Diameter?",
+            "options": [
+                "80 cm",
+                "81 cm",
+                "78 cm",
+                "90 cm"
+            ],
+            "optionsEn": [
+                "80 cm",
+                "81 cm",
+                "78 cm",
+                "90 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 80 cm",
+            "explanationEn": "Correct answer: 80 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g051",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 11 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 11 cm. Diameter?",
+            "options": [
+                "32 cm",
+                "22 cm",
+                "20 cm",
+                "23 cm"
+            ],
+            "optionsEn": [
+                "32 cm",
+                "22 cm",
+                "20 cm",
+                "23 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 22 cm",
+            "explanationEn": "Correct answer: 22 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g052",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 8 cm වෘත්තයක් ඇඳීමට කවකටුව විවෘත කළ යුතු දුර?",
+            "promptEn": "To draw a circle of diameter 8 cm, open the compass to…",
+            "options": [
+                "7 cm",
+                "5 cm",
+                "4 cm",
+                "2 cm"
+            ],
+            "optionsEn": [
+                "7 cm",
+                "5 cm",
+                "4 cm",
+                "2 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4 cm",
+            "explanationEn": "Correct answer: 4 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g053",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කවකටුව 11 cm ට විවෘත කර අඳින වෘත්තයේ විෂ්කම්භය?",
+            "promptEn": "A compass opened to 11 cm draws a circle. Its diameter?",
+            "options": [
+                "20 cm",
+                "22 cm",
+                "32 cm",
+                "23 cm"
+            ],
+            "optionsEn": [
+                "20 cm",
+                "22 cm",
+                "32 cm",
+                "23 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 22 cm",
+            "explanationEn": "Correct answer: 22 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g054",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කවකටුව 40 cm ට විවෘත කර අඳින වෘත්තයේ විෂ්කම්භය?",
+            "promptEn": "A compass opened to 40 cm draws a circle. Its diameter?",
+            "options": [
+                "78 cm",
+                "90 cm",
+                "81 cm",
+                "80 cm"
+            ],
+            "optionsEn": [
+                "78 cm",
+                "90 cm",
+                "81 cm",
+                "80 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 80 cm",
+            "explanationEn": "Correct answer: 80 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g055",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 44 cm නම් අරය?",
+            "promptEn": "Diameter 44 cm. Radius?",
+            "options": [
+                "22 cm",
+                "23 cm",
+                "32 cm",
+                "20 cm"
+            ],
+            "optionsEn": [
+                "22 cm",
+                "23 cm",
+                "32 cm",
+                "20 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 22 cm",
+            "explanationEn": "Correct answer: 22 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g056",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 16 cm නම් අරය?",
+            "promptEn": "Diameter 16 cm. Radius?",
+            "options": [
+                "6 cm",
+                "11 cm",
+                "8 cm",
+                "9 cm"
+            ],
+            "optionsEn": [
+                "6 cm",
+                "11 cm",
+                "8 cm",
+                "9 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8 cm",
+            "explanationEn": "Correct answer: 8 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g057",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 26 cm නම් අරය?",
+            "promptEn": "Diameter 26 cm. Radius?",
+            "options": [
+                "13 cm",
+                "14 cm",
+                "11 cm",
+                "16 cm"
+            ],
+            "optionsEn": [
+                "13 cm",
+                "14 cm",
+                "11 cm",
+                "16 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 13 cm",
+            "explanationEn": "Correct answer: 13 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g058",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කවකටුව 39 cm ට විවෘත කර අඳින වෘත්තයේ විෂ්කම්භය?",
+            "promptEn": "A compass opened to 39 cm draws a circle. Its diameter?",
+            "options": [
+                "78 cm",
+                "88 cm",
+                "79 cm",
+                "76 cm"
+            ],
+            "optionsEn": [
+                "78 cm",
+                "88 cm",
+                "79 cm",
+                "76 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 78 cm",
+            "explanationEn": "Correct answer: 78 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g059",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 34 cm වෘත්තයක් ඇඳීමට කවකටුව විවෘත කළ යුතු දුර?",
+            "promptEn": "To draw a circle of diameter 34 cm, open the compass to…",
+            "options": [
+                "18 cm",
+                "20 cm",
+                "15 cm",
+                "17 cm"
+            ],
+            "optionsEn": [
+                "18 cm",
+                "20 cm",
+                "15 cm",
+                "17 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 17 cm",
+            "explanationEn": "Correct answer: 17 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g060",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 54 cm වෘත්තයක් ඇඳීමට කවකටුව විවෘත කළ යුතු දුර?",
+            "promptEn": "To draw a circle of diameter 54 cm, open the compass to…",
+            "options": [
+                "37 cm",
+                "28 cm",
+                "25 cm",
+                "27 cm"
+            ],
+            "optionsEn": [
+                "37 cm",
+                "28 cm",
+                "25 cm",
+                "27 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 27 cm",
+            "explanationEn": "Correct answer: 27 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g061",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 12 cm වෘත්තයක් ඇඳීමට කවකටුව විවෘත කළ යුතු දුර?",
+            "promptEn": "To draw a circle of diameter 12 cm, open the compass to…",
+            "options": [
+                "7 cm",
+                "9 cm",
+                "4 cm",
+                "6 cm"
+            ],
+            "optionsEn": [
+                "7 cm",
+                "9 cm",
+                "4 cm",
+                "6 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6 cm",
+            "explanationEn": "Correct answer: 6 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g062",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 52 cm නම් අරය?",
+            "promptEn": "Diameter 52 cm. Radius?",
+            "options": [
+                "36 cm",
+                "26 cm",
+                "27 cm",
+                "24 cm"
+            ],
+            "optionsEn": [
+                "36 cm",
+                "26 cm",
+                "27 cm",
+                "24 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 26 cm",
+            "explanationEn": "Correct answer: 26 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g063",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 29 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 29 cm. Diameter?",
+            "options": [
+                "59 cm",
+                "58 cm",
+                "56 cm",
+                "68 cm"
+            ],
+            "optionsEn": [
+                "59 cm",
+                "58 cm",
+                "56 cm",
+                "68 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 58 cm",
+            "explanationEn": "Correct answer: 58 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g064",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 74 cm වෘත්තයක් ඇඳීමට කවකටුව විවෘත කළ යුතු දුර?",
+            "promptEn": "To draw a circle of diameter 74 cm, open the compass to…",
+            "options": [
+                "47 cm",
+                "38 cm",
+                "37 cm",
+                "35 cm"
+            ],
+            "optionsEn": [
+                "47 cm",
+                "38 cm",
+                "37 cm",
+                "35 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 37 cm",
+            "explanationEn": "Correct answer: 37 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g065",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 18 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 18 cm. Diameter?",
+            "options": [
+                "34 cm",
+                "46 cm",
+                "37 cm",
+                "36 cm"
+            ],
+            "optionsEn": [
+                "34 cm",
+                "46 cm",
+                "37 cm",
+                "36 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 36 cm",
+            "explanationEn": "Correct answer: 36 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g066",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 36 cm නම් අරය?",
+            "promptEn": "Diameter 36 cm. Radius?",
+            "options": [
+                "16 cm",
+                "18 cm",
+                "21 cm",
+                "19 cm"
+            ],
+            "optionsEn": [
+                "16 cm",
+                "18 cm",
+                "21 cm",
+                "19 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 18 cm",
+            "explanationEn": "Correct answer: 18 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g067",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කවකටුව 17 cm ට විවෘත කර අඳින වෘත්තයේ විෂ්කම්භය?",
+            "promptEn": "A compass opened to 17 cm draws a circle. Its diameter?",
+            "options": [
+                "32 cm",
+                "44 cm",
+                "34 cm",
+                "35 cm"
+            ],
+            "optionsEn": [
+                "32 cm",
+                "44 cm",
+                "34 cm",
+                "35 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 34 cm",
+            "explanationEn": "Correct answer: 34 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g068",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 4 cm වෘත්තයක් ඇඳීමට කවකටුව විවෘත කළ යුතු දුර?",
+            "promptEn": "To draw a circle of diameter 4 cm, open the compass to…",
+            "options": [
+                "3 cm",
+                "2 cm",
+                "0 cm",
+                "5 cm"
+            ],
+            "optionsEn": [
+                "3 cm",
+                "2 cm",
+                "0 cm",
+                "5 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2 cm",
+            "explanationEn": "Correct answer: 2 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g069",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කවකටුව 35 cm ට විවෘත කර අඳින වෘත්තයේ විෂ්කම්භය?",
+            "promptEn": "A compass opened to 35 cm draws a circle. Its diameter?",
+            "options": [
+                "71 cm",
+                "80 cm",
+                "70 cm",
+                "68 cm"
+            ],
+            "optionsEn": [
+                "71 cm",
+                "80 cm",
+                "70 cm",
+                "68 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 70 cm",
+            "explanationEn": "Correct answer: 70 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g070",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 68 cm වෘත්තයක් ඇඳීමට කවකටුව විවෘත කළ යුතු දුර?",
+            "promptEn": "To draw a circle of diameter 68 cm, open the compass to…",
+            "options": [
+                "34 cm",
+                "35 cm",
+                "44 cm",
+                "32 cm"
+            ],
+            "optionsEn": [
+                "34 cm",
+                "35 cm",
+                "44 cm",
+                "32 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 34 cm",
+            "explanationEn": "Correct answer: 34 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g071",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 76 cm නම් අරය?",
+            "promptEn": "Diameter 76 cm. Radius?",
+            "options": [
+                "38 cm",
+                "36 cm",
+                "48 cm",
+                "39 cm"
+            ],
+            "optionsEn": [
+                "38 cm",
+                "36 cm",
+                "48 cm",
+                "39 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 38 cm",
+            "explanationEn": "Correct answer: 38 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g072",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 76 cm වෘත්තයක් ඇඳීමට කවකටුව විවෘත කළ යුතු දුර?",
+            "promptEn": "To draw a circle of diameter 76 cm, open the compass to…",
+            "options": [
+                "36 cm",
+                "48 cm",
+                "38 cm",
+                "39 cm"
+            ],
+            "optionsEn": [
+                "36 cm",
+                "48 cm",
+                "38 cm",
+                "39 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 38 cm",
+            "explanationEn": "Correct answer: 38 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g073",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 21 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 21 cm. Diameter?",
+            "options": [
+                "43 cm",
+                "52 cm",
+                "42 cm",
+                "40 cm"
+            ],
+            "optionsEn": [
+                "43 cm",
+                "52 cm",
+                "42 cm",
+                "40 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 42 cm",
+            "explanationEn": "Correct answer: 42 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g074",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 23 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 23 cm. Diameter?",
+            "options": [
+                "44 cm",
+                "56 cm",
+                "46 cm",
+                "47 cm"
+            ],
+            "optionsEn": [
+                "44 cm",
+                "56 cm",
+                "46 cm",
+                "47 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 46 cm",
+            "explanationEn": "Correct answer: 46 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g075",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 30 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 30 cm. Diameter?",
+            "options": [
+                "70 cm",
+                "61 cm",
+                "58 cm",
+                "60 cm"
+            ],
+            "optionsEn": [
+                "70 cm",
+                "61 cm",
+                "58 cm",
+                "60 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 60 cm",
+            "explanationEn": "Correct answer: 60 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g076",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 33 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 33 cm. Diameter?",
+            "options": [
+                "76 cm",
+                "67 cm",
+                "64 cm",
+                "66 cm"
+            ],
+            "optionsEn": [
+                "76 cm",
+                "67 cm",
+                "64 cm",
+                "66 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 66 cm",
+            "explanationEn": "Correct answer: 66 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g077",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 58 cm නම් අරය?",
+            "promptEn": "Diameter 58 cm. Radius?",
+            "options": [
+                "27 cm",
+                "30 cm",
+                "29 cm",
+                "39 cm"
+            ],
+            "optionsEn": [
+                "27 cm",
+                "30 cm",
+                "29 cm",
+                "39 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 29 cm",
+            "explanationEn": "Correct answer: 29 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g078",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කවකටුව 37 cm ට විවෘත කර අඳින වෘත්තයේ විෂ්කම්භය?",
+            "promptEn": "A compass opened to 37 cm draws a circle. Its diameter?",
+            "options": [
+                "75 cm",
+                "84 cm",
+                "72 cm",
+                "74 cm"
+            ],
+            "optionsEn": [
+                "75 cm",
+                "84 cm",
+                "72 cm",
+                "74 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 74 cm",
+            "explanationEn": "Correct answer: 74 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g079",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 5 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 5 cm. Diameter?",
+            "options": [
+                "10 cm",
+                "13 cm",
+                "11 cm",
+                "8 cm"
+            ],
+            "optionsEn": [
+                "10 cm",
+                "13 cm",
+                "11 cm",
+                "8 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10 cm",
+            "explanationEn": "Correct answer: 10 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g080",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 50 cm නම් අරය?",
+            "promptEn": "Diameter 50 cm. Radius?",
+            "options": [
+                "23 cm",
+                "26 cm",
+                "25 cm",
+                "35 cm"
+            ],
+            "optionsEn": [
+                "23 cm",
+                "26 cm",
+                "25 cm",
+                "35 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 25 cm",
+            "explanationEn": "Correct answer: 25 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g081",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 68 cm නම් අරය?",
+            "promptEn": "Diameter 68 cm. Radius?",
+            "options": [
+                "34 cm",
+                "44 cm",
+                "32 cm",
+                "35 cm"
+            ],
+            "optionsEn": [
+                "34 cm",
+                "44 cm",
+                "32 cm",
+                "35 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 34 cm",
+            "explanationEn": "Correct answer: 34 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g082",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 56 cm වෘත්තයක් ඇඳීමට කවකටුව විවෘත කළ යුතු දුර?",
+            "promptEn": "To draw a circle of diameter 56 cm, open the compass to…",
+            "options": [
+                "38 cm",
+                "26 cm",
+                "29 cm",
+                "28 cm"
+            ],
+            "optionsEn": [
+                "38 cm",
+                "26 cm",
+                "29 cm",
+                "28 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 28 cm",
+            "explanationEn": "Correct answer: 28 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g083",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 28 cm නම් විෂ්කම්භය?",
+            "promptEn": "Radius 28 cm. Diameter?",
+            "options": [
+                "56 cm",
+                "54 cm",
+                "57 cm",
+                "66 cm"
+            ],
+            "optionsEn": [
+                "56 cm",
+                "54 cm",
+                "57 cm",
+                "66 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 56 cm",
+            "explanationEn": "Correct answer: 56 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g084",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 48 cm නම් අරය?",
+            "promptEn": "Diameter 48 cm. Radius?",
+            "options": [
+                "25 cm",
+                "22 cm",
+                "24 cm",
+                "34 cm"
+            ],
+            "optionsEn": [
+                "25 cm",
+                "22 cm",
+                "24 cm",
+                "34 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 24 cm",
+            "explanationEn": "Correct answer: 24 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        },
+        {
+            "key": "g6-ch01-g085",
+            "generated": true,
+            "topic": "circle",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කවකටුව 26 cm ට විවෘත කර අඳින වෘත්තයේ විෂ්කම්භය?",
+            "promptEn": "A compass opened to 26 cm draws a circle. Its diameter?",
+            "options": [
+                "50 cm",
+                "62 cm",
+                "53 cm",
+                "52 cm"
+            ],
+            "optionsEn": [
+                "50 cm",
+                "62 cm",
+                "53 cm",
+                "52 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 52 cm",
+            "explanationEn": "Correct answer: 52 cm",
+            "learningOutcome": "Circles: practice (circle)"
+        }
+    ]
 }

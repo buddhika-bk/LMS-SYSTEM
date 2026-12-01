@@ -1,243 +1,618 @@
 {
- "number": 17,
- "part": 2,
- "title": "ඝන වස්තු",
- "titleEn": "Solids",
- "outcomes": [
-  "ඝනකය, ඝනකාභය හා සවිධි චතුස්තලය යන ඝන වස්තුවල ආකෘති සෑදීම",
-  "එම ඝන වස්තුවල මුහුණත්වල හැඩ හා මුහුණත්, දාර හා ශීර්ෂ ගණන හඳුනා ගැනීම",
-  "එම ඝන වස්තු සෑදීමට විවිධ ජාල නිර්මාණය කිරීම"
- ],
- "outcomesEn": [
-  "Prepare models of a cube, cuboid and regular tetrahedron",
-  "Identify the shapes of the faces of these solids and the number of faces, edges and vertices each solid has",
-  "Create various nets to prepare models of these solids"
- ],
- "questions": [
-  {
-   "key": "g6-ch17-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "ඝනකයකට මුහුණත් කීයක් තිබේද?",
-   "promptEn": "How many faces does a cube have?",
-   "answer": "6",
-   "explanation": "ඝනකයකට සමචතුරස්‍රාකාර මුහුණත් 6 ක් ඇත.",
-   "explanationEn": "A cube has 6 square faces.",
-   "learningOutcome": "Count the faces of a cube"
-  },
-  {
-   "key": "g6-ch17-q02",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ඝනකයකට දාර කීයක් තිබේද?",
-   "promptEn": "How many edges does a cube have?",
-   "answer": "12",
-   "explanation": "ඝනකයේ උඩ මුහුණතේ දාර 4, යට මුහුණතේ දාර 4, සිරස් දාර 4 → 12.",
-   "explanationEn": "A cube has 4 edges on top, 4 on the bottom and 4 upright, making 12.",
-   "learningOutcome": "Count the edges of a cube"
-  },
-  {
-   "key": "g6-ch17-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ඝනකයකට ශීර්ෂ කීයක් තිබේද?",
-   "promptEn": "How many vertices does a cube have?",
-   "answer": "8",
-   "explanation": "උඩින් ශීර්ෂ 4 හා යටින් ශීර්ෂ 4 → 8.",
-   "explanationEn": "4 vertices on top and 4 on the bottom make 8.",
-   "learningOutcome": "Count the vertices of a cube"
-  },
-  {
-   "key": "g6-ch17-q04",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "ඝනකයක මුහුණත්වල හැඩය කුමක්ද?",
-   "promptEn": "What shape are the faces of a cube?",
-   "options": [
-    "සමචතුරස්‍රය",
-    "ත්‍රිකෝණය",
-    "වෘත්තය",
-    "ත්‍රපීසියම"
-   ],
-   "optionsEn": [
-    "Square",
-    "Triangle",
-    "Circle",
-    "Trapezium"
-   ],
-   "correct": 0,
-   "explanation": "ඝනකයක මුහුණත් 6 ම සමාන සමචතුරස්‍ර වේ.",
-   "explanationEn": "All 6 faces of a cube are equal squares.",
-   "learningOutcome": "Identify the shapes of faces"
-  },
-  {
-   "key": "g6-ch17-q05",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "සවිධි චතුස්තලයක මුහුණත්වල හැඩය කුමක්ද?",
-   "promptEn": "What shape are the faces of a regular tetrahedron?",
-   "options": [
-    "ත්‍රිකෝණය",
-    "සමචතුරස්‍රය",
-    "ඍජුකෝණාස්‍රය",
-    "වෘත්තය"
-   ],
-   "optionsEn": [
-    "Triangle",
-    "Square",
-    "Rectangle",
-    "Circle"
-   ],
-   "correct": 0,
-   "explanation": "සවිධි චතුස්තලයක මුහුණත් 4 ම සමාන ත්‍රිකෝණ වේ.",
-   "explanationEn": "All 4 faces of a regular tetrahedron are equal triangles.",
-   "learningOutcome": "Identify the shapes of faces"
-  },
-  {
-   "key": "g6-ch17-q06",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "සවිධි චතුස්තලයකට මුහුණත් කීයක් තිබේද?",
-   "promptEn": "How many faces does a regular tetrahedron have?",
-   "answer": "4",
-   "explanation": "\"චතුස්\" යනු හතරයි. සවිධි චතුස්තලයකට ත්‍රිකෝණාකාර මුහුණත් 4 ක් ඇත.",
-   "explanationEn": "\"Tetra\" means four. A regular tetrahedron has 4 triangular faces.",
-   "learningOutcome": "Count the faces of a tetrahedron"
-  },
-  {
-   "key": "g6-ch17-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සවිධි චතුස්තලයකට දාර කීයක් තිබේද?",
-   "promptEn": "How many edges does a regular tetrahedron have?",
-   "answer": "6",
-   "explanation": "පාදමේ ත්‍රිකෝණයේ දාර 3 හා ඉහළ ශීර්ෂයට යන දාර 3 → 6.",
-   "explanationEn": "3 edges on the base triangle and 3 edges up to the top vertex make 6.",
-   "learningOutcome": "Count the edges of a tetrahedron"
-  },
-  {
-   "key": "g6-ch17-q08",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සවිධි චතුස්තලයකට ශීර්ෂ කීයක් තිබේද?",
-   "promptEn": "How many vertices does a regular tetrahedron have?",
-   "answer": "4",
-   "explanation": "පාදමේ ශීර්ෂ 3 හා ඉහළින් ශීර්ෂ 1 → 4.",
-   "explanationEn": "3 vertices on the base and 1 at the top make 4.",
-   "learningOutcome": "Count the vertices of a tetrahedron"
-  },
-  {
-   "key": "g6-ch17-q09",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "ගිනිපෙට්ටියක හැඩයට වඩාත් සමාන ඝන වස්තුව කුමක්ද?",
-   "promptEn": "Which solid is a matchbox most like?",
-   "options": [
-    "ඝනකාභය",
-    "ඝනකය",
-    "සවිධි චතුස්තලය",
-    "ගෝලය"
-   ],
-   "optionsEn": [
-    "Cuboid",
-    "Cube",
-    "Regular tetrahedron",
-    "Sphere"
-   ],
-   "correct": 0,
-   "explanation": "ගිනිපෙට්ටියක මුහුණත් ඍජුකෝණාස්‍රාකාර නිසා එය ඝනකාභයකි.",
-   "explanationEn": "A matchbox has rectangular faces, so it is a cuboid.",
-   "learningOutcome": "Identify cuboids in daily life"
-  },
-  {
-   "key": "g6-ch17-q10",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ඝනකාභයක මුහුණත් සාමාන්‍යයෙන් කුමන හැඩයෙන් යුක්තද?",
-   "promptEn": "What shape are the faces of a cuboid usually?",
-   "options": [
-    "ඍජුකෝණාස්‍රය",
-    "ත්‍රිකෝණය",
-    "වෘත්තය",
-    "සමාන්තරාස්‍රය"
-   ],
-   "optionsEn": [
-    "Rectangle",
-    "Triangle",
-    "Circle",
-    "Parallelogram"
-   ],
-   "correct": 0,
-   "explanation": "ඝනකාභයක මුහුණත් 6 ඍජුකෝණාස්‍රාකාර වේ (සමහරක් සමචතුරස්‍ර විය හැක).",
-   "explanationEn": "The 6 faces of a cuboid are rectangles (some may be squares).",
-   "learningOutcome": "Identify the shapes of faces"
-  },
-  {
-   "key": "g6-ch17-q11",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "ඝනකයකට හා ඝනකාභයකට එක ම මුහුණත් ගණනක් ඇත.",
-   "promptEn": "A cube and a cuboid have the same number of faces.",
-   "correct": 0,
-   "explanation": "දෙකටම මුහුණත් 6 ක් ඇත.",
-   "explanationEn": "Both have 6 faces.",
-   "learningOutcome": "Compare solids"
-  },
-  {
-   "key": "g6-ch17-q12",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "සවිධි චතුස්තලයකට ශීර්ෂ 6 ක් ඇත.",
-   "promptEn": "A regular tetrahedron has 6 vertices.",
-   "correct": 1,
-   "explanation": "සවිධි චතුස්තලයකට ශීර්ෂ 4 ක් ද දාර 6 ක් ද ඇත.",
-   "explanationEn": "A regular tetrahedron has 4 vertices and 6 edges.",
-   "learningOutcome": "Count the vertices of a tetrahedron"
-  },
-  {
-   "key": "g6-ch17-q13",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ඝන වස්තුවක මුහුණත් දෙකක් හමු වන රේඛාව හඳුන්වන්නේ කෙසේද?",
-   "promptEn": "What is the line where two faces of a solid meet called?",
-   "options": [
-    "දාරය",
-    "ශීර්ෂය",
-    "මුහුණත",
-    "පෘෂ්ඨය"
-   ],
-   "optionsEn": [
-    "Edge",
-    "Vertex",
-    "Face",
-    "Surface"
-   ],
-   "correct": 0,
-   "explanation": "මුහුණත් දෙකක් හමු වන්නේ දාරයකදීය. දාර හමු වන ලක්ෂ්‍යය ශීර්ෂයයි.",
-   "explanationEn": "Two faces meet at an edge. Edges meet at a vertex.",
-   "learningOutcome": "Identify faces, edges and vertices"
-  },
-  {
-   "key": "g6-ch17-q14",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ඝනකයක ආකෘතියක් සෑදීමට අවශ්‍ය ජාලයේ සමචතුරස්‍ර කීයක් තිබිය යුතුද?",
-   "promptEn": "How many squares must a net for a model of a cube have?",
-   "answer": "6",
-   "explanation": "ඝනකයේ මුහුණත් 6 ම ජාලයේ සමචතුරස්‍ර ලෙස තිබිය යුතුය.",
-   "explanationEn": "Each of the cube's 6 faces appears as a square in the net.",
-   "learningOutcome": "Create nets for solids"
-  },
-  {
-   "key": "g6-ch17-q15",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ඝනකයක හා සවිධි චතුස්තලයක දාර ගණන්වල එකතුව කීයද?",
-   "promptEn": "What is the total number of edges of a cube and a regular tetrahedron together?",
-   "answer": "18",
-   "explanation": "ඝනකය 12 + සවිධි චතුස්තලය 6 = 18.",
-   "explanationEn": "Cube 12 + regular tetrahedron 6 = 18.",
-   "learningOutcome": "Count the edges of solids"
-  }
- ]
+    "number": 17,
+    "part": 2,
+    "title": "ඝන වස්තු",
+    "titleEn": "Solids",
+    "outcomes": [
+        "ඝනකය, ඝනකාභය හා සවිධි චතුස්තලය යන ඝන වස්තුවල ආකෘති සෑදීම",
+        "එම ඝන වස්තුවල මුහුණත්වල හැඩ හා මුහුණත්, දාර හා ශීර්ෂ ගණන හඳුනා ගැනීම",
+        "එම ඝන වස්තු සෑදීමට විවිධ ජාල නිර්මාණය කිරීම"
+    ],
+    "outcomesEn": [
+        "Prepare models of a cube, cuboid and regular tetrahedron",
+        "Identify the shapes of the faces of these solids and the number of faces, edges and vertices each solid has",
+        "Create various nets to prepare models of these solids"
+    ],
+    "questions": [
+        {
+            "key": "g6-ch17-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "ඝනකයකට මුහුණත් කීයක් තිබේද?",
+            "promptEn": "How many faces does a cube have?",
+            "answer": "6",
+            "explanation": "ඝනකයකට සමචතුරස්‍රාකාර මුහුණත් 6 ක් ඇත.",
+            "explanationEn": "A cube has 6 square faces.",
+            "learningOutcome": "Count the faces of a cube"
+        },
+        {
+            "key": "g6-ch17-q02",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ඝනකයකට දාර කීයක් තිබේද?",
+            "promptEn": "How many edges does a cube have?",
+            "answer": "12",
+            "explanation": "ඝනකයේ උඩ මුහුණතේ දාර 4, යට මුහුණතේ දාර 4, සිරස් දාර 4 → 12.",
+            "explanationEn": "A cube has 4 edges on top, 4 on the bottom and 4 upright, making 12.",
+            "learningOutcome": "Count the edges of a cube"
+        },
+        {
+            "key": "g6-ch17-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ඝනකයකට ශීර්ෂ කීයක් තිබේද?",
+            "promptEn": "How many vertices does a cube have?",
+            "answer": "8",
+            "explanation": "උඩින් ශීර්ෂ 4 හා යටින් ශීර්ෂ 4 → 8.",
+            "explanationEn": "4 vertices on top and 4 on the bottom make 8.",
+            "learningOutcome": "Count the vertices of a cube"
+        },
+        {
+            "key": "g6-ch17-q04",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "ඝනකයක මුහුණත්වල හැඩය කුමක්ද?",
+            "promptEn": "What shape are the faces of a cube?",
+            "options": [
+                "සමචතුරස්‍රය",
+                "ත්‍රිකෝණය",
+                "වෘත්තය",
+                "ත්‍රපීසියම"
+            ],
+            "optionsEn": [
+                "Square",
+                "Triangle",
+                "Circle",
+                "Trapezium"
+            ],
+            "correct": 0,
+            "explanation": "ඝනකයක මුහුණත් 6 ම සමාන සමචතුරස්‍ර වේ.",
+            "explanationEn": "All 6 faces of a cube are equal squares.",
+            "learningOutcome": "Identify the shapes of faces"
+        },
+        {
+            "key": "g6-ch17-q05",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "සවිධි චතුස්තලයක මුහුණත්වල හැඩය කුමක්ද?",
+            "promptEn": "What shape are the faces of a regular tetrahedron?",
+            "options": [
+                "ත්‍රිකෝණය",
+                "සමචතුරස්‍රය",
+                "ඍජුකෝණාස්‍රය",
+                "වෘත්තය"
+            ],
+            "optionsEn": [
+                "Triangle",
+                "Square",
+                "Rectangle",
+                "Circle"
+            ],
+            "correct": 0,
+            "explanation": "සවිධි චතුස්තලයක මුහුණත් 4 ම සමාන ත්‍රිකෝණ වේ.",
+            "explanationEn": "All 4 faces of a regular tetrahedron are equal triangles.",
+            "learningOutcome": "Identify the shapes of faces"
+        },
+        {
+            "key": "g6-ch17-q06",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "සවිධි චතුස්තලයකට මුහුණත් කීයක් තිබේද?",
+            "promptEn": "How many faces does a regular tetrahedron have?",
+            "answer": "4",
+            "explanation": "\"චතුස්\" යනු හතරයි. සවිධි චතුස්තලයකට ත්‍රිකෝණාකාර මුහුණත් 4 ක් ඇත.",
+            "explanationEn": "\"Tetra\" means four. A regular tetrahedron has 4 triangular faces.",
+            "learningOutcome": "Count the faces of a tetrahedron"
+        },
+        {
+            "key": "g6-ch17-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සවිධි චතුස්තලයකට දාර කීයක් තිබේද?",
+            "promptEn": "How many edges does a regular tetrahedron have?",
+            "answer": "6",
+            "explanation": "පාදමේ ත්‍රිකෝණයේ දාර 3 හා ඉහළ ශීර්ෂයට යන දාර 3 → 6.",
+            "explanationEn": "3 edges on the base triangle and 3 edges up to the top vertex make 6.",
+            "learningOutcome": "Count the edges of a tetrahedron"
+        },
+        {
+            "key": "g6-ch17-q08",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සවිධි චතුස්තලයකට ශීර්ෂ කීයක් තිබේද?",
+            "promptEn": "How many vertices does a regular tetrahedron have?",
+            "answer": "4",
+            "explanation": "පාදමේ ශීර්ෂ 3 හා ඉහළින් ශීර්ෂ 1 → 4.",
+            "explanationEn": "3 vertices on the base and 1 at the top make 4.",
+            "learningOutcome": "Count the vertices of a tetrahedron"
+        },
+        {
+            "key": "g6-ch17-q09",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "ගිනිපෙට්ටියක හැඩයට වඩාත් සමාන ඝන වස්තුව කුමක්ද?",
+            "promptEn": "Which solid is a matchbox most like?",
+            "options": [
+                "ඝනකාභය",
+                "ඝනකය",
+                "සවිධි චතුස්තලය",
+                "ගෝලය"
+            ],
+            "optionsEn": [
+                "Cuboid",
+                "Cube",
+                "Regular tetrahedron",
+                "Sphere"
+            ],
+            "correct": 0,
+            "explanation": "ගිනිපෙට්ටියක මුහුණත් ඍජුකෝණාස්‍රාකාර නිසා එය ඝනකාභයකි.",
+            "explanationEn": "A matchbox has rectangular faces, so it is a cuboid.",
+            "learningOutcome": "Identify cuboids in daily life"
+        },
+        {
+            "key": "g6-ch17-q10",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඝනකාභයක මුහුණත් සාමාන්‍යයෙන් කුමන හැඩයෙන් යුක්තද?",
+            "promptEn": "What shape are the faces of a cuboid usually?",
+            "options": [
+                "ඍජුකෝණාස්‍රය",
+                "ත්‍රිකෝණය",
+                "වෘත්තය",
+                "සමාන්තරාස්‍රය"
+            ],
+            "optionsEn": [
+                "Rectangle",
+                "Triangle",
+                "Circle",
+                "Parallelogram"
+            ],
+            "correct": 0,
+            "explanation": "ඝනකාභයක මුහුණත් 6 ඍජුකෝණාස්‍රාකාර වේ (සමහරක් සමචතුරස්‍ර විය හැක).",
+            "explanationEn": "The 6 faces of a cuboid are rectangles (some may be squares).",
+            "learningOutcome": "Identify the shapes of faces"
+        },
+        {
+            "key": "g6-ch17-q11",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "ඝනකයකට හා ඝනකාභයකට එක ම මුහුණත් ගණනක් ඇත.",
+            "promptEn": "A cube and a cuboid have the same number of faces.",
+            "correct": 0,
+            "explanation": "දෙකටම මුහුණත් 6 ක් ඇත.",
+            "explanationEn": "Both have 6 faces.",
+            "learningOutcome": "Compare solids"
+        },
+        {
+            "key": "g6-ch17-q12",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "සවිධි චතුස්තලයකට ශීර්ෂ 6 ක් ඇත.",
+            "promptEn": "A regular tetrahedron has 6 vertices.",
+            "correct": 1,
+            "explanation": "සවිධි චතුස්තලයකට ශීර්ෂ 4 ක් ද දාර 6 ක් ද ඇත.",
+            "explanationEn": "A regular tetrahedron has 4 vertices and 6 edges.",
+            "learningOutcome": "Count the vertices of a tetrahedron"
+        },
+        {
+            "key": "g6-ch17-q13",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඝන වස්තුවක මුහුණත් දෙකක් හමු වන රේඛාව හඳුන්වන්නේ කෙසේද?",
+            "promptEn": "What is the line where two faces of a solid meet called?",
+            "options": [
+                "දාරය",
+                "ශීර්ෂය",
+                "මුහුණත",
+                "පෘෂ්ඨය"
+            ],
+            "optionsEn": [
+                "Edge",
+                "Vertex",
+                "Face",
+                "Surface"
+            ],
+            "correct": 0,
+            "explanation": "මුහුණත් දෙකක් හමු වන්නේ දාරයකදීය. දාර හමු වන ලක්ෂ්‍යය ශීර්ෂයයි.",
+            "explanationEn": "Two faces meet at an edge. Edges meet at a vertex.",
+            "learningOutcome": "Identify faces, edges and vertices"
+        },
+        {
+            "key": "g6-ch17-q14",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ඝනකයක ආකෘතියක් සෑදීමට අවශ්‍ය ජාලයේ සමචතුරස්‍ර කීයක් තිබිය යුතුද?",
+            "promptEn": "How many squares must a net for a model of a cube have?",
+            "answer": "6",
+            "explanation": "ඝනකයේ මුහුණත් 6 ම ජාලයේ සමචතුරස්‍ර ලෙස තිබිය යුතුය.",
+            "explanationEn": "Each of the cube's 6 faces appears as a square in the net.",
+            "learningOutcome": "Create nets for solids"
+        },
+        {
+            "key": "g6-ch17-q15",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ඝනකයක හා සවිධි චතුස්තලයක දාර ගණන්වල එකතුව කීයද?",
+            "promptEn": "What is the total number of edges of a cube and a regular tetrahedron together?",
+            "answer": "18",
+            "explanation": "ඝනකය 12 + සවිධි චතුස්තලය 6 = 18.",
+            "explanationEn": "Cube 12 + regular tetrahedron 6 = 18.",
+            "learningOutcome": "Count the edges of solids"
+        },
+        {
+            "key": "g6-ch17-g001",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඝනකය: දාර කීයද?",
+            "promptEn": "How many edges does a cube have?",
+            "options": [
+                "12",
+                "15",
+                "10",
+                "13"
+            ],
+            "optionsEn": [
+                "12",
+                "15",
+                "10",
+                "13"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g6-ch17-g002",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඝනකය: ශීර්ෂ කීයද?",
+            "promptEn": "How many vertices does a cube have?",
+            "options": [
+                "9",
+                "11",
+                "6",
+                "8"
+            ],
+            "optionsEn": [
+                "9",
+                "11",
+                "6",
+                "8"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g6-ch17-g003",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමචතුරස්‍ර පිරමීඩය: ශීර්ෂ කීයද?",
+            "promptEn": "How many vertices does a square pyramid have?",
+            "options": [
+                "8",
+                "3",
+                "5",
+                "6"
+            ],
+            "optionsEn": [
+                "8",
+                "3",
+                "5",
+                "6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g6-ch17-g004",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමචතුරස්‍ර පිරමීඩය: මුහුණත් කීයද?",
+            "promptEn": "How many faces does a square pyramid have?",
+            "options": [
+                "6",
+                "3",
+                "5",
+                "8"
+            ],
+            "optionsEn": [
+                "6",
+                "3",
+                "5",
+                "8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g6-ch17-g005",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමචතුරස්‍ර පිරමීඩය: දාර කීයද?",
+            "promptEn": "How many edges does a square pyramid have?",
+            "options": [
+                "6",
+                "9",
+                "11",
+                "8"
+            ],
+            "optionsEn": [
+                "6",
+                "9",
+                "11",
+                "8"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g6-ch17-g006",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණ ප්‍රිස්මය: දාර කීයද?",
+            "promptEn": "How many edges does a triangular prism have?",
+            "options": [
+                "7",
+                "12",
+                "9",
+                "10"
+            ],
+            "optionsEn": [
+                "7",
+                "12",
+                "9",
+                "10"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g6-ch17-g007",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "චතුස්තලය: දාර කීයද?",
+            "promptEn": "How many edges does a tetrahedron have?",
+            "options": [
+                "9",
+                "7",
+                "4",
+                "6"
+            ],
+            "optionsEn": [
+                "9",
+                "7",
+                "4",
+                "6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g6-ch17-g008",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඝනකාභය: මුහුණත් කීයද?",
+            "promptEn": "How many faces does a cuboid have?",
+            "options": [
+                "7",
+                "6",
+                "4",
+                "9"
+            ],
+            "optionsEn": [
+                "7",
+                "6",
+                "4",
+                "9"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g6-ch17-g009",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "චතුස්තලය: මුහුණත් කීයද?",
+            "promptEn": "How many faces does a tetrahedron have?",
+            "options": [
+                "7",
+                "5",
+                "2",
+                "4"
+            ],
+            "optionsEn": [
+                "7",
+                "5",
+                "2",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g6-ch17-g010",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණ ප්‍රිස්මය: මුහුණත් කීයද?",
+            "promptEn": "How many faces does a triangular prism have?",
+            "options": [
+                "3",
+                "8",
+                "5",
+                "6"
+            ],
+            "optionsEn": [
+                "3",
+                "8",
+                "5",
+                "6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g6-ch17-g011",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඝනකාභය: ශීර්ෂ කීයද?",
+            "promptEn": "How many vertices does a cuboid have?",
+            "options": [
+                "8",
+                "6",
+                "11",
+                "9"
+            ],
+            "optionsEn": [
+                "8",
+                "6",
+                "11",
+                "9"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g6-ch17-g012",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඝනකාභය: දාර කීයද?",
+            "promptEn": "How many edges does a cuboid have?",
+            "options": [
+                "15",
+                "13",
+                "12",
+                "10"
+            ],
+            "optionsEn": [
+                "15",
+                "13",
+                "12",
+                "10"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g6-ch17-g013",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "චතුස්තලය: ශීර්ෂ කීයද?",
+            "promptEn": "How many vertices does a tetrahedron have?",
+            "options": [
+                "7",
+                "5",
+                "2",
+                "4"
+            ],
+            "optionsEn": [
+                "7",
+                "5",
+                "2",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g6-ch17-g014",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඝනකය: මුහුණත් කීයද?",
+            "promptEn": "How many faces does a cube have?",
+            "options": [
+                "9",
+                "7",
+                "4",
+                "6"
+            ],
+            "optionsEn": [
+                "9",
+                "7",
+                "4",
+                "6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Solids: practice (solids)"
+        },
+        {
+            "key": "g6-ch17-g015",
+            "generated": true,
+            "topic": "solids",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණ ප්‍රිස්මය: ශීර්ෂ කීයද?",
+            "promptEn": "How many vertices does a triangular prism have?",
+            "options": [
+                "7",
+                "9",
+                "6",
+                "4"
+            ],
+            "optionsEn": [
+                "7",
+                "9",
+                "6",
+                "4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Solids: practice (solids)"
+        }
+    ]
 }

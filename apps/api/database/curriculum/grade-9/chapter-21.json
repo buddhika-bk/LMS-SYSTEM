@@ -1,267 +1,492 @@
 {
- "number": 21,
- "part": 3,
- "title": "අසමානතා",
- "titleEn": "Inequalities",
- "outcomes": [
-  "x + a ≥ b ආකාරයේ හා ax ≥ b ආකාරයේ අසමානතා විසඳීම",
-  "අසමානතාවක නිඛිල විසඳුම් සෙවීම",
-  "අසමානතාවක විසඳුම් සංඛ්‍යා රේඛාව මත නිරූපණය කිරීම"
- ],
- "outcomesEn": [
-  "Solve inequalities of the form x + a ≥ b and ax ≥ b",
-  "Find the integral solutions of an inequality",
-  "Represent the solutions of an inequality on a number line"
- ],
- "questions": [
-  {
-   "key": "g9-ch21-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "x + 3 > 7 විසඳූ විට කුමක්ද?",
-   "promptEn": "Solve x + 3 > 7.",
-   "options": [
-    "x > 4",
-    "x > 10",
-    "x < 4",
-    "x = 4"
-   ],
-   "optionsEn": [
-    "x > 4",
-    "x > 10",
-    "x < 4",
-    "x = 4"
-   ],
-   "correct": 0,
-   "explanation": "දෙපැත්තෙන්ම 3 අඩු කරයි: x > 4.",
-   "explanationEn": "Subtract 3 from both sides: x > 4.",
-   "learningOutcome": "Solve inequalities of the form x + a > b"
-  },
-  {
-   "key": "g9-ch21-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "2x ≤ 10 විසඳූ විට කුමක්ද?",
-   "promptEn": "Solve 2x ≤ 10.",
-   "options": [
-    "x ≤ 5",
-    "x ≥ 5",
-    "x ≤ 20",
-    "x < 5"
-   ],
-   "optionsEn": [
-    "x ≤ 5",
-    "x ≥ 5",
-    "x ≤ 20",
-    "x < 5"
-   ],
-   "correct": 0,
-   "explanation": "දෙපැත්තම 2 න් බෙදයි: x ≤ 5.",
-   "explanationEn": "Divide both sides by 2: x ≤ 5.",
-   "learningOutcome": "Solve inequalities of the form ax ≤ b"
-  },
-  {
-   "key": "g9-ch21-q03",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "x − 5 ≥ −2 විසඳූ විට කුමක්ද?",
-   "promptEn": "Solve x − 5 ≥ −2.",
-   "options": [
-    "x ≥ 3",
-    "x ≥ −7",
-    "x ≤ 3",
-    "x ≥ 7"
-   ],
-   "optionsEn": [
-    "x ≥ 3",
-    "x ≥ −7",
-    "x ≤ 3",
-    "x ≥ 7"
-   ],
-   "correct": 0,
-   "explanation": "දෙපැත්තටම 5 එකතු කරයි: x ≥ 3.",
-   "explanationEn": "Add 5 to both sides: x ≥ 3.",
-   "learningOutcome": "Solve inequalities of the form x + a ≥ b"
-  },
-  {
-   "key": "g9-ch21-q04",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "−3x < 12 විසඳූ විට කුමක්ද?",
-   "promptEn": "Solve −3x < 12.",
-   "options": [
-    "x > −4",
-    "x < −4",
-    "x > 4",
-    "x < 4"
-   ],
-   "optionsEn": [
-    "x > −4",
-    "x < −4",
-    "x > 4",
-    "x < 4"
-   ],
-   "correct": 0,
-   "explanation": "සෘණ සංඛ්‍යාවකින් බෙදන විට අසමානතා ලකුණ මාරු වේ: x > −4.",
-   "explanationEn": "Dividing by a negative number reverses the sign: x > −4.",
-   "learningOutcome": "Solve inequalities of the form ax < b"
-  },
-  {
-   "key": "g9-ch21-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "x + 2 < 6 වන ධන නිඛිල විසඳුම් කීයක් තිබේද?",
-   "promptEn": "How many positive integer solutions does x + 2 < 6 have?",
-   "answer": "3",
-   "explanation": "x < 4 → 1, 2, 3.",
-   "explanationEn": "x < 4, so 1, 2 and 3.",
-   "learningOutcome": "Find integral solutions"
-  },
-  {
-   "key": "g9-ch21-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "3x ≤ 15 තෘප්ත කරන විශාලතම නිඛිලය කුමක්ද?",
-   "promptEn": "What is the largest integer satisfying 3x ≤ 15?",
-   "answer": "5",
-   "explanation": "x ≤ 5.",
-   "explanationEn": "x ≤ 5.",
-   "learningOutcome": "Find integral solutions"
-  },
-  {
-   "key": "g9-ch21-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "−2 ≤ x < 3 තෘප්ත කරන නිඛිල කීයක් තිබේද?",
-   "promptEn": "How many integers satisfy −2 ≤ x < 3?",
-   "answer": "5",
-   "explanation": "−2, −1, 0, 1, 2 → 5.",
-   "explanationEn": "−2, −1, 0, 1, 2: 5 integers.",
-   "learningOutcome": "Find integral solutions"
-  },
-  {
-   "key": "g9-ch21-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "2x + 1 > 9 තෘප්ත කරන කුඩාම නිඛිලය කුමක්ද?",
-   "promptEn": "What is the smallest integer satisfying 2x + 1 > 9?",
-   "answer": "5",
-   "explanation": "2x > 8 → x > 4. කුඩාම නිඛිලය 5.",
-   "explanationEn": "2x > 8, so x > 4 and the smallest integer is 5.",
-   "learningOutcome": "Find integral solutions"
-  },
-  {
-   "key": "g9-ch21-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "x ≥ −1 සංඛ්‍යා රේඛාවේ නිරූපණය කරන්නේ කෙසේද?",
-   "promptEn": "How is x ≥ −1 shown on a number line?",
-   "options": [
-    "−1 මත කළු රවුමක් හා දකුණට ඊතලයක්",
-    "−1 මත හිස් රවුමක් හා දකුණට ඊතලයක්",
-    "−1 මත කළු රවුමක් හා වමට ඊතලයක්",
-    "−1 මත හිස් රවුමක් හා වමට ඊතලයක්"
-   ],
-   "optionsEn": [
-    "A filled circle at −1 with an arrow to the right",
-    "An open circle at −1 with an arrow to the right",
-    "A filled circle at −1 with an arrow to the left",
-    "An open circle at −1 with an arrow to the left"
-   ],
-   "correct": 0,
-   "explanation": "−1 ඇතුළත් (කළු), විශාල අගයන් දකුණට.",
-   "explanationEn": "−1 is included (filled) and larger values go right.",
-   "learningOutcome": "Represent solutions on a number line"
-  },
-  {
-   "key": "g9-ch21-q10",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "x > 2 අසමානතාවට 2 විසඳුමක් වේ.",
-   "promptEn": "2 is a solution of x > 2.",
-   "correct": 1,
-   "explanation": "2, 2 ට වඩා විශාල නොවේ.",
-   "explanationEn": "2 is not greater than 2.",
-   "learningOutcome": "Solve inequalities"
-  },
-  {
-   "key": "g9-ch21-q11",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "අසමානතාවක දෙපැත්තම සෘණ සංඛ්‍යාවකින් ගුණ කළ විට අසමානතා ලකුණ මාරු විය යුතුය.",
-   "promptEn": "Multiplying both sides of an inequality by a negative number reverses the sign.",
-   "correct": 0,
-   "explanation": "උදා: 2 < 3 නමුත් −2 > −3.",
-   "explanationEn": "For example 2 < 3 but −2 > −3.",
-   "learningOutcome": "Solve inequalities of the form ax < b"
-  },
-  {
-   "key": "g9-ch21-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "ශ්‍රී ලංකාවේ අවුරුදු 55 හෝ ඊට වැඩි අය ජ්‍යෙෂ්ඨ පුරවැසියන් වේ. ජ්‍යෙෂ්ඨ පුරවැසියෙකුගේ වයස t නම් අසමානතාව කුමක්ද?",
-   "promptEn": "In Sri Lanka a person aged 55 or older is a senior citizen. If a senior citizen's age is t, which inequality is correct?",
-   "options": [
-    "t ≥ 55",
-    "t > 55",
-    "t ≤ 55",
-    "t < 55"
-   ],
-   "optionsEn": [
-    "t ≥ 55",
-    "t > 55",
-    "t ≤ 55",
-    "t < 55"
-   ],
-   "correct": 0,
-   "explanation": "\"55 හෝ ඊට වැඩි\" → t ≥ 55.",
-   "explanationEn": "\"55 or older\" means t ≥ 55.",
-   "learningOutcome": "Write inequalities from situations"
-  },
-  {
-   "key": "g9-ch21-q13",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "x/2 ≥ 3 හි විසඳුම x ≥ 6 වේ.",
-   "promptEn": "The solution of x/2 ≥ 3 is x ≥ 6.",
-   "correct": 0,
-   "explanation": "දෙපැත්තම 2 න් ගුණ කරයි.",
-   "explanationEn": "Multiply both sides by 2.",
-   "learningOutcome": "Solve inequalities"
-  },
-  {
-   "key": "g9-ch21-q14",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "x − 4 ≤ 1 තෘප්ත කරන විශාලතම නිඛිලය කුමක්ද?",
-   "promptEn": "What is the largest integer satisfying x − 4 ≤ 1?",
-   "answer": "5",
-   "explanation": "x ≤ 5.",
-   "explanationEn": "x ≤ 5.",
-   "learningOutcome": "Find integral solutions"
-  },
-  {
-   "key": "g9-ch21-q15",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "4x > −8 විසඳූ විට කුමක්ද?",
-   "promptEn": "Solve 4x > −8.",
-   "options": [
-    "x > −2",
-    "x < −2",
-    "x > 2",
-    "x > −32"
-   ],
-   "optionsEn": [
-    "x > −2",
-    "x < −2",
-    "x > 2",
-    "x > −32"
-   ],
-   "correct": 0,
-   "explanation": "ධන සංඛ්‍යාවකින් බෙදන නිසා ලකුණ නොවෙනස්ව: x > −2.",
-   "explanationEn": "Dividing by a positive number keeps the sign: x > −2.",
-   "learningOutcome": "Solve inequalities of the form ax > b"
-  }
- ]
+    "number": 21,
+    "part": 3,
+    "title": "අසමානතා",
+    "titleEn": "Inequalities",
+    "outcomes": [
+        "x + a ≥ b ආකාරයේ හා ax ≥ b ආකාරයේ අසමානතා විසඳීම",
+        "අසමානතාවක නිඛිල විසඳුම් සෙවීම",
+        "අසමානතාවක විසඳුම් සංඛ්‍යා රේඛාව මත නිරූපණය කිරීම"
+    ],
+    "outcomesEn": [
+        "Solve inequalities of the form x + a ≥ b and ax ≥ b",
+        "Find the integral solutions of an inequality",
+        "Represent the solutions of an inequality on a number line"
+    ],
+    "questions": [
+        {
+            "key": "g9-ch21-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "x + 3 > 7 විසඳූ විට කුමක්ද?",
+            "promptEn": "Solve x + 3 > 7.",
+            "options": [
+                "x > 4",
+                "x > 10",
+                "x < 4",
+                "x = 4"
+            ],
+            "optionsEn": [
+                "x > 4",
+                "x > 10",
+                "x < 4",
+                "x = 4"
+            ],
+            "correct": 0,
+            "explanation": "දෙපැත්තෙන්ම 3 අඩු කරයි: x > 4.",
+            "explanationEn": "Subtract 3 from both sides: x > 4.",
+            "learningOutcome": "Solve inequalities of the form x + a > b"
+        },
+        {
+            "key": "g9-ch21-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "2x ≤ 10 විසඳූ විට කුමක්ද?",
+            "promptEn": "Solve 2x ≤ 10.",
+            "options": [
+                "x ≤ 5",
+                "x ≥ 5",
+                "x ≤ 20",
+                "x < 5"
+            ],
+            "optionsEn": [
+                "x ≤ 5",
+                "x ≥ 5",
+                "x ≤ 20",
+                "x < 5"
+            ],
+            "correct": 0,
+            "explanation": "දෙපැත්තම 2 න් බෙදයි: x ≤ 5.",
+            "explanationEn": "Divide both sides by 2: x ≤ 5.",
+            "learningOutcome": "Solve inequalities of the form ax ≤ b"
+        },
+        {
+            "key": "g9-ch21-q03",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x − 5 ≥ −2 විසඳූ විට කුමක්ද?",
+            "promptEn": "Solve x − 5 ≥ −2.",
+            "options": [
+                "x ≥ 3",
+                "x ≥ −7",
+                "x ≤ 3",
+                "x ≥ 7"
+            ],
+            "optionsEn": [
+                "x ≥ 3",
+                "x ≥ −7",
+                "x ≤ 3",
+                "x ≥ 7"
+            ],
+            "correct": 0,
+            "explanation": "දෙපැත්තටම 5 එකතු කරයි: x ≥ 3.",
+            "explanationEn": "Add 5 to both sides: x ≥ 3.",
+            "learningOutcome": "Solve inequalities of the form x + a ≥ b"
+        },
+        {
+            "key": "g9-ch21-q04",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "−3x < 12 විසඳූ විට කුමක්ද?",
+            "promptEn": "Solve −3x < 12.",
+            "options": [
+                "x > −4",
+                "x < −4",
+                "x > 4",
+                "x < 4"
+            ],
+            "optionsEn": [
+                "x > −4",
+                "x < −4",
+                "x > 4",
+                "x < 4"
+            ],
+            "correct": 0,
+            "explanation": "සෘණ සංඛ්‍යාවකින් බෙදන විට අසමානතා ලකුණ මාරු වේ: x > −4.",
+            "explanationEn": "Dividing by a negative number reverses the sign: x > −4.",
+            "learningOutcome": "Solve inequalities of the form ax < b"
+        },
+        {
+            "key": "g9-ch21-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "x + 2 < 6 වන ධන නිඛිල විසඳුම් කීයක් තිබේද?",
+            "promptEn": "How many positive integer solutions does x + 2 < 6 have?",
+            "answer": "3",
+            "explanation": "x < 4 → 1, 2, 3.",
+            "explanationEn": "x < 4, so 1, 2 and 3.",
+            "learningOutcome": "Find integral solutions"
+        },
+        {
+            "key": "g9-ch21-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "3x ≤ 15 තෘප්ත කරන විශාලතම නිඛිලය කුමක්ද?",
+            "promptEn": "What is the largest integer satisfying 3x ≤ 15?",
+            "answer": "5",
+            "explanation": "x ≤ 5.",
+            "explanationEn": "x ≤ 5.",
+            "learningOutcome": "Find integral solutions"
+        },
+        {
+            "key": "g9-ch21-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "−2 ≤ x < 3 තෘප්ත කරන නිඛිල කීයක් තිබේද?",
+            "promptEn": "How many integers satisfy −2 ≤ x < 3?",
+            "answer": "5",
+            "explanation": "−2, −1, 0, 1, 2 → 5.",
+            "explanationEn": "−2, −1, 0, 1, 2: 5 integers.",
+            "learningOutcome": "Find integral solutions"
+        },
+        {
+            "key": "g9-ch21-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "2x + 1 > 9 තෘප්ත කරන කුඩාම නිඛිලය කුමක්ද?",
+            "promptEn": "What is the smallest integer satisfying 2x + 1 > 9?",
+            "answer": "5",
+            "explanation": "2x > 8 → x > 4. කුඩාම නිඛිලය 5.",
+            "explanationEn": "2x > 8, so x > 4 and the smallest integer is 5.",
+            "learningOutcome": "Find integral solutions"
+        },
+        {
+            "key": "g9-ch21-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x ≥ −1 සංඛ්‍යා රේඛාවේ නිරූපණය කරන්නේ කෙසේද?",
+            "promptEn": "How is x ≥ −1 shown on a number line?",
+            "options": [
+                "−1 මත කළු රවුමක් හා දකුණට ඊතලයක්",
+                "−1 මත හිස් රවුමක් හා දකුණට ඊතලයක්",
+                "−1 මත කළු රවුමක් හා වමට ඊතලයක්",
+                "−1 මත හිස් රවුමක් හා වමට ඊතලයක්"
+            ],
+            "optionsEn": [
+                "A filled circle at −1 with an arrow to the right",
+                "An open circle at −1 with an arrow to the right",
+                "A filled circle at −1 with an arrow to the left",
+                "An open circle at −1 with an arrow to the left"
+            ],
+            "correct": 0,
+            "explanation": "−1 ඇතුළත් (කළු), විශාල අගයන් දකුණට.",
+            "explanationEn": "−1 is included (filled) and larger values go right.",
+            "learningOutcome": "Represent solutions on a number line"
+        },
+        {
+            "key": "g9-ch21-q10",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "x > 2 අසමානතාවට 2 විසඳුමක් වේ.",
+            "promptEn": "2 is a solution of x > 2.",
+            "correct": 1,
+            "explanation": "2, 2 ට වඩා විශාල නොවේ.",
+            "explanationEn": "2 is not greater than 2.",
+            "learningOutcome": "Solve inequalities"
+        },
+        {
+            "key": "g9-ch21-q11",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "අසමානතාවක දෙපැත්තම සෘණ සංඛ්‍යාවකින් ගුණ කළ විට අසමානතා ලකුණ මාරු විය යුතුය.",
+            "promptEn": "Multiplying both sides of an inequality by a negative number reverses the sign.",
+            "correct": 0,
+            "explanation": "උදා: 2 < 3 නමුත් −2 > −3.",
+            "explanationEn": "For example 2 < 3 but −2 > −3.",
+            "learningOutcome": "Solve inequalities of the form ax < b"
+        },
+        {
+            "key": "g9-ch21-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "ශ්‍රී ලංකාවේ අවුරුදු 55 හෝ ඊට වැඩි අය ජ්‍යෙෂ්ඨ පුරවැසියන් වේ. ජ්‍යෙෂ්ඨ පුරවැසියෙකුගේ වයස t නම් අසමානතාව කුමක්ද?",
+            "promptEn": "In Sri Lanka a person aged 55 or older is a senior citizen. If a senior citizen's age is t, which inequality is correct?",
+            "options": [
+                "t ≥ 55",
+                "t > 55",
+                "t ≤ 55",
+                "t < 55"
+            ],
+            "optionsEn": [
+                "t ≥ 55",
+                "t > 55",
+                "t ≤ 55",
+                "t < 55"
+            ],
+            "correct": 0,
+            "explanation": "\"55 හෝ ඊට වැඩි\" → t ≥ 55.",
+            "explanationEn": "\"55 or older\" means t ≥ 55.",
+            "learningOutcome": "Write inequalities from situations"
+        },
+        {
+            "key": "g9-ch21-q13",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "x/2 ≥ 3 හි විසඳුම x ≥ 6 වේ.",
+            "promptEn": "The solution of x/2 ≥ 3 is x ≥ 6.",
+            "correct": 0,
+            "explanation": "දෙපැත්තම 2 න් ගුණ කරයි.",
+            "explanationEn": "Multiply both sides by 2.",
+            "learningOutcome": "Solve inequalities"
+        },
+        {
+            "key": "g9-ch21-q14",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "x − 4 ≤ 1 තෘප්ත කරන විශාලතම නිඛිලය කුමක්ද?",
+            "promptEn": "What is the largest integer satisfying x − 4 ≤ 1?",
+            "answer": "5",
+            "explanation": "x ≤ 5.",
+            "explanationEn": "x ≤ 5.",
+            "learningOutcome": "Find integral solutions"
+        },
+        {
+            "key": "g9-ch21-q15",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4x > −8 විසඳූ විට කුමක්ද?",
+            "promptEn": "Solve 4x > −8.",
+            "options": [
+                "x > −2",
+                "x < −2",
+                "x > 2",
+                "x > −32"
+            ],
+            "optionsEn": [
+                "x > −2",
+                "x < −2",
+                "x > 2",
+                "x > −32"
+            ],
+            "correct": 0,
+            "explanation": "ධන සංඛ්‍යාවකින් බෙදන නිසා ලකුණ නොවෙනස්ව: x > −2.",
+            "explanationEn": "Dividing by a positive number keeps the sign: x > −2.",
+            "learningOutcome": "Solve inequalities of the form ax > b"
+        },
+        {
+            "key": "g9-ch21-g001",
+            "generated": true,
+            "topic": "inequalities",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x + 8 > 11",
+            "promptEn": "x + 8 > 11",
+            "options": [
+                "x > 3",
+                "x < 3",
+                "x > 11",
+                "x ≥ 3"
+            ],
+            "optionsEn": [
+                "x > 3",
+                "x < 3",
+                "x > 11",
+                "x ≥ 3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: x > 3",
+            "explanationEn": "Correct answer: x > 3",
+            "learningOutcome": "Inequalities: practice (inequalities)"
+        },
+        {
+            "key": "g9-ch21-g002",
+            "generated": true,
+            "topic": "inequalities",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x + 1 > 8",
+            "promptEn": "x + 1 > 8",
+            "options": [
+                "x < 7",
+                "x > 8",
+                "x ≥ 7",
+                "x > 7"
+            ],
+            "optionsEn": [
+                "x < 7",
+                "x > 8",
+                "x ≥ 7",
+                "x > 7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: x > 7",
+            "explanationEn": "Correct answer: x > 7",
+            "learningOutcome": "Inequalities: practice (inequalities)"
+        },
+        {
+            "key": "g9-ch21-g003",
+            "generated": true,
+            "topic": "inequalities",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x + 15 > 22",
+            "promptEn": "x + 15 > 22",
+            "options": [
+                "x ≥ 7",
+                "x > 22",
+                "x < 7",
+                "x > 7"
+            ],
+            "optionsEn": [
+                "x ≥ 7",
+                "x > 22",
+                "x < 7",
+                "x > 7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: x > 7",
+            "explanationEn": "Correct answer: x > 7",
+            "learningOutcome": "Inequalities: practice (inequalities)"
+        },
+        {
+            "key": "g9-ch21-g004",
+            "generated": true,
+            "topic": "inequalities",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x + 1 > 3",
+            "promptEn": "x + 1 > 3",
+            "options": [
+                "x < 2",
+                "x ≥ 2",
+                "x > 2",
+                "x > 3"
+            ],
+            "optionsEn": [
+                "x < 2",
+                "x ≥ 2",
+                "x > 2",
+                "x > 3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: x > 2",
+            "explanationEn": "Correct answer: x > 2",
+            "learningOutcome": "Inequalities: practice (inequalities)"
+        },
+        {
+            "key": "g9-ch21-g005",
+            "generated": true,
+            "topic": "inequalities",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x + 8 > 14",
+            "promptEn": "x + 8 > 14",
+            "options": [
+                "x > 14",
+                "x < 6",
+                "x ≥ 6",
+                "x > 6"
+            ],
+            "optionsEn": [
+                "x > 14",
+                "x < 6",
+                "x ≥ 6",
+                "x > 6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: x > 6",
+            "explanationEn": "Correct answer: x > 6",
+            "learningOutcome": "Inequalities: practice (inequalities)"
+        },
+        {
+            "key": "g9-ch21-g006",
+            "generated": true,
+            "topic": "inequalities",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x + 15 > 21",
+            "promptEn": "x + 15 > 21",
+            "options": [
+                "x > 21",
+                "x ≥ 6",
+                "x < 6",
+                "x > 6"
+            ],
+            "optionsEn": [
+                "x > 21",
+                "x ≥ 6",
+                "x < 6",
+                "x > 6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: x > 6",
+            "explanationEn": "Correct answer: x > 6",
+            "learningOutcome": "Inequalities: practice (inequalities)"
+        },
+        {
+            "key": "g9-ch21-g007",
+            "generated": true,
+            "topic": "inequalities",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x + 2 > 4",
+            "promptEn": "x + 2 > 4",
+            "options": [
+                "x > 4",
+                "x ≥ 2",
+                "x > 2",
+                "x < 2"
+            ],
+            "optionsEn": [
+                "x > 4",
+                "x ≥ 2",
+                "x > 2",
+                "x < 2"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: x > 2",
+            "explanationEn": "Correct answer: x > 2",
+            "learningOutcome": "Inequalities: practice (inequalities)"
+        },
+        {
+            "key": "g9-ch21-g008",
+            "generated": true,
+            "topic": "inequalities",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x + 7 > 12",
+            "promptEn": "x + 7 > 12",
+            "options": [
+                "x > 12",
+                "x < 5",
+                "x ≥ 5",
+                "x > 5"
+            ],
+            "optionsEn": [
+                "x > 12",
+                "x < 5",
+                "x ≥ 5",
+                "x > 5"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: x > 5",
+            "explanationEn": "Correct answer: x > 5",
+            "learningOutcome": "Inequalities: practice (inequalities)"
+        },
+        {
+            "key": "g9-ch21-g009",
+            "generated": true,
+            "topic": "inequalities",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x + 8 > 16",
+            "promptEn": "x + 8 > 16",
+            "options": [
+                "x < 8",
+                "x > 16",
+                "x > 8",
+                "x ≥ 8"
+            ],
+            "optionsEn": [
+                "x < 8",
+                "x > 16",
+                "x > 8",
+                "x ≥ 8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: x > 8",
+            "explanationEn": "Correct answer: x > 8",
+            "learningOutcome": "Inequalities: practice (inequalities)"
+        }
+    ]
 }

@@ -1,241 +1,466 @@
 {
- "number": 17,
- "part": 2,
- "title": "සූත්‍ර",
- "titleEn": "Formulae",
- "outcomes": [
-  "සූත්‍රයක උක්තය වෙනස් කිරීම",
-  "අනෙක් විචල්‍යවල අගයන් දී ඇති විට සූත්‍රයක විචල්‍යයක අගය සෙවීම"
- ],
- "outcomesEn": [
-  "Change the subject of a formula",
-  "Find the value of a variable in a formula given the others"
- ],
- "questions": [
-  {
-   "key": "g9-ch17-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "v = u + at හි u උක්තය කළ විට කුමක්ද?",
-   "promptEn": "Make u the subject of v = u + at.",
-   "options": [
-    "u = v − at",
-    "u = v + at",
-    "u = at − v",
-    "u = v/at"
-   ],
-   "optionsEn": [
-    "u = v − at",
-    "u = v + at",
-    "u = at − v",
-    "u = v/at"
-   ],
-   "correct": 0,
-   "explanation": "දෙපැත්තෙන්ම at අඩු කරයි.",
-   "explanationEn": "Subtract at from both sides.",
-   "learningOutcome": "Change the subject of a formula"
-  },
-  {
-   "key": "g9-ch17-q02",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "A = lb හි b උක්තය කළ විට කුමක්ද?",
-   "promptEn": "Make b the subject of A = lb.",
-   "options": [
-    "b = A/l",
-    "b = A − l",
-    "b = Al",
-    "b = l/A"
-   ],
-   "optionsEn": [
-    "b = A/l",
-    "b = A − l",
-    "b = Al",
-    "b = l/A"
-   ],
-   "correct": 0,
-   "explanation": "දෙපැත්තම l න් බෙදයි.",
-   "explanationEn": "Divide both sides by l.",
-   "learningOutcome": "Change the subject of a formula"
-  },
-  {
-   "key": "g9-ch17-q03",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "P = 2(l + b) හි l උක්තය කළ විට කුමක්ද?",
-   "promptEn": "Make l the subject of P = 2(l + b).",
-   "options": [
-    "l = P/2 − b",
-    "l = P − 2b",
-    "l = 2P − b",
-    "l = (P − b)/2"
-   ],
-   "optionsEn": [
-    "l = P/2 − b",
-    "l = P − 2b",
-    "l = 2P − b",
-    "l = (P − b)/2"
-   ],
-   "correct": 0,
-   "explanation": "P/2 = l + b → l = P/2 − b.",
-   "explanationEn": "P/2 = l + b, so l = P/2 − b.",
-   "learningOutcome": "Change the subject of a formula"
-  },
-  {
-   "key": "g9-ch17-q04",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "y = mx + c හි x උක්තය කළ විට කුමක්ද?",
-   "promptEn": "Make x the subject of y = mx + c.",
-   "options": [
-    "x = (y − c)/m",
-    "x = y − c − m",
-    "x = (y + c)/m",
-    "x = m(y − c)"
-   ],
-   "optionsEn": [
-    "x = (y − c)/m",
-    "x = y − c − m",
-    "x = (y + c)/m",
-    "x = m(y − c)"
-   ],
-   "correct": 0,
-   "explanation": "mx = y − c → x = (y − c)/m.",
-   "explanationEn": "mx = y − c, so x = (y − c)/m.",
-   "learningOutcome": "Change the subject of a formula"
-  },
-  {
-   "key": "g9-ch17-q05",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "v = u + at හි u = 10, a = 3, t = 4 නම් v කීයද?",
-   "promptEn": "In v = u + at, find v when u = 10, a = 3 and t = 4.",
-   "answer": "22",
-   "explanation": "10 + 3 × 4 = 22.",
-   "explanationEn": "10 + 3 × 4 = 22.",
-   "learningOutcome": "Find the value of a variable"
-  },
-  {
-   "key": "g9-ch17-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "v = u + at හි v = 30, u = 6, t = 8 නම් a කීයද?",
-   "promptEn": "In v = u + at, find a when v = 30, u = 6 and t = 8.",
-   "answer": "3",
-   "explanation": "a = (v − u)/t = 24 ÷ 8 = 3.",
-   "explanationEn": "a = (v − u)/t = 24 ÷ 8 = 3.",
-   "learningOutcome": "Find the value of a variable"
-  },
-  {
-   "key": "g9-ch17-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "A = lb හි A = 48 හා l = 8 නම් b කීයද?",
-   "promptEn": "In A = lb, find b when A = 48 and l = 8.",
-   "answer": "6",
-   "explanation": "48 ÷ 8 = 6.",
-   "explanationEn": "48 ÷ 8 = 6.",
-   "learningOutcome": "Find the value of a variable"
-  },
-  {
-   "key": "g9-ch17-q08",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "P = 2(l + b) හි P = 30 හා b = 6 නම් l කීයද?",
-   "promptEn": "In P = 2(l + b), find l when P = 30 and b = 6.",
-   "answer": "9",
-   "explanation": "15 = l + 6 → l = 9.",
-   "explanationEn": "15 = l + 6, so l = 9.",
-   "learningOutcome": "Find the value of a variable"
-  },
-  {
-   "key": "g9-ch17-q09",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "S = n(a + l)/2 හි n = 10, a = 3, l = 21 නම් S කීයද?",
-   "promptEn": "In S = n(a + l)/2, find S when n = 10, a = 3 and l = 21.",
-   "answer": "120",
-   "explanation": "10 × 24 ÷ 2 = 120.",
-   "explanationEn": "10 × 24 ÷ 2 = 120.",
-   "learningOutcome": "Find the value of a variable"
-  },
-  {
-   "key": "g9-ch17-q10",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "F = 9C/5 + 32 හි C = 25 නම් F කීයද?",
-   "promptEn": "In F = 9C/5 + 32, find F when C = 25.",
-   "answer": "77",
-   "explanation": "9 × 25 ÷ 5 + 32 = 45 + 32 = 77.",
-   "explanationEn": "9 × 25 ÷ 5 + 32 = 45 + 32 = 77.",
-   "learningOutcome": "Find the value of a variable"
-  },
-  {
-   "key": "g9-ch17-q11",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "සූත්‍රයක උක්තය යනු සූත්‍රයේ එක් පැත්තක තනිව ඇති විචල්‍යයයි.",
-   "promptEn": "The subject of a formula is the variable standing alone on one side.",
-   "correct": 0,
-   "explanation": "උදා: v = u + at හි උක්තය v.",
-   "explanationEn": "For example, in v = u + at the subject is v.",
-   "learningOutcome": "Change the subject of a formula"
-  },
-  {
-   "key": "g9-ch17-q12",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "E = mc² හි m උක්තය කළ විට m = E − c² වේ.",
-   "promptEn": "Making m the subject of E = mc² gives m = E − c².",
-   "correct": 1,
-   "explanation": "m = E/c² (c² න් බෙදයි).",
-   "explanationEn": "m = E/c² (divide by c²).",
-   "learningOutcome": "Change the subject of a formula"
-  },
-  {
-   "key": "g9-ch17-q13",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "F = 9C/5 + 32 හි C උක්තය කළ විට කුමක්ද?",
-   "promptEn": "Make C the subject of F = 9C/5 + 32.",
-   "options": [
-    "C = 5(F − 32)/9",
-    "C = 9(F − 32)/5",
-    "C = 5F/9 − 32",
-    "C = (F + 32) × 5/9"
-   ],
-   "optionsEn": [
-    "C = 5(F − 32)/9",
-    "C = 9(F − 32)/5",
-    "C = 5F/9 − 32",
-    "C = (F + 32) × 5/9"
-   ],
-   "correct": 0,
-   "explanation": "F − 32 = 9C/5 → C = 5(F − 32)/9.",
-   "explanationEn": "F − 32 = 9C/5, so C = 5(F − 32)/9.",
-   "learningOutcome": "Change the subject of a formula"
-  },
-  {
-   "key": "g9-ch17-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "A = πr² හි r උක්තය කළ විට r = √(A/π) වේ.",
-   "promptEn": "Making r the subject of A = πr² gives r = √(A/π).",
-   "correct": 0,
-   "explanation": "r² = A/π → r = √(A/π).",
-   "explanationEn": "r² = A/π, so r = √(A/π).",
-   "learningOutcome": "Change the subject of a formula"
-  },
-  {
-   "key": "g9-ch17-q15",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "F = 9C/5 + 32 හි F = 212 නම් C කීයද?",
-   "promptEn": "In F = 9C/5 + 32, find C when F = 212.",
-   "answer": "100",
-   "explanation": "C = 5(212 − 32)/9 = 5 × 180 ÷ 9 = 100.",
-   "explanationEn": "C = 5(212 − 32)/9 = 5 × 180 ÷ 9 = 100.",
-   "learningOutcome": "Find the value of a variable"
-  }
- ]
+    "number": 17,
+    "part": 2,
+    "title": "සූත්‍ර",
+    "titleEn": "Formulae",
+    "outcomes": [
+        "සූත්‍රයක උක්තය වෙනස් කිරීම",
+        "අනෙක් විචල්‍යවල අගයන් දී ඇති විට සූත්‍රයක විචල්‍යයක අගය සෙවීම"
+    ],
+    "outcomesEn": [
+        "Change the subject of a formula",
+        "Find the value of a variable in a formula given the others"
+    ],
+    "questions": [
+        {
+            "key": "g9-ch17-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "v = u + at හි u උක්තය කළ විට කුමක්ද?",
+            "promptEn": "Make u the subject of v = u + at.",
+            "options": [
+                "u = v − at",
+                "u = v + at",
+                "u = at − v",
+                "u = v/at"
+            ],
+            "optionsEn": [
+                "u = v − at",
+                "u = v + at",
+                "u = at − v",
+                "u = v/at"
+            ],
+            "correct": 0,
+            "explanation": "දෙපැත්තෙන්ම at අඩු කරයි.",
+            "explanationEn": "Subtract at from both sides.",
+            "learningOutcome": "Change the subject of a formula"
+        },
+        {
+            "key": "g9-ch17-q02",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "A = lb හි b උක්තය කළ විට කුමක්ද?",
+            "promptEn": "Make b the subject of A = lb.",
+            "options": [
+                "b = A/l",
+                "b = A − l",
+                "b = Al",
+                "b = l/A"
+            ],
+            "optionsEn": [
+                "b = A/l",
+                "b = A − l",
+                "b = Al",
+                "b = l/A"
+            ],
+            "correct": 0,
+            "explanation": "දෙපැත්තම l න් බෙදයි.",
+            "explanationEn": "Divide both sides by l.",
+            "learningOutcome": "Change the subject of a formula"
+        },
+        {
+            "key": "g9-ch17-q03",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "P = 2(l + b) හි l උක්තය කළ විට කුමක්ද?",
+            "promptEn": "Make l the subject of P = 2(l + b).",
+            "options": [
+                "l = P/2 − b",
+                "l = P − 2b",
+                "l = 2P − b",
+                "l = (P − b)/2"
+            ],
+            "optionsEn": [
+                "l = P/2 − b",
+                "l = P − 2b",
+                "l = 2P − b",
+                "l = (P − b)/2"
+            ],
+            "correct": 0,
+            "explanation": "P/2 = l + b → l = P/2 − b.",
+            "explanationEn": "P/2 = l + b, so l = P/2 − b.",
+            "learningOutcome": "Change the subject of a formula"
+        },
+        {
+            "key": "g9-ch17-q04",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "y = mx + c හි x උක්තය කළ විට කුමක්ද?",
+            "promptEn": "Make x the subject of y = mx + c.",
+            "options": [
+                "x = (y − c)/m",
+                "x = y − c − m",
+                "x = (y + c)/m",
+                "x = m(y − c)"
+            ],
+            "optionsEn": [
+                "x = (y − c)/m",
+                "x = y − c − m",
+                "x = (y + c)/m",
+                "x = m(y − c)"
+            ],
+            "correct": 0,
+            "explanation": "mx = y − c → x = (y − c)/m.",
+            "explanationEn": "mx = y − c, so x = (y − c)/m.",
+            "learningOutcome": "Change the subject of a formula"
+        },
+        {
+            "key": "g9-ch17-q05",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "v = u + at හි u = 10, a = 3, t = 4 නම් v කීයද?",
+            "promptEn": "In v = u + at, find v when u = 10, a = 3 and t = 4.",
+            "answer": "22",
+            "explanation": "10 + 3 × 4 = 22.",
+            "explanationEn": "10 + 3 × 4 = 22.",
+            "learningOutcome": "Find the value of a variable"
+        },
+        {
+            "key": "g9-ch17-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "v = u + at හි v = 30, u = 6, t = 8 නම් a කීයද?",
+            "promptEn": "In v = u + at, find a when v = 30, u = 6 and t = 8.",
+            "answer": "3",
+            "explanation": "a = (v − u)/t = 24 ÷ 8 = 3.",
+            "explanationEn": "a = (v − u)/t = 24 ÷ 8 = 3.",
+            "learningOutcome": "Find the value of a variable"
+        },
+        {
+            "key": "g9-ch17-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "A = lb හි A = 48 හා l = 8 නම් b කීයද?",
+            "promptEn": "In A = lb, find b when A = 48 and l = 8.",
+            "answer": "6",
+            "explanation": "48 ÷ 8 = 6.",
+            "explanationEn": "48 ÷ 8 = 6.",
+            "learningOutcome": "Find the value of a variable"
+        },
+        {
+            "key": "g9-ch17-q08",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "P = 2(l + b) හි P = 30 හා b = 6 නම් l කීයද?",
+            "promptEn": "In P = 2(l + b), find l when P = 30 and b = 6.",
+            "answer": "9",
+            "explanation": "15 = l + 6 → l = 9.",
+            "explanationEn": "15 = l + 6, so l = 9.",
+            "learningOutcome": "Find the value of a variable"
+        },
+        {
+            "key": "g9-ch17-q09",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "S = n(a + l)/2 හි n = 10, a = 3, l = 21 නම් S කීයද?",
+            "promptEn": "In S = n(a + l)/2, find S when n = 10, a = 3 and l = 21.",
+            "answer": "120",
+            "explanation": "10 × 24 ÷ 2 = 120.",
+            "explanationEn": "10 × 24 ÷ 2 = 120.",
+            "learningOutcome": "Find the value of a variable"
+        },
+        {
+            "key": "g9-ch17-q10",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "F = 9C/5 + 32 හි C = 25 නම් F කීයද?",
+            "promptEn": "In F = 9C/5 + 32, find F when C = 25.",
+            "answer": "77",
+            "explanation": "9 × 25 ÷ 5 + 32 = 45 + 32 = 77.",
+            "explanationEn": "9 × 25 ÷ 5 + 32 = 45 + 32 = 77.",
+            "learningOutcome": "Find the value of a variable"
+        },
+        {
+            "key": "g9-ch17-q11",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "සූත්‍රයක උක්තය යනු සූත්‍රයේ එක් පැත්තක තනිව ඇති විචල්‍යයයි.",
+            "promptEn": "The subject of a formula is the variable standing alone on one side.",
+            "correct": 0,
+            "explanation": "උදා: v = u + at හි උක්තය v.",
+            "explanationEn": "For example, in v = u + at the subject is v.",
+            "learningOutcome": "Change the subject of a formula"
+        },
+        {
+            "key": "g9-ch17-q12",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "E = mc² හි m උක්තය කළ විට m = E − c² වේ.",
+            "promptEn": "Making m the subject of E = mc² gives m = E − c².",
+            "correct": 1,
+            "explanation": "m = E/c² (c² න් බෙදයි).",
+            "explanationEn": "m = E/c² (divide by c²).",
+            "learningOutcome": "Change the subject of a formula"
+        },
+        {
+            "key": "g9-ch17-q13",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "F = 9C/5 + 32 හි C උක්තය කළ විට කුමක්ද?",
+            "promptEn": "Make C the subject of F = 9C/5 + 32.",
+            "options": [
+                "C = 5(F − 32)/9",
+                "C = 9(F − 32)/5",
+                "C = 5F/9 − 32",
+                "C = (F + 32) × 5/9"
+            ],
+            "optionsEn": [
+                "C = 5(F − 32)/9",
+                "C = 9(F − 32)/5",
+                "C = 5F/9 − 32",
+                "C = (F + 32) × 5/9"
+            ],
+            "correct": 0,
+            "explanation": "F − 32 = 9C/5 → C = 5(F − 32)/9.",
+            "explanationEn": "F − 32 = 9C/5, so C = 5(F − 32)/9.",
+            "learningOutcome": "Change the subject of a formula"
+        },
+        {
+            "key": "g9-ch17-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "A = πr² හි r උක්තය කළ විට r = √(A/π) වේ.",
+            "promptEn": "Making r the subject of A = πr² gives r = √(A/π).",
+            "correct": 0,
+            "explanation": "r² = A/π → r = √(A/π).",
+            "explanationEn": "r² = A/π, so r = √(A/π).",
+            "learningOutcome": "Change the subject of a formula"
+        },
+        {
+            "key": "g9-ch17-q15",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "F = 9C/5 + 32 හි F = 212 නම් C කීයද?",
+            "promptEn": "In F = 9C/5 + 32, find C when F = 212.",
+            "answer": "100",
+            "explanation": "C = 5(212 − 32)/9 = 5 × 180 ÷ 9 = 100.",
+            "explanationEn": "C = 5(212 − 32)/9 = 5 × 180 ÷ 9 = 100.",
+            "learningOutcome": "Find the value of a variable"
+        },
+        {
+            "key": "g9-ch17-g001",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3x + 8x",
+            "promptEn": "Simplify 3x + 8x",
+            "options": [
+                "24x",
+                "11x",
+                "11x²",
+                "38x"
+            ],
+            "optionsEn": [
+                "24x",
+                "11x",
+                "11x²",
+                "38x"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 11x",
+            "explanationEn": "Correct answer: 11x",
+            "learningOutcome": "Formulae: practice (algebra)"
+        },
+        {
+            "key": "g9-ch17-g002",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5(x − 9) = 0. x = ?",
+            "promptEn": "5(x − 9) = 0. x = ?",
+            "options": [
+                "7",
+                "10",
+                "12",
+                "9"
+            ],
+            "optionsEn": [
+                "7",
+                "10",
+                "12",
+                "9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Formulae: practice (equations)"
+        },
+        {
+            "key": "g9-ch17-g003",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6x + 12x",
+            "promptEn": "Simplify 6x + 12x",
+            "options": [
+                "18x",
+                "72x",
+                "18x²",
+                "612x"
+            ],
+            "optionsEn": [
+                "18x",
+                "72x",
+                "18x²",
+                "612x"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 18x",
+            "explanationEn": "Correct answer: 18x",
+            "learningOutcome": "Formulae: practice (algebra)"
+        },
+        {
+            "key": "g9-ch17-g004",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6(x − 6) = -18. x = ?",
+            "promptEn": "6(x − 6) = -18. x = ?",
+            "options": [
+                "6",
+                "3",
+                "1",
+                "4"
+            ],
+            "optionsEn": [
+                "6",
+                "3",
+                "1",
+                "4"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Formulae: practice (equations)"
+        },
+        {
+            "key": "g9-ch17-g005",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5(x + 12)",
+            "promptEn": "Expand 5(x + 12)",
+            "options": [
+                "17x",
+                "x + 60",
+                "5x + 12",
+                "5x + 60"
+            ],
+            "optionsEn": [
+                "17x",
+                "x + 60",
+                "5x + 12",
+                "5x + 60"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5x + 60",
+            "explanationEn": "Correct answer: 5x + 60",
+            "learningOutcome": "Formulae: practice (algebra)"
+        },
+        {
+            "key": "g9-ch17-g006",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2x + 6 = 24. x = ?",
+            "promptEn": "2x + 6 = 24. x = ?",
+            "options": [
+                "10",
+                "12",
+                "7",
+                "9"
+            ],
+            "optionsEn": [
+                "10",
+                "12",
+                "7",
+                "9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Formulae: practice (equations)"
+        },
+        {
+            "key": "g9-ch17-g007",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x = 7 නම් 6x + 10",
+            "promptEn": "If x = 7, 6x + 10 = ?",
+            "options": [
+                "52",
+                "50",
+                "53",
+                "62"
+            ],
+            "optionsEn": [
+                "52",
+                "50",
+                "53",
+                "62"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 52",
+            "explanationEn": "Correct answer: 52",
+            "learningOutcome": "Formulae: practice (algebra)"
+        },
+        {
+            "key": "g9-ch17-g008",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x/7 = 4. x = ?",
+            "promptEn": "x/7 = 4. x = ?",
+            "options": [
+                "28",
+                "38",
+                "29",
+                "26"
+            ],
+            "optionsEn": [
+                "28",
+                "38",
+                "29",
+                "26"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 28",
+            "explanationEn": "Correct answer: 28",
+            "learningOutcome": "Formulae: practice (equations)"
+        },
+        {
+            "key": "g9-ch17-g009",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3(x + 5)",
+            "promptEn": "Expand 3(x + 5)",
+            "options": [
+                "8x",
+                "3x + 15",
+                "x + 15",
+                "3x + 5"
+            ],
+            "optionsEn": [
+                "8x",
+                "3x + 15",
+                "x + 15",
+                "3x + 5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3x + 15",
+            "explanationEn": "Correct answer: 3x + 15",
+            "learningOutcome": "Formulae: practice (algebra)"
+        }
+    ]
 }

@@ -14,11 +14,14 @@ use RuntimeException;
  *
  * Effects, all idempotent:
  * - upserts one game_only topic per chapter (organises the game question bank by lesson)
- * - retitles levels after their chapters, links them (game_level_topics) and fills the curriculum mapping
- * - adds each question once (provenance.importKey) as a DRAFT by the given teacher, mapped to its level
+ * - creates any levels the manifest has that the world doesn't (as drafts), so a 100-level plan can be loaded
+ * - retitles levels after their chapters (and part of the chapter), links them (game_level_topics) and fills the
+ *   curriculum mapping with the learning outcomes that level covers
+ * - adds each question once (provenance.importKey) as a DRAFT by the given teacher, mapped to its level; when a
+ *   level lists its "questions" keys, only those are mapped and other imported questions are unlinked from it
+ *   (questions teachers added themselves are never unlinked)
  *
- * Nothing reaches students until a teacher approves the drafts and publishes the level.
- * Level status, published levels' question counts and existing mappings are never changed.
+ * Nothing reaches students until a teacher approves the drafts and publishes the level. Level status is never changed.
  */
 final class CurriculumImport
 {
@@ -62,24 +65,42 @@ final class CurriculumImport
             $levels = 0;
             $added = 0;
             $skipped = 0;
+            $questionIds = [];
             foreach ($manifest['levels'] ?? [] as $entry) {
-                $level = DB::table('game_levels')->where(['world_id' => $world->id, 'level_number' => (int) $entry['number']])->first();
+                $levelNumber = (int) $entry['number'];
+                if ($levelNumber >= 1 && ! DB::table('game_levels')->where(['world_id' => $world->id, 'level_number' => $levelNumber])->exists()) {
+                    DB::table('game_levels')->insert([
+                        'institution_id' => $institutionId, 'world_id' => $world->id, 'level_number' => $levelNumber, 'title' => "Level $levelNumber",
+                        'question_count' => (int) ($entry['questionCount'] ?? GameDefaults::questionCount($levelNumber)),
+                        'pass_percentage' => GameDefaults::PASS_PERCENTAGE, 'xp_reward' => GameDefaults::xpReward($levelNumber),
+                        'status' => 'draft', 'created_at' => now(), 'updated_at' => now(),
+                    ]);
+                }
+                $level = DB::table('game_levels')->where(['world_id' => $world->id, 'level_number' => $levelNumber])->first();
                 $numbers = array_map('intval', $entry['chapters'] ?? []);
                 if (! $level || ! $numbers || array_diff($numbers, array_keys($topicIds))) {
                     throw new RuntimeException("Level {$entry['number']} or one of its chapters is missing.");
                 }
                 $parts = array_map(fn ($n) => $chapters[$n], $numbers);
+                // A lesson split over several levels: "Fractions · Part 2", and its last level "Fractions · Review".
+                [$suffix, $suffixEn] = ($entry['parts'] ?? 1) > 1
+                    ? (! empty($entry['review']) ? [' · පුනරීක්ෂණය', ' · Review'] : [" · {$entry['part']} කොටස", " · Part {$entry['part']}"]) : ['', ''];
+                $pick = fn (array $list) => isset($entry['outcomes']) ? array_values(array_intersect_key($list, array_flip($entry['outcomes']))) : $list;
                 $update = [
-                    'title' => mb_substr(implode(' · ', array_column($parts, 'title')), 0, 160),
-                    'title_en' => mb_substr(implode(' · ', array_column($parts, 'titleEn')), 0, 160),
-                    'topic_summary' => implode("\n", array_merge(...array_map(fn ($c) => $c['outcomesEn'] ?? [], $parts))),
+                    'title' => mb_substr(implode(' · ', array_column($parts, 'title')).$suffix, 0, 160),
+                    'title_en' => mb_substr(implode(' · ', array_column($parts, 'titleEn')).$suffixEn, 0, 160),
+                    'topic_summary' => implode("\n", array_merge(...array_map(fn ($c) => $pick($c['outcomesEn'] ?? []), $parts))),
                     'curriculum_version' => $version ?: $level->curriculum_version,
                     'textbook_edition' => $edition ?: $level->textbook_edition,
                     'chapter' => mb_substr(implode(', ', array_map(fn ($n) => "Chapter {$n} (Part ".($chapters[$n]['part'] ?? 1).')', $numbers)), 0, 160),
-                    'learning_outcomes' => json_encode(array_merge(...array_map(fn ($c) => $c['outcomes'] ?? [], $parts)), JSON_UNESCAPED_UNICODE),
+                    'learning_outcomes' => json_encode(array_merge(...array_map(fn ($c) => $pick($c['outcomes'] ?? []), $parts)), JSON_UNESCAPED_UNICODE),
                     'updated_at' => now(),
                 ];
-                if ($level->status === 'draft' && isset($entry['questionCount'])) {
+                // A planned level (it lists its questions) always takes the plan's quiz length.
+                if (isset($entry['questions'])) {
+                    $update['xp_reward'] = GameDefaults::xpReward($levelNumber);
+                }
+                if (isset($entry['questionCount']) && ($level->status === 'draft' || isset($entry['questions']))) {
                     $update['question_count'] = (int) $entry['questionCount'];
                 }
                 $changed = $level->title !== $update['title'] || $level->chapter !== $update['chapter'];
@@ -91,11 +112,24 @@ final class CurriculumImport
                 $levels++;
 
                 $mapped = false;
+                $planned = isset($entry['questions']) ? array_map('strval', $entry['questions']) : null;
+                $keep = [];
                 foreach ($numbers as $number) {
                     foreach ($chapters[$number]['questions'] ?? [] as $index => $item) {
                         $key = (string) ($item['key'] ?? sprintf('g%d-ch%02d-q%02d', $grade, $number, $index + 1));
-                        if (DB::table('questions')->where('institution_id', $institutionId)->where('provenance->importKey', $key)->exists()) {
+                        $existing = $questionIds[$key] ??= DB::table('questions')->where('institution_id', $institutionId)->where('provenance->importKey', $key)->value('id');
+                        if ($existing) {
                             $skipped++;
+                            if ($planned !== null && in_array($key, $planned, true)) {
+                                $keep[] = $existing;
+                                if (! DB::table('game_level_questions')->where(['level_id' => $level->id, 'question_id' => $existing])->exists()) {
+                                    DB::table('game_level_questions')->insert([
+                                        'level_id' => $level->id, 'question_id' => $existing, 'topic_id' => $topicIds[$number],
+                                        'difficulty_weight' => $item['difficulty'] ?? 1, 'is_active' => true,
+                                    ]);
+                                    $mapped = true;
+                                }
+                            }
 
                             continue;
                         }
@@ -110,9 +144,17 @@ final class CurriculumImport
                             'provenance' => json_encode([
                                 'source' => 'curriculum_import', 'importKey' => $key, 'grade' => $grade, 'chapter' => $number,
                                 'file' => basename($directory), 'curriculumVersion' => $version,
-                                'note' => 'Draft written to align with the official textbook chapter. Teacher review required.',
+                                ...(! empty($item['generated']) ? ['generated' => $item['topic'] ?? true] : []),
+                                'note' => ! empty($item['generated'])
+                                    ? 'Generated from the chapter topics for practice. Teacher review required.'
+                                    : 'Draft written to align with the official textbook chapter. Teacher review required.',
                             ], JSON_UNESCAPED_UNICODE),
                         ]);
+                        $questionIds[$key] = $id;
+                        if ($planned !== null && ! in_array($key, $planned, true)) {
+                            continue;
+                        }
+                        $keep[] = $id;
                         DB::table('game_level_questions')->insert([
                             'level_id' => $level->id, 'question_id' => $id, 'topic_id' => $topicIds[$number],
                             'difficulty_weight' => $columns['difficulty'] ?? 1, 'is_active' => true,
@@ -120,6 +162,16 @@ final class CurriculumImport
                         $added++;
                         $mapped = true;
                     }
+                }
+                if ($planned !== null) {
+                    // Unlink imported questions the plan moved to other levels; teachers' own questions stay.
+                    $stale = DB::table('game_level_questions')->join('questions', 'questions.id', '=', 'game_level_questions.question_id')
+                        ->where('game_level_questions.level_id', $level->id)->whereNotIn('game_level_questions.question_id', $keep ?: [0])
+                        ->where('questions.provenance->source', 'curriculum_import')->pluck('game_level_questions.question_id');
+                    DB::table('game_level_questions')->where('level_id', $level->id)->whereIn('question_id', $stale)->delete();
+                    DB::table('game_level_topics')->where('level_id', $level->id)
+                        ->whereNotIn('topic_id', array_map(fn ($n) => $topicIds[$n], $numbers))->whereIn('topic_id', array_values($topicIds))->delete();
+                    $mapped = $mapped || $stale->isNotEmpty();
                 }
                 if (($mapped || $changed) && ($reset = CurriculumController::resetFields($level))) {
                     DB::table('game_levels')->where('id', $level->id)->update($reset);

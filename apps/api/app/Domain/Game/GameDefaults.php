@@ -8,20 +8,22 @@ namespace App\Domain\Game;
  */
 final class GameDefaults
 {
-    public const LEVELS_PER_WORLD = 20;
+    /** Each grade's textbook lessons are divided into 100 levels (LevelPlanner). */
+    public const LEVELS_PER_WORLD = 100;
 
     public const PASS_PERCENTAGE = 60;
 
     /** Coins for passing a level's quiz the first time (XP comes from the level's xp_reward). */
     public const LEVEL_PASS_COINS = 10;
 
-    /** Question count for levels 1–20. */
-    public const LEVEL_QUESTION_COUNTS = [
-        10, 11, 12, 13, 14,
-        15, 16, 17, 18, 20,
-        21, 22, 23, 24, 25,
-        27, 29, 31, 33, 35,
-    ];
+    /** Every level's quiz asks 10 questions. */
+    public const QUESTIONS_PER_LEVEL = 10;
+
+    /** Every level's quiz must be finished within 10 minutes; it is submitted automatically when time runs out. */
+    public const QUIZ_TIME_LIMIT_SECONDS = 600;
+
+    /** Answers that reach the server this many seconds after the deadline still count (slow connections). */
+    public const QUIZ_GRACE_SECONDS = 5;
 
     /** Grade => [slug, world name]. */
     public const WORLDS = [
@@ -38,6 +40,12 @@ final class GameDefaults
 
     public static function questionCount(int $levelNumber): int
     {
-        return self::LEVEL_QUESTION_COUNTS[$levelNumber - 1];
+        return self::QUESTIONS_PER_LEVEL;
+    }
+
+    /** XP for passing a level: 52 at level 1 rising to 250 at level 100. */
+    public static function xpReward(int $levelNumber): int
+    {
+        return 50 + 2 * $levelNumber;
     }
 }

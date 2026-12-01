@@ -1,231 +1,1656 @@
 {
- "number": 15,
- "part": 2,
- "title": "දත්ත නිරූපණය හා අර්ථකථනය",
- "titleEn": "Data Representation and Interpretation",
- "outcomes": [
-  "සංඛ්‍යාත ව්‍යාප්තියක පන්ති ප්‍රාන්තරවල සීමා හා මායිම්",
-  "ජාල රේඛය, සංඛ්‍යාත බහුඅස්‍රය හා සමුච්චිත සංඛ්‍යාත වක්‍රය ඇඳීම",
-  "සමුච්චිත සංඛ්‍යාත වක්‍රයෙන් අන්තඃචතුර්ථක පරාසය සෙවීම"
- ],
- "outcomesEn": [
-  "Find the limits and boundaries of class intervals",
-  "Draw the histogram, frequency polygon and cumulative frequency curve",
-  "Find the interquartile range from the cumulative frequency curve"
- ],
- "questions": [
-  {
-   "key": "g11-ch15-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "10 − 14 පන්ති ප්‍රාන්තරයේ (පූර්ණ සංඛ්‍යා දත්ත) පහළ මායිම කුමක්ද?",
-   "promptEn": "For whole-number data, what is the lower boundary of the class 10 − 14?",
-   "options": [
-    "9.5",
-    "10",
-    "10.5",
-    "9"
-   ],
-   "optionsEn": [
-    "9.5",
-    "10",
-    "10.5",
-    "9"
-   ],
-   "correct": 0,
-   "explanation": "10 − 0.5 = 9.5.",
-   "explanationEn": "10 − 0.5 = 9.5.",
-   "learningOutcome": "Find class boundaries"
-  },
-  {
-   "key": "g11-ch15-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "10 − 14 පන්ති ප්‍රාන්තරයේ (පූර්ණ සංඛ්‍යා දත්ත) ඉහළ මායිම කීයද?",
-   "promptEn": "For whole-number data, what is the upper boundary of the class 10 − 14?",
-   "answer": "14.5",
-   "explanation": "14 + 0.5 = 14.5.",
-   "explanationEn": "14 + 0.5 = 14.5.",
-   "learningOutcome": "Find class boundaries"
-  },
-  {
-   "key": "g11-ch15-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "10 − 14 පන්ති ප්‍රාන්තරයේ (පූර්ණ සංඛ්‍යා දත්ත) පන්ති පළල කීයද?",
-   "promptEn": "For whole-number data, what is the width of the class 10 − 14?",
-   "answer": "5",
-   "explanation": "14.5 − 9.5 = 5.",
-   "explanationEn": "14.5 − 9.5 = 5.",
-   "learningOutcome": "Find class widths"
-  },
-  {
-   "key": "g11-ch15-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "පන්ති 0 − 9, 10 − 19, 20 − 29 සංඛ්‍යාත 3, 7, 5 නම් 19.5 දක්වා සමුච්චිත සංඛ්‍යාතය කීයද?",
-   "promptEn": "Classes 0 − 9, 10 − 19, 20 − 29 have frequencies 3, 7, 5. What is the cumulative frequency up to 19.5?",
-   "answer": "10",
-   "explanation": "3 + 7 = 10.",
-   "explanationEn": "3 + 7 = 10.",
-   "learningOutcome": "Find cumulative frequencies"
-  },
-  {
-   "key": "g11-ch15-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "දත්ත 40 ක සමුච්චිත සංඛ්‍යාත වක්‍රයේ පළමු චතුර්ථකය සොයන්නේ කීවෙනි අගය අසලද?",
-   "promptEn": "For 40 data values, the first quartile is read at which position on the cumulative frequency curve?",
-   "answer": "10",
-   "explanation": "n/4 = 10.",
-   "explanationEn": "n/4 = 10.",
-   "learningOutcome": "Find quartiles"
-  },
-  {
-   "key": "g11-ch15-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "දත්ත 40 ක තුන්වන චතුර්ථකය සොයන්නේ කීවෙනි අගය අසලද?",
-   "promptEn": "For 40 data values, the third quartile is read at which position?",
-   "answer": "30",
-   "explanation": "3n/4 = 30.",
-   "explanationEn": "3n/4 = 30.",
-   "learningOutcome": "Find quartiles"
-  },
-  {
-   "key": "g11-ch15-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "Q₁ = 24 හා Q₃ = 41 නම් අන්තඃචතුර්ථක පරාසය කීයද?",
-   "promptEn": "Q₁ = 24 and Q₃ = 41. What is the interquartile range?",
-   "answer": "17",
-   "explanation": "41 − 24 = 17.",
-   "explanationEn": "41 − 24 = 17.",
-   "learningOutcome": "Find the interquartile range"
-  },
-  {
-   "key": "g11-ch15-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ජාල රේඛයක පළල 10 වූ පන්තියක සංඛ්‍යාතය 12 කි. සංඛ්‍යාත ඝනත්වය (සංඛ්‍යාතය ÷ පළල) කීයද?",
-   "promptEn": "In a histogram, a class of width 10 has frequency 12. What is its frequency density (frequency ÷ width)?",
-   "answer": "1.2",
-   "explanation": "12 ÷ 10 = 1.2.",
-   "explanationEn": "12 ÷ 10 = 1.2.",
-   "learningOutcome": "Draw histograms"
-  },
-  {
-   "key": "g11-ch15-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "සංඛ්‍යාත බහුඅස්‍රය අඳින්නේ ජාල රේඛයේ කුමන ලක්ෂ්‍ය යා කිරීමෙන්ද?",
-   "promptEn": "A frequency polygon joins which points of a histogram?",
-   "options": [
-    "තීරුවල මුදුන්වල මධ්‍ය ලක්ෂ්‍ය",
-    "තීරුවල කොන්",
-    "පහළ මායිම්",
-    "ඉහළ සීමා"
-   ],
-   "optionsEn": [
-    "The midpoints of the tops of the bars",
-    "The corners of the bars",
-    "The lower boundaries",
-    "The upper limits"
-   ],
-   "correct": 0,
-   "explanation": "පන්ති මධ්‍ය අගයන්හි සංඛ්‍යාත.",
-   "explanationEn": "Frequencies plotted at the class mid-values.",
-   "learningOutcome": "Draw frequency polygons"
-  },
-  {
-   "key": "g11-ch15-q10",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "සමුච්චිත සංඛ්‍යාත වක්‍රයක ලක්ෂ්‍ය සලකුණු කරන්නේ කුමන අගයට එරෙහිවද?",
-   "promptEn": "On a cumulative frequency curve, points are plotted against what?",
-   "options": [
-    "ඉහළ පන්ති මායිම්",
-    "පන්ති මධ්‍ය අගයන්",
-    "පහළ සීමා",
-    "පන්ති පළල"
-   ],
-   "optionsEn": [
-    "Upper class boundaries",
-    "Class mid-values",
-    "Lower limits",
-    "Class widths"
-   ],
-   "correct": 0,
-   "explanation": "එම මායිම දක්වා සමුච්චිත සංඛ්‍යාතය.",
-   "explanationEn": "Cumulative frequency up to that boundary.",
-   "learningOutcome": "Draw cumulative frequency curves"
-  },
-  {
-   "key": "g11-ch15-q11",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "සමුච්චිත සංඛ්‍යාත වක්‍රයෙන් මධ්‍යස්ථය සොයන්නේ කුමන ස්ථානයේදීද? (n = දත්ත ගණන)",
-   "promptEn": "Where is the median read on a cumulative frequency curve? (n = number of data)",
-   "options": [
-    "n/2",
-    "n/4",
-    "3n/4",
-    "n"
-   ],
-   "optionsEn": [
-    "n/2",
-    "n/4",
-    "3n/4",
-    "n"
-   ],
-   "correct": 0,
-   "explanation": "මධ්‍යස්ථය = දෙවන චතුර්ථකය.",
-   "explanationEn": "The median is the second quartile.",
-   "learningOutcome": "Find the median from the curve"
-  },
-  {
-   "key": "g11-ch15-q12",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "ජාල රේඛයක තීරු අතර පරතර නොමැත.",
-   "promptEn": "A histogram has no gaps between bars.",
-   "correct": 0,
-   "explanation": "දත්ත අඛණ්ඩයි.",
-   "explanationEn": "The data are continuous.",
-   "learningOutcome": "Draw histograms"
-  },
-  {
-   "key": "g11-ch15-q13",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "අන්තඃචතුර්ථක පරාසය = Q₃ + Q₁ වේ.",
-   "promptEn": "Interquartile range = Q₃ + Q₁.",
-   "correct": 1,
-   "explanation": "Q₃ − Q₁.",
-   "explanationEn": "It is Q₃ − Q₁.",
-   "learningOutcome": "Find the interquartile range"
-  },
-  {
-   "key": "g11-ch15-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "සමුච්චිත සංඛ්‍යාත වක්‍රය කිසිවිටෙක පහළට නොයයි.",
-   "promptEn": "A cumulative frequency curve never goes down.",
-   "correct": 0,
-   "explanation": "සමුච්චිත සංඛ්‍යාත අඩු නොවේ.",
-   "explanationEn": "Cumulative frequencies never decrease.",
-   "learningOutcome": "Draw cumulative frequency curves"
-  },
-  {
-   "key": "g11-ch15-q15",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "පන්ති 0 − 9, 10 − 19, 20 − 29 සංඛ්‍යාත 3, 7, 5 නම් මුළු සමුච්චිත සංඛ්‍යාතය කීයද?",
-   "promptEn": "Classes 0 − 9, 10 − 19, 20 − 29 have frequencies 3, 7, 5. What is the final cumulative frequency?",
-   "answer": "15",
-   "explanation": "3 + 7 + 5 = 15.",
-   "explanationEn": "3 + 7 + 5 = 15.",
-   "learningOutcome": "Find cumulative frequencies"
-  }
- ]
+    "number": 15,
+    "part": 2,
+    "title": "දත්ත නිරූපණය හා අර්ථකථනය",
+    "titleEn": "Data Representation and Interpretation",
+    "outcomes": [
+        "සංඛ්‍යාත ව්‍යාප්තියක පන්ති ප්‍රාන්තරවල සීමා හා මායිම්",
+        "ජාල රේඛය, සංඛ්‍යාත බහුඅස්‍රය හා සමුච්චිත සංඛ්‍යාත වක්‍රය ඇඳීම",
+        "සමුච්චිත සංඛ්‍යාත වක්‍රයෙන් අන්තඃචතුර්ථක පරාසය සෙවීම"
+    ],
+    "outcomesEn": [
+        "Find the limits and boundaries of class intervals",
+        "Draw the histogram, frequency polygon and cumulative frequency curve",
+        "Find the interquartile range from the cumulative frequency curve"
+    ],
+    "questions": [
+        {
+            "key": "g11-ch15-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "10 − 14 පන්ති ප්‍රාන්තරයේ (පූර්ණ සංඛ්‍යා දත්ත) පහළ මායිම කුමක්ද?",
+            "promptEn": "For whole-number data, what is the lower boundary of the class 10 − 14?",
+            "options": [
+                "9.5",
+                "10",
+                "10.5",
+                "9"
+            ],
+            "optionsEn": [
+                "9.5",
+                "10",
+                "10.5",
+                "9"
+            ],
+            "correct": 0,
+            "explanation": "10 − 0.5 = 9.5.",
+            "explanationEn": "10 − 0.5 = 9.5.",
+            "learningOutcome": "Find class boundaries"
+        },
+        {
+            "key": "g11-ch15-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "10 − 14 පන්ති ප්‍රාන්තරයේ (පූර්ණ සංඛ්‍යා දත්ත) ඉහළ මායිම කීයද?",
+            "promptEn": "For whole-number data, what is the upper boundary of the class 10 − 14?",
+            "answer": "14.5",
+            "explanation": "14 + 0.5 = 14.5.",
+            "explanationEn": "14 + 0.5 = 14.5.",
+            "learningOutcome": "Find class boundaries"
+        },
+        {
+            "key": "g11-ch15-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "10 − 14 පන්ති ප්‍රාන්තරයේ (පූර්ණ සංඛ්‍යා දත්ත) පන්ති පළල කීයද?",
+            "promptEn": "For whole-number data, what is the width of the class 10 − 14?",
+            "answer": "5",
+            "explanation": "14.5 − 9.5 = 5.",
+            "explanationEn": "14.5 − 9.5 = 5.",
+            "learningOutcome": "Find class widths"
+        },
+        {
+            "key": "g11-ch15-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "පන්ති 0 − 9, 10 − 19, 20 − 29 සංඛ්‍යාත 3, 7, 5 නම් 19.5 දක්වා සමුච්චිත සංඛ්‍යාතය කීයද?",
+            "promptEn": "Classes 0 − 9, 10 − 19, 20 − 29 have frequencies 3, 7, 5. What is the cumulative frequency up to 19.5?",
+            "answer": "10",
+            "explanation": "3 + 7 = 10.",
+            "explanationEn": "3 + 7 = 10.",
+            "learningOutcome": "Find cumulative frequencies"
+        },
+        {
+            "key": "g11-ch15-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "දත්ත 40 ක සමුච්චිත සංඛ්‍යාත වක්‍රයේ පළමු චතුර්ථකය සොයන්නේ කීවෙනි අගය අසලද?",
+            "promptEn": "For 40 data values, the first quartile is read at which position on the cumulative frequency curve?",
+            "answer": "10",
+            "explanation": "n/4 = 10.",
+            "explanationEn": "n/4 = 10.",
+            "learningOutcome": "Find quartiles"
+        },
+        {
+            "key": "g11-ch15-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "දත්ත 40 ක තුන්වන චතුර්ථකය සොයන්නේ කීවෙනි අගය අසලද?",
+            "promptEn": "For 40 data values, the third quartile is read at which position?",
+            "answer": "30",
+            "explanation": "3n/4 = 30.",
+            "explanationEn": "3n/4 = 30.",
+            "learningOutcome": "Find quartiles"
+        },
+        {
+            "key": "g11-ch15-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "Q₁ = 24 හා Q₃ = 41 නම් අන්තඃචතුර්ථක පරාසය කීයද?",
+            "promptEn": "Q₁ = 24 and Q₃ = 41. What is the interquartile range?",
+            "answer": "17",
+            "explanation": "41 − 24 = 17.",
+            "explanationEn": "41 − 24 = 17.",
+            "learningOutcome": "Find the interquartile range"
+        },
+        {
+            "key": "g11-ch15-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ජාල රේඛයක පළල 10 වූ පන්තියක සංඛ්‍යාතය 12 කි. සංඛ්‍යාත ඝනත්වය (සංඛ්‍යාතය ÷ පළල) කීයද?",
+            "promptEn": "In a histogram, a class of width 10 has frequency 12. What is its frequency density (frequency ÷ width)?",
+            "answer": "1.2",
+            "explanation": "12 ÷ 10 = 1.2.",
+            "explanationEn": "12 ÷ 10 = 1.2.",
+            "learningOutcome": "Draw histograms"
+        },
+        {
+            "key": "g11-ch15-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සංඛ්‍යාත බහුඅස්‍රය අඳින්නේ ජාල රේඛයේ කුමන ලක්ෂ්‍ය යා කිරීමෙන්ද?",
+            "promptEn": "A frequency polygon joins which points of a histogram?",
+            "options": [
+                "තීරුවල මුදුන්වල මධ්‍ය ලක්ෂ්‍ය",
+                "තීරුවල කොන්",
+                "පහළ මායිම්",
+                "ඉහළ සීමා"
+            ],
+            "optionsEn": [
+                "The midpoints of the tops of the bars",
+                "The corners of the bars",
+                "The lower boundaries",
+                "The upper limits"
+            ],
+            "correct": 0,
+            "explanation": "පන්ති මධ්‍ය අගයන්හි සංඛ්‍යාත.",
+            "explanationEn": "Frequencies plotted at the class mid-values.",
+            "learningOutcome": "Draw frequency polygons"
+        },
+        {
+            "key": "g11-ch15-q10",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමුච්චිත සංඛ්‍යාත වක්‍රයක ලක්ෂ්‍ය සලකුණු කරන්නේ කුමන අගයට එරෙහිවද?",
+            "promptEn": "On a cumulative frequency curve, points are plotted against what?",
+            "options": [
+                "ඉහළ පන්ති මායිම්",
+                "පන්ති මධ්‍ය අගයන්",
+                "පහළ සීමා",
+                "පන්ති පළල"
+            ],
+            "optionsEn": [
+                "Upper class boundaries",
+                "Class mid-values",
+                "Lower limits",
+                "Class widths"
+            ],
+            "correct": 0,
+            "explanation": "එම මායිම දක්වා සමුච්චිත සංඛ්‍යාතය.",
+            "explanationEn": "Cumulative frequency up to that boundary.",
+            "learningOutcome": "Draw cumulative frequency curves"
+        },
+        {
+            "key": "g11-ch15-q11",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "සමුච්චිත සංඛ්‍යාත වක්‍රයෙන් මධ්‍යස්ථය සොයන්නේ කුමන ස්ථානයේදීද? (n = දත්ත ගණන)",
+            "promptEn": "Where is the median read on a cumulative frequency curve? (n = number of data)",
+            "options": [
+                "n/2",
+                "n/4",
+                "3n/4",
+                "n"
+            ],
+            "optionsEn": [
+                "n/2",
+                "n/4",
+                "3n/4",
+                "n"
+            ],
+            "correct": 0,
+            "explanation": "මධ්‍යස්ථය = දෙවන චතුර්ථකය.",
+            "explanationEn": "The median is the second quartile.",
+            "learningOutcome": "Find the median from the curve"
+        },
+        {
+            "key": "g11-ch15-q12",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "ජාල රේඛයක තීරු අතර පරතර නොමැත.",
+            "promptEn": "A histogram has no gaps between bars.",
+            "correct": 0,
+            "explanation": "දත්ත අඛණ්ඩයි.",
+            "explanationEn": "The data are continuous.",
+            "learningOutcome": "Draw histograms"
+        },
+        {
+            "key": "g11-ch15-q13",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "අන්තඃචතුර්ථක පරාසය = Q₃ + Q₁ වේ.",
+            "promptEn": "Interquartile range = Q₃ + Q₁.",
+            "correct": 1,
+            "explanation": "Q₃ − Q₁.",
+            "explanationEn": "It is Q₃ − Q₁.",
+            "learningOutcome": "Find the interquartile range"
+        },
+        {
+            "key": "g11-ch15-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "සමුච්චිත සංඛ්‍යාත වක්‍රය කිසිවිටෙක පහළට නොයයි.",
+            "promptEn": "A cumulative frequency curve never goes down.",
+            "correct": 0,
+            "explanation": "සමුච්චිත සංඛ්‍යාත අඩු නොවේ.",
+            "explanationEn": "Cumulative frequencies never decrease.",
+            "learningOutcome": "Draw cumulative frequency curves"
+        },
+        {
+            "key": "g11-ch15-q15",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "පන්ති 0 − 9, 10 − 19, 20 − 29 සංඛ්‍යාත 3, 7, 5 නම් මුළු සමුච්චිත සංඛ්‍යාතය කීයද?",
+            "promptEn": "Classes 0 − 9, 10 − 19, 20 − 29 have frequencies 3, 7, 5. What is the final cumulative frequency?",
+            "answer": "15",
+            "explanation": "3 + 7 + 5 = 15.",
+            "explanationEn": "3 + 7 + 5 = 15.",
+            "learningOutcome": "Find cumulative frequencies"
+        },
+        {
+            "key": "g11-ch15-g001",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 4, 7, 8, 12",
+            "promptEn": "Median of 2, 4, 7, 8, 12",
+            "options": [
+                "10",
+                "5",
+                "7",
+                "8"
+            ],
+            "optionsEn": [
+                "10",
+                "5",
+                "7",
+                "8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g002",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 4, 10–20: 9, 20–30: 2. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 4, 10–20: 9, 20–30: 2. Modal class?",
+            "options": [
+                "10–20",
+                "30–40",
+                "0–10",
+                "20–30"
+            ],
+            "optionsEn": [
+                "10–20",
+                "30–40",
+                "0–10",
+                "20–30"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g003",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 4, 6, 7, 7",
+            "promptEn": "Median of 2, 4, 6, 7, 7",
+            "options": [
+                "4",
+                "7",
+                "6",
+                "9"
+            ],
+            "optionsEn": [
+                "4",
+                "7",
+                "6",
+                "9"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g004",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 3, 10–20: 5, 20–30: 8. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 3, 10–20: 5, 20–30: 8. Modal class?",
+            "options": [
+                "30–40",
+                "10–20",
+                "20–30",
+                "0–10"
+            ],
+            "optionsEn": [
+                "30–40",
+                "10–20",
+                "20–30",
+                "0–10"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 20–30",
+            "explanationEn": "Correct answer: 20–30",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g005",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 3, 6, 7, 10, 11",
+            "promptEn": "Range of 3, 6, 7, 10, 11",
+            "options": [
+                "6",
+                "8",
+                "9",
+                "11"
+            ],
+            "optionsEn": [
+                "6",
+                "8",
+                "9",
+                "11"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g006",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 4, 10–20: 10, 20–30: 6. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 4, 10–20: 10, 20–30: 6. Modal class?",
+            "options": [
+                "20–30",
+                "0–10",
+                "10–20",
+                "30–40"
+            ],
+            "optionsEn": [
+                "20–30",
+                "0–10",
+                "10–20",
+                "30–40"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g007",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 5, 6, 7, 11, 11",
+            "promptEn": "Median of 5, 6, 7, 11, 11",
+            "options": [
+                "10",
+                "5",
+                "7",
+                "8"
+            ],
+            "optionsEn": [
+                "10",
+                "5",
+                "7",
+                "8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g008",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 2, 10–20: 6, 20–30: 4. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 2, 10–20: 6, 20–30: 4. Modal class?",
+            "options": [
+                "30–40",
+                "0–10",
+                "20–30",
+                "10–20"
+            ],
+            "optionsEn": [
+                "30–40",
+                "0–10",
+                "20–30",
+                "10–20"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g009",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 2, 4, 5, 11, 12",
+            "promptEn": "Range of 2, 4, 5, 11, 12",
+            "options": [
+                "11",
+                "8",
+                "10",
+                "13"
+            ],
+            "optionsEn": [
+                "11",
+                "8",
+                "10",
+                "13"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g010",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 5, 10–20: 12, 20–30: 3. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 5, 10–20: 12, 20–30: 3. Modal class?",
+            "options": [
+                "30–40",
+                "10–20",
+                "20–30",
+                "0–10"
+            ],
+            "optionsEn": [
+                "30–40",
+                "10–20",
+                "20–30",
+                "0–10"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g011",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 6, 7, 10, 10, 11",
+            "promptEn": "Range of 6, 7, 10, 10, 11",
+            "options": [
+                "6",
+                "5",
+                "3",
+                "8"
+            ],
+            "optionsEn": [
+                "6",
+                "5",
+                "3",
+                "8"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g012",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 4, 10–20: 10, 20–30: 3. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 4, 10–20: 10, 20–30: 3. Modal class?",
+            "options": [
+                "30–40",
+                "0–10",
+                "20–30",
+                "10–20"
+            ],
+            "optionsEn": [
+                "30–40",
+                "0–10",
+                "20–30",
+                "10–20"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g013",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 4, 7, 7, 8, 10",
+            "promptEn": "Range of 4, 7, 7, 8, 10",
+            "options": [
+                "7",
+                "9",
+                "6",
+                "4"
+            ],
+            "optionsEn": [
+                "7",
+                "9",
+                "6",
+                "4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g014",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 5, 10–20: 9, 20–30: 6. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 5, 10–20: 9, 20–30: 6. Modal class?",
+            "options": [
+                "30–40",
+                "20–30",
+                "10–20",
+                "0–10"
+            ],
+            "optionsEn": [
+                "30–40",
+                "20–30",
+                "10–20",
+                "0–10"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g015",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යන්‍යය: 2, 2, 4, 7, 10",
+            "promptEn": "Mean of 2, 2, 4, 7, 10",
+            "options": [
+                "3",
+                "5",
+                "6",
+                "8"
+            ],
+            "optionsEn": [
+                "3",
+                "5",
+                "6",
+                "8"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g016",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 5, 10–20: 11, 20–30: 3. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 5, 10–20: 11, 20–30: 3. Modal class?",
+            "options": [
+                "30–40",
+                "20–30",
+                "10–20",
+                "0–10"
+            ],
+            "optionsEn": [
+                "30–40",
+                "20–30",
+                "10–20",
+                "0–10"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g017",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 3, 7, 9, 10, 11",
+            "promptEn": "Range of 3, 7, 9, 10, 11",
+            "options": [
+                "8",
+                "9",
+                "11",
+                "6"
+            ],
+            "optionsEn": [
+                "8",
+                "9",
+                "11",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g018",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 4, 10–20: 10, 20–30: 4. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 4, 10–20: 10, 20–30: 4. Modal class?",
+            "options": [
+                "20–30",
+                "10–20",
+                "0–10",
+                "30–40"
+            ],
+            "optionsEn": [
+                "20–30",
+                "10–20",
+                "0–10",
+                "30–40"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g019",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 3, 3, 10, 11, 12",
+            "promptEn": "Median of 3, 3, 10, 11, 12",
+            "options": [
+                "10",
+                "8",
+                "11",
+                "13"
+            ],
+            "optionsEn": [
+                "10",
+                "8",
+                "11",
+                "13"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g020",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 5, 10–20: 6, 20–30: 4. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 5, 10–20: 6, 20–30: 4. Modal class?",
+            "options": [
+                "20–30",
+                "30–40",
+                "0–10",
+                "10–20"
+            ],
+            "optionsEn": [
+                "20–30",
+                "30–40",
+                "0–10",
+                "10–20"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g021",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 3, 7, 10, 11, 12",
+            "promptEn": "Range of 3, 7, 10, 11, 12",
+            "options": [
+                "7",
+                "12",
+                "10",
+                "9"
+            ],
+            "optionsEn": [
+                "7",
+                "12",
+                "10",
+                "9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g022",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 3, 10–20: 6, 20–30: 3. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 3, 10–20: 6, 20–30: 3. Modal class?",
+            "options": [
+                "10–20",
+                "0–10",
+                "30–40",
+                "20–30"
+            ],
+            "optionsEn": [
+                "10–20",
+                "0–10",
+                "30–40",
+                "20–30"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g023",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 4, 6, 8, 11",
+            "promptEn": "Median of 2, 4, 6, 8, 11",
+            "options": [
+                "7",
+                "4",
+                "9",
+                "6"
+            ],
+            "optionsEn": [
+                "7",
+                "4",
+                "9",
+                "6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g024",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 6, 10–20: 9, 20–30: 7. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 6, 10–20: 9, 20–30: 7. Modal class?",
+            "options": [
+                "10–20",
+                "20–30",
+                "30–40",
+                "0–10"
+            ],
+            "optionsEn": [
+                "10–20",
+                "20–30",
+                "30–40",
+                "0–10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g025",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 2, 5, 5, 8, 10",
+            "promptEn": "Range of 2, 5, 5, 8, 10",
+            "options": [
+                "11",
+                "8",
+                "9",
+                "6"
+            ],
+            "optionsEn": [
+                "11",
+                "8",
+                "9",
+                "6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g026",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 6, 10–20: 11, 20–30: 6. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 6, 10–20: 11, 20–30: 6. Modal class?",
+            "options": [
+                "10–20",
+                "30–40",
+                "20–30",
+                "0–10"
+            ],
+            "optionsEn": [
+                "10–20",
+                "30–40",
+                "20–30",
+                "0–10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g027",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යන්‍යය: 4, 8, 9, 9, 10",
+            "promptEn": "Mean of 4, 8, 9, 9, 10",
+            "options": [
+                "8",
+                "9",
+                "11",
+                "6"
+            ],
+            "optionsEn": [
+                "8",
+                "9",
+                "11",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g028",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 6, 10–20: 6, 20–30: 4. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 6, 10–20: 6, 20–30: 4. Modal class?",
+            "options": [
+                "0–10",
+                "10–20",
+                "30–40",
+                "20–30"
+            ],
+            "optionsEn": [
+                "0–10",
+                "10–20",
+                "30–40",
+                "20–30"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 0–10",
+            "explanationEn": "Correct answer: 0–10",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g029",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 5, 6, 9, 12",
+            "promptEn": "Median of 2, 5, 6, 9, 12",
+            "options": [
+                "4",
+                "6",
+                "7",
+                "9"
+            ],
+            "optionsEn": [
+                "4",
+                "6",
+                "7",
+                "9"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g030",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 2, 10–20: 9, 20–30: 6. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 2, 10–20: 9, 20–30: 6. Modal class?",
+            "options": [
+                "0–10",
+                "30–40",
+                "10–20",
+                "20–30"
+            ],
+            "optionsEn": [
+                "0–10",
+                "30–40",
+                "10–20",
+                "20–30"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g031",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 3, 4, 7, 9, 9",
+            "promptEn": "Median of 3, 4, 7, 9, 9",
+            "options": [
+                "8",
+                "5",
+                "10",
+                "7"
+            ],
+            "optionsEn": [
+                "8",
+                "5",
+                "10",
+                "7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g032",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 3, 10–20: 10, 20–30: 4. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 3, 10–20: 10, 20–30: 4. Modal class?",
+            "options": [
+                "30–40",
+                "0–10",
+                "20–30",
+                "10–20"
+            ],
+            "optionsEn": [
+                "30–40",
+                "0–10",
+                "20–30",
+                "10–20"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g033",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 6, 7, 7, 12, 12",
+            "promptEn": "Median of 6, 7, 7, 12, 12",
+            "options": [
+                "7",
+                "8",
+                "5",
+                "10"
+            ],
+            "optionsEn": [
+                "7",
+                "8",
+                "5",
+                "10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g034",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 6, 10–20: 7, 20–30: 7. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 6, 10–20: 7, 20–30: 7. Modal class?",
+            "options": [
+                "10–20",
+                "20–30",
+                "30–40",
+                "0–10"
+            ],
+            "optionsEn": [
+                "10–20",
+                "20–30",
+                "30–40",
+                "0–10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g035",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 3, 6, 9, 11, 11",
+            "promptEn": "Median of 3, 6, 9, 11, 11",
+            "options": [
+                "10",
+                "12",
+                "9",
+                "7"
+            ],
+            "optionsEn": [
+                "10",
+                "12",
+                "9",
+                "7"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g036",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 5, 10–20: 9, 20–30: 7. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 5, 10–20: 9, 20–30: 7. Modal class?",
+            "options": [
+                "0–10",
+                "30–40",
+                "20–30",
+                "10–20"
+            ],
+            "optionsEn": [
+                "0–10",
+                "30–40",
+                "20–30",
+                "10–20"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g037",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 2, 5, 5, 7, 7",
+            "promptEn": "Range of 2, 5, 5, 7, 7",
+            "options": [
+                "8",
+                "5",
+                "6",
+                "3"
+            ],
+            "optionsEn": [
+                "8",
+                "5",
+                "6",
+                "3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g038",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 3, 10–20: 11, 20–30: 8. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 3, 10–20: 11, 20–30: 8. Modal class?",
+            "options": [
+                "30–40",
+                "0–10",
+                "20–30",
+                "10–20"
+            ],
+            "optionsEn": [
+                "30–40",
+                "0–10",
+                "20–30",
+                "10–20"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g039",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 2, 7, 8, 8, 9",
+            "promptEn": "Range of 2, 7, 8, 8, 9",
+            "options": [
+                "10",
+                "5",
+                "8",
+                "7"
+            ],
+            "optionsEn": [
+                "10",
+                "5",
+                "8",
+                "7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g040",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 5, 10–20: 12, 20–30: 4. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 5, 10–20: 12, 20–30: 4. Modal class?",
+            "options": [
+                "30–40",
+                "20–30",
+                "10–20",
+                "0–10"
+            ],
+            "optionsEn": [
+                "30–40",
+                "20–30",
+                "10–20",
+                "0–10"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g041",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 4, 4, 4, 6, 9",
+            "promptEn": "Range of 4, 4, 4, 6, 9",
+            "options": [
+                "5",
+                "3",
+                "8",
+                "6"
+            ],
+            "optionsEn": [
+                "5",
+                "3",
+                "8",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g042",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 4, 10–20: 12, 20–30: 5. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 4, 10–20: 12, 20–30: 5. Modal class?",
+            "options": [
+                "0–10",
+                "30–40",
+                "20–30",
+                "10–20"
+            ],
+            "optionsEn": [
+                "0–10",
+                "30–40",
+                "20–30",
+                "10–20"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g043",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 5, 5, 7, 8",
+            "promptEn": "Median of 2, 5, 5, 7, 8",
+            "options": [
+                "5",
+                "8",
+                "6",
+                "3"
+            ],
+            "optionsEn": [
+                "5",
+                "8",
+                "6",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g044",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 3, 10–20: 12, 20–30: 2. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 3, 10–20: 12, 20–30: 2. Modal class?",
+            "options": [
+                "0–10",
+                "30–40",
+                "20–30",
+                "10–20"
+            ],
+            "optionsEn": [
+                "0–10",
+                "30–40",
+                "20–30",
+                "10–20"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g045",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 4, 5, 5, 8, 9",
+            "promptEn": "Median of 4, 5, 5, 8, 9",
+            "options": [
+                "8",
+                "6",
+                "3",
+                "5"
+            ],
+            "optionsEn": [
+                "8",
+                "6",
+                "3",
+                "5"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g046",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 2, 10–20: 7, 20–30: 3. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 2, 10–20: 7, 20–30: 3. Modal class?",
+            "options": [
+                "10–20",
+                "30–40",
+                "20–30",
+                "0–10"
+            ],
+            "optionsEn": [
+                "10–20",
+                "30–40",
+                "20–30",
+                "0–10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g047",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යන්‍යය: 2, 3, 5, 6, 9",
+            "promptEn": "Mean of 2, 3, 5, 6, 9",
+            "options": [
+                "6",
+                "8",
+                "3",
+                "5"
+            ],
+            "optionsEn": [
+                "6",
+                "8",
+                "3",
+                "5"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g048",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 4, 10–20: 11, 20–30: 6. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 4, 10–20: 11, 20–30: 6. Modal class?",
+            "options": [
+                "20–30",
+                "10–20",
+                "0–10",
+                "30–40"
+            ],
+            "optionsEn": [
+                "20–30",
+                "10–20",
+                "0–10",
+                "30–40"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g049",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 6, 9, 9, 12",
+            "promptEn": "Median of 2, 6, 9, 9, 12",
+            "options": [
+                "7",
+                "10",
+                "12",
+                "9"
+            ],
+            "optionsEn": [
+                "7",
+                "10",
+                "12",
+                "9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g050",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 6, 10–20: 5, 20–30: 2. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 6, 10–20: 5, 20–30: 2. Modal class?",
+            "options": [
+                "0–10",
+                "30–40",
+                "10–20",
+                "20–30"
+            ],
+            "optionsEn": [
+                "0–10",
+                "30–40",
+                "10–20",
+                "20–30"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 0–10",
+            "explanationEn": "Correct answer: 0–10",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g051",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 4, 4, 6, 10, 12",
+            "promptEn": "Range of 4, 4, 6, 10, 12",
+            "options": [
+                "9",
+                "11",
+                "8",
+                "6"
+            ],
+            "optionsEn": [
+                "9",
+                "11",
+                "8",
+                "6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g052",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 3, 10–20: 11, 20–30: 6. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 3, 10–20: 11, 20–30: 6. Modal class?",
+            "options": [
+                "30–40",
+                "10–20",
+                "0–10",
+                "20–30"
+            ],
+            "optionsEn": [
+                "30–40",
+                "10–20",
+                "0–10",
+                "20–30"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g053",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 3, 7, 8, 10, 12",
+            "promptEn": "Range of 3, 7, 8, 10, 12",
+            "options": [
+                "7",
+                "12",
+                "10",
+                "9"
+            ],
+            "optionsEn": [
+                "7",
+                "12",
+                "10",
+                "9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g054",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 5, 10–20: 5, 20–30: 8. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 5, 10–20: 5, 20–30: 8. Modal class?",
+            "options": [
+                "20–30",
+                "10–20",
+                "30–40",
+                "0–10"
+            ],
+            "optionsEn": [
+                "20–30",
+                "10–20",
+                "30–40",
+                "0–10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 20–30",
+            "explanationEn": "Correct answer: 20–30",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g055",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යන්‍යය: 2, 5, 9, 12, 12",
+            "promptEn": "Mean of 2, 5, 9, 12, 12",
+            "options": [
+                "9",
+                "6",
+                "8",
+                "11"
+            ],
+            "optionsEn": [
+                "9",
+                "6",
+                "8",
+                "11"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g11-ch15-g056",
+            "generated": true,
+            "topic": "frequency",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති 0–10: 5, 10–20: 9, 20–30: 5. මාත පන්තිය?",
+            "promptEn": "Classes 0–10: 5, 10–20: 9, 20–30: 5. Modal class?",
+            "options": [
+                "20–30",
+                "30–40",
+                "10–20",
+                "0–10"
+            ],
+            "optionsEn": [
+                "20–30",
+                "30–40",
+                "10–20",
+                "0–10"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10–20",
+            "explanationEn": "Correct answer: 10–20",
+            "learningOutcome": "Data Representation and Interpretation: practice (frequency)"
+        },
+        {
+            "key": "g11-ch15-g057",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 2, 3, 7, 9, 10",
+            "promptEn": "Range of 2, 3, 7, 9, 10",
+            "options": [
+                "8",
+                "9",
+                "6",
+                "11"
+            ],
+            "optionsEn": [
+                "8",
+                "9",
+                "6",
+                "11"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        }
+    ]
 }

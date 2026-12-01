@@ -1,227 +1,752 @@
 {
- "number": 5,
- "part": 1,
- "title": "ඝන වස්තුවල පරිමාව",
- "titleEn": "Volume of Solids",
- "outcomes": [
-  "සමචතුරස්‍රාකාර පාදමක සෘජු පිරමිඩයක, සෘජු වෘත්තාකාර කේතුවක හා ගෝලයක පරිමාව"
- ],
- "outcomesEn": [
-  "Find the volume of a square-based right pyramid, a right circular cone and a sphere"
- ],
- "questions": [
-  {
-   "key": "g11-ch05-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "පාදය 6 cm හා උස 10 cm වූ සමචතුරස්‍රාකාර පාදමක පිරමිඩයක පරිමාව කීයද? (cm³)",
-   "promptEn": "A square-based pyramid has base edge 6 cm and height 10 cm. Find its volume. (cm³)",
-   "answer": "120",
-   "explanation": "⅓ × 36 × 10 = 120.",
-   "explanationEn": "⅓ × 36 × 10 = 120.",
-   "learningOutcome": "Find the volume of a pyramid"
-  },
-  {
-   "key": "g11-ch05-q02",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "අරය 7 cm හා උස 12 cm වූ කේතුවක පරිමාව කීයද? (cm³, π = 22/7)",
-   "promptEn": "A cone has radius 7 cm and height 12 cm. Find its volume. (cm³, π = 22/7)",
-   "answer": "616",
-   "explanation": "⅓ × 22/7 × 49 × 12 = 616.",
-   "explanationEn": "⅓ × 22/7 × 49 × 12 = 616.",
-   "learningOutcome": "Find the volume of a cone"
-  },
-  {
-   "key": "g11-ch05-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "අරය 21 cm වූ ගෝලයක පරිමාව කීයද? (cm³, π = 22/7)",
-   "promptEn": "Find the volume of a sphere of radius 21 cm. (cm³, π = 22/7)",
-   "answer": "38808",
-   "explanation": "4/3 × 22/7 × 9261 = 38 808.",
-   "explanationEn": "4/3 × 22/7 × 9261 = 38 808.",
-   "learningOutcome": "Find the volume of a sphere"
-  },
-  {
-   "key": "g11-ch05-q04",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "අරය 3 cm වූ ගෝලයක පරිමාව π × k ලෙස ලියූ විට k කීයද?",
-   "promptEn": "The volume of a sphere of radius 3 cm is kπ cm³. Find k.",
-   "answer": "36",
-   "explanation": "4/3 × 27 = 36.",
-   "explanationEn": "4/3 × 27 = 36.",
-   "learningOutcome": "Find the volume of a sphere"
-  },
-  {
-   "key": "g11-ch05-q05",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "අරය 7 cm වූ අර්ධගෝලයක පරිමාව කීයද? (cm³, π = 22/7, ආසන්න දශම 2 කට)",
-   "promptEn": "Find the volume of a hemisphere of radius 7 cm. (cm³, π = 22/7, to 2 decimal places)",
-   "answer": "718.67",
-   "explanation": "2/3 × 22/7 × 343 = 718.67.",
-   "explanationEn": "2/3 × 22/7 × 343 = 718.67.",
-   "learningOutcome": "Find the volume of a hemisphere"
-  },
-  {
-   "key": "g11-ch05-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "පරිමාව 96 cm³ හා උස 8 cm වූ සමචතුරස්‍රාකාර පාදමක පිරමිඩයක පාදයේ දිග කීයද? (cm)",
-   "promptEn": "A square-based pyramid has volume 96 cm³ and height 8 cm. Find its base edge. (cm)",
-   "answer": "6",
-   "explanation": "⅓ × a² × 8 = 96 → a² = 36 → a = 6.",
-   "explanationEn": "⅓ × a² × 8 = 96, so a² = 36 and a = 6.",
-   "learningOutcome": "Find the volume of a pyramid"
-  },
-  {
-   "key": "g11-ch05-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "එකම පාදම හා උස ඇති සිලින්ඩරයක පරිමාව 90 cm³ නම් කේතුවේ පරිමාව කීයද? (cm³)",
-   "promptEn": "A cylinder of volume 90 cm³ has the same base and height as a cone. What is the cone's volume? (cm³)",
-   "answer": "30",
-   "explanation": "කේතුව = ⅓ සිලින්ඩරය.",
-   "explanationEn": "The cone is one third of the cylinder.",
-   "learningOutcome": "Find the volume of a cone"
-  },
-  {
-   "key": "g11-ch05-q08",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "කේතුවක පරිමාව සඳහා සූත්‍රය කුමක්ද?",
-   "promptEn": "What is the formula for the volume of a cone?",
-   "options": [
-    "⅓πr²h",
-    "πr²h",
-    "πrl",
-    "4/3 πr³"
-   ],
-   "optionsEn": [
-    "⅓πr²h",
-    "πr²h",
-    "πrl",
-    "4/3 πr³"
-   ],
-   "correct": 0,
-   "explanation": "⅓ × ආධාරක වර්ගඵලය × උස.",
-   "explanationEn": "⅓ × base area × height.",
-   "learningOutcome": "Find the volume of a cone"
-  },
-  {
-   "key": "g11-ch05-q09",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "ගෝලයක පරිමාව සඳහා සූත්‍රය කුමක්ද?",
-   "promptEn": "What is the formula for the volume of a sphere?",
-   "options": [
-    "4/3 πr³",
-    "4πr²",
-    "⅓πr³",
-    "2πr³"
-   ],
-   "optionsEn": [
-    "4/3 πr³",
-    "4πr²",
-    "⅓πr³",
-    "2πr³"
-   ],
-   "correct": 0,
-   "explanation": "4/3 πr³.",
-   "explanationEn": "4/3 πr³.",
-   "learningOutcome": "Find the volume of a sphere"
-  },
-  {
-   "key": "g11-ch05-q10",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පිරමිඩයක පරිමාව සඳහා සූත්‍රය කුමක්ද? (A = පාදමේ වර්ගඵලය)",
-   "promptEn": "What is the formula for the volume of a pyramid? (A = base area)",
-   "options": [
-    "⅓Ah",
-    "Ah",
-    "½Ah",
-    "3Ah"
-   ],
-   "optionsEn": [
-    "⅓Ah",
-    "Ah",
-    "½Ah",
-    "3Ah"
-   ],
-   "correct": 0,
-   "explanation": "⅓ × පාදම × උස.",
-   "explanationEn": "⅓ × base × height.",
-   "learningOutcome": "Find the volume of a pyramid"
-  },
-  {
-   "key": "g11-ch05-q11",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "ගෝලයක අරය දෙගුණ කළ විට පරිමාව කී ගුණයකින් වැඩි වේද?",
-   "promptEn": "If a sphere's radius is doubled, how many times larger is its volume?",
-   "options": [
-    "8",
-    "4",
-    "2",
-    "6"
-   ],
-   "optionsEn": [
-    "8",
-    "4",
-    "2",
-    "6"
-   ],
-   "correct": 0,
-   "explanation": "පරිමාව r³ ට සමානුපාතිකයි → 2³ = 8.",
-   "explanationEn": "Volume is proportional to r³: 2³ = 8.",
-   "learningOutcome": "Find the volume of a sphere"
-  },
-  {
-   "key": "g11-ch05-q12",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "එකම පාදම හා උස ඇති කේතු 3 ක පරිමාව සිලින්ඩරයක පරිමාවට සමාන වේ.",
-   "promptEn": "Three cones with the same base and height as a cylinder have the same volume as the cylinder.",
-   "correct": 0,
-   "explanation": "කේතුව = ⅓ සිලින්ඩරය.",
-   "explanationEn": "Each cone is a third of the cylinder.",
-   "learningOutcome": "Find the volume of a cone"
-  },
-  {
-   "key": "g11-ch05-q13",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "අර්ධගෝලයක පරිමාව ⅓πr³ වේ.",
-   "promptEn": "The volume of a hemisphere is ⅓πr³.",
-   "correct": 1,
-   "explanation": "එය 2/3 πr³ වේ.",
-   "explanationEn": "It is 2/3 πr³.",
-   "learningOutcome": "Find the volume of a hemisphere"
-  },
-  {
-   "key": "g11-ch05-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "අරය 3 cm වූ ගෝලයක පරිමාව සංඛ්‍යාත්මකව එහි පෘෂ්ඨ වර්ගඵලයට සමාන වේ.",
-   "promptEn": "For a sphere of radius 3 cm, the number for its volume equals the number for its surface area.",
-   "correct": 0,
-   "explanation": "36π = 36π.",
-   "explanationEn": "Both equal 36π.",
-   "learningOutcome": "Compare volume and surface area"
-  },
-  {
-   "key": "g11-ch05-q15",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "පාදම වර්ගඵලය 30 cm² හා උස 9 cm වූ පිරමිඩයක පරිමාව කීයද? (cm³)",
-   "promptEn": "A pyramid has base area 30 cm² and height 9 cm. Find its volume. (cm³)",
-   "answer": "90",
-   "explanation": "⅓ × 30 × 9 = 90.",
-   "explanationEn": "⅓ × 30 × 9 = 90.",
-   "learningOutcome": "Find the volume of a pyramid"
-  }
- ]
+    "number": 5,
+    "part": 1,
+    "title": "ඝන වස්තුවල පරිමාව",
+    "titleEn": "Volume of Solids",
+    "outcomes": [
+        "සමචතුරස්‍රාකාර පාදමක සෘජු පිරමිඩයක, සෘජු වෘත්තාකාර කේතුවක හා ගෝලයක පරිමාව"
+    ],
+    "outcomesEn": [
+        "Find the volume of a square-based right pyramid, a right circular cone and a sphere"
+    ],
+    "questions": [
+        {
+            "key": "g11-ch05-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "පාදය 6 cm හා උස 10 cm වූ සමචතුරස්‍රාකාර පාදමක පිරමිඩයක පරිමාව කීයද? (cm³)",
+            "promptEn": "A square-based pyramid has base edge 6 cm and height 10 cm. Find its volume. (cm³)",
+            "answer": "120",
+            "explanation": "⅓ × 36 × 10 = 120.",
+            "explanationEn": "⅓ × 36 × 10 = 120.",
+            "learningOutcome": "Find the volume of a pyramid"
+        },
+        {
+            "key": "g11-ch05-q02",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "අරය 7 cm හා උස 12 cm වූ කේතුවක පරිමාව කීයද? (cm³, π = 22/7)",
+            "promptEn": "A cone has radius 7 cm and height 12 cm. Find its volume. (cm³, π = 22/7)",
+            "answer": "616",
+            "explanation": "⅓ × 22/7 × 49 × 12 = 616.",
+            "explanationEn": "⅓ × 22/7 × 49 × 12 = 616.",
+            "learningOutcome": "Find the volume of a cone"
+        },
+        {
+            "key": "g11-ch05-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "අරය 21 cm වූ ගෝලයක පරිමාව කීයද? (cm³, π = 22/7)",
+            "promptEn": "Find the volume of a sphere of radius 21 cm. (cm³, π = 22/7)",
+            "answer": "38808",
+            "explanation": "4/3 × 22/7 × 9261 = 38 808.",
+            "explanationEn": "4/3 × 22/7 × 9261 = 38 808.",
+            "learningOutcome": "Find the volume of a sphere"
+        },
+        {
+            "key": "g11-ch05-q04",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "අරය 3 cm වූ ගෝලයක පරිමාව π × k ලෙස ලියූ විට k කීයද?",
+            "promptEn": "The volume of a sphere of radius 3 cm is kπ cm³. Find k.",
+            "answer": "36",
+            "explanation": "4/3 × 27 = 36.",
+            "explanationEn": "4/3 × 27 = 36.",
+            "learningOutcome": "Find the volume of a sphere"
+        },
+        {
+            "key": "g11-ch05-q05",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "අරය 7 cm වූ අර්ධගෝලයක පරිමාව කීයද? (cm³, π = 22/7, ආසන්න දශම 2 කට)",
+            "promptEn": "Find the volume of a hemisphere of radius 7 cm. (cm³, π = 22/7, to 2 decimal places)",
+            "answer": "718.67",
+            "explanation": "2/3 × 22/7 × 343 = 718.67.",
+            "explanationEn": "2/3 × 22/7 × 343 = 718.67.",
+            "learningOutcome": "Find the volume of a hemisphere"
+        },
+        {
+            "key": "g11-ch05-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "පරිමාව 96 cm³ හා උස 8 cm වූ සමචතුරස්‍රාකාර පාදමක පිරමිඩයක පාදයේ දිග කීයද? (cm)",
+            "promptEn": "A square-based pyramid has volume 96 cm³ and height 8 cm. Find its base edge. (cm)",
+            "answer": "6",
+            "explanation": "⅓ × a² × 8 = 96 → a² = 36 → a = 6.",
+            "explanationEn": "⅓ × a² × 8 = 96, so a² = 36 and a = 6.",
+            "learningOutcome": "Find the volume of a pyramid"
+        },
+        {
+            "key": "g11-ch05-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "එකම පාදම හා උස ඇති සිලින්ඩරයක පරිමාව 90 cm³ නම් කේතුවේ පරිමාව කීයද? (cm³)",
+            "promptEn": "A cylinder of volume 90 cm³ has the same base and height as a cone. What is the cone's volume? (cm³)",
+            "answer": "30",
+            "explanation": "කේතුව = ⅓ සිලින්ඩරය.",
+            "explanationEn": "The cone is one third of the cylinder.",
+            "learningOutcome": "Find the volume of a cone"
+        },
+        {
+            "key": "g11-ch05-q08",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "කේතුවක පරිමාව සඳහා සූත්‍රය කුමක්ද?",
+            "promptEn": "What is the formula for the volume of a cone?",
+            "options": [
+                "⅓πr²h",
+                "πr²h",
+                "πrl",
+                "4/3 πr³"
+            ],
+            "optionsEn": [
+                "⅓πr²h",
+                "πr²h",
+                "πrl",
+                "4/3 πr³"
+            ],
+            "correct": 0,
+            "explanation": "⅓ × ආධාරක වර්ගඵලය × උස.",
+            "explanationEn": "⅓ × base area × height.",
+            "learningOutcome": "Find the volume of a cone"
+        },
+        {
+            "key": "g11-ch05-q09",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "ගෝලයක පරිමාව සඳහා සූත්‍රය කුමක්ද?",
+            "promptEn": "What is the formula for the volume of a sphere?",
+            "options": [
+                "4/3 πr³",
+                "4πr²",
+                "⅓πr³",
+                "2πr³"
+            ],
+            "optionsEn": [
+                "4/3 πr³",
+                "4πr²",
+                "⅓πr³",
+                "2πr³"
+            ],
+            "correct": 0,
+            "explanation": "4/3 πr³.",
+            "explanationEn": "4/3 πr³.",
+            "learningOutcome": "Find the volume of a sphere"
+        },
+        {
+            "key": "g11-ch05-q10",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පිරමිඩයක පරිමාව සඳහා සූත්‍රය කුමක්ද? (A = පාදමේ වර්ගඵලය)",
+            "promptEn": "What is the formula for the volume of a pyramid? (A = base area)",
+            "options": [
+                "⅓Ah",
+                "Ah",
+                "½Ah",
+                "3Ah"
+            ],
+            "optionsEn": [
+                "⅓Ah",
+                "Ah",
+                "½Ah",
+                "3Ah"
+            ],
+            "correct": 0,
+            "explanation": "⅓ × පාදම × උස.",
+            "explanationEn": "⅓ × base × height.",
+            "learningOutcome": "Find the volume of a pyramid"
+        },
+        {
+            "key": "g11-ch05-q11",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "ගෝලයක අරය දෙගුණ කළ විට පරිමාව කී ගුණයකින් වැඩි වේද?",
+            "promptEn": "If a sphere's radius is doubled, how many times larger is its volume?",
+            "options": [
+                "8",
+                "4",
+                "2",
+                "6"
+            ],
+            "optionsEn": [
+                "8",
+                "4",
+                "2",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "පරිමාව r³ ට සමානුපාතිකයි → 2³ = 8.",
+            "explanationEn": "Volume is proportional to r³: 2³ = 8.",
+            "learningOutcome": "Find the volume of a sphere"
+        },
+        {
+            "key": "g11-ch05-q12",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "එකම පාදම හා උස ඇති කේතු 3 ක පරිමාව සිලින්ඩරයක පරිමාවට සමාන වේ.",
+            "promptEn": "Three cones with the same base and height as a cylinder have the same volume as the cylinder.",
+            "correct": 0,
+            "explanation": "කේතුව = ⅓ සිලින්ඩරය.",
+            "explanationEn": "Each cone is a third of the cylinder.",
+            "learningOutcome": "Find the volume of a cone"
+        },
+        {
+            "key": "g11-ch05-q13",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "අර්ධගෝලයක පරිමාව ⅓πr³ වේ.",
+            "promptEn": "The volume of a hemisphere is ⅓πr³.",
+            "correct": 1,
+            "explanation": "එය 2/3 πr³ වේ.",
+            "explanationEn": "It is 2/3 πr³.",
+            "learningOutcome": "Find the volume of a hemisphere"
+        },
+        {
+            "key": "g11-ch05-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "අරය 3 cm වූ ගෝලයක පරිමාව සංඛ්‍යාත්මකව එහි පෘෂ්ඨ වර්ගඵලයට සමාන වේ.",
+            "promptEn": "For a sphere of radius 3 cm, the number for its volume equals the number for its surface area.",
+            "correct": 0,
+            "explanation": "36π = 36π.",
+            "explanationEn": "Both equal 36π.",
+            "learningOutcome": "Compare volume and surface area"
+        },
+        {
+            "key": "g11-ch05-q15",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "පාදම වර්ගඵලය 30 cm² හා උස 9 cm වූ පිරමිඩයක පරිමාව කීයද? (cm³)",
+            "promptEn": "A pyramid has base area 30 cm² and height 9 cm. Find its volume. (cm³)",
+            "answer": "90",
+            "explanation": "⅓ × 30 × 9 = 90.",
+            "explanationEn": "⅓ × 30 × 9 = 90.",
+            "learningOutcome": "Find the volume of a pyramid"
+        },
+        {
+            "key": "g11-ch05-g001",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 7 cm ඝනකයේ පරිමාව",
+            "promptEn": "Volume of a cube with side 7 cm",
+            "options": [
+                "341 cm³",
+                "343 cm³",
+                "344 cm³",
+                "353 cm³"
+            ],
+            "optionsEn": [
+                "341 cm³",
+                "343 cm³",
+                "344 cm³",
+                "353 cm³"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 343 cm³",
+            "explanationEn": "Correct answer: 343 cm³",
+            "learningOutcome": "Volume of Solids: practice (volume)"
+        },
+        {
+            "key": "g11-ch05-g002",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 cm × 7 cm × 6 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 8 × 7 × 6 cm cuboid",
+            "options": [
+                "334 cm³",
+                "346 cm³",
+                "337 cm³",
+                "336 cm³"
+            ],
+            "optionsEn": [
+                "334 cm³",
+                "346 cm³",
+                "337 cm³",
+                "336 cm³"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 336 cm³",
+            "explanationEn": "Correct answer: 336 cm³",
+            "learningOutcome": "Volume of Solids: practice (volume)"
+        },
+        {
+            "key": "g11-ch05-g003",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4000 cm³ = ? l",
+            "promptEn": "4000 cm³ = ? litres",
+            "options": [
+                "4",
+                "7",
+                "2",
+                "5"
+            ],
+            "optionsEn": [
+                "4",
+                "7",
+                "2",
+                "5"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Volume of Solids: practice (volume)"
+        },
+        {
+            "key": "g11-ch05-g004",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 cm × 3 cm × 4 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 7 × 3 × 4 cm cuboid",
+            "options": [
+                "94 cm³",
+                "85 cm³",
+                "82 cm³",
+                "84 cm³"
+            ],
+            "optionsEn": [
+                "94 cm³",
+                "85 cm³",
+                "82 cm³",
+                "84 cm³"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 84 cm³",
+            "explanationEn": "Correct answer: 84 cm³",
+            "learningOutcome": "Volume of Solids: practice (volume)"
+        },
+        {
+            "key": "g11-ch05-g005",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 5 cm ඝනකයේ පරිමාව",
+            "promptEn": "Volume of a cube with side 5 cm",
+            "options": [
+                "135 cm³",
+                "126 cm³",
+                "123 cm³",
+                "125 cm³"
+            ],
+            "optionsEn": [
+                "135 cm³",
+                "126 cm³",
+                "123 cm³",
+                "125 cm³"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 125 cm³",
+            "explanationEn": "Correct answer: 125 cm³",
+            "learningOutcome": "Volume of Solids: practice (volume)"
+        },
+        {
+            "key": "g11-ch05-g006",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6000 cm³ = ? l",
+            "promptEn": "6000 cm³ = ? litres",
+            "options": [
+                "6",
+                "9",
+                "4",
+                "7"
+            ],
+            "optionsEn": [
+                "6",
+                "9",
+                "4",
+                "7"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Volume of Solids: practice (volume)"
+        },
+        {
+            "key": "g11-ch05-g007",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3000 cm³ = ? l",
+            "promptEn": "3000 cm³ = ? litres",
+            "options": [
+                "1",
+                "6",
+                "3",
+                "4"
+            ],
+            "optionsEn": [
+                "1",
+                "6",
+                "3",
+                "4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Volume of Solids: practice (volume)"
+        },
+        {
+            "key": "g11-ch05-g008",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 cm × 8 cm × 4 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 10 × 8 × 4 cm cuboid",
+            "options": [
+                "320 cm³",
+                "330 cm³",
+                "321 cm³",
+                "318 cm³"
+            ],
+            "optionsEn": [
+                "320 cm³",
+                "330 cm³",
+                "321 cm³",
+                "318 cm³"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 320 cm³",
+            "explanationEn": "Correct answer: 320 cm³",
+            "learningOutcome": "Volume of Solids: practice (volume)"
+        },
+        {
+            "key": "g11-ch05-g009",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 8 cm ඝනකයේ පරිමාව",
+            "promptEn": "Volume of a cube with side 8 cm",
+            "options": [
+                "522 cm³",
+                "513 cm³",
+                "512 cm³",
+                "510 cm³"
+            ],
+            "optionsEn": [
+                "522 cm³",
+                "513 cm³",
+                "512 cm³",
+                "510 cm³"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 512 cm³",
+            "explanationEn": "Correct answer: 512 cm³",
+            "learningOutcome": "Volume of Solids: practice (volume)"
+        },
+        {
+            "key": "g11-ch05-g010",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 cm × 6 cm × 4 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 9 × 6 × 4 cm cuboid",
+            "options": [
+                "217 cm³",
+                "226 cm³",
+                "214 cm³",
+                "216 cm³"
+            ],
+            "optionsEn": [
+                "217 cm³",
+                "226 cm³",
+                "214 cm³",
+                "216 cm³"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 216 cm³",
+            "explanationEn": "Correct answer: 216 cm³",
+            "learningOutcome": "Volume of Solids: practice (volume)"
+        },
+        {
+            "key": "g11-ch05-g011",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 cm × 3 cm × 5 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 9 × 3 × 5 cm cuboid",
+            "options": [
+                "145 cm³",
+                "133 cm³",
+                "136 cm³",
+                "135 cm³"
+            ],
+            "optionsEn": [
+                "145 cm³",
+                "133 cm³",
+                "136 cm³",
+                "135 cm³"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 135 cm³",
+            "explanationEn": "Correct answer: 135 cm³",
+            "learningOutcome": "Volume of Solids: practice (volume)"
+        },
+        {
+            "key": "g11-ch05-g012",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 cm × 7 cm × 2 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 4 × 7 × 2 cm cuboid",
+            "options": [
+                "54 cm³",
+                "57 cm³",
+                "66 cm³",
+                "56 cm³"
+            ],
+            "optionsEn": [
+                "54 cm³",
+                "57 cm³",
+                "66 cm³",
+                "56 cm³"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 56 cm³",
+            "explanationEn": "Correct answer: 56 cm³",
+            "learningOutcome": "Volume of Solids: practice (volume)"
+        },
+        {
+            "key": "g11-ch05-g013",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 cm × 3 cm × 4 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 5 × 3 × 4 cm cuboid",
+            "options": [
+                "61 cm³",
+                "58 cm³",
+                "70 cm³",
+                "60 cm³"
+            ],
+            "optionsEn": [
+                "61 cm³",
+                "58 cm³",
+                "70 cm³",
+                "60 cm³"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 60 cm³",
+            "explanationEn": "Correct answer: 60 cm³",
+            "learningOutcome": "Volume of Solids: practice (volume)"
+        },
+        {
+            "key": "g11-ch05-g014",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 4 cm ඝනකයේ පරිමාව",
+            "promptEn": "Volume of a cube with side 4 cm",
+            "options": [
+                "74 cm³",
+                "65 cm³",
+                "64 cm³",
+                "62 cm³"
+            ],
+            "optionsEn": [
+                "74 cm³",
+                "65 cm³",
+                "64 cm³",
+                "62 cm³"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 64 cm³",
+            "explanationEn": "Correct answer: 64 cm³",
+            "learningOutcome": "Volume of Solids: practice (volume)"
+        },
+        {
+            "key": "g11-ch05-g015",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 cm × 3 cm × 6 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 7 × 3 × 6 cm cuboid",
+            "options": [
+                "136 cm³",
+                "126 cm³",
+                "124 cm³",
+                "127 cm³"
+            ],
+            "optionsEn": [
+                "136 cm³",
+                "126 cm³",
+                "124 cm³",
+                "127 cm³"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 126 cm³",
+            "explanationEn": "Correct answer: 126 cm³",
+            "learningOutcome": "Volume of Solids: practice (volume)"
+        },
+        {
+            "key": "g11-ch05-g016",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 6 cm ඝනකයේ පරිමාව",
+            "promptEn": "Volume of a cube with side 6 cm",
+            "options": [
+                "217 cm³",
+                "226 cm³",
+                "216 cm³",
+                "214 cm³"
+            ],
+            "optionsEn": [
+                "217 cm³",
+                "226 cm³",
+                "216 cm³",
+                "214 cm³"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 216 cm³",
+            "explanationEn": "Correct answer: 216 cm³",
+            "learningOutcome": "Volume of Solids: practice (volume)"
+        },
+        {
+            "key": "g11-ch05-g017",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 cm × 2 cm × 2 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 3 × 2 × 2 cm cuboid",
+            "options": [
+                "13 cm³",
+                "15 cm³",
+                "12 cm³",
+                "10 cm³"
+            ],
+            "optionsEn": [
+                "13 cm³",
+                "15 cm³",
+                "12 cm³",
+                "10 cm³"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 12 cm³",
+            "explanationEn": "Correct answer: 12 cm³",
+            "learningOutcome": "Volume of Solids: practice (volume)"
+        },
+        {
+            "key": "g11-ch05-g018",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 2 cm ඝනකයේ පරිමාව",
+            "promptEn": "Volume of a cube with side 2 cm",
+            "options": [
+                "8 cm³",
+                "9 cm³",
+                "11 cm³",
+                "6 cm³"
+            ],
+            "optionsEn": [
+                "8 cm³",
+                "9 cm³",
+                "11 cm³",
+                "6 cm³"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8 cm³",
+            "explanationEn": "Correct answer: 8 cm³",
+            "learningOutcome": "Volume of Solids: practice (volume)"
+        },
+        {
+            "key": "g11-ch05-g019",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 cm × 5 cm × 6 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 8 × 5 × 6 cm cuboid",
+            "options": [
+                "240 cm³",
+                "250 cm³",
+                "241 cm³",
+                "238 cm³"
+            ],
+            "optionsEn": [
+                "240 cm³",
+                "250 cm³",
+                "241 cm³",
+                "238 cm³"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 240 cm³",
+            "explanationEn": "Correct answer: 240 cm³",
+            "learningOutcome": "Volume of Solids: practice (volume)"
+        },
+        {
+            "key": "g11-ch05-g020",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7000 cm³ = ? l",
+            "promptEn": "7000 cm³ = ? litres",
+            "options": [
+                "7",
+                "10",
+                "8",
+                "5"
+            ],
+            "optionsEn": [
+                "7",
+                "10",
+                "8",
+                "5"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Volume of Solids: practice (volume)"
+        },
+        {
+            "key": "g11-ch05-g021",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 cm × 5 cm × 2 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 6 × 5 × 2 cm cuboid",
+            "options": [
+                "61 cm³",
+                "58 cm³",
+                "60 cm³",
+                "70 cm³"
+            ],
+            "optionsEn": [
+                "61 cm³",
+                "58 cm³",
+                "60 cm³",
+                "70 cm³"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 60 cm³",
+            "explanationEn": "Correct answer: 60 cm³",
+            "learningOutcome": "Volume of Solids: practice (volume)"
+        }
+    ]
 }

@@ -18,7 +18,7 @@ export type Character = {
 }
 
 export type AvatarItem = {
-  id: number; code: string; category: string; title: string; assetKey: string; priceCoins: number; starter: boolean
+  id: number; code: string; category: string; title: string; assetKey: string; priceCoins: number; starter: boolean; pro: boolean
   owned: boolean; equipped: boolean; compatible: boolean; compatibleWith: ('female' | 'male')[]
 }
 export type AvatarCatalogue = {
@@ -69,8 +69,8 @@ export type WorldMap = { world: GameWorld; nodes: MapNode[] }
 export type LevelBriefing = {
   world: GameWorld
   level: {
-    id: number; number: number; title: string; topicSummary: string | null; topics: string[]; objectives: string[]
-    questionCount: number; estimatedMinutes: number; passPercentage: number; xpReward: number
+    id: number; number: number; title: string; topicSummary: string | null; topics: string[]; objectives: string[]; objectivesEn?: string[]
+    questionCount: number; estimatedMinutes: number; timeLimitMinutes?: number; passPercentage: number; xpReward: number
     maxAttempts: number | null; attemptsUsed: number; state: LevelState; reason: LockReason
     bestPercentage: number | null; miniGame: MiniGameStatus; canStart: boolean
   }
@@ -99,8 +99,10 @@ export type QuizAttempt = {
   world: { id: number; grade: number; name: string }
   level: { id: number; number: number; title: string; passPercentage: number }
   questionCount: number; totalMarks: number; answeredCount: number; questions: QuizQuestion[]
+  /** Seconds the quiz allows (600) and seconds left when the server answered; the server enforces the deadline. */
+  timeLimitSeconds: number; secondsLeft: number; expiresAt: string
   result: null | {
-    score: number; percentage: number; passed: boolean; levelCompleted: boolean
+    score: number; percentage: number; passed: boolean; levelCompleted: boolean; timedOut?: boolean
     topicFeedback: { topicId: number; title: string; titleEn: string | null; canRevise: boolean; correct: number; total: number }[]
     nextLevel: { id: number; number: number; state: LevelState } | null
     canRetry: boolean; miniGameAvailable: boolean; rewards: Rewards

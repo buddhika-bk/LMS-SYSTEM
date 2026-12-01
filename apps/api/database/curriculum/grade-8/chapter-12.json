@@ -1,207 +1,1032 @@
 {
- "number": 12,
- "part": 1,
- "title": "ත්‍රිකෝණ",
- "titleEn": "Triangles and Quadrilaterals",
- "outcomes": [
-  "ත්‍රිකෝණයක හා චතුරස්‍රයක අභ්‍යන්තර කෝණවල එකතුව ලබා ගැනීම",
-  "ත්‍රිකෝණයක හා චතුරස්‍රයක බාහිර කෝණවල එකතුව 360° බව පෙන්වීම",
-  "ත්‍රිකෝණ හා චතුරස්‍රවල කෝණ ආශ්‍රිත ගණනය කිරීම්"
- ],
- "outcomesEn": [
-  "Obtain the sum of the interior angles of a triangle and of a quadrilateral",
-  "Show that the sum of the exterior angles of a triangle and of a quadrilateral is 360°",
-  "Perform calculations with angles of triangles and quadrilaterals"
- ],
- "questions": [
-  {
-   "key": "g8-ch12-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "ත්‍රිකෝණයක අභ්‍යන්තර කෝණවල එකතුව අංශක කීයද?",
-   "promptEn": "What is the sum of the interior angles of a triangle, in degrees?",
-   "answer": "180",
-   "explanation": "ත්‍රිකෝණයක කෝණ තුනේ එකතුව 180°.",
-   "explanationEn": "The three angles of a triangle add to 180°.",
-   "learningOutcome": "Sum of the interior angles of a triangle"
-  },
-  {
-   "key": "g8-ch12-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "චතුරස්‍රයක අභ්‍යන්තර කෝණවල එකතුව අංශක කීයද?",
-   "promptEn": "What is the sum of the interior angles of a quadrilateral, in degrees?",
-   "answer": "360",
-   "explanation": "විකර්ණයකින් ත්‍රිකෝණ දෙකකට බෙදේ: 2 × 180 = 360°.",
-   "explanationEn": "A diagonal splits it into two triangles: 2 × 180 = 360°.",
-   "learningOutcome": "Sum of the interior angles of a quadrilateral"
-  },
-  {
-   "key": "g8-ch12-q03",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "ත්‍රිකෝණයක කෝණ දෙකක් 50° හා 70° නම් තුන්වන කෝණය අංශක කීයද?",
-   "promptEn": "Two angles of a triangle are 50° and 70°. Find the third angle.",
-   "answer": "60",
-   "explanation": "180 − 50 − 70 = 60°.",
-   "explanationEn": "180 − 50 − 70 = 60°.",
-   "learningOutcome": "Calculate angles of a triangle"
-  },
-  {
-   "key": "g8-ch12-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ඍජුකෝණී ත්‍රිකෝණයක එක් සුළු කෝණයක් 35° නම් අනෙක් සුළු කෝණය අංශක කීයද?",
-   "promptEn": "In a right-angled triangle one acute angle is 35°. Find the other acute angle.",
-   "answer": "55",
-   "explanation": "180 − 90 − 35 = 55°.",
-   "explanationEn": "180 − 90 − 35 = 55°.",
-   "learningOutcome": "Calculate angles of a triangle"
-  },
-  {
-   "key": "g8-ch12-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "චතුරස්‍රයක කෝණ තුනක් 80°, 95° හා 110° නම් සිව්වන කෝණය අංශක කීයද?",
-   "promptEn": "Three angles of a quadrilateral are 80°, 95° and 110°. Find the fourth.",
-   "answer": "75",
-   "explanation": "360 − 80 − 95 − 110 = 75°.",
-   "explanationEn": "360 − 80 − 95 − 110 = 75°.",
-   "learningOutcome": "Calculate angles of a quadrilateral"
-  },
-  {
-   "key": "g8-ch12-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සමද්විපාද ත්‍රිකෝණයක ශීර්ෂ කෝණය 40° නම් පාදම කෝණයක් අංශක කීයද?",
-   "promptEn": "An isosceles triangle has apex angle 40°. Find one base angle.",
-   "answer": "70",
-   "explanation": "(180 − 40) ÷ 2 = 70°.",
-   "explanationEn": "(180 − 40) ÷ 2 = 70°.",
-   "learningOutcome": "Calculate angles of a triangle"
-  },
-  {
-   "key": "g8-ch12-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ත්‍රිකෝණයක බාහිර කෝණවල එකතුව අංශක කීයද?",
-   "promptEn": "What is the sum of the exterior angles of a triangle, in degrees?",
-   "answer": "360",
-   "explanation": "ඕනෑම ත්‍රිකෝණයක හෝ චතුරස්‍රයක බාහිර කෝණවල එකතුව 360°.",
-   "explanationEn": "The exterior angles of any triangle or quadrilateral add to 360°.",
-   "learningOutcome": "Sum of exterior angles"
-  },
-  {
-   "key": "g8-ch12-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ත්‍රිකෝණයක අභ්‍යන්තර කෝණයක් 65° නම් එයට අනුරූප බාහිර කෝණය අංශක කීයද?",
-   "promptEn": "An interior angle of a triangle is 65°. Find the corresponding exterior angle.",
-   "answer": "115",
-   "explanation": "අභ්‍යන්තර + බාහිර = 180°. 180 − 65 = 115°.",
-   "explanationEn": "Interior + exterior = 180°: 180 − 65 = 115°.",
-   "learningOutcome": "Calculate exterior angles"
-  },
-  {
-   "key": "g8-ch12-q09",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ත්‍රිකෝණයක කෝණ x, 2x හා 3x වේ. විශාලතම කෝණය අංශක කීයද?",
-   "promptEn": "The angles of a triangle are x, 2x and 3x. Find the largest angle.",
-   "answer": "90",
-   "explanation": "6x = 180 → x = 30. 3x = 90°.",
-   "explanationEn": "6x = 180 so x = 30, and 3x = 90°.",
-   "learningOutcome": "Calculate angles of a triangle"
-  },
-  {
-   "key": "g8-ch12-q10",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "සමපාද ත්‍රිකෝණයක එක් කෝණයක් 60° වේ.",
-   "promptEn": "Each angle of an equilateral triangle is 60°.",
-   "correct": 0,
-   "explanation": "180 ÷ 3 = 60°.",
-   "explanationEn": "180 ÷ 3 = 60°.",
-   "learningOutcome": "Calculate angles of a triangle"
-  },
-  {
-   "key": "g8-ch12-q11",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "ත්‍රිකෝණයක කෝණ 90°, 60° හා 40° විය හැක.",
-   "promptEn": "A triangle can have angles 90°, 60° and 40°.",
-   "correct": 1,
-   "explanation": "90 + 60 + 40 = 190°, 180° නොවේ.",
-   "explanationEn": "90 + 60 + 40 = 190°, not 180°.",
-   "learningOutcome": "Sum of the interior angles of a triangle"
-  },
-  {
-   "key": "g8-ch12-q12",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ත්‍රිකෝණයක බාහිර කෝණයක් 120° වන අතර සම්මුඛ අභ්‍යන්තර කෝණ දෙකෙන් එකක් 50° වේ. අනෙක් සම්මුඛ අභ්‍යන්තර කෝණය කීයද?",
-   "promptEn": "An exterior angle of a triangle is 120° and one interior opposite angle is 50°. Find the other interior opposite angle.",
-   "options": [
-    "70°",
-    "60°",
-    "130°",
-    "50°"
-   ],
-   "optionsEn": [
-    "70°",
-    "60°",
-    "130°",
-    "50°"
-   ],
-   "correct": 0,
-   "explanation": "බාහිර කෝණය = සම්මුඛ අභ්‍යන්තර කෝණ දෙකේ එකතුව. 120 − 50 = 70°.",
-   "explanationEn": "An exterior angle equals the sum of the two interior opposite angles: 120 − 50 = 70°.",
-   "learningOutcome": "Calculate exterior angles"
-  },
-  {
-   "key": "g8-ch12-q13",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "ඍජුකෝණාස්‍රයක සෑම කෝණයක්ම 90° වේ. මෙය චතුරස්‍රයක කෝණ එකතුව සමඟ ගැළපෙන්නේ කෙසේද?",
-   "promptEn": "Each angle of a rectangle is 90°. How does this fit the quadrilateral angle sum?",
-   "options": [
-    "4 × 90° = 360°",
-    "4 × 90° = 180°",
-    "2 × 90° = 360°",
-    "3 × 90° = 360°"
-   ],
-   "optionsEn": [
-    "4 × 90° = 360°",
-    "4 × 90° = 180°",
-    "2 × 90° = 360°",
-    "3 × 90° = 360°"
-   ],
-   "correct": 0,
-   "explanation": "කෝණ හතරම 90° නිසා එකතුව 360°.",
-   "explanationEn": "Four angles of 90° add to 360°.",
-   "learningOutcome": "Sum of the interior angles of a quadrilateral"
-  },
-  {
-   "key": "g8-ch12-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "චතුරස්‍රයක බාහිර කෝණවල එකතුව 360° වේ.",
-   "promptEn": "The exterior angles of a quadrilateral add to 360°.",
-   "correct": 0,
-   "explanation": "එක් එක් ශීර්ෂයේ බාහිර කෝණ එකතුව 4 × 180 − 360 = 360°.",
-   "explanationEn": "4 × 180 − 360 = 360°.",
-   "learningOutcome": "Sum of exterior angles"
-  },
-  {
-   "key": "g8-ch12-q15",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "චතුරස්‍රයක කෝණ x, x, 2x හා 2x වේ. x කීයද? (අංශක)",
-   "promptEn": "The angles of a quadrilateral are x, x, 2x and 2x. Find x in degrees.",
-   "answer": "60",
-   "explanation": "6x = 360 → x = 60.",
-   "explanationEn": "6x = 360, so x = 60.",
-   "learningOutcome": "Calculate angles of a quadrilateral"
-  }
- ]
+    "number": 12,
+    "part": 1,
+    "title": "ත්‍රිකෝණ",
+    "titleEn": "Triangles and Quadrilaterals",
+    "outcomes": [
+        "ත්‍රිකෝණයක හා චතුරස්‍රයක අභ්‍යන්තර කෝණවල එකතුව ලබා ගැනීම",
+        "ත්‍රිකෝණයක හා චතුරස්‍රයක බාහිර කෝණවල එකතුව 360° බව පෙන්වීම",
+        "ත්‍රිකෝණ හා චතුරස්‍රවල කෝණ ආශ්‍රිත ගණනය කිරීම්"
+    ],
+    "outcomesEn": [
+        "Obtain the sum of the interior angles of a triangle and of a quadrilateral",
+        "Show that the sum of the exterior angles of a triangle and of a quadrilateral is 360°",
+        "Perform calculations with angles of triangles and quadrilaterals"
+    ],
+    "questions": [
+        {
+            "key": "g8-ch12-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "ත්‍රිකෝණයක අභ්‍යන්තර කෝණවල එකතුව අංශක කීයද?",
+            "promptEn": "What is the sum of the interior angles of a triangle, in degrees?",
+            "answer": "180",
+            "explanation": "ත්‍රිකෝණයක කෝණ තුනේ එකතුව 180°.",
+            "explanationEn": "The three angles of a triangle add to 180°.",
+            "learningOutcome": "Sum of the interior angles of a triangle"
+        },
+        {
+            "key": "g8-ch12-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "චතුරස්‍රයක අභ්‍යන්තර කෝණවල එකතුව අංශක කීයද?",
+            "promptEn": "What is the sum of the interior angles of a quadrilateral, in degrees?",
+            "answer": "360",
+            "explanation": "විකර්ණයකින් ත්‍රිකෝණ දෙකකට බෙදේ: 2 × 180 = 360°.",
+            "explanationEn": "A diagonal splits it into two triangles: 2 × 180 = 360°.",
+            "learningOutcome": "Sum of the interior angles of a quadrilateral"
+        },
+        {
+            "key": "g8-ch12-q03",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "ත්‍රිකෝණයක කෝණ දෙකක් 50° හා 70° නම් තුන්වන කෝණය අංශක කීයද?",
+            "promptEn": "Two angles of a triangle are 50° and 70°. Find the third angle.",
+            "answer": "60",
+            "explanation": "180 − 50 − 70 = 60°.",
+            "explanationEn": "180 − 50 − 70 = 60°.",
+            "learningOutcome": "Calculate angles of a triangle"
+        },
+        {
+            "key": "g8-ch12-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ඍජුකෝණී ත්‍රිකෝණයක එක් සුළු කෝණයක් 35° නම් අනෙක් සුළු කෝණය අංශක කීයද?",
+            "promptEn": "In a right-angled triangle one acute angle is 35°. Find the other acute angle.",
+            "answer": "55",
+            "explanation": "180 − 90 − 35 = 55°.",
+            "explanationEn": "180 − 90 − 35 = 55°.",
+            "learningOutcome": "Calculate angles of a triangle"
+        },
+        {
+            "key": "g8-ch12-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "චතුරස්‍රයක කෝණ තුනක් 80°, 95° හා 110° නම් සිව්වන කෝණය අංශක කීයද?",
+            "promptEn": "Three angles of a quadrilateral are 80°, 95° and 110°. Find the fourth.",
+            "answer": "75",
+            "explanation": "360 − 80 − 95 − 110 = 75°.",
+            "explanationEn": "360 − 80 − 95 − 110 = 75°.",
+            "learningOutcome": "Calculate angles of a quadrilateral"
+        },
+        {
+            "key": "g8-ch12-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සමද්විපාද ත්‍රිකෝණයක ශීර්ෂ කෝණය 40° නම් පාදම කෝණයක් අංශක කීයද?",
+            "promptEn": "An isosceles triangle has apex angle 40°. Find one base angle.",
+            "answer": "70",
+            "explanation": "(180 − 40) ÷ 2 = 70°.",
+            "explanationEn": "(180 − 40) ÷ 2 = 70°.",
+            "learningOutcome": "Calculate angles of a triangle"
+        },
+        {
+            "key": "g8-ch12-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක බාහිර කෝණවල එකතුව අංශක කීයද?",
+            "promptEn": "What is the sum of the exterior angles of a triangle, in degrees?",
+            "answer": "360",
+            "explanation": "ඕනෑම ත්‍රිකෝණයක හෝ චතුරස්‍රයක බාහිර කෝණවල එකතුව 360°.",
+            "explanationEn": "The exterior angles of any triangle or quadrilateral add to 360°.",
+            "learningOutcome": "Sum of exterior angles"
+        },
+        {
+            "key": "g8-ch12-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ත්‍රිකෝණයක අභ්‍යන්තර කෝණයක් 65° නම් එයට අනුරූප බාහිර කෝණය අංශක කීයද?",
+            "promptEn": "An interior angle of a triangle is 65°. Find the corresponding exterior angle.",
+            "answer": "115",
+            "explanation": "අභ්‍යන්තර + බාහිර = 180°. 180 − 65 = 115°.",
+            "explanationEn": "Interior + exterior = 180°: 180 − 65 = 115°.",
+            "learningOutcome": "Calculate exterior angles"
+        },
+        {
+            "key": "g8-ch12-q09",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ත්‍රිකෝණයක කෝණ x, 2x හා 3x වේ. විශාලතම කෝණය අංශක කීයද?",
+            "promptEn": "The angles of a triangle are x, 2x and 3x. Find the largest angle.",
+            "answer": "90",
+            "explanation": "6x = 180 → x = 30. 3x = 90°.",
+            "explanationEn": "6x = 180 so x = 30, and 3x = 90°.",
+            "learningOutcome": "Calculate angles of a triangle"
+        },
+        {
+            "key": "g8-ch12-q10",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "සමපාද ත්‍රිකෝණයක එක් කෝණයක් 60° වේ.",
+            "promptEn": "Each angle of an equilateral triangle is 60°.",
+            "correct": 0,
+            "explanation": "180 ÷ 3 = 60°.",
+            "explanationEn": "180 ÷ 3 = 60°.",
+            "learningOutcome": "Calculate angles of a triangle"
+        },
+        {
+            "key": "g8-ch12-q11",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 90°, 60° හා 40° විය හැක.",
+            "promptEn": "A triangle can have angles 90°, 60° and 40°.",
+            "correct": 1,
+            "explanation": "90 + 60 + 40 = 190°, 180° නොවේ.",
+            "explanationEn": "90 + 60 + 40 = 190°, not 180°.",
+            "learningOutcome": "Sum of the interior angles of a triangle"
+        },
+        {
+            "key": "g8-ch12-q12",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක බාහිර කෝණයක් 120° වන අතර සම්මුඛ අභ්‍යන්තර කෝණ දෙකෙන් එකක් 50° වේ. අනෙක් සම්මුඛ අභ්‍යන්තර කෝණය කීයද?",
+            "promptEn": "An exterior angle of a triangle is 120° and one interior opposite angle is 50°. Find the other interior opposite angle.",
+            "options": [
+                "70°",
+                "60°",
+                "130°",
+                "50°"
+            ],
+            "optionsEn": [
+                "70°",
+                "60°",
+                "130°",
+                "50°"
+            ],
+            "correct": 0,
+            "explanation": "බාහිර කෝණය = සම්මුඛ අභ්‍යන්තර කෝණ දෙකේ එකතුව. 120 − 50 = 70°.",
+            "explanationEn": "An exterior angle equals the sum of the two interior opposite angles: 120 − 50 = 70°.",
+            "learningOutcome": "Calculate exterior angles"
+        },
+        {
+            "key": "g8-ch12-q13",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "ඍජුකෝණාස්‍රයක සෑම කෝණයක්ම 90° වේ. මෙය චතුරස්‍රයක කෝණ එකතුව සමඟ ගැළපෙන්නේ කෙසේද?",
+            "promptEn": "Each angle of a rectangle is 90°. How does this fit the quadrilateral angle sum?",
+            "options": [
+                "4 × 90° = 360°",
+                "4 × 90° = 180°",
+                "2 × 90° = 360°",
+                "3 × 90° = 360°"
+            ],
+            "optionsEn": [
+                "4 × 90° = 360°",
+                "4 × 90° = 180°",
+                "2 × 90° = 360°",
+                "3 × 90° = 360°"
+            ],
+            "correct": 0,
+            "explanation": "කෝණ හතරම 90° නිසා එකතුව 360°.",
+            "explanationEn": "Four angles of 90° add to 360°.",
+            "learningOutcome": "Sum of the interior angles of a quadrilateral"
+        },
+        {
+            "key": "g8-ch12-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "චතුරස්‍රයක බාහිර කෝණවල එකතුව 360° වේ.",
+            "promptEn": "The exterior angles of a quadrilateral add to 360°.",
+            "correct": 0,
+            "explanation": "එක් එක් ශීර්ෂයේ බාහිර කෝණ එකතුව 4 × 180 − 360 = 360°.",
+            "explanationEn": "4 × 180 − 360 = 360°.",
+            "learningOutcome": "Sum of exterior angles"
+        },
+        {
+            "key": "g8-ch12-q15",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "චතුරස්‍රයක කෝණ x, x, 2x හා 2x වේ. x කීයද? (අංශක)",
+            "promptEn": "The angles of a quadrilateral are x, x, 2x and 2x. Find x in degrees.",
+            "answer": "60",
+            "explanation": "6x = 360 → x = 60.",
+            "explanationEn": "6x = 360, so x = 60.",
+            "learningOutcome": "Calculate angles of a quadrilateral"
+        },
+        {
+            "key": "g8-ch12-g001",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 34° + 83°",
+            "promptEn": "Exterior angle opposite 34° and 83°?",
+            "options": [
+                "117°",
+                "115°",
+                "127°",
+                "118°"
+            ],
+            "optionsEn": [
+                "117°",
+                "115°",
+                "127°",
+                "118°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 117°",
+            "explanationEn": "Correct answer: 117°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g002",
+            "generated": true,
+            "topic": "polygon",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 10 සවිධි බහුඅස්‍රයක බාහිර කෝණය",
+            "promptEn": "Exterior angle of a regular 10-gon",
+            "options": [
+                "46°",
+                "34°",
+                "36°",
+                "37°"
+            ],
+            "optionsEn": [
+                "46°",
+                "34°",
+                "36°",
+                "37°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 36°",
+            "explanationEn": "Correct answer: 36°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (polygon)"
+        },
+        {
+            "key": "g8-ch12-g003",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 55°, 81°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 55° and 81°. Third angle?",
+            "options": [
+                "54°",
+                "44°",
+                "45°",
+                "42°"
+            ],
+            "optionsEn": [
+                "54°",
+                "44°",
+                "45°",
+                "42°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 44°",
+            "explanationEn": "Correct answer: 44°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g004",
+            "generated": true,
+            "topic": "polygon",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 12 බහුඅස්‍රයේ අභ්‍යන්තර කෝණ එකතුව",
+            "promptEn": "Interior angle sum of a 12-sided polygon",
+            "options": [
+                "800°",
+                "1900°",
+                "1980°",
+                "1800°"
+            ],
+            "optionsEn": [
+                "800°",
+                "1900°",
+                "1980°",
+                "1800°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1800°",
+            "explanationEn": "Correct answer: 1800°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (polygon)"
+        },
+        {
+            "key": "g8-ch12-g005",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 32°, 24°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 32° and 24°. Third angle?",
+            "options": [
+                "125°",
+                "134°",
+                "122°",
+                "124°"
+            ],
+            "optionsEn": [
+                "125°",
+                "134°",
+                "122°",
+                "124°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 124°",
+            "explanationEn": "Correct answer: 124°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g006",
+            "generated": true,
+            "topic": "polygon",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 10 බහුඅස්‍රයේ අභ්‍යන්තර කෝණ එකතුව",
+            "promptEn": "Interior angle sum of a 10-sided polygon",
+            "options": [
+                "1540°",
+                "1584°",
+                "1440°",
+                "440°"
+            ],
+            "optionsEn": [
+                "1540°",
+                "1584°",
+                "1440°",
+                "440°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1440°",
+            "explanationEn": "Correct answer: 1440°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (polygon)"
+        },
+        {
+            "key": "g8-ch12-g007",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද තුනම සමාන ත්‍රිකෝණය",
+            "promptEn": "A triangle with three equal sides",
+            "options": [
+                "සමද්විපාද",
+                "විෂමපාද",
+                "සමපාද",
+                "සෘජුකෝණී"
+            ],
+            "optionsEn": [
+                "isosceles",
+                "scalene",
+                "equilateral",
+                "right-angled"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: සමපාද",
+            "explanationEn": "Correct answer: equilateral",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g008",
+            "generated": true,
+            "topic": "polygon",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 8 බහුඅස්‍රයේ අභ්‍යන්තර කෝණ එකතුව",
+            "promptEn": "Interior angle sum of a 8-sided polygon",
+            "options": [
+                "1080°",
+                "1180°",
+                "1188°",
+                "80°"
+            ],
+            "optionsEn": [
+                "1080°",
+                "1180°",
+                "1188°",
+                "80°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1080°",
+            "explanationEn": "Correct answer: 1080°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (polygon)"
+        },
+        {
+            "key": "g8-ch12-g009",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 68°, 50°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 68° and 50°. Third angle?",
+            "options": [
+                "62°",
+                "60°",
+                "72°",
+                "63°"
+            ],
+            "optionsEn": [
+                "62°",
+                "60°",
+                "72°",
+                "63°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 62°",
+            "explanationEn": "Correct answer: 62°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g010",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 73° + 29°",
+            "promptEn": "Exterior angle opposite 73° and 29°?",
+            "options": [
+                "112°",
+                "102°",
+                "100°",
+                "103°"
+            ],
+            "optionsEn": [
+                "112°",
+                "102°",
+                "100°",
+                "103°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 102°",
+            "explanationEn": "Correct answer: 102°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g011",
+            "generated": true,
+            "topic": "polygon",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 6 බහුඅස්‍රයේ අභ්‍යන්තර කෝණ එකතුව",
+            "promptEn": "Interior angle sum of a 6-sided polygon",
+            "options": [
+                "718°",
+                "720°",
+                "721°",
+                "730°"
+            ],
+            "optionsEn": [
+                "718°",
+                "720°",
+                "721°",
+                "730°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 720°",
+            "explanationEn": "Correct answer: 720°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (polygon)"
+        },
+        {
+            "key": "g8-ch12-g012",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 39°, 87°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 39° and 87°. Third angle?",
+            "options": [
+                "64°",
+                "54°",
+                "55°",
+                "52°"
+            ],
+            "optionsEn": [
+                "64°",
+                "54°",
+                "55°",
+                "52°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 54°",
+            "explanationEn": "Correct answer: 54°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g013",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 76°, 40°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 76° and 40°. Third angle?",
+            "options": [
+                "65°",
+                "62°",
+                "64°",
+                "74°"
+            ],
+            "optionsEn": [
+                "65°",
+                "62°",
+                "64°",
+                "74°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 64°",
+            "explanationEn": "Correct answer: 64°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g014",
+            "generated": true,
+            "topic": "polygon",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 5 සවිධි බහුඅස්‍රයක බාහිර කෝණය",
+            "promptEn": "Exterior angle of a regular 5-gon",
+            "options": [
+                "70°",
+                "72°",
+                "73°",
+                "82°"
+            ],
+            "optionsEn": [
+                "70°",
+                "72°",
+                "73°",
+                "82°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 72°",
+            "explanationEn": "Correct answer: 72°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (polygon)"
+        },
+        {
+            "key": "g8-ch12-g015",
+            "generated": true,
+            "topic": "polygon",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 12 සවිධි බහුඅස්‍රයක බාහිර කෝණය",
+            "promptEn": "Exterior angle of a regular 12-gon",
+            "options": [
+                "30°",
+                "40°",
+                "28°",
+                "31°"
+            ],
+            "optionsEn": [
+                "30°",
+                "40°",
+                "28°",
+                "31°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 30°",
+            "explanationEn": "Correct answer: 30°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (polygon)"
+        },
+        {
+            "key": "g8-ch12-g016",
+            "generated": true,
+            "topic": "polygon",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 8 සවිධි බහුඅස්‍රයක බාහිර කෝණය",
+            "promptEn": "Exterior angle of a regular 8-gon",
+            "options": [
+                "43°",
+                "46°",
+                "55°",
+                "45°"
+            ],
+            "optionsEn": [
+                "43°",
+                "46°",
+                "55°",
+                "45°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 45°",
+            "explanationEn": "Correct answer: 45°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (polygon)"
+        },
+        {
+            "key": "g8-ch12-g017",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 30°, 27°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 30° and 27°. Third angle?",
+            "options": [
+                "124°",
+                "121°",
+                "133°",
+                "123°"
+            ],
+            "optionsEn": [
+                "124°",
+                "121°",
+                "133°",
+                "123°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 123°",
+            "explanationEn": "Correct answer: 123°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g018",
+            "generated": true,
+            "topic": "polygon",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 6 සවිධි බහුඅස්‍රයක බාහිර කෝණය",
+            "promptEn": "Exterior angle of a regular 6-gon",
+            "options": [
+                "60°",
+                "70°",
+                "61°",
+                "58°"
+            ],
+            "optionsEn": [
+                "60°",
+                "70°",
+                "61°",
+                "58°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 60°",
+            "explanationEn": "Correct answer: 60°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (polygon)"
+        },
+        {
+            "key": "g8-ch12-g019",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 31°, 60°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 31° and 60°. Third angle?",
+            "options": [
+                "99°",
+                "87°",
+                "89°",
+                "90°"
+            ],
+            "optionsEn": [
+                "99°",
+                "87°",
+                "89°",
+                "90°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 89°",
+            "explanationEn": "Correct answer: 89°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g020",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 68°, 59°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 68° and 59°. Third angle?",
+            "options": [
+                "53°",
+                "51°",
+                "63°",
+                "54°"
+            ],
+            "optionsEn": [
+                "53°",
+                "51°",
+                "63°",
+                "54°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 53°",
+            "explanationEn": "Correct answer: 53°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g021",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 63°, 77°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 63° and 77°. Third angle?",
+            "options": [
+                "40°",
+                "50°",
+                "41°",
+                "38°"
+            ],
+            "optionsEn": [
+                "40°",
+                "50°",
+                "41°",
+                "38°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 40°",
+            "explanationEn": "Correct answer: 40°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g022",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 38° + 60°",
+            "promptEn": "Exterior angle opposite 38° and 60°?",
+            "options": [
+                "98°",
+                "99°",
+                "108°",
+                "96°"
+            ],
+            "optionsEn": [
+                "98°",
+                "99°",
+                "108°",
+                "96°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 98°",
+            "explanationEn": "Correct answer: 98°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g023",
+            "generated": true,
+            "topic": "polygon",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 9 බහුඅස්‍රයේ අභ්‍යන්තර කෝණ එකතුව",
+            "promptEn": "Interior angle sum of a 9-sided polygon",
+            "options": [
+                "1260°",
+                "1386°",
+                "1360°",
+                "260°"
+            ],
+            "optionsEn": [
+                "1260°",
+                "1386°",
+                "1360°",
+                "260°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1260°",
+            "explanationEn": "Correct answer: 1260°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (polygon)"
+        },
+        {
+            "key": "g8-ch12-g024",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 38°, 20°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 38° and 20°. Third angle?",
+            "options": [
+                "123°",
+                "132°",
+                "122°",
+                "120°"
+            ],
+            "optionsEn": [
+                "123°",
+                "132°",
+                "122°",
+                "120°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 122°",
+            "explanationEn": "Correct answer: 122°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g025",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 55°, 77°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 55° and 77°. Third angle?",
+            "options": [
+                "49°",
+                "58°",
+                "48°",
+                "46°"
+            ],
+            "optionsEn": [
+                "49°",
+                "58°",
+                "48°",
+                "46°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 48°",
+            "explanationEn": "Correct answer: 48°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g026",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 67° + 58°",
+            "promptEn": "Exterior angle opposite 67° and 58°?",
+            "options": [
+                "125°",
+                "123°",
+                "135°",
+                "126°"
+            ],
+            "optionsEn": [
+                "125°",
+                "123°",
+                "135°",
+                "126°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 125°",
+            "explanationEn": "Correct answer: 125°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g027",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 56°, 40°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 56° and 40°. Third angle?",
+            "options": [
+                "94°",
+                "85°",
+                "82°",
+                "84°"
+            ],
+            "optionsEn": [
+                "94°",
+                "85°",
+                "82°",
+                "84°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 84°",
+            "explanationEn": "Correct answer: 84°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g028",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 66°, 23°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 66° and 23°. Third angle?",
+            "options": [
+                "91°",
+                "89°",
+                "101°",
+                "92°"
+            ],
+            "optionsEn": [
+                "91°",
+                "89°",
+                "101°",
+                "92°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 91°",
+            "explanationEn": "Correct answer: 91°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g029",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 77°, 58°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 77° and 58°. Third angle?",
+            "options": [
+                "45°",
+                "46°",
+                "55°",
+                "43°"
+            ],
+            "optionsEn": [
+                "45°",
+                "46°",
+                "55°",
+                "43°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 45°",
+            "explanationEn": "Correct answer: 45°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g030",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 46° + 80°",
+            "promptEn": "Exterior angle opposite 46° and 80°?",
+            "options": [
+                "126°",
+                "136°",
+                "124°",
+                "127°"
+            ],
+            "optionsEn": [
+                "126°",
+                "136°",
+                "124°",
+                "127°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 126°",
+            "explanationEn": "Correct answer: 126°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g031",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 70°, 24°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 70° and 24°. Third angle?",
+            "options": [
+                "96°",
+                "86°",
+                "87°",
+                "84°"
+            ],
+            "optionsEn": [
+                "96°",
+                "86°",
+                "87°",
+                "84°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 86°",
+            "explanationEn": "Correct answer: 86°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g032",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 64°, 74°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 64° and 74°. Third angle?",
+            "options": [
+                "40°",
+                "42°",
+                "52°",
+                "43°"
+            ],
+            "optionsEn": [
+                "40°",
+                "42°",
+                "52°",
+                "43°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 42°",
+            "explanationEn": "Correct answer: 42°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (triangles)"
+        },
+        {
+            "key": "g8-ch12-g033",
+            "generated": true,
+            "topic": "polygon",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද 9 සවිධි බහුඅස්‍රයක බාහිර කෝණය",
+            "promptEn": "Exterior angle of a regular 9-gon",
+            "options": [
+                "41°",
+                "38°",
+                "40°",
+                "50°"
+            ],
+            "optionsEn": [
+                "41°",
+                "38°",
+                "40°",
+                "50°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 40°",
+            "explanationEn": "Correct answer: 40°",
+            "learningOutcome": "Triangles and Quadrilaterals: practice (polygon)"
+        }
+    ]
 }

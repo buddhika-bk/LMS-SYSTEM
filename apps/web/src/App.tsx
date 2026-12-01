@@ -1,6 +1,8 @@
 import { useLanguage, type Locale, type Theme } from './language'
 import { lazy, Suspense, useCallback, useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react'
 import { Link, NavLink, Navigate, Route, Routes, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
+import { MathBackdrop } from './backdrop'
+import './auth.css'
 import { api, ApiError, type Role, type User, type Workspace } from './api'
 import { displayWorkspace } from './demo-language'
 import { Assessments, Audit, Classes, ParentHome, ParentSettings, QuestionBank, Reviews, roleLabels, StaffHome, Users } from './management'
@@ -9,7 +11,7 @@ import { Messages } from './messages'
 import { Profile, ProfileAvatar } from './profile'
 import { LearnerProgress, PracticeAttempt, PracticeList, StudentHome, TopicLesson, Topics, Tutor } from './student'
 import { StudentTute, StudentTutes, TeacherTuteProgress } from './tutes'
-import { Brand, Button, dateLabel, Empty, Field, Icon, Notice, PageTitle, type IconName } from './ui'
+import { Brand, Button, dateLabel, Empty, Field, Icon, Notice, PageTitle, type IconName, SiteFooter, APP_NAME } from './ui'
 
 const menu: Record<Role, { path: string; text: readonly [string, string]; icon: IconName }[]> = {
   student: [
@@ -49,6 +51,18 @@ const gameMenu: Partial<Record<Role, { path: string; text: readonly [string, str
   admin: { path: '/game/manage', text: ['ක්‍රීඩා කළමනාකරණය', 'Game management'], icon: 'game' },
 }
 // Game Mode is loaded on demand so it never adds to the main bundle (Phaser joins later).
+const LandingPage = lazy(() => import('./landing').then(module => ({ default: module.LandingPage })))
+const Register = lazy(() => import('./register').then(module => ({ default: module.Register })))
+const MathTutorPage = lazy(() => import('./hub/tutor').then(module => ({ default: module.MathTutorPage })))
+const LessonsHub = lazy(() => import('./hub/student').then(module => ({ default: module.LessonsHub })))
+const LessonHub = lazy(() => import('./hub/student').then(module => ({ default: module.LessonHub })))
+const PracticeHub = lazy(() => import('./hub/student').then(module => ({ default: module.PracticeHub })))
+const PracticeRunner = lazy(() => import('./hub/student').then(module => ({ default: module.PracticeRunner })))
+const MyTutesHub = lazy(() => import('./hub/student').then(module => ({ default: module.MyTutesHub })))
+const ProgressHub = lazy(() => import('./hub/student').then(module => ({ default: module.ProgressHub })))
+const QuestionBankHub = lazy(() => import('./hub/teacher').then(module => ({ default: module.QuestionBankHub })))
+const LessonAssignmentsHub = lazy(() => import('./hub/teacher').then(module => ({ default: module.LessonAssignmentsHub })))
+const ReviewsHub = lazy(() => import('./hub/teacher').then(module => ({ default: module.ReviewsHub })))
 const GameHome = lazy(() => import('./game/student').then(module => ({ default: module.GameHome })))
 const GameWorldMap = lazy(() => import('./game/student').then(module => ({ default: module.GameWorldMap })))
 const GameLevelBriefing = lazy(() => import('./game/student').then(module => ({ default: module.GameLevelBriefing })))
@@ -64,9 +78,8 @@ const LevelQuestionMapping = lazy(() => import('./game/mapping').then(module => 
 const GameManagement = lazy(() => import('./game/management').then(module => ({ default: module.GameManagement })))
 const GameWorldManagement = lazy(() => import('./game/management').then(module => ({ default: module.GameWorldManagement })))
 
-const demo = import.meta.env.DEV || import.meta.env.VITE_SHOW_DEMO === 'true'
 const demoIcons: Record<Role, IconName> = { student: 'school', teacher: 'book', parent: 'people', admin: 'settings' }
-const publicRoutes = ['/login', '/forgot-password', '/reset-password', '/privacy', '/help']
+const publicRoutes = ['/login', '/demo-login', '/register', '/forgot-password', '/reset-password', '/privacy', '/help']
 type Preferences = Pick<User, 'locale' | 'theme'>
 type SavePreferences = (changes: Partial<Preferences>) => Promise<void>
 
@@ -92,6 +105,17 @@ export function App() {
     } finally { setLoading(false) }
   }, [])
   useEffect(() => { void refresh() }, [refresh])
+  useEffect(() => {
+    // Any request that finds the session gone sends the user back to sign in, with a clear reason.
+    const expired = () => {
+      setData(current => {
+        if (current) setConnectionError(t('ඔබේ පිවිසුම් කාලය අවසන් වුණා. කරුණාකර නැවත පිවිසෙන්න.', 'Your session has ended. Please sign in again.'))
+        return undefined
+      })
+    }
+    window.addEventListener('session-expired', expired)
+    return () => window.removeEventListener('session-expired', expired)
+  }, [t])
   useEffect(() => { window.scrollTo(0, 0) }, [location.pathname])
   useEffect(() => {
     if (accountLocale) setLocale(accountLocale)
@@ -127,6 +151,18 @@ export function App() {
       finally { guestChanges.current = {} }
     }
     await refresh()
+    // Stay on the page the user was on (e.g. after a session timeout); only the login page goes home.
+    if (['/login', '/demo-login', '/register'].includes(location.pathname)) navigate('/')
+  }
+
+  /** The registration endpoint has already signed the new student or parent in. */
+  async function registered() {
+    if (Object.keys(guestChanges.current).length) {
+      try { await api('/me', 'PATCH', guestChanges.current) }
+      catch (reason) { setPreferenceError((reason as Error).message) }
+      finally { guestChanges.current = {} }
+    }
+    await refresh()
     navigate('/')
   }
 
@@ -144,6 +180,9 @@ export function App() {
       <Route path="/privacy" element={<PublicInformation />} />
       <Route path="/forgot-password" element={<ResetPassword />} />
       <Route path="/reset-password" element={<ResetPassword reset />} />
+      <Route path="/" element={<Suspense fallback={null}><LandingPage appearance={<AppearanceControls save={savePreferences} />} /></Suspense>} />
+      <Route path="/register" element={<Suspense fallback={null}><Register onRegistered={registered} /></Suspense>} />
+      <Route path="/demo-login" element={<SignIn demoMode signIn={signIn} connectionError={connectionError} appearance={<AppearanceControls save={savePreferences} />} />} />
       <Route path="*" element={<SignIn signIn={signIn} connectionError={connectionError} appearance={<AppearanceControls save={savePreferences} />} />} />
     </Routes>
   }
@@ -152,7 +191,11 @@ export function App() {
     savePreferences={savePreferences} preferenceError={preferenceError} />
 }
 
-function AppearanceControls({ save }: { save: SavePreferences }) {
+/**
+ * Language and light/dark controls: a segmented සිං | EN switch with a sliding gold thumb and an iOS-style
+ * switch with sun and moon. Used in the top bar, on the sign-in screen and (with captions) on the profile page.
+ */
+function AppearanceControls({ save, captions = false }: { save: SavePreferences; captions?: boolean }) {
   const { locale, theme, t } = useLanguage()
   const [busy, setBusy] = useState(false)
   async function change(changes: Partial<Preferences>) {
@@ -160,27 +203,41 @@ function AppearanceControls({ save }: { save: SavePreferences }) {
     try { await save(changes) }
     finally { setBusy(false) }
   }
-  return <fieldset className="appearance-controls" disabled={busy} aria-label={t('භාෂාව සහ පෙනුම', 'Language and appearance')}>
-    <Field label={t('භාෂාව', 'Language')}>
-      <select value={locale} onChange={event => void change({ locale: event.target.value as Locale })}>
-        <option value="si" lang="si">සිංහල</option><option value="en" lang="en">English</option>
-      </select>
-    </Field>
-    <Field label={t('පෙනුම', 'Appearance')}>
-      <select value={theme} onChange={event => void change({ theme: event.target.value as Theme })}>
-        <option value="light">{t('ආලෝක ප්‍රකාරය', 'Light mode')}</option>
-        <option value="dark">{t('අඳුරු ප්‍රකාරය', 'Dark mode')}</option>
-      </select>
-    </Field>
-  </fieldset>
+  const languages: [Locale, string, string][] = [['si', 'සිං', 'සිංහල'], ['en', 'EN', 'English']]
+  const nextTheme: Theme = theme === 'dark' ? 'light' : 'dark'
+  return <div className={`quick-settings ${captions ? 'with-captions' : ''}`} role="group" aria-label={t('භාෂාව සහ පෙනුම', 'Language and appearance')} aria-busy={busy}>
+    <div className="quick-setting">
+      {captions && <span className="quick-caption">{t('භාෂාව', 'Language')}</span>}
+      <div className={`lang-switch on-${locale}`} role="radiogroup" aria-label={t('භාෂාව', 'Language')}>
+        <Icon name="globe" size={16} />
+        <span className="lang-thumb" aria-hidden="true" />
+        {languages.map(([code, short, name]) => <button key={code} type="button" role="radio" lang={code} aria-checked={locale === code} aria-label={name}
+          title={name} disabled={busy} onClick={() => { if (locale !== code) void change({ locale: code }) }}>{short}</button>)}
+      </div>
+    </div>
+    <div className="quick-setting">
+      {captions && <span className="quick-caption">{t('පෙනුම', 'Appearance')}</span>}
+      <button type="button" className={`theme-switch is-${theme}`} role="switch" aria-checked={theme === 'dark'} disabled={busy}
+        aria-label={t('අඳුරු ප්‍රකාරය', 'Dark mode')} title={theme === 'dark' ? t('ආලෝක ප්‍රකාරයට මාරු වන්න', 'Switch to light mode') : t('අඳුරු ප්‍රකාරයට මාරු වන්න', 'Switch to dark mode')}
+        onClick={() => void change({ theme: nextTheme })}>
+        <span className="theme-track" aria-hidden="true"><Icon name="sun" size={14} /><Icon name="moon" size={13} /></span>
+        <span className="theme-knob" aria-hidden="true"><Icon name={theme === 'dark' ? 'moon' : 'sun'} size={14} filled /></span>
+      </button>
+    </div>
+  </div>
 }
 
-function SignIn({ signIn, connectionError, appearance }: {
-  signIn: (email: string, password: string) => Promise<void>; connectionError: string; appearance: ReactNode
+/**
+ * Professional sign-in for students, parents and staff. The demo accounts are not offered here; they live on a
+ * separate link, /demo-login, which shows the same form plus one-click demo sign-in.
+ */
+function SignIn({ signIn, connectionError, appearance, demoMode = false }: {
+  signIn: (email: string, password: string) => Promise<void>; connectionError: string; appearance: ReactNode; demoMode?: boolean
 }) {
   const { t } = useLanguage()
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
+  const [show, setShow] = useState(false)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
   async function submit(event: FormEvent) {
@@ -195,35 +252,59 @@ function SignIn({ signIn, connectionError, appearance }: {
       setError([401, 422].includes(problem.status) ? t("ඊමේල් ලිපිනය හෝ මුරපදය පරීක්ෂා කරන්න.", "Check your email address and password.") : problem.message)
     } finally { setBusy(false) }
   }
-  return <main className="login-layout" id="main-content">
-    <section className="login-visual">
-      <Brand />
-      <div className="login-pitch"><span className="hero-tag"><Icon name="school" size={17} />{t(" 6 ශ්‍රේණිය · සිංහල මාධ්‍යය", " Grade 6 · Mathematics")}</span>
-        <h2>{t("ගණිතය ඉගෙන ගමු.", "Let's learn math.")}<br /><em>{t("පියවරෙන් පියවර.", "One step at a time.")}</em></h2>
-        <p>{t("පාඩම් බලන්න. ප්‍රශ්න අහන්න. ඔයාගේ වේගයට පුහුණු වෙන්න.", "Explore lessons, ask questions, and practice at your own pace.")}</p>
+  return <><MathBackdrop /><main className="auth-layout" id="main-content">
+    <aside className="auth-visual">
+      <Link to="/" className="auth-brand" aria-label={t('මුල් පිටුවට', 'Back to home')}><Brand /></Link>
+      <div className="auth-visual-copy">
+        <span className="eyebrow"><Icon name="school" size={15} filled /> Maths - Sarath C. Pathirana</span>
+        <h1>{t('නැවතත් සාදරයෙන් පිළිගනිමු.', 'Welcome back.')}<br /><em>{t('ගණිතය දිගටම.', 'Keep the maths going.')}</em></h1>
+        <p>{t('ඔබේ පාඩම්, පුහුණුව, ක්‍රීඩා සහ ප්‍රගතිය — ඔබ නතර කළ තැනින්ම.', 'Your lessons, practice, games and progress — right where you left off.')}</p>
+        <ul className="auth-points">
+          <li><Icon name="tick" size={18} />{t('සිසුන් සහ දෙමාපියන් සඳහා', 'For students and parents')}</li>
+          <li><Icon name="tick" size={18} />{t('6–11 ශ්‍රේණි, සිංහල සහ ඉංග්‍රීසි', 'Grades 6–11, Sinhala and English')}</li>
+          <li><Icon name="tick" size={18} />{t('ආරක්ෂිත, පෞද්ගලික ගිණුම්', 'Secure, private accounts')}</li>
+        </ul>
       </div>
-      <img className="login-art" src="/math-forms.webp" alt="" width="980" height="653" fetchPriority="high" />
-    </section>
-    <section className="login-side">
-      <div className="login-card">
-        <div className="login-appearance">{appearance}</div>
-        <span className="icon-tile blue"><Icon name="school" size={24} /></span>
-        <PageTitle title={t("ගිණුමට පිවිසෙන්න", "Sign in")} description={t("ඔයාගේ ගණිත වැඩබිම මෙතැනින් විවෘත කරන්න.", "Sign in to open your math workspace.")} />
+      <div className="auth-portrait">
+        <img src="/sarath-c-pathirana.webp" alt="" width="1254" height="1254" />
+        <div><strong>Sarath C. Pathirana</strong><span>{t('ගණිත ගුරුවරයා · mathsfirst.lk', 'Mathematics teacher · mathsfirst.lk')}</span></div>
+      </div>
+    </aside>
+    <section className="auth-main">
+      <div className="auth-top-tools">{appearance}</div>
+      <div className="auth-card">
+        <div className="auth-card-head">
+          <Link to="/" className="text-link"><Icon name="back" size={16} />{t('මුල් පිටුව', 'Home')}</Link>
+          {demoMode && <span className="auth-step-label">{t('ආදර්ශ පිවිසුම', 'Demo sign-in')}</span>}
+        </div>
+        <div>
+          <h2>{t('ඔබේ ගිණුමට පිවිසෙන්න', 'Log in to your account')}</h2>
+          <p className="auth-sub">{t('සිසුන් සහ දෙමාපියන් තමන්ගේම ඊමේල් සහ මුරපදය භාවිත කරන්න.', 'Students and parents use their own email and password.')}</p>
+        </div>
         {(error || connectionError) && <Notice>{error || connectionError}</Notice>}
-        <form className="form-stack" onSubmit={submit}>
-          <Field label={t("ඊමේල් ලිපිනය", "Email address")}><input required type="email" autoComplete="username" value={email} onChange={event => setEmail(event.target.value)} placeholder="name@school.lk" /></Field>
-          <Field label={t("මුරපදය", "Password")}><input required type="password" autoComplete="current-password" value={password} onChange={event => setPassword(event.target.value)} /></Field>
-          <Link className="text-link lost-password" to="/forgot-password">{t("මුරපදය අමතකද?", "Forgot your password?")}</Link>
-          <Button type="submit" disabled={busy} className="full">{busy ? t("පිවිසෙමින්…", "Signing in…") : t("පිවිසෙන්න", "Sign in")} <Icon name="right" size={18} /></Button>
+        <form className="auth-form" onSubmit={submit}>
+          <label className="auth-field"><span>{t("ඊමේල් ලිපිනය", "Email address")}</span>
+            <input required type="email" autoComplete="username" value={email} onChange={event => setEmail(event.target.value)} placeholder="name@example.com" /></label>
+          <label className="auth-field"><span>{t("මුරපදය", "Password")}</span>
+            <span className="password-wrap"><input required type={show ? 'text' : 'password'} autoComplete="current-password" value={password} onChange={event => setPassword(event.target.value)} />
+              <button type="button" onClick={() => setShow(!show)} aria-pressed={show}>{show ? t('සඟවන්න', 'Hide') : t('පෙන්වන්න', 'Show')}</button></span></label>
+          <div className="auth-row"><span /><Link className="text-link" to="/forgot-password">{t("මුරපදය අමතකද?", "Forgot your password?")}</Link></div>
+          <Button type="submit" disabled={busy} className="full">{busy ? t("පිවිසෙමින්…", "Logging in…") : <><Icon name="login" size={19} />{t("පිවිසෙන්න", "Log in")}</>}</Button>
         </form>
-        {demo && <section className="demo-options"><h2>{t("ආදර්ශ ගිණුමකින් අත්හදා බලන්න", "Try a demo account")}</h2>
+        {demoMode && <section className="demo-panel"><h3><Icon name="spark" size={16} filled />{t("ආදර්ශ ගිණුමකින් අත්හදා බලන්න", "Try a demo account")}</h3>
           <div>{(Object.keys(roleLabels) as Role[]).map(role => <Button variant="outline" key={role} disabled={busy}
             onClick={() => login(`${role}@demo.mathpath.lk`, 'MathpathDemo!26')}><Icon name={demoIcons[role]} size={18} /> {t(...roleLabels[role])}</Button>)}</div>
         </section>}
+        <div className="auth-divider">{t('නව සිසුවෙක්ද?', 'New to mathsfirst.lk?')}</div>
+        <div className="signup-choices">
+          <Link to="/register"><span><Icon name="school" size={18} filled /></span>{t('සිසුවෙකු ලෙස ලියාපදිංචි වන්න', 'Sign up as a student')}</Link>
+          <Link to="/register?as=parent"><span><Icon name="people" size={18} filled /></span>{t('දෙමාපියෙකු ලෙස ලියාපදිංචි වන්න', 'Sign up as a parent')}</Link>
+        </div>
         <div className="public-links"><Link to="/help">{t("උදව්", "Help")}</Link><Link to="/privacy">{t("පෞද්ගලිකත්වය", "Privacy")}</Link></div>
       </div>
+      <SiteFooter />
     </section>
-  </main>
+  </main></>
 }
 
 function ResetPassword({ reset = false }: { reset?: boolean }) {
@@ -262,9 +343,9 @@ function PublicInformation({ help = false, inside = false }: { help?: boolean; i
   const Tag = inside ? 'article' : 'main'
   return <Tag className={inside ? 'panel action-panel' : 'public-page panel'}>
     {!inside && <Link to="/login" className="text-link back-link"><Icon name="back" size={18} />{t(" පිවිසුම", " Sign in")}</Link>}
-    <PageTitle title={help ? t("ගණිත මිතුරා උපකාර", "Ganitha Mithura help") : t("පෞද්ගලිකත්වය", "Privacy")} />
+    <PageTitle title={help ? t("mathsfirst.lk උපකාර", "mathsfirst.lk help") : t("පෞද්ගලිකත්වය", "Privacy")} />
     {help ? <p>{t("පාඩමක් තෝරන්න, පුහුණු ප්‍රශ්නවලට පිළිතුරු දෙන්න, ඉන්පසු ප්‍රගතිය බලන්න. ගිණුමක් හෝ පන්තියක් ගැන උදව් අවශ්‍ය නම් ඔබේ ගුරුවරයා හෝ ආයතන පරිපාලකයා අමතන්න.", "Pick a lesson, answer practice questions, and check your progress. For help with an account or class, contact your teacher or institution administrator.")}</p>
-      : <><p>{t("ගණිත මිතුරා පාඩම් සහ ප්‍රගති වාර්තා ලබා දීමට ගිණුම් විස්තර, පන්ති සම්බන්ධතා සහ පිළිතුරු සුරකියි.", "Ganitha Mithura stores account details, class memberships, and answers to provide lessons and progress reports.")}</p>
+      : <><p>{t("mathsfirst.lk පාඩම් සහ ප්‍රගති වාර්තා ලබා දීමට ගිණුම් විස්තර, පන්ති සම්බන්ධතා සහ පිළිතුරු සුරකියි.", "mathsfirst.lk stores account details, class memberships, and answers to provide lessons and progress reports.")}</p>
         <p>{t("සිසුන්ගේ පිළිතුරු සහ ප්‍රගතියට ප්‍රවේශය භූමිකාව හා පන්තිය අනුව සීමා වේ. ගිණුම හෝ සුරැකි දත්ත පිළිබඳ විමසීමට ඔබේ ආයතන පරිපාලකයා අමතන්න.", "Student answers and progress are limited by role and class. Contact your institution administrator with questions about your account or stored data.")}</p></>}
   </Tag>
 }
@@ -323,37 +404,46 @@ function Shell({ data, signOut, connectionError, refresh, savePreferences, prefe
   const isStaff = user.role === 'teacher' || user.role === 'admin'
   const canMessage = user.role === 'student' || user.role === 'teacher'
 
-  return <div className="app-shell">
+  // iPhone-style tab bar on small screens: the first four destinations, then "More" opens the full menu as a sheet.
+  const tabItems = navItems.slice(0, 4)
+
+  return <><MathBackdrop /><div className="app-shell">
     <a href="#main-content" className="skip-link">{t("ප්‍රධාන අන්තර්ගතයට යන්න", "Skip to main content")}</a>
     {menuOpen && <button tabIndex={-1} className="nav-scrim" type="button" aria-label={t("මෙනුව වසන්න", "Close menu")} onClick={() => setMenuOpen(false)} />}
     <aside className={`sidebar ${menuOpen ? 'open' : ''}`} id="sidebar">
-      <Link to="/" className="sidebar-brand" aria-label={t("ගණිත මිතුරා මුල් පිටුව", "Ganitha Mithura home")}><Brand /></Link>
+      <Link to="/" className="sidebar-brand" aria-label={t("mathsfirst.lk මුල් පිටුව", "mathsfirst.lk home")}><Brand /></Link>
       <div className="sidebar-main">
         <p className="sidebar-label">{t("වැඩබිම", "Workspace")}</p>
         <nav aria-label={t("ප්‍රධාන මෙනුව", "Main navigation")}>{navItems.map(item => <NavLink key={item.path} end={item.path === '/'} to={item.path} className="nav-link">
-          <Icon name={item.icon} size={21} /><span>{t(...item.text)}</span></NavLink>)}</nav>
+          {({ isActive }) => <><Icon name={item.icon} size={21} filled={isActive} /><span>{t(...item.text)}</span></>}</NavLink>)}</nav>
       </div>
       <div className="sidebar-bottom">
-        <NavLink to="/profile" className="nav-link"><Icon name="profile" size={21} /><span>{t('මගේ පැතිකඩ', 'My profile')}</span></NavLink>
-        <NavLink to="/help" className="nav-link"><Icon name="help" size={21} /><span>{t("උදව්", "Help")}</span></NavLink>
+        <NavLink to="/profile" className="nav-link">{({ isActive }) => <><Icon name="profile" size={21} filled={isActive} /><span>{t('මගේ පැතිකඩ', 'My profile')}</span></>}</NavLink>
+        <NavLink to="/help" className="nav-link">{({ isActive }) => <><Icon name="help" size={21} filled={isActive} /><span>{t("උදව්", "Help")}</span></>}</NavLink>
         <Link to="/profile" className="sidebar-account"><ProfileAvatar user={user} /><div><strong>{user.name}</strong><small>{t(...roleLabels[user.role])}{t(" ගිණුම", " account")}</small></div></Link>
       </div>
     </aside>
     <div className="shell-body">
       <header className="topbar">
         <div className="breadcrumb"><Button className="mobile-menu icon-button" variant="outline" aria-label={t("මෙනුව විවෘත කරන්න", "Open menu")} aria-expanded={menuOpen} aria-controls="sidebar" onClick={() => setMenuOpen(!menuOpen)}><Icon name={menuOpen ? 'close' : 'menu'} /></Button>
-          <span className="crumb-parent">{t("වැඩබිම", "Workspace")}</span><span className="crumb-divider" aria-hidden="true">/</span><strong>{activePage ? t(...activePage.text) : location.pathname === '/profile' ? t('මගේ පැතිකඩ', 'My profile') : location.pathname === '/help' ? t("උදව්", "Help") : t("ගණිත මිතුරා", "Ganitha Mithura")}</strong></div>
+          <span className="crumb-parent">{t("වැඩබිම", "Workspace")}</span><span className="crumb-divider" aria-hidden="true">/</span><strong>{activePage ? t(...activePage.text) : location.pathname === '/profile' ? t('මගේ පැතිකඩ', 'My profile') : location.pathname === '/help' ? t("උදව්", "Help") : APP_NAME}</strong></div>
         <div className="topbar-actions">
           {institution.demo && <span className="demo-label">{t("ආදර්ශ වැඩබිම", "Demo workspace")}</span>}
+          <AppearanceControls save={savePreferences} />
           <Notifications data={data} refresh={refresh} />
           <details key={location.pathname} className="popover details-account"><summary aria-label={t("ගිණුම් මෙනුව", "Account menu")}><ProfileAvatar user={user} /><strong>{user.name.split(' ')[0]}</strong><span aria-hidden="true">⌄</span></summary>
             <div className="popover-panel"><strong>{user.name}</strong><p>{user.email}</p>
-              <AppearanceControls save={savePreferences} />
               <div className="account-links"><Link className="text-link" to="/profile">{t('පැතිකඩ සංස්කරණය', 'Edit profile')}</Link><Link className="text-link" to="/privacy">{t("පෞද්ගලිකත්වය", "Privacy")}</Link></div>
               <Button variant="outline" className="full" onClick={() => { void signOut().catch(reason => setSignOutError(reason.message)) }}>{t("පිටවෙන්න", "Sign out")}</Button></div>
           </details>
         </div>
       </header>
+      <nav className="tab-bar" aria-label={t('ප්‍රධාන ටැබ්', 'Main tabs')}>
+        {tabItems.map(item => <NavLink key={item.path} end={item.path === '/'} to={item.path} className="tab-item" aria-label={t(...item.text)}>
+          {({ isActive }) => <><Icon name={item.icon} size={22} filled={isActive} /><span>{t(...item.text)}</span></>}</NavLink>)}
+        <button type="button" className={`tab-item ${menuOpen ? 'active' : ''}`} aria-label={t('තවත්', 'More')} aria-expanded={menuOpen} aria-controls="sidebar" onClick={() => setMenuOpen(!menuOpen)}>
+          <Icon name={menuOpen ? 'close' : 'grid'} size={22} filled={menuOpen} /><span>{t('තවත්', 'More')}</span></button>
+      </nav>
       <main id="main-content" className="main-content" tabIndex={-1}>
         {connectionError && <Notice tone="info">{connectionError} <Button variant="text" onClick={() => void refresh()}>{t("නැවත උත්සාහ කරන්න", "Try again")}</Button></Notice>}
         {signOutError && <Notice>{signOutError}</Notice>}
@@ -380,32 +470,33 @@ function Shell({ data, signOut, connectionError, refresh, savePreferences, prefe
           </>}
           <Route path="/" element={user.role === 'student' ? <StudentHome data={data} /> : user.role === 'parent' ? <ParentHome data={data} /> : <StaffHome data={data} />} />
           {user.role === 'student' && <>
-            <Route path="/topics" element={<Topics data={data} />} />
-            <Route path="/topics/:id" element={<TopicLesson data={data} />} />
-            <Route path="/practice" element={<PracticeList data={data} />} />
+            <Route path="/topics" element={<LessonsHub data={data} />} />
+            <Route path="/topics/:id" element={<LessonHub key={location.pathname} data={data} />} />
+            <Route path="/practice" element={<PracticeHub data={data} />} />
+            <Route path="/practice/lesson/:id" element={<PracticeRunner key={location.pathname} />} />
             <Route path="/practice/:id" element={<PracticeAttempt key={location.pathname} {...props} />} />
-            <Route path="/tutes" element={<StudentTutes topics={data.topics} />} />
+            <Route path="/tutes" element={<MyTutesHub data={data} />} />
             <Route path="/tutes/:id" element={<StudentTute key={location.pathname} topics={data.topics} />} />
-            <Route path="/progress" element={<LearnerProgress data={data} />} />
+            <Route path="/progress" element={<ProgressHub />} />
           </>}
           {canMessage && <>
-            <Route path="/tutor" element={<Tutor data={data} />} />
+            <Route path="/tutor" element={<MathTutorPage data={data} />} />
             <Route path="/messages" element={<Messages key={user.id} user={user} />} />
           </>}
           {isStaff && <Route path="/classes" element={<Classes {...props} />} />}
           {user.role === 'teacher' && <>
             <Route path="/textbooks" element={<TeacherLessonFiles {...props} />} />
             <Route path="/tutes/:id/class-progress" element={<TeacherTuteProgress key={location.pathname} topics={data.topics} />} />
-            <Route path="/questions" element={<QuestionBank {...props} />} />
-            <Route path="/assessments" element={<Assessments {...props} />} />
-            <Route path="/reviews" element={<Reviews {...props} />} />
+            <Route path="/questions" element={<QuestionBankHub {...props} />} />
+            <Route path="/assessments" element={<LessonAssignmentsHub {...props} />} />
+            <Route path="/reviews" element={<ReviewsHub {...props} />} />
           </>}
           {user.role === 'admin' && <>
             <Route path="/users" element={<Users {...props} />} />
             <Route path="/audit" element={<Audit data={data} />} />
           </>}
           {user.role === 'parent' && <Route path="/preferences" element={<ParentSettings {...props} />} />}
-          <Route path="/profile" element={<Profile {...props} preferences={<AppearanceControls save={savePreferences} />} />} />
+          <Route path="/profile" element={<Profile {...props} preferences={<AppearanceControls save={savePreferences} captions />} />} />
           <Route path="/help" element={<PublicInformation help inside />} />
           <Route path="/privacy" element={<PublicInformation inside />} />
           <Route path="/login" element={<Navigate to="/" replace />} />
@@ -413,6 +504,7 @@ function Shell({ data, signOut, connectionError, refresh, savePreferences, prefe
         </Routes>
         </Suspense>
       </main>
+      <SiteFooter />
     </div>
-  </div>
+  </div></>
 }

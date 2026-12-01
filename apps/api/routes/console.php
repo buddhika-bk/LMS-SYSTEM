@@ -67,3 +67,11 @@ Artisan::command('learning:weekly-digests', function () {
 Schedule::command('learning:weekly-digests')->weeklyOn(1, '07:00')->timezone('Asia/Colombo');
 
 require __DIR__.'/game-console.php';
+
+Artisan::command('tutor:import-syllabus {--path= : Folder that holds grade-6 … grade-11} {--grade=* : Only these grades}', function () {
+    $root = $this->option('path') ?: base_path('../../textbooks');
+    $grades = array_map('intval', $this->option('grade')) ?: null;
+    $summary = (new App\Domain\Tutor\SyllabusImporter)->import($root, $grades);
+    $this->table(['Grade', 'Chapters', 'Pages'], collect($summary)->map(fn ($row, $grade) => [$grade, $row['chapters'], $row['pages']])->values());
+    return $summary ? 0 : 1;
+})->purpose('Import the Grade 6–11 textbook syllabus into the math tutor knowledge base');

@@ -1,239 +1,464 @@
 {
- "number": 16,
- "part": 1,
- "title": "සමාන්තරාස්‍ර I",
- "titleEn": "Parallelograms I",
- "outcomes": [
-  "සමාන්තරාස්‍රවල ගුණ භාවිතයෙන් ගැටලු විසඳීම හා අනුමේය සාධනය කිරීම"
- ],
- "outcomesEn": [
-  "Solve problems and prove riders using the properties of parallelograms"
- ],
- "questions": [
-  {
-   "key": "g10-ch16-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "සමාන්තරාස්‍රයක සම්මුඛ පාද ගැන කුමක් සත්‍යද?",
-   "promptEn": "What is true about the opposite sides of a parallelogram?",
-   "options": [
-    "ඒවා සමාන හා සමාන්තර වේ",
-    "ඒවා ලම්බ වේ",
-    "ඒවා අසමාන වේ",
-    "එක් යුගලයක් පමණක් සමාන්තර වේ"
-   ],
-   "optionsEn": [
-    "They are equal and parallel",
-    "They are perpendicular",
-    "They are unequal",
-    "Only one pair is parallel"
-   ],
-   "correct": 0,
-   "explanation": "සමාන්තරාස්‍රයක සම්මුඛ පාද සමාන හා සමාන්තර ය.",
-   "explanationEn": "Opposite sides of a parallelogram are equal and parallel.",
-   "learningOutcome": "Use properties of parallelograms"
-  },
-  {
-   "key": "g10-ch16-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "සමාන්තරාස්‍රයක සම්මුඛ කෝණ ගැන කුමක් සත්‍යද?",
-   "promptEn": "What is true about the opposite angles of a parallelogram?",
-   "options": [
-    "ඒවා සමාන වේ",
-    "ඒවා පරිපූරක වේ",
-    "ඒවා අනුපූරක වේ",
-    "ඒවා ඍජු කෝණ ය"
-   ],
-   "optionsEn": [
-    "They are equal",
-    "They are supplementary",
-    "They are complementary",
-    "They are right angles"
-   ],
-   "correct": 0,
-   "explanation": "සමාන්තරාස්‍රයක සම්මුඛ කෝණ සමාන වේ.",
-   "explanationEn": "Opposite angles of a parallelogram are equal.",
-   "learningOutcome": "Use properties of parallelograms"
-  },
-  {
-   "key": "g10-ch16-q03",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "සමාන්තරාස්‍රයක විකර්ණ ගැන කුමක් සත්‍යද?",
-   "promptEn": "What is true about the diagonals of a parallelogram?",
-   "options": [
-    "ඒවා එකිනෙක සමච්ඡේදනය කරයි",
-    "ඒවා සෑම විටම සමාන වේ",
-    "ඒවා සෑම විටම ලම්බ වේ",
-    "ඒවා සමාන්තර වේ"
-   ],
-   "optionsEn": [
-    "They bisect each other",
-    "They are always equal",
-    "They are always perpendicular",
-    "They are parallel"
-   ],
-   "correct": 0,
-   "explanation": "සමාන්තරාස්‍රයක විකර්ණ එකිනෙක සමච්ඡේදනය කරයි.",
-   "explanationEn": "The diagonals of a parallelogram bisect each other.",
-   "learningOutcome": "Use properties of parallelograms"
-  },
-  {
-   "key": "g10-ch16-q04",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "ABCD සමාන්තරාස්‍රයේ ∠A = 70° නම් ∠C අංශක කීයද?",
-   "promptEn": "In parallelogram ABCD, ∠A = 70°. Find ∠C.",
-   "answer": "70",
-   "explanation": "සම්මුඛ කෝණ සමාන වේ.",
-   "explanationEn": "Opposite angles are equal.",
-   "learningOutcome": "Use properties of parallelograms"
-  },
-  {
-   "key": "g10-ch16-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ABCD සමාන්තරාස්‍රයේ ∠A = 70° නම් ∠B අංශක කීයද?",
-   "promptEn": "In parallelogram ABCD, ∠A = 70°. Find ∠B.",
-   "answer": "110",
-   "explanation": "යාබද කෝණ පරිපූරක: 180 − 70 = 110°.",
-   "explanationEn": "Adjacent angles are supplementary: 180 − 70 = 110°.",
-   "learningOutcome": "Use properties of parallelograms"
-  },
-  {
-   "key": "g10-ch16-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ABCD සමාන්තරාස්‍රයේ AB = 9 cm හා BC = 5 cm නම් පරිමිතිය කීයද? (cm)",
-   "promptEn": "In parallelogram ABCD, AB = 9 cm and BC = 5 cm. Find the perimeter. (cm)",
-   "answer": "28",
-   "explanation": "2(9 + 5) = 28 cm.",
-   "explanationEn": "2(9 + 5) = 28 cm.",
-   "learningOutcome": "Use properties of parallelograms"
-  },
-  {
-   "key": "g10-ch16-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ABCD සමාන්තරාස්‍රයේ විකර්ණ O හිදී හමු වේ. AC = 14 cm නම් AO කීයද? (cm)",
-   "promptEn": "The diagonals of parallelogram ABCD meet at O. If AC = 14 cm, find AO. (cm)",
-   "answer": "7",
-   "explanation": "විකර්ණ එකිනෙක සමච්ඡේදනය කරයි: 14 ÷ 2 = 7.",
-   "explanationEn": "The diagonals bisect each other: 14 ÷ 2 = 7.",
-   "learningOutcome": "Use properties of parallelograms"
-  },
-  {
-   "key": "g10-ch16-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ABCD සමාන්තරාස්‍රයේ ∠A = (3x + 10)° හා ∠C = (5x − 30)° නම් x කීයද?",
-   "promptEn": "In parallelogram ABCD, ∠A = (3x + 10)° and ∠C = (5x − 30)°. Find x.",
-   "answer": "20",
-   "explanation": "3x + 10 = 5x − 30 → x = 20.",
-   "explanationEn": "3x + 10 = 5x − 30, so x = 20.",
-   "learningOutcome": "Use properties of parallelograms"
-  },
-  {
-   "key": "g10-ch16-q09",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "සමාන්තරාස්‍රයක යාබද කෝණ දෙකක් 2x° හා 3x° නම් x කීයද?",
-   "promptEn": "Two adjacent angles of a parallelogram are 2x° and 3x°. Find x.",
-   "answer": "36",
-   "explanation": "5x = 180 → x = 36.",
-   "explanationEn": "5x = 180, so x = 36.",
-   "learningOutcome": "Use properties of parallelograms"
-  },
-  {
-   "key": "g10-ch16-q10",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "සමාන්තරාස්‍රයක යාබද කෝණවල එකතුව 180° වේ.",
-   "promptEn": "Adjacent angles of a parallelogram add to 180°.",
-   "correct": 0,
-   "explanation": "ඒවා සමාන්තර රේඛා අතර මිත්‍ර කෝණ ය.",
-   "explanationEn": "They are co-interior angles between parallel lines.",
-   "learningOutcome": "Use properties of parallelograms"
-  },
-  {
-   "key": "g10-ch16-q11",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "සමාන්තරාස්‍රයක විකර්ණ සෑම විටම දිගින් සමාන වේ.",
-   "promptEn": "The diagonals of a parallelogram are always equal in length.",
-   "correct": 1,
-   "explanation": "විකර්ණ සමාන වන්නේ ඍජුකෝණාස්‍රයක (හෝ සමචතුරස්‍රයක) පමණි.",
-   "explanationEn": "The diagonals are equal only for a rectangle (or square).",
-   "learningOutcome": "Use properties of parallelograms"
-  },
-  {
-   "key": "g10-ch16-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "සමාන්තරාස්‍රයක විකර්ණයකින් එය බෙදෙන ත්‍රිකෝණ දෙක ගැන කුමක් සත්‍යද?",
-   "promptEn": "What is true about the two triangles a diagonal divides a parallelogram into?",
-   "options": [
-    "ඒවා අංගසම වේ",
-    "ඒවා සමරූපී නොවේ",
-    "එකක් අනෙකට වඩා විශාල ය",
-    "ඒවා ඍජුකෝණී වේ"
-   ],
-   "optionsEn": [
-    "They are congruent",
-    "They are not similar",
-    "One is larger",
-    "They are right-angled"
-   ],
-   "correct": 0,
-   "explanation": "විකර්ණය පොදු වන අතර සම්මුඛ පාද සමාන නිසා පා.පා.පා. අනුව අංගසම වේ.",
-   "explanationEn": "The diagonal is common and opposite sides are equal, so they are congruent by SSS.",
-   "learningOutcome": "Prove riders using parallelograms"
-  },
-  {
-   "key": "g10-ch16-q13",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "සමාන්තරාස්‍රයක විකර්ණයකින් එහි වර්ගඵලය සමාන කොටස් දෙකකට බෙදේ.",
-   "promptEn": "A diagonal divides a parallelogram into two equal areas.",
-   "correct": 0,
-   "explanation": "ත්‍රිකෝණ දෙක අංගසම නිසා වර්ගඵල සමාන ය.",
-   "explanationEn": "The two triangles are congruent, so their areas are equal.",
-   "learningOutcome": "Prove riders using parallelograms"
-  },
-  {
-   "key": "g10-ch16-q14",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "රොම්බසයක විකර්ණ ගැන කුමක් සත්‍යද?",
-   "promptEn": "What is true about the diagonals of a rhombus?",
-   "options": [
-    "ඒවා එකිනෙක ලම්බව සමච්ඡේදනය කරයි",
-    "ඒවා සමාන්තර වේ",
-    "ඒවා සෑම විටම සමාන වේ",
-    "ඒවා හමු නොවේ"
-   ],
-   "optionsEn": [
-    "They bisect each other at right angles",
-    "They are parallel",
-    "They are always equal",
-    "They do not meet"
-   ],
-   "correct": 0,
-   "explanation": "රොම්බසය සමාන්තරාස්‍රයක විශේෂ අවස්ථාවකි; විකර්ණ ලම්බව සමච්ඡේදනය කරයි.",
-   "explanationEn": "A rhombus is a special parallelogram whose diagonals bisect at right angles.",
-   "learningOutcome": "Use properties of parallelograms"
-  },
-  {
-   "key": "g10-ch16-q15",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ABCD සමාන්තරාස්‍රයේ විකර්ණ O හිදී හමු වේ. BO = 6 cm නම් BD කීයද? (cm)",
-   "promptEn": "The diagonals of parallelogram ABCD meet at O. If BO = 6 cm, find BD. (cm)",
-   "answer": "12",
-   "explanation": "BD = 2 × BO = 12.",
-   "explanationEn": "BD = 2 × BO = 12.",
-   "learningOutcome": "Use properties of parallelograms"
-  }
- ]
+    "number": 16,
+    "part": 1,
+    "title": "සමාන්තරාස්‍ර I",
+    "titleEn": "Parallelograms I",
+    "outcomes": [
+        "සමාන්තරාස්‍රවල ගුණ භාවිතයෙන් ගැටලු විසඳීම හා අනුමේය සාධනය කිරීම"
+    ],
+    "outcomesEn": [
+        "Solve problems and prove riders using the properties of parallelograms"
+    ],
+    "questions": [
+        {
+            "key": "g10-ch16-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "සමාන්තරාස්‍රයක සම්මුඛ පාද ගැන කුමක් සත්‍යද?",
+            "promptEn": "What is true about the opposite sides of a parallelogram?",
+            "options": [
+                "ඒවා සමාන හා සමාන්තර වේ",
+                "ඒවා ලම්බ වේ",
+                "ඒවා අසමාන වේ",
+                "එක් යුගලයක් පමණක් සමාන්තර වේ"
+            ],
+            "optionsEn": [
+                "They are equal and parallel",
+                "They are perpendicular",
+                "They are unequal",
+                "Only one pair is parallel"
+            ],
+            "correct": 0,
+            "explanation": "සමාන්තරාස්‍රයක සම්මුඛ පාද සමාන හා සමාන්තර ය.",
+            "explanationEn": "Opposite sides of a parallelogram are equal and parallel.",
+            "learningOutcome": "Use properties of parallelograms"
+        },
+        {
+            "key": "g10-ch16-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "සමාන්තරාස්‍රයක සම්මුඛ කෝණ ගැන කුමක් සත්‍යද?",
+            "promptEn": "What is true about the opposite angles of a parallelogram?",
+            "options": [
+                "ඒවා සමාන වේ",
+                "ඒවා පරිපූරක වේ",
+                "ඒවා අනුපූරක වේ",
+                "ඒවා ඍජු කෝණ ය"
+            ],
+            "optionsEn": [
+                "They are equal",
+                "They are supplementary",
+                "They are complementary",
+                "They are right angles"
+            ],
+            "correct": 0,
+            "explanation": "සමාන්තරාස්‍රයක සම්මුඛ කෝණ සමාන වේ.",
+            "explanationEn": "Opposite angles of a parallelogram are equal.",
+            "learningOutcome": "Use properties of parallelograms"
+        },
+        {
+            "key": "g10-ch16-q03",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයක විකර්ණ ගැන කුමක් සත්‍යද?",
+            "promptEn": "What is true about the diagonals of a parallelogram?",
+            "options": [
+                "ඒවා එකිනෙක සමච්ඡේදනය කරයි",
+                "ඒවා සෑම විටම සමාන වේ",
+                "ඒවා සෑම විටම ලම්බ වේ",
+                "ඒවා සමාන්තර වේ"
+            ],
+            "optionsEn": [
+                "They bisect each other",
+                "They are always equal",
+                "They are always perpendicular",
+                "They are parallel"
+            ],
+            "correct": 0,
+            "explanation": "සමාන්තරාස්‍රයක විකර්ණ එකිනෙක සමච්ඡේදනය කරයි.",
+            "explanationEn": "The diagonals of a parallelogram bisect each other.",
+            "learningOutcome": "Use properties of parallelograms"
+        },
+        {
+            "key": "g10-ch16-q04",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "ABCD සමාන්තරාස්‍රයේ ∠A = 70° නම් ∠C අංශක කීයද?",
+            "promptEn": "In parallelogram ABCD, ∠A = 70°. Find ∠C.",
+            "answer": "70",
+            "explanation": "සම්මුඛ කෝණ සමාන වේ.",
+            "explanationEn": "Opposite angles are equal.",
+            "learningOutcome": "Use properties of parallelograms"
+        },
+        {
+            "key": "g10-ch16-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ABCD සමාන්තරාස්‍රයේ ∠A = 70° නම් ∠B අංශක කීයද?",
+            "promptEn": "In parallelogram ABCD, ∠A = 70°. Find ∠B.",
+            "answer": "110",
+            "explanation": "යාබද කෝණ පරිපූරක: 180 − 70 = 110°.",
+            "explanationEn": "Adjacent angles are supplementary: 180 − 70 = 110°.",
+            "learningOutcome": "Use properties of parallelograms"
+        },
+        {
+            "key": "g10-ch16-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ABCD සමාන්තරාස්‍රයේ AB = 9 cm හා BC = 5 cm නම් පරිමිතිය කීයද? (cm)",
+            "promptEn": "In parallelogram ABCD, AB = 9 cm and BC = 5 cm. Find the perimeter. (cm)",
+            "answer": "28",
+            "explanation": "2(9 + 5) = 28 cm.",
+            "explanationEn": "2(9 + 5) = 28 cm.",
+            "learningOutcome": "Use properties of parallelograms"
+        },
+        {
+            "key": "g10-ch16-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ABCD සමාන්තරාස්‍රයේ විකර්ණ O හිදී හමු වේ. AC = 14 cm නම් AO කීයද? (cm)",
+            "promptEn": "The diagonals of parallelogram ABCD meet at O. If AC = 14 cm, find AO. (cm)",
+            "answer": "7",
+            "explanation": "විකර්ණ එකිනෙක සමච්ඡේදනය කරයි: 14 ÷ 2 = 7.",
+            "explanationEn": "The diagonals bisect each other: 14 ÷ 2 = 7.",
+            "learningOutcome": "Use properties of parallelograms"
+        },
+        {
+            "key": "g10-ch16-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ABCD සමාන්තරාස්‍රයේ ∠A = (3x + 10)° හා ∠C = (5x − 30)° නම් x කීයද?",
+            "promptEn": "In parallelogram ABCD, ∠A = (3x + 10)° and ∠C = (5x − 30)°. Find x.",
+            "answer": "20",
+            "explanation": "3x + 10 = 5x − 30 → x = 20.",
+            "explanationEn": "3x + 10 = 5x − 30, so x = 20.",
+            "learningOutcome": "Use properties of parallelograms"
+        },
+        {
+            "key": "g10-ch16-q09",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "සමාන්තරාස්‍රයක යාබද කෝණ දෙකක් 2x° හා 3x° නම් x කීයද?",
+            "promptEn": "Two adjacent angles of a parallelogram are 2x° and 3x°. Find x.",
+            "answer": "36",
+            "explanation": "5x = 180 → x = 36.",
+            "explanationEn": "5x = 180, so x = 36.",
+            "learningOutcome": "Use properties of parallelograms"
+        },
+        {
+            "key": "g10-ch16-q10",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "සමාන්තරාස්‍රයක යාබද කෝණවල එකතුව 180° වේ.",
+            "promptEn": "Adjacent angles of a parallelogram add to 180°.",
+            "correct": 0,
+            "explanation": "ඒවා සමාන්තර රේඛා අතර මිත්‍ර කෝණ ය.",
+            "explanationEn": "They are co-interior angles between parallel lines.",
+            "learningOutcome": "Use properties of parallelograms"
+        },
+        {
+            "key": "g10-ch16-q11",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයක විකර්ණ සෑම විටම දිගින් සමාන වේ.",
+            "promptEn": "The diagonals of a parallelogram are always equal in length.",
+            "correct": 1,
+            "explanation": "විකර්ණ සමාන වන්නේ ඍජුකෝණාස්‍රයක (හෝ සමචතුරස්‍රයක) පමණි.",
+            "explanationEn": "The diagonals are equal only for a rectangle (or square).",
+            "learningOutcome": "Use properties of parallelograms"
+        },
+        {
+            "key": "g10-ch16-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "සමාන්තරාස්‍රයක විකර්ණයකින් එය බෙදෙන ත්‍රිකෝණ දෙක ගැන කුමක් සත්‍යද?",
+            "promptEn": "What is true about the two triangles a diagonal divides a parallelogram into?",
+            "options": [
+                "ඒවා අංගසම වේ",
+                "ඒවා සමරූපී නොවේ",
+                "එකක් අනෙකට වඩා විශාල ය",
+                "ඒවා ඍජුකෝණී වේ"
+            ],
+            "optionsEn": [
+                "They are congruent",
+                "They are not similar",
+                "One is larger",
+                "They are right-angled"
+            ],
+            "correct": 0,
+            "explanation": "විකර්ණය පොදු වන අතර සම්මුඛ පාද සමාන නිසා පා.පා.පා. අනුව අංගසම වේ.",
+            "explanationEn": "The diagonal is common and opposite sides are equal, so they are congruent by SSS.",
+            "learningOutcome": "Prove riders using parallelograms"
+        },
+        {
+            "key": "g10-ch16-q13",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "සමාන්තරාස්‍රයක විකර්ණයකින් එහි වර්ගඵලය සමාන කොටස් දෙකකට බෙදේ.",
+            "promptEn": "A diagonal divides a parallelogram into two equal areas.",
+            "correct": 0,
+            "explanation": "ත්‍රිකෝණ දෙක අංගසම නිසා වර්ගඵල සමාන ය.",
+            "explanationEn": "The two triangles are congruent, so their areas are equal.",
+            "learningOutcome": "Prove riders using parallelograms"
+        },
+        {
+            "key": "g10-ch16-q14",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "රොම්බසයක විකර්ණ ගැන කුමක් සත්‍යද?",
+            "promptEn": "What is true about the diagonals of a rhombus?",
+            "options": [
+                "ඒවා එකිනෙක ලම්බව සමච්ඡේදනය කරයි",
+                "ඒවා සමාන්තර වේ",
+                "ඒවා සෑම විටම සමාන වේ",
+                "ඒවා හමු නොවේ"
+            ],
+            "optionsEn": [
+                "They bisect each other at right angles",
+                "They are parallel",
+                "They are always equal",
+                "They do not meet"
+            ],
+            "correct": 0,
+            "explanation": "රොම්බසය සමාන්තරාස්‍රයක විශේෂ අවස්ථාවකි; විකර්ණ ලම්බව සමච්ඡේදනය කරයි.",
+            "explanationEn": "A rhombus is a special parallelogram whose diagonals bisect at right angles.",
+            "learningOutcome": "Use properties of parallelograms"
+        },
+        {
+            "key": "g10-ch16-q15",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ABCD සමාන්තරාස්‍රයේ විකර්ණ O හිදී හමු වේ. BO = 6 cm නම් BD කීයද? (cm)",
+            "promptEn": "The diagonals of parallelogram ABCD meet at O. If BO = 6 cm, find BD. (cm)",
+            "answer": "12",
+            "explanation": "BD = 2 × BO = 12.",
+            "explanationEn": "BD = 2 × BO = 12.",
+            "learningOutcome": "Use properties of parallelograms"
+        },
+        {
+            "key": "g10-ch16-g001",
+            "generated": true,
+            "topic": "parallelogram",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයේ කෝණයක් 63°. යාබද කෝණය?",
+            "promptEn": "Parallelogram: one angle 63°. Adjacent angle?",
+            "options": [
+                "117°",
+                "118°",
+                "127°",
+                "115°"
+            ],
+            "optionsEn": [
+                "117°",
+                "118°",
+                "127°",
+                "115°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 117°",
+            "explanationEn": "Correct answer: 117°",
+            "learningOutcome": "Parallelograms I: practice (parallelogram)"
+        },
+        {
+            "key": "g10-ch16-g002",
+            "generated": true,
+            "topic": "parallelogram",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයේ කෝණයක් 80°. යාබද කෝණය?",
+            "promptEn": "Parallelogram: one angle 80°. Adjacent angle?",
+            "options": [
+                "110°",
+                "101°",
+                "98°",
+                "100°"
+            ],
+            "optionsEn": [
+                "110°",
+                "101°",
+                "98°",
+                "100°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 100°",
+            "explanationEn": "Correct answer: 100°",
+            "learningOutcome": "Parallelograms I: practice (parallelogram)"
+        },
+        {
+            "key": "g10-ch16-g003",
+            "generated": true,
+            "topic": "parallelogram",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයේ කෝණයක් 128°. යාබද කෝණය?",
+            "promptEn": "Parallelogram: one angle 128°. Adjacent angle?",
+            "options": [
+                "62°",
+                "52°",
+                "50°",
+                "53°"
+            ],
+            "optionsEn": [
+                "62°",
+                "52°",
+                "50°",
+                "53°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 52°",
+            "explanationEn": "Correct answer: 52°",
+            "learningOutcome": "Parallelograms I: practice (parallelogram)"
+        },
+        {
+            "key": "g10-ch16-g004",
+            "generated": true,
+            "topic": "parallelogram",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයේ කෝණයක් 54°. සම්මුඛ කෝණය?",
+            "promptEn": "Parallelogram: one angle 54°. Opposite angle?",
+            "options": [
+                "52°",
+                "64°",
+                "54°",
+                "55°"
+            ],
+            "optionsEn": [
+                "52°",
+                "64°",
+                "54°",
+                "55°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 54°",
+            "explanationEn": "Correct answer: 54°",
+            "learningOutcome": "Parallelograms I: practice (parallelogram)"
+        },
+        {
+            "key": "g10-ch16-g005",
+            "generated": true,
+            "topic": "parallelogram",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයේ කෝණයක් 94°. යාබද කෝණය?",
+            "promptEn": "Parallelogram: one angle 94°. Adjacent angle?",
+            "options": [
+                "96°",
+                "84°",
+                "86°",
+                "87°"
+            ],
+            "optionsEn": [
+                "96°",
+                "84°",
+                "86°",
+                "87°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 86°",
+            "explanationEn": "Correct answer: 86°",
+            "learningOutcome": "Parallelograms I: practice (parallelogram)"
+        },
+        {
+            "key": "g10-ch16-g006",
+            "generated": true,
+            "topic": "parallelogram",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයේ කෝණයක් 68°. යාබද කෝණය?",
+            "promptEn": "Parallelogram: one angle 68°. Adjacent angle?",
+            "options": [
+                "122°",
+                "110°",
+                "112°",
+                "113°"
+            ],
+            "optionsEn": [
+                "122°",
+                "110°",
+                "112°",
+                "113°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 112°",
+            "explanationEn": "Correct answer: 112°",
+            "learningOutcome": "Parallelograms I: practice (parallelogram)"
+        },
+        {
+            "key": "g10-ch16-g007",
+            "generated": true,
+            "topic": "parallelogram",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයේ කෝණයක් 117°. සම්මුඛ කෝණය?",
+            "promptEn": "Parallelogram: one angle 117°. Opposite angle?",
+            "options": [
+                "118°",
+                "115°",
+                "127°",
+                "117°"
+            ],
+            "optionsEn": [
+                "118°",
+                "115°",
+                "127°",
+                "117°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 117°",
+            "explanationEn": "Correct answer: 117°",
+            "learningOutcome": "Parallelograms I: practice (parallelogram)"
+        },
+        {
+            "key": "g10-ch16-g008",
+            "generated": true,
+            "topic": "parallelogram",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයේ කෝණයක් 56°. යාබද කෝණය?",
+            "promptEn": "Parallelogram: one angle 56°. Adjacent angle?",
+            "options": [
+                "134°",
+                "124°",
+                "125°",
+                "122°"
+            ],
+            "optionsEn": [
+                "134°",
+                "124°",
+                "125°",
+                "122°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 124°",
+            "explanationEn": "Correct answer: 124°",
+            "learningOutcome": "Parallelograms I: practice (parallelogram)"
+        },
+        {
+            "key": "g10-ch16-g009",
+            "generated": true,
+            "topic": "parallelogram",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමාන්තරාස්‍රයේ කෝණයක් 118°. යාබද කෝණය?",
+            "promptEn": "Parallelogram: one angle 118°. Adjacent angle?",
+            "options": [
+                "63°",
+                "60°",
+                "72°",
+                "62°"
+            ],
+            "optionsEn": [
+                "63°",
+                "60°",
+                "72°",
+                "62°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 62°",
+            "explanationEn": "Correct answer: 62°",
+            "learningOutcome": "Parallelograms I: practice (parallelogram)"
+        }
+    ]
 }

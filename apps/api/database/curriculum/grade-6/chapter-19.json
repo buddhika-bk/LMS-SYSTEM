@@ -1,241 +1,466 @@
 {
- "number": 19,
- "part": 2,
- "title": "වීජීය ප්‍රකාශන ගොඩනැගීම හා ආදේශය",
- "titleEn": "Constructing Algebraic Expressions and Substitution",
- "outcomes": [
-  "වීජීය සංකේත භාවිතයෙන් වීජීය ප්‍රකාශන ගොඩනැගීම",
-  "සංගුණකය 1 වන එක් නොදන්නා පදයක් ඇති වීජීය ප්‍රකාශනයක අගය, නොදන්නා පදයට පූර්ණ සංඛ්‍යාවක් ආදේශ කර සෙවීම"
- ],
- "outcomesEn": [
-  "Construct algebraic expressions using algebraic symbols",
-  "Find the value of an algebraic expression containing one unknown of coefficient 1 by substituting a whole number"
- ],
- "questions": [
-  {
-   "key": "g6-ch19-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "x = 3 වන විට x + 5 හි අගය කීයද?",
-   "promptEn": "Find the value of x + 5 when x = 3.",
-   "answer": "8",
-   "explanation": "x වෙනුවට 3 ආදේශ කරයි: 3 + 5 = 8.",
-   "explanationEn": "Substitute 3 for x: 3 + 5 = 8.",
-   "learningOutcome": "Substitute into an algebraic expression"
-  },
-  {
-   "key": "g6-ch19-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "a = 10 වන විට a − 4 හි අගය කීයද?",
-   "promptEn": "Find the value of a − 4 when a = 10.",
-   "answer": "6",
-   "explanation": "10 − 4 = 6.",
-   "explanationEn": "10 − 4 = 6.",
-   "learningOutcome": "Substitute into an algebraic expression"
-  },
-  {
-   "key": "g6-ch19-q03",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "y = 7 වන විට 12 + y හි අගය කීයද?",
-   "promptEn": "Find the value of 12 + y when y = 7.",
-   "answer": "19",
-   "explanation": "12 + 7 = 19.",
-   "explanationEn": "12 + 7 = 19.",
-   "learningOutcome": "Substitute into an algebraic expression"
-  },
-  {
-   "key": "g6-ch19-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "p = 15 වන විට p − 9 හි අගය කීයද?",
-   "promptEn": "Find the value of p − 9 when p = 15.",
-   "answer": "6",
-   "explanation": "15 − 9 = 6.",
-   "explanationEn": "15 − 9 = 6.",
-   "learningOutcome": "Substitute into an algebraic expression"
-  },
-  {
-   "key": "g6-ch19-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "m = 20 වන විට 50 − m හි අගය කීයද?",
-   "promptEn": "Find the value of 50 − m when m = 20.",
-   "answer": "30",
-   "explanation": "50 − 20 = 30.",
-   "explanationEn": "50 − 20 = 30.",
-   "learningOutcome": "Substitute into an algebraic expression"
-  },
-  {
-   "key": "g6-ch19-q06",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "\"x ට 8 ක් එකතු කිරීම\" වීජීය ප්‍රකාශනයක් ලෙස කුමක්ද?",
-   "promptEn": "Which algebraic expression means \"8 added to x\"?",
-   "options": [
-    "x + 8",
-    "x − 8",
-    "8 − x",
-    "8x"
-   ],
-   "optionsEn": [
-    "x + 8",
-    "x − 8",
-    "8 − x",
-    "8x"
-   ],
-   "correct": 0,
-   "explanation": "x ට 8 එකතු කිරීම x + 8 ලෙස ලියයි.",
-   "explanationEn": "Adding 8 to x is written x + 8.",
-   "learningOutcome": "Construct algebraic expressions"
-  },
-  {
-   "key": "g6-ch19-q07",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "\"y න් 5 ක් අඩු කිරීම\" වීජීය ප්‍රකාශනයක් ලෙස කුමක්ද?",
-   "promptEn": "Which algebraic expression means \"5 subtracted from y\"?",
-   "options": [
-    "y − 5",
-    "5 − y",
-    "y + 5",
-    "5y"
-   ],
-   "optionsEn": [
-    "y − 5",
-    "5 − y",
-    "y + 5",
-    "5y"
-   ],
-   "correct": 0,
-   "explanation": "y න් 5 අඩු කිරීම y − 5 ලෙස ලියයි.",
-   "explanationEn": "Subtracting 5 from y is written y − 5.",
-   "learningOutcome": "Construct algebraic expressions"
-  },
-  {
-   "key": "g6-ch19-q08",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "නිමල්ට කමල්ට වඩා අවුරුදු 3 ක් වැඩිය. කමල්ගේ වයස k නම් නිමල්ගේ වයස කුමක්ද?",
-   "promptEn": "Nimal is 3 years older than Kamal. If Kamal's age is k, what is Nimal's age?",
-   "options": [
-    "k + 3",
-    "k − 3",
-    "3k",
-    "3 − k"
-   ],
-   "optionsEn": [
-    "k + 3",
-    "k − 3",
-    "3k",
-    "3 − k"
-   ],
-   "correct": 0,
-   "explanation": "නිමල් අවුරුදු 3 කින් වැඩිමල් නිසා k + 3.",
-   "explanationEn": "Nimal is 3 years older, so k + 3.",
-   "learningOutcome": "Construct algebraic expressions"
-  },
-  {
-   "key": "g6-ch19-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "රුපියල් 100 ක් තිබූ ළමයෙක් රුපියල් t ක් වියදම් කළේය. ඉතිරි මුදල කුමක්ද?",
-   "promptEn": "A child had Rs. 100 and spent Rs. t. How much money is left?",
-   "options": [
-    "100 − t",
-    "t − 100",
-    "100 + t",
-    "100t"
-   ],
-   "optionsEn": [
-    "100 − t",
-    "t − 100",
-    "100 + t",
-    "100t"
-   ],
-   "correct": 0,
-   "explanation": "ඉතිරිය = තිබූ මුදල − වියදම = 100 − t.",
-   "explanationEn": "Money left = money had − money spent = 100 − t.",
-   "learningOutcome": "Construct algebraic expressions"
-  },
-  {
-   "key": "g6-ch19-q10",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ගසක අඹ x ගණනක් ඇත. තවත් අඹ 6 ක් පැසුණි. x = 14 නම් පැසුණු අඹ ගණනත් සමඟ මුළු අඹ ගණන කීයද?",
-   "promptEn": "A tree has x ripe mangoes. 6 more ripen. If x = 14, how many ripe mangoes are there now?",
-   "answer": "20",
-   "explanation": "x + 6 හි x = 14 ආදේශ කරයි: 14 + 6 = 20.",
-   "explanationEn": "Substitute x = 14 into x + 6: 14 + 6 = 20.",
-   "learningOutcome": "Substitute into an algebraic expression"
-  },
-  {
-   "key": "g6-ch19-q11",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "n = 4 වන විට n + 4 හි අගය 8 වේ.",
-   "promptEn": "When n = 4, the value of n + 4 is 8.",
-   "correct": 0,
-   "explanation": "4 + 4 = 8.",
-   "explanationEn": "4 + 4 = 8.",
-   "learningOutcome": "Substitute into an algebraic expression"
-  },
-  {
-   "key": "g6-ch19-q12",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "b = 9 වන විට 20 − b හි අගය 12 වේ.",
-   "promptEn": "When b = 9, the value of 20 − b is 12.",
-   "correct": 1,
-   "explanation": "20 − 9 = 11, 12 නොවේ.",
-   "explanationEn": "20 − 9 = 11, not 12.",
-   "learningOutcome": "Substitute into an algebraic expression"
-  },
-  {
-   "key": "g6-ch19-q13",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "x = 25 වන විට x + 17 − 10 හි අගය කීයද?",
-   "promptEn": "Find the value of x + 17 − 10 when x = 25.",
-   "answer": "32",
-   "explanation": "25 + 17 − 10 = 42 − 10 = 32.",
-   "explanationEn": "25 + 17 − 10 = 42 − 10 = 32.",
-   "learningOutcome": "Substitute into an algebraic expression"
-  },
-  {
-   "key": "g6-ch19-q14",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "බසයක මගීන් b ගණනක් සිටියහ. නැවතුමකදී මගීන් 4 ක් බැස 7 ක් නැගුණි. දැන් බසයේ සිටින මගීන් ගණන කුමක්ද?",
-   "promptEn": "A bus had b passengers. At a stop 4 got off and 7 got on. How many passengers are on the bus now?",
-   "options": [
-    "b − 4 + 7",
-    "b + 4 − 7",
-    "b − 11",
-    "b + 11"
-   ],
-   "optionsEn": [
-    "b − 4 + 7",
-    "b + 4 − 7",
-    "b − 11",
-    "b + 11"
-   ],
-   "correct": 0,
-   "explanation": "4 ක් බසින නිසා අඩු කර, 7 ක් නගින නිසා එකතු කරයි: b − 4 + 7.",
-   "explanationEn": "Subtract the 4 who got off and add the 7 who got on: b − 4 + 7.",
-   "learningOutcome": "Construct algebraic expressions"
-  },
-  {
-   "key": "g6-ch19-q15",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "b = 30 වන විට b − 4 + 7 හි අගය කීයද?",
-   "promptEn": "Find the value of b − 4 + 7 when b = 30.",
-   "answer": "33",
-   "explanation": "30 − 4 + 7 = 26 + 7 = 33.",
-   "explanationEn": "30 − 4 + 7 = 26 + 7 = 33.",
-   "learningOutcome": "Substitute into an algebraic expression"
-  }
- ]
+    "number": 19,
+    "part": 2,
+    "title": "වීජීය ප්‍රකාශන ගොඩනැගීම හා ආදේශය",
+    "titleEn": "Constructing Algebraic Expressions and Substitution",
+    "outcomes": [
+        "වීජීය සංකේත භාවිතයෙන් වීජීය ප්‍රකාශන ගොඩනැගීම",
+        "සංගුණකය 1 වන එක් නොදන්නා පදයක් ඇති වීජීය ප්‍රකාශනයක අගය, නොදන්නා පදයට පූර්ණ සංඛ්‍යාවක් ආදේශ කර සෙවීම"
+    ],
+    "outcomesEn": [
+        "Construct algebraic expressions using algebraic symbols",
+        "Find the value of an algebraic expression containing one unknown of coefficient 1 by substituting a whole number"
+    ],
+    "questions": [
+        {
+            "key": "g6-ch19-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "x = 3 වන විට x + 5 හි අගය කීයද?",
+            "promptEn": "Find the value of x + 5 when x = 3.",
+            "answer": "8",
+            "explanation": "x වෙනුවට 3 ආදේශ කරයි: 3 + 5 = 8.",
+            "explanationEn": "Substitute 3 for x: 3 + 5 = 8.",
+            "learningOutcome": "Substitute into an algebraic expression"
+        },
+        {
+            "key": "g6-ch19-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "a = 10 වන විට a − 4 හි අගය කීයද?",
+            "promptEn": "Find the value of a − 4 when a = 10.",
+            "answer": "6",
+            "explanation": "10 − 4 = 6.",
+            "explanationEn": "10 − 4 = 6.",
+            "learningOutcome": "Substitute into an algebraic expression"
+        },
+        {
+            "key": "g6-ch19-q03",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "y = 7 වන විට 12 + y හි අගය කීයද?",
+            "promptEn": "Find the value of 12 + y when y = 7.",
+            "answer": "19",
+            "explanation": "12 + 7 = 19.",
+            "explanationEn": "12 + 7 = 19.",
+            "learningOutcome": "Substitute into an algebraic expression"
+        },
+        {
+            "key": "g6-ch19-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "p = 15 වන විට p − 9 හි අගය කීයද?",
+            "promptEn": "Find the value of p − 9 when p = 15.",
+            "answer": "6",
+            "explanation": "15 − 9 = 6.",
+            "explanationEn": "15 − 9 = 6.",
+            "learningOutcome": "Substitute into an algebraic expression"
+        },
+        {
+            "key": "g6-ch19-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "m = 20 වන විට 50 − m හි අගය කීයද?",
+            "promptEn": "Find the value of 50 − m when m = 20.",
+            "answer": "30",
+            "explanation": "50 − 20 = 30.",
+            "explanationEn": "50 − 20 = 30.",
+            "learningOutcome": "Substitute into an algebraic expression"
+        },
+        {
+            "key": "g6-ch19-q06",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "\"x ට 8 ක් එකතු කිරීම\" වීජීය ප්‍රකාශනයක් ලෙස කුමක්ද?",
+            "promptEn": "Which algebraic expression means \"8 added to x\"?",
+            "options": [
+                "x + 8",
+                "x − 8",
+                "8 − x",
+                "8x"
+            ],
+            "optionsEn": [
+                "x + 8",
+                "x − 8",
+                "8 − x",
+                "8x"
+            ],
+            "correct": 0,
+            "explanation": "x ට 8 එකතු කිරීම x + 8 ලෙස ලියයි.",
+            "explanationEn": "Adding 8 to x is written x + 8.",
+            "learningOutcome": "Construct algebraic expressions"
+        },
+        {
+            "key": "g6-ch19-q07",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "\"y න් 5 ක් අඩු කිරීම\" වීජීය ප්‍රකාශනයක් ලෙස කුමක්ද?",
+            "promptEn": "Which algebraic expression means \"5 subtracted from y\"?",
+            "options": [
+                "y − 5",
+                "5 − y",
+                "y + 5",
+                "5y"
+            ],
+            "optionsEn": [
+                "y − 5",
+                "5 − y",
+                "y + 5",
+                "5y"
+            ],
+            "correct": 0,
+            "explanation": "y න් 5 අඩු කිරීම y − 5 ලෙස ලියයි.",
+            "explanationEn": "Subtracting 5 from y is written y − 5.",
+            "learningOutcome": "Construct algebraic expressions"
+        },
+        {
+            "key": "g6-ch19-q08",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "නිමල්ට කමල්ට වඩා අවුරුදු 3 ක් වැඩිය. කමල්ගේ වයස k නම් නිමල්ගේ වයස කුමක්ද?",
+            "promptEn": "Nimal is 3 years older than Kamal. If Kamal's age is k, what is Nimal's age?",
+            "options": [
+                "k + 3",
+                "k − 3",
+                "3k",
+                "3 − k"
+            ],
+            "optionsEn": [
+                "k + 3",
+                "k − 3",
+                "3k",
+                "3 − k"
+            ],
+            "correct": 0,
+            "explanation": "නිමල් අවුරුදු 3 කින් වැඩිමල් නිසා k + 3.",
+            "explanationEn": "Nimal is 3 years older, so k + 3.",
+            "learningOutcome": "Construct algebraic expressions"
+        },
+        {
+            "key": "g6-ch19-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "රුපියල් 100 ක් තිබූ ළමයෙක් රුපියල් t ක් වියදම් කළේය. ඉතිරි මුදල කුමක්ද?",
+            "promptEn": "A child had Rs. 100 and spent Rs. t. How much money is left?",
+            "options": [
+                "100 − t",
+                "t − 100",
+                "100 + t",
+                "100t"
+            ],
+            "optionsEn": [
+                "100 − t",
+                "t − 100",
+                "100 + t",
+                "100t"
+            ],
+            "correct": 0,
+            "explanation": "ඉතිරිය = තිබූ මුදල − වියදම = 100 − t.",
+            "explanationEn": "Money left = money had − money spent = 100 − t.",
+            "learningOutcome": "Construct algebraic expressions"
+        },
+        {
+            "key": "g6-ch19-q10",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ගසක අඹ x ගණනක් ඇත. තවත් අඹ 6 ක් පැසුණි. x = 14 නම් පැසුණු අඹ ගණනත් සමඟ මුළු අඹ ගණන කීයද?",
+            "promptEn": "A tree has x ripe mangoes. 6 more ripen. If x = 14, how many ripe mangoes are there now?",
+            "answer": "20",
+            "explanation": "x + 6 හි x = 14 ආදේශ කරයි: 14 + 6 = 20.",
+            "explanationEn": "Substitute x = 14 into x + 6: 14 + 6 = 20.",
+            "learningOutcome": "Substitute into an algebraic expression"
+        },
+        {
+            "key": "g6-ch19-q11",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "n = 4 වන විට n + 4 හි අගය 8 වේ.",
+            "promptEn": "When n = 4, the value of n + 4 is 8.",
+            "correct": 0,
+            "explanation": "4 + 4 = 8.",
+            "explanationEn": "4 + 4 = 8.",
+            "learningOutcome": "Substitute into an algebraic expression"
+        },
+        {
+            "key": "g6-ch19-q12",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "b = 9 වන විට 20 − b හි අගය 12 වේ.",
+            "promptEn": "When b = 9, the value of 20 − b is 12.",
+            "correct": 1,
+            "explanation": "20 − 9 = 11, 12 නොවේ.",
+            "explanationEn": "20 − 9 = 11, not 12.",
+            "learningOutcome": "Substitute into an algebraic expression"
+        },
+        {
+            "key": "g6-ch19-q13",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "x = 25 වන විට x + 17 − 10 හි අගය කීයද?",
+            "promptEn": "Find the value of x + 17 − 10 when x = 25.",
+            "answer": "32",
+            "explanation": "25 + 17 − 10 = 42 − 10 = 32.",
+            "explanationEn": "25 + 17 − 10 = 42 − 10 = 32.",
+            "learningOutcome": "Substitute into an algebraic expression"
+        },
+        {
+            "key": "g6-ch19-q14",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "බසයක මගීන් b ගණනක් සිටියහ. නැවතුමකදී මගීන් 4 ක් බැස 7 ක් නැගුණි. දැන් බසයේ සිටින මගීන් ගණන කුමක්ද?",
+            "promptEn": "A bus had b passengers. At a stop 4 got off and 7 got on. How many passengers are on the bus now?",
+            "options": [
+                "b − 4 + 7",
+                "b + 4 − 7",
+                "b − 11",
+                "b + 11"
+            ],
+            "optionsEn": [
+                "b − 4 + 7",
+                "b + 4 − 7",
+                "b − 11",
+                "b + 11"
+            ],
+            "correct": 0,
+            "explanation": "4 ක් බසින නිසා අඩු කර, 7 ක් නගින නිසා එකතු කරයි: b − 4 + 7.",
+            "explanationEn": "Subtract the 4 who got off and add the 7 who got on: b − 4 + 7.",
+            "learningOutcome": "Construct algebraic expressions"
+        },
+        {
+            "key": "g6-ch19-q15",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "b = 30 වන විට b − 4 + 7 හි අගය කීයද?",
+            "promptEn": "Find the value of b − 4 + 7 when b = 30.",
+            "answer": "33",
+            "explanation": "30 − 4 + 7 = 26 + 7 = 33.",
+            "explanationEn": "30 − 4 + 7 = 26 + 7 = 33.",
+            "learningOutcome": "Substitute into an algebraic expression"
+        },
+        {
+            "key": "g6-ch19-g001",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4x + 4x",
+            "promptEn": "Simplify 4x + 4x",
+            "options": [
+                "8x",
+                "16x",
+                "44x",
+                "8x²"
+            ],
+            "optionsEn": [
+                "8x",
+                "16x",
+                "44x",
+                "8x²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8x",
+            "explanationEn": "Correct answer: 8x",
+            "learningOutcome": "Constructing Algebraic Expressions and Substitution: practice (algebra)"
+        },
+        {
+            "key": "g6-ch19-g002",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5(x + 12)",
+            "promptEn": "Expand 5(x + 12)",
+            "options": [
+                "5x + 12",
+                "x + 60",
+                "17x",
+                "5x + 60"
+            ],
+            "optionsEn": [
+                "5x + 12",
+                "x + 60",
+                "17x",
+                "5x + 60"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5x + 60",
+            "explanationEn": "Correct answer: 5x + 60",
+            "learningOutcome": "Constructing Algebraic Expressions and Substitution: practice (algebra)"
+        },
+        {
+            "key": "g6-ch19-g003",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6(x + 6)",
+            "promptEn": "Expand 6(x + 6)",
+            "options": [
+                "6x + 36",
+                "6x + 6",
+                "x + 36",
+                "12x"
+            ],
+            "optionsEn": [
+                "6x + 36",
+                "6x + 6",
+                "x + 36",
+                "12x"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 6x + 36",
+            "explanationEn": "Correct answer: 6x + 36",
+            "learningOutcome": "Constructing Algebraic Expressions and Substitution: practice (algebra)"
+        },
+        {
+            "key": "g6-ch19-g004",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2x + 4x",
+            "promptEn": "Simplify 2x + 4x",
+            "options": [
+                "6x²",
+                "6x",
+                "8x",
+                "24x"
+            ],
+            "optionsEn": [
+                "6x²",
+                "6x",
+                "8x",
+                "24x"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6x",
+            "explanationEn": "Correct answer: 6x",
+            "learningOutcome": "Constructing Algebraic Expressions and Substitution: practice (algebra)"
+        },
+        {
+            "key": "g6-ch19-g005",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4(x + 2)",
+            "promptEn": "Expand 4(x + 2)",
+            "options": [
+                "4x + 2",
+                "x + 8",
+                "6x",
+                "4x + 8"
+            ],
+            "optionsEn": [
+                "4x + 2",
+                "x + 8",
+                "6x",
+                "4x + 8"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4x + 8",
+            "explanationEn": "Correct answer: 4x + 8",
+            "learningOutcome": "Constructing Algebraic Expressions and Substitution: practice (algebra)"
+        },
+        {
+            "key": "g6-ch19-g006",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7(x + 5)",
+            "promptEn": "Expand 7(x + 5)",
+            "options": [
+                "12x",
+                "7x + 35",
+                "x + 35",
+                "7x + 5"
+            ],
+            "optionsEn": [
+                "12x",
+                "7x + 35",
+                "x + 35",
+                "7x + 5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 7x + 35",
+            "explanationEn": "Correct answer: 7x + 35",
+            "learningOutcome": "Constructing Algebraic Expressions and Substitution: practice (algebra)"
+        },
+        {
+            "key": "g6-ch19-g007",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3(x + 9)",
+            "promptEn": "Expand 3(x + 9)",
+            "options": [
+                "12x",
+                "x + 27",
+                "3x + 9",
+                "3x + 27"
+            ],
+            "optionsEn": [
+                "12x",
+                "x + 27",
+                "3x + 9",
+                "3x + 27"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3x + 27",
+            "explanationEn": "Correct answer: 3x + 27",
+            "learningOutcome": "Constructing Algebraic Expressions and Substitution: practice (algebra)"
+        },
+        {
+            "key": "g6-ch19-g008",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3(x + 1)",
+            "promptEn": "Expand 3(x + 1)",
+            "options": [
+                "4x",
+                "3x + 1",
+                "x + 3",
+                "3x + 3"
+            ],
+            "optionsEn": [
+                "4x",
+                "3x + 1",
+                "x + 3",
+                "3x + 3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3x + 3",
+            "explanationEn": "Correct answer: 3x + 3",
+            "learningOutcome": "Constructing Algebraic Expressions and Substitution: practice (algebra)"
+        },
+        {
+            "key": "g6-ch19-g009",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x = 2 නම් 2x + 12",
+            "promptEn": "If x = 2, 2x + 12 = ?",
+            "options": [
+                "16",
+                "14",
+                "19",
+                "17"
+            ],
+            "optionsEn": [
+                "16",
+                "14",
+                "19",
+                "17"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 16",
+            "explanationEn": "Correct answer: 16",
+            "learningOutcome": "Constructing Algebraic Expressions and Substitution: practice (algebra)"
+        }
+    ]
 }

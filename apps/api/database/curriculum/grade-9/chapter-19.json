@@ -1,229 +1,529 @@
 {
- "number": 19,
- "part": 2,
- "title": "පයිතගරස් සම්බන්ධය",
- "titleEn": "Pythagoras Relation",
- "outcomes": [
-  "ඍජුකෝණී ත්‍රිකෝණයක් ඇසුරෙන් පයිතගරස් සම්බන්ධය ගොඩනැගීම",
-  "පයිතගරස් සම්බන්ධය ආශ්‍රිත ගැටලු විසඳීම"
- ],
- "outcomesEn": [
-  "Develop the Pythagorean relation using a right-angled triangle",
-  "Solve problems on the Pythagorean relation"
- ],
- "questions": [
-  {
-   "key": "g9-ch19-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "ඍජුකෝණී ත්‍රිකෝණයක කර්ණය c හා අනෙක් පාද a, b නම් පයිතගරස් සම්බන්ධය කුමක්ද?",
-   "promptEn": "In a right-angled triangle with hypotenuse c and other sides a and b, what is the Pythagorean relation?",
-   "options": [
-    "a² + b² = c²",
-    "a + b = c",
-    "a² − b² = c²",
-    "a² + c² = b²"
-   ],
-   "optionsEn": [
-    "a² + b² = c²",
-    "a + b = c",
-    "a² − b² = c²",
-    "a² + c² = b²"
-   ],
-   "correct": 0,
-   "explanation": "කර්ණයේ වර්ගය අනෙක් පාද දෙකේ වර්ගවල එකතුවට සමාන වේ.",
-   "explanationEn": "The square on the hypotenuse equals the sum of the squares on the other sides.",
-   "learningOutcome": "Develop the Pythagorean relation"
-  },
-  {
-   "key": "g9-ch19-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "ඍජු කෝණය අඩංගු පාද 3 cm හා 4 cm නම් කර්ණය කීයද? (cm)",
-   "promptEn": "The sides around the right angle are 3 cm and 4 cm. Find the hypotenuse. (cm)",
-   "answer": "5",
-   "explanation": "9 + 16 = 25, √25 = 5.",
-   "explanationEn": "9 + 16 = 25 and √25 = 5.",
-   "learningOutcome": "Solve problems on the Pythagorean relation"
-  },
-  {
-   "key": "g9-ch19-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ඍජු කෝණය අඩංගු පාද 6 cm හා 8 cm නම් කර්ණය කීයද? (cm)",
-   "promptEn": "The sides around the right angle are 6 cm and 8 cm. Find the hypotenuse. (cm)",
-   "answer": "10",
-   "explanation": "36 + 64 = 100, √100 = 10.",
-   "explanationEn": "36 + 64 = 100 and √100 = 10.",
-   "learningOutcome": "Solve problems on the Pythagorean relation"
-  },
-  {
-   "key": "g9-ch19-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ඍජු කෝණය අඩංගු පාද 5 cm හා 12 cm නම් කර්ණය කීයද? (cm)",
-   "promptEn": "The sides around the right angle are 5 cm and 12 cm. Find the hypotenuse. (cm)",
-   "answer": "13",
-   "explanation": "25 + 144 = 169, √169 = 13.",
-   "explanationEn": "25 + 144 = 169 and √169 = 13.",
-   "learningOutcome": "Solve problems on the Pythagorean relation"
-  },
-  {
-   "key": "g9-ch19-q05",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ඍජුකෝණී ත්‍රිකෝණයක කර්ණය 17 cm හා එක් පාදයක් 8 cm නම් අනෙක් පාදය කීයද? (cm)",
-   "promptEn": "A right-angled triangle has hypotenuse 17 cm and one side 8 cm. Find the other side. (cm)",
-   "answer": "15",
-   "explanation": "289 − 64 = 225, √225 = 15.",
-   "explanationEn": "289 − 64 = 225 and √225 = 15.",
-   "learningOutcome": "Solve problems on the Pythagorean relation"
-  },
-  {
-   "key": "g9-ch19-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "13 m දිග ඉණිමඟක් බිත්තියකට හේත්තු කර ඇති අතර එහි පාමුල බිත්තියේ සිට 5 m දුරින් ඇත. ඉණිමඟ බිත්තිය ස්පර්ශ කරන උස කීයද? (m)",
-   "promptEn": "A 13 m ladder leans on a wall with its foot 5 m from the wall. How high up the wall does it reach? (m)",
-   "answer": "12",
-   "explanation": "169 − 25 = 144, √144 = 12.",
-   "explanationEn": "169 − 25 = 144 and √144 = 12.",
-   "learningOutcome": "Solve problems on the Pythagorean relation"
-  },
-  {
-   "key": "g9-ch19-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "8 m × 6 m ඍජුකෝණාස්‍රාකාර පිටියක විකර්ණයේ දිග කීයද? (m)",
-   "promptEn": "How long is the diagonal of an 8 m × 6 m rectangular ground? (m)",
-   "answer": "10",
-   "explanation": "64 + 36 = 100, √100 = 10.",
-   "explanationEn": "64 + 36 = 100 and √100 = 10.",
-   "learningOutcome": "Solve problems on the Pythagorean relation"
-  },
-  {
-   "key": "g9-ch19-q08",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ඍජුකෝණී ත්‍රිකෝණයක කර්ණය කුමන පාදයද?",
-   "promptEn": "Which side of a right-angled triangle is the hypotenuse?",
-   "options": [
-    "ඍජු කෝණයට ප්‍රතිවිරුද්ධ දිගම පාදය",
-    "කෙටිම පාදය",
-    "පාදම",
-    "ඍජු කෝණයට යාබද පාදයක්"
-   ],
-   "optionsEn": [
-    "The longest side, opposite the right angle",
-    "The shortest side",
-    "The base",
-    "A side next to the right angle"
-   ],
-   "correct": 0,
-   "explanation": "කර්ණය ඍජු කෝණයට ප්‍රතිවිරුද්ධව ඇති දිගම පාදයයි.",
-   "explanationEn": "The hypotenuse is the longest side, opposite the right angle.",
-   "learningOutcome": "Develop the Pythagorean relation"
-  },
-  {
-   "key": "g9-ch19-q09",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "6, 8, 10 යනු පයිතගරස් ත්‍රිත්වයකි.",
-   "promptEn": "6, 8, 10 is a Pythagorean triple.",
-   "correct": 0,
-   "explanation": "36 + 64 = 100.",
-   "explanationEn": "36 + 64 = 100.",
-   "learningOutcome": "Solve problems on the Pythagorean relation"
-  },
-  {
-   "key": "g9-ch19-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "පාද 4 cm, 5 cm හා 6 cm වන ත්‍රිකෝණය ඍජුකෝණී ත්‍රිකෝණයකි.",
-   "promptEn": "A triangle with sides 4 cm, 5 cm and 6 cm is right-angled.",
-   "correct": 1,
-   "explanation": "16 + 25 = 41 ≠ 36.",
-   "explanationEn": "16 + 25 = 41, not 36.",
-   "learningOutcome": "Solve problems on the Pythagorean relation"
-  },
-  {
-   "key": "g9-ch19-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පහත දැක්වෙන ඒවා අතරින් ඍජුකෝණී ත්‍රිකෝණයක පාද විය හැක්කේ කුමක්ද?",
-   "promptEn": "Which set could be the sides of a right-angled triangle?",
-   "options": [
-    "9, 12, 15",
-    "4, 6, 8",
-    "5, 6, 7",
-    "2, 3, 4"
-   ],
-   "optionsEn": [
-    "9, 12, 15",
-    "4, 6, 8",
-    "5, 6, 7",
-    "2, 3, 4"
-   ],
-   "correct": 0,
-   "explanation": "81 + 144 = 225 = 15².",
-   "explanationEn": "81 + 144 = 225 = 15².",
-   "learningOutcome": "Solve problems on the Pythagorean relation"
-  },
-  {
-   "key": "g9-ch19-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "සමචතුරස්‍රයක පාදය 1 cm නම් විකර්ණයේ දිග කුමක්ද?",
-   "promptEn": "A square has 1 cm sides. How long is its diagonal?",
-   "options": [
-    "√2 cm",
-    "2 cm",
-    "1 cm",
-    "√3 cm"
-   ],
-   "optionsEn": [
-    "√2 cm",
-    "2 cm",
-    "1 cm",
-    "√3 cm"
-   ],
-   "correct": 0,
-   "explanation": "1² + 1² = 2, විකර්ණය √2 cm.",
-   "explanationEn": "1² + 1² = 2, so the diagonal is √2 cm.",
-   "learningOutcome": "Solve problems on the Pythagorean relation"
-  },
-  {
-   "key": "g9-ch19-q13",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "ඍජුකෝණී ත්‍රිකෝණයක කර්ණයේ වර්ගය අනෙක් පාද දෙකේ වර්ගවල අන්තරයට සමාන වේ.",
-   "promptEn": "In a right-angled triangle, the square on the hypotenuse equals the difference of the squares on the other sides.",
-   "correct": 1,
-   "explanation": "එය වර්ගවල එකතුවට සමාන වේ.",
-   "explanationEn": "It equals the sum of the squares.",
-   "learningOutcome": "Develop the Pythagorean relation"
-  },
-  {
-   "key": "g9-ch19-q14",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ඍජු කෝණය අඩංගු පාද 9 cm හා 12 cm නම් කර්ණය කීයද? (cm)",
-   "promptEn": "The sides around the right angle are 9 cm and 12 cm. Find the hypotenuse. (cm)",
-   "answer": "15",
-   "explanation": "81 + 144 = 225, √225 = 15.",
-   "explanationEn": "81 + 144 = 225 and √225 = 15.",
-   "learningOutcome": "Solve problems on the Pythagorean relation"
-  },
-  {
-   "key": "g9-ch19-q15",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ඍජුකෝණී ත්‍රිකෝණයක කර්ණය 25 cm හා එක් පාදයක් 7 cm නම් අනෙක් පාදය කීයද? (cm)",
-   "promptEn": "A right-angled triangle has hypotenuse 25 cm and one side 7 cm. Find the other side. (cm)",
-   "answer": "24",
-   "explanation": "625 − 49 = 576, √576 = 24.",
-   "explanationEn": "625 − 49 = 576 and √576 = 24.",
-   "learningOutcome": "Solve problems on the Pythagorean relation"
-  }
- ]
+    "number": 19,
+    "part": 2,
+    "title": "පයිතගරස් සම්බන්ධය",
+    "titleEn": "Pythagoras Relation",
+    "outcomes": [
+        "ඍජුකෝණී ත්‍රිකෝණයක් ඇසුරෙන් පයිතගරස් සම්බන්ධය ගොඩනැගීම",
+        "පයිතගරස් සම්බන්ධය ආශ්‍රිත ගැටලු විසඳීම"
+    ],
+    "outcomesEn": [
+        "Develop the Pythagorean relation using a right-angled triangle",
+        "Solve problems on the Pythagorean relation"
+    ],
+    "questions": [
+        {
+            "key": "g9-ch19-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "ඍජුකෝණී ත්‍රිකෝණයක කර්ණය c හා අනෙක් පාද a, b නම් පයිතගරස් සම්බන්ධය කුමක්ද?",
+            "promptEn": "In a right-angled triangle with hypotenuse c and other sides a and b, what is the Pythagorean relation?",
+            "options": [
+                "a² + b² = c²",
+                "a + b = c",
+                "a² − b² = c²",
+                "a² + c² = b²"
+            ],
+            "optionsEn": [
+                "a² + b² = c²",
+                "a + b = c",
+                "a² − b² = c²",
+                "a² + c² = b²"
+            ],
+            "correct": 0,
+            "explanation": "කර්ණයේ වර්ගය අනෙක් පාද දෙකේ වර්ගවල එකතුවට සමාන වේ.",
+            "explanationEn": "The square on the hypotenuse equals the sum of the squares on the other sides.",
+            "learningOutcome": "Develop the Pythagorean relation"
+        },
+        {
+            "key": "g9-ch19-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "ඍජු කෝණය අඩංගු පාද 3 cm හා 4 cm නම් කර්ණය කීයද? (cm)",
+            "promptEn": "The sides around the right angle are 3 cm and 4 cm. Find the hypotenuse. (cm)",
+            "answer": "5",
+            "explanation": "9 + 16 = 25, √25 = 5.",
+            "explanationEn": "9 + 16 = 25 and √25 = 5.",
+            "learningOutcome": "Solve problems on the Pythagorean relation"
+        },
+        {
+            "key": "g9-ch19-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ඍජු කෝණය අඩංගු පාද 6 cm හා 8 cm නම් කර්ණය කීයද? (cm)",
+            "promptEn": "The sides around the right angle are 6 cm and 8 cm. Find the hypotenuse. (cm)",
+            "answer": "10",
+            "explanation": "36 + 64 = 100, √100 = 10.",
+            "explanationEn": "36 + 64 = 100 and √100 = 10.",
+            "learningOutcome": "Solve problems on the Pythagorean relation"
+        },
+        {
+            "key": "g9-ch19-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ඍජු කෝණය අඩංගු පාද 5 cm හා 12 cm නම් කර්ණය කීයද? (cm)",
+            "promptEn": "The sides around the right angle are 5 cm and 12 cm. Find the hypotenuse. (cm)",
+            "answer": "13",
+            "explanation": "25 + 144 = 169, √169 = 13.",
+            "explanationEn": "25 + 144 = 169 and √169 = 13.",
+            "learningOutcome": "Solve problems on the Pythagorean relation"
+        },
+        {
+            "key": "g9-ch19-q05",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ඍජුකෝණී ත්‍රිකෝණයක කර්ණය 17 cm හා එක් පාදයක් 8 cm නම් අනෙක් පාදය කීයද? (cm)",
+            "promptEn": "A right-angled triangle has hypotenuse 17 cm and one side 8 cm. Find the other side. (cm)",
+            "answer": "15",
+            "explanation": "289 − 64 = 225, √225 = 15.",
+            "explanationEn": "289 − 64 = 225 and √225 = 15.",
+            "learningOutcome": "Solve problems on the Pythagorean relation"
+        },
+        {
+            "key": "g9-ch19-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "13 m දිග ඉණිමඟක් බිත්තියකට හේත්තු කර ඇති අතර එහි පාමුල බිත්තියේ සිට 5 m දුරින් ඇත. ඉණිමඟ බිත්තිය ස්පර්ශ කරන උස කීයද? (m)",
+            "promptEn": "A 13 m ladder leans on a wall with its foot 5 m from the wall. How high up the wall does it reach? (m)",
+            "answer": "12",
+            "explanation": "169 − 25 = 144, √144 = 12.",
+            "explanationEn": "169 − 25 = 144 and √144 = 12.",
+            "learningOutcome": "Solve problems on the Pythagorean relation"
+        },
+        {
+            "key": "g9-ch19-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "8 m × 6 m ඍජුකෝණාස්‍රාකාර පිටියක විකර්ණයේ දිග කීයද? (m)",
+            "promptEn": "How long is the diagonal of an 8 m × 6 m rectangular ground? (m)",
+            "answer": "10",
+            "explanation": "64 + 36 = 100, √100 = 10.",
+            "explanationEn": "64 + 36 = 100 and √100 = 10.",
+            "learningOutcome": "Solve problems on the Pythagorean relation"
+        },
+        {
+            "key": "g9-ch19-q08",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඍජුකෝණී ත්‍රිකෝණයක කර්ණය කුමන පාදයද?",
+            "promptEn": "Which side of a right-angled triangle is the hypotenuse?",
+            "options": [
+                "ඍජු කෝණයට ප්‍රතිවිරුද්ධ දිගම පාදය",
+                "කෙටිම පාදය",
+                "පාදම",
+                "ඍජු කෝණයට යාබද පාදයක්"
+            ],
+            "optionsEn": [
+                "The longest side, opposite the right angle",
+                "The shortest side",
+                "The base",
+                "A side next to the right angle"
+            ],
+            "correct": 0,
+            "explanation": "කර්ණය ඍජු කෝණයට ප්‍රතිවිරුද්ධව ඇති දිගම පාදයයි.",
+            "explanationEn": "The hypotenuse is the longest side, opposite the right angle.",
+            "learningOutcome": "Develop the Pythagorean relation"
+        },
+        {
+            "key": "g9-ch19-q09",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "6, 8, 10 යනු පයිතගරස් ත්‍රිත්වයකි.",
+            "promptEn": "6, 8, 10 is a Pythagorean triple.",
+            "correct": 0,
+            "explanation": "36 + 64 = 100.",
+            "explanationEn": "36 + 64 = 100.",
+            "learningOutcome": "Solve problems on the Pythagorean relation"
+        },
+        {
+            "key": "g9-ch19-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "පාද 4 cm, 5 cm හා 6 cm වන ත්‍රිකෝණය ඍජුකෝණී ත්‍රිකෝණයකි.",
+            "promptEn": "A triangle with sides 4 cm, 5 cm and 6 cm is right-angled.",
+            "correct": 1,
+            "explanation": "16 + 25 = 41 ≠ 36.",
+            "explanationEn": "16 + 25 = 41, not 36.",
+            "learningOutcome": "Solve problems on the Pythagorean relation"
+        },
+        {
+            "key": "g9-ch19-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පහත දැක්වෙන ඒවා අතරින් ඍජුකෝණී ත්‍රිකෝණයක පාද විය හැක්කේ කුමක්ද?",
+            "promptEn": "Which set could be the sides of a right-angled triangle?",
+            "options": [
+                "9, 12, 15",
+                "4, 6, 8",
+                "5, 6, 7",
+                "2, 3, 4"
+            ],
+            "optionsEn": [
+                "9, 12, 15",
+                "4, 6, 8",
+                "5, 6, 7",
+                "2, 3, 4"
+            ],
+            "correct": 0,
+            "explanation": "81 + 144 = 225 = 15².",
+            "explanationEn": "81 + 144 = 225 = 15².",
+            "learningOutcome": "Solve problems on the Pythagorean relation"
+        },
+        {
+            "key": "g9-ch19-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "සමචතුරස්‍රයක පාදය 1 cm නම් විකර්ණයේ දිග කුමක්ද?",
+            "promptEn": "A square has 1 cm sides. How long is its diagonal?",
+            "options": [
+                "√2 cm",
+                "2 cm",
+                "1 cm",
+                "√3 cm"
+            ],
+            "optionsEn": [
+                "√2 cm",
+                "2 cm",
+                "1 cm",
+                "√3 cm"
+            ],
+            "correct": 0,
+            "explanation": "1² + 1² = 2, විකර්ණය √2 cm.",
+            "explanationEn": "1² + 1² = 2, so the diagonal is √2 cm.",
+            "learningOutcome": "Solve problems on the Pythagorean relation"
+        },
+        {
+            "key": "g9-ch19-q13",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "ඍජුකෝණී ත්‍රිකෝණයක කර්ණයේ වර්ගය අනෙක් පාද දෙකේ වර්ගවල අන්තරයට සමාන වේ.",
+            "promptEn": "In a right-angled triangle, the square on the hypotenuse equals the difference of the squares on the other sides.",
+            "correct": 1,
+            "explanation": "එය වර්ගවල එකතුවට සමාන වේ.",
+            "explanationEn": "It equals the sum of the squares.",
+            "learningOutcome": "Develop the Pythagorean relation"
+        },
+        {
+            "key": "g9-ch19-q14",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ඍජු කෝණය අඩංගු පාද 9 cm හා 12 cm නම් කර්ණය කීයද? (cm)",
+            "promptEn": "The sides around the right angle are 9 cm and 12 cm. Find the hypotenuse. (cm)",
+            "answer": "15",
+            "explanation": "81 + 144 = 225, √225 = 15.",
+            "explanationEn": "81 + 144 = 225 and √225 = 15.",
+            "learningOutcome": "Solve problems on the Pythagorean relation"
+        },
+        {
+            "key": "g9-ch19-q15",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ඍජුකෝණී ත්‍රිකෝණයක කර්ණය 25 cm හා එක් පාදයක් 7 cm නම් අනෙක් පාදය කීයද? (cm)",
+            "promptEn": "A right-angled triangle has hypotenuse 25 cm and one side 7 cm. Find the other side. (cm)",
+            "answer": "24",
+            "explanation": "625 − 49 = 576, √576 = 24.",
+            "explanationEn": "625 − 49 = 576 and √576 = 24.",
+            "learningOutcome": "Solve problems on the Pythagorean relation"
+        },
+        {
+            "key": "g9-ch19-g001",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කර්ණය 17, පාදයක් 8. අනෙක් පාදය?",
+            "promptEn": "Hypotenuse 17, one leg 8. Other leg?",
+            "options": [
+                "18",
+                "16",
+                "15",
+                "13"
+            ],
+            "optionsEn": [
+                "18",
+                "16",
+                "15",
+                "13"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 15",
+            "explanationEn": "Correct answer: 15",
+            "learningOutcome": "Pythagoras Relation: practice (pythagoras)"
+        },
+        {
+            "key": "g9-ch19-g002",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කර්ණය 5, පාදයක් 3. අනෙක් පාදය?",
+            "promptEn": "Hypotenuse 5, one leg 3. Other leg?",
+            "options": [
+                "5",
+                "2",
+                "7",
+                "4"
+            ],
+            "optionsEn": [
+                "5",
+                "2",
+                "7",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Pythagoras Relation: practice (pythagoras)"
+        },
+        {
+            "key": "g9-ch19-g003",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සෘජුකෝණී ත්‍රිකෝණය: 7, 24. කර්ණය?",
+            "promptEn": "Right triangle with legs 7 and 24. Hypotenuse?",
+            "options": [
+                "35",
+                "23",
+                "25",
+                "26"
+            ],
+            "optionsEn": [
+                "35",
+                "23",
+                "25",
+                "26"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 25",
+            "explanationEn": "Correct answer: 25",
+            "learningOutcome": "Pythagoras Relation: practice (pythagoras)"
+        },
+        {
+            "key": "g9-ch19-g004",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සෘජුකෝණී ත්‍රිකෝණය: 3, 4. කර්ණය?",
+            "promptEn": "Right triangle with legs 3 and 4. Hypotenuse?",
+            "options": [
+                "5",
+                "6",
+                "3",
+                "8"
+            ],
+            "optionsEn": [
+                "5",
+                "6",
+                "3",
+                "8"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Pythagoras Relation: practice (pythagoras)"
+        },
+        {
+            "key": "g9-ch19-g005",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කර්ණය 15, පාදයක් 9. අනෙක් පාදය?",
+            "promptEn": "Hypotenuse 15, one leg 9. Other leg?",
+            "options": [
+                "15",
+                "10",
+                "12",
+                "13"
+            ],
+            "optionsEn": [
+                "15",
+                "10",
+                "12",
+                "13"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Pythagoras Relation: practice (pythagoras)"
+        },
+        {
+            "key": "g9-ch19-g006",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සෘජුකෝණී ත්‍රිකෝණය: 9, 12. කර්ණය?",
+            "promptEn": "Right triangle with legs 9 and 12. Hypotenuse?",
+            "options": [
+                "18",
+                "13",
+                "16",
+                "15"
+            ],
+            "optionsEn": [
+                "18",
+                "13",
+                "16",
+                "15"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 15",
+            "explanationEn": "Correct answer: 15",
+            "learningOutcome": "Pythagoras Relation: practice (pythagoras)"
+        },
+        {
+            "key": "g9-ch19-g007",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කර්ණය 13, පාදයක් 5. අනෙක් පාදය?",
+            "promptEn": "Hypotenuse 13, one leg 5. Other leg?",
+            "options": [
+                "10",
+                "13",
+                "12",
+                "15"
+            ],
+            "optionsEn": [
+                "10",
+                "13",
+                "12",
+                "15"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Pythagoras Relation: practice (pythagoras)"
+        },
+        {
+            "key": "g9-ch19-g008",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කර්ණය 25, පාදයක් 7. අනෙක් පාදය?",
+            "promptEn": "Hypotenuse 25, one leg 7. Other leg?",
+            "options": [
+                "24",
+                "22",
+                "25",
+                "34"
+            ],
+            "optionsEn": [
+                "24",
+                "22",
+                "25",
+                "34"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 24",
+            "explanationEn": "Correct answer: 24",
+            "learningOutcome": "Pythagoras Relation: practice (pythagoras)"
+        },
+        {
+            "key": "g9-ch19-g009",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සෘජුකෝණී ත්‍රිකෝණය: 8, 15. කර්ණය?",
+            "promptEn": "Right triangle with legs 8 and 15. Hypotenuse?",
+            "options": [
+                "17",
+                "15",
+                "20",
+                "18"
+            ],
+            "optionsEn": [
+                "17",
+                "15",
+                "20",
+                "18"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 17",
+            "explanationEn": "Correct answer: 17",
+            "learningOutcome": "Pythagoras Relation: practice (pythagoras)"
+        },
+        {
+            "key": "g9-ch19-g010",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කර්ණය 10, පාදයක් 6. අනෙක් පාදය?",
+            "promptEn": "Hypotenuse 10, one leg 6. Other leg?",
+            "options": [
+                "9",
+                "6",
+                "11",
+                "8"
+            ],
+            "optionsEn": [
+                "9",
+                "6",
+                "11",
+                "8"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Pythagoras Relation: practice (pythagoras)"
+        },
+        {
+            "key": "g9-ch19-g011",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සෘජුකෝණී ත්‍රිකෝණය: 6, 8. කර්ණය?",
+            "promptEn": "Right triangle with legs 6 and 8. Hypotenuse?",
+            "options": [
+                "11",
+                "13",
+                "10",
+                "8"
+            ],
+            "optionsEn": [
+                "11",
+                "13",
+                "10",
+                "8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Pythagoras Relation: practice (pythagoras)"
+        },
+        {
+            "key": "g9-ch19-g012",
+            "generated": true,
+            "topic": "pythagoras",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සෘජුකෝණී ත්‍රිකෝණය: 5, 12. කර්ණය?",
+            "promptEn": "Right triangle with legs 5 and 12. Hypotenuse?",
+            "options": [
+                "16",
+                "13",
+                "11",
+                "14"
+            ],
+            "optionsEn": [
+                "16",
+                "13",
+                "11",
+                "14"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 13",
+            "explanationEn": "Correct answer: 13",
+            "learningOutcome": "Pythagoras Relation: practice (pythagoras)"
+        }
+    ]
 }

@@ -1,269 +1,1094 @@
 {
- "number": 21,
- "part": 2,
- "title": "අනුපාත",
- "titleEn": "Ratio",
- "outcomes": [
-  "රාශි දෙකක අනුපාතය පිළිබඳ සංකල්පය අවබෝධ කර ගැනීම",
-  "දී ඇති අනුපාතයකට තුල්‍ය අනුපාත ලිවීම",
-  "අනුපාතයක් සරලම ආකාරයෙන් ලිවීම",
-  "අනුපාත හා අනුපාතික අතර වෙනස අවබෝධ කර ගැනීම"
- ],
- "outcomesEn": [
-  "Understand the concept of a ratio of two quantities",
-  "Write ratios equivalent to a given ratio",
-  "Write a ratio in its simplest form",
-  "Understand the difference between ratio and rate"
- ],
- "questions": [
-  {
-   "key": "g6-ch21-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පන්තියක පිරිමි ළමයින් 12 ක් ද ගැහැනු ළමයින් 15 ක් ද සිටී. පිරිමි ළමයින් ගණන හා ගැහැනු ළමයින් ගණන අතර අනුපාතය කුමක්ද?",
-   "promptEn": "A class has 12 boys and 15 girls. What is the ratio of boys to girls?",
-   "options": [
-    "12 : 15",
-    "15 : 12",
-    "12 : 27",
-    "27 : 12"
-   ],
-   "optionsEn": [
-    "12 : 15",
-    "15 : 12",
-    "12 : 27",
-    "27 : 12"
-   ],
-   "correct": 0,
-   "explanation": "පිරිමි : ගැහැනු = 12 : 15 (සරලම ආකාරය 4 : 5).",
-   "explanationEn": "Boys : girls = 12 : 15 (simplest form 4 : 5).",
-   "learningOutcome": "Understand the concept of a ratio"
-  },
-  {
-   "key": "g6-ch21-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "6 : 8 අනුපාතය සරලම ආකාරයෙන් ලියූ විට කුමක්ද?",
-   "promptEn": "Write 6 : 8 in its simplest form.",
-   "options": [
-    "3 : 4",
-    "6 : 8",
-    "2 : 3",
-    "4 : 3"
-   ],
-   "optionsEn": [
-    "3 : 4",
-    "6 : 8",
-    "2 : 3",
-    "4 : 3"
-   ],
-   "correct": 0,
-   "explanation": "පද දෙකම 2 න් බෙදූ විට 3 : 4.",
-   "explanationEn": "Dividing both terms by 2 gives 3 : 4.",
-   "learningOutcome": "Write a ratio in its simplest form"
-  },
-  {
-   "key": "g6-ch21-q03",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "10 : 15 අනුපාතය සරලම ආකාරයෙන් ලියූ විට කුමක්ද?",
-   "promptEn": "Write 10 : 15 in its simplest form.",
-   "options": [
-    "2 : 3",
-    "3 : 2",
-    "5 : 3",
-    "1 : 5"
-   ],
-   "optionsEn": [
-    "2 : 3",
-    "3 : 2",
-    "5 : 3",
-    "1 : 5"
-   ],
-   "correct": 0,
-   "explanation": "පද දෙකම 5 න් බෙදූ විට 2 : 3.",
-   "explanationEn": "Dividing both terms by 5 gives 2 : 3.",
-   "learningOutcome": "Write a ratio in its simplest form"
-  },
-  {
-   "key": "g6-ch21-q04",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "2 : 5 ට තුල්‍ය අනුපාතය කුමක්ද?",
-   "promptEn": "Which ratio is equivalent to 2 : 5?",
-   "options": [
-    "4 : 10",
-    "5 : 2",
-    "4 : 5",
-    "2 : 10"
-   ],
-   "optionsEn": [
-    "4 : 10",
-    "5 : 2",
-    "4 : 5",
-    "2 : 10"
-   ],
-   "correct": 0,
-   "explanation": "පද දෙකම 2 න් ගුණ කළ විට 4 : 10.",
-   "explanationEn": "Multiplying both terms by 2 gives 4 : 10.",
-   "learningOutcome": "Write equivalent ratios"
-  },
-  {
-   "key": "g6-ch21-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "3 : 4 = 9 : ?. හිස් තැනට සුදුසු සංඛ්‍යාව කුමක්ද?",
-   "promptEn": "3 : 4 = 9 : ?. Which number goes in the blank?",
-   "answer": "12",
-   "explanation": "3 × 3 = 9 නිසා 4 ද 3 න් ගුණ කරයි: 4 × 3 = 12.",
-   "explanationEn": "3 × 3 = 9, so multiply 4 by 3 too: 4 × 3 = 12.",
-   "learningOutcome": "Write equivalent ratios"
-  },
-  {
-   "key": "g6-ch21-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "5 : 2 = ? : 8. හිස් තැනට සුදුසු සංඛ්‍යාව කුමක්ද?",
-   "promptEn": "5 : 2 = ? : 8. Which number goes in the blank?",
-   "answer": "20",
-   "explanation": "2 × 4 = 8 නිසා 5 ද 4 න් ගුණ කරයි: 5 × 4 = 20.",
-   "explanationEn": "2 × 4 = 8, so multiply 5 by 4 too: 5 × 4 = 20.",
-   "learningOutcome": "Write equivalent ratios"
-  },
-  {
-   "key": "g6-ch21-q07",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "1 : 2 හා 2 : 1 එක ම අනුපාතයකි.",
-   "promptEn": "1 : 2 and 2 : 1 are the same ratio.",
-   "correct": 1,
-   "explanation": "අනුපාතයක පද පිළිවෙළ වැදගත්ය. 1 : 2 හා 2 : 1 වෙනස් අනුපාත ය.",
-   "explanationEn": "The order of terms in a ratio matters. 1 : 2 and 2 : 1 are different ratios.",
-   "learningOutcome": "Understand the concept of a ratio"
-  },
-  {
-   "key": "g6-ch21-q08",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "8 : 12 හා 2 : 3 තුල්‍ය අනුපාත වේ.",
-   "promptEn": "8 : 12 and 2 : 3 are equivalent ratios.",
-   "correct": 0,
-   "explanation": "8 : 12 හි පද දෙකම 4 න් බෙදූ විට 2 : 3.",
-   "explanationEn": "Dividing both terms of 8 : 12 by 4 gives 2 : 3.",
-   "learningOutcome": "Write equivalent ratios"
-  },
-  {
-   "key": "g6-ch21-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පහත දැක්වෙන ඒවා අතරින් අනුපාතිකයක් (rate) වන්නේ කුමක්ද?",
-   "promptEn": "Which of the following is a rate?",
-   "options": [
-    "ලීටරයකට කිලෝමීටර 12 ක් ධාවනය වන වාහනයක්",
-    "පිරිමි ළමයින් 10 : ගැහැනු ළමයින් 12",
-    "රතු පබළු 3 : නිල් පබළු 5",
-    "තේ හැඳි 2 : සීනි හැඳි 1"
-   ],
-   "optionsEn": [
-    "A vehicle that travels 12 km per litre",
-    "10 boys : 12 girls",
-    "3 red beads : 5 blue beads",
-    "2 spoons of tea : 1 spoon of sugar"
-   ],
-   "correct": 0,
-   "explanation": "අනුපාතිකයක් යනු වෙනස් ඒකකවලින් මනින රාශි දෙකක් (කිලෝමීටර හා ලීටර) අතර සම්බන්ධයයි.",
-   "explanationEn": "A rate relates two quantities measured in different units (kilometres and litres).",
-   "learningOutcome": "Understand the difference between ratio and rate"
-  },
-  {
-   "key": "g6-ch21-q10",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "අනුපාතයක් ලිවිය හැක්කේ කවර අවස්ථාවකද?",
-   "promptEn": "When can two quantities be written as a ratio?",
-   "options": [
-    "රාශි දෙකම එක ම ඒකකයෙන් ප්‍රකාශ කළ හැකි විට",
-    "රාශි දෙක වෙනස් ඒකකවලින් පමණක් ඇති විට",
-    "එක් රාශියක් පමණක් ඇති විට",
-    "රාශි දෙකම 0 වන විට"
-   ],
-   "optionsEn": [
-    "When both quantities can be expressed in the same unit",
-    "Only when they are in different units",
-    "When there is only one quantity",
-    "When both quantities are 0"
-   ],
-   "correct": 0,
-   "explanation": "අනුපාතයක් ලිවීමට රාශි දෙකම එක ම ඒකකයෙන් ප්‍රකාශ කළ යුතුය.",
-   "explanationEn": "To write a ratio, both quantities must be expressed in the same unit.",
-   "learningOutcome": "Understand the concept of a ratio"
-  },
-  {
-   "key": "g6-ch21-q11",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ජූස් හා ජලය 1 : 4 අනුපාතයට මිශ්‍ර කරයි. ජූස් කෝප්ප 2 කට ජලය කෝප්ප කීයක් අවශ්‍යද?",
-   "promptEn": "Juice and water are mixed in the ratio 1 : 4. How many cups of water are needed for 2 cups of juice?",
-   "answer": "8",
-   "explanation": "1 : 4 = 2 : 8. එබැවින් ජලය කෝප්ප 8 කි.",
-   "explanationEn": "1 : 4 = 2 : 8, so 8 cups of water.",
-   "learningOutcome": "Use equivalent ratios"
-  },
-  {
-   "key": "g6-ch21-q12",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "පේර ගෙඩි 10 ක මිල රුපියල් 100 කි. එක් පේර ගෙඩියක මිල කීයද? (රුපියල්වලින්)",
-   "promptEn": "The price of 10 guavas is Rs. 100. What is the price of one guava in rupees?",
-   "answer": "10",
-   "explanation": "100 ÷ 10 = 10. මෙය අනුපාතිකයකි: එක් ගෙඩියකට රුපියල් 10.",
-   "explanationEn": "100 ÷ 10 = 10. This is a rate: Rs. 10 per guava.",
-   "learningOutcome": "Understand rate"
-  },
-  {
-   "key": "g6-ch21-q13",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "400 g : 1 kg අනුපාතය සරලම ආකාරයෙන් ලියූ විට කුමක්ද?",
-   "promptEn": "Write 400 g : 1 kg as a ratio in its simplest form.",
-   "options": [
-    "2 : 5",
-    "400 : 1",
-    "4 : 1",
-    "5 : 2"
-   ],
-   "optionsEn": [
-    "2 : 5",
-    "400 : 1",
-    "4 : 1",
-    "5 : 2"
-   ],
-   "correct": 0,
-   "explanation": "1 kg = 1000 g. 400 : 1000 = 2 : 5 (200 න් බෙදූ විට).",
-   "explanationEn": "1 kg = 1000 g, so 400 : 1000 = 2 : 5 (dividing by 200).",
-   "learningOutcome": "Write a ratio in its simplest form"
-  },
-  {
-   "key": "g6-ch21-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "කිලෝමීටර 40 ක් ගමන් කිරීමට රුපියල් 1600 ක් වැය වේ නම් එය අනුපාතිකයක් ලෙස \"කිලෝමීටරයකට රුපියල් 40\" වේ.",
-   "promptEn": "If travelling 40 km costs Rs. 1600, the rate is \"Rs. 40 per kilometre\".",
-   "correct": 0,
-   "explanation": "1600 ÷ 40 = 40. එබැවින් කිලෝමීටරයකට රුපියල් 40.",
-   "explanationEn": "1600 ÷ 40 = 40, so Rs. 40 per kilometre.",
-   "learningOutcome": "Understand rate"
-  },
-  {
-   "key": "g6-ch21-q15",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "පබළු 3 : 2 අනුපාතයට රතු හා නිල් පබළු ඇත. රතු පබළු 15 ක් නම් නිල් පබළු කීයද?",
-   "promptEn": "Red and blue beads are in the ratio 3 : 2. If there are 15 red beads, how many blue beads are there?",
-   "answer": "10",
-   "explanation": "3 × 5 = 15 නිසා 2 × 5 = 10.",
-   "explanationEn": "3 × 5 = 15, so 2 × 5 = 10.",
-   "learningOutcome": "Use equivalent ratios"
-  }
- ]
+    "number": 21,
+    "part": 2,
+    "title": "අනුපාත",
+    "titleEn": "Ratio",
+    "outcomes": [
+        "රාශි දෙකක අනුපාතය පිළිබඳ සංකල්පය අවබෝධ කර ගැනීම",
+        "දී ඇති අනුපාතයකට තුල්‍ය අනුපාත ලිවීම",
+        "අනුපාතයක් සරලම ආකාරයෙන් ලිවීම",
+        "අනුපාත හා අනුපාතික අතර වෙනස අවබෝධ කර ගැනීම"
+    ],
+    "outcomesEn": [
+        "Understand the concept of a ratio of two quantities",
+        "Write ratios equivalent to a given ratio",
+        "Write a ratio in its simplest form",
+        "Understand the difference between ratio and rate"
+    ],
+    "questions": [
+        {
+            "key": "g6-ch21-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පන්තියක පිරිමි ළමයින් 12 ක් ද ගැහැනු ළමයින් 15 ක් ද සිටී. පිරිමි ළමයින් ගණන හා ගැහැනු ළමයින් ගණන අතර අනුපාතය කුමක්ද?",
+            "promptEn": "A class has 12 boys and 15 girls. What is the ratio of boys to girls?",
+            "options": [
+                "12 : 15",
+                "15 : 12",
+                "12 : 27",
+                "27 : 12"
+            ],
+            "optionsEn": [
+                "12 : 15",
+                "15 : 12",
+                "12 : 27",
+                "27 : 12"
+            ],
+            "correct": 0,
+            "explanation": "පිරිමි : ගැහැනු = 12 : 15 (සරලම ආකාරය 4 : 5).",
+            "explanationEn": "Boys : girls = 12 : 15 (simplest form 4 : 5).",
+            "learningOutcome": "Understand the concept of a ratio"
+        },
+        {
+            "key": "g6-ch21-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "6 : 8 අනුපාතය සරලම ආකාරයෙන් ලියූ විට කුමක්ද?",
+            "promptEn": "Write 6 : 8 in its simplest form.",
+            "options": [
+                "3 : 4",
+                "6 : 8",
+                "2 : 3",
+                "4 : 3"
+            ],
+            "optionsEn": [
+                "3 : 4",
+                "6 : 8",
+                "2 : 3",
+                "4 : 3"
+            ],
+            "correct": 0,
+            "explanation": "පද දෙකම 2 න් බෙදූ විට 3 : 4.",
+            "explanationEn": "Dividing both terms by 2 gives 3 : 4.",
+            "learningOutcome": "Write a ratio in its simplest form"
+        },
+        {
+            "key": "g6-ch21-q03",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 : 15 අනුපාතය සරලම ආකාරයෙන් ලියූ විට කුමක්ද?",
+            "promptEn": "Write 10 : 15 in its simplest form.",
+            "options": [
+                "2 : 3",
+                "3 : 2",
+                "5 : 3",
+                "1 : 5"
+            ],
+            "optionsEn": [
+                "2 : 3",
+                "3 : 2",
+                "5 : 3",
+                "1 : 5"
+            ],
+            "correct": 0,
+            "explanation": "පද දෙකම 5 න් බෙදූ විට 2 : 3.",
+            "explanationEn": "Dividing both terms by 5 gives 2 : 3.",
+            "learningOutcome": "Write a ratio in its simplest form"
+        },
+        {
+            "key": "g6-ch21-q04",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 : 5 ට තුල්‍ය අනුපාතය කුමක්ද?",
+            "promptEn": "Which ratio is equivalent to 2 : 5?",
+            "options": [
+                "4 : 10",
+                "5 : 2",
+                "4 : 5",
+                "2 : 10"
+            ],
+            "optionsEn": [
+                "4 : 10",
+                "5 : 2",
+                "4 : 5",
+                "2 : 10"
+            ],
+            "correct": 0,
+            "explanation": "පද දෙකම 2 න් ගුණ කළ විට 4 : 10.",
+            "explanationEn": "Multiplying both terms by 2 gives 4 : 10.",
+            "learningOutcome": "Write equivalent ratios"
+        },
+        {
+            "key": "g6-ch21-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "3 : 4 = 9 : ?. හිස් තැනට සුදුසු සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "3 : 4 = 9 : ?. Which number goes in the blank?",
+            "answer": "12",
+            "explanation": "3 × 3 = 9 නිසා 4 ද 3 න් ගුණ කරයි: 4 × 3 = 12.",
+            "explanationEn": "3 × 3 = 9, so multiply 4 by 3 too: 4 × 3 = 12.",
+            "learningOutcome": "Write equivalent ratios"
+        },
+        {
+            "key": "g6-ch21-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "5 : 2 = ? : 8. හිස් තැනට සුදුසු සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "5 : 2 = ? : 8. Which number goes in the blank?",
+            "answer": "20",
+            "explanation": "2 × 4 = 8 නිසා 5 ද 4 න් ගුණ කරයි: 5 × 4 = 20.",
+            "explanationEn": "2 × 4 = 8, so multiply 5 by 4 too: 5 × 4 = 20.",
+            "learningOutcome": "Write equivalent ratios"
+        },
+        {
+            "key": "g6-ch21-q07",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "1 : 2 හා 2 : 1 එක ම අනුපාතයකි.",
+            "promptEn": "1 : 2 and 2 : 1 are the same ratio.",
+            "correct": 1,
+            "explanation": "අනුපාතයක පද පිළිවෙළ වැදගත්ය. 1 : 2 හා 2 : 1 වෙනස් අනුපාත ය.",
+            "explanationEn": "The order of terms in a ratio matters. 1 : 2 and 2 : 1 are different ratios.",
+            "learningOutcome": "Understand the concept of a ratio"
+        },
+        {
+            "key": "g6-ch21-q08",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "8 : 12 හා 2 : 3 තුල්‍ය අනුපාත වේ.",
+            "promptEn": "8 : 12 and 2 : 3 are equivalent ratios.",
+            "correct": 0,
+            "explanation": "8 : 12 හි පද දෙකම 4 න් බෙදූ විට 2 : 3.",
+            "explanationEn": "Dividing both terms of 8 : 12 by 4 gives 2 : 3.",
+            "learningOutcome": "Write equivalent ratios"
+        },
+        {
+            "key": "g6-ch21-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පහත දැක්වෙන ඒවා අතරින් අනුපාතිකයක් (rate) වන්නේ කුමක්ද?",
+            "promptEn": "Which of the following is a rate?",
+            "options": [
+                "ලීටරයකට කිලෝමීටර 12 ක් ධාවනය වන වාහනයක්",
+                "පිරිමි ළමයින් 10 : ගැහැනු ළමයින් 12",
+                "රතු පබළු 3 : නිල් පබළු 5",
+                "තේ හැඳි 2 : සීනි හැඳි 1"
+            ],
+            "optionsEn": [
+                "A vehicle that travels 12 km per litre",
+                "10 boys : 12 girls",
+                "3 red beads : 5 blue beads",
+                "2 spoons of tea : 1 spoon of sugar"
+            ],
+            "correct": 0,
+            "explanation": "අනුපාතිකයක් යනු වෙනස් ඒකකවලින් මනින රාශි දෙකක් (කිලෝමීටර හා ලීටර) අතර සම්බන්ධයයි.",
+            "explanationEn": "A rate relates two quantities measured in different units (kilometres and litres).",
+            "learningOutcome": "Understand the difference between ratio and rate"
+        },
+        {
+            "key": "g6-ch21-q10",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අනුපාතයක් ලිවිය හැක්කේ කවර අවස්ථාවකද?",
+            "promptEn": "When can two quantities be written as a ratio?",
+            "options": [
+                "රාශි දෙකම එක ම ඒකකයෙන් ප්‍රකාශ කළ හැකි විට",
+                "රාශි දෙක වෙනස් ඒකකවලින් පමණක් ඇති විට",
+                "එක් රාශියක් පමණක් ඇති විට",
+                "රාශි දෙකම 0 වන විට"
+            ],
+            "optionsEn": [
+                "When both quantities can be expressed in the same unit",
+                "Only when they are in different units",
+                "When there is only one quantity",
+                "When both quantities are 0"
+            ],
+            "correct": 0,
+            "explanation": "අනුපාතයක් ලිවීමට රාශි දෙකම එක ම ඒකකයෙන් ප්‍රකාශ කළ යුතුය.",
+            "explanationEn": "To write a ratio, both quantities must be expressed in the same unit.",
+            "learningOutcome": "Understand the concept of a ratio"
+        },
+        {
+            "key": "g6-ch21-q11",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ජූස් හා ජලය 1 : 4 අනුපාතයට මිශ්‍ර කරයි. ජූස් කෝප්ප 2 කට ජලය කෝප්ප කීයක් අවශ්‍යද?",
+            "promptEn": "Juice and water are mixed in the ratio 1 : 4. How many cups of water are needed for 2 cups of juice?",
+            "answer": "8",
+            "explanation": "1 : 4 = 2 : 8. එබැවින් ජලය කෝප්ප 8 කි.",
+            "explanationEn": "1 : 4 = 2 : 8, so 8 cups of water.",
+            "learningOutcome": "Use equivalent ratios"
+        },
+        {
+            "key": "g6-ch21-q12",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "පේර ගෙඩි 10 ක මිල රුපියල් 100 කි. එක් පේර ගෙඩියක මිල කීයද? (රුපියල්වලින්)",
+            "promptEn": "The price of 10 guavas is Rs. 100. What is the price of one guava in rupees?",
+            "answer": "10",
+            "explanation": "100 ÷ 10 = 10. මෙය අනුපාතිකයකි: එක් ගෙඩියකට රුපියල් 10.",
+            "explanationEn": "100 ÷ 10 = 10. This is a rate: Rs. 10 per guava.",
+            "learningOutcome": "Understand rate"
+        },
+        {
+            "key": "g6-ch21-q13",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "400 g : 1 kg අනුපාතය සරලම ආකාරයෙන් ලියූ විට කුමක්ද?",
+            "promptEn": "Write 400 g : 1 kg as a ratio in its simplest form.",
+            "options": [
+                "2 : 5",
+                "400 : 1",
+                "4 : 1",
+                "5 : 2"
+            ],
+            "optionsEn": [
+                "2 : 5",
+                "400 : 1",
+                "4 : 1",
+                "5 : 2"
+            ],
+            "correct": 0,
+            "explanation": "1 kg = 1000 g. 400 : 1000 = 2 : 5 (200 න් බෙදූ විට).",
+            "explanationEn": "1 kg = 1000 g, so 400 : 1000 = 2 : 5 (dividing by 200).",
+            "learningOutcome": "Write a ratio in its simplest form"
+        },
+        {
+            "key": "g6-ch21-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "කිලෝමීටර 40 ක් ගමන් කිරීමට රුපියල් 1600 ක් වැය වේ නම් එය අනුපාතිකයක් ලෙස \"කිලෝමීටරයකට රුපියල් 40\" වේ.",
+            "promptEn": "If travelling 40 km costs Rs. 1600, the rate is \"Rs. 40 per kilometre\".",
+            "correct": 0,
+            "explanation": "1600 ÷ 40 = 40. එබැවින් කිලෝමීටරයකට රුපියල් 40.",
+            "explanationEn": "1600 ÷ 40 = 40, so Rs. 40 per kilometre.",
+            "learningOutcome": "Understand rate"
+        },
+        {
+            "key": "g6-ch21-q15",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "පබළු 3 : 2 අනුපාතයට රතු හා නිල් පබළු ඇත. රතු පබළු 15 ක් නම් නිල් පබළු කීයද?",
+            "promptEn": "Red and blue beads are in the ratio 3 : 2. If there are 15 red beads, how many blue beads are there?",
+            "answer": "10",
+            "explanation": "3 × 5 = 15 නිසා 2 × 5 = 10.",
+            "explanationEn": "3 × 5 = 15, so 2 × 5 = 10.",
+            "learningOutcome": "Use equivalent ratios"
+        },
+        {
+            "key": "g6-ch21-g001",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "18 : 30 සරල කරන්න",
+            "promptEn": "Simplify 18 : 30",
+            "options": [
+                "4 : 5",
+                "1 : 1",
+                "3 : 5",
+                "5 : 3"
+            ],
+            "optionsEn": [
+                "4 : 5",
+                "1 : 1",
+                "3 : 5",
+                "5 : 3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3 : 5",
+            "explanationEn": "Correct answer: 3 : 5",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g002",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 : 8 සරල කරන්න",
+            "promptEn": "Simplify 6 : 8",
+            "options": [
+                "1 : 1",
+                "3 : 4",
+                "4 : 3",
+                "6 : 5"
+            ],
+            "optionsEn": [
+                "1 : 1",
+                "3 : 4",
+                "4 : 3",
+                "6 : 5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3 : 4",
+            "explanationEn": "Correct answer: 3 : 4",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g003",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 150, 1 : 4 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 150 in 1 : 4. Larger part?",
+            "options": [
+                "121",
+                "120",
+                "130",
+                "118"
+            ],
+            "optionsEn": [
+                "121",
+                "120",
+                "130",
+                "118"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 120",
+            "explanationEn": "Correct answer: 120",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g004",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 350, 2 : 5 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 350 in 2 : 5. Larger part?",
+            "options": [
+                "248",
+                "251",
+                "260",
+                "250"
+            ],
+            "optionsEn": [
+                "248",
+                "251",
+                "260",
+                "250"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 250",
+            "explanationEn": "Correct answer: 250",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g005",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 250, 1 : 4 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 250 in 1 : 4. Larger part?",
+            "options": [
+                "200",
+                "210",
+                "198",
+                "201"
+            ],
+            "optionsEn": [
+                "200",
+                "210",
+                "198",
+                "201"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 200",
+            "explanationEn": "Correct answer: 200",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g006",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 120, 1 : 5 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 120 in 1 : 5. Larger part?",
+            "options": [
+                "110",
+                "101",
+                "98",
+                "100"
+            ],
+            "optionsEn": [
+                "110",
+                "101",
+                "98",
+                "100"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 100",
+            "explanationEn": "Correct answer: 100",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g007",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 140, 3 : 4 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 140 in 3 : 4. Larger part?",
+            "options": [
+                "78",
+                "80",
+                "90",
+                "81"
+            ],
+            "optionsEn": [
+                "78",
+                "80",
+                "90",
+                "81"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 80",
+            "explanationEn": "Correct answer: 80",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g008",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 : 6 සරල කරන්න",
+            "promptEn": "Simplify 2 : 6",
+            "options": [
+                "3 : 1",
+                "2 : 3",
+                "1 : 3",
+                "1 : 2"
+            ],
+            "optionsEn": [
+                "3 : 1",
+                "2 : 3",
+                "1 : 3",
+                "1 : 2"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1 : 3",
+            "explanationEn": "Correct answer: 1 : 3",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g009",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "20 : 10 සරල කරන්න",
+            "promptEn": "Simplify 20 : 10",
+            "options": [
+                "8 : 3",
+                "5 : 2",
+                "1 : 2",
+                "2 : 1"
+            ],
+            "optionsEn": [
+                "8 : 3",
+                "5 : 2",
+                "1 : 2",
+                "2 : 1"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2 : 1",
+            "explanationEn": "Correct answer: 2 : 1",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g010",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 350, 4 : 3 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 350 in 4 : 3. Larger part?",
+            "options": [
+                "198",
+                "201",
+                "210",
+                "200"
+            ],
+            "optionsEn": [
+                "198",
+                "201",
+                "210",
+                "200"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 200",
+            "explanationEn": "Correct answer: 200",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g011",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 : 6 සරල කරන්න",
+            "promptEn": "Simplify 3 : 6",
+            "options": [
+                "2 : 1",
+                "1 : 2",
+                "2 : 3",
+                "1 : 1"
+            ],
+            "optionsEn": [
+                "2 : 1",
+                "1 : 2",
+                "2 : 3",
+                "1 : 1"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1 : 2",
+            "explanationEn": "Correct answer: 1 : 2",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g012",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 180, 2 : 1 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 180 in 2 : 1. Larger part?",
+            "options": [
+                "130",
+                "120",
+                "118",
+                "121"
+            ],
+            "optionsEn": [
+                "130",
+                "120",
+                "118",
+                "121"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 120",
+            "explanationEn": "Correct answer: 120",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g013",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 360, 4 : 5 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 360 in 4 : 5. Larger part?",
+            "options": [
+                "198",
+                "210",
+                "201",
+                "200"
+            ],
+            "optionsEn": [
+                "198",
+                "210",
+                "201",
+                "200"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 200",
+            "explanationEn": "Correct answer: 200",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g014",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 : 16 සරල කරන්න",
+            "promptEn": "Simplify 12 : 16",
+            "options": [
+                "6 : 5",
+                "1 : 1",
+                "3 : 4",
+                "4 : 3"
+            ],
+            "optionsEn": [
+                "6 : 5",
+                "1 : 1",
+                "3 : 4",
+                "4 : 3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3 : 4",
+            "explanationEn": "Correct answer: 3 : 4",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g015",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 240, 2 : 4 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 240 in 2 : 4. Larger part?",
+            "options": [
+                "160",
+                "170",
+                "158",
+                "161"
+            ],
+            "optionsEn": [
+                "160",
+                "170",
+                "158",
+                "161"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 160",
+            "explanationEn": "Correct answer: 160",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g016",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 140, 4 : 3 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 140 in 4 : 3. Larger part?",
+            "options": [
+                "90",
+                "78",
+                "80",
+                "81"
+            ],
+            "optionsEn": [
+                "90",
+                "78",
+                "80",
+                "81"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 80",
+            "explanationEn": "Correct answer: 80",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g017",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 280, 3 : 4 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 280 in 3 : 4. Larger part?",
+            "options": [
+                "160",
+                "170",
+                "158",
+                "161"
+            ],
+            "optionsEn": [
+                "160",
+                "170",
+                "158",
+                "161"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 160",
+            "explanationEn": "Correct answer: 160",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g018",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 250, 2 : 3 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 250 in 2 : 3. Larger part?",
+            "options": [
+                "151",
+                "150",
+                "160",
+                "148"
+            ],
+            "optionsEn": [
+                "151",
+                "150",
+                "160",
+                "148"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 150",
+            "explanationEn": "Correct answer: 150",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g019",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 120, 5 : 1 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 120 in 5 : 1. Larger part?",
+            "options": [
+                "100",
+                "98",
+                "110",
+                "101"
+            ],
+            "optionsEn": [
+                "100",
+                "98",
+                "110",
+                "101"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 100",
+            "explanationEn": "Correct answer: 100",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g020",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 : 12 සරල කරන්න",
+            "promptEn": "Simplify 4 : 12",
+            "options": [
+                "1 : 3",
+                "1 : 2",
+                "3 : 1",
+                "2 : 3"
+            ],
+            "optionsEn": [
+                "1 : 3",
+                "1 : 2",
+                "3 : 1",
+                "2 : 3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1 : 3",
+            "explanationEn": "Correct answer: 1 : 3",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g021",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 : 15 සරල කරන්න",
+            "promptEn": "Simplify 9 : 15",
+            "options": [
+                "5 : 3",
+                "4 : 5",
+                "1 : 1",
+                "3 : 5"
+            ],
+            "optionsEn": [
+                "5 : 3",
+                "4 : 5",
+                "1 : 1",
+                "3 : 5"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3 : 5",
+            "explanationEn": "Correct answer: 3 : 5",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g022",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 240, 1 : 3 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 240 in 1 : 3. Larger part?",
+            "options": [
+                "181",
+                "190",
+                "178",
+                "180"
+            ],
+            "optionsEn": [
+                "181",
+                "190",
+                "178",
+                "180"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 180",
+            "explanationEn": "Correct answer: 180",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g023",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 : 15 සරල කරන්න",
+            "promptEn": "Simplify 6 : 15",
+            "options": [
+                "3 : 5",
+                "2 : 5",
+                "2 : 3",
+                "5 : 2"
+            ],
+            "optionsEn": [
+                "3 : 5",
+                "2 : 5",
+                "2 : 3",
+                "5 : 2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2 : 5",
+            "explanationEn": "Correct answer: 2 : 5",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g024",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 120, 4 : 2 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 120 in 4 : 2. Larger part?",
+            "options": [
+                "90",
+                "81",
+                "80",
+                "78"
+            ],
+            "optionsEn": [
+                "90",
+                "81",
+                "80",
+                "78"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 80",
+            "explanationEn": "Correct answer: 80",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g025",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 250, 4 : 1 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 250 in 4 : 1. Larger part?",
+            "options": [
+                "200",
+                "198",
+                "201",
+                "210"
+            ],
+            "optionsEn": [
+                "200",
+                "198",
+                "201",
+                "210"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 200",
+            "explanationEn": "Correct answer: 200",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g026",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 150, 2 : 1 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 150 in 2 : 1. Larger part?",
+            "options": [
+                "110",
+                "100",
+                "98",
+                "101"
+            ],
+            "optionsEn": [
+                "110",
+                "100",
+                "98",
+                "101"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 100",
+            "explanationEn": "Correct answer: 100",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g027",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15 : 20 සරල කරන්න",
+            "promptEn": "Simplify 15 : 20",
+            "options": [
+                "3 : 4",
+                "1 : 1",
+                "6 : 5",
+                "4 : 3"
+            ],
+            "optionsEn": [
+                "3 : 4",
+                "1 : 1",
+                "6 : 5",
+                "4 : 3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3 : 4",
+            "explanationEn": "Correct answer: 3 : 4",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g028",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 140, 2 : 5 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 140 in 2 : 5. Larger part?",
+            "options": [
+                "100",
+                "101",
+                "110",
+                "98"
+            ],
+            "optionsEn": [
+                "100",
+                "101",
+                "110",
+                "98"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 100",
+            "explanationEn": "Correct answer: 100",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g029",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 160, 3 : 1 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 160 in 3 : 1. Larger part?",
+            "options": [
+                "130",
+                "121",
+                "120",
+                "118"
+            ],
+            "optionsEn": [
+                "130",
+                "121",
+                "120",
+                "118"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 120",
+            "explanationEn": "Correct answer: 120",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g030",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 60, 1 : 2 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 60 in 1 : 2. Larger part?",
+            "options": [
+                "50",
+                "38",
+                "40",
+                "41"
+            ],
+            "optionsEn": [
+                "50",
+                "38",
+                "40",
+                "41"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 40",
+            "explanationEn": "Correct answer: 40",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g031",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 300, 2 : 3 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 300 in 2 : 3. Larger part?",
+            "options": [
+                "181",
+                "190",
+                "180",
+                "178"
+            ],
+            "optionsEn": [
+                "181",
+                "190",
+                "180",
+                "178"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 180",
+            "explanationEn": "Correct answer: 180",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g032",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "30 : 36 සරල කරන්න",
+            "promptEn": "Simplify 30 : 36",
+            "options": [
+                "1 : 1",
+                "6 : 5",
+                "10 : 7",
+                "5 : 6"
+            ],
+            "optionsEn": [
+                "1 : 1",
+                "6 : 5",
+                "10 : 7",
+                "5 : 6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5 : 6",
+            "explanationEn": "Correct answer: 5 : 6",
+            "learningOutcome": "Ratio: practice (ratio)"
+        },
+        {
+            "key": "g6-ch21-g033",
+            "generated": true,
+            "topic": "ratio",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "Rs. 180, 1 : 2 ලෙස බෙදූ විට විශාල කොටස",
+            "promptEn": "Share Rs. 180 in 1 : 2. Larger part?",
+            "options": [
+                "121",
+                "118",
+                "130",
+                "120"
+            ],
+            "optionsEn": [
+                "121",
+                "118",
+                "130",
+                "120"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 120",
+            "explanationEn": "Correct answer: 120",
+            "learningOutcome": "Ratio: practice (ratio)"
+        }
+    ]
 }

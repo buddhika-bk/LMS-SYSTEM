@@ -2,6 +2,7 @@
 
 namespace App\Domain\Game;
 
+use App\Domain\Game\MiniGames\LessonGame;
 use App\Domain\Game\MiniGames\MiniGames;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
@@ -20,7 +21,11 @@ class MiniGameService
     public static function start(object $profile, object $level, object $miniGame, object $world): array
     {
         self::abandonOpen($profile->id, $level->id);
-        $board = MiniGames::for($miniGame->code)->generate((int) $world->grade);
+        $definition = MiniGames::for($miniGame->code);
+        $launch = json_decode($miniGame->launch_config ?? 'null', true) ?: [];
+        $board = $definition instanceof LessonGame && isset($launch['lesson'])
+            ? $definition->generateFor((int) $world->grade, $launch['lesson'])
+            : $definition->generate((int) $world->grade);
         $token = Str::random(48);
         $id = DB::table('game_mini_game_attempts')->insertGetId([
             'profile_id' => $profile->id, 'level_id' => $level->id, 'mini_game_id' => $miniGame->id,
@@ -47,6 +52,34 @@ class MiniGameService
             DB::table('game_mini_game_attempts')->where('id', $attempt->id)->update([
                 'status' => 'skipped', 'skipped_at' => now(), 'session_token_hash' => null,
             ]);
+        }
+    }
+
+    /**
+     * One move in a lesson game: checked and recorded on the server, so the answer key never reaches the
+     * browser. Only the first answer to each round counts.
+     */
+    public static function move(object $attempt, string $token, array $move): array
+    {
+        self::requireOpen($attempt, $token);
+        $state = json_decode($attempt->objective_state, true);
+        $definition = MiniGames::for($state['type']);
+        abort_unless($definition instanceof LessonGame, 404);
+        [$state, $response] = $definition->move($state, $move);
+        DB::table('game_mini_game_attempts')->where('id', $attempt->id)->update(['objective_state' => json_encode($state, JSON_UNESCAPED_UNICODE)]);
+
+        return $response;
+    }
+
+    private static function requireOpen(object $attempt, string $token): void
+    {
+        $reject = fn (string $message) => throw ValidationException::withMessages(['evidence' => [$message]]);
+        if ($attempt->status !== 'in_progress' || $attempt->session_token_hash === null
+            || ! hash_equals($attempt->session_token_hash, hash('sha256', $token))) {
+            $reject('This game session is not valid. Start the bonus game again.');
+        }
+        if (now()->diffInMinutes($attempt->started_at, true) > self::SESSION_MINUTES) {
+            $reject('This game session has expired. Start the bonus game again.');
         }
     }
 
@@ -77,6 +110,11 @@ class MiniGameService
             $reject('This game session has expired. Start the bonus game again.');
         }
         $state = json_decode($attempt->objective_state, true);
+        if (MiniGames::for($state['type']) instanceof LessonGame) {
+            // Lesson games are judged only from the moves the server recorded.
+            $evidence = ['moves' => $state['moves'] ?? []];
+            $mistakes = (int) ($state['moves']['mistakes'] ?? 0);
+        }
         if ($reason = MiniGames::for($state['type'])->validate($state['config'], $state['secret'], $evidence)) {
             $reject($reason);
         }

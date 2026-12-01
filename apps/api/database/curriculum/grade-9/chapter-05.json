@@ -1,255 +1,480 @@
 {
- "number": 5,
- "part": 1,
- "title": "වීජීය ප්‍රකාශන",
- "titleEn": "Algebraic Expressions",
- "outcomes": [
-  "සදිශ සංඛ්‍යා ආදේශ කර සරල වීජීය ප්‍රකාශනවල අගය සෙවීම",
-  "(x ± a)(x ± b) ආකාරයේ ද්විපද ප්‍රකාශන දෙකක ගුණිතය ප්‍රසාරණය කිරීම",
-  "වර්ගඵල සලකා ද්විපද ගුණිතයේ ප්‍රසාරණය සත්‍යාපනය කිරීම"
- ],
- "outcomesEn": [
-  "Find the value of simple algebraic expressions by substituting directed numbers",
-  "Expand the product of two binomial expressions of the form (x ± a)(x ± b)",
-  "Verify the expansion of the product of two binomials using areas"
- ],
- "questions": [
-  {
-   "key": "g9-ch05-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "(x + 2)(x + 3) ප්‍රසාරණය කළ විට කුමක්ද?",
-   "promptEn": "Expand (x + 2)(x + 3).",
-   "options": [
-    "x² + 5x + 6",
-    "x² + 6x + 5",
-    "x² + 5x + 5",
-    "x² + 6"
-   ],
-   "optionsEn": [
-    "x² + 5x + 6",
-    "x² + 6x + 5",
-    "x² + 5x + 5",
-    "x² + 6"
-   ],
-   "correct": 0,
-   "explanation": "x² + 3x + 2x + 6 = x² + 5x + 6.",
-   "explanationEn": "x² + 3x + 2x + 6 = x² + 5x + 6.",
-   "learningOutcome": "Expand the product of two binomials"
-  },
-  {
-   "key": "g9-ch05-q02",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "(x − 4)(x + 1) ප්‍රසාරණය කළ විට කුමක්ද?",
-   "promptEn": "Expand (x − 4)(x + 1).",
-   "options": [
-    "x² − 3x − 4",
-    "x² + 3x − 4",
-    "x² − 5x − 4",
-    "x² − 3x + 4"
-   ],
-   "optionsEn": [
-    "x² − 3x − 4",
-    "x² + 3x − 4",
-    "x² − 5x − 4",
-    "x² − 3x + 4"
-   ],
-   "correct": 0,
-   "explanation": "x² + x − 4x − 4 = x² − 3x − 4.",
-   "explanationEn": "x² + x − 4x − 4 = x² − 3x − 4.",
-   "learningOutcome": "Expand the product of two binomials"
-  },
-  {
-   "key": "g9-ch05-q03",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "(x − 2)(x − 5) ප්‍රසාරණය කළ විට කුමක්ද?",
-   "promptEn": "Expand (x − 2)(x − 5).",
-   "options": [
-    "x² − 7x + 10",
-    "x² + 7x + 10",
-    "x² − 7x − 10",
-    "x² − 10x + 7"
-   ],
-   "optionsEn": [
-    "x² − 7x + 10",
-    "x² + 7x + 10",
-    "x² − 7x − 10",
-    "x² − 10x + 7"
-   ],
-   "correct": 0,
-   "explanation": "x² − 5x − 2x + 10 = x² − 7x + 10.",
-   "explanationEn": "x² − 5x − 2x + 10 = x² − 7x + 10.",
-   "learningOutcome": "Expand the product of two binomials"
-  },
-  {
-   "key": "g9-ch05-q04",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "(a + 6)(a − 6) ප්‍රසාරණය කළ විට කුමක්ද?",
-   "promptEn": "Expand (a + 6)(a − 6).",
-   "options": [
-    "a² − 36",
-    "a² + 36",
-    "a² − 12a − 36",
-    "a² + 12a − 36"
-   ],
-   "optionsEn": [
-    "a² − 36",
-    "a² + 36",
-    "a² − 12a − 36",
-    "a² + 12a − 36"
-   ],
-   "correct": 0,
-   "explanation": "a² − 6a + 6a − 36 = a² − 36.",
-   "explanationEn": "a² − 6a + 6a − 36 = a² − 36.",
-   "learningOutcome": "Expand the product of two binomials"
-  },
-  {
-   "key": "g9-ch05-q05",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "x = −2 නම් 3x + 7 හි අගය කීයද?",
-   "promptEn": "If x = −2, find 3x + 7.",
-   "answer": "1",
-   "explanation": "3(−2) + 7 = −6 + 7 = 1.",
-   "explanationEn": "3(−2) + 7 = −6 + 7 = 1.",
-   "learningOutcome": "Substitute directed numbers"
-  },
-  {
-   "key": "g9-ch05-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "a = −3 හා b = 2 නම් a² − b හි අගය කීයද?",
-   "promptEn": "If a = −3 and b = 2, find a² − b.",
-   "answer": "7",
-   "explanation": "9 − 2 = 7.",
-   "explanationEn": "9 − 2 = 7.",
-   "learningOutcome": "Substitute directed numbers"
-  },
-  {
-   "key": "g9-ch05-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "x = −1 නම් x² + 4x − 2 හි අගය කීයද?",
-   "promptEn": "If x = −1, find x² + 4x − 2.",
-   "answer": "-5",
-   "explanation": "1 − 4 − 2 = −5.",
-   "explanationEn": "1 − 4 − 2 = −5.",
-   "learningOutcome": "Substitute directed numbers"
-  },
-  {
-   "key": "g9-ch05-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "p = −2, q = −3 නම් pq − p හි අගය කීයද?",
-   "promptEn": "If p = −2 and q = −3, find pq − p.",
-   "answer": "8",
-   "explanation": "6 − (−2) = 8.",
-   "explanationEn": "6 − (−2) = 8.",
-   "learningOutcome": "Substitute directed numbers"
-  },
-  {
-   "key": "g9-ch05-q09",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "(x + 3)(x + 4) ප්‍රසාරණයේ නියත පදය කුමක්ද?",
-   "promptEn": "What is the constant term in the expansion of (x + 3)(x + 4)?",
-   "answer": "12",
-   "explanation": "3 × 4 = 12.",
-   "explanationEn": "3 × 4 = 12.",
-   "learningOutcome": "Expand the product of two binomials"
-  },
-  {
-   "key": "g9-ch05-q10",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "(x − 3)(x + 8) ප්‍රසාරණයේ x හි සංගුණකය කුමක්ද?",
-   "promptEn": "What is the coefficient of x in the expansion of (x − 3)(x + 8)?",
-   "answer": "5",
-   "explanation": "−3 + 8 = 5. (x² + 5x − 24)",
-   "explanationEn": "−3 + 8 = 5, giving x² + 5x − 24.",
-   "learningOutcome": "Expand the product of two binomials"
-  },
-  {
-   "key": "g9-ch05-q11",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "(x + 1)(x + 1) = x² + 2x + 1 වේ.",
-   "promptEn": "(x + 1)(x + 1) = x² + 2x + 1.",
-   "correct": 0,
-   "explanation": "x² + x + x + 1.",
-   "explanationEn": "x² + x + x + 1.",
-   "learningOutcome": "Expand the product of two binomials"
-  },
-  {
-   "key": "g9-ch05-q12",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "(x + 5)(x + 2) = x² + 10 වේ.",
-   "promptEn": "(x + 5)(x + 2) = x² + 10.",
-   "correct": 1,
-   "explanation": "x² + 7x + 10. මැද පදය අතහැර ඇත.",
-   "explanationEn": "It is x² + 7x + 10; the middle term was left out.",
-   "learningOutcome": "Expand the product of two binomials"
-  },
-  {
-   "key": "g9-ch05-q13",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "දිග (x + 5) හා පළල (x + 2) වන ඍජුකෝණාස්‍රයක වර්ගඵලය ප්‍රකාශ කරන ප්‍රකාශනය කුමක්ද?",
-   "promptEn": "Which expression gives the area of a rectangle (x + 5) by (x + 2)?",
-   "options": [
-    "x² + 7x + 10",
-    "2x + 7",
-    "x² + 10",
-    "4x + 14"
-   ],
-   "optionsEn": [
-    "x² + 7x + 10",
-    "2x + 7",
-    "x² + 10",
-    "4x + 14"
-   ],
-   "correct": 0,
-   "explanation": "කොටස් හතර: x², 2x, 5x, 10 → x² + 7x + 10.",
-   "explanationEn": "The four parts are x², 2x, 5x and 10: x² + 7x + 10.",
-   "learningOutcome": "Verify expansions using areas"
-  },
-  {
-   "key": "g9-ch05-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "x = 2 නම් (x + 3)(x − 1) හි අගය 5 වේ.",
-   "promptEn": "If x = 2, the value of (x + 3)(x − 1) is 5.",
-   "correct": 0,
-   "explanation": "5 × 1 = 5. (x² + 2x − 3 = 4 + 4 − 3 = 5)",
-   "explanationEn": "5 × 1 = 5. (x² + 2x − 3 = 4 + 4 − 3 = 5)",
-   "learningOutcome": "Substitute into expansions"
-  },
-  {
-   "key": "g9-ch05-q15",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "(2x + 1)(x + 3) ප්‍රසාරණය කළ විට කුමක්ද?",
-   "promptEn": "Expand (2x + 1)(x + 3).",
-   "options": [
-    "2x² + 7x + 3",
-    "2x² + 6x + 3",
-    "2x² + 4x + 3",
-    "3x² + 7x + 3"
-   ],
-   "optionsEn": [
-    "2x² + 7x + 3",
-    "2x² + 6x + 3",
-    "2x² + 4x + 3",
-    "3x² + 7x + 3"
-   ],
-   "correct": 0,
-   "explanation": "2x² + 6x + x + 3 = 2x² + 7x + 3.",
-   "explanationEn": "2x² + 6x + x + 3 = 2x² + 7x + 3.",
-   "learningOutcome": "Expand the product of two binomials"
-  }
- ]
+    "number": 5,
+    "part": 1,
+    "title": "වීජීය ප්‍රකාශන",
+    "titleEn": "Algebraic Expressions",
+    "outcomes": [
+        "සදිශ සංඛ්‍යා ආදේශ කර සරල වීජීය ප්‍රකාශනවල අගය සෙවීම",
+        "(x ± a)(x ± b) ආකාරයේ ද්විපද ප්‍රකාශන දෙකක ගුණිතය ප්‍රසාරණය කිරීම",
+        "වර්ගඵල සලකා ද්විපද ගුණිතයේ ප්‍රසාරණය සත්‍යාපනය කිරීම"
+    ],
+    "outcomesEn": [
+        "Find the value of simple algebraic expressions by substituting directed numbers",
+        "Expand the product of two binomial expressions of the form (x ± a)(x ± b)",
+        "Verify the expansion of the product of two binomials using areas"
+    ],
+    "questions": [
+        {
+            "key": "g9-ch05-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "(x + 2)(x + 3) ප්‍රසාරණය කළ විට කුමක්ද?",
+            "promptEn": "Expand (x + 2)(x + 3).",
+            "options": [
+                "x² + 5x + 6",
+                "x² + 6x + 5",
+                "x² + 5x + 5",
+                "x² + 6"
+            ],
+            "optionsEn": [
+                "x² + 5x + 6",
+                "x² + 6x + 5",
+                "x² + 5x + 5",
+                "x² + 6"
+            ],
+            "correct": 0,
+            "explanation": "x² + 3x + 2x + 6 = x² + 5x + 6.",
+            "explanationEn": "x² + 3x + 2x + 6 = x² + 5x + 6.",
+            "learningOutcome": "Expand the product of two binomials"
+        },
+        {
+            "key": "g9-ch05-q02",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(x − 4)(x + 1) ප්‍රසාරණය කළ විට කුමක්ද?",
+            "promptEn": "Expand (x − 4)(x + 1).",
+            "options": [
+                "x² − 3x − 4",
+                "x² + 3x − 4",
+                "x² − 5x − 4",
+                "x² − 3x + 4"
+            ],
+            "optionsEn": [
+                "x² − 3x − 4",
+                "x² + 3x − 4",
+                "x² − 5x − 4",
+                "x² − 3x + 4"
+            ],
+            "correct": 0,
+            "explanation": "x² + x − 4x − 4 = x² − 3x − 4.",
+            "explanationEn": "x² + x − 4x − 4 = x² − 3x − 4.",
+            "learningOutcome": "Expand the product of two binomials"
+        },
+        {
+            "key": "g9-ch05-q03",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(x − 2)(x − 5) ප්‍රසාරණය කළ විට කුමක්ද?",
+            "promptEn": "Expand (x − 2)(x − 5).",
+            "options": [
+                "x² − 7x + 10",
+                "x² + 7x + 10",
+                "x² − 7x − 10",
+                "x² − 10x + 7"
+            ],
+            "optionsEn": [
+                "x² − 7x + 10",
+                "x² + 7x + 10",
+                "x² − 7x − 10",
+                "x² − 10x + 7"
+            ],
+            "correct": 0,
+            "explanation": "x² − 5x − 2x + 10 = x² − 7x + 10.",
+            "explanationEn": "x² − 5x − 2x + 10 = x² − 7x + 10.",
+            "learningOutcome": "Expand the product of two binomials"
+        },
+        {
+            "key": "g9-ch05-q04",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "(a + 6)(a − 6) ප්‍රසාරණය කළ විට කුමක්ද?",
+            "promptEn": "Expand (a + 6)(a − 6).",
+            "options": [
+                "a² − 36",
+                "a² + 36",
+                "a² − 12a − 36",
+                "a² + 12a − 36"
+            ],
+            "optionsEn": [
+                "a² − 36",
+                "a² + 36",
+                "a² − 12a − 36",
+                "a² + 12a − 36"
+            ],
+            "correct": 0,
+            "explanation": "a² − 6a + 6a − 36 = a² − 36.",
+            "explanationEn": "a² − 6a + 6a − 36 = a² − 36.",
+            "learningOutcome": "Expand the product of two binomials"
+        },
+        {
+            "key": "g9-ch05-q05",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "x = −2 නම් 3x + 7 හි අගය කීයද?",
+            "promptEn": "If x = −2, find 3x + 7.",
+            "answer": "1",
+            "explanation": "3(−2) + 7 = −6 + 7 = 1.",
+            "explanationEn": "3(−2) + 7 = −6 + 7 = 1.",
+            "learningOutcome": "Substitute directed numbers"
+        },
+        {
+            "key": "g9-ch05-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "a = −3 හා b = 2 නම් a² − b හි අගය කීයද?",
+            "promptEn": "If a = −3 and b = 2, find a² − b.",
+            "answer": "7",
+            "explanation": "9 − 2 = 7.",
+            "explanationEn": "9 − 2 = 7.",
+            "learningOutcome": "Substitute directed numbers"
+        },
+        {
+            "key": "g9-ch05-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "x = −1 නම් x² + 4x − 2 හි අගය කීයද?",
+            "promptEn": "If x = −1, find x² + 4x − 2.",
+            "answer": "-5",
+            "explanation": "1 − 4 − 2 = −5.",
+            "explanationEn": "1 − 4 − 2 = −5.",
+            "learningOutcome": "Substitute directed numbers"
+        },
+        {
+            "key": "g9-ch05-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "p = −2, q = −3 නම් pq − p හි අගය කීයද?",
+            "promptEn": "If p = −2 and q = −3, find pq − p.",
+            "answer": "8",
+            "explanation": "6 − (−2) = 8.",
+            "explanationEn": "6 − (−2) = 8.",
+            "learningOutcome": "Substitute directed numbers"
+        },
+        {
+            "key": "g9-ch05-q09",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "(x + 3)(x + 4) ප්‍රසාරණයේ නියත පදය කුමක්ද?",
+            "promptEn": "What is the constant term in the expansion of (x + 3)(x + 4)?",
+            "answer": "12",
+            "explanation": "3 × 4 = 12.",
+            "explanationEn": "3 × 4 = 12.",
+            "learningOutcome": "Expand the product of two binomials"
+        },
+        {
+            "key": "g9-ch05-q10",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "(x − 3)(x + 8) ප්‍රසාරණයේ x හි සංගුණකය කුමක්ද?",
+            "promptEn": "What is the coefficient of x in the expansion of (x − 3)(x + 8)?",
+            "answer": "5",
+            "explanation": "−3 + 8 = 5. (x² + 5x − 24)",
+            "explanationEn": "−3 + 8 = 5, giving x² + 5x − 24.",
+            "learningOutcome": "Expand the product of two binomials"
+        },
+        {
+            "key": "g9-ch05-q11",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "(x + 1)(x + 1) = x² + 2x + 1 වේ.",
+            "promptEn": "(x + 1)(x + 1) = x² + 2x + 1.",
+            "correct": 0,
+            "explanation": "x² + x + x + 1.",
+            "explanationEn": "x² + x + x + 1.",
+            "learningOutcome": "Expand the product of two binomials"
+        },
+        {
+            "key": "g9-ch05-q12",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "(x + 5)(x + 2) = x² + 10 වේ.",
+            "promptEn": "(x + 5)(x + 2) = x² + 10.",
+            "correct": 1,
+            "explanation": "x² + 7x + 10. මැද පදය අතහැර ඇත.",
+            "explanationEn": "It is x² + 7x + 10; the middle term was left out.",
+            "learningOutcome": "Expand the product of two binomials"
+        },
+        {
+            "key": "g9-ch05-q13",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග (x + 5) හා පළල (x + 2) වන ඍජුකෝණාස්‍රයක වර්ගඵලය ප්‍රකාශ කරන ප්‍රකාශනය කුමක්ද?",
+            "promptEn": "Which expression gives the area of a rectangle (x + 5) by (x + 2)?",
+            "options": [
+                "x² + 7x + 10",
+                "2x + 7",
+                "x² + 10",
+                "4x + 14"
+            ],
+            "optionsEn": [
+                "x² + 7x + 10",
+                "2x + 7",
+                "x² + 10",
+                "4x + 14"
+            ],
+            "correct": 0,
+            "explanation": "කොටස් හතර: x², 2x, 5x, 10 → x² + 7x + 10.",
+            "explanationEn": "The four parts are x², 2x, 5x and 10: x² + 7x + 10.",
+            "learningOutcome": "Verify expansions using areas"
+        },
+        {
+            "key": "g9-ch05-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "x = 2 නම් (x + 3)(x − 1) හි අගය 5 වේ.",
+            "promptEn": "If x = 2, the value of (x + 3)(x − 1) is 5.",
+            "correct": 0,
+            "explanation": "5 × 1 = 5. (x² + 2x − 3 = 4 + 4 − 3 = 5)",
+            "explanationEn": "5 × 1 = 5. (x² + 2x − 3 = 4 + 4 − 3 = 5)",
+            "learningOutcome": "Substitute into expansions"
+        },
+        {
+            "key": "g9-ch05-q15",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "(2x + 1)(x + 3) ප්‍රසාරණය කළ විට කුමක්ද?",
+            "promptEn": "Expand (2x + 1)(x + 3).",
+            "options": [
+                "2x² + 7x + 3",
+                "2x² + 6x + 3",
+                "2x² + 4x + 3",
+                "3x² + 7x + 3"
+            ],
+            "optionsEn": [
+                "2x² + 7x + 3",
+                "2x² + 6x + 3",
+                "2x² + 4x + 3",
+                "3x² + 7x + 3"
+            ],
+            "correct": 0,
+            "explanation": "2x² + 6x + x + 3 = 2x² + 7x + 3.",
+            "explanationEn": "2x² + 6x + x + 3 = 2x² + 7x + 3.",
+            "learningOutcome": "Expand the product of two binomials"
+        },
+        {
+            "key": "g9-ch05-g001",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x = 4 නම් 5x + 1",
+            "promptEn": "If x = 4, 5x + 1 = ?",
+            "options": [
+                "22",
+                "21",
+                "19",
+                "31"
+            ],
+            "optionsEn": [
+                "22",
+                "21",
+                "19",
+                "31"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 21",
+            "explanationEn": "Correct answer: 21",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g9-ch05-g002",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x = 4 නම් 2x + 1",
+            "promptEn": "If x = 4, 2x + 1 = ?",
+            "options": [
+                "12",
+                "9",
+                "10",
+                "7"
+            ],
+            "optionsEn": [
+                "12",
+                "9",
+                "10",
+                "7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g9-ch05-g003",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6x + 8x",
+            "promptEn": "Simplify 6x + 8x",
+            "options": [
+                "14x²",
+                "48x",
+                "68x",
+                "14x"
+            ],
+            "optionsEn": [
+                "14x²",
+                "48x",
+                "68x",
+                "14x"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 14x",
+            "explanationEn": "Correct answer: 14x",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g9-ch05-g004",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x = 7 නම් 4x + 5",
+            "promptEn": "If x = 7, 4x + 5 = ?",
+            "options": [
+                "33",
+                "43",
+                "34",
+                "31"
+            ],
+            "optionsEn": [
+                "33",
+                "43",
+                "34",
+                "31"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 33",
+            "explanationEn": "Correct answer: 33",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g9-ch05-g005",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x = 2 නම් 3x + 9",
+            "promptEn": "If x = 2, 3x + 9 = ?",
+            "options": [
+                "16",
+                "15",
+                "18",
+                "13"
+            ],
+            "optionsEn": [
+                "16",
+                "15",
+                "18",
+                "13"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 15",
+            "explanationEn": "Correct answer: 15",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g9-ch05-g006",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x = 3 නම් 3x + 8",
+            "promptEn": "If x = 3, 3x + 8 = ?",
+            "options": [
+                "20",
+                "15",
+                "17",
+                "18"
+            ],
+            "optionsEn": [
+                "20",
+                "15",
+                "17",
+                "18"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 17",
+            "explanationEn": "Correct answer: 17",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g9-ch05-g007",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x = 6 නම් 3x + 8",
+            "promptEn": "If x = 6, 3x + 8 = ?",
+            "options": [
+                "27",
+                "36",
+                "24",
+                "26"
+            ],
+            "optionsEn": [
+                "27",
+                "36",
+                "24",
+                "26"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 26",
+            "explanationEn": "Correct answer: 26",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g9-ch05-g008",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x = 5 නම් 3x + 2",
+            "promptEn": "If x = 5, 3x + 2 = ?",
+            "options": [
+                "18",
+                "17",
+                "20",
+                "15"
+            ],
+            "optionsEn": [
+                "18",
+                "17",
+                "20",
+                "15"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 17",
+            "explanationEn": "Correct answer: 17",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        },
+        {
+            "key": "g9-ch05-g009",
+            "generated": true,
+            "topic": "algebra",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2(x + 12)",
+            "promptEn": "Expand 2(x + 12)",
+            "options": [
+                "x + 24",
+                "2x + 12",
+                "2x + 24",
+                "14x"
+            ],
+            "optionsEn": [
+                "x + 24",
+                "2x + 12",
+                "2x + 24",
+                "14x"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2x + 24",
+            "explanationEn": "Correct answer: 2x + 24",
+            "learningOutcome": "Algebraic Expressions: practice (algebra)"
+        }
+    ]
 }

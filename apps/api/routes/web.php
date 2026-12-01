@@ -13,6 +13,7 @@ use Illuminate\Support\Facades\Route;
 Route::prefix('api/v1')->group(function () {
     Route::get('auth/csrf', [AuthController::class, 'csrf'])->middleware('throttle:60,1');
     Route::post('auth/login', [AuthController::class, 'login'])->middleware('throttle:8,1');
+    Route::post('auth/register', [\App\Http\Controllers\RegistrationController::class, 'register'])->middleware('throttle:5,1');
     Route::post('auth/forgot-password', [AuthController::class, 'forgot'])->middleware('throttle:4,1');
     Route::post('auth/reset-password', [AuthController::class, 'reset'])->middleware('throttle:8,1');
 
@@ -20,6 +21,8 @@ Route::prefix('api/v1')->group(function () {
         require __DIR__.'/profile.php';
         require __DIR__.'/lesson-files.php';
         require __DIR__.'/tute-progress.php';
+        require __DIR__.'/lesson-hub.php';
+        require __DIR__.'/tutor.php';
         require __DIR__.'/game.php';
         Route::post('auth/logout', [AuthController::class, 'logout']);
         Route::get('me', [AuthController::class, 'me']);

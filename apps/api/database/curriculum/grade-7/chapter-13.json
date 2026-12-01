@@ -1,221 +1,1046 @@
 {
- "number": 13,
- "part": 2,
- "title": "ස්කන්ධය",
- "titleEn": "Mass",
- "outcomes": [
-  "ස්කන්ධය මනින ඒකකයක් ලෙස මිලිග්‍රෑමය හඳුනා ගැනීම",
-  "ග්‍රෑම හා මිලිග්‍රෑම අතර සම්බන්ධය හඳුනා ගැනීම",
-  "ග්‍රෑම් හා මිලිග්‍රෑම්වලින් දැක්වෙන ස්කන්ධ එකතු කිරීම හා අඩු කිරීම",
-  "ස්කන්ධ පූර්ණ සංඛ්‍යාවකින් ගුණ කිරීම හා බෙදීම"
- ],
- "outcomesEn": [
-  "Identify the milligramme as a unit used to measure mass",
-  "Identify the relationship between grammes and milligrammes",
-  "Add and subtract masses expressed in grammes and milligrammes",
-  "Multiply and divide masses by a whole number"
- ],
- "questions": [
-  {
-   "key": "g7-ch13-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "ග්‍රෑමයක මිලිග්‍රෑම් කීයක් තිබේද?",
-   "promptEn": "How many milligrammes are there in one gramme?",
-   "answer": "1000",
-   "explanation": "1 g = 1000 mg.",
-   "explanationEn": "1 g = 1000 mg.",
-   "learningOutcome": "Relate grammes and milligrammes"
-  },
-  {
-   "key": "g7-ch13-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "ඖෂධ පෙත්තක ඇති ඖෂධ ප්‍රමාණය මැනීමට වඩාත් සුදුසු ඒකකය කුමක්ද?",
-   "promptEn": "Which unit is most suitable for measuring the amount of medicine in a tablet?",
-   "options": [
-    "මිලිග්‍රෑම්",
-    "කිලෝග්‍රෑම්",
-    "ලීටර",
-    "මීටර"
-   ],
-   "optionsEn": [
-    "Milligrammes",
-    "Kilogrammes",
-    "Litres",
-    "Metres"
-   ],
-   "correct": 0,
-   "explanation": "ඉතා කුඩා ස්කන්ධ මිලිග්‍රෑම්වලින් මනී. උදා: පැරසිටමෝල් 500 mg.",
-   "explanationEn": "Very small masses are measured in milligrammes, e.g. paracetamol 500 mg.",
-   "learningOutcome": "Identify the milligramme"
-  },
-  {
-   "key": "g7-ch13-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "3 g 250 mg මිලිග්‍රෑම්වලින් කීයද?",
-   "promptEn": "How many milligrammes is 3 g 250 mg?",
-   "answer": "3250",
-   "explanation": "3 × 1000 + 250 = 3250 mg.",
-   "explanationEn": "3 × 1000 + 250 = 3250 mg.",
-   "learningOutcome": "Convert between grammes and milligrammes"
-  },
-  {
-   "key": "g7-ch13-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "4500 mg ග්‍රෑම්වලින් කීයද?",
-   "promptEn": "How many grammes is 4500 mg?",
-   "answer": "4.5",
-   "explanation": "4500 ÷ 1000 = 4.5 g.",
-   "explanationEn": "4500 ÷ 1000 = 4.5 g.",
-   "learningOutcome": "Convert between grammes and milligrammes"
-  },
-  {
-   "key": "g7-ch13-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "2 g 600 mg හා 1 g 700 mg එකතු කළ විට මුළු ස්කන්ධය මිලිග්‍රෑම්වලින් කීයද?",
-   "promptEn": "Add 2 g 600 mg and 1 g 700 mg. What is the total in milligrammes?",
-   "answer": "4300",
-   "explanation": "2600 + 1700 = 4300 mg (4 g 300 mg).",
-   "explanationEn": "2600 + 1700 = 4300 mg (4 g 300 mg).",
-   "learningOutcome": "Add masses in grammes and milligrammes"
-  },
-  {
-   "key": "g7-ch13-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "5 g 100 mg න් 2 g 450 mg අඩු කළ විට ඉතිරිය මිලිග්‍රෑම්වලින් කීයද?",
-   "promptEn": "Subtract 2 g 450 mg from 5 g 100 mg. What is left in milligrammes?",
-   "answer": "2650",
-   "explanation": "5100 − 2450 = 2650 mg (2 g 650 mg).",
-   "explanationEn": "5100 − 2450 = 2650 mg (2 g 650 mg).",
-   "learningOutcome": "Subtract masses in grammes and milligrammes"
-  },
-  {
-   "key": "g7-ch13-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "2 kg 300 g × 4 හි ස්කන්ධය ග්‍රෑම්වලින් කීයද?",
-   "promptEn": "What is 2 kg 300 g × 4 in grammes?",
-   "answer": "9200",
-   "explanation": "2300 g × 4 = 9200 g (9 kg 200 g).",
-   "explanationEn": "2300 g × 4 = 9200 g (9 kg 200 g).",
-   "learningOutcome": "Multiply masses by a whole number"
-  },
-  {
-   "key": "g7-ch13-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "7 kg 500 g සීනි පැකට් 5 කට සමානව බෙදූ විට එක් පැකට්ටුවක ස්කන්ධය ග්‍රෑම්වලින් කීයද?",
-   "promptEn": "7 kg 500 g of sugar is shared equally into 5 packets. What is the mass of one packet in grammes?",
-   "answer": "1500",
-   "explanation": "7500 g ÷ 5 = 1500 g (1 kg 500 g).",
-   "explanationEn": "7500 g ÷ 5 = 1500 g (1 kg 500 g).",
-   "learningOutcome": "Divide masses by a whole number"
-  },
-  {
-   "key": "g7-ch13-q09",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "1 kg = 1 000 000 mg වේ.",
-   "promptEn": "1 kg = 1 000 000 mg.",
-   "correct": 0,
-   "explanation": "1 kg = 1000 g හා 1 g = 1000 mg. 1000 × 1000 = 1 000 000.",
-   "explanationEn": "1 kg = 1000 g and 1 g = 1000 mg, so 1000 × 1000 = 1 000 000 mg.",
-   "learningOutcome": "Relate units of mass"
-  },
-  {
-   "key": "g7-ch13-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "2 g 50 mg = 2500 mg වේ.",
-   "promptEn": "2 g 50 mg = 2500 mg.",
-   "correct": 1,
-   "explanation": "2 g 50 mg = 2000 + 50 = 2050 mg.",
-   "explanationEn": "2 g 50 mg = 2000 + 50 = 2050 mg.",
-   "learningOutcome": "Convert between grammes and milligrammes"
-  },
-  {
-   "key": "g7-ch13-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "1 g 200 mg, 1050 mg, 1 g 20 mg අතරින් විශාලතම ස්කන්ධය කුමක්ද?",
-   "promptEn": "Which is the largest mass: 1 g 200 mg, 1050 mg or 1 g 20 mg?",
-   "options": [
-    "1 g 200 mg",
-    "1050 mg",
-    "1 g 20 mg",
-    "සියල්ල සමානයි"
-   ],
-   "optionsEn": [
-    "1 g 200 mg",
-    "1050 mg",
-    "1 g 20 mg",
-    "They are all equal"
-   ],
-   "correct": 0,
-   "explanation": "මිලිග්‍රෑම්වලින්: 1200, 1050, 1020. විශාලතම 1200 mg.",
-   "explanationEn": "In milligrammes: 1200, 1050 and 1020. The largest is 1200 mg.",
-   "learningOutcome": "Compare masses"
-  },
-  {
-   "key": "g7-ch13-q12",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "250 mg පෙති 6 ක මුළු ස්කන්ධය ග්‍රෑම්වලින් කීයද?",
-   "promptEn": "What is the total mass of 6 tablets of 250 mg each, in grammes?",
-   "answer": "1.5",
-   "explanation": "6 × 250 = 1500 mg = 1.5 g.",
-   "explanationEn": "6 × 250 = 1500 mg = 1.5 g.",
-   "learningOutcome": "Multiply masses by a whole number"
-  },
-  {
-   "key": "g7-ch13-q13",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "පාන් ගෙඩියක ස්කන්ධය 450 g කි. පාන් ගෙඩි 8 ක ස්කන්ධය කීයද?",
-   "promptEn": "A loaf of bread has a mass of 450 g. What is the mass of 8 loaves?",
-   "options": [
-    "3 kg 600 g",
-    "3 kg 60 g",
-    "36 kg",
-    "4 kg 500 g"
-   ],
-   "optionsEn": [
-    "3 kg 600 g",
-    "3 kg 60 g",
-    "36 kg",
-    "4 kg 500 g"
-   ],
-   "correct": 0,
-   "explanation": "450 × 8 = 3600 g = 3 kg 600 g.",
-   "explanationEn": "450 × 8 = 3600 g = 3 kg 600 g.",
-   "learningOutcome": "Multiply masses by a whole number"
-  },
-  {
-   "key": "g7-ch13-q14",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "1 g 200 mg ඖෂධ දින 4 කට සමානව බෙදා දුන් විට දිනකට මිලිග්‍රෑම් කීයද?",
-   "promptEn": "1 g 200 mg of medicine is shared equally over 4 days. How many milligrammes per day?",
-   "answer": "300",
-   "explanation": "1200 mg ÷ 4 = 300 mg.",
-   "explanationEn": "1200 mg ÷ 4 = 300 mg.",
-   "learningOutcome": "Divide masses by a whole number"
-  },
-  {
-   "key": "g7-ch13-q15",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "ස්කන්ධ ඒකක ග්‍රෑම්, කිලෝග්‍රෑම් හා මිලිග්‍රෑම් ආරෝහණ පිළිවෙළට (කුඩා සිට විශාලයට) mg, g, kg වේ.",
-   "promptEn": "In ascending order (smallest to largest), the mass units are mg, g, kg.",
-   "correct": 0,
-   "explanation": "1 mg < 1 g < 1 kg.",
-   "explanationEn": "1 mg < 1 g < 1 kg.",
-   "learningOutcome": "Relate units of mass"
-  }
- ]
+    "number": 13,
+    "part": 2,
+    "title": "ස්කන්ධය",
+    "titleEn": "Mass",
+    "outcomes": [
+        "ස්කන්ධය මනින ඒකකයක් ලෙස මිලිග්‍රෑමය හඳුනා ගැනීම",
+        "ග්‍රෑම හා මිලිග්‍රෑම අතර සම්බන්ධය හඳුනා ගැනීම",
+        "ග්‍රෑම් හා මිලිග්‍රෑම්වලින් දැක්වෙන ස්කන්ධ එකතු කිරීම හා අඩු කිරීම",
+        "ස්කන්ධ පූර්ණ සංඛ්‍යාවකින් ගුණ කිරීම හා බෙදීම"
+    ],
+    "outcomesEn": [
+        "Identify the milligramme as a unit used to measure mass",
+        "Identify the relationship between grammes and milligrammes",
+        "Add and subtract masses expressed in grammes and milligrammes",
+        "Multiply and divide masses by a whole number"
+    ],
+    "questions": [
+        {
+            "key": "g7-ch13-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "ග්‍රෑමයක මිලිග්‍රෑම් කීයක් තිබේද?",
+            "promptEn": "How many milligrammes are there in one gramme?",
+            "answer": "1000",
+            "explanation": "1 g = 1000 mg.",
+            "explanationEn": "1 g = 1000 mg.",
+            "learningOutcome": "Relate grammes and milligrammes"
+        },
+        {
+            "key": "g7-ch13-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "ඖෂධ පෙත්තක ඇති ඖෂධ ප්‍රමාණය මැනීමට වඩාත් සුදුසු ඒකකය කුමක්ද?",
+            "promptEn": "Which unit is most suitable for measuring the amount of medicine in a tablet?",
+            "options": [
+                "මිලිග්‍රෑම්",
+                "කිලෝග්‍රෑම්",
+                "ලීටර",
+                "මීටර"
+            ],
+            "optionsEn": [
+                "Milligrammes",
+                "Kilogrammes",
+                "Litres",
+                "Metres"
+            ],
+            "correct": 0,
+            "explanation": "ඉතා කුඩා ස්කන්ධ මිලිග්‍රෑම්වලින් මනී. උදා: පැරසිටමෝල් 500 mg.",
+            "explanationEn": "Very small masses are measured in milligrammes, e.g. paracetamol 500 mg.",
+            "learningOutcome": "Identify the milligramme"
+        },
+        {
+            "key": "g7-ch13-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "3 g 250 mg මිලිග්‍රෑම්වලින් කීයද?",
+            "promptEn": "How many milligrammes is 3 g 250 mg?",
+            "answer": "3250",
+            "explanation": "3 × 1000 + 250 = 3250 mg.",
+            "explanationEn": "3 × 1000 + 250 = 3250 mg.",
+            "learningOutcome": "Convert between grammes and milligrammes"
+        },
+        {
+            "key": "g7-ch13-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "4500 mg ග්‍රෑම්වලින් කීයද?",
+            "promptEn": "How many grammes is 4500 mg?",
+            "answer": "4.5",
+            "explanation": "4500 ÷ 1000 = 4.5 g.",
+            "explanationEn": "4500 ÷ 1000 = 4.5 g.",
+            "learningOutcome": "Convert between grammes and milligrammes"
+        },
+        {
+            "key": "g7-ch13-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "2 g 600 mg හා 1 g 700 mg එකතු කළ විට මුළු ස්කන්ධය මිලිග්‍රෑම්වලින් කීයද?",
+            "promptEn": "Add 2 g 600 mg and 1 g 700 mg. What is the total in milligrammes?",
+            "answer": "4300",
+            "explanation": "2600 + 1700 = 4300 mg (4 g 300 mg).",
+            "explanationEn": "2600 + 1700 = 4300 mg (4 g 300 mg).",
+            "learningOutcome": "Add masses in grammes and milligrammes"
+        },
+        {
+            "key": "g7-ch13-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "5 g 100 mg න් 2 g 450 mg අඩු කළ විට ඉතිරිය මිලිග්‍රෑම්වලින් කීයද?",
+            "promptEn": "Subtract 2 g 450 mg from 5 g 100 mg. What is left in milligrammes?",
+            "answer": "2650",
+            "explanation": "5100 − 2450 = 2650 mg (2 g 650 mg).",
+            "explanationEn": "5100 − 2450 = 2650 mg (2 g 650 mg).",
+            "learningOutcome": "Subtract masses in grammes and milligrammes"
+        },
+        {
+            "key": "g7-ch13-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "2 kg 300 g × 4 හි ස්කන්ධය ග්‍රෑම්වලින් කීයද?",
+            "promptEn": "What is 2 kg 300 g × 4 in grammes?",
+            "answer": "9200",
+            "explanation": "2300 g × 4 = 9200 g (9 kg 200 g).",
+            "explanationEn": "2300 g × 4 = 9200 g (9 kg 200 g).",
+            "learningOutcome": "Multiply masses by a whole number"
+        },
+        {
+            "key": "g7-ch13-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "7 kg 500 g සීනි පැකට් 5 කට සමානව බෙදූ විට එක් පැකට්ටුවක ස්කන්ධය ග්‍රෑම්වලින් කීයද?",
+            "promptEn": "7 kg 500 g of sugar is shared equally into 5 packets. What is the mass of one packet in grammes?",
+            "answer": "1500",
+            "explanation": "7500 g ÷ 5 = 1500 g (1 kg 500 g).",
+            "explanationEn": "7500 g ÷ 5 = 1500 g (1 kg 500 g).",
+            "learningOutcome": "Divide masses by a whole number"
+        },
+        {
+            "key": "g7-ch13-q09",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "1 kg = 1 000 000 mg වේ.",
+            "promptEn": "1 kg = 1 000 000 mg.",
+            "correct": 0,
+            "explanation": "1 kg = 1000 g හා 1 g = 1000 mg. 1000 × 1000 = 1 000 000.",
+            "explanationEn": "1 kg = 1000 g and 1 g = 1000 mg, so 1000 × 1000 = 1 000 000 mg.",
+            "learningOutcome": "Relate units of mass"
+        },
+        {
+            "key": "g7-ch13-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "2 g 50 mg = 2500 mg වේ.",
+            "promptEn": "2 g 50 mg = 2500 mg.",
+            "correct": 1,
+            "explanation": "2 g 50 mg = 2000 + 50 = 2050 mg.",
+            "explanationEn": "2 g 50 mg = 2000 + 50 = 2050 mg.",
+            "learningOutcome": "Convert between grammes and milligrammes"
+        },
+        {
+            "key": "g7-ch13-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 g 200 mg, 1050 mg, 1 g 20 mg අතරින් විශාලතම ස්කන්ධය කුමක්ද?",
+            "promptEn": "Which is the largest mass: 1 g 200 mg, 1050 mg or 1 g 20 mg?",
+            "options": [
+                "1 g 200 mg",
+                "1050 mg",
+                "1 g 20 mg",
+                "සියල්ල සමානයි"
+            ],
+            "optionsEn": [
+                "1 g 200 mg",
+                "1050 mg",
+                "1 g 20 mg",
+                "They are all equal"
+            ],
+            "correct": 0,
+            "explanation": "මිලිග්‍රෑම්වලින්: 1200, 1050, 1020. විශාලතම 1200 mg.",
+            "explanationEn": "In milligrammes: 1200, 1050 and 1020. The largest is 1200 mg.",
+            "learningOutcome": "Compare masses"
+        },
+        {
+            "key": "g7-ch13-q12",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "250 mg පෙති 6 ක මුළු ස්කන්ධය ග්‍රෑම්වලින් කීයද?",
+            "promptEn": "What is the total mass of 6 tablets of 250 mg each, in grammes?",
+            "answer": "1.5",
+            "explanation": "6 × 250 = 1500 mg = 1.5 g.",
+            "explanationEn": "6 × 250 = 1500 mg = 1.5 g.",
+            "learningOutcome": "Multiply masses by a whole number"
+        },
+        {
+            "key": "g7-ch13-q13",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "පාන් ගෙඩියක ස්කන්ධය 450 g කි. පාන් ගෙඩි 8 ක ස්කන්ධය කීයද?",
+            "promptEn": "A loaf of bread has a mass of 450 g. What is the mass of 8 loaves?",
+            "options": [
+                "3 kg 600 g",
+                "3 kg 60 g",
+                "36 kg",
+                "4 kg 500 g"
+            ],
+            "optionsEn": [
+                "3 kg 600 g",
+                "3 kg 60 g",
+                "36 kg",
+                "4 kg 500 g"
+            ],
+            "correct": 0,
+            "explanation": "450 × 8 = 3600 g = 3 kg 600 g.",
+            "explanationEn": "450 × 8 = 3600 g = 3 kg 600 g.",
+            "learningOutcome": "Multiply masses by a whole number"
+        },
+        {
+            "key": "g7-ch13-q14",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "1 g 200 mg ඖෂධ දින 4 කට සමානව බෙදා දුන් විට දිනකට මිලිග්‍රෑම් කීයද?",
+            "promptEn": "1 g 200 mg of medicine is shared equally over 4 days. How many milligrammes per day?",
+            "answer": "300",
+            "explanation": "1200 mg ÷ 4 = 300 mg.",
+            "explanationEn": "1200 mg ÷ 4 = 300 mg.",
+            "learningOutcome": "Divide masses by a whole number"
+        },
+        {
+            "key": "g7-ch13-q15",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "ස්කන්ධ ඒකක ග්‍රෑම්, කිලෝග්‍රෑම් හා මිලිග්‍රෑම් ආරෝහණ පිළිවෙළට (කුඩා සිට විශාලයට) mg, g, kg වේ.",
+            "promptEn": "In ascending order (smallest to largest), the mass units are mg, g, kg.",
+            "correct": 0,
+            "explanation": "1 mg < 1 g < 1 kg.",
+            "explanationEn": "1 mg < 1 g < 1 kg.",
+            "learningOutcome": "Relate units of mass"
+        },
+        {
+            "key": "g7-ch13-g001",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "17000 g = ? kg",
+            "promptEn": "17000 g = ? kg",
+            "options": [
+                "20",
+                "17",
+                "18",
+                "15"
+            ],
+            "optionsEn": [
+                "20",
+                "17",
+                "18",
+                "15"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 17",
+            "explanationEn": "Correct answer: 17",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g002",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "31 kg = ? g",
+            "promptEn": "31 kg = ? g",
+            "options": [
+                "34100",
+                "31100",
+                "31000",
+                "30000"
+            ],
+            "optionsEn": [
+                "34100",
+                "31100",
+                "31000",
+                "30000"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 31000",
+            "explanationEn": "Correct answer: 31000",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g003",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "16000 g = ? kg",
+            "promptEn": "16000 g = ? kg",
+            "options": [
+                "16",
+                "19",
+                "14",
+                "17"
+            ],
+            "optionsEn": [
+                "16",
+                "19",
+                "14",
+                "17"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 16",
+            "explanationEn": "Correct answer: 16",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g004",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "26 kg 250 g = ? g",
+            "promptEn": "26 kg 250 g = ? g",
+            "options": [
+                "26350",
+                "25250",
+                "26250",
+                "28875"
+            ],
+            "optionsEn": [
+                "26350",
+                "25250",
+                "26250",
+                "28875"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 26250",
+            "explanationEn": "Correct answer: 26250",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g005",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "22 kg = ? g",
+            "promptEn": "22 kg = ? g",
+            "options": [
+                "22100",
+                "22000",
+                "21000",
+                "24200"
+            ],
+            "optionsEn": [
+                "22100",
+                "22000",
+                "21000",
+                "24200"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 22000",
+            "explanationEn": "Correct answer: 22000",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g006",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4000 g = ? kg",
+            "promptEn": "4000 g = ? kg",
+            "options": [
+                "2",
+                "7",
+                "4",
+                "5"
+            ],
+            "optionsEn": [
+                "2",
+                "7",
+                "4",
+                "5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g007",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "40 kg 250 g = ? g",
+            "promptEn": "40 kg 250 g = ? g",
+            "options": [
+                "40350",
+                "44275",
+                "39250",
+                "40250"
+            ],
+            "optionsEn": [
+                "40350",
+                "44275",
+                "39250",
+                "40250"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 40250",
+            "explanationEn": "Correct answer: 40250",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g008",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 kg = ? g",
+            "promptEn": "12 kg = ? g",
+            "options": [
+                "13200",
+                "12000",
+                "11000",
+                "12100"
+            ],
+            "optionsEn": [
+                "13200",
+                "12000",
+                "11000",
+                "12100"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 12000",
+            "explanationEn": "Correct answer: 12000",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g009",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "39 kg 250 g = ? g",
+            "promptEn": "39 kg 250 g = ? g",
+            "options": [
+                "38250",
+                "43175",
+                "39250",
+                "39350"
+            ],
+            "optionsEn": [
+                "38250",
+                "43175",
+                "39250",
+                "39350"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 39250",
+            "explanationEn": "Correct answer: 39250",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g010",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "19000 g = ? kg",
+            "promptEn": "19000 g = ? kg",
+            "options": [
+                "20",
+                "22",
+                "17",
+                "19"
+            ],
+            "optionsEn": [
+                "20",
+                "22",
+                "17",
+                "19"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 19",
+            "explanationEn": "Correct answer: 19",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g011",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "14000 g = ? kg",
+            "promptEn": "14000 g = ? kg",
+            "options": [
+                "15",
+                "17",
+                "12",
+                "14"
+            ],
+            "optionsEn": [
+                "15",
+                "17",
+                "12",
+                "14"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 14",
+            "explanationEn": "Correct answer: 14",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g012",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "14500 g = ? kg",
+            "promptEn": "14500 g = ? kg",
+            "options": [
+                "15.5",
+                "17.5",
+                "14.5",
+                "12.5"
+            ],
+            "optionsEn": [
+                "15.5",
+                "17.5",
+                "14.5",
+                "12.5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 14.5",
+            "explanationEn": "Correct answer: 14.5",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g013",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "20 kg 250 g = ? g",
+            "promptEn": "20 kg 250 g = ? g",
+            "options": [
+                "20350",
+                "22275",
+                "19250",
+                "20250"
+            ],
+            "optionsEn": [
+                "20350",
+                "22275",
+                "19250",
+                "20250"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 20250",
+            "explanationEn": "Correct answer: 20250",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g014",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "35 kg 250 g = ? g",
+            "promptEn": "35 kg 250 g = ? g",
+            "options": [
+                "35250",
+                "38775",
+                "35350",
+                "34250"
+            ],
+            "optionsEn": [
+                "35250",
+                "38775",
+                "35350",
+                "34250"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 35250",
+            "explanationEn": "Correct answer: 35250",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g015",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "34 kg = ? g",
+            "promptEn": "34 kg = ? g",
+            "options": [
+                "37400",
+                "34100",
+                "34000",
+                "33000"
+            ],
+            "optionsEn": [
+                "37400",
+                "34100",
+                "34000",
+                "33000"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 34000",
+            "explanationEn": "Correct answer: 34000",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g016",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 kg = ? g",
+            "promptEn": "3 kg = ? g",
+            "options": [
+                "3300",
+                "3000",
+                "2000",
+                "3100"
+            ],
+            "optionsEn": [
+                "3300",
+                "3000",
+                "2000",
+                "3100"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3000",
+            "explanationEn": "Correct answer: 3000",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g017",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "22 kg 250 g = ? g",
+            "promptEn": "22 kg 250 g = ? g",
+            "options": [
+                "24475",
+                "21250",
+                "22350",
+                "22250"
+            ],
+            "optionsEn": [
+                "24475",
+                "21250",
+                "22350",
+                "22250"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 22250",
+            "explanationEn": "Correct answer: 22250",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g018",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "37 kg 250 g = ? g",
+            "promptEn": "37 kg 250 g = ? g",
+            "options": [
+                "37350",
+                "40975",
+                "36250",
+                "37250"
+            ],
+            "optionsEn": [
+                "37350",
+                "40975",
+                "36250",
+                "37250"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 37250",
+            "explanationEn": "Correct answer: 37250",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g019",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12000 g = ? kg",
+            "promptEn": "12000 g = ? kg",
+            "options": [
+                "15",
+                "10",
+                "12",
+                "13"
+            ],
+            "optionsEn": [
+                "15",
+                "10",
+                "12",
+                "13"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g020",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 kg = ? g",
+            "promptEn": "10 kg = ? g",
+            "options": [
+                "11000",
+                "10100",
+                "9000",
+                "10000"
+            ],
+            "optionsEn": [
+                "11000",
+                "10100",
+                "9000",
+                "10000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10000",
+            "explanationEn": "Correct answer: 10000",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g021",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "19 kg = ? g",
+            "promptEn": "19 kg = ? g",
+            "options": [
+                "19100",
+                "18000",
+                "20900",
+                "19000"
+            ],
+            "optionsEn": [
+                "19100",
+                "18000",
+                "20900",
+                "19000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 19000",
+            "explanationEn": "Correct answer: 19000",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g022",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "18 kg = ? g",
+            "promptEn": "18 kg = ? g",
+            "options": [
+                "18100",
+                "19800",
+                "17000",
+                "18000"
+            ],
+            "optionsEn": [
+                "18100",
+                "19800",
+                "17000",
+                "18000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 18000",
+            "explanationEn": "Correct answer: 18000",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g023",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 kg 250 g = ? g",
+            "promptEn": "9 kg 250 g = ? g",
+            "options": [
+                "9250",
+                "9350",
+                "8250",
+                "10175"
+            ],
+            "optionsEn": [
+                "9250",
+                "9350",
+                "8250",
+                "10175"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 9250",
+            "explanationEn": "Correct answer: 9250",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g024",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 kg 250 g = ? g",
+            "promptEn": "12 kg 250 g = ? g",
+            "options": [
+                "11250",
+                "12250",
+                "12350",
+                "13475"
+            ],
+            "optionsEn": [
+                "11250",
+                "12250",
+                "12350",
+                "13475"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 12250",
+            "explanationEn": "Correct answer: 12250",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g025",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "23 kg = ? g",
+            "promptEn": "23 kg = ? g",
+            "options": [
+                "23000",
+                "23100",
+                "25300",
+                "22000"
+            ],
+            "optionsEn": [
+                "23000",
+                "23100",
+                "25300",
+                "22000"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 23000",
+            "explanationEn": "Correct answer: 23000",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g026",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 kg = ? g",
+            "promptEn": "2 kg = ? g",
+            "options": [
+                "2000",
+                "1000",
+                "2100",
+                "2200"
+            ],
+            "optionsEn": [
+                "2000",
+                "1000",
+                "2100",
+                "2200"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2000",
+            "explanationEn": "Correct answer: 2000",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g027",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "20 kg = ? g",
+            "promptEn": "20 kg = ? g",
+            "options": [
+                "19000",
+                "20100",
+                "22000",
+                "20000"
+            ],
+            "optionsEn": [
+                "19000",
+                "20100",
+                "22000",
+                "20000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 20000",
+            "explanationEn": "Correct answer: 20000",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g028",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15 kg = ? g",
+            "promptEn": "15 kg = ? g",
+            "options": [
+                "15100",
+                "15000",
+                "14000",
+                "16500"
+            ],
+            "optionsEn": [
+                "15100",
+                "15000",
+                "14000",
+                "16500"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 15000",
+            "explanationEn": "Correct answer: 15000",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g029",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "19 kg 250 g = ? g",
+            "promptEn": "19 kg 250 g = ? g",
+            "options": [
+                "21175",
+                "18250",
+                "19350",
+                "19250"
+            ],
+            "optionsEn": [
+                "21175",
+                "18250",
+                "19350",
+                "19250"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 19250",
+            "explanationEn": "Correct answer: 19250",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g030",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "34 kg 250 g = ? g",
+            "promptEn": "34 kg 250 g = ? g",
+            "options": [
+                "34350",
+                "33250",
+                "34250",
+                "37675"
+            ],
+            "optionsEn": [
+                "34350",
+                "33250",
+                "34250",
+                "37675"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 34250",
+            "explanationEn": "Correct answer: 34250",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g031",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "24 kg 250 g = ? g",
+            "promptEn": "24 kg 250 g = ? g",
+            "options": [
+                "23250",
+                "26675",
+                "24350",
+                "24250"
+            ],
+            "optionsEn": [
+                "23250",
+                "26675",
+                "24350",
+                "24250"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 24250",
+            "explanationEn": "Correct answer: 24250",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g032",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "26 kg = ? g",
+            "promptEn": "26 kg = ? g",
+            "options": [
+                "28600",
+                "26000",
+                "26100",
+                "25000"
+            ],
+            "optionsEn": [
+                "28600",
+                "26000",
+                "26100",
+                "25000"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 26000",
+            "explanationEn": "Correct answer: 26000",
+            "learningOutcome": "Mass: practice (mass)"
+        },
+        {
+            "key": "g7-ch13-g033",
+            "generated": true,
+            "topic": "mass",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12500 g = ? kg",
+            "promptEn": "12500 g = ? kg",
+            "options": [
+                "12.5",
+                "10.5",
+                "15.5",
+                "13.5"
+            ],
+            "optionsEn": [
+                "12.5",
+                "10.5",
+                "15.5",
+                "13.5"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 12.5",
+            "explanationEn": "Correct answer: 12.5",
+            "learningOutcome": "Mass: practice (mass)"
+        }
+    ]
 }

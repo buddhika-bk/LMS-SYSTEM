@@ -19,6 +19,7 @@ class GameController
             return ['world' => null, 'profile' => null, 'levels' => null];
         }
         $profile = $game->profile($world);
+        \App\Domain\Game\QuizService::closeOverdue($profile->id); // quizzes whose 10 minutes ran out
         $all = DB::table('game_levels')->where('world_id', $world->id)->orderBy('level_number')->get();
         $states = GameProgress::states($profile, $all);
         $levels = $all->where('status', 'published')->values();
@@ -89,6 +90,7 @@ class GameController
         }
 
         $profile = $game->profile($world);
+        \App\Domain\Game\QuizService::closeOverdue($profile->id); // quizzes whose 10 minutes ran out
         $states = GameProgress::states($profile, $levels);
 
         return ['world' => self::world($world), 'nodes' => $levels->map(function ($level) use ($states) {
@@ -112,6 +114,7 @@ class GameController
             ->where('status', 'published')->find($levelId) ?? abort(404);
         $world = $game->worlds()->find($level->world_id) ?? abort(404);
         $profile = $game->profile($world);
+        \App\Domain\Game\QuizService::closeOverdue($profile->id); // quizzes whose 10 minutes ran out
         $levels = DB::table('game_levels')->where('world_id', $world->id)->get();
         $state = GameProgress::states($profile, $levels)[$level->id];
         $attemptsUsed = DB::table('game_attempts')->where('profile_id', $profile->id)
@@ -131,9 +134,13 @@ class GameController
                 'id' => $level->id, 'number' => $level->level_number, 'title' => $level->title,
                 'topicSummary' => $level->topic_summary,
                 'topics' => $mapped->pluck('topic')->unique()->values(),
-                'objectives' => $mapped->pluck('learning_outcome')->filter()->unique()->take(6)->values(),
+                // The level's own curriculum outcomes (the part of the lesson it covers), else its questions' outcomes.
+                'objectives' => collect(json_decode($level->learning_outcomes ?? '[]', true) ?: $mapped->pluck('learning_outcome')
+                    ->reject(fn ($outcome) => str_contains((string) $outcome, ': practice ('))->all())->filter()->unique()->take(6)->values(),
+                'objectivesEn' => collect(preg_split('/\R/', (string) $level->topic_summary))->map(fn ($line) => trim($line))->filter()->take(6)->values(),
                 'questionCount' => $level->question_count,
-                'estimatedMinutes' => (int) ceil($level->question_count * 1.5),
+                'estimatedMinutes' => intdiv(\App\Domain\Game\GameDefaults::QUIZ_TIME_LIMIT_SECONDS, 60),
+                'timeLimitMinutes' => intdiv(\App\Domain\Game\GameDefaults::QUIZ_TIME_LIMIT_SECONDS, 60),
                 'passPercentage' => $level->pass_percentage,
                 'xpReward' => $level->xp_reward,
                 'maxAttempts' => $level->max_attempts,

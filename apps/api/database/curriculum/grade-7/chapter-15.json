@@ -1,233 +1,758 @@
 {
- "number": 15,
- "part": 2,
- "title": "සමීකරණ සහ සූත්‍ර",
- "titleEn": "Equations and Formulae",
- "outcomes": [
-  "එක් නොදන්නාවක් ඇති සරල සමීකරණයක් ගොඩනැගීම",
-  "සරල සමීකරණ විසඳීම",
-  "සරල සූත්‍ර ගොඩනැගීම",
-  "අනෙක් විචල්‍යවලට ධන පූර්ණ සංඛ්‍යා ආදේශ කර සූත්‍රයක විචල්‍යයක අගය සෙවීම"
- ],
- "outcomesEn": [
-  "Construct a simple equation in one unknown",
-  "Solve simple equations",
-  "Construct simple formulae",
-  "Find the value of a variable in a formula by substituting positive whole numbers"
- ],
- "questions": [
-  {
-   "key": "g7-ch15-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "x + 5 = 12 විසඳන්න. x හි අගය කීයද?",
-   "promptEn": "Solve x + 5 = 12. What is x?",
-   "answer": "7",
-   "explanation": "දෙපැත්තෙන්ම 5 අඩු කරයි: x = 12 − 5 = 7.",
-   "explanationEn": "Subtract 5 from both sides: x = 12 − 5 = 7.",
-   "learningOutcome": "Solve simple equations"
-  },
-  {
-   "key": "g7-ch15-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "y − 4 = 9 විසඳන්න. y හි අගය කීයද?",
-   "promptEn": "Solve y − 4 = 9. What is y?",
-   "answer": "13",
-   "explanation": "දෙපැත්තටම 4 එකතු කරයි: y = 13.",
-   "explanationEn": "Add 4 to both sides: y = 13.",
-   "learningOutcome": "Solve simple equations"
-  },
-  {
-   "key": "g7-ch15-q03",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "3a = 18 විසඳන්න. a හි අගය කීයද?",
-   "promptEn": "Solve 3a = 18. What is a?",
-   "answer": "6",
-   "explanation": "දෙපැත්තම 3 න් බෙදයි: a = 6.",
-   "explanationEn": "Divide both sides by 3: a = 6.",
-   "learningOutcome": "Solve simple equations"
-  },
-  {
-   "key": "g7-ch15-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "2x + 3 = 11 විසඳන්න. x හි අගය කීයද?",
-   "promptEn": "Solve 2x + 3 = 11. What is x?",
-   "answer": "4",
-   "explanation": "2x = 11 − 3 = 8. x = 8 ÷ 2 = 4.",
-   "explanationEn": "2x = 11 − 3 = 8, so x = 8 ÷ 2 = 4.",
-   "learningOutcome": "Solve simple equations"
-  },
-  {
-   "key": "g7-ch15-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "m/4 = 5 විසඳන්න. m හි අගය කීයද?",
-   "promptEn": "Solve m/4 = 5. What is m?",
-   "answer": "20",
-   "explanation": "දෙපැත්තම 4 න් ගුණ කරයි: m = 20.",
-   "explanationEn": "Multiply both sides by 4: m = 20.",
-   "learningOutcome": "Solve simple equations"
-  },
-  {
-   "key": "g7-ch15-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "5p − 7 = 18 විසඳන්න. p හි අගය කීයද?",
-   "promptEn": "Solve 5p − 7 = 18. What is p?",
-   "answer": "5",
-   "explanation": "5p = 25, p = 5.",
-   "explanationEn": "5p = 25, so p = 5.",
-   "learningOutcome": "Solve simple equations"
-  },
-  {
-   "key": "g7-ch15-q07",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "\"සංඛ්‍යාවකට 8 ක් එකතු කළ විට 20 ලැබේ.\" මෙය සමීකරණයක් ලෙස ලියූ විට කුමක්ද? (සංඛ්‍යාව x)",
-   "promptEn": "\"A number plus 8 equals 20.\" Write this as an equation (the number is x).",
-   "options": [
-    "x + 8 = 20",
-    "8x = 20",
-    "x − 8 = 20",
-    "x = 20 + 8"
-   ],
-   "optionsEn": [
-    "x + 8 = 20",
-    "8x = 20",
-    "x − 8 = 20",
-    "x = 20 + 8"
-   ],
-   "correct": 0,
-   "explanation": "x ට 8 එකතු කිරීම x + 8, එය 20 ට සමාන වේ.",
-   "explanationEn": "x plus 8 is x + 8, which equals 20.",
-   "learningOutcome": "Construct a simple equation"
-  },
-  {
-   "key": "g7-ch15-q08",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පෑන් 4 ක මිල රුපියල් 100 කි. එක් පෑනක මිල රුපියල් p නම් සමීකරණය කුමක්ද?",
-   "promptEn": "4 pens cost Rs. 100. If one pen costs Rs. p, which equation is correct?",
-   "options": [
-    "4p = 100",
-    "p + 4 = 100",
-    "p/4 = 100",
-    "100p = 4"
-   ],
-   "optionsEn": [
-    "4p = 100",
-    "p + 4 = 100",
-    "p/4 = 100",
-    "100p = 4"
-   ],
-   "correct": 0,
-   "explanation": "පෑන් 4 ක මිල 4p = 100. (p = 25)",
-   "explanationEn": "The cost of 4 pens is 4p = 100. (p = 25)",
-   "learningOutcome": "Construct a simple equation"
-  },
-  {
-   "key": "g7-ch15-q09",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "x = 3, x + 7 = 10 සමීකරණයේ විසඳුමයි.",
-   "promptEn": "x = 3 is the solution of x + 7 = 10.",
-   "correct": 0,
-   "explanation": "3 + 7 = 10. සමීකරණය තෘප්ත වේ.",
-   "explanationEn": "3 + 7 = 10, so it satisfies the equation.",
-   "learningOutcome": "Check solutions of equations"
-  },
-  {
-   "key": "g7-ch15-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "2x = 10 හි විසඳුම x = 20 වේ.",
-   "promptEn": "The solution of 2x = 10 is x = 20.",
-   "correct": 1,
-   "explanation": "2x = 10 → x = 10 ÷ 2 = 5.",
-   "explanationEn": "2x = 10 gives x = 10 ÷ 2 = 5.",
-   "learningOutcome": "Solve simple equations"
-  },
-  {
-   "key": "g7-ch15-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ඍජුකෝණාස්‍රයක දිග l හා පළල b නම් පරිමිතිය P සඳහා සූත්‍රය කුමක්ද?",
-   "promptEn": "A rectangle has length l and breadth b. What is the formula for its perimeter P?",
-   "options": [
-    "P = 2l + 2b",
-    "P = l × b",
-    "P = l + b",
-    "P = 4l"
-   ],
-   "optionsEn": [
-    "P = 2l + 2b",
-    "P = l × b",
-    "P = l + b",
-    "P = 4l"
-   ],
-   "correct": 0,
-   "explanation": "පාද හතර: l + b + l + b = 2l + 2b.",
-   "explanationEn": "The four sides are l + b + l + b = 2l + 2b.",
-   "learningOutcome": "Construct simple formulae"
-  },
-  {
-   "key": "g7-ch15-q12",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "P = 2l + 2b සූත්‍රයේ l = 7 හා b = 3 නම් P හි අගය කීයද?",
-   "promptEn": "In P = 2l + 2b, find P when l = 7 and b = 3.",
-   "answer": "20",
-   "explanation": "2 × 7 + 2 × 3 = 14 + 6 = 20.",
-   "explanationEn": "2 × 7 + 2 × 3 = 14 + 6 = 20.",
-   "learningOutcome": "Substitute into a formula"
-  },
-  {
-   "key": "g7-ch15-q13",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "v = u + at සූත්‍රයේ u = 5, a = 2, t = 3 නම් v හි අගය කීයද?",
-   "promptEn": "In v = u + at, find v when u = 5, a = 2 and t = 3.",
-   "answer": "11",
-   "explanation": "5 + 2 × 3 = 5 + 6 = 11.",
-   "explanationEn": "5 + 2 × 3 = 5 + 6 = 11.",
-   "learningOutcome": "Substitute into a formula"
-  },
-  {
-   "key": "g7-ch15-q14",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "පොතක මිල රුපියල් x කි. පොත් n ක මිල C නම් C සඳහා සූත්‍රය කුමක්ද?",
-   "promptEn": "A book costs Rs. x. If n books cost C, what is the formula for C?",
-   "options": [
-    "C = nx",
-    "C = n + x",
-    "C = x/n",
-    "C = n − x"
-   ],
-   "optionsEn": [
-    "C = nx",
-    "C = n + x",
-    "C = x/n",
-    "C = n − x"
-   ],
-   "correct": 0,
-   "explanation": "පොත් n ක් රුපියල් x බැගින් → C = n × x = nx.",
-   "explanationEn": "n books at Rs. x each: C = n × x = nx.",
-   "learningOutcome": "Construct simple formulae"
-  },
-  {
-   "key": "g7-ch15-q15",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "මා ළඟ ඇති අඹ ගණනේ දෙගුණයට 6 ක් එකතු කළ විට 30 ලැබේ. මා ළඟ ඇති අඹ ගණන කීයද?",
-   "promptEn": "Twice the number of mangoes I have, plus 6, is 30. How many mangoes do I have?",
-   "answer": "12",
-   "explanation": "2x + 6 = 30 → 2x = 24 → x = 12.",
-   "explanationEn": "2x + 6 = 30, so 2x = 24 and x = 12.",
-   "learningOutcome": "Construct and solve a simple equation"
-  }
- ]
+    "number": 15,
+    "part": 2,
+    "title": "සමීකරණ සහ සූත්‍ර",
+    "titleEn": "Equations and Formulae",
+    "outcomes": [
+        "එක් නොදන්නාවක් ඇති සරල සමීකරණයක් ගොඩනැගීම",
+        "සරල සමීකරණ විසඳීම",
+        "සරල සූත්‍ර ගොඩනැගීම",
+        "අනෙක් විචල්‍යවලට ධන පූර්ණ සංඛ්‍යා ආදේශ කර සූත්‍රයක විචල්‍යයක අගය සෙවීම"
+    ],
+    "outcomesEn": [
+        "Construct a simple equation in one unknown",
+        "Solve simple equations",
+        "Construct simple formulae",
+        "Find the value of a variable in a formula by substituting positive whole numbers"
+    ],
+    "questions": [
+        {
+            "key": "g7-ch15-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "x + 5 = 12 විසඳන්න. x හි අගය කීයද?",
+            "promptEn": "Solve x + 5 = 12. What is x?",
+            "answer": "7",
+            "explanation": "දෙපැත්තෙන්ම 5 අඩු කරයි: x = 12 − 5 = 7.",
+            "explanationEn": "Subtract 5 from both sides: x = 12 − 5 = 7.",
+            "learningOutcome": "Solve simple equations"
+        },
+        {
+            "key": "g7-ch15-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "y − 4 = 9 විසඳන්න. y හි අගය කීයද?",
+            "promptEn": "Solve y − 4 = 9. What is y?",
+            "answer": "13",
+            "explanation": "දෙපැත්තටම 4 එකතු කරයි: y = 13.",
+            "explanationEn": "Add 4 to both sides: y = 13.",
+            "learningOutcome": "Solve simple equations"
+        },
+        {
+            "key": "g7-ch15-q03",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "3a = 18 විසඳන්න. a හි අගය කීයද?",
+            "promptEn": "Solve 3a = 18. What is a?",
+            "answer": "6",
+            "explanation": "දෙපැත්තම 3 න් බෙදයි: a = 6.",
+            "explanationEn": "Divide both sides by 3: a = 6.",
+            "learningOutcome": "Solve simple equations"
+        },
+        {
+            "key": "g7-ch15-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "2x + 3 = 11 විසඳන්න. x හි අගය කීයද?",
+            "promptEn": "Solve 2x + 3 = 11. What is x?",
+            "answer": "4",
+            "explanation": "2x = 11 − 3 = 8. x = 8 ÷ 2 = 4.",
+            "explanationEn": "2x = 11 − 3 = 8, so x = 8 ÷ 2 = 4.",
+            "learningOutcome": "Solve simple equations"
+        },
+        {
+            "key": "g7-ch15-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "m/4 = 5 විසඳන්න. m හි අගය කීයද?",
+            "promptEn": "Solve m/4 = 5. What is m?",
+            "answer": "20",
+            "explanation": "දෙපැත්තම 4 න් ගුණ කරයි: m = 20.",
+            "explanationEn": "Multiply both sides by 4: m = 20.",
+            "learningOutcome": "Solve simple equations"
+        },
+        {
+            "key": "g7-ch15-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "5p − 7 = 18 විසඳන්න. p හි අගය කීයද?",
+            "promptEn": "Solve 5p − 7 = 18. What is p?",
+            "answer": "5",
+            "explanation": "5p = 25, p = 5.",
+            "explanationEn": "5p = 25, so p = 5.",
+            "learningOutcome": "Solve simple equations"
+        },
+        {
+            "key": "g7-ch15-q07",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "\"සංඛ්‍යාවකට 8 ක් එකතු කළ විට 20 ලැබේ.\" මෙය සමීකරණයක් ලෙස ලියූ විට කුමක්ද? (සංඛ්‍යාව x)",
+            "promptEn": "\"A number plus 8 equals 20.\" Write this as an equation (the number is x).",
+            "options": [
+                "x + 8 = 20",
+                "8x = 20",
+                "x − 8 = 20",
+                "x = 20 + 8"
+            ],
+            "optionsEn": [
+                "x + 8 = 20",
+                "8x = 20",
+                "x − 8 = 20",
+                "x = 20 + 8"
+            ],
+            "correct": 0,
+            "explanation": "x ට 8 එකතු කිරීම x + 8, එය 20 ට සමාන වේ.",
+            "explanationEn": "x plus 8 is x + 8, which equals 20.",
+            "learningOutcome": "Construct a simple equation"
+        },
+        {
+            "key": "g7-ch15-q08",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පෑන් 4 ක මිල රුපියල් 100 කි. එක් පෑනක මිල රුපියල් p නම් සමීකරණය කුමක්ද?",
+            "promptEn": "4 pens cost Rs. 100. If one pen costs Rs. p, which equation is correct?",
+            "options": [
+                "4p = 100",
+                "p + 4 = 100",
+                "p/4 = 100",
+                "100p = 4"
+            ],
+            "optionsEn": [
+                "4p = 100",
+                "p + 4 = 100",
+                "p/4 = 100",
+                "100p = 4"
+            ],
+            "correct": 0,
+            "explanation": "පෑන් 4 ක මිල 4p = 100. (p = 25)",
+            "explanationEn": "The cost of 4 pens is 4p = 100. (p = 25)",
+            "learningOutcome": "Construct a simple equation"
+        },
+        {
+            "key": "g7-ch15-q09",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "x = 3, x + 7 = 10 සමීකරණයේ විසඳුමයි.",
+            "promptEn": "x = 3 is the solution of x + 7 = 10.",
+            "correct": 0,
+            "explanation": "3 + 7 = 10. සමීකරණය තෘප්ත වේ.",
+            "explanationEn": "3 + 7 = 10, so it satisfies the equation.",
+            "learningOutcome": "Check solutions of equations"
+        },
+        {
+            "key": "g7-ch15-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "2x = 10 හි විසඳුම x = 20 වේ.",
+            "promptEn": "The solution of 2x = 10 is x = 20.",
+            "correct": 1,
+            "explanation": "2x = 10 → x = 10 ÷ 2 = 5.",
+            "explanationEn": "2x = 10 gives x = 10 ÷ 2 = 5.",
+            "learningOutcome": "Solve simple equations"
+        },
+        {
+            "key": "g7-ch15-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඍජුකෝණාස්‍රයක දිග l හා පළල b නම් පරිමිතිය P සඳහා සූත්‍රය කුමක්ද?",
+            "promptEn": "A rectangle has length l and breadth b. What is the formula for its perimeter P?",
+            "options": [
+                "P = 2l + 2b",
+                "P = l × b",
+                "P = l + b",
+                "P = 4l"
+            ],
+            "optionsEn": [
+                "P = 2l + 2b",
+                "P = l × b",
+                "P = l + b",
+                "P = 4l"
+            ],
+            "correct": 0,
+            "explanation": "පාද හතර: l + b + l + b = 2l + 2b.",
+            "explanationEn": "The four sides are l + b + l + b = 2l + 2b.",
+            "learningOutcome": "Construct simple formulae"
+        },
+        {
+            "key": "g7-ch15-q12",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "P = 2l + 2b සූත්‍රයේ l = 7 හා b = 3 නම් P හි අගය කීයද?",
+            "promptEn": "In P = 2l + 2b, find P when l = 7 and b = 3.",
+            "answer": "20",
+            "explanation": "2 × 7 + 2 × 3 = 14 + 6 = 20.",
+            "explanationEn": "2 × 7 + 2 × 3 = 14 + 6 = 20.",
+            "learningOutcome": "Substitute into a formula"
+        },
+        {
+            "key": "g7-ch15-q13",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "v = u + at සූත්‍රයේ u = 5, a = 2, t = 3 නම් v හි අගය කීයද?",
+            "promptEn": "In v = u + at, find v when u = 5, a = 2 and t = 3.",
+            "answer": "11",
+            "explanation": "5 + 2 × 3 = 5 + 6 = 11.",
+            "explanationEn": "5 + 2 × 3 = 5 + 6 = 11.",
+            "learningOutcome": "Substitute into a formula"
+        },
+        {
+            "key": "g7-ch15-q14",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "පොතක මිල රුපියල් x කි. පොත් n ක මිල C නම් C සඳහා සූත්‍රය කුමක්ද?",
+            "promptEn": "A book costs Rs. x. If n books cost C, what is the formula for C?",
+            "options": [
+                "C = nx",
+                "C = n + x",
+                "C = x/n",
+                "C = n − x"
+            ],
+            "optionsEn": [
+                "C = nx",
+                "C = n + x",
+                "C = x/n",
+                "C = n − x"
+            ],
+            "correct": 0,
+            "explanation": "පොත් n ක් රුපියල් x බැගින් → C = n × x = nx.",
+            "explanationEn": "n books at Rs. x each: C = n × x = nx.",
+            "learningOutcome": "Construct simple formulae"
+        },
+        {
+            "key": "g7-ch15-q15",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "මා ළඟ ඇති අඹ ගණනේ දෙගුණයට 6 ක් එකතු කළ විට 30 ලැබේ. මා ළඟ ඇති අඹ ගණන කීයද?",
+            "promptEn": "Twice the number of mangoes I have, plus 6, is 30. How many mangoes do I have?",
+            "answer": "12",
+            "explanation": "2x + 6 = 30 → 2x = 24 → x = 12.",
+            "explanationEn": "2x + 6 = 30, so 2x = 24 and x = 12.",
+            "learningOutcome": "Construct and solve a simple equation"
+        },
+        {
+            "key": "g7-ch15-g001",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x/9 = 9. x = ?",
+            "promptEn": "x/9 = 9. x = ?",
+            "options": [
+                "82",
+                "79",
+                "81",
+                "91"
+            ],
+            "optionsEn": [
+                "82",
+                "79",
+                "81",
+                "91"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 81",
+            "explanationEn": "Correct answer: 81",
+            "learningOutcome": "Equations and Formulae: practice (equations)"
+        },
+        {
+            "key": "g7-ch15-g002",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x/4 = 1. x = ?",
+            "promptEn": "x/4 = 1. x = ?",
+            "options": [
+                "4",
+                "5",
+                "7",
+                "2"
+            ],
+            "optionsEn": [
+                "4",
+                "5",
+                "7",
+                "2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Equations and Formulae: practice (equations)"
+        },
+        {
+            "key": "g7-ch15-g003",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8(x − 9) = -24. x = ?",
+            "promptEn": "8(x − 9) = -24. x = ?",
+            "options": [
+                "7",
+                "4",
+                "9",
+                "6"
+            ],
+            "optionsEn": [
+                "7",
+                "4",
+                "9",
+                "6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Equations and Formulae: practice (equations)"
+        },
+        {
+            "key": "g7-ch15-g004",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x/8 = 10. x = ?",
+            "promptEn": "x/8 = 10. x = ?",
+            "options": [
+                "90",
+                "78",
+                "80",
+                "81"
+            ],
+            "optionsEn": [
+                "90",
+                "78",
+                "80",
+                "81"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 80",
+            "explanationEn": "Correct answer: 80",
+            "learningOutcome": "Equations and Formulae: practice (equations)"
+        },
+        {
+            "key": "g7-ch15-g005",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9(x − 1) = 72. x = ?",
+            "promptEn": "9(x − 1) = 72. x = ?",
+            "options": [
+                "10",
+                "12",
+                "9",
+                "7"
+            ],
+            "optionsEn": [
+                "10",
+                "12",
+                "9",
+                "7"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Equations and Formulae: practice (equations)"
+        },
+        {
+            "key": "g7-ch15-g006",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x/6 = 6. x = ?",
+            "promptEn": "x/6 = 6. x = ?",
+            "options": [
+                "46",
+                "36",
+                "37",
+                "34"
+            ],
+            "optionsEn": [
+                "46",
+                "36",
+                "37",
+                "34"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 36",
+            "explanationEn": "Correct answer: 36",
+            "learningOutcome": "Equations and Formulae: practice (equations)"
+        },
+        {
+            "key": "g7-ch15-g007",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8x + 17 = 105. x = ?",
+            "promptEn": "8x + 17 = 105. x = ?",
+            "options": [
+                "9",
+                "12",
+                "11",
+                "14"
+            ],
+            "optionsEn": [
+                "9",
+                "12",
+                "11",
+                "14"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 11",
+            "explanationEn": "Correct answer: 11",
+            "learningOutcome": "Equations and Formulae: practice (equations)"
+        },
+        {
+            "key": "g7-ch15-g008",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6x + 13 = 37. x = ?",
+            "promptEn": "6x + 13 = 37. x = ?",
+            "options": [
+                "5",
+                "4",
+                "7",
+                "2"
+            ],
+            "optionsEn": [
+                "5",
+                "4",
+                "7",
+                "2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Equations and Formulae: practice (equations)"
+        },
+        {
+            "key": "g7-ch15-g009",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5x + 10 = 65. x = ?",
+            "promptEn": "5x + 10 = 65. x = ?",
+            "options": [
+                "9",
+                "14",
+                "11",
+                "12"
+            ],
+            "optionsEn": [
+                "9",
+                "14",
+                "11",
+                "12"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 11",
+            "explanationEn": "Correct answer: 11",
+            "learningOutcome": "Equations and Formulae: practice (equations)"
+        },
+        {
+            "key": "g7-ch15-g010",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9x + 15 = 123. x = ?",
+            "promptEn": "9x + 15 = 123. x = ?",
+            "options": [
+                "15",
+                "13",
+                "12",
+                "10"
+            ],
+            "optionsEn": [
+                "15",
+                "13",
+                "12",
+                "10"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Equations and Formulae: practice (equations)"
+        },
+        {
+            "key": "g7-ch15-g011",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x/5 = 3. x = ?",
+            "promptEn": "x/5 = 3. x = ?",
+            "options": [
+                "15",
+                "18",
+                "16",
+                "13"
+            ],
+            "optionsEn": [
+                "15",
+                "18",
+                "16",
+                "13"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 15",
+            "explanationEn": "Correct answer: 15",
+            "learningOutcome": "Equations and Formulae: practice (equations)"
+        },
+        {
+            "key": "g7-ch15-g012",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x/8 = 1. x = ?",
+            "promptEn": "x/8 = 1. x = ?",
+            "options": [
+                "9",
+                "6",
+                "11",
+                "8"
+            ],
+            "optionsEn": [
+                "9",
+                "6",
+                "11",
+                "8"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Equations and Formulae: practice (equations)"
+        },
+        {
+            "key": "g7-ch15-g013",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9x + 18 = 126. x = ?",
+            "promptEn": "9x + 18 = 126. x = ?",
+            "options": [
+                "10",
+                "13",
+                "15",
+                "12"
+            ],
+            "optionsEn": [
+                "10",
+                "13",
+                "15",
+                "12"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Equations and Formulae: practice (equations)"
+        },
+        {
+            "key": "g7-ch15-g014",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x/4 = 8. x = ?",
+            "promptEn": "x/4 = 8. x = ?",
+            "options": [
+                "42",
+                "32",
+                "30",
+                "33"
+            ],
+            "optionsEn": [
+                "42",
+                "32",
+                "30",
+                "33"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 32",
+            "explanationEn": "Correct answer: 32",
+            "learningOutcome": "Equations and Formulae: practice (equations)"
+        },
+        {
+            "key": "g7-ch15-g015",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x/7 = 10. x = ?",
+            "promptEn": "x/7 = 10. x = ?",
+            "options": [
+                "71",
+                "80",
+                "70",
+                "68"
+            ],
+            "optionsEn": [
+                "71",
+                "80",
+                "70",
+                "68"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 70",
+            "explanationEn": "Correct answer: 70",
+            "learningOutcome": "Equations and Formulae: practice (equations)"
+        },
+        {
+            "key": "g7-ch15-g016",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5(x − 5) = 10. x = ?",
+            "promptEn": "5(x − 5) = 10. x = ?",
+            "options": [
+                "7",
+                "5",
+                "8",
+                "10"
+            ],
+            "optionsEn": [
+                "7",
+                "5",
+                "8",
+                "10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Equations and Formulae: practice (equations)"
+        },
+        {
+            "key": "g7-ch15-g017",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5(x − 16) = -70. x = ?",
+            "promptEn": "5(x − 16) = -70. x = ?",
+            "options": [
+                "0",
+                "3",
+                "2",
+                "5"
+            ],
+            "optionsEn": [
+                "0",
+                "3",
+                "2",
+                "5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Equations and Formulae: practice (equations)"
+        },
+        {
+            "key": "g7-ch15-g018",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7x + 10 = 94. x = ?",
+            "promptEn": "7x + 10 = 94. x = ?",
+            "options": [
+                "13",
+                "10",
+                "12",
+                "15"
+            ],
+            "optionsEn": [
+                "13",
+                "10",
+                "12",
+                "15"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Equations and Formulae: practice (equations)"
+        },
+        {
+            "key": "g7-ch15-g019",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7x + 13 = 90. x = ?",
+            "promptEn": "7x + 13 = 90. x = ?",
+            "options": [
+                "9",
+                "14",
+                "12",
+                "11"
+            ],
+            "optionsEn": [
+                "9",
+                "14",
+                "12",
+                "11"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 11",
+            "explanationEn": "Correct answer: 11",
+            "learningOutcome": "Equations and Formulae: practice (equations)"
+        },
+        {
+            "key": "g7-ch15-g020",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x/9 = 5. x = ?",
+            "promptEn": "x/9 = 5. x = ?",
+            "options": [
+                "45",
+                "46",
+                "55",
+                "43"
+            ],
+            "optionsEn": [
+                "45",
+                "46",
+                "55",
+                "43"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 45",
+            "explanationEn": "Correct answer: 45",
+            "learningOutcome": "Equations and Formulae: practice (equations)"
+        },
+        {
+            "key": "g7-ch15-g021",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5(x − 8) = -15. x = ?",
+            "promptEn": "5(x − 8) = -15. x = ?",
+            "options": [
+                "5",
+                "3",
+                "8",
+                "6"
+            ],
+            "optionsEn": [
+                "5",
+                "3",
+                "8",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Equations and Formulae: practice (equations)"
+        }
+    ]
 }

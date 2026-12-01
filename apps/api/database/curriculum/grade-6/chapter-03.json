@@ -1,209 +1,5134 @@
 {
- "number": 3,
- "part": 1,
- "title": "පූර්ණ සංඛ්‍යා මත ගණිත කර්ම",
- "titleEn": "Mathematical Operations on Whole Numbers",
- "outcomes": [
-  "පූර්ණ සංඛ්‍යා එකතු කිරීම",
-  "විශාල පූර්ණ සංඛ්‍යාවකින් පූර්ණ සංඛ්‍යාවක් අඩු කිරීම",
-  "පූර්ණ සංඛ්‍යා ගුණ කිරීම",
-  "පූර්ණ සංඛ්‍යාවක් පූර්ණ සංඛ්‍යාවකින් බෙදීම"
- ],
- "outcomesEn": [
-  "Add whole numbers",
-  "Subtract a whole number from a larger whole number",
-  "Multiply whole numbers",
-  "Divide a whole number by a whole number"
- ],
- "questions": [
-  {
-   "key": "g6-ch03-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "3 456 + 2 318 හි අගය සොයන්න.",
-   "promptEn": "Find the value of 3 456 + 2 318.",
-   "answer": "5774",
-   "explanation": "ඒකක: 6 + 8 = 14 (4 තබා 1 රැගෙන යන්න), දහය: 5 + 1 + 1 = 7, සියය: 4 + 3 = 7, දහස්: 3 + 2 = 5 → 5774.",
-   "explanationEn": "Ones 6 + 8 = 14 (write 4, carry 1), tens 5 + 1 + 1 = 7, hundreds 4 + 3 = 7, thousands 3 + 2 = 5 → 5774.",
-   "learningOutcome": "Add whole numbers"
-  },
-  {
-   "key": "g6-ch03-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "8 000 − 2 745 හි අගය සොයන්න.",
-   "promptEn": "Find the value of 8 000 − 2 745.",
-   "answer": "5255",
-   "explanation": "8000 − 2745 = 5255. පරීක්ෂාව: 5255 + 2745 = 8000.",
-   "explanationEn": "8000 − 2745 = 5255. Check: 5255 + 2745 = 8000.",
-   "learningOutcome": "Subtract whole numbers"
-  },
-  {
-   "key": "g6-ch03-q03",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "46 × 7 හි අගය සොයන්න.",
-   "promptEn": "Find the value of 46 × 7.",
-   "answer": "322",
-   "explanation": "40 × 7 = 280, 6 × 7 = 42, 280 + 42 = 322.",
-   "explanationEn": "40 × 7 = 280 and 6 × 7 = 42, so 280 + 42 = 322.",
-   "learningOutcome": "Multiply whole numbers"
-  },
-  {
-   "key": "g6-ch03-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "125 × 24 හි අගය සොයන්න.",
-   "promptEn": "Find the value of 125 × 24.",
-   "answer": "3000",
-   "explanation": "125 × 24 = 125 × 4 × 6 = 500 × 6 = 3000.",
-   "explanationEn": "125 × 24 = 125 × 4 × 6 = 500 × 6 = 3000.",
-   "learningOutcome": "Multiply whole numbers"
-  },
-  {
-   "key": "g6-ch03-q05",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "936 ÷ 4 හි අගය සොයන්න.",
-   "promptEn": "Find the value of 936 ÷ 4.",
-   "answer": "234",
-   "explanation": "936 ÷ 4 = 234. පරීක්ෂාව: 234 × 4 = 936.",
-   "explanationEn": "936 ÷ 4 = 234. Check: 234 × 4 = 936.",
-   "learningOutcome": "Divide whole numbers"
-  },
-  {
-   "key": "g6-ch03-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "පාසලක සිසුන් 1 248 ක් සිටී. ඔවුන් පන්ති 32 කට සමානව බෙදූ විට එක් පන්තියක සිසුන් කී දෙනෙක් සිටීද?",
-   "promptEn": "A school has 1 248 students. If they are shared equally among 32 classes, how many students are in each class?",
-   "answer": "39",
-   "explanation": "1248 ÷ 32 = 39. පරීක්ෂාව: 39 × 32 = 1248.",
-   "explanationEn": "1248 ÷ 32 = 39. Check: 39 × 32 = 1248.",
-   "learningOutcome": "Solve problems by dividing whole numbers"
-  },
-  {
-   "key": "g6-ch03-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "එක් පොතක මිල රුපියල් 85 කි. එවැනි පොත් 12 ක මිල කීයද? (රුපියල්වලින්)",
-   "promptEn": "One book costs Rs. 85. What is the cost of 12 such books in rupees?",
-   "answer": "1020",
-   "explanation": "85 × 12 = 85 × 10 + 85 × 2 = 850 + 170 = 1020.",
-   "explanationEn": "85 × 12 = 85 × 10 + 85 × 2 = 850 + 170 = 1020.",
-   "learningOutcome": "Solve problems by multiplying whole numbers"
-  },
-  {
-   "key": "g6-ch03-q08",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ගොවියෙකු පළමු දිනයේ පොල් ගෙඩි 2 350 ක් ද දෙවන දිනයේ 1 875 ක් ද කැඩීය. ඔහු දින දෙකේදී කැඩූ පොල් ගෙඩි ගණන කීයද?",
-   "promptEn": "A farmer picked 2 350 coconuts on the first day and 1 875 on the second day. How many coconuts did he pick altogether?",
-   "answer": "4225",
-   "explanation": "2350 + 1875 = 4225.",
-   "explanationEn": "2350 + 1875 = 4225.",
-   "learningOutcome": "Solve problems by adding whole numbers"
-  },
-  {
-   "key": "g6-ch03-q09",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "රුපියල් 5 000 ක් රැගෙන ගිය අම්මා රුපියල් 3 260 ක බඩු මිල දී ගත්තාය. ඉතිරි මුදල කීයද? (රුපියල්වලින්)",
-   "promptEn": "Mother took Rs. 5 000 and bought goods worth Rs. 3 260. How much money is left in rupees?",
-   "answer": "1740",
-   "explanation": "5000 − 3260 = 1740.",
-   "explanationEn": "5000 − 3260 = 1740.",
-   "learningOutcome": "Solve problems by subtracting whole numbers"
-  },
-  {
-   "key": "g6-ch03-q10",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "ඕනෑම පූර්ණ සංඛ්‍යාවක් 1 න් ගුණ කළ විට ලැබෙන්නේ කුමක්ද?",
-   "promptEn": "What do you get when any whole number is multiplied by 1?",
-   "options": [
-    "එම සංඛ්‍යාව ම",
-    "0",
-    "1",
-    "සංඛ්‍යාවේ දෙගුණය"
-   ],
-   "optionsEn": [
-    "The same number",
-    "0",
-    "1",
-    "Double the number"
-   ],
-   "correct": 0,
-   "explanation": "උදාහරණය: 57 × 1 = 57.",
-   "explanationEn": "For example, 57 × 1 = 57.",
-   "learningOutcome": "Know properties of multiplication"
-  },
-  {
-   "key": "g6-ch03-q11",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "ඕනෑම පූර්ණ සංඛ්‍යාවක් 0 න් ගුණ කළ විට පිළිතුර 0 වේ.",
-   "promptEn": "Any whole number multiplied by 0 gives 0.",
-   "correct": 0,
-   "explanation": "උදාහරණය: 345 × 0 = 0.",
-   "explanationEn": "For example, 345 × 0 = 0.",
-   "learningOutcome": "Know properties of multiplication"
-  },
-  {
-   "key": "g6-ch03-q12",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "36 + 47 = 47 + 36 වේ.",
-   "promptEn": "36 + 47 = 47 + 36.",
-   "correct": 0,
-   "explanation": "එකතු කිරීමේදී සංඛ්‍යා මාරු කළත් පිළිතුර වෙනස් නොවේ. දෙපැත්තම 83 යි.",
-   "explanationEn": "Changing the order of numbers in addition does not change the answer. Both sides equal 83.",
-   "learningOutcome": "Know properties of addition"
-  },
-  {
-   "key": "g6-ch03-q13",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "50 − 20 = 20 − 50 වේ.",
-   "promptEn": "50 − 20 = 20 − 50.",
-   "correct": 1,
-   "explanation": "අඩු කිරීමේදී පිළිවෙළ වැදගත්ය. 50 − 20 = 30, නමුත් 20 න් 50 අඩු කිරීම පූර්ණ සංඛ්‍යාවලින් කළ නොහැක.",
-   "explanationEn": "Order matters in subtraction. 50 − 20 = 30, but 50 cannot be taken from 20 within whole numbers.",
-   "learningOutcome": "Know properties of subtraction"
-  },
-  {
-   "key": "g6-ch03-q14",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "75 ÷ 6 බෙදූ විට ලබ්ධිය හා ශේෂය කුමක්ද?",
-   "promptEn": "When 75 is divided by 6, what are the quotient and the remainder?",
-   "options": [
-    "ලබ්ධිය 12, ශේෂය 3",
-    "ලබ්ධිය 12, ශේෂය 0",
-    "ලබ්ධිය 13, ශේෂය 3",
-    "ලබ්ධිය 11, ශේෂය 9"
-   ],
-   "optionsEn": [
-    "Quotient 12, remainder 3",
-    "Quotient 12, remainder 0",
-    "Quotient 13, remainder 3",
-    "Quotient 11, remainder 9"
-   ],
-   "correct": 0,
-   "explanation": "6 × 12 = 72, 75 − 72 = 3. එබැවින් ලබ්ධිය 12 ද ශේෂය 3 ද වේ.",
-   "explanationEn": "6 × 12 = 72 and 75 − 72 = 3, so the quotient is 12 and the remainder is 3.",
-   "learningOutcome": "Divide with a remainder"
-  },
-  {
-   "key": "g6-ch03-q15",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "බස් රථයක ආසන 45 ක් ඇත. සිසුන් 300 ක් චාරිකාවක් යාමට අවශ්‍ය අවම බස් රථ ගණන කීයද?",
-   "promptEn": "A bus has 45 seats. What is the least number of buses needed to take 300 students on a trip?",
-   "answer": "7",
-   "explanation": "300 ÷ 45 = 6 ශේෂය 30. ඉතිරි සිසුන් 30 සඳහා තවත් බසයක් අවශ්‍ය නිසා බස් 7 කි.",
-   "explanationEn": "300 ÷ 45 = 6 remainder 30. The remaining 30 students need one more bus, so 7 buses.",
-   "learningOutcome": "Solve problems by dividing whole numbers"
-  }
- ]
+    "number": 3,
+    "part": 1,
+    "title": "පූර්ණ සංඛ්‍යා මත ගණිත කර්ම",
+    "titleEn": "Mathematical Operations on Whole Numbers",
+    "outcomes": [
+        "පූර්ණ සංඛ්‍යා එකතු කිරීම",
+        "විශාල පූර්ණ සංඛ්‍යාවකින් පූර්ණ සංඛ්‍යාවක් අඩු කිරීම",
+        "පූර්ණ සංඛ්‍යා ගුණ කිරීම",
+        "පූර්ණ සංඛ්‍යාවක් පූර්ණ සංඛ්‍යාවකින් බෙදීම"
+    ],
+    "outcomesEn": [
+        "Add whole numbers",
+        "Subtract a whole number from a larger whole number",
+        "Multiply whole numbers",
+        "Divide a whole number by a whole number"
+    ],
+    "questions": [
+        {
+            "key": "g6-ch03-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "3 456 + 2 318 හි අගය සොයන්න.",
+            "promptEn": "Find the value of 3 456 + 2 318.",
+            "answer": "5774",
+            "explanation": "ඒකක: 6 + 8 = 14 (4 තබා 1 රැගෙන යන්න), දහය: 5 + 1 + 1 = 7, සියය: 4 + 3 = 7, දහස්: 3 + 2 = 5 → 5774.",
+            "explanationEn": "Ones 6 + 8 = 14 (write 4, carry 1), tens 5 + 1 + 1 = 7, hundreds 4 + 3 = 7, thousands 3 + 2 = 5 → 5774.",
+            "learningOutcome": "Add whole numbers"
+        },
+        {
+            "key": "g6-ch03-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "8 000 − 2 745 හි අගය සොයන්න.",
+            "promptEn": "Find the value of 8 000 − 2 745.",
+            "answer": "5255",
+            "explanation": "8000 − 2745 = 5255. පරීක්ෂාව: 5255 + 2745 = 8000.",
+            "explanationEn": "8000 − 2745 = 5255. Check: 5255 + 2745 = 8000.",
+            "learningOutcome": "Subtract whole numbers"
+        },
+        {
+            "key": "g6-ch03-q03",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "46 × 7 හි අගය සොයන්න.",
+            "promptEn": "Find the value of 46 × 7.",
+            "answer": "322",
+            "explanation": "40 × 7 = 280, 6 × 7 = 42, 280 + 42 = 322.",
+            "explanationEn": "40 × 7 = 280 and 6 × 7 = 42, so 280 + 42 = 322.",
+            "learningOutcome": "Multiply whole numbers"
+        },
+        {
+            "key": "g6-ch03-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "125 × 24 හි අගය සොයන්න.",
+            "promptEn": "Find the value of 125 × 24.",
+            "answer": "3000",
+            "explanation": "125 × 24 = 125 × 4 × 6 = 500 × 6 = 3000.",
+            "explanationEn": "125 × 24 = 125 × 4 × 6 = 500 × 6 = 3000.",
+            "learningOutcome": "Multiply whole numbers"
+        },
+        {
+            "key": "g6-ch03-q05",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "936 ÷ 4 හි අගය සොයන්න.",
+            "promptEn": "Find the value of 936 ÷ 4.",
+            "answer": "234",
+            "explanation": "936 ÷ 4 = 234. පරීක්ෂාව: 234 × 4 = 936.",
+            "explanationEn": "936 ÷ 4 = 234. Check: 234 × 4 = 936.",
+            "learningOutcome": "Divide whole numbers"
+        },
+        {
+            "key": "g6-ch03-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "පාසලක සිසුන් 1 248 ක් සිටී. ඔවුන් පන්ති 32 කට සමානව බෙදූ විට එක් පන්තියක සිසුන් කී දෙනෙක් සිටීද?",
+            "promptEn": "A school has 1 248 students. If they are shared equally among 32 classes, how many students are in each class?",
+            "answer": "39",
+            "explanation": "1248 ÷ 32 = 39. පරීක්ෂාව: 39 × 32 = 1248.",
+            "explanationEn": "1248 ÷ 32 = 39. Check: 39 × 32 = 1248.",
+            "learningOutcome": "Solve problems by dividing whole numbers"
+        },
+        {
+            "key": "g6-ch03-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "එක් පොතක මිල රුපියල් 85 කි. එවැනි පොත් 12 ක මිල කීයද? (රුපියල්වලින්)",
+            "promptEn": "One book costs Rs. 85. What is the cost of 12 such books in rupees?",
+            "answer": "1020",
+            "explanation": "85 × 12 = 85 × 10 + 85 × 2 = 850 + 170 = 1020.",
+            "explanationEn": "85 × 12 = 85 × 10 + 85 × 2 = 850 + 170 = 1020.",
+            "learningOutcome": "Solve problems by multiplying whole numbers"
+        },
+        {
+            "key": "g6-ch03-q08",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ගොවියෙකු පළමු දිනයේ පොල් ගෙඩි 2 350 ක් ද දෙවන දිනයේ 1 875 ක් ද කැඩීය. ඔහු දින දෙකේදී කැඩූ පොල් ගෙඩි ගණන කීයද?",
+            "promptEn": "A farmer picked 2 350 coconuts on the first day and 1 875 on the second day. How many coconuts did he pick altogether?",
+            "answer": "4225",
+            "explanation": "2350 + 1875 = 4225.",
+            "explanationEn": "2350 + 1875 = 4225.",
+            "learningOutcome": "Solve problems by adding whole numbers"
+        },
+        {
+            "key": "g6-ch03-q09",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "රුපියල් 5 000 ක් රැගෙන ගිය අම්මා රුපියල් 3 260 ක බඩු මිල දී ගත්තාය. ඉතිරි මුදල කීයද? (රුපියල්වලින්)",
+            "promptEn": "Mother took Rs. 5 000 and bought goods worth Rs. 3 260. How much money is left in rupees?",
+            "answer": "1740",
+            "explanation": "5000 − 3260 = 1740.",
+            "explanationEn": "5000 − 3260 = 1740.",
+            "learningOutcome": "Solve problems by subtracting whole numbers"
+        },
+        {
+            "key": "g6-ch03-q10",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "ඕනෑම පූර්ණ සංඛ්‍යාවක් 1 න් ගුණ කළ විට ලැබෙන්නේ කුමක්ද?",
+            "promptEn": "What do you get when any whole number is multiplied by 1?",
+            "options": [
+                "එම සංඛ්‍යාව ම",
+                "0",
+                "1",
+                "සංඛ්‍යාවේ දෙගුණය"
+            ],
+            "optionsEn": [
+                "The same number",
+                "0",
+                "1",
+                "Double the number"
+            ],
+            "correct": 0,
+            "explanation": "උදාහරණය: 57 × 1 = 57.",
+            "explanationEn": "For example, 57 × 1 = 57.",
+            "learningOutcome": "Know properties of multiplication"
+        },
+        {
+            "key": "g6-ch03-q11",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "ඕනෑම පූර්ණ සංඛ්‍යාවක් 0 න් ගුණ කළ විට පිළිතුර 0 වේ.",
+            "promptEn": "Any whole number multiplied by 0 gives 0.",
+            "correct": 0,
+            "explanation": "උදාහරණය: 345 × 0 = 0.",
+            "explanationEn": "For example, 345 × 0 = 0.",
+            "learningOutcome": "Know properties of multiplication"
+        },
+        {
+            "key": "g6-ch03-q12",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "36 + 47 = 47 + 36 වේ.",
+            "promptEn": "36 + 47 = 47 + 36.",
+            "correct": 0,
+            "explanation": "එකතු කිරීමේදී සංඛ්‍යා මාරු කළත් පිළිතුර වෙනස් නොවේ. දෙපැත්තම 83 යි.",
+            "explanationEn": "Changing the order of numbers in addition does not change the answer. Both sides equal 83.",
+            "learningOutcome": "Know properties of addition"
+        },
+        {
+            "key": "g6-ch03-q13",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "50 − 20 = 20 − 50 වේ.",
+            "promptEn": "50 − 20 = 20 − 50.",
+            "correct": 1,
+            "explanation": "අඩු කිරීමේදී පිළිවෙළ වැදගත්ය. 50 − 20 = 30, නමුත් 20 න් 50 අඩු කිරීම පූර්ණ සංඛ්‍යාවලින් කළ නොහැක.",
+            "explanationEn": "Order matters in subtraction. 50 − 20 = 30, but 50 cannot be taken from 20 within whole numbers.",
+            "learningOutcome": "Know properties of subtraction"
+        },
+        {
+            "key": "g6-ch03-q14",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "75 ÷ 6 බෙදූ විට ලබ්ධිය හා ශේෂය කුමක්ද?",
+            "promptEn": "When 75 is divided by 6, what are the quotient and the remainder?",
+            "options": [
+                "ලබ්ධිය 12, ශේෂය 3",
+                "ලබ්ධිය 12, ශේෂය 0",
+                "ලබ්ධිය 13, ශේෂය 3",
+                "ලබ්ධිය 11, ශේෂය 9"
+            ],
+            "optionsEn": [
+                "Quotient 12, remainder 3",
+                "Quotient 12, remainder 0",
+                "Quotient 13, remainder 3",
+                "Quotient 11, remainder 9"
+            ],
+            "correct": 0,
+            "explanation": "6 × 12 = 72, 75 − 72 = 3. එබැවින් ලබ්ධිය 12 ද ශේෂය 3 ද වේ.",
+            "explanationEn": "6 × 12 = 72 and 75 − 72 = 3, so the quotient is 12 and the remainder is 3.",
+            "learningOutcome": "Divide with a remainder"
+        },
+        {
+            "key": "g6-ch03-q15",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "බස් රථයක ආසන 45 ක් ඇත. සිසුන් 300 ක් චාරිකාවක් යාමට අවශ්‍ය අවම බස් රථ ගණන කීයද?",
+            "promptEn": "A bus has 45 seats. What is the least number of buses needed to take 300 students on a trip?",
+            "answer": "7",
+            "explanation": "300 ÷ 45 = 6 ශේෂය 30. ඉතිරි සිසුන් 30 සඳහා තවත් බසයක් අවශ්‍ය නිසා බස් 7 කි.",
+            "explanationEn": "300 ÷ 45 = 6 remainder 30. The remaining 30 students need one more bus, so 7 buses.",
+            "learningOutcome": "Solve problems by dividing whole numbers"
+        },
+        {
+            "key": "g6-ch03-g001",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "37 × 10",
+            "promptEn": "37 × 10",
+            "options": [
+                "371",
+                "370",
+                "380",
+                "368"
+            ],
+            "optionsEn": [
+                "371",
+                "370",
+                "380",
+                "368"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 370",
+            "explanationEn": "Correct answer: 370",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g002",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "69 + 84 − 12",
+            "promptEn": "69 + 84 − 12",
+            "options": [
+                "139",
+                "151",
+                "142",
+                "141"
+            ],
+            "optionsEn": [
+                "139",
+                "151",
+                "142",
+                "141"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 141",
+            "explanationEn": "Correct answer: 141",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g003",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 × (62 − 5)",
+            "promptEn": "5 × (62 − 5)",
+            "options": [
+                "283",
+                "286",
+                "295",
+                "285"
+            ],
+            "optionsEn": [
+                "283",
+                "286",
+                "295",
+                "285"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 285",
+            "explanationEn": "Correct answer: 285",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g004",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "536 ÷ 8",
+            "promptEn": "536 ÷ 8",
+            "options": [
+                "65",
+                "68",
+                "67",
+                "77"
+            ],
+            "optionsEn": [
+                "65",
+                "68",
+                "67",
+                "77"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 67",
+            "explanationEn": "Correct answer: 67",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g005",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 × (36 − 8)",
+            "promptEn": "8 × (36 − 8)",
+            "options": [
+                "224",
+                "222",
+                "234",
+                "225"
+            ],
+            "optionsEn": [
+                "224",
+                "222",
+                "234",
+                "225"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 224",
+            "explanationEn": "Correct answer: 224",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g006",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "90 + 21 − 3",
+            "promptEn": "90 + 21 − 3",
+            "options": [
+                "118",
+                "108",
+                "106",
+                "109"
+            ],
+            "optionsEn": [
+                "118",
+                "108",
+                "106",
+                "109"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 108",
+            "explanationEn": "Correct answer: 108",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g007",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "77 + 70 − 10",
+            "promptEn": "77 + 70 − 10",
+            "options": [
+                "135",
+                "137",
+                "138",
+                "147"
+            ],
+            "optionsEn": [
+                "135",
+                "137",
+                "138",
+                "147"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 137",
+            "explanationEn": "Correct answer: 137",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g008",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 × (62 − 7)",
+            "promptEn": "7 × (62 − 7)",
+            "options": [
+                "385",
+                "386",
+                "383",
+                "395"
+            ],
+            "optionsEn": [
+                "385",
+                "386",
+                "383",
+                "395"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 385",
+            "explanationEn": "Correct answer: 385",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g009",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "371 ÷ 7",
+            "promptEn": "371 ÷ 7",
+            "options": [
+                "54",
+                "53",
+                "51",
+                "63"
+            ],
+            "optionsEn": [
+                "54",
+                "53",
+                "51",
+                "63"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 53",
+            "explanationEn": "Correct answer: 53",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g010",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "576 ÷ 6",
+            "promptEn": "576 ÷ 6",
+            "options": [
+                "106",
+                "96",
+                "94",
+                "97"
+            ],
+            "optionsEn": [
+                "106",
+                "96",
+                "94",
+                "97"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 96",
+            "explanationEn": "Correct answer: 96",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g011",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "946 ÷ 11",
+            "promptEn": "946 ÷ 11",
+            "options": [
+                "86",
+                "84",
+                "87",
+                "96"
+            ],
+            "optionsEn": [
+                "86",
+                "84",
+                "87",
+                "96"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 86",
+            "explanationEn": "Correct answer: 86",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g012",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "82 × 4",
+            "promptEn": "82 × 4",
+            "options": [
+                "326",
+                "328",
+                "329",
+                "338"
+            ],
+            "optionsEn": [
+                "326",
+                "328",
+                "329",
+                "338"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 328",
+            "explanationEn": "Correct answer: 328",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g013",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11 × (48 − 11)",
+            "promptEn": "11 × (48 − 11)",
+            "options": [
+                "405",
+                "407",
+                "417",
+                "408"
+            ],
+            "optionsEn": [
+                "405",
+                "407",
+                "417",
+                "408"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 407",
+            "explanationEn": "Correct answer: 407",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g014",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 × (68 − 5)",
+            "promptEn": "5 × (68 − 5)",
+            "options": [
+                "313",
+                "325",
+                "315",
+                "316"
+            ],
+            "optionsEn": [
+                "313",
+                "325",
+                "315",
+                "316"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 315",
+            "explanationEn": "Correct answer: 315",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g015",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "465 ÷ 5",
+            "promptEn": "465 ÷ 5",
+            "options": [
+                "94",
+                "93",
+                "91",
+                "103"
+            ],
+            "optionsEn": [
+                "94",
+                "93",
+                "91",
+                "103"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 93",
+            "explanationEn": "Correct answer: 93",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g016",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "581 ÷ 7",
+            "promptEn": "581 ÷ 7",
+            "options": [
+                "93",
+                "81",
+                "84",
+                "83"
+            ],
+            "optionsEn": [
+                "93",
+                "81",
+                "84",
+                "83"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 83",
+            "explanationEn": "Correct answer: 83",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g017",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "636 ÷ 12",
+            "promptEn": "636 ÷ 12",
+            "options": [
+                "54",
+                "53",
+                "63",
+                "51"
+            ],
+            "optionsEn": [
+                "54",
+                "53",
+                "63",
+                "51"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 53",
+            "explanationEn": "Correct answer: 53",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g018",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "620 ÷ 10",
+            "promptEn": "620 ÷ 10",
+            "options": [
+                "62",
+                "72",
+                "60",
+                "63"
+            ],
+            "optionsEn": [
+                "62",
+                "72",
+                "60",
+                "63"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 62",
+            "explanationEn": "Correct answer: 62",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g019",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15 + 84 − 12",
+            "promptEn": "15 + 84 − 12",
+            "options": [
+                "85",
+                "97",
+                "87",
+                "88"
+            ],
+            "optionsEn": [
+                "85",
+                "97",
+                "87",
+                "88"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 87",
+            "explanationEn": "Correct answer: 87",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g020",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 × (71 − 7)",
+            "promptEn": "7 × (71 − 7)",
+            "options": [
+                "446",
+                "458",
+                "448",
+                "449"
+            ],
+            "optionsEn": [
+                "446",
+                "458",
+                "448",
+                "449"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 448",
+            "explanationEn": "Correct answer: 448",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g021",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "45 × 3",
+            "promptEn": "45 × 3",
+            "options": [
+                "136",
+                "135",
+                "133",
+                "145"
+            ],
+            "optionsEn": [
+                "136",
+                "135",
+                "133",
+                "145"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 135",
+            "explanationEn": "Correct answer: 135",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g022",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "329 ÷ 7",
+            "promptEn": "329 ÷ 7",
+            "options": [
+                "48",
+                "57",
+                "47",
+                "45"
+            ],
+            "optionsEn": [
+                "48",
+                "57",
+                "47",
+                "45"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 47",
+            "explanationEn": "Correct answer: 47",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g023",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 × (48 − 7)",
+            "promptEn": "7 × (48 − 7)",
+            "options": [
+                "297",
+                "288",
+                "285",
+                "287"
+            ],
+            "optionsEn": [
+                "297",
+                "288",
+                "285",
+                "287"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 287",
+            "explanationEn": "Correct answer: 287",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g024",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "58 × 9",
+            "promptEn": "58 × 9",
+            "options": [
+                "522",
+                "523",
+                "532",
+                "520"
+            ],
+            "optionsEn": [
+                "522",
+                "523",
+                "532",
+                "520"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 522",
+            "explanationEn": "Correct answer: 522",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g025",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "84 ÷ 7",
+            "promptEn": "84 ÷ 7",
+            "options": [
+                "10",
+                "13",
+                "12",
+                "15"
+            ],
+            "optionsEn": [
+                "10",
+                "13",
+                "12",
+                "15"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g026",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1089 ÷ 11",
+            "promptEn": "1089 ÷ 11",
+            "options": [
+                "99",
+                "109",
+                "97",
+                "100"
+            ],
+            "optionsEn": [
+                "99",
+                "109",
+                "97",
+                "100"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 99",
+            "explanationEn": "Correct answer: 99",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g027",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "430 ÷ 5",
+            "promptEn": "430 ÷ 5",
+            "options": [
+                "84",
+                "96",
+                "87",
+                "86"
+            ],
+            "optionsEn": [
+                "84",
+                "96",
+                "87",
+                "86"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 86",
+            "explanationEn": "Correct answer: 86",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g028",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "33 × 8",
+            "promptEn": "33 × 8",
+            "options": [
+                "264",
+                "274",
+                "265",
+                "262"
+            ],
+            "optionsEn": [
+                "264",
+                "274",
+                "265",
+                "262"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 264",
+            "explanationEn": "Correct answer: 264",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g029",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "63 × 11",
+            "promptEn": "63 × 11",
+            "options": [
+                "693",
+                "691",
+                "703",
+                "694"
+            ],
+            "optionsEn": [
+                "693",
+                "691",
+                "703",
+                "694"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 693",
+            "explanationEn": "Correct answer: 693",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g030",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "92 + 35 − 5",
+            "promptEn": "92 + 35 − 5",
+            "options": [
+                "120",
+                "132",
+                "122",
+                "123"
+            ],
+            "optionsEn": [
+                "120",
+                "132",
+                "122",
+                "123"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 122",
+            "explanationEn": "Correct answer: 122",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g031",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 × (97 − 8)",
+            "promptEn": "8 × (97 − 8)",
+            "options": [
+                "722",
+                "710",
+                "713",
+                "712"
+            ],
+            "optionsEn": [
+                "722",
+                "710",
+                "713",
+                "712"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 712",
+            "explanationEn": "Correct answer: 712",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g032",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "66 + 49 − 7",
+            "promptEn": "66 + 49 − 7",
+            "options": [
+                "109",
+                "118",
+                "106",
+                "108"
+            ],
+            "optionsEn": [
+                "109",
+                "118",
+                "106",
+                "108"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 108",
+            "explanationEn": "Correct answer: 108",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g033",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "378 ÷ 7",
+            "promptEn": "378 ÷ 7",
+            "options": [
+                "55",
+                "54",
+                "64",
+                "52"
+            ],
+            "optionsEn": [
+                "55",
+                "54",
+                "64",
+                "52"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 54",
+            "explanationEn": "Correct answer: 54",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g034",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 × (60 − 12)",
+            "promptEn": "12 × (60 − 12)",
+            "options": [
+                "576",
+                "586",
+                "574",
+                "577"
+            ],
+            "optionsEn": [
+                "576",
+                "586",
+                "574",
+                "577"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 576",
+            "explanationEn": "Correct answer: 576",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g035",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "693 ÷ 9",
+            "promptEn": "693 ÷ 9",
+            "options": [
+                "87",
+                "75",
+                "77",
+                "78"
+            ],
+            "optionsEn": [
+                "87",
+                "75",
+                "77",
+                "78"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 77",
+            "explanationEn": "Correct answer: 77",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g036",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "96 + 63 − 9",
+            "promptEn": "96 + 63 − 9",
+            "options": [
+                "151",
+                "150",
+                "148",
+                "160"
+            ],
+            "optionsEn": [
+                "151",
+                "150",
+                "148",
+                "160"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 150",
+            "explanationEn": "Correct answer: 150",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g037",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "17 + 21 − 3",
+            "promptEn": "17 + 21 − 3",
+            "options": [
+                "45",
+                "36",
+                "33",
+                "35"
+            ],
+            "optionsEn": [
+                "45",
+                "36",
+                "33",
+                "35"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 35",
+            "explanationEn": "Correct answer: 35",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g038",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "21 × 5",
+            "promptEn": "21 × 5",
+            "options": [
+                "106",
+                "105",
+                "103",
+                "115"
+            ],
+            "optionsEn": [
+                "106",
+                "105",
+                "103",
+                "115"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 105",
+            "explanationEn": "Correct answer: 105",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g039",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "84 + 35 − 5",
+            "promptEn": "84 + 35 − 5",
+            "options": [
+                "124",
+                "115",
+                "112",
+                "114"
+            ],
+            "optionsEn": [
+                "124",
+                "115",
+                "112",
+                "114"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 114",
+            "explanationEn": "Correct answer: 114",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g040",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1078 ÷ 11",
+            "promptEn": "1078 ÷ 11",
+            "options": [
+                "108",
+                "96",
+                "98",
+                "99"
+            ],
+            "optionsEn": [
+                "108",
+                "96",
+                "98",
+                "99"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 98",
+            "explanationEn": "Correct answer: 98",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g041",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11 × (17 − 11)",
+            "promptEn": "11 × (17 − 11)",
+            "options": [
+                "66",
+                "67",
+                "64",
+                "76"
+            ],
+            "optionsEn": [
+                "66",
+                "67",
+                "64",
+                "76"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 66",
+            "explanationEn": "Correct answer: 66",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g042",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "84 + 77 − 11",
+            "promptEn": "84 + 77 − 11",
+            "options": [
+                "160",
+                "148",
+                "150",
+                "151"
+            ],
+            "optionsEn": [
+                "160",
+                "148",
+                "150",
+                "151"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 150",
+            "explanationEn": "Correct answer: 150",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g043",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "440 ÷ 5",
+            "promptEn": "440 ÷ 5",
+            "options": [
+                "89",
+                "88",
+                "86",
+                "98"
+            ],
+            "optionsEn": [
+                "89",
+                "88",
+                "86",
+                "98"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 88",
+            "explanationEn": "Correct answer: 88",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g044",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11 × (93 − 11)",
+            "promptEn": "11 × (93 − 11)",
+            "options": [
+                "903",
+                "902",
+                "912",
+                "900"
+            ],
+            "optionsEn": [
+                "903",
+                "902",
+                "912",
+                "900"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 902",
+            "explanationEn": "Correct answer: 902",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g045",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "53 + 70 − 10",
+            "promptEn": "53 + 70 − 10",
+            "options": [
+                "113",
+                "123",
+                "111",
+                "114"
+            ],
+            "optionsEn": [
+                "113",
+                "123",
+                "111",
+                "114"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 113",
+            "explanationEn": "Correct answer: 113",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g046",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "52 + 56 − 8",
+            "promptEn": "52 + 56 − 8",
+            "options": [
+                "110",
+                "101",
+                "98",
+                "100"
+            ],
+            "optionsEn": [
+                "110",
+                "101",
+                "98",
+                "100"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 100",
+            "explanationEn": "Correct answer: 100",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g047",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 × (45 − 12)",
+            "promptEn": "12 × (45 − 12)",
+            "options": [
+                "406",
+                "397",
+                "396",
+                "394"
+            ],
+            "optionsEn": [
+                "406",
+                "397",
+                "396",
+                "394"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 396",
+            "explanationEn": "Correct answer: 396",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g048",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 × (63 − 10)",
+            "promptEn": "10 × (63 − 10)",
+            "options": [
+                "530",
+                "528",
+                "540",
+                "531"
+            ],
+            "optionsEn": [
+                "530",
+                "528",
+                "540",
+                "531"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 530",
+            "explanationEn": "Correct answer: 530",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g049",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "57 × 10",
+            "promptEn": "57 × 10",
+            "options": [
+                "571",
+                "580",
+                "568",
+                "570"
+            ],
+            "optionsEn": [
+                "571",
+                "580",
+                "568",
+                "570"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 570",
+            "explanationEn": "Correct answer: 570",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g050",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 × (13 − 5)",
+            "promptEn": "5 × (13 − 5)",
+            "options": [
+                "38",
+                "50",
+                "41",
+                "40"
+            ],
+            "optionsEn": [
+                "38",
+                "50",
+                "41",
+                "40"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 40",
+            "explanationEn": "Correct answer: 40",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g051",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "552 ÷ 12",
+            "promptEn": "552 ÷ 12",
+            "options": [
+                "46",
+                "44",
+                "47",
+                "56"
+            ],
+            "optionsEn": [
+                "46",
+                "44",
+                "47",
+                "56"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 46",
+            "explanationEn": "Correct answer: 46",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g052",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "680 ÷ 8",
+            "promptEn": "680 ÷ 8",
+            "options": [
+                "85",
+                "86",
+                "95",
+                "83"
+            ],
+            "optionsEn": [
+                "85",
+                "86",
+                "95",
+                "83"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 85",
+            "explanationEn": "Correct answer: 85",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g053",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 × (17 − 9)",
+            "promptEn": "9 × (17 − 9)",
+            "options": [
+                "70",
+                "72",
+                "82",
+                "73"
+            ],
+            "optionsEn": [
+                "70",
+                "72",
+                "82",
+                "73"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 72",
+            "explanationEn": "Correct answer: 72",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g054",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "168 ÷ 3",
+            "promptEn": "168 ÷ 3",
+            "options": [
+                "54",
+                "66",
+                "57",
+                "56"
+            ],
+            "optionsEn": [
+                "54",
+                "66",
+                "57",
+                "56"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 56",
+            "explanationEn": "Correct answer: 56",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g055",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "65 × 8",
+            "promptEn": "65 × 8",
+            "options": [
+                "521",
+                "520",
+                "530",
+                "518"
+            ],
+            "optionsEn": [
+                "521",
+                "520",
+                "530",
+                "518"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 520",
+            "explanationEn": "Correct answer: 520",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g056",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "21 + 77 − 11",
+            "promptEn": "21 + 77 − 11",
+            "options": [
+                "87",
+                "85",
+                "97",
+                "88"
+            ],
+            "optionsEn": [
+                "87",
+                "85",
+                "97",
+                "88"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 87",
+            "explanationEn": "Correct answer: 87",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g057",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "18 × 6",
+            "promptEn": "18 × 6",
+            "options": [
+                "118",
+                "106",
+                "108",
+                "109"
+            ],
+            "optionsEn": [
+                "118",
+                "106",
+                "108",
+                "109"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 108",
+            "explanationEn": "Correct answer: 108",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g058",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "58 + 49 − 7",
+            "promptEn": "58 + 49 − 7",
+            "options": [
+                "101",
+                "98",
+                "100",
+                "110"
+            ],
+            "optionsEn": [
+                "101",
+                "98",
+                "100",
+                "110"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 100",
+            "explanationEn": "Correct answer: 100",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g059",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "940 ÷ 10",
+            "promptEn": "940 ÷ 10",
+            "options": [
+                "92",
+                "95",
+                "94",
+                "104"
+            ],
+            "optionsEn": [
+                "92",
+                "95",
+                "94",
+                "104"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 94",
+            "explanationEn": "Correct answer: 94",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g060",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "24 + 70 − 10",
+            "promptEn": "24 + 70 − 10",
+            "options": [
+                "85",
+                "84",
+                "94",
+                "82"
+            ],
+            "optionsEn": [
+                "85",
+                "84",
+                "94",
+                "82"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 84",
+            "explanationEn": "Correct answer: 84",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g061",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "79 + 28 − 4",
+            "promptEn": "79 + 28 − 4",
+            "options": [
+                "101",
+                "103",
+                "104",
+                "113"
+            ],
+            "optionsEn": [
+                "101",
+                "103",
+                "104",
+                "113"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 103",
+            "explanationEn": "Correct answer: 103",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g062",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "90 + 70 − 10",
+            "promptEn": "90 + 70 − 10",
+            "options": [
+                "160",
+                "151",
+                "150",
+                "148"
+            ],
+            "optionsEn": [
+                "160",
+                "151",
+                "150",
+                "148"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 150",
+            "explanationEn": "Correct answer: 150",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g063",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 × (81 − 9)",
+            "promptEn": "9 × (81 − 9)",
+            "options": [
+                "648",
+                "646",
+                "658",
+                "649"
+            ],
+            "optionsEn": [
+                "648",
+                "646",
+                "658",
+                "649"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 648",
+            "explanationEn": "Correct answer: 648",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g064",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 × (44 − 7)",
+            "promptEn": "7 × (44 − 7)",
+            "options": [
+                "257",
+                "269",
+                "259",
+                "260"
+            ],
+            "optionsEn": [
+                "257",
+                "269",
+                "259",
+                "260"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 259",
+            "explanationEn": "Correct answer: 259",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g065",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 × (26 − 5)",
+            "promptEn": "5 × (26 − 5)",
+            "options": [
+                "115",
+                "105",
+                "106",
+                "103"
+            ],
+            "optionsEn": [
+                "115",
+                "105",
+                "106",
+                "103"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 105",
+            "explanationEn": "Correct answer: 105",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g066",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 × (16 − 5)",
+            "promptEn": "5 × (16 − 5)",
+            "options": [
+                "53",
+                "65",
+                "56",
+                "55"
+            ],
+            "optionsEn": [
+                "53",
+                "65",
+                "56",
+                "55"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 55",
+            "explanationEn": "Correct answer: 55",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g067",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "549 ÷ 9",
+            "promptEn": "549 ÷ 9",
+            "options": [
+                "62",
+                "59",
+                "71",
+                "61"
+            ],
+            "optionsEn": [
+                "62",
+                "59",
+                "71",
+                "61"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 61",
+            "explanationEn": "Correct answer: 61",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g068",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 × (17 − 10)",
+            "promptEn": "10 × (17 − 10)",
+            "options": [
+                "71",
+                "80",
+                "68",
+                "70"
+            ],
+            "optionsEn": [
+                "71",
+                "80",
+                "68",
+                "70"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 70",
+            "explanationEn": "Correct answer: 70",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g069",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "99 × 4",
+            "promptEn": "99 × 4",
+            "options": [
+                "394",
+                "396",
+                "406",
+                "397"
+            ],
+            "optionsEn": [
+                "394",
+                "396",
+                "406",
+                "397"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 396",
+            "explanationEn": "Correct answer: 396",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g070",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "300 ÷ 10",
+            "promptEn": "300 ÷ 10",
+            "options": [
+                "31",
+                "28",
+                "30",
+                "40"
+            ],
+            "optionsEn": [
+                "31",
+                "28",
+                "30",
+                "40"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 30",
+            "explanationEn": "Correct answer: 30",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g071",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "250 ÷ 5",
+            "promptEn": "250 ÷ 5",
+            "options": [
+                "51",
+                "48",
+                "50",
+                "60"
+            ],
+            "optionsEn": [
+                "51",
+                "48",
+                "50",
+                "60"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 50",
+            "explanationEn": "Correct answer: 50",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g072",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "35 × 7",
+            "promptEn": "35 × 7",
+            "options": [
+                "243",
+                "246",
+                "245",
+                "255"
+            ],
+            "optionsEn": [
+                "243",
+                "246",
+                "245",
+                "255"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 245",
+            "explanationEn": "Correct answer: 245",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g073",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 × (28 − 4)",
+            "promptEn": "4 × (28 − 4)",
+            "options": [
+                "106",
+                "94",
+                "97",
+                "96"
+            ],
+            "optionsEn": [
+                "106",
+                "94",
+                "97",
+                "96"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 96",
+            "explanationEn": "Correct answer: 96",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g074",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "34 + 70 − 10",
+            "promptEn": "34 + 70 − 10",
+            "options": [
+                "104",
+                "94",
+                "92",
+                "95"
+            ],
+            "optionsEn": [
+                "104",
+                "94",
+                "92",
+                "95"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 94",
+            "explanationEn": "Correct answer: 94",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g075",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "87 + 63 − 9",
+            "promptEn": "87 + 63 − 9",
+            "options": [
+                "139",
+                "151",
+                "142",
+                "141"
+            ],
+            "optionsEn": [
+                "139",
+                "151",
+                "142",
+                "141"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 141",
+            "explanationEn": "Correct answer: 141",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g076",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 × (25 − 6)",
+            "promptEn": "6 × (25 − 6)",
+            "options": [
+                "114",
+                "124",
+                "112",
+                "115"
+            ],
+            "optionsEn": [
+                "114",
+                "124",
+                "112",
+                "115"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 114",
+            "explanationEn": "Correct answer: 114",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g077",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "64 + 28 − 4",
+            "promptEn": "64 + 28 − 4",
+            "options": [
+                "88",
+                "98",
+                "89",
+                "86"
+            ],
+            "optionsEn": [
+                "88",
+                "98",
+                "89",
+                "86"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 88",
+            "explanationEn": "Correct answer: 88",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g078",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 × (79 − 4)",
+            "promptEn": "4 × (79 − 4)",
+            "options": [
+                "298",
+                "300",
+                "310",
+                "301"
+            ],
+            "optionsEn": [
+                "298",
+                "300",
+                "310",
+                "301"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 300",
+            "explanationEn": "Correct answer: 300",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g079",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "520 ÷ 8",
+            "promptEn": "520 ÷ 8",
+            "options": [
+                "66",
+                "75",
+                "65",
+                "63"
+            ],
+            "optionsEn": [
+                "66",
+                "75",
+                "65",
+                "63"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 65",
+            "explanationEn": "Correct answer: 65",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g080",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "261 ÷ 9",
+            "promptEn": "261 ÷ 9",
+            "options": [
+                "30",
+                "39",
+                "29",
+                "27"
+            ],
+            "optionsEn": [
+                "30",
+                "39",
+                "29",
+                "27"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 29",
+            "explanationEn": "Correct answer: 29",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g081",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "530 ÷ 10",
+            "promptEn": "530 ÷ 10",
+            "options": [
+                "51",
+                "63",
+                "54",
+                "53"
+            ],
+            "optionsEn": [
+                "51",
+                "63",
+                "54",
+                "53"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 53",
+            "explanationEn": "Correct answer: 53",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g082",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 × (99 − 9)",
+            "promptEn": "9 × (99 − 9)",
+            "options": [
+                "808",
+                "820",
+                "810",
+                "811"
+            ],
+            "optionsEn": [
+                "808",
+                "820",
+                "810",
+                "811"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 810",
+            "explanationEn": "Correct answer: 810",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g083",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "50 × 8",
+            "promptEn": "50 × 8",
+            "options": [
+                "410",
+                "400",
+                "401",
+                "398"
+            ],
+            "optionsEn": [
+                "410",
+                "400",
+                "401",
+                "398"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 400",
+            "explanationEn": "Correct answer: 400",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g084",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "65 × 10",
+            "promptEn": "65 × 10",
+            "options": [
+                "651",
+                "648",
+                "650",
+                "660"
+            ],
+            "optionsEn": [
+                "651",
+                "648",
+                "650",
+                "660"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 650",
+            "explanationEn": "Correct answer: 650",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g085",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "564 ÷ 12",
+            "promptEn": "564 ÷ 12",
+            "options": [
+                "57",
+                "45",
+                "47",
+                "48"
+            ],
+            "optionsEn": [
+                "57",
+                "45",
+                "47",
+                "48"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 47",
+            "explanationEn": "Correct answer: 47",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g086",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 × (92 − 9)",
+            "promptEn": "9 × (92 − 9)",
+            "options": [
+                "747",
+                "748",
+                "745",
+                "757"
+            ],
+            "optionsEn": [
+                "747",
+                "748",
+                "745",
+                "757"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 747",
+            "explanationEn": "Correct answer: 747",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g087",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "850 ÷ 10",
+            "promptEn": "850 ÷ 10",
+            "options": [
+                "95",
+                "86",
+                "83",
+                "85"
+            ],
+            "optionsEn": [
+                "95",
+                "86",
+                "83",
+                "85"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 85",
+            "explanationEn": "Correct answer: 85",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g088",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 × (79 − 8)",
+            "promptEn": "8 × (79 − 8)",
+            "options": [
+                "568",
+                "569",
+                "566",
+                "578"
+            ],
+            "optionsEn": [
+                "568",
+                "569",
+                "566",
+                "578"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 568",
+            "explanationEn": "Correct answer: 568",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g089",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "13 + 21 − 3",
+            "promptEn": "13 + 21 − 3",
+            "options": [
+                "32",
+                "41",
+                "31",
+                "29"
+            ],
+            "optionsEn": [
+                "32",
+                "41",
+                "31",
+                "29"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 31",
+            "explanationEn": "Correct answer: 31",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g090",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 × (18 − 6)",
+            "promptEn": "6 × (18 − 6)",
+            "options": [
+                "73",
+                "82",
+                "70",
+                "72"
+            ],
+            "optionsEn": [
+                "73",
+                "82",
+                "70",
+                "72"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 72",
+            "explanationEn": "Correct answer: 72",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g091",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "41 + 70 − 10",
+            "promptEn": "41 + 70 − 10",
+            "options": [
+                "111",
+                "99",
+                "102",
+                "101"
+            ],
+            "optionsEn": [
+                "111",
+                "99",
+                "102",
+                "101"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 101",
+            "explanationEn": "Correct answer: 101",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g092",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "94 × 7",
+            "promptEn": "94 × 7",
+            "options": [
+                "656",
+                "659",
+                "668",
+                "658"
+            ],
+            "optionsEn": [
+                "656",
+                "659",
+                "668",
+                "658"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 658",
+            "explanationEn": "Correct answer: 658",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g093",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "275 ÷ 5",
+            "promptEn": "275 ÷ 5",
+            "options": [
+                "53",
+                "55",
+                "56",
+                "65"
+            ],
+            "optionsEn": [
+                "53",
+                "55",
+                "56",
+                "65"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 55",
+            "explanationEn": "Correct answer: 55",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g094",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "216 ÷ 9",
+            "promptEn": "216 ÷ 9",
+            "options": [
+                "34",
+                "24",
+                "22",
+                "25"
+            ],
+            "optionsEn": [
+                "34",
+                "24",
+                "22",
+                "25"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 24",
+            "explanationEn": "Correct answer: 24",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g095",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "770 ÷ 10",
+            "promptEn": "770 ÷ 10",
+            "options": [
+                "77",
+                "75",
+                "87",
+                "78"
+            ],
+            "optionsEn": [
+                "77",
+                "75",
+                "87",
+                "78"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 77",
+            "explanationEn": "Correct answer: 77",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g096",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "13 + 56 − 8",
+            "promptEn": "13 + 56 − 8",
+            "options": [
+                "71",
+                "59",
+                "61",
+                "62"
+            ],
+            "optionsEn": [
+                "71",
+                "59",
+                "61",
+                "62"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 61",
+            "explanationEn": "Correct answer: 61",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g097",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "68 + 84 − 12",
+            "promptEn": "68 + 84 − 12",
+            "options": [
+                "150",
+                "138",
+                "140",
+                "141"
+            ],
+            "optionsEn": [
+                "150",
+                "138",
+                "140",
+                "141"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 140",
+            "explanationEn": "Correct answer: 140",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g098",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "40 × 9",
+            "promptEn": "40 × 9",
+            "options": [
+                "361",
+                "360",
+                "370",
+                "358"
+            ],
+            "optionsEn": [
+                "361",
+                "360",
+                "370",
+                "358"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 360",
+            "explanationEn": "Correct answer: 360",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g099",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "196 ÷ 7",
+            "promptEn": "196 ÷ 7",
+            "options": [
+                "38",
+                "29",
+                "26",
+                "28"
+            ],
+            "optionsEn": [
+                "38",
+                "29",
+                "26",
+                "28"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 28",
+            "explanationEn": "Correct answer: 28",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g100",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "37 × 3",
+            "promptEn": "37 × 3",
+            "options": [
+                "111",
+                "121",
+                "109",
+                "112"
+            ],
+            "optionsEn": [
+                "111",
+                "121",
+                "109",
+                "112"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 111",
+            "explanationEn": "Correct answer: 111",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g101",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 × (82 − 12)",
+            "promptEn": "12 × (82 − 12)",
+            "options": [
+                "840",
+                "841",
+                "838",
+                "850"
+            ],
+            "optionsEn": [
+                "840",
+                "841",
+                "838",
+                "850"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 840",
+            "explanationEn": "Correct answer: 840",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g102",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "69 + 28 − 4",
+            "promptEn": "69 + 28 − 4",
+            "options": [
+                "91",
+                "93",
+                "103",
+                "94"
+            ],
+            "optionsEn": [
+                "91",
+                "93",
+                "103",
+                "94"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 93",
+            "explanationEn": "Correct answer: 93",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g103",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "216 ÷ 6",
+            "promptEn": "216 ÷ 6",
+            "options": [
+                "37",
+                "46",
+                "34",
+                "36"
+            ],
+            "optionsEn": [
+                "37",
+                "46",
+                "34",
+                "36"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 36",
+            "explanationEn": "Correct answer: 36",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g104",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "430 ÷ 10",
+            "promptEn": "430 ÷ 10",
+            "options": [
+                "53",
+                "41",
+                "44",
+                "43"
+            ],
+            "optionsEn": [
+                "53",
+                "41",
+                "44",
+                "43"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 43",
+            "explanationEn": "Correct answer: 43",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g105",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "58 + 77 − 11",
+            "promptEn": "58 + 77 − 11",
+            "options": [
+                "134",
+                "122",
+                "124",
+                "125"
+            ],
+            "optionsEn": [
+                "134",
+                "122",
+                "124",
+                "125"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 124",
+            "explanationEn": "Correct answer: 124",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g106",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 × (35 − 5)",
+            "promptEn": "5 × (35 − 5)",
+            "options": [
+                "150",
+                "151",
+                "160",
+                "148"
+            ],
+            "optionsEn": [
+                "150",
+                "151",
+                "160",
+                "148"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 150",
+            "explanationEn": "Correct answer: 150",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g107",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "324 ÷ 9",
+            "promptEn": "324 ÷ 9",
+            "options": [
+                "37",
+                "46",
+                "36",
+                "34"
+            ],
+            "optionsEn": [
+                "37",
+                "46",
+                "36",
+                "34"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 36",
+            "explanationEn": "Correct answer: 36",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g108",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 × (63 − 12)",
+            "promptEn": "12 × (63 − 12)",
+            "options": [
+                "613",
+                "622",
+                "612",
+                "610"
+            ],
+            "optionsEn": [
+                "613",
+                "622",
+                "612",
+                "610"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 612",
+            "explanationEn": "Correct answer: 612",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g109",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 × (38 − 8)",
+            "promptEn": "8 × (38 − 8)",
+            "options": [
+                "238",
+                "250",
+                "241",
+                "240"
+            ],
+            "optionsEn": [
+                "238",
+                "250",
+                "241",
+                "240"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 240",
+            "explanationEn": "Correct answer: 240",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g110",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 × (35 − 10)",
+            "promptEn": "10 × (35 − 10)",
+            "options": [
+                "251",
+                "260",
+                "248",
+                "250"
+            ],
+            "optionsEn": [
+                "251",
+                "260",
+                "248",
+                "250"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 250",
+            "explanationEn": "Correct answer: 250",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g111",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "99 × 9",
+            "promptEn": "99 × 9",
+            "options": [
+                "892",
+                "889",
+                "901",
+                "891"
+            ],
+            "optionsEn": [
+                "892",
+                "889",
+                "901",
+                "891"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 891",
+            "explanationEn": "Correct answer: 891",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g112",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "240 ÷ 6",
+            "promptEn": "240 ÷ 6",
+            "options": [
+                "50",
+                "38",
+                "41",
+                "40"
+            ],
+            "optionsEn": [
+                "50",
+                "38",
+                "41",
+                "40"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 40",
+            "explanationEn": "Correct answer: 40",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g113",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "253 ÷ 11",
+            "promptEn": "253 ÷ 11",
+            "options": [
+                "23",
+                "24",
+                "21",
+                "33"
+            ],
+            "optionsEn": [
+                "23",
+                "24",
+                "21",
+                "33"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 23",
+            "explanationEn": "Correct answer: 23",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g114",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 × (77 − 3)",
+            "promptEn": "3 × (77 − 3)",
+            "options": [
+                "222",
+                "220",
+                "223",
+                "232"
+            ],
+            "optionsEn": [
+                "222",
+                "220",
+                "223",
+                "232"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 222",
+            "explanationEn": "Correct answer: 222",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g115",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "51 × 6",
+            "promptEn": "51 × 6",
+            "options": [
+                "307",
+                "316",
+                "304",
+                "306"
+            ],
+            "optionsEn": [
+                "307",
+                "316",
+                "304",
+                "306"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 306",
+            "explanationEn": "Correct answer: 306",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g116",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 + 28 − 4",
+            "promptEn": "12 + 28 − 4",
+            "options": [
+                "37",
+                "36",
+                "46",
+                "34"
+            ],
+            "optionsEn": [
+                "37",
+                "36",
+                "46",
+                "34"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 36",
+            "explanationEn": "Correct answer: 36",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g117",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 × (31 − 3)",
+            "promptEn": "3 × (31 − 3)",
+            "options": [
+                "94",
+                "84",
+                "85",
+                "82"
+            ],
+            "optionsEn": [
+                "94",
+                "84",
+                "85",
+                "82"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 84",
+            "explanationEn": "Correct answer: 84",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g118",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "440 ÷ 8",
+            "promptEn": "440 ÷ 8",
+            "options": [
+                "55",
+                "53",
+                "56",
+                "65"
+            ],
+            "optionsEn": [
+                "55",
+                "53",
+                "56",
+                "65"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 55",
+            "explanationEn": "Correct answer: 55",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g119",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "77 × 12",
+            "promptEn": "77 × 12",
+            "options": [
+                "922",
+                "925",
+                "924",
+                "934"
+            ],
+            "optionsEn": [
+                "922",
+                "925",
+                "924",
+                "934"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 924",
+            "explanationEn": "Correct answer: 924",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g120",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 × (12 − 12)",
+            "promptEn": "12 × (12 − 12)",
+            "options": [
+                "2",
+                "3",
+                "1",
+                "0"
+            ],
+            "optionsEn": [
+                "2",
+                "3",
+                "1",
+                "0"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g121",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 × (22 − 6)",
+            "promptEn": "6 × (22 − 6)",
+            "options": [
+                "97",
+                "106",
+                "94",
+                "96"
+            ],
+            "optionsEn": [
+                "97",
+                "106",
+                "94",
+                "96"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 96",
+            "explanationEn": "Correct answer: 96",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g122",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11 × (46 − 11)",
+            "promptEn": "11 × (46 − 11)",
+            "options": [
+                "385",
+                "386",
+                "395",
+                "383"
+            ],
+            "optionsEn": [
+                "385",
+                "386",
+                "395",
+                "383"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 385",
+            "explanationEn": "Correct answer: 385",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g123",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 × (87 − 12)",
+            "promptEn": "12 × (87 − 12)",
+            "options": [
+                "901",
+                "910",
+                "898",
+                "900"
+            ],
+            "optionsEn": [
+                "901",
+                "910",
+                "898",
+                "900"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 900",
+            "explanationEn": "Correct answer: 900",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g124",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "46 × 3",
+            "promptEn": "46 × 3",
+            "options": [
+                "136",
+                "139",
+                "148",
+                "138"
+            ],
+            "optionsEn": [
+                "136",
+                "139",
+                "148",
+                "138"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 138",
+            "explanationEn": "Correct answer: 138",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g125",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 × (45 − 3)",
+            "promptEn": "3 × (45 − 3)",
+            "options": [
+                "124",
+                "136",
+                "126",
+                "127"
+            ],
+            "optionsEn": [
+                "124",
+                "136",
+                "126",
+                "127"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 126",
+            "explanationEn": "Correct answer: 126",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g126",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 × (54 − 8)",
+            "promptEn": "8 × (54 − 8)",
+            "options": [
+                "368",
+                "369",
+                "366",
+                "378"
+            ],
+            "optionsEn": [
+                "368",
+                "369",
+                "366",
+                "378"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 368",
+            "explanationEn": "Correct answer: 368",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g127",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 × (37 − 9)",
+            "promptEn": "9 × (37 − 9)",
+            "options": [
+                "262",
+                "250",
+                "253",
+                "252"
+            ],
+            "optionsEn": [
+                "262",
+                "250",
+                "253",
+                "252"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 252",
+            "explanationEn": "Correct answer: 252",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g128",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 + 35 − 5",
+            "promptEn": "12 + 35 − 5",
+            "options": [
+                "43",
+                "52",
+                "42",
+                "40"
+            ],
+            "optionsEn": [
+                "43",
+                "52",
+                "42",
+                "40"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 42",
+            "explanationEn": "Correct answer: 42",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g129",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "332 ÷ 4",
+            "promptEn": "332 ÷ 4",
+            "options": [
+                "81",
+                "84",
+                "93",
+                "83"
+            ],
+            "optionsEn": [
+                "81",
+                "84",
+                "93",
+                "83"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 83",
+            "explanationEn": "Correct answer: 83",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g130",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "81 + 56 − 8",
+            "promptEn": "81 + 56 − 8",
+            "options": [
+                "129",
+                "139",
+                "130",
+                "127"
+            ],
+            "optionsEn": [
+                "129",
+                "139",
+                "130",
+                "127"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 129",
+            "explanationEn": "Correct answer: 129",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g131",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1104 ÷ 12",
+            "promptEn": "1104 ÷ 12",
+            "options": [
+                "92",
+                "90",
+                "93",
+                "102"
+            ],
+            "optionsEn": [
+                "92",
+                "90",
+                "93",
+                "102"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 92",
+            "explanationEn": "Correct answer: 92",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g132",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 × (33 − 8)",
+            "promptEn": "8 × (33 − 8)",
+            "options": [
+                "210",
+                "198",
+                "200",
+                "201"
+            ],
+            "optionsEn": [
+                "210",
+                "198",
+                "200",
+                "201"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 200",
+            "explanationEn": "Correct answer: 200",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g133",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "75 + 28 − 4",
+            "promptEn": "75 + 28 − 4",
+            "options": [
+                "100",
+                "109",
+                "97",
+                "99"
+            ],
+            "optionsEn": [
+                "100",
+                "109",
+                "97",
+                "99"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 99",
+            "explanationEn": "Correct answer: 99",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g134",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "59 × 10",
+            "promptEn": "59 × 10",
+            "options": [
+                "590",
+                "591",
+                "588",
+                "600"
+            ],
+            "optionsEn": [
+                "590",
+                "591",
+                "588",
+                "600"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 590",
+            "explanationEn": "Correct answer: 590",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g135",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "95 + 84 − 12",
+            "promptEn": "95 + 84 − 12",
+            "options": [
+                "168",
+                "167",
+                "165",
+                "177"
+            ],
+            "optionsEn": [
+                "168",
+                "167",
+                "165",
+                "177"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 167",
+            "explanationEn": "Correct answer: 167",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g136",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "96 + 28 − 4",
+            "promptEn": "96 + 28 − 4",
+            "options": [
+                "120",
+                "118",
+                "130",
+                "121"
+            ],
+            "optionsEn": [
+                "120",
+                "118",
+                "130",
+                "121"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 120",
+            "explanationEn": "Correct answer: 120",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g137",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "89 × 11",
+            "promptEn": "89 × 11",
+            "options": [
+                "977",
+                "979",
+                "980",
+                "989"
+            ],
+            "optionsEn": [
+                "977",
+                "979",
+                "980",
+                "989"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 979",
+            "explanationEn": "Correct answer: 979",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g138",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "244 ÷ 4",
+            "promptEn": "244 ÷ 4",
+            "options": [
+                "59",
+                "62",
+                "71",
+                "61"
+            ],
+            "optionsEn": [
+                "59",
+                "62",
+                "71",
+                "61"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 61",
+            "explanationEn": "Correct answer: 61",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g139",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "69 + 21 − 3",
+            "promptEn": "69 + 21 − 3",
+            "options": [
+                "85",
+                "87",
+                "97",
+                "88"
+            ],
+            "optionsEn": [
+                "85",
+                "87",
+                "97",
+                "88"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 87",
+            "explanationEn": "Correct answer: 87",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g140",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "49 + 42 − 6",
+            "promptEn": "49 + 42 − 6",
+            "options": [
+                "86",
+                "83",
+                "95",
+                "85"
+            ],
+            "optionsEn": [
+                "86",
+                "83",
+                "95",
+                "85"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 85",
+            "explanationEn": "Correct answer: 85",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g141",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "78 ÷ 3",
+            "promptEn": "78 ÷ 3",
+            "options": [
+                "36",
+                "26",
+                "27",
+                "24"
+            ],
+            "optionsEn": [
+                "36",
+                "26",
+                "27",
+                "24"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 26",
+            "explanationEn": "Correct answer: 26",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g142",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "92 + 49 − 7",
+            "promptEn": "92 + 49 − 7",
+            "options": [
+                "132",
+                "144",
+                "135",
+                "134"
+            ],
+            "optionsEn": [
+                "132",
+                "144",
+                "135",
+                "134"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 134",
+            "explanationEn": "Correct answer: 134",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g143",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "84 × 5",
+            "promptEn": "84 × 5",
+            "options": [
+                "421",
+                "420",
+                "430",
+                "418"
+            ],
+            "optionsEn": [
+                "421",
+                "420",
+                "430",
+                "418"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 420",
+            "explanationEn": "Correct answer: 420",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g144",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "94 + 49 − 7",
+            "promptEn": "94 + 49 − 7",
+            "options": [
+                "137",
+                "134",
+                "146",
+                "136"
+            ],
+            "optionsEn": [
+                "137",
+                "134",
+                "146",
+                "136"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 136",
+            "explanationEn": "Correct answer: 136",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g145",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "46 × 5",
+            "promptEn": "46 × 5",
+            "options": [
+                "228",
+                "240",
+                "230",
+                "231"
+            ],
+            "optionsEn": [
+                "228",
+                "240",
+                "230",
+                "231"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 230",
+            "explanationEn": "Correct answer: 230",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g146",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "56 + 42 − 6",
+            "promptEn": "56 + 42 − 6",
+            "options": [
+                "93",
+                "92",
+                "90",
+                "102"
+            ],
+            "optionsEn": [
+                "93",
+                "92",
+                "90",
+                "102"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 92",
+            "explanationEn": "Correct answer: 92",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g147",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 × (71 − 10)",
+            "promptEn": "10 × (71 − 10)",
+            "options": [
+                "611",
+                "620",
+                "610",
+                "608"
+            ],
+            "optionsEn": [
+                "611",
+                "620",
+                "610",
+                "608"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 610",
+            "explanationEn": "Correct answer: 610",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g148",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1012 ÷ 11",
+            "promptEn": "1012 ÷ 11",
+            "options": [
+                "92",
+                "102",
+                "93",
+                "90"
+            ],
+            "optionsEn": [
+                "92",
+                "102",
+                "93",
+                "90"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 92",
+            "explanationEn": "Correct answer: 92",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g149",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "97 + 77 − 11",
+            "promptEn": "97 + 77 − 11",
+            "options": [
+                "173",
+                "163",
+                "161",
+                "164"
+            ],
+            "optionsEn": [
+                "173",
+                "163",
+                "161",
+                "164"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 163",
+            "explanationEn": "Correct answer: 163",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g150",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "90 + 63 − 9",
+            "promptEn": "90 + 63 − 9",
+            "options": [
+                "142",
+                "154",
+                "144",
+                "145"
+            ],
+            "optionsEn": [
+                "142",
+                "154",
+                "144",
+                "145"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 144",
+            "explanationEn": "Correct answer: 144",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g151",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 × (47 − 8)",
+            "promptEn": "8 × (47 − 8)",
+            "options": [
+                "322",
+                "313",
+                "312",
+                "310"
+            ],
+            "optionsEn": [
+                "322",
+                "313",
+                "312",
+                "310"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 312",
+            "explanationEn": "Correct answer: 312",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g152",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "188 ÷ 4",
+            "promptEn": "188 ÷ 4",
+            "options": [
+                "57",
+                "47",
+                "45",
+                "48"
+            ],
+            "optionsEn": [
+                "57",
+                "47",
+                "45",
+                "48"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 47",
+            "explanationEn": "Correct answer: 47",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g153",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 × (91 − 12)",
+            "promptEn": "12 × (91 − 12)",
+            "options": [
+                "948",
+                "958",
+                "949",
+                "946"
+            ],
+            "optionsEn": [
+                "948",
+                "958",
+                "949",
+                "946"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 948",
+            "explanationEn": "Correct answer: 948",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g154",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "162 ÷ 9",
+            "promptEn": "162 ÷ 9",
+            "options": [
+                "19",
+                "21",
+                "18",
+                "16"
+            ],
+            "optionsEn": [
+                "19",
+                "21",
+                "18",
+                "16"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 18",
+            "explanationEn": "Correct answer: 18",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g155",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "385 ÷ 7",
+            "promptEn": "385 ÷ 7",
+            "options": [
+                "56",
+                "55",
+                "53",
+                "65"
+            ],
+            "optionsEn": [
+                "56",
+                "55",
+                "53",
+                "65"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 55",
+            "explanationEn": "Correct answer: 55",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g156",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "539 ÷ 11",
+            "promptEn": "539 ÷ 11",
+            "options": [
+                "47",
+                "59",
+                "50",
+                "49"
+            ],
+            "optionsEn": [
+                "47",
+                "59",
+                "50",
+                "49"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 49",
+            "explanationEn": "Correct answer: 49",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g157",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "69 × 8",
+            "promptEn": "69 × 8",
+            "options": [
+                "553",
+                "552",
+                "562",
+                "550"
+            ],
+            "optionsEn": [
+                "553",
+                "552",
+                "562",
+                "550"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 552",
+            "explanationEn": "Correct answer: 552",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g158",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "60 × 8",
+            "promptEn": "60 × 8",
+            "options": [
+                "490",
+                "480",
+                "478",
+                "481"
+            ],
+            "optionsEn": [
+                "490",
+                "480",
+                "478",
+                "481"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 480",
+            "explanationEn": "Correct answer: 480",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g159",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "89 + 56 − 8",
+            "promptEn": "89 + 56 − 8",
+            "options": [
+                "147",
+                "135",
+                "138",
+                "137"
+            ],
+            "optionsEn": [
+                "147",
+                "135",
+                "138",
+                "137"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 137",
+            "explanationEn": "Correct answer: 137",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g160",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 × (43 − 12)",
+            "promptEn": "12 × (43 − 12)",
+            "options": [
+                "373",
+                "370",
+                "382",
+                "372"
+            ],
+            "optionsEn": [
+                "373",
+                "370",
+                "382",
+                "372"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 372",
+            "explanationEn": "Correct answer: 372",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g161",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "70 + 63 − 9",
+            "promptEn": "70 + 63 − 9",
+            "options": [
+                "124",
+                "125",
+                "122",
+                "134"
+            ],
+            "optionsEn": [
+                "124",
+                "125",
+                "122",
+                "134"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 124",
+            "explanationEn": "Correct answer: 124",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g162",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "53 + 63 − 9",
+            "promptEn": "53 + 63 − 9",
+            "options": [
+                "107",
+                "108",
+                "117",
+                "105"
+            ],
+            "optionsEn": [
+                "107",
+                "108",
+                "117",
+                "105"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 107",
+            "explanationEn": "Correct answer: 107",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g163",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "35 × 4",
+            "promptEn": "35 × 4",
+            "options": [
+                "140",
+                "138",
+                "141",
+                "150"
+            ],
+            "optionsEn": [
+                "140",
+                "138",
+                "141",
+                "150"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 140",
+            "explanationEn": "Correct answer: 140",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g164",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 × (75 − 8)",
+            "promptEn": "8 × (75 − 8)",
+            "options": [
+                "534",
+                "536",
+                "537",
+                "546"
+            ],
+            "optionsEn": [
+                "534",
+                "536",
+                "537",
+                "546"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 536",
+            "explanationEn": "Correct answer: 536",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g165",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 × (53 − 12)",
+            "promptEn": "12 × (53 − 12)",
+            "options": [
+                "502",
+                "492",
+                "493",
+                "490"
+            ],
+            "optionsEn": [
+                "502",
+                "492",
+                "493",
+                "490"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 492",
+            "explanationEn": "Correct answer: 492",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g166",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 × (55 − 10)",
+            "promptEn": "10 × (55 − 10)",
+            "options": [
+                "451",
+                "460",
+                "450",
+                "448"
+            ],
+            "optionsEn": [
+                "451",
+                "460",
+                "450",
+                "448"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 450",
+            "explanationEn": "Correct answer: 450",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g167",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "53 × 7",
+            "promptEn": "53 × 7",
+            "options": [
+                "369",
+                "372",
+                "381",
+                "371"
+            ],
+            "optionsEn": [
+                "369",
+                "372",
+                "381",
+                "371"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 371",
+            "explanationEn": "Correct answer: 371",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g168",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 × (52 − 7)",
+            "promptEn": "7 × (52 − 7)",
+            "options": [
+                "315",
+                "325",
+                "313",
+                "316"
+            ],
+            "optionsEn": [
+                "315",
+                "325",
+                "313",
+                "316"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 315",
+            "explanationEn": "Correct answer: 315",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g169",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 × (22 − 8)",
+            "promptEn": "8 × (22 − 8)",
+            "options": [
+                "110",
+                "113",
+                "122",
+                "112"
+            ],
+            "optionsEn": [
+                "110",
+                "113",
+                "122",
+                "112"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 112",
+            "explanationEn": "Correct answer: 112",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g170",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "230 ÷ 10",
+            "promptEn": "230 ÷ 10",
+            "options": [
+                "21",
+                "24",
+                "23",
+                "33"
+            ],
+            "optionsEn": [
+                "21",
+                "24",
+                "23",
+                "33"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 23",
+            "explanationEn": "Correct answer: 23",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g171",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "13 × 8",
+            "promptEn": "13 × 8",
+            "options": [
+                "104",
+                "114",
+                "105",
+                "102"
+            ],
+            "optionsEn": [
+                "104",
+                "114",
+                "105",
+                "102"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 104",
+            "explanationEn": "Correct answer: 104",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g172",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11 × (23 − 11)",
+            "promptEn": "11 × (23 − 11)",
+            "options": [
+                "130",
+                "132",
+                "133",
+                "142"
+            ],
+            "optionsEn": [
+                "130",
+                "132",
+                "133",
+                "142"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 132",
+            "explanationEn": "Correct answer: 132",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g173",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "65 × 6",
+            "promptEn": "65 × 6",
+            "options": [
+                "400",
+                "391",
+                "388",
+                "390"
+            ],
+            "optionsEn": [
+                "400",
+                "391",
+                "388",
+                "390"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 390",
+            "explanationEn": "Correct answer: 390",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g174",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "62 + 56 − 8",
+            "promptEn": "62 + 56 − 8",
+            "options": [
+                "108",
+                "111",
+                "110",
+                "120"
+            ],
+            "optionsEn": [
+                "108",
+                "111",
+                "110",
+                "120"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 110",
+            "explanationEn": "Correct answer: 110",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g175",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 × (75 − 7)",
+            "promptEn": "7 × (75 − 7)",
+            "options": [
+                "474",
+                "476",
+                "477",
+                "486"
+            ],
+            "optionsEn": [
+                "474",
+                "476",
+                "477",
+                "486"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 476",
+            "explanationEn": "Correct answer: 476",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g176",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "144 ÷ 6",
+            "promptEn": "144 ÷ 6",
+            "options": [
+                "22",
+                "34",
+                "24",
+                "25"
+            ],
+            "optionsEn": [
+                "22",
+                "34",
+                "24",
+                "25"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 24",
+            "explanationEn": "Correct answer: 24",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g177",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "17 × 6",
+            "promptEn": "17 × 6",
+            "options": [
+                "102",
+                "112",
+                "100",
+                "103"
+            ],
+            "optionsEn": [
+                "102",
+                "112",
+                "100",
+                "103"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 102",
+            "explanationEn": "Correct answer: 102",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g178",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "86 + 70 − 10",
+            "promptEn": "86 + 70 − 10",
+            "options": [
+                "147",
+                "144",
+                "146",
+                "156"
+            ],
+            "optionsEn": [
+                "147",
+                "144",
+                "146",
+                "156"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 146",
+            "explanationEn": "Correct answer: 146",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g179",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "30 + 77 − 11",
+            "promptEn": "30 + 77 − 11",
+            "options": [
+                "96",
+                "106",
+                "94",
+                "97"
+            ],
+            "optionsEn": [
+                "96",
+                "106",
+                "94",
+                "97"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 96",
+            "explanationEn": "Correct answer: 96",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g180",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "468 ÷ 9",
+            "promptEn": "468 ÷ 9",
+            "options": [
+                "52",
+                "50",
+                "62",
+                "53"
+            ],
+            "optionsEn": [
+                "52",
+                "50",
+                "62",
+                "53"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 52",
+            "explanationEn": "Correct answer: 52",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g181",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "93 + 56 − 8",
+            "promptEn": "93 + 56 − 8",
+            "options": [
+                "142",
+                "151",
+                "141",
+                "139"
+            ],
+            "optionsEn": [
+                "142",
+                "151",
+                "141",
+                "139"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 141",
+            "explanationEn": "Correct answer: 141",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g182",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "54 × 3",
+            "promptEn": "54 × 3",
+            "options": [
+                "162",
+                "163",
+                "160",
+                "172"
+            ],
+            "optionsEn": [
+                "162",
+                "163",
+                "160",
+                "172"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 162",
+            "explanationEn": "Correct answer: 162",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g183",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 × (14 − 8)",
+            "promptEn": "8 × (14 − 8)",
+            "options": [
+                "58",
+                "49",
+                "48",
+                "46"
+            ],
+            "optionsEn": [
+                "58",
+                "49",
+                "48",
+                "46"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 48",
+            "explanationEn": "Correct answer: 48",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g184",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "56 × 5",
+            "promptEn": "56 × 5",
+            "options": [
+                "290",
+                "278",
+                "281",
+                "280"
+            ],
+            "optionsEn": [
+                "290",
+                "278",
+                "281",
+                "280"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 280",
+            "explanationEn": "Correct answer: 280",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g185",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "54 + 63 − 9",
+            "promptEn": "54 + 63 − 9",
+            "options": [
+                "118",
+                "109",
+                "108",
+                "106"
+            ],
+            "optionsEn": [
+                "118",
+                "109",
+                "108",
+                "106"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 108",
+            "explanationEn": "Correct answer: 108",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g186",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "95 + 70 − 10",
+            "promptEn": "95 + 70 − 10",
+            "options": [
+                "153",
+                "155",
+                "156",
+                "165"
+            ],
+            "optionsEn": [
+                "153",
+                "155",
+                "156",
+                "165"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 155",
+            "explanationEn": "Correct answer: 155",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g187",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "295 ÷ 5",
+            "promptEn": "295 ÷ 5",
+            "options": [
+                "60",
+                "69",
+                "57",
+                "59"
+            ],
+            "optionsEn": [
+                "60",
+                "69",
+                "57",
+                "59"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 59",
+            "explanationEn": "Correct answer: 59",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g188",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "255 ÷ 3",
+            "promptEn": "255 ÷ 3",
+            "options": [
+                "86",
+                "85",
+                "95",
+                "83"
+            ],
+            "optionsEn": [
+                "86",
+                "85",
+                "95",
+                "83"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 85",
+            "explanationEn": "Correct answer: 85",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g189",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1140 ÷ 12",
+            "promptEn": "1140 ÷ 12",
+            "options": [
+                "105",
+                "93",
+                "96",
+                "95"
+            ],
+            "optionsEn": [
+                "105",
+                "93",
+                "96",
+                "95"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 95",
+            "explanationEn": "Correct answer: 95",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g190",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "98 × 8",
+            "promptEn": "98 × 8",
+            "options": [
+                "784",
+                "785",
+                "782",
+                "794"
+            ],
+            "optionsEn": [
+                "784",
+                "785",
+                "782",
+                "794"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 784",
+            "explanationEn": "Correct answer: 784",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g191",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "210 ÷ 6",
+            "promptEn": "210 ÷ 6",
+            "options": [
+                "33",
+                "45",
+                "36",
+                "35"
+            ],
+            "optionsEn": [
+                "33",
+                "45",
+                "36",
+                "35"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 35",
+            "explanationEn": "Correct answer: 35",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g192",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "60 + 70 − 10",
+            "promptEn": "60 + 70 − 10",
+            "options": [
+                "118",
+                "121",
+                "120",
+                "130"
+            ],
+            "optionsEn": [
+                "118",
+                "121",
+                "120",
+                "130"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 120",
+            "explanationEn": "Correct answer: 120",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g193",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 × (75 − 12)",
+            "promptEn": "12 × (75 − 12)",
+            "options": [
+                "757",
+                "754",
+                "766",
+                "756"
+            ],
+            "optionsEn": [
+                "757",
+                "754",
+                "766",
+                "756"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 756",
+            "explanationEn": "Correct answer: 756",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g194",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "66 ÷ 3",
+            "promptEn": "66 ÷ 3",
+            "options": [
+                "22",
+                "32",
+                "20",
+                "23"
+            ],
+            "optionsEn": [
+                "22",
+                "32",
+                "20",
+                "23"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 22",
+            "explanationEn": "Correct answer: 22",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g195",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "384 ÷ 4",
+            "promptEn": "384 ÷ 4",
+            "options": [
+                "96",
+                "94",
+                "97",
+                "106"
+            ],
+            "optionsEn": [
+                "96",
+                "94",
+                "97",
+                "106"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 96",
+            "explanationEn": "Correct answer: 96",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g196",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "93 × 9",
+            "promptEn": "93 × 9",
+            "options": [
+                "835",
+                "837",
+                "847",
+                "838"
+            ],
+            "optionsEn": [
+                "835",
+                "837",
+                "847",
+                "838"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 837",
+            "explanationEn": "Correct answer: 837",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        },
+        {
+            "key": "g6-ch03-g197",
+            "generated": true,
+            "topic": "wholeops",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "384 ÷ 6",
+            "promptEn": "384 ÷ 6",
+            "options": [
+                "62",
+                "65",
+                "74",
+                "64"
+            ],
+            "optionsEn": [
+                "62",
+                "65",
+                "74",
+                "64"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 64",
+            "explanationEn": "Correct answer: 64",
+            "learningOutcome": "Mathematical Operations on Whole Numbers: practice (wholeops)"
+        }
+    ]
 }

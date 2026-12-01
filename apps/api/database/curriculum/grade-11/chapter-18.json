@@ -1,243 +1,793 @@
 {
- "number": 18,
- "part": 3,
- "title": "ත්‍රිකෝණමිතිය",
- "titleEn": "Trigonometry",
- "outcomes": [
-  "සයින්, කොසයින් හා ටැන්ජන්ට් ත්‍රිකෝණමිතික අනුපාත හඳුනා ගැනීම",
-  "ත්‍රිකෝණමිතික වගු භාවිතයෙන් ත්‍රිකෝණ ආශ්‍රිත ගණනය කිරීම්",
-  "ගණක යන්ත්‍රයෙන් පිළිතුරුවල නිරවද්‍යතාව පරීක්ෂා කිරීම"
- ],
- "outcomesEn": [
-  "Identify the trigonometric ratios sine, cosine and tangent",
-  "Perform calculations on triangles using trigonometric tables",
-  "Check answers with a scientific calculator"
- ],
- "questions": [
-  {
-   "key": "g11-ch18-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "සෘජුකෝණී ත්‍රිකෝණයක θ කෝණයේ sin θ යනු කුමක්ද?",
-   "promptEn": "In a right triangle, what is sin θ?",
-   "options": [
-    "සම්මුඛ පාදය ÷ කර්ණය",
-    "බද්ධ පාදය ÷ කර්ණය",
-    "සම්මුඛ පාදය ÷ බද්ධ පාදය",
-    "කර්ණය ÷ සම්මුඛ පාදය"
-   ],
-   "optionsEn": [
-    "Opposite ÷ hypotenuse",
-    "Adjacent ÷ hypotenuse",
-    "Opposite ÷ adjacent",
-    "Hypotenuse ÷ opposite"
-   ],
-   "correct": 0,
-   "explanation": "sin = සම්මුඛ/කර්ණය.",
-   "explanationEn": "sin = opposite/hypotenuse.",
-   "learningOutcome": "Identify trigonometric ratios"
-  },
-  {
-   "key": "g11-ch18-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "සෘජුකෝණී ත්‍රිකෝණයක tan θ යනු කුමක්ද?",
-   "promptEn": "In a right triangle, what is tan θ?",
-   "options": [
-    "සම්මුඛ පාදය ÷ බද්ධ පාදය",
-    "බද්ධ පාදය ÷ සම්මුඛ පාදය",
-    "සම්මුඛ පාදය ÷ කර්ණය",
-    "බද්ධ පාදය ÷ කර්ණය"
-   ],
-   "optionsEn": [
-    "Opposite ÷ adjacent",
-    "Adjacent ÷ opposite",
-    "Opposite ÷ hypotenuse",
-    "Adjacent ÷ hypotenuse"
-   ],
-   "correct": 0,
-   "explanation": "tan = සම්මුඛ/බද්ධ.",
-   "explanationEn": "tan = opposite/adjacent.",
-   "learningOutcome": "Identify trigonometric ratios"
-  },
-  {
-   "key": "g11-ch18-q03",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "සම්මුඛ පාදය 3, බද්ධ පාදය 4 හා කර්ණය 5 නම් cos θ කුමක්ද?",
-   "promptEn": "Opposite = 3, adjacent = 4 and hypotenuse = 5. What is cos θ?",
-   "options": [
-    "4/5",
-    "3/5",
-    "3/4",
-    "5/4"
-   ],
-   "optionsEn": [
-    "4/5",
-    "3/5",
-    "3/4",
-    "5/4"
-   ],
-   "correct": 0,
-   "explanation": "cos = බද්ධ/කර්ණය = 4/5.",
-   "explanationEn": "cos = adjacent/hypotenuse = 4/5.",
-   "learningOutcome": "Identify trigonometric ratios"
-  },
-  {
-   "key": "g11-ch18-q04",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "sin 30° හි අගය කීයද?",
-   "promptEn": "What is sin 30°?",
-   "answer": "0.5",
-   "explanation": "sin 30° = ½.",
-   "explanationEn": "sin 30° = ½.",
-   "learningOutcome": "Use trigonometric values"
-  },
-  {
-   "key": "g11-ch18-q05",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "tan 45° හි අගය කීයද?",
-   "promptEn": "What is tan 45°?",
-   "answer": "1",
-   "explanation": "සම්මුඛ = බද්ධ.",
-   "explanationEn": "Opposite equals adjacent.",
-   "learningOutcome": "Use trigonometric values"
-  },
-  {
-   "key": "g11-ch18-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සම්මුඛ පාදය 3 හා කර්ණය 5 නම් sin θ දශමයක් ලෙස කීයද?",
-   "promptEn": "Opposite = 3 and hypotenuse = 5. Find sin θ as a decimal.",
-   "answer": "0.6",
-   "explanation": "3 ÷ 5 = 0.6.",
-   "explanationEn": "3 ÷ 5 = 0.6.",
-   "learningOutcome": "Identify trigonometric ratios"
-  },
-  {
-   "key": "g11-ch18-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සෘජුකෝණී ත්‍රිකෝණයක කර්ණය 20 cm හා θ = 30°. θ ට සම්මුඛ පාදය කීයද? (cm)",
-   "promptEn": "A right triangle has hypotenuse 20 cm and θ = 30°. Find the side opposite θ. (cm)",
-   "answer": "10",
-   "explanation": "20 × sin 30° = 10.",
-   "explanationEn": "20 × sin 30° = 10.",
-   "learningOutcome": "Calculate sides using trigonometry"
-  },
-  {
-   "key": "g11-ch18-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "θ = 45° හා බද්ධ පාදය 7 cm නම් සම්මුඛ පාදය කීයද? (cm)",
-   "promptEn": "θ = 45° and the adjacent side is 7 cm. Find the opposite side. (cm)",
-   "answer": "7",
-   "explanation": "7 × tan 45° = 7.",
-   "explanationEn": "7 × tan 45° = 7.",
-   "learningOutcome": "Calculate sides using trigonometry"
-  },
-  {
-   "key": "g11-ch18-q09",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "tan θ = 0.75 හා බද්ධ පාදය 8 cm නම් සම්මුඛ පාදය කීයද? (cm)",
-   "promptEn": "tan θ = 0.75 and the adjacent side is 8 cm. Find the opposite side. (cm)",
-   "answer": "6",
-   "explanation": "8 × 0.75 = 6.",
-   "explanationEn": "8 × 0.75 = 6.",
-   "learningOutcome": "Calculate sides using trigonometry"
-  },
-  {
-   "key": "g11-ch18-q10",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "cos 60° = 0.5 නම් කර්ණය 14 cm වූ ත්‍රිකෝණයක 60° ට බද්ධ පාදය කීයද? (cm)",
-   "promptEn": "Given cos 60° = 0.5, find the side adjacent to 60° in a right triangle with hypotenuse 14 cm. (cm)",
-   "answer": "7",
-   "explanation": "14 × 0.5 = 7.",
-   "explanationEn": "14 × 0.5 = 7.",
-   "learningOutcome": "Calculate sides using trigonometry"
-  },
-  {
-   "key": "g11-ch18-q11",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "sin θ = 0.5 නම් θ කුමක්ද? (0° < θ < 90°)",
-   "promptEn": "If sin θ = 0.5, what is θ? (0° < θ < 90°)",
-   "options": [
-    "30°",
-    "45°",
-    "60°",
-    "90°"
-   ],
-   "optionsEn": [
-    "30°",
-    "45°",
-    "60°",
-    "90°"
-   ],
-   "correct": 0,
-   "explanation": "sin 30° = 0.5.",
-   "explanationEn": "sin 30° = 0.5.",
-   "learningOutcome": "Find angles using trigonometry"
-  },
-  {
-   "key": "g11-ch18-q12",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "sin θ හි අගය 1 ට වඩා විශාල විය නොහැක.",
-   "promptEn": "sin θ can never be greater than 1.",
-   "correct": 0,
-   "explanation": "සම්මුඛ පාදය කර්ණයට වඩා කෙටි ය.",
-   "explanationEn": "The opposite side is shorter than the hypotenuse.",
-   "learningOutcome": "Identify trigonometric ratios"
-  },
-  {
-   "key": "g11-ch18-q13",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "cos 0° = 0 වේ.",
-   "promptEn": "cos 0° = 0.",
-   "correct": 1,
-   "explanation": "cos 0° = 1.",
-   "explanationEn": "cos 0° = 1.",
-   "learningOutcome": "Use trigonometric values"
-  },
-  {
-   "key": "g11-ch18-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "tan θ = sin θ ÷ cos θ වේ.",
-   "promptEn": "tan θ = sin θ ÷ cos θ.",
-   "correct": 0,
-   "explanation": "(සම්මුඛ/කර්ණය) ÷ (බද්ධ/කර්ණය) = සම්මුඛ/බද්ධ.",
-   "explanationEn": "(opp/hyp) ÷ (adj/hyp) = opp/adj.",
-   "learningOutcome": "Identify trigonometric ratios"
-  },
-  {
-   "key": "g11-ch18-q15",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "θ කෝණය වැඩි වන විට (0° සිට 90° දක්වා) sin θ ට කුමක් වේද?",
-   "promptEn": "As θ increases from 0° to 90°, what happens to sin θ?",
-   "options": [
-    "වැඩි වේ",
-    "අඩු වේ",
-    "නොවෙනස්ව පවතී",
-    "0 වේ"
-   ],
-   "optionsEn": [
-    "It increases",
-    "It decreases",
-    "It stays the same",
-    "It becomes 0"
-   ],
-   "correct": 0,
-   "explanation": "sin 0° = 0 සිට sin 90° = 1 දක්වා.",
-   "explanationEn": "From sin 0° = 0 to sin 90° = 1.",
-   "learningOutcome": "Use trigonometric tables"
-  }
- ]
+    "number": 18,
+    "part": 3,
+    "title": "ත්‍රිකෝණමිතිය",
+    "titleEn": "Trigonometry",
+    "outcomes": [
+        "සයින්, කොසයින් හා ටැන්ජන්ට් ත්‍රිකෝණමිතික අනුපාත හඳුනා ගැනීම",
+        "ත්‍රිකෝණමිතික වගු භාවිතයෙන් ත්‍රිකෝණ ආශ්‍රිත ගණනය කිරීම්",
+        "ගණක යන්ත්‍රයෙන් පිළිතුරුවල නිරවද්‍යතාව පරීක්ෂා කිරීම"
+    ],
+    "outcomesEn": [
+        "Identify the trigonometric ratios sine, cosine and tangent",
+        "Perform calculations on triangles using trigonometric tables",
+        "Check answers with a scientific calculator"
+    ],
+    "questions": [
+        {
+            "key": "g11-ch18-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "සෘජුකෝණී ත්‍රිකෝණයක θ කෝණයේ sin θ යනු කුමක්ද?",
+            "promptEn": "In a right triangle, what is sin θ?",
+            "options": [
+                "සම්මුඛ පාදය ÷ කර්ණය",
+                "බද්ධ පාදය ÷ කර්ණය",
+                "සම්මුඛ පාදය ÷ බද්ධ පාදය",
+                "කර්ණය ÷ සම්මුඛ පාදය"
+            ],
+            "optionsEn": [
+                "Opposite ÷ hypotenuse",
+                "Adjacent ÷ hypotenuse",
+                "Opposite ÷ adjacent",
+                "Hypotenuse ÷ opposite"
+            ],
+            "correct": 0,
+            "explanation": "sin = සම්මුඛ/කර්ණය.",
+            "explanationEn": "sin = opposite/hypotenuse.",
+            "learningOutcome": "Identify trigonometric ratios"
+        },
+        {
+            "key": "g11-ch18-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "සෘජුකෝණී ත්‍රිකෝණයක tan θ යනු කුමක්ද?",
+            "promptEn": "In a right triangle, what is tan θ?",
+            "options": [
+                "සම්මුඛ පාදය ÷ බද්ධ පාදය",
+                "බද්ධ පාදය ÷ සම්මුඛ පාදය",
+                "සම්මුඛ පාදය ÷ කර්ණය",
+                "බද්ධ පාදය ÷ කර්ණය"
+            ],
+            "optionsEn": [
+                "Opposite ÷ adjacent",
+                "Adjacent ÷ opposite",
+                "Opposite ÷ hypotenuse",
+                "Adjacent ÷ hypotenuse"
+            ],
+            "correct": 0,
+            "explanation": "tan = සම්මුඛ/බද්ධ.",
+            "explanationEn": "tan = opposite/adjacent.",
+            "learningOutcome": "Identify trigonometric ratios"
+        },
+        {
+            "key": "g11-ch18-q03",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සම්මුඛ පාදය 3, බද්ධ පාදය 4 හා කර්ණය 5 නම් cos θ කුමක්ද?",
+            "promptEn": "Opposite = 3, adjacent = 4 and hypotenuse = 5. What is cos θ?",
+            "options": [
+                "4/5",
+                "3/5",
+                "3/4",
+                "5/4"
+            ],
+            "optionsEn": [
+                "4/5",
+                "3/5",
+                "3/4",
+                "5/4"
+            ],
+            "correct": 0,
+            "explanation": "cos = බද්ධ/කර්ණය = 4/5.",
+            "explanationEn": "cos = adjacent/hypotenuse = 4/5.",
+            "learningOutcome": "Identify trigonometric ratios"
+        },
+        {
+            "key": "g11-ch18-q04",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "sin 30° හි අගය කීයද?",
+            "promptEn": "What is sin 30°?",
+            "answer": "0.5",
+            "explanation": "sin 30° = ½.",
+            "explanationEn": "sin 30° = ½.",
+            "learningOutcome": "Use trigonometric values"
+        },
+        {
+            "key": "g11-ch18-q05",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "tan 45° හි අගය කීයද?",
+            "promptEn": "What is tan 45°?",
+            "answer": "1",
+            "explanation": "සම්මුඛ = බද්ධ.",
+            "explanationEn": "Opposite equals adjacent.",
+            "learningOutcome": "Use trigonometric values"
+        },
+        {
+            "key": "g11-ch18-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සම්මුඛ පාදය 3 හා කර්ණය 5 නම් sin θ දශමයක් ලෙස කීයද?",
+            "promptEn": "Opposite = 3 and hypotenuse = 5. Find sin θ as a decimal.",
+            "answer": "0.6",
+            "explanation": "3 ÷ 5 = 0.6.",
+            "explanationEn": "3 ÷ 5 = 0.6.",
+            "learningOutcome": "Identify trigonometric ratios"
+        },
+        {
+            "key": "g11-ch18-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සෘජුකෝණී ත්‍රිකෝණයක කර්ණය 20 cm හා θ = 30°. θ ට සම්මුඛ පාදය කීයද? (cm)",
+            "promptEn": "A right triangle has hypotenuse 20 cm and θ = 30°. Find the side opposite θ. (cm)",
+            "answer": "10",
+            "explanation": "20 × sin 30° = 10.",
+            "explanationEn": "20 × sin 30° = 10.",
+            "learningOutcome": "Calculate sides using trigonometry"
+        },
+        {
+            "key": "g11-ch18-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "θ = 45° හා බද්ධ පාදය 7 cm නම් සම්මුඛ පාදය කීයද? (cm)",
+            "promptEn": "θ = 45° and the adjacent side is 7 cm. Find the opposite side. (cm)",
+            "answer": "7",
+            "explanation": "7 × tan 45° = 7.",
+            "explanationEn": "7 × tan 45° = 7.",
+            "learningOutcome": "Calculate sides using trigonometry"
+        },
+        {
+            "key": "g11-ch18-q09",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "tan θ = 0.75 හා බද්ධ පාදය 8 cm නම් සම්මුඛ පාදය කීයද? (cm)",
+            "promptEn": "tan θ = 0.75 and the adjacent side is 8 cm. Find the opposite side. (cm)",
+            "answer": "6",
+            "explanation": "8 × 0.75 = 6.",
+            "explanationEn": "8 × 0.75 = 6.",
+            "learningOutcome": "Calculate sides using trigonometry"
+        },
+        {
+            "key": "g11-ch18-q10",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "cos 60° = 0.5 නම් කර්ණය 14 cm වූ ත්‍රිකෝණයක 60° ට බද්ධ පාදය කීයද? (cm)",
+            "promptEn": "Given cos 60° = 0.5, find the side adjacent to 60° in a right triangle with hypotenuse 14 cm. (cm)",
+            "answer": "7",
+            "explanation": "14 × 0.5 = 7.",
+            "explanationEn": "14 × 0.5 = 7.",
+            "learningOutcome": "Calculate sides using trigonometry"
+        },
+        {
+            "key": "g11-ch18-q11",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "sin θ = 0.5 නම් θ කුමක්ද? (0° < θ < 90°)",
+            "promptEn": "If sin θ = 0.5, what is θ? (0° < θ < 90°)",
+            "options": [
+                "30°",
+                "45°",
+                "60°",
+                "90°"
+            ],
+            "optionsEn": [
+                "30°",
+                "45°",
+                "60°",
+                "90°"
+            ],
+            "correct": 0,
+            "explanation": "sin 30° = 0.5.",
+            "explanationEn": "sin 30° = 0.5.",
+            "learningOutcome": "Find angles using trigonometry"
+        },
+        {
+            "key": "g11-ch18-q12",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "sin θ හි අගය 1 ට වඩා විශාල විය නොහැක.",
+            "promptEn": "sin θ can never be greater than 1.",
+            "correct": 0,
+            "explanation": "සම්මුඛ පාදය කර්ණයට වඩා කෙටි ය.",
+            "explanationEn": "The opposite side is shorter than the hypotenuse.",
+            "learningOutcome": "Identify trigonometric ratios"
+        },
+        {
+            "key": "g11-ch18-q13",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "cos 0° = 0 වේ.",
+            "promptEn": "cos 0° = 0.",
+            "correct": 1,
+            "explanation": "cos 0° = 1.",
+            "explanationEn": "cos 0° = 1.",
+            "learningOutcome": "Use trigonometric values"
+        },
+        {
+            "key": "g11-ch18-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "tan θ = sin θ ÷ cos θ වේ.",
+            "promptEn": "tan θ = sin θ ÷ cos θ.",
+            "correct": 0,
+            "explanation": "(සම්මුඛ/කර්ණය) ÷ (බද්ධ/කර්ණය) = සම්මුඛ/බද්ධ.",
+            "explanationEn": "(opp/hyp) ÷ (adj/hyp) = opp/adj.",
+            "learningOutcome": "Identify trigonometric ratios"
+        },
+        {
+            "key": "g11-ch18-q15",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "θ කෝණය වැඩි වන විට (0° සිට 90° දක්වා) sin θ ට කුමක් වේද?",
+            "promptEn": "As θ increases from 0° to 90°, what happens to sin θ?",
+            "options": [
+                "වැඩි වේ",
+                "අඩු වේ",
+                "නොවෙනස්ව පවතී",
+                "0 වේ"
+            ],
+            "optionsEn": [
+                "It increases",
+                "It decreases",
+                "It stays the same",
+                "It becomes 0"
+            ],
+            "correct": 0,
+            "explanation": "sin 0° = 0 සිට sin 90° = 1 දක්වා.",
+            "explanationEn": "From sin 0° = 0 to sin 90° = 1.",
+            "learningOutcome": "Use trigonometric tables"
+        },
+        {
+            "key": "g11-ch18-g001",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රතිමුඛ 7, බද්ධ 24, කර්ණය 25. sin θ?",
+            "promptEn": "Opposite 7, adjacent 24, hypotenuse 25. sin θ = ?",
+            "options": [
+                "25/7",
+                "8/25",
+                "7/25",
+                "7/26"
+            ],
+            "optionsEn": [
+                "25/7",
+                "8/25",
+                "7/25",
+                "7/26"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 7/25",
+            "explanationEn": "Correct answer: 7/25",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        },
+        {
+            "key": "g11-ch18-g002",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "tan 45°",
+            "promptEn": "tan 45°",
+            "options": [
+                "1",
+                "√3",
+                "1/2",
+                "√3/2"
+            ],
+            "optionsEn": [
+                "1",
+                "√3",
+                "1/2",
+                "√3/2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        },
+        {
+            "key": "g11-ch18-g003",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රතිමුඛ 5, බද්ධ 12, කර්ණය 13. sin θ?",
+            "promptEn": "Opposite 5, adjacent 12, hypotenuse 13. sin θ = ?",
+            "options": [
+                "5/13",
+                "5/14",
+                "13/5",
+                "6/13"
+            ],
+            "optionsEn": [
+                "5/13",
+                "5/14",
+                "13/5",
+                "6/13"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5/13",
+            "explanationEn": "Correct answer: 5/13",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        },
+        {
+            "key": "g11-ch18-g004",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රතිමුඛ 3, බද්ධ 4, කර්ණය 5. cos θ?",
+            "promptEn": "Opposite 3, adjacent 4, hypotenuse 5. cos θ = ?",
+            "options": [
+                "4/5",
+                "4/6",
+                "5/4",
+                "5/5"
+            ],
+            "optionsEn": [
+                "4/5",
+                "4/6",
+                "5/4",
+                "5/5"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4/5",
+            "explanationEn": "Correct answer: 4/5",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        },
+        {
+            "key": "g11-ch18-g005",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රතිමුඛ 3, බද්ධ 4, කර්ණය 5. sin θ?",
+            "promptEn": "Opposite 3, adjacent 4, hypotenuse 5. sin θ = ?",
+            "options": [
+                "4/5",
+                "3/5",
+                "3/6",
+                "5/3"
+            ],
+            "optionsEn": [
+                "4/5",
+                "3/5",
+                "3/6",
+                "5/3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3/5",
+            "explanationEn": "Correct answer: 3/5",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        },
+        {
+            "key": "g11-ch18-g006",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රතිමුඛ 3, බද්ධ 4, කර්ණය 5. tan θ?",
+            "promptEn": "Opposite 3, adjacent 4, hypotenuse 5. tan θ = ?",
+            "options": [
+                "3/5",
+                "4/3",
+                "4/4",
+                "3/4"
+            ],
+            "optionsEn": [
+                "3/5",
+                "4/3",
+                "4/4",
+                "3/4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3/4",
+            "explanationEn": "Correct answer: 3/4",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        },
+        {
+            "key": "g11-ch18-g007",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රතිමුඛ 5, බද්ධ 12, කර්ණය 13. tan θ?",
+            "promptEn": "Opposite 5, adjacent 12, hypotenuse 13. tan θ = ?",
+            "options": [
+                "6/12",
+                "12/5",
+                "5/13",
+                "5/12"
+            ],
+            "optionsEn": [
+                "6/12",
+                "12/5",
+                "5/13",
+                "5/12"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5/12",
+            "explanationEn": "Correct answer: 5/12",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        },
+        {
+            "key": "g11-ch18-g008",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රතිමුඛ 7, බද්ධ 24, කර්ණය 25. cos θ?",
+            "promptEn": "Opposite 7, adjacent 24, hypotenuse 25. cos θ = ?",
+            "options": [
+                "25/24",
+                "24/25",
+                "24/26",
+                "25/25"
+            ],
+            "optionsEn": [
+                "25/24",
+                "24/25",
+                "24/26",
+                "25/25"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 24/25",
+            "explanationEn": "Correct answer: 24/25",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        },
+        {
+            "key": "g11-ch18-g009",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "cos 0°",
+            "promptEn": "cos 0°",
+            "options": [
+                "1",
+                "1/2",
+                "√3/2",
+                "√3"
+            ],
+            "optionsEn": [
+                "1",
+                "1/2",
+                "√3/2",
+                "√3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        },
+        {
+            "key": "g11-ch18-g010",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "cos 90°",
+            "promptEn": "cos 90°",
+            "options": [
+                "1",
+                "0",
+                "√3",
+                "1/2"
+            ],
+            "optionsEn": [
+                "1",
+                "0",
+                "√3",
+                "1/2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        },
+        {
+            "key": "g11-ch18-g011",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රතිමුඛ 8, බද්ධ 15, කර්ණය 17. tan θ?",
+            "promptEn": "Opposite 8, adjacent 15, hypotenuse 17. tan θ = ?",
+            "options": [
+                "8/16",
+                "8/15",
+                "15/8",
+                "9/15"
+            ],
+            "optionsEn": [
+                "8/16",
+                "8/15",
+                "15/8",
+                "9/15"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8/15",
+            "explanationEn": "Correct answer: 8/15",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        },
+        {
+            "key": "g11-ch18-g012",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "sin 60°",
+            "promptEn": "sin 60°",
+            "options": [
+                "1/2",
+                "√3",
+                "1",
+                "√3/2"
+            ],
+            "optionsEn": [
+                "1/2",
+                "√3",
+                "1",
+                "√3/2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: √3/2",
+            "explanationEn": "Correct answer: √3/2",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        },
+        {
+            "key": "g11-ch18-g013",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රතිමුඛ 7, බද්ධ 24, කර්ණය 25. tan θ?",
+            "promptEn": "Opposite 7, adjacent 24, hypotenuse 25. tan θ = ?",
+            "options": [
+                "7/25",
+                "8/24",
+                "7/24",
+                "24/7"
+            ],
+            "optionsEn": [
+                "7/25",
+                "8/24",
+                "7/24",
+                "24/7"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 7/24",
+            "explanationEn": "Correct answer: 7/24",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        },
+        {
+            "key": "g11-ch18-g014",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රතිමුඛ 5, බද්ධ 12, කර්ණය 13. cos θ?",
+            "promptEn": "Opposite 5, adjacent 12, hypotenuse 13. cos θ = ?",
+            "options": [
+                "13/13",
+                "12/14",
+                "12/13",
+                "13/12"
+            ],
+            "optionsEn": [
+                "13/13",
+                "12/14",
+                "12/13",
+                "13/12"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 12/13",
+            "explanationEn": "Correct answer: 12/13",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        },
+        {
+            "key": "g11-ch18-g015",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "cos 60°",
+            "promptEn": "cos 60°",
+            "options": [
+                "√3",
+                "1/2",
+                "1",
+                "√3/2"
+            ],
+            "optionsEn": [
+                "√3",
+                "1/2",
+                "1",
+                "√3/2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        },
+        {
+            "key": "g11-ch18-g016",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "tan 60°",
+            "promptEn": "tan 60°",
+            "options": [
+                "√3",
+                "1",
+                "1/2",
+                "√3/2"
+            ],
+            "optionsEn": [
+                "√3",
+                "1",
+                "1/2",
+                "√3/2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: √3",
+            "explanationEn": "Correct answer: √3",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        },
+        {
+            "key": "g11-ch18-g017",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "sin 30°",
+            "promptEn": "sin 30°",
+            "options": [
+                "1/2",
+                "1",
+                "√3",
+                "√3/2"
+            ],
+            "optionsEn": [
+                "1/2",
+                "1",
+                "√3",
+                "√3/2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        },
+        {
+            "key": "g11-ch18-g018",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "sin 0°",
+            "promptEn": "sin 0°",
+            "options": [
+                "√3",
+                "0",
+                "1",
+                "1/2"
+            ],
+            "optionsEn": [
+                "√3",
+                "0",
+                "1",
+                "1/2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        },
+        {
+            "key": "g11-ch18-g019",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "cos 30°",
+            "promptEn": "cos 30°",
+            "options": [
+                "1",
+                "1/2",
+                "√3",
+                "√3/2"
+            ],
+            "optionsEn": [
+                "1",
+                "1/2",
+                "√3",
+                "√3/2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: √3/2",
+            "explanationEn": "Correct answer: √3/2",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        },
+        {
+            "key": "g11-ch18-g020",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රතිමුඛ 8, බද්ධ 15, කර්ණය 17. sin θ?",
+            "promptEn": "Opposite 8, adjacent 15, hypotenuse 17. sin θ = ?",
+            "options": [
+                "8/18",
+                "8/17",
+                "17/8",
+                "9/17"
+            ],
+            "optionsEn": [
+                "8/18",
+                "8/17",
+                "17/8",
+                "9/17"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8/17",
+            "explanationEn": "Correct answer: 8/17",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        },
+        {
+            "key": "g11-ch18-g021",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "sin 90°",
+            "promptEn": "sin 90°",
+            "options": [
+                "√3/2",
+                "√3",
+                "1",
+                "1/2"
+            ],
+            "optionsEn": [
+                "√3/2",
+                "√3",
+                "1",
+                "1/2"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        },
+        {
+            "key": "g11-ch18-g022",
+            "generated": true,
+            "topic": "trig",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රතිමුඛ 8, බද්ධ 15, කර්ණය 17. cos θ?",
+            "promptEn": "Opposite 8, adjacent 15, hypotenuse 17. cos θ = ?",
+            "options": [
+                "15/18",
+                "15/17",
+                "16/17",
+                "17/15"
+            ],
+            "optionsEn": [
+                "15/18",
+                "15/17",
+                "16/17",
+                "17/15"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 15/17",
+            "explanationEn": "Correct answer: 15/17",
+            "learningOutcome": "Trigonometry: practice (trig)"
+        }
+    ]
 }

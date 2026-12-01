@@ -1,257 +1,1682 @@
 {
- "number": 9,
- "part": 1,
- "title": "කෝණ",
- "titleEn": "Angles",
- "outcomes": [
-  "කෝණයක ගතික හෝ ස්ථිතික ස්වභාවය හඳුනා ගැනීම",
-  "කෝණ නම් කිරීම",
-  "කෝණමානය භාවිතයෙන් කෝණ මැනීම හා ඇඳීම",
-  "විශාලත්වය අනුව කෝණ වර්ග කිරීම"
- ],
- "outcomesEn": [
-  "Identify the dynamic or static nature of an angle",
-  "Name angles",
-  "Measure and draw angles using the protractor",
-  "Classify angles based on their magnitude"
- ],
- "questions": [
-  {
-   "key": "g7-ch09-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "ඍජු කෝණයක විශාලත්වය අංශක කීයද?",
-   "promptEn": "How many degrees is a right angle?",
-   "answer": "90",
-   "explanation": "ඍජු කෝණය = 90°.",
-   "explanationEn": "A right angle = 90°.",
-   "learningOutcome": "Classify angles by magnitude"
-  },
-  {
-   "key": "g7-ch09-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "සරල කෝණයක විශාලත්වය අංශක කීයද?",
-   "promptEn": "How many degrees is a straight angle?",
-   "answer": "180",
-   "explanation": "සරල කෝණය = 180° = ඍජු කෝණ 2.",
-   "explanationEn": "A straight angle = 180° = 2 right angles.",
-   "learningOutcome": "Classify angles by magnitude"
-  },
-  {
-   "key": "g7-ch09-q03",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "සම්පූර්ණ භ්‍රමණයක් අංශක කීයද?",
-   "promptEn": "How many degrees is a full turn?",
-   "answer": "360",
-   "explanation": "සම්පූර්ණ භ්‍රමණය = 360° = ඍජු කෝණ 4.",
-   "explanationEn": "A full turn = 360° = 4 right angles.",
-   "learningOutcome": "Classify angles by magnitude"
-  },
-  {
-   "key": "g7-ch09-q04",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "65° කෝණයක් කුමන වර්ගයේද?",
-   "promptEn": "What type of angle is 65°?",
-   "options": [
-    "සුළු කෝණය",
-    "මහා කෝණය",
-    "පරාවර්ත කෝණය",
-    "සරල කෝණය"
-   ],
-   "optionsEn": [
-    "Acute angle",
-    "Obtuse angle",
-    "Reflex angle",
-    "Straight angle"
-   ],
-   "correct": 0,
-   "explanation": "0° ට වැඩි හා 90° ට අඩු කෝණ සුළු කෝණ වේ.",
-   "explanationEn": "Angles greater than 0° and less than 90° are acute.",
-   "learningOutcome": "Classify angles by magnitude"
-  },
-  {
-   "key": "g7-ch09-q05",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "130° කෝණයක් කුමන වර්ගයේද?",
-   "promptEn": "What type of angle is 130°?",
-   "options": [
-    "මහා කෝණය",
-    "සුළු කෝණය",
-    "පරාවර්ත කෝණය",
-    "ඍජු කෝණය"
-   ],
-   "optionsEn": [
-    "Obtuse angle",
-    "Acute angle",
-    "Reflex angle",
-    "Right angle"
-   ],
-   "correct": 0,
-   "explanation": "90° ට වැඩි හා 180° ට අඩු කෝණ මහා කෝණ වේ.",
-   "explanationEn": "Angles greater than 90° and less than 180° are obtuse.",
-   "learningOutcome": "Classify angles by magnitude"
-  },
-  {
-   "key": "g7-ch09-q06",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "250° කෝණයක් කුමන වර්ගයේද?",
-   "promptEn": "What type of angle is 250°?",
-   "options": [
-    "පරාවර්ත කෝණය",
-    "මහා කෝණය",
-    "සරල කෝණය",
-    "සුළු කෝණය"
-   ],
-   "optionsEn": [
-    "Reflex angle",
-    "Obtuse angle",
-    "Straight angle",
-    "Acute angle"
-   ],
-   "correct": 0,
-   "explanation": "180° ට වැඩි හා 360° ට අඩු කෝණ පරාවර්ත කෝණ වේ.",
-   "explanationEn": "Angles greater than 180° and less than 360° are reflex.",
-   "learningOutcome": "Classify angles by magnitude"
-  },
-  {
-   "key": "g7-ch09-q07",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "කෝණ මැනීමට භාවිත කරන උපකරණය කුමක්ද?",
-   "promptEn": "Which instrument is used to measure angles?",
-   "options": [
-    "කෝණමානය",
-    "කවකටුව",
-    "රූලය",
-    "විහිත චතුරස්‍රය"
-   ],
-   "optionsEn": [
-    "Protractor",
-    "Pair of compasses",
-    "Ruler",
-    "Set square"
-   ],
-   "correct": 0,
-   "explanation": "කෝණමානය අංශකවලින් කෝණ මැනීමට හා ඇඳීමට භාවිත කරයි.",
-   "explanationEn": "A protractor measures and draws angles in degrees.",
-   "learningOutcome": "Measure angles using a protractor"
-  },
-  {
-   "key": "g7-ch09-q08",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ABC කෝණය (∠ABC) නම් කිරීමේදී කෝණයේ ශීර්ෂය වන්නේ කුමන ලක්ෂ්‍යයද?",
-   "promptEn": "In the angle named ∠ABC, which point is the vertex?",
-   "options": [
-    "B",
-    "A",
-    "C",
-    "A හා C දෙකම"
-   ],
-   "optionsEn": [
-    "B",
-    "A",
-    "C",
-    "Both A and C"
-   ],
-   "correct": 0,
-   "explanation": "කෝණයක් අකුරු තුනකින් නම් කරන විට මැද අකුර ශීර්ෂයයි.",
-   "explanationEn": "When an angle is named with three letters, the middle letter is the vertex.",
-   "learningOutcome": "Name angles"
-  },
-  {
-   "key": "g7-ch09-q09",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "90° කෝණයක් සුළු කෝණයකි.",
-   "promptEn": "A 90° angle is an acute angle.",
-   "correct": 1,
-   "explanation": "90° ඍජු කෝණයකි. සුළු කෝණ 90° ට අඩුය.",
-   "explanationEn": "90° is a right angle. Acute angles are less than 90°.",
-   "learningOutcome": "Classify angles by magnitude"
-  },
-  {
-   "key": "g7-ch09-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "ඔරලෝසුවක මිනිත්තු කටුව කැරකෙන විට එය සාදන කෝණය ගතික කෝණයකි.",
-   "promptEn": "As a clock's minute hand turns, the angle it makes is a dynamic angle.",
-   "correct": 0,
-   "explanation": "භ්‍රමණය මඟින් වෙනස් වන කෝණ ගතික වේ. පොතක කොනක් වැනි නොවෙනස් කෝණ ස්ථිතික වේ.",
-   "explanationEn": "Angles made by turning are dynamic. Fixed angles, like a book's corner, are static.",
-   "learningOutcome": "Identify dynamic and static angles"
-  },
-  {
-   "key": "g7-ch09-q11",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ඔරලෝසුවක මිනිත්තු කටුව මිනිත්තු 15 ක දී කැරකෙන කෝණය අංශක කීයද?",
-   "promptEn": "Through how many degrees does a clock's minute hand turn in 15 minutes?",
-   "answer": "90",
-   "explanation": "මිනිත්තු 60 දී 360°. මිනිත්තු 15 දී 360 ÷ 4 = 90°.",
-   "explanationEn": "It turns 360° in 60 minutes, so 360 ÷ 4 = 90° in 15 minutes.",
-   "learningOutcome": "Identify dynamic angles"
-  },
-  {
-   "key": "g7-ch09-q12",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ඔරලෝසුවක 1.00 ට මිනිත්තු කටුව හා පැය කටුව අතර කුඩා කෝණය අංශක කීයද?",
-   "promptEn": "At 1.00, what is the smaller angle between the hour and minute hands, in degrees?",
-   "answer": "30",
-   "explanation": "ඔරලෝසුවේ ඉලක්කම් දෙකක් අතර 360 ÷ 12 = 30°.",
-   "explanationEn": "Neighbouring numbers on a clock are 360 ÷ 12 = 30° apart.",
-   "learningOutcome": "Measure angles"
-  },
-  {
-   "key": "g7-ch09-q13",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "සරල කෝණයක් කොටස් දෙකකට බෙදී ඇත. එක් කොටසක් 110° නම් අනෙක් කොටස අංශක කීයද?",
-   "promptEn": "A straight angle is split into two parts. If one part is 110°, how many degrees is the other?",
-   "answer": "70",
-   "explanation": "180 − 110 = 70°.",
-   "explanationEn": "180 − 110 = 70°.",
-   "learningOutcome": "Relate angles to the straight angle"
-  },
-  {
-   "key": "g7-ch09-q14",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "300° පරාවර්ත කෝණයක් ඇඳීමට කෝණමානයෙන් මැන ගත යුතු කුඩා කෝණය කීයද?",
-   "promptEn": "To draw a 300° reflex angle with a protractor, what smaller angle should be measured?",
-   "options": [
-    "60°",
-    "120°",
-    "30°",
-    "300°"
-   ],
-   "optionsEn": [
-    "60°",
-    "120°",
-    "30°",
-    "300°"
-   ],
-   "correct": 0,
-   "explanation": "360 − 300 = 60°. 60° ක් ඇඳ ඉතිරි පැත්ත පරාවර්ත කෝණය ලෙස ලකුණු කරයි.",
-   "explanationEn": "360 − 300 = 60°. Draw 60° and mark the outside as the reflex angle.",
-   "learningOutcome": "Draw angles using a protractor"
-  },
-  {
-   "key": "g7-ch09-q15",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "180° හා 360° අතර ඕනෑම කෝණයක් පරාවර්ත කෝණයකි.",
-   "promptEn": "Any angle between 180° and 360° is a reflex angle.",
-   "correct": 0,
-   "explanation": "පරාවර්ත කෝණ 180° ට වැඩි හා 360° ට අඩු වේ.",
-   "explanationEn": "Reflex angles are greater than 180° and less than 360°.",
-   "learningOutcome": "Classify angles by magnitude"
-  }
- ]
+    "number": 9,
+    "part": 1,
+    "title": "කෝණ",
+    "titleEn": "Angles",
+    "outcomes": [
+        "කෝණයක ගතික හෝ ස්ථිතික ස්වභාවය හඳුනා ගැනීම",
+        "කෝණ නම් කිරීම",
+        "කෝණමානය භාවිතයෙන් කෝණ මැනීම හා ඇඳීම",
+        "විශාලත්වය අනුව කෝණ වර්ග කිරීම"
+    ],
+    "outcomesEn": [
+        "Identify the dynamic or static nature of an angle",
+        "Name angles",
+        "Measure and draw angles using the protractor",
+        "Classify angles based on their magnitude"
+    ],
+    "questions": [
+        {
+            "key": "g7-ch09-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "ඍජු කෝණයක විශාලත්වය අංශක කීයද?",
+            "promptEn": "How many degrees is a right angle?",
+            "answer": "90",
+            "explanation": "ඍජු කෝණය = 90°.",
+            "explanationEn": "A right angle = 90°.",
+            "learningOutcome": "Classify angles by magnitude"
+        },
+        {
+            "key": "g7-ch09-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "සරල කෝණයක විශාලත්වය අංශක කීයද?",
+            "promptEn": "How many degrees is a straight angle?",
+            "answer": "180",
+            "explanation": "සරල කෝණය = 180° = ඍජු කෝණ 2.",
+            "explanationEn": "A straight angle = 180° = 2 right angles.",
+            "learningOutcome": "Classify angles by magnitude"
+        },
+        {
+            "key": "g7-ch09-q03",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "සම්පූර්ණ භ්‍රමණයක් අංශක කීයද?",
+            "promptEn": "How many degrees is a full turn?",
+            "answer": "360",
+            "explanation": "සම්පූර්ණ භ්‍රමණය = 360° = ඍජු කෝණ 4.",
+            "explanationEn": "A full turn = 360° = 4 right angles.",
+            "learningOutcome": "Classify angles by magnitude"
+        },
+        {
+            "key": "g7-ch09-q04",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "65° කෝණයක් කුමන වර්ගයේද?",
+            "promptEn": "What type of angle is 65°?",
+            "options": [
+                "සුළු කෝණය",
+                "මහා කෝණය",
+                "පරාවර්ත කෝණය",
+                "සරල කෝණය"
+            ],
+            "optionsEn": [
+                "Acute angle",
+                "Obtuse angle",
+                "Reflex angle",
+                "Straight angle"
+            ],
+            "correct": 0,
+            "explanation": "0° ට වැඩි හා 90° ට අඩු කෝණ සුළු කෝණ වේ.",
+            "explanationEn": "Angles greater than 0° and less than 90° are acute.",
+            "learningOutcome": "Classify angles by magnitude"
+        },
+        {
+            "key": "g7-ch09-q05",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "130° කෝණයක් කුමන වර්ගයේද?",
+            "promptEn": "What type of angle is 130°?",
+            "options": [
+                "මහා කෝණය",
+                "සුළු කෝණය",
+                "පරාවර්ත කෝණය",
+                "ඍජු කෝණය"
+            ],
+            "optionsEn": [
+                "Obtuse angle",
+                "Acute angle",
+                "Reflex angle",
+                "Right angle"
+            ],
+            "correct": 0,
+            "explanation": "90° ට වැඩි හා 180° ට අඩු කෝණ මහා කෝණ වේ.",
+            "explanationEn": "Angles greater than 90° and less than 180° are obtuse.",
+            "learningOutcome": "Classify angles by magnitude"
+        },
+        {
+            "key": "g7-ch09-q06",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "250° කෝණයක් කුමන වර්ගයේද?",
+            "promptEn": "What type of angle is 250°?",
+            "options": [
+                "පරාවර්ත කෝණය",
+                "මහා කෝණය",
+                "සරල කෝණය",
+                "සුළු කෝණය"
+            ],
+            "optionsEn": [
+                "Reflex angle",
+                "Obtuse angle",
+                "Straight angle",
+                "Acute angle"
+            ],
+            "correct": 0,
+            "explanation": "180° ට වැඩි හා 360° ට අඩු කෝණ පරාවර්ත කෝණ වේ.",
+            "explanationEn": "Angles greater than 180° and less than 360° are reflex.",
+            "learningOutcome": "Classify angles by magnitude"
+        },
+        {
+            "key": "g7-ch09-q07",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "කෝණ මැනීමට භාවිත කරන උපකරණය කුමක්ද?",
+            "promptEn": "Which instrument is used to measure angles?",
+            "options": [
+                "කෝණමානය",
+                "කවකටුව",
+                "රූලය",
+                "විහිත චතුරස්‍රය"
+            ],
+            "optionsEn": [
+                "Protractor",
+                "Pair of compasses",
+                "Ruler",
+                "Set square"
+            ],
+            "correct": 0,
+            "explanation": "කෝණමානය අංශකවලින් කෝණ මැනීමට හා ඇඳීමට භාවිත කරයි.",
+            "explanationEn": "A protractor measures and draws angles in degrees.",
+            "learningOutcome": "Measure angles using a protractor"
+        },
+        {
+            "key": "g7-ch09-q08",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ABC කෝණය (∠ABC) නම් කිරීමේදී කෝණයේ ශීර්ෂය වන්නේ කුමන ලක්ෂ්‍යයද?",
+            "promptEn": "In the angle named ∠ABC, which point is the vertex?",
+            "options": [
+                "B",
+                "A",
+                "C",
+                "A හා C දෙකම"
+            ],
+            "optionsEn": [
+                "B",
+                "A",
+                "C",
+                "Both A and C"
+            ],
+            "correct": 0,
+            "explanation": "කෝණයක් අකුරු තුනකින් නම් කරන විට මැද අකුර ශීර්ෂයයි.",
+            "explanationEn": "When an angle is named with three letters, the middle letter is the vertex.",
+            "learningOutcome": "Name angles"
+        },
+        {
+            "key": "g7-ch09-q09",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "90° කෝණයක් සුළු කෝණයකි.",
+            "promptEn": "A 90° angle is an acute angle.",
+            "correct": 1,
+            "explanation": "90° ඍජු කෝණයකි. සුළු කෝණ 90° ට අඩුය.",
+            "explanationEn": "90° is a right angle. Acute angles are less than 90°.",
+            "learningOutcome": "Classify angles by magnitude"
+        },
+        {
+            "key": "g7-ch09-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "ඔරලෝසුවක මිනිත්තු කටුව කැරකෙන විට එය සාදන කෝණය ගතික කෝණයකි.",
+            "promptEn": "As a clock's minute hand turns, the angle it makes is a dynamic angle.",
+            "correct": 0,
+            "explanation": "භ්‍රමණය මඟින් වෙනස් වන කෝණ ගතික වේ. පොතක කොනක් වැනි නොවෙනස් කෝණ ස්ථිතික වේ.",
+            "explanationEn": "Angles made by turning are dynamic. Fixed angles, like a book's corner, are static.",
+            "learningOutcome": "Identify dynamic and static angles"
+        },
+        {
+            "key": "g7-ch09-q11",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ඔරලෝසුවක මිනිත්තු කටුව මිනිත්තු 15 ක දී කැරකෙන කෝණය අංශක කීයද?",
+            "promptEn": "Through how many degrees does a clock's minute hand turn in 15 minutes?",
+            "answer": "90",
+            "explanation": "මිනිත්තු 60 දී 360°. මිනිත්තු 15 දී 360 ÷ 4 = 90°.",
+            "explanationEn": "It turns 360° in 60 minutes, so 360 ÷ 4 = 90° in 15 minutes.",
+            "learningOutcome": "Identify dynamic angles"
+        },
+        {
+            "key": "g7-ch09-q12",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ඔරලෝසුවක 1.00 ට මිනිත්තු කටුව හා පැය කටුව අතර කුඩා කෝණය අංශක කීයද?",
+            "promptEn": "At 1.00, what is the smaller angle between the hour and minute hands, in degrees?",
+            "answer": "30",
+            "explanation": "ඔරලෝසුවේ ඉලක්කම් දෙකක් අතර 360 ÷ 12 = 30°.",
+            "explanationEn": "Neighbouring numbers on a clock are 360 ÷ 12 = 30° apart.",
+            "learningOutcome": "Measure angles"
+        },
+        {
+            "key": "g7-ch09-q13",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "සරල කෝණයක් කොටස් දෙකකට බෙදී ඇත. එක් කොටසක් 110° නම් අනෙක් කොටස අංශක කීයද?",
+            "promptEn": "A straight angle is split into two parts. If one part is 110°, how many degrees is the other?",
+            "answer": "70",
+            "explanation": "180 − 110 = 70°.",
+            "explanationEn": "180 − 110 = 70°.",
+            "learningOutcome": "Relate angles to the straight angle"
+        },
+        {
+            "key": "g7-ch09-q14",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "300° පරාවර්ත කෝණයක් ඇඳීමට කෝණමානයෙන් මැන ගත යුතු කුඩා කෝණය කීයද?",
+            "promptEn": "To draw a 300° reflex angle with a protractor, what smaller angle should be measured?",
+            "options": [
+                "60°",
+                "120°",
+                "30°",
+                "300°"
+            ],
+            "optionsEn": [
+                "60°",
+                "120°",
+                "30°",
+                "300°"
+            ],
+            "correct": 0,
+            "explanation": "360 − 300 = 60°. 60° ක් ඇඳ ඉතිරි පැත්ත පරාවර්ත කෝණය ලෙස ලකුණු කරයි.",
+            "explanationEn": "360 − 300 = 60°. Draw 60° and mark the outside as the reflex angle.",
+            "learningOutcome": "Draw angles using a protractor"
+        },
+        {
+            "key": "g7-ch09-q15",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "180° හා 360° අතර ඕනෑම කෝණයක් පරාවර්ත කෝණයකි.",
+            "promptEn": "Any angle between 180° and 360° is a reflex angle.",
+            "correct": 0,
+            "explanation": "පරාවර්ත කෝණ 180° ට වැඩි හා 360° ට අඩු වේ.",
+            "explanationEn": "Reflex angles are greater than 180° and less than 360°.",
+            "learningOutcome": "Classify angles by magnitude"
+        },
+        {
+            "key": "g7-ch09-g001",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "60° හි අනුපූරක කෝණය?",
+            "promptEn": "Complement of 60°?",
+            "options": [
+                "30°",
+                "40°",
+                "28°",
+                "31°"
+            ],
+            "optionsEn": [
+                "30°",
+                "40°",
+                "28°",
+                "31°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 30°",
+            "explanationEn": "Correct answer: 30°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g002",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "131° කෝණය?",
+            "promptEn": "A 131° angle is…",
+            "options": [
+                "සෘජු කෝණය",
+                "සුළු කෝණය",
+                "මහා කෝණය",
+                "පරාවර්ත කෝණය"
+            ],
+            "optionsEn": [
+                "right angle",
+                "acute",
+                "obtuse",
+                "reflex"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: මහා කෝණය",
+            "explanationEn": "Correct answer: obtuse",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g003",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "34° හි අනුපූරක කෝණය?",
+            "promptEn": "Complement of 34°?",
+            "options": [
+                "57°",
+                "66°",
+                "54°",
+                "56°"
+            ],
+            "optionsEn": [
+                "57°",
+                "66°",
+                "54°",
+                "56°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 56°",
+            "explanationEn": "Correct answer: 56°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g004",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "90° කෝණය?",
+            "promptEn": "A 90° angle is…",
+            "options": [
+                "සුළු කෝණය",
+                "සෘජු කෝණය",
+                "පරාවර්ත කෝණය",
+                "මහා කෝණය"
+            ],
+            "optionsEn": [
+                "acute",
+                "right angle",
+                "reflex",
+                "obtuse"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: සෘජු කෝණය",
+            "explanationEn": "Correct answer: right angle",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g005",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "63° හි පරිපූරක කෝණය?",
+            "promptEn": "Supplement of 63°?",
+            "options": [
+                "115°",
+                "118°",
+                "117°",
+                "127°"
+            ],
+            "optionsEn": [
+                "115°",
+                "118°",
+                "117°",
+                "127°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 117°",
+            "explanationEn": "Correct answer: 117°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g006",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "73° හි පරිපූරක කෝණය?",
+            "promptEn": "Supplement of 73°?",
+            "options": [
+                "117°",
+                "108°",
+                "105°",
+                "107°"
+            ],
+            "optionsEn": [
+                "117°",
+                "108°",
+                "105°",
+                "107°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 107°",
+            "explanationEn": "Correct answer: 107°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g007",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "202° කෝණය?",
+            "promptEn": "A 202° angle is…",
+            "options": [
+                "සෘජු කෝණය",
+                "පරාවර්ත කෝණය",
+                "සුළු කෝණය",
+                "මහා කෝණය"
+            ],
+            "optionsEn": [
+                "right angle",
+                "reflex",
+                "acute",
+                "obtuse"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: පරාවර්ත කෝණය",
+            "explanationEn": "Correct answer: reflex",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g008",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "64° හි අනුපූරක කෝණය?",
+            "promptEn": "Complement of 64°?",
+            "options": [
+                "26°",
+                "36°",
+                "24°",
+                "27°"
+            ],
+            "optionsEn": [
+                "26°",
+                "36°",
+                "24°",
+                "27°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 26°",
+            "explanationEn": "Correct answer: 26°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g009",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "103° කෝණය?",
+            "promptEn": "A 103° angle is…",
+            "options": [
+                "සෘජු කෝණය",
+                "සුළු කෝණය",
+                "පරාවර්ත කෝණය",
+                "මහා කෝණය"
+            ],
+            "optionsEn": [
+                "right angle",
+                "acute",
+                "reflex",
+                "obtuse"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: මහා කෝණය",
+            "explanationEn": "Correct answer: obtuse",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g010",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "57° හි අනුපූරක කෝණය?",
+            "promptEn": "Complement of 57°?",
+            "options": [
+                "31°",
+                "33°",
+                "43°",
+                "34°"
+            ],
+            "optionsEn": [
+                "31°",
+                "33°",
+                "43°",
+                "34°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 33°",
+            "explanationEn": "Correct answer: 33°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g011",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "120° කෝණය?",
+            "promptEn": "A 120° angle is…",
+            "options": [
+                "පරාවර්ත කෝණය",
+                "සෘජු කෝණය",
+                "සුළු කෝණය",
+                "මහා කෝණය"
+            ],
+            "optionsEn": [
+                "reflex",
+                "right angle",
+                "acute",
+                "obtuse"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: මහා කෝණය",
+            "explanationEn": "Correct answer: obtuse",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g012",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "52° හි අනුපූරක කෝණය?",
+            "promptEn": "Complement of 52°?",
+            "options": [
+                "36°",
+                "38°",
+                "48°",
+                "39°"
+            ],
+            "optionsEn": [
+                "36°",
+                "38°",
+                "48°",
+                "39°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 38°",
+            "explanationEn": "Correct answer: 38°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g013",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "239° කෝණය?",
+            "promptEn": "A 239° angle is…",
+            "options": [
+                "සුළු කෝණය",
+                "පරාවර්ත කෝණය",
+                "සෘජු කෝණය",
+                "මහා කෝණය"
+            ],
+            "optionsEn": [
+                "acute",
+                "reflex",
+                "right angle",
+                "obtuse"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: පරාවර්ත කෝණය",
+            "explanationEn": "Correct answer: reflex",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g014",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "60° හි පරිපූරක කෝණය?",
+            "promptEn": "Supplement of 60°?",
+            "options": [
+                "121°",
+                "120°",
+                "130°",
+                "118°"
+            ],
+            "optionsEn": [
+                "121°",
+                "120°",
+                "130°",
+                "118°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 120°",
+            "explanationEn": "Correct answer: 120°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g015",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "191° කෝණය?",
+            "promptEn": "A 191° angle is…",
+            "options": [
+                "පරාවර්ත කෝණය",
+                "සෘජු කෝණය",
+                "මහා කෝණය",
+                "සුළු කෝණය"
+            ],
+            "optionsEn": [
+                "reflex",
+                "right angle",
+                "obtuse",
+                "acute"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: පරාවර්ත කෝණය",
+            "explanationEn": "Correct answer: reflex",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g016",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "57° හි පරිපූරක කෝණය?",
+            "promptEn": "Supplement of 57°?",
+            "options": [
+                "133°",
+                "124°",
+                "123°",
+                "121°"
+            ],
+            "optionsEn": [
+                "133°",
+                "124°",
+                "123°",
+                "121°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 123°",
+            "explanationEn": "Correct answer: 123°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g017",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "22° හි පරිපූරක කෝණය?",
+            "promptEn": "Supplement of 22°?",
+            "options": [
+                "156°",
+                "168°",
+                "158°",
+                "159°"
+            ],
+            "optionsEn": [
+                "156°",
+                "168°",
+                "158°",
+                "159°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 158°",
+            "explanationEn": "Correct answer: 158°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g018",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "29° කෝණය?",
+            "promptEn": "A 29° angle is…",
+            "options": [
+                "මහා කෝණය",
+                "සුළු කෝණය",
+                "සෘජු කෝණය",
+                "පරාවර්ත කෝණය"
+            ],
+            "optionsEn": [
+                "obtuse",
+                "acute",
+                "right angle",
+                "reflex"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: සුළු කෝණය",
+            "explanationEn": "Correct answer: acute",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g019",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "36° හි පරිපූරක කෝණය?",
+            "promptEn": "Supplement of 36°?",
+            "options": [
+                "142°",
+                "144°",
+                "145°",
+                "154°"
+            ],
+            "optionsEn": [
+                "142°",
+                "144°",
+                "145°",
+                "154°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 144°",
+            "explanationEn": "Correct answer: 144°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g020",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "17° හි අනුපූරක කෝණය?",
+            "promptEn": "Complement of 17°?",
+            "options": [
+                "73°",
+                "74°",
+                "83°",
+                "71°"
+            ],
+            "optionsEn": [
+                "73°",
+                "74°",
+                "83°",
+                "71°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 73°",
+            "explanationEn": "Correct answer: 73°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g021",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "220° කෝණය?",
+            "promptEn": "A 220° angle is…",
+            "options": [
+                "සුළු කෝණය",
+                "සෘජු කෝණය",
+                "මහා කෝණය",
+                "පරාවර්ත කෝණය"
+            ],
+            "optionsEn": [
+                "acute",
+                "right angle",
+                "obtuse",
+                "reflex"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: පරාවර්ත කෝණය",
+            "explanationEn": "Correct answer: reflex",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g022",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "40° හි අනුපූරක කෝණය?",
+            "promptEn": "Complement of 40°?",
+            "options": [
+                "60°",
+                "50°",
+                "51°",
+                "48°"
+            ],
+            "optionsEn": [
+                "60°",
+                "50°",
+                "51°",
+                "48°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 50°",
+            "explanationEn": "Correct answer: 50°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g023",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "135° කෝණය?",
+            "promptEn": "A 135° angle is…",
+            "options": [
+                "මහා කෝණය",
+                "සෘජු කෝණය",
+                "පරාවර්ත කෝණය",
+                "සුළු කෝණය"
+            ],
+            "optionsEn": [
+                "obtuse",
+                "right angle",
+                "reflex",
+                "acute"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: මහා කෝණය",
+            "explanationEn": "Correct answer: obtuse",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g024",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "51° හි පරිපූරක කෝණය?",
+            "promptEn": "Supplement of 51°?",
+            "options": [
+                "130°",
+                "127°",
+                "139°",
+                "129°"
+            ],
+            "optionsEn": [
+                "130°",
+                "127°",
+                "139°",
+                "129°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 129°",
+            "explanationEn": "Correct answer: 129°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g025",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "23° හි පරිපූරක කෝණය?",
+            "promptEn": "Supplement of 23°?",
+            "options": [
+                "167°",
+                "155°",
+                "157°",
+                "158°"
+            ],
+            "optionsEn": [
+                "167°",
+                "155°",
+                "157°",
+                "158°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 157°",
+            "explanationEn": "Correct answer: 157°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g026",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "144° කෝණය?",
+            "promptEn": "A 144° angle is…",
+            "options": [
+                "මහා කෝණය",
+                "පරාවර්ත කෝණය",
+                "සුළු කෝණය",
+                "සෘජු කෝණය"
+            ],
+            "optionsEn": [
+                "obtuse",
+                "reflex",
+                "acute",
+                "right angle"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: මහා කෝණය",
+            "explanationEn": "Correct answer: obtuse",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g027",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "62° හි පරිපූරක කෝණය?",
+            "promptEn": "Supplement of 62°?",
+            "options": [
+                "118°",
+                "128°",
+                "119°",
+                "116°"
+            ],
+            "optionsEn": [
+                "118°",
+                "128°",
+                "119°",
+                "116°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 118°",
+            "explanationEn": "Correct answer: 118°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g028",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "84° කෝණය?",
+            "promptEn": "A 84° angle is…",
+            "options": [
+                "සෘජු කෝණය",
+                "මහා කෝණය",
+                "පරාවර්ත කෝණය",
+                "සුළු කෝණය"
+            ],
+            "optionsEn": [
+                "right angle",
+                "obtuse",
+                "reflex",
+                "acute"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: සුළු කෝණය",
+            "explanationEn": "Correct answer: acute",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g029",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "22° හි අනුපූරක කෝණය?",
+            "promptEn": "Complement of 22°?",
+            "options": [
+                "66°",
+                "68°",
+                "78°",
+                "69°"
+            ],
+            "optionsEn": [
+                "66°",
+                "68°",
+                "78°",
+                "69°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 68°",
+            "explanationEn": "Correct answer: 68°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g030",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "49° කෝණය?",
+            "promptEn": "A 49° angle is…",
+            "options": [
+                "සෘජු කෝණය",
+                "සුළු කෝණය",
+                "මහා කෝණය",
+                "පරාවර්ත කෝණය"
+            ],
+            "optionsEn": [
+                "right angle",
+                "acute",
+                "obtuse",
+                "reflex"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: සුළු කෝණය",
+            "explanationEn": "Correct answer: acute",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g031",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "28° හි පරිපූරක කෝණය?",
+            "promptEn": "Supplement of 28°?",
+            "options": [
+                "150°",
+                "153°",
+                "152°",
+                "162°"
+            ],
+            "optionsEn": [
+                "150°",
+                "153°",
+                "152°",
+                "162°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 152°",
+            "explanationEn": "Correct answer: 152°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g032",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "200° කෝණය?",
+            "promptEn": "A 200° angle is…",
+            "options": [
+                "පරාවර්ත කෝණය",
+                "සෘජු කෝණය",
+                "සුළු කෝණය",
+                "මහා කෝණය"
+            ],
+            "optionsEn": [
+                "reflex",
+                "right angle",
+                "acute",
+                "obtuse"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: පරාවර්ත කෝණය",
+            "explanationEn": "Correct answer: reflex",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g033",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "49° හි පරිපූරක කෝණය?",
+            "promptEn": "Supplement of 49°?",
+            "options": [
+                "129°",
+                "132°",
+                "131°",
+                "141°"
+            ],
+            "optionsEn": [
+                "129°",
+                "132°",
+                "131°",
+                "141°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 131°",
+            "explanationEn": "Correct answer: 131°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g034",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "75° හි පරිපූරක කෝණය?",
+            "promptEn": "Supplement of 75°?",
+            "options": [
+                "106°",
+                "103°",
+                "115°",
+                "105°"
+            ],
+            "optionsEn": [
+                "106°",
+                "103°",
+                "115°",
+                "105°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 105°",
+            "explanationEn": "Correct answer: 105°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g035",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "104° කෝණය?",
+            "promptEn": "A 104° angle is…",
+            "options": [
+                "සුළු කෝණය",
+                "මහා කෝණය",
+                "සෘජු කෝණය",
+                "පරාවර්ත කෝණය"
+            ],
+            "optionsEn": [
+                "acute",
+                "obtuse",
+                "right angle",
+                "reflex"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: මහා කෝණය",
+            "explanationEn": "Correct answer: obtuse",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g036",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "16° හි පරිපූරක කෝණය?",
+            "promptEn": "Supplement of 16°?",
+            "options": [
+                "165°",
+                "162°",
+                "174°",
+                "164°"
+            ],
+            "optionsEn": [
+                "165°",
+                "162°",
+                "174°",
+                "164°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 164°",
+            "explanationEn": "Correct answer: 164°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g037",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "156° කෝණය?",
+            "promptEn": "A 156° angle is…",
+            "options": [
+                "සුළු කෝණය",
+                "පරාවර්ත කෝණය",
+                "මහා කෝණය",
+                "සෘජු කෝණය"
+            ],
+            "optionsEn": [
+                "acute",
+                "reflex",
+                "obtuse",
+                "right angle"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: මහා කෝණය",
+            "explanationEn": "Correct answer: obtuse",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g038",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "19° හි අනුපූරක කෝණය?",
+            "promptEn": "Complement of 19°?",
+            "options": [
+                "81°",
+                "71°",
+                "69°",
+                "72°"
+            ],
+            "optionsEn": [
+                "81°",
+                "71°",
+                "69°",
+                "72°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 71°",
+            "explanationEn": "Correct answer: 71°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g039",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "139° කෝණය?",
+            "promptEn": "A 139° angle is…",
+            "options": [
+                "පරාවර්ත කෝණය",
+                "සුළු කෝණය",
+                "සෘජු කෝණය",
+                "මහා කෝණය"
+            ],
+            "optionsEn": [
+                "reflex",
+                "acute",
+                "right angle",
+                "obtuse"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: මහා කෝණය",
+            "explanationEn": "Correct answer: obtuse",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g040",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "46° හි අනුපූරක කෝණය?",
+            "promptEn": "Complement of 46°?",
+            "options": [
+                "44°",
+                "42°",
+                "54°",
+                "45°"
+            ],
+            "optionsEn": [
+                "44°",
+                "42°",
+                "54°",
+                "45°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 44°",
+            "explanationEn": "Correct answer: 44°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g041",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "288° කෝණය?",
+            "promptEn": "A 288° angle is…",
+            "options": [
+                "පරාවර්ත කෝණය",
+                "සුළු කෝණය",
+                "මහා කෝණය",
+                "සෘජු කෝණය"
+            ],
+            "optionsEn": [
+                "reflex",
+                "acute",
+                "obtuse",
+                "right angle"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: පරාවර්ත කෝණය",
+            "explanationEn": "Correct answer: reflex",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g042",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "39° හි අනුපූරක කෝණය?",
+            "promptEn": "Complement of 39°?",
+            "options": [
+                "49°",
+                "61°",
+                "52°",
+                "51°"
+            ],
+            "optionsEn": [
+                "49°",
+                "61°",
+                "52°",
+                "51°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 51°",
+            "explanationEn": "Correct answer: 51°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g043",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "81° කෝණය?",
+            "promptEn": "A 81° angle is…",
+            "options": [
+                "සුළු කෝණය",
+                "මහා කෝණය",
+                "පරාවර්ත කෝණය",
+                "සෘජු කෝණය"
+            ],
+            "optionsEn": [
+                "acute",
+                "obtuse",
+                "reflex",
+                "right angle"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: සුළු කෝණය",
+            "explanationEn": "Correct answer: acute",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g044",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "55° හි අනුපූරක කෝණය?",
+            "promptEn": "Complement of 55°?",
+            "options": [
+                "35°",
+                "33°",
+                "36°",
+                "45°"
+            ],
+            "optionsEn": [
+                "35°",
+                "33°",
+                "36°",
+                "45°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 35°",
+            "explanationEn": "Correct answer: 35°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g045",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "164° කෝණය?",
+            "promptEn": "A 164° angle is…",
+            "options": [
+                "සුළු කෝණය",
+                "මහා කෝණය",
+                "සෘජු කෝණය",
+                "පරාවර්ත කෝණය"
+            ],
+            "optionsEn": [
+                "acute",
+                "obtuse",
+                "right angle",
+                "reflex"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: මහා කෝණය",
+            "explanationEn": "Correct answer: obtuse",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g046",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "76° කෝණය?",
+            "promptEn": "A 76° angle is…",
+            "options": [
+                "මහා කෝණය",
+                "සුළු කෝණය",
+                "පරාවර්ත කෝණය",
+                "සෘජු කෝණය"
+            ],
+            "optionsEn": [
+                "obtuse",
+                "acute",
+                "reflex",
+                "right angle"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: සුළු කෝණය",
+            "explanationEn": "Correct answer: acute",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g047",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "58° හි අනුපූරක කෝණය?",
+            "promptEn": "Complement of 58°?",
+            "options": [
+                "32°",
+                "42°",
+                "30°",
+                "33°"
+            ],
+            "optionsEn": [
+                "32°",
+                "42°",
+                "30°",
+                "33°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 32°",
+            "explanationEn": "Correct answer: 32°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g048",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "186° කෝණය?",
+            "promptEn": "A 186° angle is…",
+            "options": [
+                "පරාවර්ත කෝණය",
+                "මහා කෝණය",
+                "සුළු කෝණය",
+                "සෘජු කෝණය"
+            ],
+            "optionsEn": [
+                "reflex",
+                "obtuse",
+                "acute",
+                "right angle"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: පරාවර්ත කෝණය",
+            "explanationEn": "Correct answer: reflex",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g049",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "43° හි පරිපූරක කෝණය?",
+            "promptEn": "Supplement of 43°?",
+            "options": [
+                "135°",
+                "147°",
+                "138°",
+                "137°"
+            ],
+            "optionsEn": [
+                "135°",
+                "147°",
+                "138°",
+                "137°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 137°",
+            "explanationEn": "Correct answer: 137°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g050",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "52° කෝණය?",
+            "promptEn": "A 52° angle is…",
+            "options": [
+                "මහා කෝණය",
+                "සුළු කෝණය",
+                "පරාවර්ත කෝණය",
+                "සෘජු කෝණය"
+            ],
+            "optionsEn": [
+                "obtuse",
+                "acute",
+                "reflex",
+                "right angle"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: සුළු කෝණය",
+            "explanationEn": "Correct answer: acute",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g051",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "31° හි අනුපූරක කෝණය?",
+            "promptEn": "Complement of 31°?",
+            "options": [
+                "57°",
+                "69°",
+                "60°",
+                "59°"
+            ],
+            "optionsEn": [
+                "57°",
+                "69°",
+                "60°",
+                "59°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 59°",
+            "explanationEn": "Correct answer: 59°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g052",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "44° කෝණය?",
+            "promptEn": "A 44° angle is…",
+            "options": [
+                "පරාවර්ත කෝණය",
+                "මහා කෝණය",
+                "සුළු කෝණය",
+                "සෘජු කෝණය"
+            ],
+            "optionsEn": [
+                "reflex",
+                "obtuse",
+                "acute",
+                "right angle"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: සුළු කෝණය",
+            "explanationEn": "Correct answer: acute",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g053",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "282° කෝණය?",
+            "promptEn": "A 282° angle is…",
+            "options": [
+                "සුළු කෝණය",
+                "පරාවර්ත කෝණය",
+                "මහා කෝණය",
+                "සෘජු කෝණය"
+            ],
+            "optionsEn": [
+                "acute",
+                "reflex",
+                "obtuse",
+                "right angle"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: පරාවර්ත කෝණය",
+            "explanationEn": "Correct answer: reflex",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g054",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15° හි අනුපූරක කෝණය?",
+            "promptEn": "Complement of 15°?",
+            "options": [
+                "75°",
+                "76°",
+                "73°",
+                "85°"
+            ],
+            "optionsEn": [
+                "75°",
+                "76°",
+                "73°",
+                "85°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 75°",
+            "explanationEn": "Correct answer: 75°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g055",
+            "generated": true,
+            "topic": "complementary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "55° හි පරිපූරක කෝණය?",
+            "promptEn": "Supplement of 55°?",
+            "options": [
+                "125°",
+                "126°",
+                "135°",
+                "123°"
+            ],
+            "optionsEn": [
+                "125°",
+                "126°",
+                "135°",
+                "123°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 125°",
+            "explanationEn": "Correct answer: 125°",
+            "learningOutcome": "Angles: practice (complementary)"
+        },
+        {
+            "key": "g7-ch09-g056",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "79° කෝණය?",
+            "promptEn": "A 79° angle is…",
+            "options": [
+                "මහා කෝණය",
+                "සෘජු කෝණය",
+                "සුළු කෝණය",
+                "පරාවර්ත කෝණය"
+            ],
+            "optionsEn": [
+                "obtuse",
+                "right angle",
+                "acute",
+                "reflex"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: සුළු කෝණය",
+            "explanationEn": "Correct answer: acute",
+            "learningOutcome": "Angles: practice (angles)"
+        },
+        {
+            "key": "g7-ch09-g057",
+            "generated": true,
+            "topic": "angles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "77° කෝණය?",
+            "promptEn": "A 77° angle is…",
+            "options": [
+                "පරාවර්ත කෝණය",
+                "සෘජු කෝණය",
+                "සුළු කෝණය",
+                "මහා කෝණය"
+            ],
+            "optionsEn": [
+                "reflex",
+                "right angle",
+                "acute",
+                "obtuse"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: සුළු කෝණය",
+            "explanationEn": "Correct answer: acute",
+            "learningOutcome": "Angles: practice (angles)"
+        }
+    ]
 }

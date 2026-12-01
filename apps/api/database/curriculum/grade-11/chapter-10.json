@@ -1,231 +1,756 @@
 {
- "number": 10,
- "part": 2,
- "title": "කොටස් වෙළඳපොළ",
- "titleEn": "Share Market",
- "outcomes": [
-  "කොටස් වෙළඳපොළ හා එහි ස්වභාවය හඳුනා ගැනීම",
-  "කොටස් වෙළඳපොළ ආශ්‍රිත පද හඳුනා ගැනීම",
-  "කොටස්වල ආයෝජනයෙන් ලැබෙන ලාභාංශ ගණනය"
- ],
- "outcomesEn": [
-  "Identify the share market and its nature",
-  "Identify terms related to the share market",
-  "Calculate dividends from investing in shares"
- ],
- "questions": [
-  {
-   "key": "g11-ch10-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "රු. 25 බැගින් කොටස් 400 ක් මිලදී ගැනීමට කොපමණ මුදලක් අවශ්‍යද? (රුපියල්)",
-   "promptEn": "How much does it cost to buy 400 shares at Rs. 25 each? (rupees)",
-   "answer": "10000",
-   "explanation": "400 × 25 = 10 000.",
-   "explanationEn": "400 × 25 = 10 000.",
-   "learningOutcome": "Calculate the cost of shares"
-  },
-  {
-   "key": "g11-ch10-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "රු. 50 000 කින් රු. 20 බැගින් කොටස් කීයක් මිලදී ගත හැකිද?",
-   "promptEn": "How many Rs. 20 shares can Rs. 50 000 buy?",
-   "answer": "2500",
-   "explanation": "50 000 ÷ 20 = 2500.",
-   "explanationEn": "50 000 ÷ 20 = 2500.",
-   "learningOutcome": "Calculate the number of shares"
-  },
-  {
-   "key": "g11-ch10-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "කොටසකට රු. 3 බැගින් ලාභාංශ ගෙවයි. කොටස් 500 ක් ඇති අයෙකුට ලැබෙන ලාභාංශය කීයද? (රුපියල්)",
-   "promptEn": "A company pays a dividend of Rs. 3 per share. How much does someone with 500 shares get? (rupees)",
-   "answer": "1500",
-   "explanation": "500 × 3 = 1500.",
-   "explanationEn": "500 × 3 = 1500.",
-   "learningOutcome": "Calculate dividends"
-  },
-  {
-   "key": "g11-ch10-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "කොටස් 200 ක් රු. 30 බැගින් මිලදී ගෙන රු. 36 බැගින් විකුණයි. ප්‍රාග්ධන ලාභය කීයද? (රුපියල්)",
-   "promptEn": "200 shares bought at Rs. 30 are sold at Rs. 36. What is the capital gain? (rupees)",
-   "answer": "1200",
-   "explanation": "200 × (36 − 30) = 1200.",
-   "explanationEn": "200 × (36 − 30) = 1200.",
-   "learningOutcome": "Calculate capital gains"
-  },
-  {
-   "key": "g11-ch10-q05",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "රු. 40 බැගින් කොටසක් මිලදී ගත් අතර කොටසකට ලාභාංශය රු. 2 කි. ආයෝජනය මත ලාභාංශ ප්‍රතිශතය කීයද? (%)",
-   "promptEn": "A share bought at Rs. 40 pays a Rs. 2 dividend. What is the dividend yield on the investment? (%)",
-   "answer": "5",
-   "explanation": "2 ÷ 40 × 100 = 5.",
-   "explanationEn": "2 ÷ 40 × 100 = 5.",
-   "learningOutcome": "Calculate dividend yield"
-  },
-  {
-   "key": "g11-ch10-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "රු. 60 000 ක් රු. 15 බැගින් කොටස්වල ආයෝජනය කරයි. කොටසකට ලාභාංශය රු. 1.50 නම් මුළු ලාභාංශය කීයද? (රුපියල්)",
-   "promptEn": "Rs. 60 000 is invested in shares at Rs. 15 each. The dividend is Rs. 1.50 per share. What is the total dividend? (rupees)",
-   "answer": "6000",
-   "explanation": "කොටස් 4000 × 1.50 = 6000.",
-   "explanationEn": "4000 shares × 1.50 = 6000.",
-   "learningOutcome": "Calculate dividends"
-  },
-  {
-   "key": "g11-ch10-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "කොටස් 1 000 ක් රු. 25 බැගින් ගෙන රු. 22 බැගින් විකුණයි. ප්‍රාග්ධන අලාභය කීයද? (රුපියල්)",
-   "promptEn": "1 000 shares bought at Rs. 25 are sold at Rs. 22. What is the capital loss? (rupees)",
-   "answer": "3000",
-   "explanation": "1000 × 3 = 3000.",
-   "explanationEn": "1000 × 3 = 3000.",
-   "learningOutcome": "Calculate capital gains and losses"
-  },
-  {
-   "key": "g11-ch10-q08",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "සමාගමක් කොටස්හිමියන්ට ලාභයෙන් ගෙවන මුදල හඳුන්වන්නේ කුමක් ලෙසද?",
-   "promptEn": "What is the share of profit a company pays its shareholders called?",
-   "options": [
-    "ලාභාංශය",
-    "පොලිය",
-    "වට්ටම",
-    "බද්ද"
-   ],
-   "optionsEn": [
-    "Dividend",
-    "Interest",
-    "Discount",
-    "Tax"
-   ],
-   "correct": 0,
-   "explanation": "ලාභාංශය.",
-   "explanationEn": "A dividend.",
-   "learningOutcome": "Identify share market terms"
-  },
-  {
-   "key": "g11-ch10-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "කොටස් වෙළඳපොළේ කොටසක් මිලදී ගන්නා සහ විකුණන මිල හඳුන්වන්නේ කුමක් ලෙසද?",
-   "promptEn": "What is the price at which a share is bought and sold on the market called?",
-   "options": [
-    "වෙළඳපොළ මිල",
-    "නාමික මිල",
-    "ලාභාංශය",
-    "ප්‍රාග්ධනය"
-   ],
-   "optionsEn": [
-    "Market price",
-    "Nominal price",
-    "Dividend",
-    "Capital"
-   ],
-   "correct": 0,
-   "explanation": "වෙළඳපොළ මිල ඉල්ලුම හා සැපයුම අනුව වෙනස් වේ.",
-   "explanationEn": "The market price changes with supply and demand.",
-   "learningOutcome": "Identify share market terms"
-  },
-  {
-   "key": "g11-ch10-q10",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "කොටස් මිලෙහි වැඩිවීමෙන් ලැබෙන ලාභය හඳුන්වන්නේ කුමක් ලෙසද?",
-   "promptEn": "What is the profit from a rise in share price called?",
-   "options": [
-    "ප්‍රාග්ධන ලාභය",
-    "ලාභාංශය",
-    "පොලිය",
-    "කොමිස්"
-   ],
-   "optionsEn": [
-    "Capital gain",
-    "Dividend",
-    "Interest",
-    "Commission"
-   ],
-   "correct": 0,
-   "explanation": "විකුණුම් මිල − ගැනුම් මිල.",
-   "explanationEn": "Selling price minus buying price.",
-   "learningOutcome": "Identify share market terms"
-  },
-  {
-   "key": "g11-ch10-q11",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "කොටස් A: මිල රු. 50, ලාභාංශය රු. 4. කොටස් B: මිල රු. 30, ලාභාංශය රු. 3. ලාභාංශ ප්‍රතිශතය වැඩි කුමක්ද?",
-   "promptEn": "Share A costs Rs. 50 with a Rs. 4 dividend; share B costs Rs. 30 with a Rs. 3 dividend. Which gives the higher dividend yield?",
-   "options": [
-    "B (10%)",
-    "A (8%)",
-    "දෙකම සමාන",
-    "කිව නොහැක"
-   ],
-   "optionsEn": [
-    "B (10%)",
-    "A (8%)",
-    "Both are equal",
-    "Cannot tell"
-   ],
-   "correct": 0,
-   "explanation": "A: 8%, B: 10%.",
-   "explanationEn": "A gives 8% and B gives 10%.",
-   "learningOutcome": "Compare investments"
-  },
-  {
-   "key": "g11-ch10-q12",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "කොටස්හිමියෙකු සමාගමේ හිමිකරුවෙකුගෙන් කොටසකි.",
-   "promptEn": "A shareholder is a part-owner of the company.",
-   "correct": 0,
-   "explanation": "කොටසක් = හිමිකාරිත්වයේ කොටසක්.",
-   "explanationEn": "A share is a part of the ownership.",
-   "learningOutcome": "Identify the share market"
-  },
-  {
-   "key": "g11-ch10-q13",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "කොටසක වෙළඳපොළ මිල කිසිවිටෙක වෙනස් නොවේ.",
-   "promptEn": "The market price of a share never changes.",
-   "correct": 1,
-   "explanation": "ඉල්ලුම හා සැපයුම අනුව වෙනස් වේ.",
-   "explanationEn": "It changes with supply and demand.",
-   "learningOutcome": "Identify the share market"
-  },
-  {
-   "key": "g11-ch10-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "කොටස් විකුණූ පසු එම කොටස් සඳහා තවදුරටත් ලාභාංශ නොලැබේ.",
-   "promptEn": "After selling shares, you no longer receive dividends on them.",
-   "correct": 0,
-   "explanation": "ලාභාංශ ලැබෙන්නේ වත්මන් කොටස්හිමියන්ට.",
-   "explanationEn": "Dividends go to current shareholders.",
-   "learningOutcome": "Calculate dividends"
-  },
-  {
-   "key": "g11-ch10-q15",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "කොටස් 800 කට රු. 2 400 ක ලාභාංශයක් ලැබුණි. කොටසකට ලාභාංශය කීයද? (රුපියල්)",
-   "promptEn": "800 shares received a total dividend of Rs. 2 400. What is the dividend per share? (rupees)",
-   "answer": "3",
-   "explanation": "2400 ÷ 800 = 3.",
-   "explanationEn": "2400 ÷ 800 = 3.",
-   "learningOutcome": "Calculate dividends"
-  }
- ]
+    "number": 10,
+    "part": 2,
+    "title": "කොටස් වෙළඳපොළ",
+    "titleEn": "Share Market",
+    "outcomes": [
+        "කොටස් වෙළඳපොළ හා එහි ස්වභාවය හඳුනා ගැනීම",
+        "කොටස් වෙළඳපොළ ආශ්‍රිත පද හඳුනා ගැනීම",
+        "කොටස්වල ආයෝජනයෙන් ලැබෙන ලාභාංශ ගණනය"
+    ],
+    "outcomesEn": [
+        "Identify the share market and its nature",
+        "Identify terms related to the share market",
+        "Calculate dividends from investing in shares"
+    ],
+    "questions": [
+        {
+            "key": "g11-ch10-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "රු. 25 බැගින් කොටස් 400 ක් මිලදී ගැනීමට කොපමණ මුදලක් අවශ්‍යද? (රුපියල්)",
+            "promptEn": "How much does it cost to buy 400 shares at Rs. 25 each? (rupees)",
+            "answer": "10000",
+            "explanation": "400 × 25 = 10 000.",
+            "explanationEn": "400 × 25 = 10 000.",
+            "learningOutcome": "Calculate the cost of shares"
+        },
+        {
+            "key": "g11-ch10-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "රු. 50 000 කින් රු. 20 බැගින් කොටස් කීයක් මිලදී ගත හැකිද?",
+            "promptEn": "How many Rs. 20 shares can Rs. 50 000 buy?",
+            "answer": "2500",
+            "explanation": "50 000 ÷ 20 = 2500.",
+            "explanationEn": "50 000 ÷ 20 = 2500.",
+            "learningOutcome": "Calculate the number of shares"
+        },
+        {
+            "key": "g11-ch10-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "කොටසකට රු. 3 බැගින් ලාභාංශ ගෙවයි. කොටස් 500 ක් ඇති අයෙකුට ලැබෙන ලාභාංශය කීයද? (රුපියල්)",
+            "promptEn": "A company pays a dividend of Rs. 3 per share. How much does someone with 500 shares get? (rupees)",
+            "answer": "1500",
+            "explanation": "500 × 3 = 1500.",
+            "explanationEn": "500 × 3 = 1500.",
+            "learningOutcome": "Calculate dividends"
+        },
+        {
+            "key": "g11-ch10-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "කොටස් 200 ක් රු. 30 බැගින් මිලදී ගෙන රු. 36 බැගින් විකුණයි. ප්‍රාග්ධන ලාභය කීයද? (රුපියල්)",
+            "promptEn": "200 shares bought at Rs. 30 are sold at Rs. 36. What is the capital gain? (rupees)",
+            "answer": "1200",
+            "explanation": "200 × (36 − 30) = 1200.",
+            "explanationEn": "200 × (36 − 30) = 1200.",
+            "learningOutcome": "Calculate capital gains"
+        },
+        {
+            "key": "g11-ch10-q05",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "රු. 40 බැගින් කොටසක් මිලදී ගත් අතර කොටසකට ලාභාංශය රු. 2 කි. ආයෝජනය මත ලාභාංශ ප්‍රතිශතය කීයද? (%)",
+            "promptEn": "A share bought at Rs. 40 pays a Rs. 2 dividend. What is the dividend yield on the investment? (%)",
+            "answer": "5",
+            "explanation": "2 ÷ 40 × 100 = 5.",
+            "explanationEn": "2 ÷ 40 × 100 = 5.",
+            "learningOutcome": "Calculate dividend yield"
+        },
+        {
+            "key": "g11-ch10-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "රු. 60 000 ක් රු. 15 බැගින් කොටස්වල ආයෝජනය කරයි. කොටසකට ලාභාංශය රු. 1.50 නම් මුළු ලාභාංශය කීයද? (රුපියල්)",
+            "promptEn": "Rs. 60 000 is invested in shares at Rs. 15 each. The dividend is Rs. 1.50 per share. What is the total dividend? (rupees)",
+            "answer": "6000",
+            "explanation": "කොටස් 4000 × 1.50 = 6000.",
+            "explanationEn": "4000 shares × 1.50 = 6000.",
+            "learningOutcome": "Calculate dividends"
+        },
+        {
+            "key": "g11-ch10-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "කොටස් 1 000 ක් රු. 25 බැගින් ගෙන රු. 22 බැගින් විකුණයි. ප්‍රාග්ධන අලාභය කීයද? (රුපියල්)",
+            "promptEn": "1 000 shares bought at Rs. 25 are sold at Rs. 22. What is the capital loss? (rupees)",
+            "answer": "3000",
+            "explanation": "1000 × 3 = 3000.",
+            "explanationEn": "1000 × 3 = 3000.",
+            "learningOutcome": "Calculate capital gains and losses"
+        },
+        {
+            "key": "g11-ch10-q08",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "සමාගමක් කොටස්හිමියන්ට ලාභයෙන් ගෙවන මුදල හඳුන්වන්නේ කුමක් ලෙසද?",
+            "promptEn": "What is the share of profit a company pays its shareholders called?",
+            "options": [
+                "ලාභාංශය",
+                "පොලිය",
+                "වට්ටම",
+                "බද්ද"
+            ],
+            "optionsEn": [
+                "Dividend",
+                "Interest",
+                "Discount",
+                "Tax"
+            ],
+            "correct": 0,
+            "explanation": "ලාභාංශය.",
+            "explanationEn": "A dividend.",
+            "learningOutcome": "Identify share market terms"
+        },
+        {
+            "key": "g11-ch10-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් වෙළඳපොළේ කොටසක් මිලදී ගන්නා සහ විකුණන මිල හඳුන්වන්නේ කුමක් ලෙසද?",
+            "promptEn": "What is the price at which a share is bought and sold on the market called?",
+            "options": [
+                "වෙළඳපොළ මිල",
+                "නාමික මිල",
+                "ලාභාංශය",
+                "ප්‍රාග්ධනය"
+            ],
+            "optionsEn": [
+                "Market price",
+                "Nominal price",
+                "Dividend",
+                "Capital"
+            ],
+            "correct": 0,
+            "explanation": "වෙළඳපොළ මිල ඉල්ලුම හා සැපයුම අනුව වෙනස් වේ.",
+            "explanationEn": "The market price changes with supply and demand.",
+            "learningOutcome": "Identify share market terms"
+        },
+        {
+            "key": "g11-ch10-q10",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් මිලෙහි වැඩිවීමෙන් ලැබෙන ලාභය හඳුන්වන්නේ කුමක් ලෙසද?",
+            "promptEn": "What is the profit from a rise in share price called?",
+            "options": [
+                "ප්‍රාග්ධන ලාභය",
+                "ලාභාංශය",
+                "පොලිය",
+                "කොමිස්"
+            ],
+            "optionsEn": [
+                "Capital gain",
+                "Dividend",
+                "Interest",
+                "Commission"
+            ],
+            "correct": 0,
+            "explanation": "විකුණුම් මිල − ගැනුම් මිල.",
+            "explanationEn": "Selling price minus buying price.",
+            "learningOutcome": "Identify share market terms"
+        },
+        {
+            "key": "g11-ch10-q11",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "කොටස් A: මිල රු. 50, ලාභාංශය රු. 4. කොටස් B: මිල රු. 30, ලාභාංශය රු. 3. ලාභාංශ ප්‍රතිශතය වැඩි කුමක්ද?",
+            "promptEn": "Share A costs Rs. 50 with a Rs. 4 dividend; share B costs Rs. 30 with a Rs. 3 dividend. Which gives the higher dividend yield?",
+            "options": [
+                "B (10%)",
+                "A (8%)",
+                "දෙකම සමාන",
+                "කිව නොහැක"
+            ],
+            "optionsEn": [
+                "B (10%)",
+                "A (8%)",
+                "Both are equal",
+                "Cannot tell"
+            ],
+            "correct": 0,
+            "explanation": "A: 8%, B: 10%.",
+            "explanationEn": "A gives 8% and B gives 10%.",
+            "learningOutcome": "Compare investments"
+        },
+        {
+            "key": "g11-ch10-q12",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "කොටස්හිමියෙකු සමාගමේ හිමිකරුවෙකුගෙන් කොටසකි.",
+            "promptEn": "A shareholder is a part-owner of the company.",
+            "correct": 0,
+            "explanation": "කොටසක් = හිමිකාරිත්වයේ කොටසක්.",
+            "explanationEn": "A share is a part of the ownership.",
+            "learningOutcome": "Identify the share market"
+        },
+        {
+            "key": "g11-ch10-q13",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "කොටසක වෙළඳපොළ මිල කිසිවිටෙක වෙනස් නොවේ.",
+            "promptEn": "The market price of a share never changes.",
+            "correct": 1,
+            "explanation": "ඉල්ලුම හා සැපයුම අනුව වෙනස් වේ.",
+            "explanationEn": "It changes with supply and demand.",
+            "learningOutcome": "Identify the share market"
+        },
+        {
+            "key": "g11-ch10-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "කොටස් විකුණූ පසු එම කොටස් සඳහා තවදුරටත් ලාභාංශ නොලැබේ.",
+            "promptEn": "After selling shares, you no longer receive dividends on them.",
+            "correct": 0,
+            "explanation": "ලාභාංශ ලැබෙන්නේ වත්මන් කොටස්හිමියන්ට.",
+            "explanationEn": "Dividends go to current shareholders.",
+            "learningOutcome": "Calculate dividends"
+        },
+        {
+            "key": "g11-ch10-q15",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "කොටස් 800 කට රු. 2 400 ක ලාභාංශයක් ලැබුණි. කොටසකට ලාභාංශය කීයද? (රුපියල්)",
+            "promptEn": "800 shares received a total dividend of Rs. 2 400. What is the dividend per share? (rupees)",
+            "answer": "3",
+            "explanation": "2400 ÷ 800 = 3.",
+            "explanationEn": "2400 ÷ 800 = 3.",
+            "learningOutcome": "Calculate dividends"
+        },
+        {
+            "key": "g11-ch10-g001",
+            "generated": true,
+            "topic": "shares",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් 700 ක්, එකකට ලාභාංශය Rs. 1. මුළු ලාභාංශය?",
+            "promptEn": "700 shares, dividend Rs. 1 per share. Total dividend?",
+            "options": [
+                "Rs. 698",
+                "Rs. 701",
+                "Rs. 710",
+                "Rs. 700"
+            ],
+            "optionsEn": [
+                "Rs. 698",
+                "Rs. 701",
+                "Rs. 710",
+                "Rs. 700"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: Rs. 700",
+            "explanationEn": "Correct answer: Rs. 700",
+            "learningOutcome": "Share Market: practice (shares)"
+        },
+        {
+            "key": "g11-ch10-g002",
+            "generated": true,
+            "topic": "shares",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් 1000 ක්, එකකට ලාභාංශය Rs. 3. මුළු ලාභාංශය?",
+            "promptEn": "1000 shares, dividend Rs. 3 per share. Total dividend?",
+            "options": [
+                "Rs. 3100",
+                "Rs. 3000",
+                "Rs. 2000",
+                "Rs. 3300"
+            ],
+            "optionsEn": [
+                "Rs. 3100",
+                "Rs. 3000",
+                "Rs. 2000",
+                "Rs. 3300"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: Rs. 3000",
+            "explanationEn": "Correct answer: Rs. 3000",
+            "learningOutcome": "Share Market: practice (shares)"
+        },
+        {
+            "key": "g11-ch10-g003",
+            "generated": true,
+            "topic": "shares",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් 200 ක්, එකකට ලාභාංශය Rs. 6. මුළු ලාභාංශය?",
+            "promptEn": "200 shares, dividend Rs. 6 per share. Total dividend?",
+            "options": [
+                "Rs. 200",
+                "Rs. 1320",
+                "Rs. 1200",
+                "Rs. 1300"
+            ],
+            "optionsEn": [
+                "Rs. 200",
+                "Rs. 1320",
+                "Rs. 1200",
+                "Rs. 1300"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: Rs. 1200",
+            "explanationEn": "Correct answer: Rs. 1200",
+            "learningOutcome": "Share Market: practice (shares)"
+        },
+        {
+            "key": "g11-ch10-g004",
+            "generated": true,
+            "topic": "shares",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් 400 ක්, එකකට ලාභාංශය Rs. 1. මුළු ලාභාංශය?",
+            "promptEn": "400 shares, dividend Rs. 1 per share. Total dividend?",
+            "options": [
+                "Rs. 400",
+                "Rs. 398",
+                "Rs. 401",
+                "Rs. 410"
+            ],
+            "optionsEn": [
+                "Rs. 400",
+                "Rs. 398",
+                "Rs. 401",
+                "Rs. 410"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: Rs. 400",
+            "explanationEn": "Correct answer: Rs. 400",
+            "learningOutcome": "Share Market: practice (shares)"
+        },
+        {
+            "key": "g11-ch10-g005",
+            "generated": true,
+            "topic": "shares",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් 800 ක්, එකකට ලාභාංශය Rs. 4. මුළු ලාභාංශය?",
+            "promptEn": "800 shares, dividend Rs. 4 per share. Total dividend?",
+            "options": [
+                "Rs. 3520",
+                "Rs. 3200",
+                "Rs. 3300",
+                "Rs. 2200"
+            ],
+            "optionsEn": [
+                "Rs. 3520",
+                "Rs. 3200",
+                "Rs. 3300",
+                "Rs. 2200"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: Rs. 3200",
+            "explanationEn": "Correct answer: Rs. 3200",
+            "learningOutcome": "Share Market: practice (shares)"
+        },
+        {
+            "key": "g11-ch10-g006",
+            "generated": true,
+            "topic": "shares",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් 400 ක්, එකකට ලාභාංශය Rs. 3. මුළු ලාභාංශය?",
+            "promptEn": "400 shares, dividend Rs. 3 per share. Total dividend?",
+            "options": [
+                "Rs. 200",
+                "Rs. 1320",
+                "Rs. 1200",
+                "Rs. 1300"
+            ],
+            "optionsEn": [
+                "Rs. 200",
+                "Rs. 1320",
+                "Rs. 1200",
+                "Rs. 1300"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: Rs. 1200",
+            "explanationEn": "Correct answer: Rs. 1200",
+            "learningOutcome": "Share Market: practice (shares)"
+        },
+        {
+            "key": "g11-ch10-g007",
+            "generated": true,
+            "topic": "shares",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් 700 ක්, එකකට ලාභාංශය Rs. 3. මුළු ලාභාංශය?",
+            "promptEn": "700 shares, dividend Rs. 3 per share. Total dividend?",
+            "options": [
+                "Rs. 2100",
+                "Rs. 1100",
+                "Rs. 2200",
+                "Rs. 2310"
+            ],
+            "optionsEn": [
+                "Rs. 2100",
+                "Rs. 1100",
+                "Rs. 2200",
+                "Rs. 2310"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: Rs. 2100",
+            "explanationEn": "Correct answer: Rs. 2100",
+            "learningOutcome": "Share Market: practice (shares)"
+        },
+        {
+            "key": "g11-ch10-g008",
+            "generated": true,
+            "topic": "shares",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් 500 ක්, එකකට ලාභාංශය Rs. 1. මුළු ලාභාංශය?",
+            "promptEn": "500 shares, dividend Rs. 1 per share. Total dividend?",
+            "options": [
+                "Rs. 500",
+                "Rs. 501",
+                "Rs. 510",
+                "Rs. 498"
+            ],
+            "optionsEn": [
+                "Rs. 500",
+                "Rs. 501",
+                "Rs. 510",
+                "Rs. 498"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: Rs. 500",
+            "explanationEn": "Correct answer: Rs. 500",
+            "learningOutcome": "Share Market: practice (shares)"
+        },
+        {
+            "key": "g11-ch10-g009",
+            "generated": true,
+            "topic": "shares",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් 900 ක්, එකකට ලාභාංශය Rs. 4. මුළු ලාභාංශය?",
+            "promptEn": "900 shares, dividend Rs. 4 per share. Total dividend?",
+            "options": [
+                "Rs. 3700",
+                "Rs. 3600",
+                "Rs. 2600",
+                "Rs. 3960"
+            ],
+            "optionsEn": [
+                "Rs. 3700",
+                "Rs. 3600",
+                "Rs. 2600",
+                "Rs. 3960"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: Rs. 3600",
+            "explanationEn": "Correct answer: Rs. 3600",
+            "learningOutcome": "Share Market: practice (shares)"
+        },
+        {
+            "key": "g11-ch10-g010",
+            "generated": true,
+            "topic": "shares",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් 1000 ක්, එකකට ලාභාංශය Rs. 6. මුළු ලාභාංශය?",
+            "promptEn": "1000 shares, dividend Rs. 6 per share. Total dividend?",
+            "options": [
+                "Rs. 6600",
+                "Rs. 5000",
+                "Rs. 6100",
+                "Rs. 6000"
+            ],
+            "optionsEn": [
+                "Rs. 6600",
+                "Rs. 5000",
+                "Rs. 6100",
+                "Rs. 6000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: Rs. 6000",
+            "explanationEn": "Correct answer: Rs. 6000",
+            "learningOutcome": "Share Market: practice (shares)"
+        },
+        {
+            "key": "g11-ch10-g011",
+            "generated": true,
+            "topic": "shares",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් 900 ක්, එකකට ලාභාංශය Rs. 2. මුළු ලාභාංශය?",
+            "promptEn": "900 shares, dividend Rs. 2 per share. Total dividend?",
+            "options": [
+                "Rs. 1900",
+                "Rs. 800",
+                "Rs. 1980",
+                "Rs. 1800"
+            ],
+            "optionsEn": [
+                "Rs. 1900",
+                "Rs. 800",
+                "Rs. 1980",
+                "Rs. 1800"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: Rs. 1800",
+            "explanationEn": "Correct answer: Rs. 1800",
+            "learningOutcome": "Share Market: practice (shares)"
+        },
+        {
+            "key": "g11-ch10-g012",
+            "generated": true,
+            "topic": "shares",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් 500 ක්, එකකට ලාභාංශය Rs. 3. මුළු ලාභාංශය?",
+            "promptEn": "500 shares, dividend Rs. 3 per share. Total dividend?",
+            "options": [
+                "Rs. 1500",
+                "Rs. 500",
+                "Rs. 1650",
+                "Rs. 1600"
+            ],
+            "optionsEn": [
+                "Rs. 1500",
+                "Rs. 500",
+                "Rs. 1650",
+                "Rs. 1600"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: Rs. 1500",
+            "explanationEn": "Correct answer: Rs. 1500",
+            "learningOutcome": "Share Market: practice (shares)"
+        },
+        {
+            "key": "g11-ch10-g013",
+            "generated": true,
+            "topic": "shares",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් 300 ක්, එකකට ලාභාංශය Rs. 1. මුළු ලාභාංශය?",
+            "promptEn": "300 shares, dividend Rs. 1 per share. Total dividend?",
+            "options": [
+                "Rs. 300",
+                "Rs. 298",
+                "Rs. 310",
+                "Rs. 301"
+            ],
+            "optionsEn": [
+                "Rs. 300",
+                "Rs. 298",
+                "Rs. 310",
+                "Rs. 301"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: Rs. 300",
+            "explanationEn": "Correct answer: Rs. 300",
+            "learningOutcome": "Share Market: practice (shares)"
+        },
+        {
+            "key": "g11-ch10-g014",
+            "generated": true,
+            "topic": "shares",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් 200 ක්, එකකට ලාභාංශය Rs. 5. මුළු ලාභාංශය?",
+            "promptEn": "200 shares, dividend Rs. 5 per share. Total dividend?",
+            "options": [
+                "Rs. 10000",
+                "Rs. 0",
+                "Rs. 1100",
+                "Rs. 1000"
+            ],
+            "optionsEn": [
+                "Rs. 10000",
+                "Rs. 0",
+                "Rs. 1100",
+                "Rs. 1000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: Rs. 1000",
+            "explanationEn": "Correct answer: Rs. 1000",
+            "learningOutcome": "Share Market: practice (shares)"
+        },
+        {
+            "key": "g11-ch10-g015",
+            "generated": true,
+            "topic": "shares",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් 700 ක්, එකකට ලාභාංශය Rs. 6. මුළු ලාභාංශය?",
+            "promptEn": "700 shares, dividend Rs. 6 per share. Total dividend?",
+            "options": [
+                "Rs. 3200",
+                "Rs. 4200",
+                "Rs. 4620",
+                "Rs. 4300"
+            ],
+            "optionsEn": [
+                "Rs. 3200",
+                "Rs. 4200",
+                "Rs. 4620",
+                "Rs. 4300"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: Rs. 4200",
+            "explanationEn": "Correct answer: Rs. 4200",
+            "learningOutcome": "Share Market: practice (shares)"
+        },
+        {
+            "key": "g11-ch10-g016",
+            "generated": true,
+            "topic": "shares",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් 500 ක්, එකකට ලාභාංශය Rs. 5. මුළු ලාභාංශය?",
+            "promptEn": "500 shares, dividend Rs. 5 per share. Total dividend?",
+            "options": [
+                "Rs. 1500",
+                "Rs. 2600",
+                "Rs. 2750",
+                "Rs. 2500"
+            ],
+            "optionsEn": [
+                "Rs. 1500",
+                "Rs. 2600",
+                "Rs. 2750",
+                "Rs. 2500"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: Rs. 2500",
+            "explanationEn": "Correct answer: Rs. 2500",
+            "learningOutcome": "Share Market: practice (shares)"
+        },
+        {
+            "key": "g11-ch10-g017",
+            "generated": true,
+            "topic": "shares",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් 900 ක්, එකකට ලාභාංශය Rs. 5. මුළු ලාභාංශය?",
+            "promptEn": "900 shares, dividend Rs. 5 per share. Total dividend?",
+            "options": [
+                "Rs. 4500",
+                "Rs. 4600",
+                "Rs. 4950",
+                "Rs. 3500"
+            ],
+            "optionsEn": [
+                "Rs. 4500",
+                "Rs. 4600",
+                "Rs. 4950",
+                "Rs. 3500"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: Rs. 4500",
+            "explanationEn": "Correct answer: Rs. 4500",
+            "learningOutcome": "Share Market: practice (shares)"
+        },
+        {
+            "key": "g11-ch10-g018",
+            "generated": true,
+            "topic": "shares",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් 500 ක්, එකකට ලාභාංශය Rs. 4. මුළු ලාභාංශය?",
+            "promptEn": "500 shares, dividend Rs. 4 per share. Total dividend?",
+            "options": [
+                "Rs. 1000",
+                "Rs. 2100",
+                "Rs. 2000",
+                "Rs. 2200"
+            ],
+            "optionsEn": [
+                "Rs. 1000",
+                "Rs. 2100",
+                "Rs. 2000",
+                "Rs. 2200"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: Rs. 2000",
+            "explanationEn": "Correct answer: Rs. 2000",
+            "learningOutcome": "Share Market: practice (shares)"
+        },
+        {
+            "key": "g11-ch10-g019",
+            "generated": true,
+            "topic": "shares",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් 800 ක්, එකකට ලාභාංශය Rs. 2. මුළු ලාභාංශය?",
+            "promptEn": "800 shares, dividend Rs. 2 per share. Total dividend?",
+            "options": [
+                "Rs. 600",
+                "Rs. 1600",
+                "Rs. 1700",
+                "Rs. 1760"
+            ],
+            "optionsEn": [
+                "Rs. 600",
+                "Rs. 1600",
+                "Rs. 1700",
+                "Rs. 1760"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: Rs. 1600",
+            "explanationEn": "Correct answer: Rs. 1600",
+            "learningOutcome": "Share Market: practice (shares)"
+        },
+        {
+            "key": "g11-ch10-g020",
+            "generated": true,
+            "topic": "shares",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් 700 ක්, එකකට ලාභාංශය Rs. 2. මුළු ලාභාංශය?",
+            "promptEn": "700 shares, dividend Rs. 2 per share. Total dividend?",
+            "options": [
+                "Rs. 1540",
+                "Rs. 1500",
+                "Rs. 400",
+                "Rs. 1400"
+            ],
+            "optionsEn": [
+                "Rs. 1540",
+                "Rs. 1500",
+                "Rs. 400",
+                "Rs. 1400"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: Rs. 1400",
+            "explanationEn": "Correct answer: Rs. 1400",
+            "learningOutcome": "Share Market: practice (shares)"
+        },
+        {
+            "key": "g11-ch10-g021",
+            "generated": true,
+            "topic": "shares",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කොටස් 600 ක්, එකකට ලාභාංශය Rs. 4. මුළු ලාභාංශය?",
+            "promptEn": "600 shares, dividend Rs. 4 per share. Total dividend?",
+            "options": [
+                "Rs. 1400",
+                "Rs. 2500",
+                "Rs. 2640",
+                "Rs. 2400"
+            ],
+            "optionsEn": [
+                "Rs. 1400",
+                "Rs. 2500",
+                "Rs. 2640",
+                "Rs. 2400"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: Rs. 2400",
+            "explanationEn": "Correct answer: Rs. 2400",
+            "learningOutcome": "Share Market: practice (shares)"
+        }
+    ]
 }

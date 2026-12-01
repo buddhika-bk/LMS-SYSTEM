@@ -1,245 +1,1370 @@
 {
- "number": 20,
- "part": 2,
- "title": "ප්‍රස්තාර",
- "titleEn": "Graphs",
- "outcomes": [
-  "ශ්‍රිත හඳුනා ගැනීම",
-  "y = mx හා y = mx + c ආකාරයේ ශ්‍රිතවල ප්‍රස්තාර ඇඳීම හා ලක්ෂණ හඳුනා ගැනීම",
-  "සරල රේඛා ප්‍රස්තාරයක අනුක්‍රමණය හා අන්තඃඛණ්ඩය හඳුනා ගැනීම",
-  "සමාන්තර සරල රේඛාවල අනුක්‍රමණ අතර සම්බන්ධය හඳුනා ගැනීම"
- ],
- "outcomesEn": [
-  "Identify functions",
-  "Draw graphs of y = mx and y = mx + c and identify their features",
-  "Identify the gradient and intercept of a straight line graph",
-  "Identify the relationship between the gradients of parallel lines"
- ],
- "questions": [
-  {
-   "key": "g9-ch20-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "y = 3x + 2 රේඛාවේ අනුක්‍රමණය කීයද?",
-   "promptEn": "What is the gradient of y = 3x + 2?",
-   "answer": "3",
-   "explanation": "y = mx + c හි m අනුක්‍රමණයයි.",
-   "explanationEn": "In y = mx + c, m is the gradient.",
-   "learningOutcome": "Identify the gradient"
-  },
-  {
-   "key": "g9-ch20-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "y = 3x + 2 රේඛාවේ y අන්තඃඛණ්ඩය කීයද?",
-   "promptEn": "What is the y-intercept of y = 3x + 2?",
-   "answer": "2",
-   "explanation": "y = mx + c හි c අන්තඃඛණ්ඩයයි.",
-   "explanationEn": "In y = mx + c, c is the intercept.",
-   "learningOutcome": "Identify the intercept"
-  },
-  {
-   "key": "g9-ch20-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "y = −2x + 5 රේඛාවේ අනුක්‍රමණය කීයද?",
-   "promptEn": "What is the gradient of y = −2x + 5?",
-   "answer": "-2",
-   "explanation": "m = −2.",
-   "explanationEn": "m = −2.",
-   "learningOutcome": "Identify the gradient"
-  },
-  {
-   "key": "g9-ch20-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "y = 2x − 1 රේඛාව මත x = 4 විට y කීයද?",
-   "promptEn": "On the line y = 2x − 1, what is y when x = 4?",
-   "answer": "7",
-   "explanation": "2 × 4 − 1 = 7.",
-   "explanationEn": "2 × 4 − 1 = 7.",
-   "learningOutcome": "Draw graphs of y = mx + c"
-  },
-  {
-   "key": "g9-ch20-q05",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "(1, 3) හා (3, 7) ලක්ෂ්‍ය හරහා යන සරල රේඛාවේ අනුක්‍රමණය කීයද?",
-   "promptEn": "What is the gradient of the line through (1, 3) and (3, 7)?",
-   "answer": "2",
-   "explanation": "(7 − 3) ÷ (3 − 1) = 4 ÷ 2 = 2.",
-   "explanationEn": "(7 − 3) ÷ (3 − 1) = 4 ÷ 2 = 2.",
-   "learningOutcome": "Identify the gradient"
-  },
-  {
-   "key": "g9-ch20-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "2x + y = 6 රේඛාවේ අනුක්‍රමණය කීයද?",
-   "promptEn": "What is the gradient of 2x + y = 6?",
-   "answer": "-2",
-   "explanation": "y = −2x + 6. අනුක්‍රමණය −2.",
-   "explanationEn": "y = −2x + 6, so the gradient is −2.",
-   "learningOutcome": "Plot graphs of ax + by = c"
-  },
-  {
-   "key": "g9-ch20-q07",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "y = mx ආකාරයේ ශ්‍රිතයක ප්‍රස්තාරය කුමන ලක්ෂ්‍යය හරහා අනිවාර්යයෙන්ම යයිද?",
-   "promptEn": "The graph of y = mx always passes through which point?",
-   "options": [
-    "(0, 0)",
-    "(1, 1)",
-    "(0, 1)",
-    "(1, 0)"
-   ],
-   "optionsEn": [
-    "(0, 0)",
-    "(1, 1)",
-    "(0, 1)",
-    "(1, 0)"
-   ],
-   "correct": 0,
-   "explanation": "x = 0 විට y = 0.",
-   "explanationEn": "When x = 0, y = 0.",
-   "learningOutcome": "Draw graphs of y = mx"
-  },
-  {
-   "key": "g9-ch20-q08",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "y = 3x + 1 රේඛාවට සමාන්තර රේඛාව කුමක්ද?",
-   "promptEn": "Which line is parallel to y = 3x + 1?",
-   "options": [
-    "y = 3x − 4",
-    "y = −3x + 1",
-    "y = x + 3",
-    "y = 1/3 x + 1"
-   ],
-   "optionsEn": [
-    "y = 3x − 4",
-    "y = −3x + 1",
-    "y = x + 3",
-    "y = 1/3 x + 1"
-   ],
-   "correct": 0,
-   "explanation": "සමාන්තර රේඛාවල අනුක්‍රමණ සමාන වේ (3).",
-   "explanationEn": "Parallel lines have equal gradients (3).",
-   "learningOutcome": "Identify gradients of parallel lines"
-  },
-  {
-   "key": "g9-ch20-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "අනුක්‍රමණය ධන වන රේඛාවක් වමේ සිට දකුණට යන විට කුමක් සිදු වේද?",
-   "promptEn": "As you move left to right along a line with positive gradient, what happens?",
-   "options": [
-    "රේඛාව ඉහළ යයි",
-    "රේඛාව පහළ යයි",
-    "රේඛාව තිරස්ව පවතී",
-    "රේඛාව සිරස් වේ"
-   ],
-   "optionsEn": [
-    "The line goes up",
-    "The line goes down",
-    "It stays horizontal",
-    "It becomes vertical"
-   ],
-   "correct": 0,
-   "explanation": "ධන අනුක්‍රමණය = ඉහළ යන රේඛාව.",
-   "explanationEn": "A positive gradient means the line rises.",
-   "learningOutcome": "Identify the gradient"
-  },
-  {
-   "key": "g9-ch20-q10",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "y = 4 රේඛාව x අක්ෂයට සමාන්තර වේ.",
-   "promptEn": "The line y = 4 is parallel to the x-axis.",
-   "correct": 0,
-   "explanation": "y නියතයක් නිසා රේඛාව තිරස් ය (අනුක්‍රමණය 0).",
-   "explanationEn": "y is constant, so the line is horizontal (gradient 0).",
-   "learningOutcome": "Identify features of straight line graphs"
-  },
-  {
-   "key": "g9-ch20-q11",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "y = 2x + 3 හා y = 3x + 2 සමාන්තර රේඛා වේ.",
-   "promptEn": "y = 2x + 3 and y = 3x + 2 are parallel lines.",
-   "correct": 1,
-   "explanation": "අනුක්‍රමණ 2 හා 3 වෙනස් ය.",
-   "explanationEn": "Their gradients 2 and 3 are different.",
-   "learningOutcome": "Identify gradients of parallel lines"
-  },
-  {
-   "key": "g9-ch20-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "y අන්තඃඛණ්ඩය 4 හා අනුක්‍රමණය −1 වන රේඛාවේ සමීකරණය කුමක්ද?",
-   "promptEn": "Which line has y-intercept 4 and gradient −1?",
-   "options": [
-    "y = −x + 4",
-    "y = 4x − 1",
-    "y = x − 4",
-    "y = −4x + 1"
-   ],
-   "optionsEn": [
-    "y = −x + 4",
-    "y = 4x − 1",
-    "y = x − 4",
-    "y = −4x + 1"
-   ],
-   "correct": 0,
-   "explanation": "y = mx + c → y = −x + 4.",
-   "explanationEn": "y = mx + c gives y = −x + 4.",
-   "learningOutcome": "Draw graphs of y = mx + c"
-  },
-  {
-   "key": "g9-ch20-q13",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "3x + 2y = 6 රේඛාව x අක්ෂය (2, 0) හිදී ඡේදනය කරයි.",
-   "promptEn": "The line 3x + 2y = 6 crosses the x-axis at (2, 0).",
-   "correct": 0,
-   "explanation": "y = 0 විට 3x = 6 → x = 2.",
-   "explanationEn": "When y = 0, 3x = 6, so x = 2.",
-   "learningOutcome": "Plot graphs of ax + by = c"
-  },
-  {
-   "key": "g9-ch20-q14",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "y = 5x − 3 රේඛාව y අක්ෂය ඡේදනය කරන ලක්ෂ්‍යයේ y ඛණ්ඩාංකය කීයද?",
-   "promptEn": "At what y-coordinate does y = 5x − 3 cross the y-axis?",
-   "answer": "-3",
-   "explanation": "x = 0 විට y = −3.",
-   "explanationEn": "When x = 0, y = −3.",
-   "learningOutcome": "Identify the intercept"
-  },
-  {
-   "key": "g9-ch20-q15",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "ශ්‍රිතයක් යනු කුමක්ද?",
-   "promptEn": "What is a function?",
-   "options": [
-    "x හි සෑම අගයකටම y හි එක් අගයක් පමණක් දෙන සම්බන්ධයක්",
-    "සංඛ්‍යා කුලකයක්",
-    "සරල රේඛාවක් පමණක්",
-    "වෘත්තයක්"
-   ],
-   "optionsEn": [
-    "A relationship giving exactly one y value for each x value",
-    "A set of numbers",
-    "Only a straight line",
-    "A circle"
-   ],
-   "correct": 0,
-   "explanation": "ශ්‍රිතයක x අගයකට අනුරූප y අගය එකක් පමණි.",
-   "explanationEn": "A function gives exactly one y for each x.",
-   "learningOutcome": "Identify functions"
-  }
- ]
+    "number": 20,
+    "part": 2,
+    "title": "ප්‍රස්තාර",
+    "titleEn": "Graphs",
+    "outcomes": [
+        "ශ්‍රිත හඳුනා ගැනීම",
+        "y = mx හා y = mx + c ආකාරයේ ශ්‍රිතවල ප්‍රස්තාර ඇඳීම හා ලක්ෂණ හඳුනා ගැනීම",
+        "සරල රේඛා ප්‍රස්තාරයක අනුක්‍රමණය හා අන්තඃඛණ්ඩය හඳුනා ගැනීම",
+        "සමාන්තර සරල රේඛාවල අනුක්‍රමණ අතර සම්බන්ධය හඳුනා ගැනීම"
+    ],
+    "outcomesEn": [
+        "Identify functions",
+        "Draw graphs of y = mx and y = mx + c and identify their features",
+        "Identify the gradient and intercept of a straight line graph",
+        "Identify the relationship between the gradients of parallel lines"
+    ],
+    "questions": [
+        {
+            "key": "g9-ch20-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "y = 3x + 2 රේඛාවේ අනුක්‍රමණය කීයද?",
+            "promptEn": "What is the gradient of y = 3x + 2?",
+            "answer": "3",
+            "explanation": "y = mx + c හි m අනුක්‍රමණයයි.",
+            "explanationEn": "In y = mx + c, m is the gradient.",
+            "learningOutcome": "Identify the gradient"
+        },
+        {
+            "key": "g9-ch20-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "y = 3x + 2 රේඛාවේ y අන්තඃඛණ්ඩය කීයද?",
+            "promptEn": "What is the y-intercept of y = 3x + 2?",
+            "answer": "2",
+            "explanation": "y = mx + c හි c අන්තඃඛණ්ඩයයි.",
+            "explanationEn": "In y = mx + c, c is the intercept.",
+            "learningOutcome": "Identify the intercept"
+        },
+        {
+            "key": "g9-ch20-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "y = −2x + 5 රේඛාවේ අනුක්‍රමණය කීයද?",
+            "promptEn": "What is the gradient of y = −2x + 5?",
+            "answer": "-2",
+            "explanation": "m = −2.",
+            "explanationEn": "m = −2.",
+            "learningOutcome": "Identify the gradient"
+        },
+        {
+            "key": "g9-ch20-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "y = 2x − 1 රේඛාව මත x = 4 විට y කීයද?",
+            "promptEn": "On the line y = 2x − 1, what is y when x = 4?",
+            "answer": "7",
+            "explanation": "2 × 4 − 1 = 7.",
+            "explanationEn": "2 × 4 − 1 = 7.",
+            "learningOutcome": "Draw graphs of y = mx + c"
+        },
+        {
+            "key": "g9-ch20-q05",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "(1, 3) හා (3, 7) ලක්ෂ්‍ය හරහා යන සරල රේඛාවේ අනුක්‍රමණය කීයද?",
+            "promptEn": "What is the gradient of the line through (1, 3) and (3, 7)?",
+            "answer": "2",
+            "explanation": "(7 − 3) ÷ (3 − 1) = 4 ÷ 2 = 2.",
+            "explanationEn": "(7 − 3) ÷ (3 − 1) = 4 ÷ 2 = 2.",
+            "learningOutcome": "Identify the gradient"
+        },
+        {
+            "key": "g9-ch20-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "2x + y = 6 රේඛාවේ අනුක්‍රමණය කීයද?",
+            "promptEn": "What is the gradient of 2x + y = 6?",
+            "answer": "-2",
+            "explanation": "y = −2x + 6. අනුක්‍රමණය −2.",
+            "explanationEn": "y = −2x + 6, so the gradient is −2.",
+            "learningOutcome": "Plot graphs of ax + by = c"
+        },
+        {
+            "key": "g9-ch20-q07",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "y = mx ආකාරයේ ශ්‍රිතයක ප්‍රස්තාරය කුමන ලක්ෂ්‍යය හරහා අනිවාර්යයෙන්ම යයිද?",
+            "promptEn": "The graph of y = mx always passes through which point?",
+            "options": [
+                "(0, 0)",
+                "(1, 1)",
+                "(0, 1)",
+                "(1, 0)"
+            ],
+            "optionsEn": [
+                "(0, 0)",
+                "(1, 1)",
+                "(0, 1)",
+                "(1, 0)"
+            ],
+            "correct": 0,
+            "explanation": "x = 0 විට y = 0.",
+            "explanationEn": "When x = 0, y = 0.",
+            "learningOutcome": "Draw graphs of y = mx"
+        },
+        {
+            "key": "g9-ch20-q08",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 3x + 1 රේඛාවට සමාන්තර රේඛාව කුමක්ද?",
+            "promptEn": "Which line is parallel to y = 3x + 1?",
+            "options": [
+                "y = 3x − 4",
+                "y = −3x + 1",
+                "y = x + 3",
+                "y = 1/3 x + 1"
+            ],
+            "optionsEn": [
+                "y = 3x − 4",
+                "y = −3x + 1",
+                "y = x + 3",
+                "y = 1/3 x + 1"
+            ],
+            "correct": 0,
+            "explanation": "සමාන්තර රේඛාවල අනුක්‍රමණ සමාන වේ (3).",
+            "explanationEn": "Parallel lines have equal gradients (3).",
+            "learningOutcome": "Identify gradients of parallel lines"
+        },
+        {
+            "key": "g9-ch20-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අනුක්‍රමණය ධන වන රේඛාවක් වමේ සිට දකුණට යන විට කුමක් සිදු වේද?",
+            "promptEn": "As you move left to right along a line with positive gradient, what happens?",
+            "options": [
+                "රේඛාව ඉහළ යයි",
+                "රේඛාව පහළ යයි",
+                "රේඛාව තිරස්ව පවතී",
+                "රේඛාව සිරස් වේ"
+            ],
+            "optionsEn": [
+                "The line goes up",
+                "The line goes down",
+                "It stays horizontal",
+                "It becomes vertical"
+            ],
+            "correct": 0,
+            "explanation": "ධන අනුක්‍රමණය = ඉහළ යන රේඛාව.",
+            "explanationEn": "A positive gradient means the line rises.",
+            "learningOutcome": "Identify the gradient"
+        },
+        {
+            "key": "g9-ch20-q10",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "y = 4 රේඛාව x අක්ෂයට සමාන්තර වේ.",
+            "promptEn": "The line y = 4 is parallel to the x-axis.",
+            "correct": 0,
+            "explanation": "y නියතයක් නිසා රේඛාව තිරස් ය (අනුක්‍රමණය 0).",
+            "explanationEn": "y is constant, so the line is horizontal (gradient 0).",
+            "learningOutcome": "Identify features of straight line graphs"
+        },
+        {
+            "key": "g9-ch20-q11",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "y = 2x + 3 හා y = 3x + 2 සමාන්තර රේඛා වේ.",
+            "promptEn": "y = 2x + 3 and y = 3x + 2 are parallel lines.",
+            "correct": 1,
+            "explanation": "අනුක්‍රමණ 2 හා 3 වෙනස් ය.",
+            "explanationEn": "Their gradients 2 and 3 are different.",
+            "learningOutcome": "Identify gradients of parallel lines"
+        },
+        {
+            "key": "g9-ch20-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "y අන්තඃඛණ්ඩය 4 හා අනුක්‍රමණය −1 වන රේඛාවේ සමීකරණය කුමක්ද?",
+            "promptEn": "Which line has y-intercept 4 and gradient −1?",
+            "options": [
+                "y = −x + 4",
+                "y = 4x − 1",
+                "y = x − 4",
+                "y = −4x + 1"
+            ],
+            "optionsEn": [
+                "y = −x + 4",
+                "y = 4x − 1",
+                "y = x − 4",
+                "y = −4x + 1"
+            ],
+            "correct": 0,
+            "explanation": "y = mx + c → y = −x + 4.",
+            "explanationEn": "y = mx + c gives y = −x + 4.",
+            "learningOutcome": "Draw graphs of y = mx + c"
+        },
+        {
+            "key": "g9-ch20-q13",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "3x + 2y = 6 රේඛාව x අක්ෂය (2, 0) හිදී ඡේදනය කරයි.",
+            "promptEn": "The line 3x + 2y = 6 crosses the x-axis at (2, 0).",
+            "correct": 0,
+            "explanation": "y = 0 විට 3x = 6 → x = 2.",
+            "explanationEn": "When y = 0, 3x = 6, so x = 2.",
+            "learningOutcome": "Plot graphs of ax + by = c"
+        },
+        {
+            "key": "g9-ch20-q14",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "y = 5x − 3 රේඛාව y අක්ෂය ඡේදනය කරන ලක්ෂ්‍යයේ y ඛණ්ඩාංකය කීයද?",
+            "promptEn": "At what y-coordinate does y = 5x − 3 cross the y-axis?",
+            "answer": "-3",
+            "explanation": "x = 0 විට y = −3.",
+            "explanationEn": "When x = 0, y = −3.",
+            "learningOutcome": "Identify the intercept"
+        },
+        {
+            "key": "g9-ch20-q15",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "ශ්‍රිතයක් යනු කුමක්ද?",
+            "promptEn": "What is a function?",
+            "options": [
+                "x හි සෑම අගයකටම y හි එක් අගයක් පමණක් දෙන සම්බන්ධයක්",
+                "සංඛ්‍යා කුලකයක්",
+                "සරල රේඛාවක් පමණක්",
+                "වෘත්තයක්"
+            ],
+            "optionsEn": [
+                "A relationship giving exactly one y value for each x value",
+                "A set of numbers",
+                "Only a straight line",
+                "A circle"
+            ],
+            "correct": 0,
+            "explanation": "ශ්‍රිතයක x අගයකට අනුරූප y අගය එකක් පමණි.",
+            "explanationEn": "A function gives exactly one y for each x.",
+            "learningOutcome": "Identify functions"
+        },
+        {
+            "key": "g9-ch20-g001",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 3x + 6 : අනුක්‍රමණය?",
+            "promptEn": "Gradient of y = 3x + 6",
+            "options": [
+                "3",
+                "1",
+                "4",
+                "6"
+            ],
+            "optionsEn": [
+                "3",
+                "1",
+                "4",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g002",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 2x − 6 : x = 2 විට y?",
+            "promptEn": "y = 2x − 6 : y when x = 2",
+            "options": [
+                "−4",
+                "1",
+                "−1",
+                "−2"
+            ],
+            "optionsEn": [
+                "−4",
+                "1",
+                "−1",
+                "−2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: −2",
+            "explanationEn": "Correct answer: −2",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g003",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = −2x + 3 : x = 2 විට y?",
+            "promptEn": "y = −2x + 3 : y when x = 2",
+            "options": [
+                "0",
+                "−3",
+                "−1",
+                "2"
+            ],
+            "optionsEn": [
+                "0",
+                "−3",
+                "−1",
+                "2"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: −1",
+            "explanationEn": "Correct answer: −1",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g004",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = −2x + 5 : අනුක්‍රමණය?",
+            "promptEn": "Gradient of y = −2x + 5",
+            "options": [
+                "−2",
+                "1",
+                "−1",
+                "−4"
+            ],
+            "optionsEn": [
+                "−2",
+                "1",
+                "−1",
+                "−4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: −2",
+            "explanationEn": "Correct answer: −2",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g005",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = −2x − 1 : y අන්තඃඛණ්ඩය?",
+            "promptEn": "y-intercept of y = −2x − 1",
+            "options": [
+                "2",
+                "0",
+                "−1",
+                "−3"
+            ],
+            "optionsEn": [
+                "2",
+                "0",
+                "−1",
+                "−3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: −1",
+            "explanationEn": "Correct answer: −1",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g006",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = −4x + 1 : අනුක්‍රමණය?",
+            "promptEn": "Gradient of y = −4x + 1",
+            "options": [
+                "−4",
+                "−1",
+                "−3",
+                "−6"
+            ],
+            "optionsEn": [
+                "−4",
+                "−1",
+                "−3",
+                "−6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: −4",
+            "explanationEn": "Correct answer: −4",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g007",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 4x − 1 : y අන්තඃඛණ්ඩය?",
+            "promptEn": "y-intercept of y = 4x − 1",
+            "options": [
+                "−3",
+                "−1",
+                "2",
+                "0"
+            ],
+            "optionsEn": [
+                "−3",
+                "−1",
+                "2",
+                "0"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: −1",
+            "explanationEn": "Correct answer: −1",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g008",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 2x + 8 : x = 2 විට y?",
+            "promptEn": "y = 2x + 8 : y when x = 2",
+            "options": [
+                "10",
+                "12",
+                "15",
+                "13"
+            ],
+            "optionsEn": [
+                "10",
+                "12",
+                "15",
+                "13"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g009",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = x + 9 : y අන්තඃඛණ්ඩය?",
+            "promptEn": "y-intercept of y = x + 9",
+            "options": [
+                "10",
+                "7",
+                "12",
+                "9"
+            ],
+            "optionsEn": [
+                "10",
+                "7",
+                "12",
+                "9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g010",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 4x − 4 : අනුක්‍රමණය?",
+            "promptEn": "Gradient of y = 4x − 4",
+            "options": [
+                "2",
+                "7",
+                "4",
+                "5"
+            ],
+            "optionsEn": [
+                "2",
+                "7",
+                "4",
+                "5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g011",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 2x − 4 : x = 2 විට y?",
+            "promptEn": "y = 2x − 4 : y when x = 2",
+            "options": [
+                "0",
+                "1",
+                "2",
+                "3"
+            ],
+            "optionsEn": [
+                "0",
+                "1",
+                "2",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g012",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = x + 1 : අනුක්‍රමණය?",
+            "promptEn": "Gradient of y = x + 1",
+            "options": [
+                "3",
+                "1",
+                "4",
+                "2"
+            ],
+            "optionsEn": [
+                "3",
+                "1",
+                "4",
+                "2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g013",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = −2x + 5 : x = 2 විට y?",
+            "promptEn": "y = −2x + 5 : y when x = 2",
+            "options": [
+                "2",
+                "4",
+                "3",
+                "1"
+            ],
+            "optionsEn": [
+                "2",
+                "4",
+                "3",
+                "1"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g014",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 5x − 2 : x = 2 විට y?",
+            "promptEn": "y = 5x − 2 : y when x = 2",
+            "options": [
+                "11",
+                "8",
+                "6",
+                "9"
+            ],
+            "optionsEn": [
+                "11",
+                "8",
+                "6",
+                "9"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g015",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 3x : y අන්තඃඛණ්ඩය?",
+            "promptEn": "y-intercept of y = 3x",
+            "options": [
+                "0",
+                "2",
+                "1",
+                "3"
+            ],
+            "optionsEn": [
+                "0",
+                "2",
+                "1",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g016",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = −5x − 2 : y අන්තඃඛණ්ඩය?",
+            "promptEn": "y-intercept of y = −5x − 2",
+            "options": [
+                "1",
+                "−4",
+                "−2",
+                "−1"
+            ],
+            "optionsEn": [
+                "1",
+                "−4",
+                "−2",
+                "−1"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: −2",
+            "explanationEn": "Correct answer: −2",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g017",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = −x − 9 : x = 2 විට y?",
+            "promptEn": "y = −x − 9 : y when x = 2",
+            "options": [
+                "−13",
+                "−11",
+                "−10",
+                "−8"
+            ],
+            "optionsEn": [
+                "−13",
+                "−11",
+                "−10",
+                "−8"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: −11",
+            "explanationEn": "Correct answer: −11",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g018",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 5x + 7 : y අන්තඃඛණ්ඩය?",
+            "promptEn": "y-intercept of y = 5x + 7",
+            "options": [
+                "8",
+                "7",
+                "10",
+                "5"
+            ],
+            "optionsEn": [
+                "8",
+                "7",
+                "10",
+                "5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g019",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 2x + 8 : y අන්තඃඛණ්ඩය?",
+            "promptEn": "y-intercept of y = 2x + 8",
+            "options": [
+                "9",
+                "8",
+                "6",
+                "11"
+            ],
+            "optionsEn": [
+                "9",
+                "8",
+                "6",
+                "11"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g020",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 2x − 1 : x = 2 විට y?",
+            "promptEn": "y = 2x − 1 : y when x = 2",
+            "options": [
+                "1",
+                "3",
+                "4",
+                "6"
+            ],
+            "optionsEn": [
+                "1",
+                "3",
+                "4",
+                "6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g021",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = −5x − 8 : x = 2 විට y?",
+            "promptEn": "y = −5x − 8 : y when x = 2",
+            "options": [
+                "−20",
+                "−15",
+                "−18",
+                "−17"
+            ],
+            "optionsEn": [
+                "−20",
+                "−15",
+                "−18",
+                "−17"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: −18",
+            "explanationEn": "Correct answer: −18",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g022",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 2x + 4 : x = 2 විට y?",
+            "promptEn": "y = 2x + 4 : y when x = 2",
+            "options": [
+                "11",
+                "8",
+                "9",
+                "6"
+            ],
+            "optionsEn": [
+                "11",
+                "8",
+                "9",
+                "6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g023",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 5x − 7 : x = 2 විට y?",
+            "promptEn": "y = 5x − 7 : y when x = 2",
+            "options": [
+                "6",
+                "3",
+                "4",
+                "1"
+            ],
+            "optionsEn": [
+                "6",
+                "3",
+                "4",
+                "1"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g024",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = −4x + 4 : අනුක්‍රමණය?",
+            "promptEn": "Gradient of y = −4x + 4",
+            "options": [
+                "−3",
+                "−1",
+                "−4",
+                "−6"
+            ],
+            "optionsEn": [
+                "−3",
+                "−1",
+                "−4",
+                "−6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: −4",
+            "explanationEn": "Correct answer: −4",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g025",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 3x − 3 : y අන්තඃඛණ්ඩය?",
+            "promptEn": "y-intercept of y = 3x − 3",
+            "options": [
+                "0",
+                "−5",
+                "−2",
+                "−3"
+            ],
+            "optionsEn": [
+                "0",
+                "−5",
+                "−2",
+                "−3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: −3",
+            "explanationEn": "Correct answer: −3",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g026",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = −x − 3 : x = 2 විට y?",
+            "promptEn": "y = −x − 3 : y when x = 2",
+            "options": [
+                "−7",
+                "−4",
+                "−2",
+                "−5"
+            ],
+            "optionsEn": [
+                "−7",
+                "−4",
+                "−2",
+                "−5"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: −5",
+            "explanationEn": "Correct answer: −5",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g027",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 4x + 1 : අනුක්‍රමණය?",
+            "promptEn": "Gradient of y = 4x + 1",
+            "options": [
+                "5",
+                "2",
+                "7",
+                "4"
+            ],
+            "optionsEn": [
+                "5",
+                "2",
+                "7",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g028",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 2x − 2 : අනුක්‍රමණය?",
+            "promptEn": "Gradient of y = 2x − 2",
+            "options": [
+                "3",
+                "2",
+                "0",
+                "5"
+            ],
+            "optionsEn": [
+                "3",
+                "2",
+                "0",
+                "5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g029",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = −x − 4 : x = 2 විට y?",
+            "promptEn": "y = −x − 4 : y when x = 2",
+            "options": [
+                "−5",
+                "−6",
+                "−8",
+                "−3"
+            ],
+            "optionsEn": [
+                "−5",
+                "−6",
+                "−8",
+                "−3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: −6",
+            "explanationEn": "Correct answer: −6",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g030",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 2x + 6 : අනුක්‍රමණය?",
+            "promptEn": "Gradient of y = 2x + 6",
+            "options": [
+                "2",
+                "5",
+                "0",
+                "3"
+            ],
+            "optionsEn": [
+                "2",
+                "5",
+                "0",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g031",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 2x − 3 : අනුක්‍රමණය?",
+            "promptEn": "Gradient of y = 2x − 3",
+            "options": [
+                "2",
+                "0",
+                "3",
+                "5"
+            ],
+            "optionsEn": [
+                "2",
+                "0",
+                "3",
+                "5"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g032",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = x − 6 : x = 2 විට y?",
+            "promptEn": "y = x − 6 : y when x = 2",
+            "options": [
+                "−4",
+                "−1",
+                "−6",
+                "−3"
+            ],
+            "optionsEn": [
+                "−4",
+                "−1",
+                "−6",
+                "−3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: −4",
+            "explanationEn": "Correct answer: −4",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g033",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 2x + 1 : අනුක්‍රමණය?",
+            "promptEn": "Gradient of y = 2x + 1",
+            "options": [
+                "3",
+                "5",
+                "2",
+                "0"
+            ],
+            "optionsEn": [
+                "3",
+                "5",
+                "2",
+                "0"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g034",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 2x + 6 : x = 2 විට y?",
+            "promptEn": "y = 2x + 6 : y when x = 2",
+            "options": [
+                "13",
+                "8",
+                "11",
+                "10"
+            ],
+            "optionsEn": [
+                "13",
+                "8",
+                "11",
+                "10"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g035",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 3x + 4 : අනුක්‍රමණය?",
+            "promptEn": "Gradient of y = 3x + 4",
+            "options": [
+                "3",
+                "1",
+                "4",
+                "6"
+            ],
+            "optionsEn": [
+                "3",
+                "1",
+                "4",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g036",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 3x + 9 : අනුක්‍රමණය?",
+            "promptEn": "Gradient of y = 3x + 9",
+            "options": [
+                "1",
+                "3",
+                "4",
+                "6"
+            ],
+            "optionsEn": [
+                "1",
+                "3",
+                "4",
+                "6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g037",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = −4x − 4 : x = 2 විට y?",
+            "promptEn": "y = −4x − 4 : y when x = 2",
+            "options": [
+                "−14",
+                "−12",
+                "−9",
+                "−11"
+            ],
+            "optionsEn": [
+                "−14",
+                "−12",
+                "−9",
+                "−11"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: −12",
+            "explanationEn": "Correct answer: −12",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g038",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = x − 1 : අනුක්‍රමණය?",
+            "promptEn": "Gradient of y = x − 1",
+            "options": [
+                "1",
+                "3",
+                "2",
+                "4"
+            ],
+            "optionsEn": [
+                "1",
+                "3",
+                "2",
+                "4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g039",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = −2x : y අන්තඃඛණ්ඩය?",
+            "promptEn": "y-intercept of y = −2x",
+            "options": [
+                "2",
+                "3",
+                "0",
+                "1"
+            ],
+            "optionsEn": [
+                "2",
+                "3",
+                "0",
+                "1"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 0",
+            "explanationEn": "Correct answer: 0",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g040",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 2x − 7 : අනුක්‍රමණය?",
+            "promptEn": "Gradient of y = 2x − 7",
+            "options": [
+                "3",
+                "0",
+                "2",
+                "5"
+            ],
+            "optionsEn": [
+                "3",
+                "0",
+                "2",
+                "5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g041",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 5x + 2 : y අන්තඃඛණ්ඩය?",
+            "promptEn": "y-intercept of y = 5x + 2",
+            "options": [
+                "2",
+                "3",
+                "5",
+                "0"
+            ],
+            "optionsEn": [
+                "2",
+                "3",
+                "5",
+                "0"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g042",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = x + 4 : y අන්තඃඛණ්ඩය?",
+            "promptEn": "y-intercept of y = x + 4",
+            "options": [
+                "4",
+                "2",
+                "7",
+                "5"
+            ],
+            "optionsEn": [
+                "4",
+                "2",
+                "7",
+                "5"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g043",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 2x − 9 : අනුක්‍රමණය?",
+            "promptEn": "Gradient of y = 2x − 9",
+            "options": [
+                "2",
+                "3",
+                "0",
+                "5"
+            ],
+            "optionsEn": [
+                "2",
+                "3",
+                "0",
+                "5"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g044",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = 2x − 5 : අනුක්‍රමණය?",
+            "promptEn": "Gradient of y = 2x − 5",
+            "options": [
+                "3",
+                "2",
+                "0",
+                "5"
+            ],
+            "optionsEn": [
+                "3",
+                "2",
+                "0",
+                "5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Graphs: practice (graphs)"
+        },
+        {
+            "key": "g9-ch20-g045",
+            "generated": true,
+            "topic": "graphs",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "y = −2x − 7 : y අන්තඃඛණ්ඩය?",
+            "promptEn": "y-intercept of y = −2x − 7",
+            "options": [
+                "−6",
+                "−7",
+                "−9",
+                "−4"
+            ],
+            "optionsEn": [
+                "−6",
+                "−7",
+                "−9",
+                "−4"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: −7",
+            "explanationEn": "Correct answer: −7",
+            "learningOutcome": "Graphs: practice (graphs)"
+        }
+    ]
 }

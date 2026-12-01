@@ -1,265 +1,815 @@
 {
- "number": 29,
- "part": 2,
- "title": "සිදුවීමක විය හැකියාව",
- "titleEn": "Likelihood of an Event Occurring",
- "outcomes": [
-  "නියත වශයෙන් සිදුවන, නියත වශයෙන් සිදු නොවන හා අහඹු ලෙස සිදුවන සිදුවීම් හඳුනා ගැනීම",
-  "පරීක්ෂණයක ප්‍රතිඵල විස්තර කිරීම"
- ],
- "outcomesEn": [
-  "Identify events that definitely occur, events that definitely do not occur and events that occur randomly",
-  "Describe the outcomes of an experiment"
- ],
- "questions": [
-  {
-   "key": "g7-ch29-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "\"හෙට හිරු නැගෙනහිරින් උදා වේ\" යන සිදුවීම කුමන වර්ගයේද?",
-   "promptEn": "What kind of event is \"The sun will rise in the east tomorrow\"?",
-   "options": [
-    "නියත වශයෙන් සිදුවන සිදුවීමකි",
-    "නියත වශයෙන් සිදු නොවන සිදුවීමකි",
-    "අහඹු සිදුවීමකි",
-    "කිසිවක් නොවේ"
-   ],
-   "optionsEn": [
-    "An event that definitely occurs",
-    "An event that definitely does not occur",
-    "A random event",
-    "None of these"
-   ],
-   "correct": 0,
-   "explanation": "හිරු සෑම දිනකම නැගෙනහිරින් උදා වේ.",
-   "explanationEn": "The sun rises in the east every day.",
-   "learningOutcome": "Identify events that definitely occur"
-  },
-  {
-   "key": "g7-ch29-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "සාමාන්‍ය දාදු කැටයක් (1–6) දැමූ විට \"7 ලැබීම\" කුමන වර්ගයේ සිදුවීමක්ද?",
-   "promptEn": "When a normal die (1–6) is rolled, what kind of event is \"getting a 7\"?",
-   "options": [
-    "නියත වශයෙන් සිදු නොවන සිදුවීමකි",
-    "නියත වශයෙන් සිදුවන සිදුවීමකි",
-    "අහඹු සිදුවීමකි",
-    "සමාන සිදුවීමකි"
-   ],
-   "optionsEn": [
-    "An event that definitely does not occur",
-    "An event that definitely occurs",
-    "A random event",
-    "An equal event"
-   ],
-   "correct": 0,
-   "explanation": "දාදු කැටයේ 7 නොමැති නිසා එය කිසිසේත් සිදු නොවේ.",
-   "explanationEn": "There is no 7 on the die, so it can never happen.",
-   "learningOutcome": "Identify events that definitely do not occur"
-  },
-  {
-   "key": "g7-ch29-q03",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "කාසියක් උඩ දැමූ විට \"සිරස ලැබීම\" කුමන වර්ගයේ සිදුවීමක්ද?",
-   "promptEn": "When a coin is tossed, what kind of event is \"getting heads\"?",
-   "options": [
-    "අහඹු සිදුවීමකි",
-    "නියත වශයෙන් සිදුවන සිදුවීමකි",
-    "නියත වශයෙන් සිදු නොවන සිදුවීමකි",
-    "සිදුවිය නොහැක"
-   ],
-   "optionsEn": [
-    "A random event",
-    "An event that definitely occurs",
-    "An event that definitely does not occur",
-    "Impossible"
-   ],
-   "correct": 0,
-   "explanation": "සිරස හෝ අගය ලැබිය හැකි නිසා කලින් නිශ්චිතව කිව නොහැක.",
-   "explanationEn": "Heads or tails can come up, so the result cannot be known in advance.",
-   "learningOutcome": "Identify random events"
-  },
-  {
-   "key": "g7-ch29-q04",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "කාසියක් උඩ දැමීමේ පරීක්ෂණයක හැකි ප්‍රතිඵල කීයක් තිබේද?",
-   "promptEn": "How many possible outcomes are there when a coin is tossed?",
-   "answer": "2",
-   "explanation": "සිරස හා අගය → 2.",
-   "explanationEn": "Heads and tails: 2.",
-   "learningOutcome": "Describe the outcomes of an experiment"
-  },
-  {
-   "key": "g7-ch29-q05",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "සාමාන්‍ය දාදු කැටයක් දැමීමේ පරීක්ෂණයක හැකි ප්‍රතිඵල කීයක් තිබේද?",
-   "promptEn": "How many possible outcomes are there when a normal die is rolled?",
-   "answer": "6",
-   "explanation": "1, 2, 3, 4, 5, 6 → 6.",
-   "explanationEn": "1, 2, 3, 4, 5 and 6: 6 outcomes.",
-   "learningOutcome": "Describe the outcomes of an experiment"
-  },
-  {
-   "key": "g7-ch29-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "දාදු කැටයක් දැමූ විට ඉරට්ටේ සංඛ්‍යාවක් ලැබෙන ප්‍රතිඵල කීයක් තිබේද?",
-   "promptEn": "When a die is rolled, how many outcomes give an even number?",
-   "answer": "3",
-   "explanation": "2, 4, 6 → 3.",
-   "explanationEn": "2, 4 and 6: 3 outcomes.",
-   "learningOutcome": "Describe the outcomes of an experiment"
-  },
-  {
-   "key": "g7-ch29-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "දාදු කැටයක් දැමූ විට 4 ට වඩා විශාල සංඛ්‍යාවක් ලැබෙන ප්‍රතිඵල කීයක් තිබේද?",
-   "promptEn": "When a die is rolled, how many outcomes are greater than 4?",
-   "answer": "2",
-   "explanation": "5, 6 → 2.",
-   "explanationEn": "5 and 6: 2 outcomes.",
-   "learningOutcome": "Describe the outcomes of an experiment"
-  },
-  {
-   "key": "g7-ch29-q08",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "රතු බෝල 5 ක් පමණක් ඇති මල්ලකින් බෝලයක් ගත් විට \"රතු බෝලයක් ලැබීම\" කුමන වර්ගයේ සිදුවීමක්ද?",
-   "promptEn": "A bag holds only 5 red balls. What kind of event is \"picking a red ball\"?",
-   "options": [
-    "නියත වශයෙන් සිදුවන සිදුවීමකි",
-    "අහඹු සිදුවීමකි",
-    "නියත වශයෙන් සිදු නොවන සිදුවීමකි",
-    "සමහර විට පමණි"
-   ],
-   "optionsEn": [
-    "An event that definitely occurs",
-    "A random event",
-    "An event that definitely does not occur",
-    "Only sometimes"
-   ],
-   "correct": 0,
-   "explanation": "මල්ලේ ඇත්තේ රතු බෝල පමණක් නිසා සෑම විටම රතු බෝලයක් ලැබේ.",
-   "explanationEn": "There are only red balls, so a red ball is always picked.",
-   "learningOutcome": "Identify events that definitely occur"
-  },
-  {
-   "key": "g7-ch29-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "රතු බෝල 3 ක් හා නිල් බෝල 2 ක් ඇති මල්ලකින් බෝලයක් නොබලා ගත් විට \"නිල් බෝලයක් ලැබීම\" කුමන වර්ගයේ සිදුවීමක්ද?",
-   "promptEn": "A bag holds 3 red and 2 blue balls. A ball is picked without looking. What kind of event is \"picking a blue ball\"?",
-   "options": [
-    "අහඹු සිදුවීමකි",
-    "නියත වශයෙන් සිදුවන සිදුවීමකි",
-    "නියත වශයෙන් සිදු නොවන සිදුවීමකි",
-    "සිදුවිය නොහැක"
-   ],
-   "optionsEn": [
-    "A random event",
-    "An event that definitely occurs",
-    "An event that definitely does not occur",
-    "Impossible"
-   ],
-   "correct": 0,
-   "explanation": "නිල් හෝ රතු ලැබිය හැකි නිසා අහඹු සිදුවීමකි.",
-   "explanationEn": "Either colour could come out, so it is random.",
-   "learningOutcome": "Identify random events"
-  },
-  {
-   "key": "g7-ch29-q10",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "අහඹු සිදුවීමක ප්‍රතිඵලය කලින් නිශ්චිතව කිව නොහැක.",
-   "promptEn": "The result of a random event cannot be known for certain beforehand.",
-   "correct": 0,
-   "explanation": "අහඹු සිදුවීම්වල ප්‍රතිඵල කිහිපයක් ඇති නිසා කුමක් සිදු වේදැයි කලින් නොදනී.",
-   "explanationEn": "A random event has several possible results, so we cannot be sure which will happen.",
-   "learningOutcome": "Identify random events"
-  },
-  {
-   "key": "g7-ch29-q11",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "\"ජූලි මාසයට පසු ජූනි මාසය එයි\" යන්න අහඹු සිදුවීමකි.",
-   "promptEn": "\"June comes after July\" is a random event.",
-   "correct": 1,
-   "explanation": "ජූනි ජූලියට පෙර එන නිසා මෙය කිසිසේත් සිදු නොවේ (නියත වශයෙන් සිදු නොවන සිදුවීමකි).",
-   "explanationEn": "June always comes before July, so this definitely does not happen.",
-   "learningOutcome": "Identify events that definitely do not occur"
-  },
-  {
-   "key": "g7-ch29-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "කාසි දෙකක් එකවර උඩ දැමූ විට හැකි ප්‍රතිඵල මොනවාද? (සි = සිරස, අ = අගය)",
-   "promptEn": "When two coins are tossed together, what are the possible outcomes? (H = heads, T = tails)",
-   "options": [
-    "සිසි, සිඅ, අසි, අඅ",
-    "සිසි, අඅ",
-    "සි, අ",
-    "සිසි, සිඅ, අඅ"
-   ],
-   "optionsEn": [
-    "HH, HT, TH, TT",
-    "HH, TT",
-    "H, T",
-    "HH, HT, TT"
-   ],
-   "correct": 0,
-   "explanation": "පළමු කාසියට ප්‍රතිඵල 2 ක් හා දෙවැන්නට 2 ක් → 2 × 2 = 4.",
-   "explanationEn": "Each coin has 2 outcomes, so 2 × 2 = 4: HH, HT, TH, TT.",
-   "learningOutcome": "Describe the outcomes of an experiment"
-  },
-  {
-   "key": "g7-ch29-q13",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "1 සිට 10 දක්වා අංක ලියූ කාඩ්පත් 10 කින් එකක් නොබලා ගත් විට ප්‍රථමක සංඛ්‍යාවක් ලැබෙන ප්‍රතිඵල කීයක් තිබේද?",
-   "promptEn": "Cards numbered 1 to 10 are shuffled and one is picked. How many outcomes give a prime number?",
-   "answer": "4",
-   "explanation": "2, 3, 5, 7 → 4.",
-   "explanationEn": "2, 3, 5 and 7: 4 outcomes.",
-   "learningOutcome": "Describe the outcomes of an experiment"
-  },
-  {
-   "key": "g7-ch29-q14",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "රතු බෝල 4 ක් හා කොළ බෝල 1 ක් ඇති මල්ලකින් නොබලා බෝලයක් ගත් විට ලැබීමට වැඩි ඉඩක් ඇත්තේ කුමකටද?",
-   "promptEn": "A bag has 4 red balls and 1 green ball. A ball is picked without looking. Which colour is more likely?",
-   "options": [
-    "රතු",
-    "කොළ",
-    "දෙකම සමානයි",
-    "කිව නොහැක"
-   ],
-   "optionsEn": [
-    "Red",
-    "Green",
-    "Equally likely",
-    "Cannot say"
-   ],
-   "correct": 0,
-   "explanation": "රතු බෝල වැඩි නිසා රතු ලැබීමට ඇති ඉඩ වැඩිය.",
-   "explanationEn": "There are more red balls, so red is more likely.",
-   "learningOutcome": "Compare likelihood of events"
-  },
-  {
-   "key": "g7-ch29-q15",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "සාමාන්‍ය දාදු කැටයක් දැමූ විට 6 ට වඩා කුඩා හෝ සමාන සංඛ්‍යාවක් ලැබීම නියත වශයෙන් සිදුවන සිදුවීමකි.",
-   "promptEn": "Getting a number less than or equal to 6 when rolling a normal die is an event that definitely occurs.",
-   "correct": 0,
-   "explanation": "දාදු කැටයේ සියලු සංඛ්‍යා 1 සිට 6 දක්වා නිසා එය සෑම විටම සිදු වේ.",
-   "explanationEn": "All numbers on the die are 1 to 6, so this always happens.",
-   "learningOutcome": "Identify events that definitely occur"
-  }
- ]
+    "number": 29,
+    "part": 2,
+    "title": "සිදුවීමක විය හැකියාව",
+    "titleEn": "Likelihood of an Event Occurring",
+    "outcomes": [
+        "නියත වශයෙන් සිදුවන, නියත වශයෙන් සිදු නොවන හා අහඹු ලෙස සිදුවන සිදුවීම් හඳුනා ගැනීම",
+        "පරීක්ෂණයක ප්‍රතිඵල විස්තර කිරීම"
+    ],
+    "outcomesEn": [
+        "Identify events that definitely occur, events that definitely do not occur and events that occur randomly",
+        "Describe the outcomes of an experiment"
+    ],
+    "questions": [
+        {
+            "key": "g7-ch29-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "\"හෙට හිරු නැගෙනහිරින් උදා වේ\" යන සිදුවීම කුමන වර්ගයේද?",
+            "promptEn": "What kind of event is \"The sun will rise in the east tomorrow\"?",
+            "options": [
+                "නියත වශයෙන් සිදුවන සිදුවීමකි",
+                "නියත වශයෙන් සිදු නොවන සිදුවීමකි",
+                "අහඹු සිදුවීමකි",
+                "කිසිවක් නොවේ"
+            ],
+            "optionsEn": [
+                "An event that definitely occurs",
+                "An event that definitely does not occur",
+                "A random event",
+                "None of these"
+            ],
+            "correct": 0,
+            "explanation": "හිරු සෑම දිනකම නැගෙනහිරින් උදා වේ.",
+            "explanationEn": "The sun rises in the east every day.",
+            "learningOutcome": "Identify events that definitely occur"
+        },
+        {
+            "key": "g7-ch29-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "සාමාන්‍ය දාදු කැටයක් (1–6) දැමූ විට \"7 ලැබීම\" කුමන වර්ගයේ සිදුවීමක්ද?",
+            "promptEn": "When a normal die (1–6) is rolled, what kind of event is \"getting a 7\"?",
+            "options": [
+                "නියත වශයෙන් සිදු නොවන සිදුවීමකි",
+                "නියත වශයෙන් සිදුවන සිදුවීමකි",
+                "අහඹු සිදුවීමකි",
+                "සමාන සිදුවීමකි"
+            ],
+            "optionsEn": [
+                "An event that definitely does not occur",
+                "An event that definitely occurs",
+                "A random event",
+                "An equal event"
+            ],
+            "correct": 0,
+            "explanation": "දාදු කැටයේ 7 නොමැති නිසා එය කිසිසේත් සිදු නොවේ.",
+            "explanationEn": "There is no 7 on the die, so it can never happen.",
+            "learningOutcome": "Identify events that definitely do not occur"
+        },
+        {
+            "key": "g7-ch29-q03",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "කාසියක් උඩ දැමූ විට \"සිරස ලැබීම\" කුමන වර්ගයේ සිදුවීමක්ද?",
+            "promptEn": "When a coin is tossed, what kind of event is \"getting heads\"?",
+            "options": [
+                "අහඹු සිදුවීමකි",
+                "නියත වශයෙන් සිදුවන සිදුවීමකි",
+                "නියත වශයෙන් සිදු නොවන සිදුවීමකි",
+                "සිදුවිය නොහැක"
+            ],
+            "optionsEn": [
+                "A random event",
+                "An event that definitely occurs",
+                "An event that definitely does not occur",
+                "Impossible"
+            ],
+            "correct": 0,
+            "explanation": "සිරස හෝ අගය ලැබිය හැකි නිසා කලින් නිශ්චිතව කිව නොහැක.",
+            "explanationEn": "Heads or tails can come up, so the result cannot be known in advance.",
+            "learningOutcome": "Identify random events"
+        },
+        {
+            "key": "g7-ch29-q04",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "කාසියක් උඩ දැමීමේ පරීක්ෂණයක හැකි ප්‍රතිඵල කීයක් තිබේද?",
+            "promptEn": "How many possible outcomes are there when a coin is tossed?",
+            "answer": "2",
+            "explanation": "සිරස හා අගය → 2.",
+            "explanationEn": "Heads and tails: 2.",
+            "learningOutcome": "Describe the outcomes of an experiment"
+        },
+        {
+            "key": "g7-ch29-q05",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "සාමාන්‍ය දාදු කැටයක් දැමීමේ පරීක්ෂණයක හැකි ප්‍රතිඵල කීයක් තිබේද?",
+            "promptEn": "How many possible outcomes are there when a normal die is rolled?",
+            "answer": "6",
+            "explanation": "1, 2, 3, 4, 5, 6 → 6.",
+            "explanationEn": "1, 2, 3, 4, 5 and 6: 6 outcomes.",
+            "learningOutcome": "Describe the outcomes of an experiment"
+        },
+        {
+            "key": "g7-ch29-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක් දැමූ විට ඉරට්ටේ සංඛ්‍යාවක් ලැබෙන ප්‍රතිඵල කීයක් තිබේද?",
+            "promptEn": "When a die is rolled, how many outcomes give an even number?",
+            "answer": "3",
+            "explanation": "2, 4, 6 → 3.",
+            "explanationEn": "2, 4 and 6: 3 outcomes.",
+            "learningOutcome": "Describe the outcomes of an experiment"
+        },
+        {
+            "key": "g7-ch29-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක් දැමූ විට 4 ට වඩා විශාල සංඛ්‍යාවක් ලැබෙන ප්‍රතිඵල කීයක් තිබේද?",
+            "promptEn": "When a die is rolled, how many outcomes are greater than 4?",
+            "answer": "2",
+            "explanation": "5, 6 → 2.",
+            "explanationEn": "5 and 6: 2 outcomes.",
+            "learningOutcome": "Describe the outcomes of an experiment"
+        },
+        {
+            "key": "g7-ch29-q08",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "රතු බෝල 5 ක් පමණක් ඇති මල්ලකින් බෝලයක් ගත් විට \"රතු බෝලයක් ලැබීම\" කුමන වර්ගයේ සිදුවීමක්ද?",
+            "promptEn": "A bag holds only 5 red balls. What kind of event is \"picking a red ball\"?",
+            "options": [
+                "නියත වශයෙන් සිදුවන සිදුවීමකි",
+                "අහඹු සිදුවීමකි",
+                "නියත වශයෙන් සිදු නොවන සිදුවීමකි",
+                "සමහර විට පමණි"
+            ],
+            "optionsEn": [
+                "An event that definitely occurs",
+                "A random event",
+                "An event that definitely does not occur",
+                "Only sometimes"
+            ],
+            "correct": 0,
+            "explanation": "මල්ලේ ඇත්තේ රතු බෝල පමණක් නිසා සෑම විටම රතු බෝලයක් ලැබේ.",
+            "explanationEn": "There are only red balls, so a red ball is always picked.",
+            "learningOutcome": "Identify events that definitely occur"
+        },
+        {
+            "key": "g7-ch29-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "රතු බෝල 3 ක් හා නිල් බෝල 2 ක් ඇති මල්ලකින් බෝලයක් නොබලා ගත් විට \"නිල් බෝලයක් ලැබීම\" කුමන වර්ගයේ සිදුවීමක්ද?",
+            "promptEn": "A bag holds 3 red and 2 blue balls. A ball is picked without looking. What kind of event is \"picking a blue ball\"?",
+            "options": [
+                "අහඹු සිදුවීමකි",
+                "නියත වශයෙන් සිදුවන සිදුවීමකි",
+                "නියත වශයෙන් සිදු නොවන සිදුවීමකි",
+                "සිදුවිය නොහැක"
+            ],
+            "optionsEn": [
+                "A random event",
+                "An event that definitely occurs",
+                "An event that definitely does not occur",
+                "Impossible"
+            ],
+            "correct": 0,
+            "explanation": "නිල් හෝ රතු ලැබිය හැකි නිසා අහඹු සිදුවීමකි.",
+            "explanationEn": "Either colour could come out, so it is random.",
+            "learningOutcome": "Identify random events"
+        },
+        {
+            "key": "g7-ch29-q10",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "අහඹු සිදුවීමක ප්‍රතිඵලය කලින් නිශ්චිතව කිව නොහැක.",
+            "promptEn": "The result of a random event cannot be known for certain beforehand.",
+            "correct": 0,
+            "explanation": "අහඹු සිදුවීම්වල ප්‍රතිඵල කිහිපයක් ඇති නිසා කුමක් සිදු වේදැයි කලින් නොදනී.",
+            "explanationEn": "A random event has several possible results, so we cannot be sure which will happen.",
+            "learningOutcome": "Identify random events"
+        },
+        {
+            "key": "g7-ch29-q11",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "\"ජූලි මාසයට පසු ජූනි මාසය එයි\" යන්න අහඹු සිදුවීමකි.",
+            "promptEn": "\"June comes after July\" is a random event.",
+            "correct": 1,
+            "explanation": "ජූනි ජූලියට පෙර එන නිසා මෙය කිසිසේත් සිදු නොවේ (නියත වශයෙන් සිදු නොවන සිදුවීමකි).",
+            "explanationEn": "June always comes before July, so this definitely does not happen.",
+            "learningOutcome": "Identify events that definitely do not occur"
+        },
+        {
+            "key": "g7-ch29-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "කාසි දෙකක් එකවර උඩ දැමූ විට හැකි ප්‍රතිඵල මොනවාද? (සි = සිරස, අ = අගය)",
+            "promptEn": "When two coins are tossed together, what are the possible outcomes? (H = heads, T = tails)",
+            "options": [
+                "සිසි, සිඅ, අසි, අඅ",
+                "සිසි, අඅ",
+                "සි, අ",
+                "සිසි, සිඅ, අඅ"
+            ],
+            "optionsEn": [
+                "HH, HT, TH, TT",
+                "HH, TT",
+                "H, T",
+                "HH, HT, TT"
+            ],
+            "correct": 0,
+            "explanation": "පළමු කාසියට ප්‍රතිඵල 2 ක් හා දෙවැන්නට 2 ක් → 2 × 2 = 4.",
+            "explanationEn": "Each coin has 2 outcomes, so 2 × 2 = 4: HH, HT, TH, TT.",
+            "learningOutcome": "Describe the outcomes of an experiment"
+        },
+        {
+            "key": "g7-ch29-q13",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "1 සිට 10 දක්වා අංක ලියූ කාඩ්පත් 10 කින් එකක් නොබලා ගත් විට ප්‍රථමක සංඛ්‍යාවක් ලැබෙන ප්‍රතිඵල කීයක් තිබේද?",
+            "promptEn": "Cards numbered 1 to 10 are shuffled and one is picked. How many outcomes give a prime number?",
+            "answer": "4",
+            "explanation": "2, 3, 5, 7 → 4.",
+            "explanationEn": "2, 3, 5 and 7: 4 outcomes.",
+            "learningOutcome": "Describe the outcomes of an experiment"
+        },
+        {
+            "key": "g7-ch29-q14",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "රතු බෝල 4 ක් හා කොළ බෝල 1 ක් ඇති මල්ලකින් නොබලා බෝලයක් ගත් විට ලැබීමට වැඩි ඉඩක් ඇත්තේ කුමකටද?",
+            "promptEn": "A bag has 4 red balls and 1 green ball. A ball is picked without looking. Which colour is more likely?",
+            "options": [
+                "රතු",
+                "කොළ",
+                "දෙකම සමානයි",
+                "කිව නොහැක"
+            ],
+            "optionsEn": [
+                "Red",
+                "Green",
+                "Equally likely",
+                "Cannot say"
+            ],
+            "correct": 0,
+            "explanation": "රතු බෝල වැඩි නිසා රතු ලැබීමට ඇති ඉඩ වැඩිය.",
+            "explanationEn": "There are more red balls, so red is more likely.",
+            "learningOutcome": "Compare likelihood of events"
+        },
+        {
+            "key": "g7-ch29-q15",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "සාමාන්‍ය දාදු කැටයක් දැමූ විට 6 ට වඩා කුඩා හෝ සමාන සංඛ්‍යාවක් ලැබීම නියත වශයෙන් සිදුවන සිදුවීමකි.",
+            "promptEn": "Getting a number less than or equal to 6 when rolling a normal die is an event that definitely occurs.",
+            "correct": 0,
+            "explanation": "දාදු කැටයේ සියලු සංඛ්‍යා 1 සිට 6 දක්වා නිසා එය සෑම විටම සිදු වේ.",
+            "explanationEn": "All numbers on the die are 1 to 6, so this always happens.",
+            "learningOutcome": "Identify events that definitely occur"
+        },
+        {
+            "key": "g7-ch29-g001",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක ඉරට්ටේ සංඛ්‍යාවක්",
+            "promptEn": "P(an even number on a die)",
+            "options": [
+                "1/2",
+                "2/2",
+                "1/3",
+                "2"
+            ],
+            "optionsEn": [
+                "1/2",
+                "2/2",
+                "1/3",
+                "2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        },
+        {
+            "key": "g7-ch29-g002",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කාසියක් උඩ දැමූ විට \"සිරස\"",
+            "promptEn": "P(heads) when tossing a coin",
+            "options": [
+                "2/2",
+                "2",
+                "1/3",
+                "1/2"
+            ],
+            "optionsEn": [
+                "2/2",
+                "2",
+                "1/3",
+                "1/2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        },
+        {
+            "key": "g7-ch29-g003",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක 3 ට වඩා වැඩි අගයක්",
+            "promptEn": "P(a die shows more than 3)",
+            "options": [
+                "1/2",
+                "2/2",
+                "2",
+                "1/3"
+            ],
+            "optionsEn": [
+                "1/2",
+                "2/2",
+                "2",
+                "1/3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        },
+        {
+            "key": "g7-ch29-g004",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කාඩ් 10 කින් රතු 3 ක්. P(රතු)",
+            "promptEn": "3 red cards out of 10. P(red)",
+            "options": [
+                "3/10",
+                "3/11",
+                "4/10",
+                "10/3"
+            ],
+            "optionsEn": [
+                "3/10",
+                "3/11",
+                "4/10",
+                "10/3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3/10",
+            "explanationEn": "Correct answer: 3/10",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        },
+        {
+            "key": "g7-ch29-g005",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "රතු බෝල 5, නිල් බෝල 8. P(නිල්)",
+            "promptEn": "5 red and 8 blue balls. P(blue)",
+            "options": [
+                "8/13",
+                "9/13",
+                "8/14",
+                "13/8"
+            ],
+            "optionsEn": [
+                "8/13",
+                "9/13",
+                "8/14",
+                "13/8"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8/13",
+            "explanationEn": "Correct answer: 8/13",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        },
+        {
+            "key": "g7-ch29-g006",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කාඩ් 10 කින් රතු 1 ක්. P(රතු)",
+            "promptEn": "1 red cards out of 10. P(red)",
+            "options": [
+                "10",
+                "1/11",
+                "1/10",
+                "2/10"
+            ],
+            "optionsEn": [
+                "10",
+                "1/11",
+                "1/10",
+                "2/10"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/10",
+            "explanationEn": "Correct answer: 1/10",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        },
+        {
+            "key": "g7-ch29-g007",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක 5 ට වඩා වැඩි අගයක්",
+            "promptEn": "P(a die shows more than 5)",
+            "options": [
+                "6",
+                "1/7",
+                "2/6",
+                "1/6"
+            ],
+            "optionsEn": [
+                "6",
+                "1/7",
+                "2/6",
+                "1/6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/6",
+            "explanationEn": "Correct answer: 1/6",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        },
+        {
+            "key": "g7-ch29-g008",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "රතු බෝල 1, නිල් බෝල 4. P(නිල්)",
+            "promptEn": "1 red and 4 blue balls. P(blue)",
+            "options": [
+                "4/6",
+                "4/5",
+                "5/4",
+                "5/5"
+            ],
+            "optionsEn": [
+                "4/6",
+                "4/5",
+                "5/4",
+                "5/5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4/5",
+            "explanationEn": "Correct answer: 4/5",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        },
+        {
+            "key": "g7-ch29-g009",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "රතු බෝල 3, නිල් බෝල 6. P(නිල්)",
+            "promptEn": "3 red and 6 blue balls. P(blue)",
+            "options": [
+                "2/3",
+                "3/3",
+                "3/2",
+                "2/4"
+            ],
+            "optionsEn": [
+                "2/3",
+                "3/3",
+                "3/2",
+                "2/4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2/3",
+            "explanationEn": "Correct answer: 2/3",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        },
+        {
+            "key": "g7-ch29-g010",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක 4 ට වඩා වැඩි අගයක්",
+            "promptEn": "P(a die shows more than 4)",
+            "options": [
+                "1/3",
+                "3",
+                "1/4",
+                "2/3"
+            ],
+            "optionsEn": [
+                "1/3",
+                "3",
+                "1/4",
+                "2/3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/3",
+            "explanationEn": "Correct answer: 1/3",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        },
+        {
+            "key": "g7-ch29-g011",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කාඩ් 10 කින් රතු 2 ක්. P(රතු)",
+            "promptEn": "2 red cards out of 10. P(red)",
+            "options": [
+                "1/6",
+                "2/5",
+                "5",
+                "1/5"
+            ],
+            "optionsEn": [
+                "1/6",
+                "2/5",
+                "5",
+                "1/5"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/5",
+            "explanationEn": "Correct answer: 1/5",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        },
+        {
+            "key": "g7-ch29-g012",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අකුරු 6 න් ස්වර 1. P(ස්වර)",
+            "promptEn": "1 vowels among 6 letters. P(vowel)",
+            "options": [
+                "6",
+                "1/7",
+                "2/6",
+                "1/6"
+            ],
+            "optionsEn": [
+                "6",
+                "1/7",
+                "2/6",
+                "1/6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1/6",
+            "explanationEn": "Correct answer: 1/6",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        },
+        {
+            "key": "g7-ch29-g013",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "රතු බෝල 2, නිල් බෝල 5. P(නිල්)",
+            "promptEn": "2 red and 5 blue balls. P(blue)",
+            "options": [
+                "5/7",
+                "5/8",
+                "7/5",
+                "6/7"
+            ],
+            "optionsEn": [
+                "5/7",
+                "5/8",
+                "7/5",
+                "6/7"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5/7",
+            "explanationEn": "Correct answer: 5/7",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        },
+        {
+            "key": "g7-ch29-g014",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අකුරු 7 න් ස්වර 2. P(ස්වර)",
+            "promptEn": "2 vowels among 7 letters. P(vowel)",
+            "options": [
+                "3/7",
+                "7/2",
+                "2/7",
+                "2/8"
+            ],
+            "optionsEn": [
+                "3/7",
+                "7/2",
+                "2/7",
+                "2/8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2/7",
+            "explanationEn": "Correct answer: 2/7",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        },
+        {
+            "key": "g7-ch29-g015",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක 2 ට වඩා වැඩි අගයක්",
+            "promptEn": "P(a die shows more than 2)",
+            "options": [
+                "2/4",
+                "3/3",
+                "2/3",
+                "3/2"
+            ],
+            "optionsEn": [
+                "2/4",
+                "3/3",
+                "2/3",
+                "3/2"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2/3",
+            "explanationEn": "Correct answer: 2/3",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        },
+        {
+            "key": "g7-ch29-g016",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දාදු කැටයක 1 ට වඩා වැඩි අගයක්",
+            "promptEn": "P(a die shows more than 1)",
+            "options": [
+                "6/6",
+                "5/7",
+                "5/6",
+                "6/5"
+            ],
+            "optionsEn": [
+                "6/6",
+                "5/7",
+                "5/6",
+                "6/5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5/6",
+            "explanationEn": "Correct answer: 5/6",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        },
+        {
+            "key": "g7-ch29-g017",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අකුරු 10 න් ස්වර 5. P(ස්වර)",
+            "promptEn": "5 vowels among 10 letters. P(vowel)",
+            "options": [
+                "1/3",
+                "1/2",
+                "2/2",
+                "2"
+            ],
+            "optionsEn": [
+                "1/3",
+                "1/2",
+                "2/2",
+                "2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        },
+        {
+            "key": "g7-ch29-g018",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "රතු බෝල 4, නිල් බෝල 7. P(නිල්)",
+            "promptEn": "4 red and 7 blue balls. P(blue)",
+            "options": [
+                "8/11",
+                "11/7",
+                "7/11",
+                "7/12"
+            ],
+            "optionsEn": [
+                "8/11",
+                "11/7",
+                "7/11",
+                "7/12"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 7/11",
+            "explanationEn": "Correct answer: 7/11",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        },
+        {
+            "key": "g7-ch29-g019",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අකුරු 8 න් ස්වර 3. P(ස්වර)",
+            "promptEn": "3 vowels among 8 letters. P(vowel)",
+            "options": [
+                "4/8",
+                "3/8",
+                "3/9",
+                "8/3"
+            ],
+            "optionsEn": [
+                "4/8",
+                "3/8",
+                "3/9",
+                "8/3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3/8",
+            "explanationEn": "Correct answer: 3/8",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        },
+        {
+            "key": "g7-ch29-g020",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කාඩ් 10 කින් රතු 4 ක්. P(රතු)",
+            "promptEn": "4 red cards out of 10. P(red)",
+            "options": [
+                "2/6",
+                "3/5",
+                "2/5",
+                "5/2"
+            ],
+            "optionsEn": [
+                "2/6",
+                "3/5",
+                "2/5",
+                "5/2"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2/5",
+            "explanationEn": "Correct answer: 2/5",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        },
+        {
+            "key": "g7-ch29-g021",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "කාඩ් 10 කින් රතු 5 ක්. P(රතු)",
+            "promptEn": "5 red cards out of 10. P(red)",
+            "options": [
+                "1/2",
+                "1/3",
+                "2/2",
+                "2"
+            ],
+            "optionsEn": [
+                "1/2",
+                "1/3",
+                "2/2",
+                "2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/2",
+            "explanationEn": "Correct answer: 1/2",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        },
+        {
+            "key": "g7-ch29-g022",
+            "generated": true,
+            "topic": "probability",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අකුරු 9 න් ස්වර 4. P(ස්වර)",
+            "promptEn": "4 vowels among 9 letters. P(vowel)",
+            "options": [
+                "4/10",
+                "4/9",
+                "9/4",
+                "5/9"
+            ],
+            "optionsEn": [
+                "4/10",
+                "4/9",
+                "9/4",
+                "5/9"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4/9",
+            "explanationEn": "Correct answer: 4/9",
+            "learningOutcome": "Likelihood of an Event Occurring: practice (probability)"
+        }
+    ]
 }

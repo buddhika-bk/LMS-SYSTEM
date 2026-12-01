@@ -1,241 +1,766 @@
 {
- "number": 27,
- "part": 3,
- "title": "පරිමාණ රූප",
- "titleEn": "Scale Diagrams",
- "outcomes": [
-  "දිගංශ (bearing) හඳුනා ගැනීම",
-  "දිගංශ හා දුර දී ඇති විට තිරස් තලයක පිහිටීම් පරිමාණ රූපයකින් ඇඳ නොදන්නා රාශි සෙවීම"
- ],
- "outcomesEn": [
-  "Identify bearings",
-  "Draw scale diagrams of locations using bearings and distances and find unknown quantities"
- ],
- "questions": [
-  {
-   "key": "g9-ch27-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "දිගංශයක් මනින්නේ කුමන දිශාවේ සිට කුමන අතටද?",
-   "promptEn": "A bearing is measured from which direction, and which way?",
-   "options": [
-    "උතුරේ සිට දක්ෂිණාවර්තව",
-    "උතුරේ සිට වාමාවර්තව",
-    "නැගෙනහිරේ සිට දක්ෂිණාවර්තව",
-    "දකුණේ සිට වාමාවර්තව"
-   ],
-   "optionsEn": [
-    "From north, clockwise",
-    "From north, anticlockwise",
-    "From east, clockwise",
-    "From south, anticlockwise"
-   ],
-   "correct": 0,
-   "explanation": "දිගංශය උතුරේ සිට දක්ෂිණාවර්තව අංක 3 කින් දක්වයි (උදා: 045°).",
-   "explanationEn": "A bearing is measured clockwise from north, written with 3 digits (e.g. 045°).",
-   "learningOutcome": "Identify bearings"
-  },
-  {
-   "key": "g9-ch27-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "නැගෙනහිර දිශාවේ දිගංශය අංශක කීයද?",
-   "promptEn": "What is the bearing of due east, in degrees?",
-   "answer": "90",
-   "explanation": "උතුරේ සිට දක්ෂිණාවර්තව 90° → 090°.",
-   "explanationEn": "90° clockwise from north: 090°.",
-   "learningOutcome": "Identify bearings"
-  },
-  {
-   "key": "g9-ch27-q03",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "දකුණ දිශාවේ දිගංශය අංශක කීයද?",
-   "promptEn": "What is the bearing of due south, in degrees?",
-   "answer": "180",
-   "explanation": "180°.",
-   "explanationEn": "180°.",
-   "learningOutcome": "Identify bearings"
-  },
-  {
-   "key": "g9-ch27-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "බටහිර දිශාවේ දිගංශය අංශක කීයද?",
-   "promptEn": "What is the bearing of due west, in degrees?",
-   "answer": "270",
-   "explanation": "270°.",
-   "explanationEn": "270°.",
-   "learningOutcome": "Identify bearings"
-  },
-  {
-   "key": "g9-ch27-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "නිරිත (දකුණු-බටහිර) දිශාවේ දිගංශය අංශක කීයද?",
-   "promptEn": "What is the bearing of south-west, in degrees?",
-   "answer": "225",
-   "explanation": "180 + 45 = 225°.",
-   "explanationEn": "180 + 45 = 225°.",
-   "learningOutcome": "Identify bearings"
-  },
-  {
-   "key": "g9-ch27-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "A සිට B හි දිගංශය 060° නම් B සිට A හි දිගංශය අංශක කීයද?",
-   "promptEn": "The bearing of B from A is 060°. What is the bearing of A from B, in degrees?",
-   "answer": "240",
-   "explanation": "ප්‍රතිදිගංශය = 060 + 180 = 240°.",
-   "explanationEn": "The back bearing is 060 + 180 = 240°.",
-   "learningOutcome": "Identify bearings"
-  },
-  {
-   "key": "g9-ch27-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "A සිට B හි දිගංශය 300° නම් B සිට A හි දිගංශය අංශක කීයද?",
-   "promptEn": "The bearing of B from A is 300°. What is the bearing of A from B, in degrees?",
-   "answer": "120",
-   "explanation": "300 − 180 = 120°.",
-   "explanationEn": "300 − 180 = 120°.",
-   "learningOutcome": "Identify bearings"
-  },
-  {
-   "key": "g9-ch27-q08",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "045° දිගංශය අට දිශා අතරින් කුමකට සමානද?",
-   "promptEn": "Which of the eight directions has bearing 045°?",
-   "options": [
-    "ඊසාන",
-    "ගිනිකොන",
-    "වයඹ",
-    "නිරිත"
-   ],
-   "optionsEn": [
-    "North-east",
-    "South-east",
-    "North-west",
-    "South-west"
-   ],
-   "correct": 0,
-   "explanation": "උතුරේ සිට 45° දක්ෂිණාවර්තව = ඊසාන.",
-   "explanationEn": "45° clockwise from north is north-east.",
-   "learningOutcome": "Identify bearings"
-  },
-  {
-   "key": "g9-ch27-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පරිමාණය 1 cm : 2 km නම් 7 km දුරක් රූපයේ කීයකින් දැක්වේද?",
-   "promptEn": "With a scale of 1 cm : 2 km, how is a distance of 7 km shown on the drawing?",
-   "options": [
-    "3.5 cm",
-    "14 cm",
-    "7 cm",
-    "9 cm"
-   ],
-   "optionsEn": [
-    "3.5 cm",
-    "14 cm",
-    "7 cm",
-    "9 cm"
-   ],
-   "correct": 0,
-   "explanation": "7 ÷ 2 = 3.5 cm.",
-   "explanationEn": "7 ÷ 2 = 3.5 cm.",
-   "learningOutcome": "Draw scale diagrams with bearings"
-  },
-  {
-   "key": "g9-ch27-q10",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "135° දිගංශය ගිනිකොන දිශාවට සමාන වේ.",
-   "promptEn": "A bearing of 135° is south-east.",
-   "correct": 0,
-   "explanation": "90 + 45 = 135° → ගිනිකොන.",
-   "explanationEn": "90 + 45 = 135°, south-east.",
-   "learningOutcome": "Identify bearings"
-  },
-  {
-   "key": "g9-ch27-q11",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "දිගංශ 45° ලෙස අංක දෙකකින් ලිවීම සම්මතයයි.",
-   "promptEn": "The standard way to write a bearing of 45° is \"45°\" with two digits.",
-   "correct": 1,
-   "explanation": "දිගංශ අංක 3 කින් ලියයි: 045°.",
-   "explanationEn": "Bearings are written with three digits: 045°.",
-   "learningOutcome": "Identify bearings"
-  },
-  {
-   "key": "g9-ch27-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "නැවක් A සිට 8 km උතුරට ද ඉන්පසු 6 km නැගෙනහිරට ද යයි. A සිට එහි දුර කීයද?",
-   "promptEn": "A ship sails 8 km north from A and then 6 km east. How far is it from A?",
-   "options": [
-    "10 km",
-    "14 km",
-    "2 km",
-    "48 km"
-   ],
-   "optionsEn": [
-    "10 km",
-    "14 km",
-    "2 km",
-    "48 km"
-   ],
-   "correct": 0,
-   "explanation": "පයිතගරස්: √(64 + 36) = 10 km.",
-   "explanationEn": "By Pythagoras: √(64 + 36) = 10 km.",
-   "learningOutcome": "Find unknown quantities using a scale diagram"
-  },
-  {
-   "key": "g9-ch27-q13",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "පරිමාණය 1 cm : 500 m ට ඇඳි රූපයක ස්ථාන දෙකක් අතර 4.4 cm වේ. සැබෑ දුර මීටර කීයද?",
-   "promptEn": "On a drawing at 1 cm : 500 m, two places are 4.4 cm apart. What is the real distance in metres?",
-   "answer": "2200",
-   "explanation": "4.4 × 500 = 2200 m.",
-   "explanationEn": "4.4 × 500 = 2200 m.",
-   "learningOutcome": "Find unknown quantities using a scale diagram"
-  },
-  {
-   "key": "g9-ch27-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "A සිට B හි දිගංශය 090° නම් A සිට B ඇත්තේ නැගෙනහිරටයි.",
-   "promptEn": "If the bearing of B from A is 090°, B is due east of A.",
-   "correct": 0,
-   "explanation": "090° = නැගෙනහිර.",
-   "explanationEn": "090° is due east.",
-   "learningOutcome": "Identify bearings"
-  },
-  {
-   "key": "g9-ch27-q15",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "දිගංශයක් සාමාන්‍යයෙන් ලියන්නේ ඉලක්කම් කීයකින්ද?",
-   "promptEn": "How many digits are normally used to write a bearing?",
-   "options": [
-    "3",
-    "2",
-    "1",
-    "4"
-   ],
-   "optionsEn": [
-    "3",
-    "2",
-    "1",
-    "4"
-   ],
-   "correct": 0,
-   "explanation": "උදා: 005°, 045°, 270°.",
-   "explanationEn": "For example 005°, 045°, 270°.",
-   "learningOutcome": "Identify bearings"
-  }
- ]
+    "number": 27,
+    "part": 3,
+    "title": "පරිමාණ රූප",
+    "titleEn": "Scale Diagrams",
+    "outcomes": [
+        "දිගංශ (bearing) හඳුනා ගැනීම",
+        "දිගංශ හා දුර දී ඇති විට තිරස් තලයක පිහිටීම් පරිමාණ රූපයකින් ඇඳ නොදන්නා රාශි සෙවීම"
+    ],
+    "outcomesEn": [
+        "Identify bearings",
+        "Draw scale diagrams of locations using bearings and distances and find unknown quantities"
+    ],
+    "questions": [
+        {
+            "key": "g9-ch27-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "දිගංශයක් මනින්නේ කුමන දිශාවේ සිට කුමන අතටද?",
+            "promptEn": "A bearing is measured from which direction, and which way?",
+            "options": [
+                "උතුරේ සිට දක්ෂිණාවර්තව",
+                "උතුරේ සිට වාමාවර්තව",
+                "නැගෙනහිරේ සිට දක්ෂිණාවර්තව",
+                "දකුණේ සිට වාමාවර්තව"
+            ],
+            "optionsEn": [
+                "From north, clockwise",
+                "From north, anticlockwise",
+                "From east, clockwise",
+                "From south, anticlockwise"
+            ],
+            "correct": 0,
+            "explanation": "දිගංශය උතුරේ සිට දක්ෂිණාවර්තව අංක 3 කින් දක්වයි (උදා: 045°).",
+            "explanationEn": "A bearing is measured clockwise from north, written with 3 digits (e.g. 045°).",
+            "learningOutcome": "Identify bearings"
+        },
+        {
+            "key": "g9-ch27-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "නැගෙනහිර දිශාවේ දිගංශය අංශක කීයද?",
+            "promptEn": "What is the bearing of due east, in degrees?",
+            "answer": "90",
+            "explanation": "උතුරේ සිට දක්ෂිණාවර්තව 90° → 090°.",
+            "explanationEn": "90° clockwise from north: 090°.",
+            "learningOutcome": "Identify bearings"
+        },
+        {
+            "key": "g9-ch27-q03",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "දකුණ දිශාවේ දිගංශය අංශක කීයද?",
+            "promptEn": "What is the bearing of due south, in degrees?",
+            "answer": "180",
+            "explanation": "180°.",
+            "explanationEn": "180°.",
+            "learningOutcome": "Identify bearings"
+        },
+        {
+            "key": "g9-ch27-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "බටහිර දිශාවේ දිගංශය අංශක කීයද?",
+            "promptEn": "What is the bearing of due west, in degrees?",
+            "answer": "270",
+            "explanation": "270°.",
+            "explanationEn": "270°.",
+            "learningOutcome": "Identify bearings"
+        },
+        {
+            "key": "g9-ch27-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "නිරිත (දකුණු-බටහිර) දිශාවේ දිගංශය අංශක කීයද?",
+            "promptEn": "What is the bearing of south-west, in degrees?",
+            "answer": "225",
+            "explanation": "180 + 45 = 225°.",
+            "explanationEn": "180 + 45 = 225°.",
+            "learningOutcome": "Identify bearings"
+        },
+        {
+            "key": "g9-ch27-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "A සිට B හි දිගංශය 060° නම් B සිට A හි දිගංශය අංශක කීයද?",
+            "promptEn": "The bearing of B from A is 060°. What is the bearing of A from B, in degrees?",
+            "answer": "240",
+            "explanation": "ප්‍රතිදිගංශය = 060 + 180 = 240°.",
+            "explanationEn": "The back bearing is 060 + 180 = 240°.",
+            "learningOutcome": "Identify bearings"
+        },
+        {
+            "key": "g9-ch27-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "A සිට B හි දිගංශය 300° නම් B සිට A හි දිගංශය අංශක කීයද?",
+            "promptEn": "The bearing of B from A is 300°. What is the bearing of A from B, in degrees?",
+            "answer": "120",
+            "explanation": "300 − 180 = 120°.",
+            "explanationEn": "300 − 180 = 120°.",
+            "learningOutcome": "Identify bearings"
+        },
+        {
+            "key": "g9-ch27-q08",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "045° දිගංශය අට දිශා අතරින් කුමකට සමානද?",
+            "promptEn": "Which of the eight directions has bearing 045°?",
+            "options": [
+                "ඊසාන",
+                "ගිනිකොන",
+                "වයඹ",
+                "නිරිත"
+            ],
+            "optionsEn": [
+                "North-east",
+                "South-east",
+                "North-west",
+                "South-west"
+            ],
+            "correct": 0,
+            "explanation": "උතුරේ සිට 45° දක්ෂිණාවර්තව = ඊසාන.",
+            "explanationEn": "45° clockwise from north is north-east.",
+            "learningOutcome": "Identify bearings"
+        },
+        {
+            "key": "g9-ch27-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 cm : 2 km නම් 7 km දුරක් රූපයේ කීයකින් දැක්වේද?",
+            "promptEn": "With a scale of 1 cm : 2 km, how is a distance of 7 km shown on the drawing?",
+            "options": [
+                "3.5 cm",
+                "14 cm",
+                "7 cm",
+                "9 cm"
+            ],
+            "optionsEn": [
+                "3.5 cm",
+                "14 cm",
+                "7 cm",
+                "9 cm"
+            ],
+            "correct": 0,
+            "explanation": "7 ÷ 2 = 3.5 cm.",
+            "explanationEn": "7 ÷ 2 = 3.5 cm.",
+            "learningOutcome": "Draw scale diagrams with bearings"
+        },
+        {
+            "key": "g9-ch27-q10",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "135° දිගංශය ගිනිකොන දිශාවට සමාන වේ.",
+            "promptEn": "A bearing of 135° is south-east.",
+            "correct": 0,
+            "explanation": "90 + 45 = 135° → ගිනිකොන.",
+            "explanationEn": "90 + 45 = 135°, south-east.",
+            "learningOutcome": "Identify bearings"
+        },
+        {
+            "key": "g9-ch27-q11",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "දිගංශ 45° ලෙස අංක දෙකකින් ලිවීම සම්මතයයි.",
+            "promptEn": "The standard way to write a bearing of 45° is \"45°\" with two digits.",
+            "correct": 1,
+            "explanation": "දිගංශ අංක 3 කින් ලියයි: 045°.",
+            "explanationEn": "Bearings are written with three digits: 045°.",
+            "learningOutcome": "Identify bearings"
+        },
+        {
+            "key": "g9-ch27-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "නැවක් A සිට 8 km උතුරට ද ඉන්පසු 6 km නැගෙනහිරට ද යයි. A සිට එහි දුර කීයද?",
+            "promptEn": "A ship sails 8 km north from A and then 6 km east. How far is it from A?",
+            "options": [
+                "10 km",
+                "14 km",
+                "2 km",
+                "48 km"
+            ],
+            "optionsEn": [
+                "10 km",
+                "14 km",
+                "2 km",
+                "48 km"
+            ],
+            "correct": 0,
+            "explanation": "පයිතගරස්: √(64 + 36) = 10 km.",
+            "explanationEn": "By Pythagoras: √(64 + 36) = 10 km.",
+            "learningOutcome": "Find unknown quantities using a scale diagram"
+        },
+        {
+            "key": "g9-ch27-q13",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 cm : 500 m ට ඇඳි රූපයක ස්ථාන දෙකක් අතර 4.4 cm වේ. සැබෑ දුර මීටර කීයද?",
+            "promptEn": "On a drawing at 1 cm : 500 m, two places are 4.4 cm apart. What is the real distance in metres?",
+            "answer": "2200",
+            "explanation": "4.4 × 500 = 2200 m.",
+            "explanationEn": "4.4 × 500 = 2200 m.",
+            "learningOutcome": "Find unknown quantities using a scale diagram"
+        },
+        {
+            "key": "g9-ch27-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "A සිට B හි දිගංශය 090° නම් A සිට B ඇත්තේ නැගෙනහිරටයි.",
+            "promptEn": "If the bearing of B from A is 090°, B is due east of A.",
+            "correct": 0,
+            "explanation": "090° = නැගෙනහිර.",
+            "explanationEn": "090° is due east.",
+            "learningOutcome": "Identify bearings"
+        },
+        {
+            "key": "g9-ch27-q15",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "දිගංශයක් සාමාන්‍යයෙන් ලියන්නේ ඉලක්කම් කීයකින්ද?",
+            "promptEn": "How many digits are normally used to write a bearing?",
+            "options": [
+                "3",
+                "2",
+                "1",
+                "4"
+            ],
+            "optionsEn": [
+                "3",
+                "2",
+                "1",
+                "4"
+            ],
+            "correct": 0,
+            "explanation": "උදා: 005°, 045°, 270°.",
+            "explanationEn": "For example 005°, 045°, 270°.",
+            "learningOutcome": "Identify bearings"
+        },
+        {
+            "key": "g9-ch27-g001",
+            "generated": true,
+            "topic": "scale",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 : 1000. 6 cm = ? m",
+            "promptEn": "Scale 1 : 1000. 6 cm on the drawing = ? m",
+            "options": [
+                "60 m",
+                "70 m",
+                "58 m",
+                "61 m"
+            ],
+            "optionsEn": [
+                "60 m",
+                "70 m",
+                "58 m",
+                "61 m"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 60 m",
+            "explanationEn": "Correct answer: 60 m",
+            "learningOutcome": "Scale Diagrams: practice (scale)"
+        },
+        {
+            "key": "g9-ch27-g002",
+            "generated": true,
+            "topic": "scale",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 : 500. 8 cm = ? m",
+            "promptEn": "Scale 1 : 500. 8 cm on the drawing = ? m",
+            "options": [
+                "38 m",
+                "40 m",
+                "41 m",
+                "50 m"
+            ],
+            "optionsEn": [
+                "38 m",
+                "40 m",
+                "41 m",
+                "50 m"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 40 m",
+            "explanationEn": "Correct answer: 40 m",
+            "learningOutcome": "Scale Diagrams: practice (scale)"
+        },
+        {
+            "key": "g9-ch27-g003",
+            "generated": true,
+            "topic": "scale",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 : 200. 8 cm = ? m",
+            "promptEn": "Scale 1 : 200. 8 cm on the drawing = ? m",
+            "options": [
+                "17 m",
+                "14 m",
+                "19 m",
+                "16 m"
+            ],
+            "optionsEn": [
+                "17 m",
+                "14 m",
+                "19 m",
+                "16 m"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 16 m",
+            "explanationEn": "Correct answer: 16 m",
+            "learningOutcome": "Scale Diagrams: practice (scale)"
+        },
+        {
+            "key": "g9-ch27-g004",
+            "generated": true,
+            "topic": "scale",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 : 200. 5 cm = ? m",
+            "promptEn": "Scale 1 : 200. 5 cm on the drawing = ? m",
+            "options": [
+                "13 m",
+                "11 m",
+                "10 m",
+                "8 m"
+            ],
+            "optionsEn": [
+                "13 m",
+                "11 m",
+                "10 m",
+                "8 m"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10 m",
+            "explanationEn": "Correct answer: 10 m",
+            "learningOutcome": "Scale Diagrams: practice (scale)"
+        },
+        {
+            "key": "g9-ch27-g005",
+            "generated": true,
+            "topic": "scale",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 : 100. 8 cm = ? m",
+            "promptEn": "Scale 1 : 100. 8 cm on the drawing = ? m",
+            "options": [
+                "11 m",
+                "9 m",
+                "8 m",
+                "6 m"
+            ],
+            "optionsEn": [
+                "11 m",
+                "9 m",
+                "8 m",
+                "6 m"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8 m",
+            "explanationEn": "Correct answer: 8 m",
+            "learningOutcome": "Scale Diagrams: practice (scale)"
+        },
+        {
+            "key": "g9-ch27-g006",
+            "generated": true,
+            "topic": "scale",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 : 500. 7 cm = ? m",
+            "promptEn": "Scale 1 : 500. 7 cm on the drawing = ? m",
+            "options": [
+                "33 m",
+                "45 m",
+                "35 m",
+                "36 m"
+            ],
+            "optionsEn": [
+                "33 m",
+                "45 m",
+                "35 m",
+                "36 m"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 35 m",
+            "explanationEn": "Correct answer: 35 m",
+            "learningOutcome": "Scale Diagrams: practice (scale)"
+        },
+        {
+            "key": "g9-ch27-g007",
+            "generated": true,
+            "topic": "scale",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 : 500. 6 cm = ? m",
+            "promptEn": "Scale 1 : 500. 6 cm on the drawing = ? m",
+            "options": [
+                "30 m",
+                "31 m",
+                "40 m",
+                "28 m"
+            ],
+            "optionsEn": [
+                "30 m",
+                "31 m",
+                "40 m",
+                "28 m"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 30 m",
+            "explanationEn": "Correct answer: 30 m",
+            "learningOutcome": "Scale Diagrams: practice (scale)"
+        },
+        {
+            "key": "g9-ch27-g008",
+            "generated": true,
+            "topic": "scale",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 : 500. 4 cm = ? m",
+            "promptEn": "Scale 1 : 500. 4 cm on the drawing = ? m",
+            "options": [
+                "30 m",
+                "20 m",
+                "21 m",
+                "18 m"
+            ],
+            "optionsEn": [
+                "30 m",
+                "20 m",
+                "21 m",
+                "18 m"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 20 m",
+            "explanationEn": "Correct answer: 20 m",
+            "learningOutcome": "Scale Diagrams: practice (scale)"
+        },
+        {
+            "key": "g9-ch27-g009",
+            "generated": true,
+            "topic": "scale",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 : 500. 9 cm = ? m",
+            "promptEn": "Scale 1 : 500. 9 cm on the drawing = ? m",
+            "options": [
+                "45 m",
+                "55 m",
+                "43 m",
+                "46 m"
+            ],
+            "optionsEn": [
+                "45 m",
+                "55 m",
+                "43 m",
+                "46 m"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 45 m",
+            "explanationEn": "Correct answer: 45 m",
+            "learningOutcome": "Scale Diagrams: practice (scale)"
+        },
+        {
+            "key": "g9-ch27-g010",
+            "generated": true,
+            "topic": "scale",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 : 200. 3 cm = ? m",
+            "promptEn": "Scale 1 : 200. 3 cm on the drawing = ? m",
+            "options": [
+                "7 m",
+                "4 m",
+                "6 m",
+                "9 m"
+            ],
+            "optionsEn": [
+                "7 m",
+                "4 m",
+                "6 m",
+                "9 m"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6 m",
+            "explanationEn": "Correct answer: 6 m",
+            "learningOutcome": "Scale Diagrams: practice (scale)"
+        },
+        {
+            "key": "g9-ch27-g011",
+            "generated": true,
+            "topic": "scale",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 : 100. 9 cm = ? m",
+            "promptEn": "Scale 1 : 100. 9 cm on the drawing = ? m",
+            "options": [
+                "12 m",
+                "9 m",
+                "10 m",
+                "7 m"
+            ],
+            "optionsEn": [
+                "12 m",
+                "9 m",
+                "10 m",
+                "7 m"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 9 m",
+            "explanationEn": "Correct answer: 9 m",
+            "learningOutcome": "Scale Diagrams: practice (scale)"
+        },
+        {
+            "key": "g9-ch27-g012",
+            "generated": true,
+            "topic": "scale",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 : 500. 3 cm = ? m",
+            "promptEn": "Scale 1 : 500. 3 cm on the drawing = ? m",
+            "options": [
+                "18 m",
+                "13 m",
+                "16 m",
+                "15 m"
+            ],
+            "optionsEn": [
+                "18 m",
+                "13 m",
+                "16 m",
+                "15 m"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 15 m",
+            "explanationEn": "Correct answer: 15 m",
+            "learningOutcome": "Scale Diagrams: practice (scale)"
+        },
+        {
+            "key": "g9-ch27-g013",
+            "generated": true,
+            "topic": "scale",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 : 200. 6 cm = ? m",
+            "promptEn": "Scale 1 : 200. 6 cm on the drawing = ? m",
+            "options": [
+                "15 m",
+                "12 m",
+                "13 m",
+                "10 m"
+            ],
+            "optionsEn": [
+                "15 m",
+                "12 m",
+                "13 m",
+                "10 m"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 12 m",
+            "explanationEn": "Correct answer: 12 m",
+            "learningOutcome": "Scale Diagrams: practice (scale)"
+        },
+        {
+            "key": "g9-ch27-g014",
+            "generated": true,
+            "topic": "scale",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 : 200. 2 cm = ? m",
+            "promptEn": "Scale 1 : 200. 2 cm on the drawing = ? m",
+            "options": [
+                "5 m",
+                "2 m",
+                "4 m",
+                "7 m"
+            ],
+            "optionsEn": [
+                "5 m",
+                "2 m",
+                "4 m",
+                "7 m"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4 m",
+            "explanationEn": "Correct answer: 4 m",
+            "learningOutcome": "Scale Diagrams: practice (scale)"
+        },
+        {
+            "key": "g9-ch27-g015",
+            "generated": true,
+            "topic": "scale",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 : 100. 4 cm = ? m",
+            "promptEn": "Scale 1 : 100. 4 cm on the drawing = ? m",
+            "options": [
+                "2 m",
+                "4 m",
+                "5 m",
+                "7 m"
+            ],
+            "optionsEn": [
+                "2 m",
+                "4 m",
+                "5 m",
+                "7 m"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4 m",
+            "explanationEn": "Correct answer: 4 m",
+            "learningOutcome": "Scale Diagrams: practice (scale)"
+        },
+        {
+            "key": "g9-ch27-g016",
+            "generated": true,
+            "topic": "scale",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 : 500. 5 cm = ? m",
+            "promptEn": "Scale 1 : 500. 5 cm on the drawing = ? m",
+            "options": [
+                "25 m",
+                "23 m",
+                "26 m",
+                "35 m"
+            ],
+            "optionsEn": [
+                "25 m",
+                "23 m",
+                "26 m",
+                "35 m"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 25 m",
+            "explanationEn": "Correct answer: 25 m",
+            "learningOutcome": "Scale Diagrams: practice (scale)"
+        },
+        {
+            "key": "g9-ch27-g017",
+            "generated": true,
+            "topic": "scale",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 : 200. 4 cm = ? m",
+            "promptEn": "Scale 1 : 200. 4 cm on the drawing = ? m",
+            "options": [
+                "6 m",
+                "9 m",
+                "8 m",
+                "11 m"
+            ],
+            "optionsEn": [
+                "6 m",
+                "9 m",
+                "8 m",
+                "11 m"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8 m",
+            "explanationEn": "Correct answer: 8 m",
+            "learningOutcome": "Scale Diagrams: practice (scale)"
+        },
+        {
+            "key": "g9-ch27-g018",
+            "generated": true,
+            "topic": "scale",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 : 1000. 8 cm = ? m",
+            "promptEn": "Scale 1 : 1000. 8 cm on the drawing = ? m",
+            "options": [
+                "78 m",
+                "90 m",
+                "81 m",
+                "80 m"
+            ],
+            "optionsEn": [
+                "78 m",
+                "90 m",
+                "81 m",
+                "80 m"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 80 m",
+            "explanationEn": "Correct answer: 80 m",
+            "learningOutcome": "Scale Diagrams: practice (scale)"
+        },
+        {
+            "key": "g9-ch27-g019",
+            "generated": true,
+            "topic": "scale",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 : 1000. 7 cm = ? m",
+            "promptEn": "Scale 1 : 1000. 7 cm on the drawing = ? m",
+            "options": [
+                "71 m",
+                "70 m",
+                "80 m",
+                "68 m"
+            ],
+            "optionsEn": [
+                "71 m",
+                "70 m",
+                "80 m",
+                "68 m"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 70 m",
+            "explanationEn": "Correct answer: 70 m",
+            "learningOutcome": "Scale Diagrams: practice (scale)"
+        },
+        {
+            "key": "g9-ch27-g020",
+            "generated": true,
+            "topic": "scale",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 : 1000. 4 cm = ? m",
+            "promptEn": "Scale 1 : 1000. 4 cm on the drawing = ? m",
+            "options": [
+                "38 m",
+                "41 m",
+                "50 m",
+                "40 m"
+            ],
+            "optionsEn": [
+                "38 m",
+                "41 m",
+                "50 m",
+                "40 m"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 40 m",
+            "explanationEn": "Correct answer: 40 m",
+            "learningOutcome": "Scale Diagrams: practice (scale)"
+        },
+        {
+            "key": "g9-ch27-g021",
+            "generated": true,
+            "topic": "scale",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිමාණය 1 : 200. 9 cm = ? m",
+            "promptEn": "Scale 1 : 200. 9 cm on the drawing = ? m",
+            "options": [
+                "19 m",
+                "16 m",
+                "21 m",
+                "18 m"
+            ],
+            "optionsEn": [
+                "19 m",
+                "16 m",
+                "21 m",
+                "18 m"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 18 m",
+            "explanationEn": "Correct answer: 18 m",
+            "learningOutcome": "Scale Diagrams: practice (scale)"
+        }
+    ]
 }

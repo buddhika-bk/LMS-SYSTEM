@@ -48,6 +48,7 @@ class WorkspaceController
             'topics' => $student || $teacher ? $access->topics()->orderBy('id')->get()->map(function ($topic) use ($topicProgress) {
                 return [
                     'id' => $topic->id, 'title' => $topic->title, 'subtitle' => $topic->subtitle, 'grade' => $topic->grade,
+                    'titleEn' => $topic->title_en ?? null, 'chapterNumber' => $topic->chapter_number === null ? null : (int) $topic->chapter_number,
                     'description' => $topic->description, 'slug' => $topic->slug, 'chapter' => $topic->chapter,
                     'page' => $topic->page, 'reading' => $topic->reading, 'example' => $topic->example,
                     'minutes' => $topic->minutes,

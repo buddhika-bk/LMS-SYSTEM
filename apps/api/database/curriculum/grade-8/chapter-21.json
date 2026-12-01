@@ -1,243 +1,1068 @@
 {
- "number": 21,
- "part": 2,
- "title": "කාලය",
- "titleEn": "Time",
- "outcomes": [
-  "පෘථිවියේ විවිධ ස්ථානවල එකම මොහොතේ වේලාව වෙනස් වීමට හේතුව අවබෝධ කර ගැනීම",
-  "කාල කලාප භාවිතයෙන් ස්ථානයක සම්මත වේලාව ගණනය කිරීම",
-  "ජාත්‍යන්තර දින රේඛාව හා එය හරහා දිනය වෙනස් වීම හඳුනා ගැනීම"
- ],
- "outcomesEn": [
-  "Understand why the time differs at two places on earth at the same instant",
-  "Calculate the standard time at a location using time zones",
-  "Identify the International Date Line and the change of date across it"
- ],
- "questions": [
-  {
-   "key": "g8-ch21-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "පෘථිවිය තම අක්ෂය වටා එක් වරක් භ්‍රමණය වීමට පැය කීයක් ගනීද?",
-   "promptEn": "How many hours does the earth take to rotate once on its axis?",
-   "answer": "24",
-   "explanation": "පෘථිවිය පැය 24 කින් 360° ක් භ්‍රමණය වේ.",
-   "explanationEn": "The earth turns 360° in 24 hours.",
-   "learningOutcome": "Understand differences in time"
-  },
-  {
-   "key": "g8-ch21-q02",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "පෘථිවිය පැයකට අංශක කීයක් භ්‍රමණය වේද?",
-   "promptEn": "Through how many degrees does the earth rotate in one hour?",
-   "answer": "15",
-   "explanation": "360° ÷ 24 = 15°.",
-   "explanationEn": "360° ÷ 24 = 15°.",
-   "learningOutcome": "Understand time zones"
-  },
-  {
-   "key": "g8-ch21-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "දේශාංශ 1° ක වෙනසකට අනුරූප කාල වෙනස මිනිත්තු කීයද?",
-   "promptEn": "How many minutes of time difference correspond to 1° of longitude?",
-   "answer": "4",
-   "explanation": "15° = මිනිත්තු 60. 1° = මිනිත්තු 4.",
-   "explanationEn": "15° = 60 minutes, so 1° = 4 minutes.",
-   "learningOutcome": "Understand time zones"
-  },
-  {
-   "key": "g8-ch21-q04",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පෘථිවිය බටහිර සිට නැගෙනහිරට භ්‍රමණය වන නිසා හිරු මුලින්ම උදා වන්නේ කුමන දිශාවේ රටවලටද?",
-   "promptEn": "Since the earth rotates from west to east, in which direction's countries does the sun rise first?",
-   "options": [
-    "නැගෙනහිර",
-    "බටහිර",
-    "උතුර",
-    "දකුණ"
-   ],
-   "optionsEn": [
-    "East",
-    "West",
-    "North",
-    "South"
-   ],
-   "correct": 0,
-   "explanation": "නැගෙනහිරින් ඇති ස්ථාන මුලින්ම හිරු දකී. එබැවින් ඒවායේ වේලාව ඉදිරියෙන් ඇත.",
-   "explanationEn": "Places further east see the sun first, so their clocks are ahead.",
-   "learningOutcome": "Understand differences in time"
-  },
-  {
-   "key": "g8-ch21-q05",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ශ්‍රී ලංකාවේ සම්මත වේලාව ග්‍රිනිච් මධ්‍යම වේලාවට (GMT) වඩා කොපමණ ඉදිරියෙන්ද?",
-   "promptEn": "How far ahead of Greenwich Mean Time (GMT) is Sri Lanka's standard time?",
-   "options": [
-    "පැය 5 මිනිත්තු 30",
-    "පැය 5",
-    "පැය 6",
-    "පැය 4 මිනිත්තු 30"
-   ],
-   "optionsEn": [
-    "5 hours 30 minutes",
-    "5 hours",
-    "6 hours",
-    "4 hours 30 minutes"
-   ],
-   "correct": 0,
-   "explanation": "ශ්‍රී ලංකාව GMT + 5:30 කාල කලාපයේ ඇත.",
-   "explanationEn": "Sri Lanka is in the GMT + 5:30 time zone.",
-   "learningOutcome": "Calculate standard time using time zones"
-  },
-  {
-   "key": "g8-ch21-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ලන්ඩනයේ (GMT) වේලාව 06:00 වන විට ශ්‍රී ලංකාවේ (GMT + 5:30) වේලාව පැයවලින් කීයද? (උදා: 11:30 → 11.5)",
-   "promptEn": "When it is 06:00 in London (GMT), what time is it in Sri Lanka (GMT + 5:30)? Give hours as a decimal (e.g. 11:30 → 11.5).",
-   "answer": "11.5",
-   "explanation": "06:00 + 5:30 = 11:30 = 11.5 පැය.",
-   "explanationEn": "06:00 + 5:30 = 11:30, that is 11.5 hours.",
-   "learningOutcome": "Calculate standard time using time zones"
-  },
-  {
-   "key": "g8-ch21-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "GMT + 3 කාල කලාපයේ ස්ථානයක වේලාව 14:00 නම්, GMT + 8 කාල කලාපයේ ස්ථානයක වේලාව පැයවලින් කීයද?",
-   "promptEn": "It is 14:00 in a place at GMT + 3. What hour is it in a place at GMT + 8?",
-   "answer": "19",
-   "explanation": "වෙනස පැය 5 යි. 14 + 5 = 19:00.",
-   "explanationEn": "The difference is 5 hours: 14 + 5 = 19:00.",
-   "learningOutcome": "Calculate standard time using time zones"
-  },
-  {
-   "key": "g8-ch21-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "GMT + 5:30 (ශ්‍රී ලංකාව) වේලාව 20:00 නම් GMT වේලාව පැයවලින් කීයද? (දශමයක් ලෙස)",
-   "promptEn": "It is 20:00 in Sri Lanka (GMT + 5:30). What is the GMT time in hours, as a decimal?",
-   "answer": "14.5",
-   "explanation": "20:00 − 5:30 = 14:30 = 14.5.",
-   "explanationEn": "20:00 − 5:30 = 14:30 = 14.5.",
-   "learningOutcome": "Calculate standard time using time zones"
-  },
-  {
-   "key": "g8-ch21-q09",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "එක් කාල කලාපයක් දේශාංශ 15° කින් වට වේ.",
-   "promptEn": "One time zone is bounded by lines of longitude 15° apart.",
-   "correct": 0,
-   "explanation": "පැයකට 15° නිසා කාල කලාපයක පළල 15° කි.",
-   "explanationEn": "The earth turns 15° per hour, so a time zone is 15° wide.",
-   "learningOutcome": "Understand time zones"
-  },
-  {
-   "key": "g8-ch21-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "ස්ථානයක් බටහිරට යන විට එහි වේලාව ඉදිරියට යයි.",
-   "promptEn": "As you go west, the local time gets later.",
-   "correct": 1,
-   "explanation": "බටහිරට යන විට වේලාව පසුපසට (කලින්) යයි. නැගෙනහිරට යන විට ඉදිරියට යයි.",
-   "explanationEn": "Going west the time gets earlier; going east it gets later.",
-   "learningOutcome": "Understand differences in time"
-  },
-  {
-   "key": "g8-ch21-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ජාත්‍යන්තර දින රේඛාව පිහිටා ඇත්තේ ආසන්න වශයෙන් කුමන දේශාංශය දිගේද?",
-   "promptEn": "Along which line of longitude does the International Date Line roughly run?",
-   "options": [
-    "180°",
-    "0°",
-    "90°",
-    "45°"
-   ],
-   "optionsEn": [
-    "180°",
-    "0°",
-    "90°",
-    "45°"
-   ],
-   "correct": 0,
-   "explanation": "දින රේඛාව 180° දේශාංශය ආසන්නයේ පිහිටයි. 0° ග්‍රිනිච් ප්‍රධාන මධ්‍යාහ්න රේඛාවයි.",
-   "explanationEn": "The Date Line is near 180°; 0° is the Greenwich prime meridian.",
-   "learningOutcome": "Identify the International Date Line"
-  },
-  {
-   "key": "g8-ch21-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "ජාත්‍යන්තර දින රේඛාව බටහිර සිට නැගෙනහිරට (ආසියාව සිට ඇමරිකාව දෙසට) තරණය කළ විට දිනයට කුමක් සිදු වේද?",
-   "promptEn": "Crossing the International Date Line from west to east (Asia towards America), what happens to the date?",
-   "options": [
-    "දිනයක් අඩු වේ (පසුපසට යයි)",
-    "දිනයක් වැඩි වේ",
-    "වෙනසක් නැත",
-    "පැයක් පමණක් වෙනස් වේ"
-   ],
-   "optionsEn": [
-    "The date goes back one day",
-    "The date goes forward one day",
-    "No change",
-    "Only one hour changes"
-   ],
-   "correct": 0,
-   "explanation": "බටහිර සිට නැගෙනහිරට තරණය කළ විට දිනය එක් දිනයකින් පසුපසට යයි.",
-   "explanationEn": "Crossing west to east, the date goes back by one day.",
-   "learningOutcome": "Identify the change of date across the Date Line"
-  },
-  {
-   "key": "g8-ch21-q13",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "ජාත්‍යන්තර දින රේඛාව නැගෙනහිර සිට බටහිරට තරණය කළ විට දිනයක් ඉදිරියට යයි.",
-   "promptEn": "Crossing the International Date Line from east to west moves the date forward one day.",
-   "correct": 0,
-   "explanation": "නැගෙනහිර සිට බටහිරට තරණය කළ විට දිනයට දිනයක් එකතු වේ.",
-   "explanationEn": "Crossing east to west adds a day.",
-   "learningOutcome": "Identify the change of date across the Date Line"
-  },
-  {
-   "key": "g8-ch21-q14",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "දේශාංශ 30° කින් වෙන් වූ ස්ථාන දෙකක් අතර කාල වෙනස පැය කීයද?",
-   "promptEn": "How many hours of time difference are there between two places 30° of longitude apart?",
-   "answer": "2",
-   "explanation": "30 ÷ 15 = 2.",
-   "explanationEn": "30 ÷ 15 = 2.",
-   "learningOutcome": "Understand time zones"
-  },
-  {
-   "key": "g8-ch21-q15",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "ග්‍රිනිච් මධ්‍යම වේලාව (GMT) මනින්නේ කුමන දේශාංශය ඇසුරෙන්ද?",
-   "promptEn": "Greenwich Mean Time (GMT) is based on which line of longitude?",
-   "options": [
-    "0° (ප්‍රධාන මධ්‍යාහ්න රේඛාව)",
-    "180°",
-    "90° නැගෙනහිර",
-    "90° බටහිර"
-   ],
-   "optionsEn": [
-    "0° (the prime meridian)",
-    "180°",
-    "90° East",
-    "90° West"
-   ],
-   "correct": 0,
-   "explanation": "ග්‍රිනිච් හරහා යන 0° දේශාංශය ප්‍රධාන මධ්‍යාහ්න රේඛාවයි.",
-   "explanationEn": "The 0° line through Greenwich is the prime meridian.",
-   "learningOutcome": "Understand time zones"
-  }
- ]
+    "number": 21,
+    "part": 2,
+    "title": "කාලය",
+    "titleEn": "Time",
+    "outcomes": [
+        "පෘථිවියේ විවිධ ස්ථානවල එකම මොහොතේ වේලාව වෙනස් වීමට හේතුව අවබෝධ කර ගැනීම",
+        "කාල කලාප භාවිතයෙන් ස්ථානයක සම්මත වේලාව ගණනය කිරීම",
+        "ජාත්‍යන්තර දින රේඛාව හා එය හරහා දිනය වෙනස් වීම හඳුනා ගැනීම"
+    ],
+    "outcomesEn": [
+        "Understand why the time differs at two places on earth at the same instant",
+        "Calculate the standard time at a location using time zones",
+        "Identify the International Date Line and the change of date across it"
+    ],
+    "questions": [
+        {
+            "key": "g8-ch21-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "පෘථිවිය තම අක්ෂය වටා එක් වරක් භ්‍රමණය වීමට පැය කීයක් ගනීද?",
+            "promptEn": "How many hours does the earth take to rotate once on its axis?",
+            "answer": "24",
+            "explanation": "පෘථිවිය පැය 24 කින් 360° ක් භ්‍රමණය වේ.",
+            "explanationEn": "The earth turns 360° in 24 hours.",
+            "learningOutcome": "Understand differences in time"
+        },
+        {
+            "key": "g8-ch21-q02",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "පෘථිවිය පැයකට අංශක කීයක් භ්‍රමණය වේද?",
+            "promptEn": "Through how many degrees does the earth rotate in one hour?",
+            "answer": "15",
+            "explanation": "360° ÷ 24 = 15°.",
+            "explanationEn": "360° ÷ 24 = 15°.",
+            "learningOutcome": "Understand time zones"
+        },
+        {
+            "key": "g8-ch21-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "දේශාංශ 1° ක වෙනසකට අනුරූප කාල වෙනස මිනිත්තු කීයද?",
+            "promptEn": "How many minutes of time difference correspond to 1° of longitude?",
+            "answer": "4",
+            "explanation": "15° = මිනිත්තු 60. 1° = මිනිත්තු 4.",
+            "explanationEn": "15° = 60 minutes, so 1° = 4 minutes.",
+            "learningOutcome": "Understand time zones"
+        },
+        {
+            "key": "g8-ch21-q04",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පෘථිවිය බටහිර සිට නැගෙනහිරට භ්‍රමණය වන නිසා හිරු මුලින්ම උදා වන්නේ කුමන දිශාවේ රටවලටද?",
+            "promptEn": "Since the earth rotates from west to east, in which direction's countries does the sun rise first?",
+            "options": [
+                "නැගෙනහිර",
+                "බටහිර",
+                "උතුර",
+                "දකුණ"
+            ],
+            "optionsEn": [
+                "East",
+                "West",
+                "North",
+                "South"
+            ],
+            "correct": 0,
+            "explanation": "නැගෙනහිරින් ඇති ස්ථාන මුලින්ම හිරු දකී. එබැවින් ඒවායේ වේලාව ඉදිරියෙන් ඇත.",
+            "explanationEn": "Places further east see the sun first, so their clocks are ahead.",
+            "learningOutcome": "Understand differences in time"
+        },
+        {
+            "key": "g8-ch21-q05",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ශ්‍රී ලංකාවේ සම්මත වේලාව ග්‍රිනිච් මධ්‍යම වේලාවට (GMT) වඩා කොපමණ ඉදිරියෙන්ද?",
+            "promptEn": "How far ahead of Greenwich Mean Time (GMT) is Sri Lanka's standard time?",
+            "options": [
+                "පැය 5 මිනිත්තු 30",
+                "පැය 5",
+                "පැය 6",
+                "පැය 4 මිනිත්තු 30"
+            ],
+            "optionsEn": [
+                "5 hours 30 minutes",
+                "5 hours",
+                "6 hours",
+                "4 hours 30 minutes"
+            ],
+            "correct": 0,
+            "explanation": "ශ්‍රී ලංකාව GMT + 5:30 කාල කලාපයේ ඇත.",
+            "explanationEn": "Sri Lanka is in the GMT + 5:30 time zone.",
+            "learningOutcome": "Calculate standard time using time zones"
+        },
+        {
+            "key": "g8-ch21-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ලන්ඩනයේ (GMT) වේලාව 06:00 වන විට ශ්‍රී ලංකාවේ (GMT + 5:30) වේලාව පැයවලින් කීයද? (උදා: 11:30 → 11.5)",
+            "promptEn": "When it is 06:00 in London (GMT), what time is it in Sri Lanka (GMT + 5:30)? Give hours as a decimal (e.g. 11:30 → 11.5).",
+            "answer": "11.5",
+            "explanation": "06:00 + 5:30 = 11:30 = 11.5 පැය.",
+            "explanationEn": "06:00 + 5:30 = 11:30, that is 11.5 hours.",
+            "learningOutcome": "Calculate standard time using time zones"
+        },
+        {
+            "key": "g8-ch21-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "GMT + 3 කාල කලාපයේ ස්ථානයක වේලාව 14:00 නම්, GMT + 8 කාල කලාපයේ ස්ථානයක වේලාව පැයවලින් කීයද?",
+            "promptEn": "It is 14:00 in a place at GMT + 3. What hour is it in a place at GMT + 8?",
+            "answer": "19",
+            "explanation": "වෙනස පැය 5 යි. 14 + 5 = 19:00.",
+            "explanationEn": "The difference is 5 hours: 14 + 5 = 19:00.",
+            "learningOutcome": "Calculate standard time using time zones"
+        },
+        {
+            "key": "g8-ch21-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "GMT + 5:30 (ශ්‍රී ලංකාව) වේලාව 20:00 නම් GMT වේලාව පැයවලින් කීයද? (දශමයක් ලෙස)",
+            "promptEn": "It is 20:00 in Sri Lanka (GMT + 5:30). What is the GMT time in hours, as a decimal?",
+            "answer": "14.5",
+            "explanation": "20:00 − 5:30 = 14:30 = 14.5.",
+            "explanationEn": "20:00 − 5:30 = 14:30 = 14.5.",
+            "learningOutcome": "Calculate standard time using time zones"
+        },
+        {
+            "key": "g8-ch21-q09",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "එක් කාල කලාපයක් දේශාංශ 15° කින් වට වේ.",
+            "promptEn": "One time zone is bounded by lines of longitude 15° apart.",
+            "correct": 0,
+            "explanation": "පැයකට 15° නිසා කාල කලාපයක පළල 15° කි.",
+            "explanationEn": "The earth turns 15° per hour, so a time zone is 15° wide.",
+            "learningOutcome": "Understand time zones"
+        },
+        {
+            "key": "g8-ch21-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "ස්ථානයක් බටහිරට යන විට එහි වේලාව ඉදිරියට යයි.",
+            "promptEn": "As you go west, the local time gets later.",
+            "correct": 1,
+            "explanation": "බටහිරට යන විට වේලාව පසුපසට (කලින්) යයි. නැගෙනහිරට යන විට ඉදිරියට යයි.",
+            "explanationEn": "Going west the time gets earlier; going east it gets later.",
+            "learningOutcome": "Understand differences in time"
+        },
+        {
+            "key": "g8-ch21-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ජාත්‍යන්තර දින රේඛාව පිහිටා ඇත්තේ ආසන්න වශයෙන් කුමන දේශාංශය දිගේද?",
+            "promptEn": "Along which line of longitude does the International Date Line roughly run?",
+            "options": [
+                "180°",
+                "0°",
+                "90°",
+                "45°"
+            ],
+            "optionsEn": [
+                "180°",
+                "0°",
+                "90°",
+                "45°"
+            ],
+            "correct": 0,
+            "explanation": "දින රේඛාව 180° දේශාංශය ආසන්නයේ පිහිටයි. 0° ග්‍රිනිච් ප්‍රධාන මධ්‍යාහ්න රේඛාවයි.",
+            "explanationEn": "The Date Line is near 180°; 0° is the Greenwich prime meridian.",
+            "learningOutcome": "Identify the International Date Line"
+        },
+        {
+            "key": "g8-ch21-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "ජාත්‍යන්තර දින රේඛාව බටහිර සිට නැගෙනහිරට (ආසියාව සිට ඇමරිකාව දෙසට) තරණය කළ විට දිනයට කුමක් සිදු වේද?",
+            "promptEn": "Crossing the International Date Line from west to east (Asia towards America), what happens to the date?",
+            "options": [
+                "දිනයක් අඩු වේ (පසුපසට යයි)",
+                "දිනයක් වැඩි වේ",
+                "වෙනසක් නැත",
+                "පැයක් පමණක් වෙනස් වේ"
+            ],
+            "optionsEn": [
+                "The date goes back one day",
+                "The date goes forward one day",
+                "No change",
+                "Only one hour changes"
+            ],
+            "correct": 0,
+            "explanation": "බටහිර සිට නැගෙනහිරට තරණය කළ විට දිනය එක් දිනයකින් පසුපසට යයි.",
+            "explanationEn": "Crossing west to east, the date goes back by one day.",
+            "learningOutcome": "Identify the change of date across the Date Line"
+        },
+        {
+            "key": "g8-ch21-q13",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "ජාත්‍යන්තර දින රේඛාව නැගෙනහිර සිට බටහිරට තරණය කළ විට දිනයක් ඉදිරියට යයි.",
+            "promptEn": "Crossing the International Date Line from east to west moves the date forward one day.",
+            "correct": 0,
+            "explanation": "නැගෙනහිර සිට බටහිරට තරණය කළ විට දිනයට දිනයක් එකතු වේ.",
+            "explanationEn": "Crossing east to west adds a day.",
+            "learningOutcome": "Identify the change of date across the Date Line"
+        },
+        {
+            "key": "g8-ch21-q14",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "දේශාංශ 30° කින් වෙන් වූ ස්ථාන දෙකක් අතර කාල වෙනස පැය කීයද?",
+            "promptEn": "How many hours of time difference are there between two places 30° of longitude apart?",
+            "answer": "2",
+            "explanation": "30 ÷ 15 = 2.",
+            "explanationEn": "30 ÷ 15 = 2.",
+            "learningOutcome": "Understand time zones"
+        },
+        {
+            "key": "g8-ch21-q15",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "ග්‍රිනිච් මධ්‍යම වේලාව (GMT) මනින්නේ කුමන දේශාංශය ඇසුරෙන්ද?",
+            "promptEn": "Greenwich Mean Time (GMT) is based on which line of longitude?",
+            "options": [
+                "0° (ප්‍රධාන මධ්‍යාහ්න රේඛාව)",
+                "180°",
+                "90° නැගෙනහිර",
+                "90° බටහිර"
+            ],
+            "optionsEn": [
+                "0° (the prime meridian)",
+                "180°",
+                "90° East",
+                "90° West"
+            ],
+            "correct": 0,
+            "explanation": "ග්‍රිනිච් හරහා යන 0° දේශාංශය ප්‍රධාන මධ්‍යාහ්න රේඛාවයි.",
+            "explanationEn": "The 0° line through Greenwich is the prime meridian.",
+            "learningOutcome": "Understand time zones"
+        },
+        {
+            "key": "g8-ch21-g001",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 h 30 min = ? min",
+            "promptEn": "2 h 30 min = ? min",
+            "options": [
+                "148 min",
+                "151 min",
+                "150 min",
+                "160 min"
+            ],
+            "optionsEn": [
+                "148 min",
+                "151 min",
+                "150 min",
+                "160 min"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 150 min",
+            "explanationEn": "Correct answer: 150 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g002",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 h 20 min = ? min",
+            "promptEn": "4 h 20 min = ? min",
+            "options": [
+                "260 min",
+                "258 min",
+                "261 min",
+                "270 min"
+            ],
+            "optionsEn": [
+                "260 min",
+                "258 min",
+                "261 min",
+                "270 min"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 260 min",
+            "explanationEn": "Correct answer: 260 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g003",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 h 5 min + 3 h 15 min",
+            "promptEn": "3 h 5 min + 3 h 15 min",
+            "options": [
+                "7 h 20 min",
+                "6 h 20 min",
+                "6 h 30 min",
+                "6 h 5 min"
+            ],
+            "optionsEn": [
+                "7 h 20 min",
+                "6 h 20 min",
+                "6 h 30 min",
+                "6 h 5 min"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6 h 20 min",
+            "explanationEn": "Correct answer: 6 h 20 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g004",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "14:35 = ?",
+            "promptEn": "14:35 in 12-hour time?",
+            "options": [
+                "12:35 p.m.",
+                "2:35 a.m.",
+                "4:35 p.m.",
+                "2:35 p.m."
+            ],
+            "optionsEn": [
+                "12:35 p.m.",
+                "2:35 a.m.",
+                "4:35 p.m.",
+                "2:35 p.m."
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2:35 p.m.",
+            "explanationEn": "Correct answer: 2:35 p.m.",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g005",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 h 35 min = ? min",
+            "promptEn": "5 h 35 min = ? min",
+            "options": [
+                "335 min",
+                "333 min",
+                "336 min",
+                "345 min"
+            ],
+            "optionsEn": [
+                "335 min",
+                "333 min",
+                "336 min",
+                "345 min"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 335 min",
+            "explanationEn": "Correct answer: 335 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g006",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 h 20 min = ? min",
+            "promptEn": "1 h 20 min = ? min",
+            "options": [
+                "78 min",
+                "90 min",
+                "81 min",
+                "80 min"
+            ],
+            "optionsEn": [
+                "78 min",
+                "90 min",
+                "81 min",
+                "80 min"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 80 min",
+            "explanationEn": "Correct answer: 80 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g007",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 h 40 min + 1 h 30 min",
+            "promptEn": "4 h 40 min + 1 h 30 min",
+            "options": [
+                "6 h 10 min",
+                "5 h 55 min",
+                "7 h 10 min",
+                "6 h 20 min"
+            ],
+            "optionsEn": [
+                "6 h 10 min",
+                "5 h 55 min",
+                "7 h 10 min",
+                "6 h 20 min"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 6 h 10 min",
+            "explanationEn": "Correct answer: 6 h 10 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g008",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 h 30 min + 2 h 20 min",
+            "promptEn": "5 h 30 min + 2 h 20 min",
+            "options": [
+                "8 h 0 min",
+                "8 h 50 min",
+                "7 h 50 min",
+                "7 h 35 min"
+            ],
+            "optionsEn": [
+                "8 h 0 min",
+                "8 h 50 min",
+                "7 h 50 min",
+                "7 h 35 min"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 7 h 50 min",
+            "explanationEn": "Correct answer: 7 h 50 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g009",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 h 45 min + 1 h 55 min",
+            "promptEn": "1 h 45 min + 1 h 55 min",
+            "options": [
+                "3 h 40 min",
+                "3 h 50 min",
+                "3 h 25 min",
+                "4 h 40 min"
+            ],
+            "optionsEn": [
+                "3 h 40 min",
+                "3 h 50 min",
+                "3 h 25 min",
+                "4 h 40 min"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3 h 40 min",
+            "explanationEn": "Correct answer: 3 h 40 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g010",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 h 50 min = ? min",
+            "promptEn": "4 h 50 min = ? min",
+            "options": [
+                "290 min",
+                "288 min",
+                "300 min",
+                "291 min"
+            ],
+            "optionsEn": [
+                "290 min",
+                "288 min",
+                "300 min",
+                "291 min"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 290 min",
+            "explanationEn": "Correct answer: 290 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g011",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 h 15 min = ? min",
+            "promptEn": "4 h 15 min = ? min",
+            "options": [
+                "255 min",
+                "253 min",
+                "256 min",
+                "265 min"
+            ],
+            "optionsEn": [
+                "255 min",
+                "253 min",
+                "256 min",
+                "265 min"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 255 min",
+            "explanationEn": "Correct answer: 255 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g012",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 h 20 min = ? min",
+            "promptEn": "2 h 20 min = ? min",
+            "options": [
+                "138 min",
+                "140 min",
+                "141 min",
+                "150 min"
+            ],
+            "optionsEn": [
+                "138 min",
+                "140 min",
+                "141 min",
+                "150 min"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 140 min",
+            "explanationEn": "Correct answer: 140 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g013",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 h 35 min = ? min",
+            "promptEn": "2 h 35 min = ? min",
+            "options": [
+                "155 min",
+                "165 min",
+                "153 min",
+                "156 min"
+            ],
+            "optionsEn": [
+                "155 min",
+                "165 min",
+                "153 min",
+                "156 min"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 155 min",
+            "explanationEn": "Correct answer: 155 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g014",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 h 55 min + 2 h 10 min",
+            "promptEn": "1 h 55 min + 2 h 10 min",
+            "options": [
+                "4 h 15 min",
+                "3 h 50 min",
+                "5 h 5 min",
+                "4 h 5 min"
+            ],
+            "optionsEn": [
+                "4 h 15 min",
+                "3 h 50 min",
+                "5 h 5 min",
+                "4 h 5 min"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4 h 5 min",
+            "explanationEn": "Correct answer: 4 h 5 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g015",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 h 45 min + 2 h 50 min",
+            "promptEn": "4 h 45 min + 2 h 50 min",
+            "options": [
+                "7 h 35 min",
+                "7 h 20 min",
+                "8 h 35 min",
+                "7 h 45 min"
+            ],
+            "optionsEn": [
+                "7 h 35 min",
+                "7 h 20 min",
+                "8 h 35 min",
+                "7 h 45 min"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7 h 35 min",
+            "explanationEn": "Correct answer: 7 h 35 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g016",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 h 50 min = ? min",
+            "promptEn": "1 h 50 min = ? min",
+            "options": [
+                "120 min",
+                "110 min",
+                "111 min",
+                "108 min"
+            ],
+            "optionsEn": [
+                "120 min",
+                "110 min",
+                "111 min",
+                "108 min"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 110 min",
+            "explanationEn": "Correct answer: 110 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g017",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 h 30 min + 2 h 50 min",
+            "promptEn": "3 h 30 min + 2 h 50 min",
+            "options": [
+                "6 h 5 min",
+                "7 h 20 min",
+                "6 h 20 min",
+                "6 h 30 min"
+            ],
+            "optionsEn": [
+                "6 h 5 min",
+                "7 h 20 min",
+                "6 h 20 min",
+                "6 h 30 min"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6 h 20 min",
+            "explanationEn": "Correct answer: 6 h 20 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g018",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 h 30 min + 3 h 45 min",
+            "promptEn": "2 h 30 min + 3 h 45 min",
+            "options": [
+                "7 h 15 min",
+                "6 h 15 min",
+                "6 h 0 min",
+                "6 h 25 min"
+            ],
+            "optionsEn": [
+                "7 h 15 min",
+                "6 h 15 min",
+                "6 h 0 min",
+                "6 h 25 min"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6 h 15 min",
+            "explanationEn": "Correct answer: 6 h 15 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g019",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 h 5 min = ? min",
+            "promptEn": "2 h 5 min = ? min",
+            "options": [
+                "125 min",
+                "135 min",
+                "123 min",
+                "126 min"
+            ],
+            "optionsEn": [
+                "125 min",
+                "135 min",
+                "123 min",
+                "126 min"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 125 min",
+            "explanationEn": "Correct answer: 125 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g020",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 h 45 min = ? min",
+            "promptEn": "5 h 45 min = ? min",
+            "options": [
+                "343 min",
+                "355 min",
+                "346 min",
+                "345 min"
+            ],
+            "optionsEn": [
+                "343 min",
+                "355 min",
+                "346 min",
+                "345 min"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 345 min",
+            "explanationEn": "Correct answer: 345 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g021",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 h 35 min + 1 h 25 min",
+            "promptEn": "3 h 35 min + 1 h 25 min",
+            "options": [
+                "4 h 45 min",
+                "5 h 0 min",
+                "6 h 0 min",
+                "5 h 10 min"
+            ],
+            "optionsEn": [
+                "4 h 45 min",
+                "5 h 0 min",
+                "6 h 0 min",
+                "5 h 10 min"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5 h 0 min",
+            "explanationEn": "Correct answer: 5 h 0 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g022",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 h 35 min = ? min",
+            "promptEn": "1 h 35 min = ? min",
+            "options": [
+                "105 min",
+                "95 min",
+                "96 min",
+                "93 min"
+            ],
+            "optionsEn": [
+                "105 min",
+                "95 min",
+                "96 min",
+                "93 min"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 95 min",
+            "explanationEn": "Correct answer: 95 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g023",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 h 30 min + 2 h 10 min",
+            "promptEn": "1 h 30 min + 2 h 10 min",
+            "options": [
+                "3 h 50 min",
+                "3 h 25 min",
+                "4 h 40 min",
+                "3 h 40 min"
+            ],
+            "optionsEn": [
+                "3 h 50 min",
+                "3 h 25 min",
+                "4 h 40 min",
+                "3 h 40 min"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3 h 40 min",
+            "explanationEn": "Correct answer: 3 h 40 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g024",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 h 15 min = ? min",
+            "promptEn": "3 h 15 min = ? min",
+            "options": [
+                "193 min",
+                "196 min",
+                "195 min",
+                "205 min"
+            ],
+            "optionsEn": [
+                "193 min",
+                "196 min",
+                "195 min",
+                "205 min"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 195 min",
+            "explanationEn": "Correct answer: 195 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g025",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 h 50 min = ? min",
+            "promptEn": "3 h 50 min = ? min",
+            "options": [
+                "230 min",
+                "228 min",
+                "240 min",
+                "231 min"
+            ],
+            "optionsEn": [
+                "230 min",
+                "228 min",
+                "240 min",
+                "231 min"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 230 min",
+            "explanationEn": "Correct answer: 230 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g026",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 h 25 min = ? min",
+            "promptEn": "2 h 25 min = ? min",
+            "options": [
+                "155 min",
+                "145 min",
+                "146 min",
+                "143 min"
+            ],
+            "optionsEn": [
+                "155 min",
+                "145 min",
+                "146 min",
+                "143 min"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 145 min",
+            "explanationEn": "Correct answer: 145 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g027",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 h 25 min = ? min",
+            "promptEn": "4 h 25 min = ? min",
+            "options": [
+                "275 min",
+                "266 min",
+                "265 min",
+                "263 min"
+            ],
+            "optionsEn": [
+                "275 min",
+                "266 min",
+                "265 min",
+                "263 min"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 265 min",
+            "explanationEn": "Correct answer: 265 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g028",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 h 55 min = ? min",
+            "promptEn": "2 h 55 min = ? min",
+            "options": [
+                "175 min",
+                "185 min",
+                "173 min",
+                "176 min"
+            ],
+            "optionsEn": [
+                "175 min",
+                "185 min",
+                "173 min",
+                "176 min"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 175 min",
+            "explanationEn": "Correct answer: 175 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g029",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 h 35 min = ? min",
+            "promptEn": "4 h 35 min = ? min",
+            "options": [
+                "273 min",
+                "276 min",
+                "285 min",
+                "275 min"
+            ],
+            "optionsEn": [
+                "273 min",
+                "276 min",
+                "285 min",
+                "275 min"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 275 min",
+            "explanationEn": "Correct answer: 275 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g030",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 h 20 min + 2 h 10 min",
+            "promptEn": "3 h 20 min + 2 h 10 min",
+            "options": [
+                "6 h 30 min",
+                "5 h 30 min",
+                "5 h 15 min",
+                "5 h 40 min"
+            ],
+            "optionsEn": [
+                "6 h 30 min",
+                "5 h 30 min",
+                "5 h 15 min",
+                "5 h 40 min"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5 h 30 min",
+            "explanationEn": "Correct answer: 5 h 30 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g031",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 h 10 min + 3 h 50 min",
+            "promptEn": "1 h 10 min + 3 h 50 min",
+            "options": [
+                "4 h 45 min",
+                "5 h 10 min",
+                "5 h 0 min",
+                "6 h 0 min"
+            ],
+            "optionsEn": [
+                "4 h 45 min",
+                "5 h 10 min",
+                "5 h 0 min",
+                "6 h 0 min"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5 h 0 min",
+            "explanationEn": "Correct answer: 5 h 0 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g032",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 h 20 min + 1 h 55 min",
+            "promptEn": "3 h 20 min + 1 h 55 min",
+            "options": [
+                "6 h 15 min",
+                "5 h 0 min",
+                "5 h 25 min",
+                "5 h 15 min"
+            ],
+            "optionsEn": [
+                "6 h 15 min",
+                "5 h 0 min",
+                "5 h 25 min",
+                "5 h 15 min"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5 h 15 min",
+            "explanationEn": "Correct answer: 5 h 15 min",
+            "learningOutcome": "Time: practice (time)"
+        },
+        {
+            "key": "g8-ch21-g033",
+            "generated": true,
+            "topic": "time",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 h 50 min + 3 h 5 min",
+            "promptEn": "4 h 50 min + 3 h 5 min",
+            "options": [
+                "7 h 55 min",
+                "7 h 40 min",
+                "8 h 55 min",
+                "8 h 5 min"
+            ],
+            "optionsEn": [
+                "7 h 55 min",
+                "7 h 40 min",
+                "8 h 55 min",
+                "8 h 5 min"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7 h 55 min",
+            "explanationEn": "Correct answer: 7 h 55 min",
+            "learningOutcome": "Time: practice (time)"
+        }
+    ]
 }

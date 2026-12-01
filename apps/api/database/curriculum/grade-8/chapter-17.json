@@ -1,219 +1,444 @@
 {
- "number": 17,
- "part": 2,
- "title": "සමීකරණ",
- "titleEn": "Equations",
- "outcomes": [
-  "නොදන්නාවේ සංගුණකය භාගයක් වන සරල සමීකරණ ගොඩනැගීම",
-  "එක් වරහන් යුගලයක් සහිත සරල සමීකරණ ගොඩනැගීම",
-  "සරල සමීකරණ විසඳීම හා විසඳුමේ නිවැරදිතාව පරීක්ෂා කිරීම"
- ],
- "outcomesEn": [
-  "Construct simple equations where the coefficient of the unknown is a fraction",
-  "Construct simple equations using one pair of brackets",
-  "Solve simple equations and check the solution"
- ],
- "questions": [
-  {
-   "key": "g8-ch17-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "x/3 = 5 විසඳන්න.",
-   "promptEn": "Solve x/3 = 5.",
-   "answer": "15",
-   "explanation": "දෙපැත්තම 3 න් ගුණ කරයි: x = 15.",
-   "explanationEn": "Multiply both sides by 3: x = 15.",
-   "learningOutcome": "Solve equations with a fractional coefficient"
-  },
-  {
-   "key": "g8-ch17-q02",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "2x/5 = 6 විසඳන්න.",
-   "promptEn": "Solve 2x/5 = 6.",
-   "answer": "15",
-   "explanation": "2x = 30 → x = 15.",
-   "explanationEn": "2x = 30, so x = 15.",
-   "learningOutcome": "Solve equations with a fractional coefficient"
-  },
-  {
-   "key": "g8-ch17-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "x/4 + 3 = 7 විසඳන්න.",
-   "promptEn": "Solve x/4 + 3 = 7.",
-   "answer": "16",
-   "explanation": "x/4 = 4 → x = 16.",
-   "explanationEn": "x/4 = 4, so x = 16.",
-   "learningOutcome": "Solve equations with a fractional coefficient"
-  },
-  {
-   "key": "g8-ch17-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "3(x + 2) = 21 විසඳන්න.",
-   "promptEn": "Solve 3(x + 2) = 21.",
-   "answer": "5",
-   "explanation": "x + 2 = 7 → x = 5.",
-   "explanationEn": "x + 2 = 7, so x = 5.",
-   "learningOutcome": "Solve equations with brackets"
-  },
-  {
-   "key": "g8-ch17-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "2(x − 4) = 10 විසඳන්න.",
-   "promptEn": "Solve 2(x − 4) = 10.",
-   "answer": "9",
-   "explanation": "x − 4 = 5 → x = 9.",
-   "explanationEn": "x − 4 = 5, so x = 9.",
-   "learningOutcome": "Solve equations with brackets"
-  },
-  {
-   "key": "g8-ch17-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "5(2x − 1) = 35 විසඳන්න.",
-   "promptEn": "Solve 5(2x − 1) = 35.",
-   "answer": "4",
-   "explanation": "2x − 1 = 7 → 2x = 8 → x = 4.",
-   "explanationEn": "2x − 1 = 7, so 2x = 8 and x = 4.",
-   "learningOutcome": "Solve equations with brackets"
-  },
-  {
-   "key": "g8-ch17-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "(x + 5)/2 = 9 විසඳන්න.",
-   "promptEn": "Solve (x + 5)/2 = 9.",
-   "answer": "13",
-   "explanation": "x + 5 = 18 → x = 13.",
-   "explanationEn": "x + 5 = 18, so x = 13.",
-   "learningOutcome": "Solve equations with fractions and brackets"
-  },
-  {
-   "key": "g8-ch17-q08",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "\"සංඛ්‍යාවකින් තුනෙන් එකකට 4 ක් එකතු කළ විට 10 ලැබේ.\" සමීකරණය කුමක්ද?",
-   "promptEn": "\"One third of a number plus 4 is 10.\" Which equation is this?",
-   "options": [
-    "x/3 + 4 = 10",
-    "3x + 4 = 10",
-    "(x + 4)/3 = 10",
-    "x/3 = 10 + 4"
-   ],
-   "optionsEn": [
-    "x/3 + 4 = 10",
-    "3x + 4 = 10",
-    "(x + 4)/3 = 10",
-    "x/3 = 10 + 4"
-   ],
-   "correct": 0,
-   "explanation": "සංඛ්‍යාවෙන් තුනෙන් එක x/3. එයට 4 එකතු කළ විට 10.",
-   "explanationEn": "One third of x is x/3; adding 4 gives 10.",
-   "learningOutcome": "Construct equations with a fractional coefficient"
-  },
-  {
-   "key": "g8-ch17-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "\"සංඛ්‍යාවකට 3 ක් එකතු කර දෙගුණ කළ විට 16 ලැබේ.\" සමීකරණය කුමක්ද?",
-   "promptEn": "\"Add 3 to a number and double the result to get 16.\" Which equation is this?",
-   "options": [
-    "2(x + 3) = 16",
-    "2x + 3 = 16",
-    "x + 6 = 16",
-    "2x = 16 + 3"
-   ],
-   "optionsEn": [
-    "2(x + 3) = 16",
-    "2x + 3 = 16",
-    "x + 6 = 16",
-    "2x = 16 + 3"
-   ],
-   "correct": 0,
-   "explanation": "x + 3 මුලින් කර, ඉන්පසු 2 න් ගුණ කරයි: 2(x + 3).",
-   "explanationEn": "First x + 3, then multiply by 2: 2(x + 3).",
-   "learningOutcome": "Construct equations with brackets"
-  },
-  {
-   "key": "g8-ch17-q10",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "x = 6, x/2 = 3 හි විසඳුමයි.",
-   "promptEn": "x = 6 is the solution of x/2 = 3.",
-   "correct": 0,
-   "explanation": "6 ÷ 2 = 3.",
-   "explanationEn": "6 ÷ 2 = 3.",
-   "learningOutcome": "Check a solution"
-  },
-  {
-   "key": "g8-ch17-q11",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "x = 2, 4(x + 1) = 10 හි විසඳුමයි.",
-   "promptEn": "x = 2 is the solution of 4(x + 1) = 10.",
-   "correct": 1,
-   "explanation": "4(3) = 12, 10 නොවේ.",
-   "explanationEn": "4(3) = 12, not 10.",
-   "learningOutcome": "Check a solution"
-  },
-  {
-   "key": "g8-ch17-q12",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "පියාගේ වයස පුතාගේ වයස මෙන් තුන් ගුණයකි. ඔවුන්ගේ වයස්වල එකතුව 48 කි. පුතාගේ වයස කීයද?",
-   "promptEn": "A father is three times as old as his son. Their ages add to 48. How old is the son?",
-   "answer": "12",
-   "explanation": "x + 3x = 48 → 4x = 48 → x = 12.",
-   "explanationEn": "x + 3x = 48, so 4x = 48 and x = 12.",
-   "learningOutcome": "Construct and solve equations"
-  },
-  {
-   "key": "g8-ch17-q13",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "3x/4 − 2 = 7 විසඳන්න.",
-   "promptEn": "Solve 3x/4 − 2 = 7.",
-   "answer": "12",
-   "explanation": "3x/4 = 9 → 3x = 36 → x = 12.",
-   "explanationEn": "3x/4 = 9, so 3x = 36 and x = 12.",
-   "learningOutcome": "Solve equations with a fractional coefficient"
-  },
-  {
-   "key": "g8-ch17-q14",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "4(x − 3) = 2(x + 1) විසඳූ විට x කීයද?",
-   "promptEn": "Solve 4(x − 3) = 2(x + 1). What is x?",
-   "options": [
-    "7",
-    "5",
-    "2",
-    "6"
-   ],
-   "optionsEn": [
-    "7",
-    "5",
-    "2",
-    "6"
-   ],
-   "correct": 0,
-   "explanation": "4x − 12 = 2x + 2 → 2x = 14 → x = 7.",
-   "explanationEn": "4x − 12 = 2x + 2, so 2x = 14 and x = 7.",
-   "learningOutcome": "Solve equations with brackets"
-  },
-  {
-   "key": "g8-ch17-q15",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "x/5 = 0 හි විසඳුම x = 0 වේ.",
-   "promptEn": "The solution of x/5 = 0 is x = 0.",
-   "correct": 0,
-   "explanation": "0 ÷ 5 = 0.",
-   "explanationEn": "0 ÷ 5 = 0.",
-   "learningOutcome": "Solve equations with a fractional coefficient"
-  }
- ]
+    "number": 17,
+    "part": 2,
+    "title": "සමීකරණ",
+    "titleEn": "Equations",
+    "outcomes": [
+        "නොදන්නාවේ සංගුණකය භාගයක් වන සරල සමීකරණ ගොඩනැගීම",
+        "එක් වරහන් යුගලයක් සහිත සරල සමීකරණ ගොඩනැගීම",
+        "සරල සමීකරණ විසඳීම හා විසඳුමේ නිවැරදිතාව පරීක්ෂා කිරීම"
+    ],
+    "outcomesEn": [
+        "Construct simple equations where the coefficient of the unknown is a fraction",
+        "Construct simple equations using one pair of brackets",
+        "Solve simple equations and check the solution"
+    ],
+    "questions": [
+        {
+            "key": "g8-ch17-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "x/3 = 5 විසඳන්න.",
+            "promptEn": "Solve x/3 = 5.",
+            "answer": "15",
+            "explanation": "දෙපැත්තම 3 න් ගුණ කරයි: x = 15.",
+            "explanationEn": "Multiply both sides by 3: x = 15.",
+            "learningOutcome": "Solve equations with a fractional coefficient"
+        },
+        {
+            "key": "g8-ch17-q02",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "2x/5 = 6 විසඳන්න.",
+            "promptEn": "Solve 2x/5 = 6.",
+            "answer": "15",
+            "explanation": "2x = 30 → x = 15.",
+            "explanationEn": "2x = 30, so x = 15.",
+            "learningOutcome": "Solve equations with a fractional coefficient"
+        },
+        {
+            "key": "g8-ch17-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "x/4 + 3 = 7 විසඳන්න.",
+            "promptEn": "Solve x/4 + 3 = 7.",
+            "answer": "16",
+            "explanation": "x/4 = 4 → x = 16.",
+            "explanationEn": "x/4 = 4, so x = 16.",
+            "learningOutcome": "Solve equations with a fractional coefficient"
+        },
+        {
+            "key": "g8-ch17-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "3(x + 2) = 21 විසඳන්න.",
+            "promptEn": "Solve 3(x + 2) = 21.",
+            "answer": "5",
+            "explanation": "x + 2 = 7 → x = 5.",
+            "explanationEn": "x + 2 = 7, so x = 5.",
+            "learningOutcome": "Solve equations with brackets"
+        },
+        {
+            "key": "g8-ch17-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "2(x − 4) = 10 විසඳන්න.",
+            "promptEn": "Solve 2(x − 4) = 10.",
+            "answer": "9",
+            "explanation": "x − 4 = 5 → x = 9.",
+            "explanationEn": "x − 4 = 5, so x = 9.",
+            "learningOutcome": "Solve equations with brackets"
+        },
+        {
+            "key": "g8-ch17-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "5(2x − 1) = 35 විසඳන්න.",
+            "promptEn": "Solve 5(2x − 1) = 35.",
+            "answer": "4",
+            "explanation": "2x − 1 = 7 → 2x = 8 → x = 4.",
+            "explanationEn": "2x − 1 = 7, so 2x = 8 and x = 4.",
+            "learningOutcome": "Solve equations with brackets"
+        },
+        {
+            "key": "g8-ch17-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "(x + 5)/2 = 9 විසඳන්න.",
+            "promptEn": "Solve (x + 5)/2 = 9.",
+            "answer": "13",
+            "explanation": "x + 5 = 18 → x = 13.",
+            "explanationEn": "x + 5 = 18, so x = 13.",
+            "learningOutcome": "Solve equations with fractions and brackets"
+        },
+        {
+            "key": "g8-ch17-q08",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "\"සංඛ්‍යාවකින් තුනෙන් එකකට 4 ක් එකතු කළ විට 10 ලැබේ.\" සමීකරණය කුමක්ද?",
+            "promptEn": "\"One third of a number plus 4 is 10.\" Which equation is this?",
+            "options": [
+                "x/3 + 4 = 10",
+                "3x + 4 = 10",
+                "(x + 4)/3 = 10",
+                "x/3 = 10 + 4"
+            ],
+            "optionsEn": [
+                "x/3 + 4 = 10",
+                "3x + 4 = 10",
+                "(x + 4)/3 = 10",
+                "x/3 = 10 + 4"
+            ],
+            "correct": 0,
+            "explanation": "සංඛ්‍යාවෙන් තුනෙන් එක x/3. එයට 4 එකතු කළ විට 10.",
+            "explanationEn": "One third of x is x/3; adding 4 gives 10.",
+            "learningOutcome": "Construct equations with a fractional coefficient"
+        },
+        {
+            "key": "g8-ch17-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "\"සංඛ්‍යාවකට 3 ක් එකතු කර දෙගුණ කළ විට 16 ලැබේ.\" සමීකරණය කුමක්ද?",
+            "promptEn": "\"Add 3 to a number and double the result to get 16.\" Which equation is this?",
+            "options": [
+                "2(x + 3) = 16",
+                "2x + 3 = 16",
+                "x + 6 = 16",
+                "2x = 16 + 3"
+            ],
+            "optionsEn": [
+                "2(x + 3) = 16",
+                "2x + 3 = 16",
+                "x + 6 = 16",
+                "2x = 16 + 3"
+            ],
+            "correct": 0,
+            "explanation": "x + 3 මුලින් කර, ඉන්පසු 2 න් ගුණ කරයි: 2(x + 3).",
+            "explanationEn": "First x + 3, then multiply by 2: 2(x + 3).",
+            "learningOutcome": "Construct equations with brackets"
+        },
+        {
+            "key": "g8-ch17-q10",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "x = 6, x/2 = 3 හි විසඳුමයි.",
+            "promptEn": "x = 6 is the solution of x/2 = 3.",
+            "correct": 0,
+            "explanation": "6 ÷ 2 = 3.",
+            "explanationEn": "6 ÷ 2 = 3.",
+            "learningOutcome": "Check a solution"
+        },
+        {
+            "key": "g8-ch17-q11",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "x = 2, 4(x + 1) = 10 හි විසඳුමයි.",
+            "promptEn": "x = 2 is the solution of 4(x + 1) = 10.",
+            "correct": 1,
+            "explanation": "4(3) = 12, 10 නොවේ.",
+            "explanationEn": "4(3) = 12, not 10.",
+            "learningOutcome": "Check a solution"
+        },
+        {
+            "key": "g8-ch17-q12",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "පියාගේ වයස පුතාගේ වයස මෙන් තුන් ගුණයකි. ඔවුන්ගේ වයස්වල එකතුව 48 කි. පුතාගේ වයස කීයද?",
+            "promptEn": "A father is three times as old as his son. Their ages add to 48. How old is the son?",
+            "answer": "12",
+            "explanation": "x + 3x = 48 → 4x = 48 → x = 12.",
+            "explanationEn": "x + 3x = 48, so 4x = 48 and x = 12.",
+            "learningOutcome": "Construct and solve equations"
+        },
+        {
+            "key": "g8-ch17-q13",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "3x/4 − 2 = 7 විසඳන්න.",
+            "promptEn": "Solve 3x/4 − 2 = 7.",
+            "answer": "12",
+            "explanation": "3x/4 = 9 → 3x = 36 → x = 12.",
+            "explanationEn": "3x/4 = 9, so 3x = 36 and x = 12.",
+            "learningOutcome": "Solve equations with a fractional coefficient"
+        },
+        {
+            "key": "g8-ch17-q14",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "4(x − 3) = 2(x + 1) විසඳූ විට x කීයද?",
+            "promptEn": "Solve 4(x − 3) = 2(x + 1). What is x?",
+            "options": [
+                "7",
+                "5",
+                "2",
+                "6"
+            ],
+            "optionsEn": [
+                "7",
+                "5",
+                "2",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "4x − 12 = 2x + 2 → 2x = 14 → x = 7.",
+            "explanationEn": "4x − 12 = 2x + 2, so 2x = 14 and x = 7.",
+            "learningOutcome": "Solve equations with brackets"
+        },
+        {
+            "key": "g8-ch17-q15",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "x/5 = 0 හි විසඳුම x = 0 වේ.",
+            "promptEn": "The solution of x/5 = 0 is x = 0.",
+            "correct": 0,
+            "explanation": "0 ÷ 5 = 0.",
+            "explanationEn": "0 ÷ 5 = 0.",
+            "learningOutcome": "Solve equations with a fractional coefficient"
+        },
+        {
+            "key": "g8-ch17-g001",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2(x − 4) = 6. x = ?",
+            "promptEn": "2(x − 4) = 6. x = ?",
+            "options": [
+                "8",
+                "5",
+                "10",
+                "7"
+            ],
+            "optionsEn": [
+                "8",
+                "5",
+                "10",
+                "7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g8-ch17-g002",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x/9 = 12. x = ?",
+            "promptEn": "x/9 = 12. x = ?",
+            "options": [
+                "118",
+                "108",
+                "109",
+                "106"
+            ],
+            "optionsEn": [
+                "118",
+                "108",
+                "109",
+                "106"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 108",
+            "explanationEn": "Correct answer: 108",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g8-ch17-g003",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x/5 = 6. x = ?",
+            "promptEn": "x/5 = 6. x = ?",
+            "options": [
+                "31",
+                "40",
+                "28",
+                "30"
+            ],
+            "optionsEn": [
+                "31",
+                "40",
+                "28",
+                "30"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 30",
+            "explanationEn": "Correct answer: 30",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g8-ch17-g004",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9x + 6 = 24. x = ?",
+            "promptEn": "9x + 6 = 24. x = ?",
+            "options": [
+                "0",
+                "3",
+                "2",
+                "5"
+            ],
+            "optionsEn": [
+                "0",
+                "3",
+                "2",
+                "5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g8-ch17-g005",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "x/8 = 11. x = ?",
+            "promptEn": "x/8 = 11. x = ?",
+            "options": [
+                "86",
+                "89",
+                "88",
+                "98"
+            ],
+            "optionsEn": [
+                "86",
+                "89",
+                "88",
+                "98"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 88",
+            "explanationEn": "Correct answer: 88",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g8-ch17-g006",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7x + 18 = 46. x = ?",
+            "promptEn": "7x + 18 = 46. x = ?",
+            "options": [
+                "7",
+                "5",
+                "2",
+                "4"
+            ],
+            "optionsEn": [
+                "7",
+                "5",
+                "2",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g8-ch17-g007",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5x + 11 = -9. x = ?",
+            "promptEn": "5x + 11 = -9. x = ?",
+            "options": [
+                "−1",
+                "−6",
+                "−4",
+                "−3"
+            ],
+            "optionsEn": [
+                "−1",
+                "−6",
+                "−4",
+                "−3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: −4",
+            "explanationEn": "Correct answer: −4",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g8-ch17-g008",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8(x − 15) = -64. x = ?",
+            "promptEn": "8(x − 15) = -64. x = ?",
+            "options": [
+                "7",
+                "5",
+                "10",
+                "8"
+            ],
+            "optionsEn": [
+                "7",
+                "5",
+                "10",
+                "8"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Equations: practice (equations)"
+        },
+        {
+            "key": "g8-ch17-g009",
+            "generated": true,
+            "topic": "equations",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3x + 19 = 49. x = ?",
+            "promptEn": "3x + 19 = 49. x = ?",
+            "options": [
+                "11",
+                "8",
+                "10",
+                "13"
+            ],
+            "optionsEn": [
+                "11",
+                "8",
+                "10",
+                "13"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Equations: practice (equations)"
+        }
+    ]
 }

@@ -3,6 +3,7 @@
 namespace App\Domain\Game;
 
 use App\Domain\AnswerMarker;
+use Carbon\CarbonImmutable;
 use Illuminate\Database\UniqueConstraintViolationException;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
@@ -10,6 +11,11 @@ use Illuminate\Support\Facades\DB;
 /**
  * Mandatory level quiz (report §4, §7). Questions are chosen once when the attempt starts and frozen in an
  * immutable snapshot; Laravel alone marks answers and decides pass/fail. There is deliberately no skip path.
+ *
+ * Time limit: every attempt must be finished within GameDefaults::QUIZ_TIME_LIMIT_SECONDS (10 minutes). The server
+ * owns the clock: answers that arrive after the deadline (plus a few seconds' grace) are refused, and an attempt
+ * whose time is up is submitted with the answers saved before the deadline the next time the student opens the
+ * quiz, the level, the map or the dashboard, so closing the tab never stops the clock.
  */
 class QuizService
 {
@@ -28,14 +34,21 @@ class QuizService
     }
 
     /**
-     * Topic-balanced random selection: shuffle within each topic, push questions this student saw in recent
-     * attempts of the level to the back, then take round-robin across topics. No duplicates by construction.
+     * Rotating, topic-balanced selection from the level's question bank (about 50 questions for levels 1–10):
+     * - questions this student has seen fewer times come first, so each retry works through the whole bank
+     *   before anything repeats;
+     * - among those, questions handed out less often to other students of this level come first, so classmates
+     *   sitting the same level get different sets and the bank is used evenly;
+     * - remaining ties are broken at random, then questions are taken round-robin across topics.
+     *
+     * @param  array<int, int>  $seenByStudent  question id => times this student has had it in this level
+     * @param  array<int, int>  $usage  question id => times it has been handed out in this level (all students)
      */
-    public static function select(Collection $pool, int $count, array $recentlySeen): Collection
+    public static function select(Collection $pool, int $count, array $seenByStudent = [], array $usage = []): Collection
     {
-        $seen = array_flip($recentlySeen);
-        $groups = $pool->groupBy('topic_id')->map(fn (Collection $group) => $group->shuffle()
-            ->sortBy(fn ($question) => isset($seen[$question->id]) ? 1 : 0)->values())->shuffle()->values();
+        $groups = $pool->groupBy('topic_id')->map(fn (Collection $group) => $group
+            ->map(fn ($question) => [$question, [$seenByStudent[$question->id] ?? 0, $usage[$question->id] ?? 0, random_int(0, PHP_INT_MAX)]])
+            ->sort(fn ($a, $b) => $a[1] <=> $b[1])->map(fn ($pair) => $pair[0])->values())->shuffle()->values();
         $picked = collect();
         for ($round = 0; $picked->count() < $count && $groups->contains(fn ($group) => $group->has($round)); $round++) {
             foreach ($groups as $group) {
@@ -46,6 +59,47 @@ class QuizService
         }
 
         return $picked->shuffle()->values();
+    }
+
+    /** When this attempt's time runs out. */
+    public static function deadline(object $attempt): CarbonImmutable
+    {
+        return $attempt->expires_at
+            ? CarbonImmutable::parse($attempt->expires_at)
+            : CarbonImmutable::parse($attempt->started_at)->addSeconds(GameDefaults::QUIZ_TIME_LIMIT_SECONDS);
+    }
+
+    public static function secondsLeft(object $attempt): int
+    {
+        return $attempt->status === 'in_progress' ? max(0, (int) ceil(now()->diffInSeconds(self::deadline($attempt), false))) : 0;
+    }
+
+    /** Past the deadline and the grace period: no more answers, and the attempt is due to be submitted. */
+    public static function isOverdue(object $attempt): bool
+    {
+        return $attempt->status === 'in_progress' && now()->greaterThan(self::deadline($attempt)->addSeconds(GameDefaults::QUIZ_GRACE_SECONDS));
+    }
+
+    /**
+     * Submit this student's open attempts whose time is up (optionally only for one level), marking the answers
+     * saved before the deadline. Returns how many were submitted. Rewards and progress work as for any submission.
+     */
+    public static function closeOverdue(int $profileId, ?int $levelId = null): int
+    {
+        $open = DB::table('game_attempts')->where('profile_id', $profileId)->where('status', 'in_progress')
+            ->when($levelId, fn ($query) => $query->where('level_id', $levelId))->get();
+        $closed = 0;
+        foreach ($open->filter(fn ($attempt) => self::isOverdue($attempt)) as $attempt) {
+            DB::transaction(function () use ($attempt, &$closed) {
+                $attempt = DB::table('game_attempts')->lockForUpdate()->find($attempt->id);
+                if ($attempt && self::isOverdue($attempt)) {
+                    self::submit($attempt, DB::table('game_levels')->find($attempt->level_id));
+                    $closed++;
+                }
+            });
+        }
+
+        return $closed;
     }
 
     /** Start a new attempt or resume the open one. Caller holds a lock on the profile row. */
@@ -65,12 +119,13 @@ class QuizService
 
         $pool = self::eligible($level);
         abort_if($pool->count() < $level->question_count, 409, 'This level is not ready yet. Ask your teacher.');
-        $recent = DB::table('game_attempt_questions')
+        $handedOut = fn ($query) => $query->from('game_attempt_questions')
             ->join('game_attempts', 'game_attempts.id', '=', 'game_attempt_questions.attempt_id')
-            ->where('game_attempts.profile_id', $profile->id)->where('game_attempts.level_id', $level->id)
-            ->orderByDesc('game_attempts.id')->limit($level->question_count * 2)
-            ->pluck('game_attempt_questions.question_id')->all();
-        $questions = self::select($pool, $level->question_count, $recent);
+            ->where('game_attempts.level_id', $level->id)->whereIn('game_attempt_questions.question_id', $pool->pluck('id'))
+            ->groupBy('game_attempt_questions.question_id')->selectRaw('game_attempt_questions.question_id, count(*) as times');
+        $seen = $handedOut(DB::query())->where('game_attempts.profile_id', $profile->id)->pluck('times', 'question_id')->map(fn ($n) => (int) $n)->all();
+        $usage = $handedOut(DB::query())->pluck('times', 'question_id')->map(fn ($n) => (int) $n)->all();
+        $questions = self::select($pool, $level->question_count, $seen, $usage);
         $number = (int) DB::table('game_attempts')->where('profile_id', $profile->id)->where('level_id', $level->id)->max('attempt_number') + 1;
 
         try {
@@ -78,6 +133,7 @@ class QuizService
                 'profile_id' => $profile->id, 'level_id' => $level->id, 'attempt_number' => $number,
                 'status' => 'in_progress', 'total_questions' => $questions->count(),
                 'total_marks' => $questions->sum('marks'), 'started_at' => now(), 'idempotency_key' => $idempotencyKey,
+                'expires_at' => now()->addSeconds(GameDefaults::QUIZ_TIME_LIMIT_SECONDS),
             ]);
         } catch (UniqueConstraintViolationException) {
             return DB::table('game_attempts')->where('profile_id', $profile->id)->where('idempotency_key', $idempotencyKey)->value('id') ?? abort(409);
@@ -115,6 +171,7 @@ class QuizService
     public static function saveAnswer(object $attempt, int $attemptQuestionId, string $answer): void
     {
         abort_unless($attempt->status === 'in_progress', 409, 'This quiz has already been submitted.');
+        abort_if(self::isOverdue($attempt), 409, 'Time is up. Your quiz was submitted automatically.');
         $item = DB::table('game_attempt_questions')->where('attempt_id', $attempt->id)->find($attemptQuestionId) ?? abort(404);
         DB::table('game_attempt_answers')->updateOrInsert(
             ['attempt_question_id' => $item->id],
@@ -133,7 +190,13 @@ class QuizService
             return [];
         }
         $items = DB::table('game_attempt_questions')->where('attempt_id', $attempt->id)->get();
-        $answers = DB::table('game_attempt_answers')->whereIn('attempt_question_id', $items->pluck('id'))->get()->keyBy('attempt_question_id');
+        // Only answers saved in time count (saving is refused after the deadline, so this is a safety net).
+        $cutoff = self::deadline($attempt)->addSeconds(GameDefaults::QUIZ_GRACE_SECONDS);
+        $answers = DB::table('game_attempt_answers')->whereIn('attempt_question_id', $items->pluck('id'))->get()
+            ->filter(fn ($answer) => $answer->answered_at === null || ! CarbonImmutable::parse($answer->answered_at)->greaterThan($cutoff))
+            ->keyBy('attempt_question_id');
+        // Reached the deadline: submitted by the countdown, by the server, or in the last moment.
+        $timedOut = ! now()->lessThan(self::deadline($attempt));
         $score = 0;
         foreach ($items as $item) {
             $content = json_decode($item->content_snapshot, true);
@@ -152,6 +215,7 @@ class QuizService
         $passed = $percentage >= $level->pass_percentage;
         DB::table('game_attempts')->where('id', $attempt->id)->update([
             'status' => 'submitted', 'score' => $score, 'percentage' => $percentage, 'passed' => $passed, 'submitted_at' => now(),
+            'timed_out' => $timedOut,
         ]);
 
         $selector = ['profile_id' => $attempt->profile_id, 'level_id' => $level->id];
@@ -210,6 +274,10 @@ class QuizService
             'world' => ['id' => $world->id, 'grade' => (int) $world->grade, 'name' => $world->name],
             'level' => ['id' => $level->id, 'number' => $level->level_number, 'title' => $level->title, 'passPercentage' => $level->pass_percentage],
             'questionCount' => $attempt->total_questions, 'totalMarks' => $attempt->total_marks,
+            // The browser counts down from secondsLeft (its own clock may be wrong); the server enforces the deadline.
+            'timeLimitSeconds' => GameDefaults::QUIZ_TIME_LIMIT_SECONDS,
+            'secondsLeft' => self::secondsLeft($attempt),
+            'expiresAt' => self::deadline($attempt)->toIso8601String(),
             'answeredCount' => $questions->whereNotNull('answer')->filter(fn ($question) => $question['answer'] !== '')->count(),
             'questions' => $questions->values(),
             'result' => null,
@@ -236,6 +304,7 @@ class QuizService
             $attemptsUsed = DB::table('game_attempts')->where('profile_id', $profile->id)->where('level_id', $level->id)->where('status', 'submitted')->count();
             $payload['result'] = [
                 'score' => (float) $attempt->score, 'percentage' => (float) $attempt->percentage, 'passed' => (bool) $attempt->passed,
+                'timedOut' => (bool) ($attempt->timed_out ?? false),
                 'levelCompleted' => $states[$level->id]['state'] === GameProgress::COMPLETED,
                 'topicFeedback' => $topics,
                 'nextLevel' => $next ? ['id' => $next->id, 'number' => $next->level_number, 'state' => $states[$next->id]['state']] : null,

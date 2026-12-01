@@ -1,231 +1,831 @@
 {
- "number": 14,
- "part": 2,
- "title": "සමකෝණී ත්‍රිකෝණ",
- "titleEn": "Equiangular Triangles",
- "outcomes": [
-  "සමකෝණී හා සමරූපී රූප හඳුනා ගැනීම",
-  "ත්‍රිකෝණයක පාදයකට සමාන්තර රේඛාවක් අනෙක් පාද සමානුපාතිකව බෙදන බව හා එහි විලෝමය",
-  "සමකෝණී ත්‍රිකෝණවල අනුරූප පාද සමානුපාතික බව හා එහි විලෝමය"
- ],
- "outcomesEn": [
-  "Understand equiangular and similar figures",
-  "Use that a line parallel to a side divides the other sides proportionally, and its converse",
-  "Use that corresponding sides of equiangular triangles are proportional, and its converse"
- ],
- "questions": [
-  {
-   "key": "g11-ch14-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "ABC හි DE ∥ BC (D, AB මත; E, AC මත). AD = 4, DB = 6, AE = 6 නම් EC කීයද?",
-   "promptEn": "In triangle ABC, DE ∥ BC with D on AB and E on AC. AD = 4, DB = 6, AE = 6. Find EC.",
-   "answer": "9",
-   "explanation": "4/6 = 6/EC → EC = 9.",
-   "explanationEn": "4/6 = 6/EC, so EC = 9.",
-   "learningOutcome": "Use the proportional division theorem"
-  },
-  {
-   "key": "g11-ch14-q02",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ABC හි DE ∥ BC. AD = 3, AB = 9, BC = 12 නම් DE කීයද?",
-   "promptEn": "In triangle ABC, DE ∥ BC. AD = 3, AB = 9, BC = 12. Find DE.",
-   "answer": "4",
-   "explanation": "DE/BC = AD/AB = 1/3.",
-   "explanationEn": "DE/BC = AD/AB = 1/3.",
-   "learningOutcome": "Use equiangular triangles"
-  },
-  {
-   "key": "g11-ch14-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "△ABC හා △PQR සමකෝණී වේ. AB = 6, PQ = 9, BC = 8 නම් QR කීයද?",
-   "promptEn": "Triangles ABC and PQR are equiangular. AB = 6, PQ = 9 and BC = 8. Find QR.",
-   "answer": "12",
-   "explanation": "9/6 = 1.5 → QR = 12.",
-   "explanationEn": "The scale factor is 1.5, so QR = 12.",
-   "learningOutcome": "Use equiangular triangles"
-  },
-  {
-   "key": "g11-ch14-q04",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "2 m උස කණුවක සෙවණැල්ල 3 m යි. එම මොහොතේ ගසක සෙවණැල්ල 18 m නම් ගසේ උස කීයද? (m)",
-   "promptEn": "A 2 m pole casts a 3 m shadow. At the same time a tree casts an 18 m shadow. How tall is the tree? (m)",
-   "answer": "12",
-   "explanation": "2/3 = h/18 → h = 12.",
-   "explanationEn": "2/3 = h/18, so h = 12.",
-   "learningOutcome": "Solve problems with similar triangles"
-  },
-  {
-   "key": "g11-ch14-q05",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "සමරූපී ත්‍රිකෝණ දෙකක අනුරූප පාද 3 : 5 අනුපාතයේ ඇත. කුඩා එකේ පරිමිතිය 24 cm නම් විශාල එකේ පරිමිතිය කීයද? (cm)",
-   "promptEn": "Two similar triangles have corresponding sides in ratio 3 : 5. The smaller has perimeter 24 cm. Find the larger perimeter. (cm)",
-   "answer": "40",
-   "explanation": "24 × 5/3 = 40.",
-   "explanationEn": "24 × 5/3 = 40.",
-   "learningOutcome": "Use similar triangles"
-  },
-  {
-   "key": "g11-ch14-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ABC හි DE ∥ BC. AD = x, DB = 4, AE = 3, EC = 6 නම් x කීයද?",
-   "promptEn": "In triangle ABC, DE ∥ BC. AD = x, DB = 4, AE = 3, EC = 6. Find x.",
-   "answer": "2",
-   "explanation": "x/4 = 3/6 → x = 2.",
-   "explanationEn": "x/4 = 3/6, so x = 2.",
-   "learningOutcome": "Use the proportional division theorem"
-  },
-  {
-   "key": "g11-ch14-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "△ABC හි ∠A = 50° හා ∠B = 60°. △PQR ට සමකෝණී නම් ∠R කීයද? (අංශක)",
-   "promptEn": "In triangle ABC, ∠A = 50° and ∠B = 60°. Triangle PQR is equiangular to it. Find ∠R. (degrees)",
-   "answer": "70",
-   "explanation": "180 − 110 = 70.",
-   "explanationEn": "180 − 110 = 70.",
-   "learningOutcome": "Understand equiangular triangles"
-  },
-  {
-   "key": "g11-ch14-q08",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "සමකෝණී ත්‍රිකෝණ යනු කුමක්ද?",
-   "promptEn": "What are equiangular triangles?",
-   "options": [
-    "අනුරූප කෝණ සමාන ත්‍රිකෝණ",
-    "පාද සියල්ල සමාන ත්‍රිකෝණ",
-    "වර්ගඵලය සමාන ත්‍රිකෝණ",
-    "සෘජුකෝණී ත්‍රිකෝණ පමණි"
-   ],
-   "optionsEn": [
-    "Triangles with equal corresponding angles",
-    "Triangles with all sides equal",
-    "Triangles with equal area",
-    "Only right triangles"
-   ],
-   "correct": 0,
-   "explanation": "කෝණ තුනම සමාන.",
-   "explanationEn": "All three angles match.",
-   "learningOutcome": "Understand equiangular triangles"
-  },
-  {
-   "key": "g11-ch14-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "සමකෝණී ත්‍රිකෝණවල අනුරූප පාද පිළිබඳ සත්‍ය කුමක්ද?",
-   "promptEn": "What is true about corresponding sides of equiangular triangles?",
-   "options": [
-    "සමානුපාතික වේ",
-    "සමාන වේ",
-    "ලම්බ වේ",
-    "සමාන්තර වේ"
-   ],
-   "optionsEn": [
-    "They are proportional",
-    "They are equal",
-    "They are perpendicular",
-    "They are parallel"
-   ],
-   "correct": 0,
-   "explanation": "ප්‍රමේයය.",
-   "explanationEn": "The theorem.",
-   "learningOutcome": "Use equiangular triangles"
-  },
-  {
-   "key": "g11-ch14-q10",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ත්‍රිකෝණ දෙකක් සමකෝණී බව පෙන්වීමට කෝණ කීයක් සමාන බව පෙන්විය යුතුද?",
-   "promptEn": "How many pairs of equal angles must be shown to prove two triangles equiangular?",
-   "options": [
-    "2",
-    "1",
-    "3",
-    "0"
-   ],
-   "optionsEn": [
-    "2",
-    "1",
-    "3",
-    "0"
-   ],
-   "correct": 0,
-   "explanation": "කෝණ දෙකක් සමාන නම් තුන්වැන්න ද සමාන (එකතුව 180°).",
-   "explanationEn": "If two match, the third does too (sum 180°).",
-   "learningOutcome": "Understand equiangular triangles"
-  },
-  {
-   "key": "g11-ch14-q11",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "ABC හි DE ∥ BC හා AD : DB = 2 : 3. DE : BC කුමක්ද?",
-   "promptEn": "In triangle ABC, DE ∥ BC and AD : DB = 2 : 3. What is DE : BC?",
-   "options": [
-    "2 : 5",
-    "2 : 3",
-    "3 : 5",
-    "4 : 9"
-   ],
-   "optionsEn": [
-    "2 : 5",
-    "2 : 3",
-    "3 : 5",
-    "4 : 9"
-   ],
-   "correct": 0,
-   "explanation": "AD : AB = 2 : 5.",
-   "explanationEn": "AD : AB = 2 : 5.",
-   "learningOutcome": "Use equiangular triangles"
-  },
-  {
-   "key": "g11-ch14-q12",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "සියලු සමපාද ත්‍රිකෝණ සමකෝණී වේ.",
-   "promptEn": "All equilateral triangles are equiangular to each other.",
-   "correct": 0,
-   "explanation": "සියලු කෝණ 60°.",
-   "explanationEn": "All angles are 60°.",
-   "learningOutcome": "Understand equiangular triangles"
-  },
-  {
-   "key": "g11-ch14-q13",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "සමකෝණී ත්‍රිකෝණ සැමවිටම අංගසම වේ.",
-   "promptEn": "Equiangular triangles are always congruent.",
-   "correct": 1,
-   "explanation": "ප්‍රමාණය වෙනස් විය හැක.",
-   "explanationEn": "They can be different sizes.",
-   "learningOutcome": "Understand equiangular triangles"
-  },
-  {
-   "key": "g11-ch14-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "ත්‍රිකෝණයක පාද දෙකක් සමානුපාතිකව බෙදන රේඛාව තුන්වන පාදයට සමාන්තර වේ.",
-   "promptEn": "A line that divides two sides of a triangle proportionally is parallel to the third side.",
-   "correct": 0,
-   "explanation": "විලෝම ප්‍රමේයය.",
-   "explanationEn": "The converse theorem.",
-   "learningOutcome": "Use the converse of the proportional division theorem"
-  },
-  {
-   "key": "g11-ch14-q15",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සමරූපී ත්‍රිකෝණ දෙකක අනුරූප පාද 4 cm හා 10 cm යි. විශාල ත්‍රිකෝණයේ තවත් පාදයක් 15 cm නම් කුඩා එකේ අනුරූප පාදය කීයද? (cm)",
-   "promptEn": "Corresponding sides of two similar triangles are 4 cm and 10 cm. Another side of the larger is 15 cm. Find the matching side of the smaller. (cm)",
-   "answer": "6",
-   "explanation": "15 × 4/10 = 6.",
-   "explanationEn": "15 × 4/10 = 6.",
-   "learningOutcome": "Use similar triangles"
-  }
- ]
+    "number": 14,
+    "part": 2,
+    "title": "සමකෝණී ත්‍රිකෝණ",
+    "titleEn": "Equiangular Triangles",
+    "outcomes": [
+        "සමකෝණී හා සමරූපී රූප හඳුනා ගැනීම",
+        "ත්‍රිකෝණයක පාදයකට සමාන්තර රේඛාවක් අනෙක් පාද සමානුපාතිකව බෙදන බව හා එහි විලෝමය",
+        "සමකෝණී ත්‍රිකෝණවල අනුරූප පාද සමානුපාතික බව හා එහි විලෝමය"
+    ],
+    "outcomesEn": [
+        "Understand equiangular and similar figures",
+        "Use that a line parallel to a side divides the other sides proportionally, and its converse",
+        "Use that corresponding sides of equiangular triangles are proportional, and its converse"
+    ],
+    "questions": [
+        {
+            "key": "g11-ch14-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "ABC හි DE ∥ BC (D, AB මත; E, AC මත). AD = 4, DB = 6, AE = 6 නම් EC කීයද?",
+            "promptEn": "In triangle ABC, DE ∥ BC with D on AB and E on AC. AD = 4, DB = 6, AE = 6. Find EC.",
+            "answer": "9",
+            "explanation": "4/6 = 6/EC → EC = 9.",
+            "explanationEn": "4/6 = 6/EC, so EC = 9.",
+            "learningOutcome": "Use the proportional division theorem"
+        },
+        {
+            "key": "g11-ch14-q02",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ABC හි DE ∥ BC. AD = 3, AB = 9, BC = 12 නම් DE කීයද?",
+            "promptEn": "In triangle ABC, DE ∥ BC. AD = 3, AB = 9, BC = 12. Find DE.",
+            "answer": "4",
+            "explanation": "DE/BC = AD/AB = 1/3.",
+            "explanationEn": "DE/BC = AD/AB = 1/3.",
+            "learningOutcome": "Use equiangular triangles"
+        },
+        {
+            "key": "g11-ch14-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "△ABC හා △PQR සමකෝණී වේ. AB = 6, PQ = 9, BC = 8 නම් QR කීයද?",
+            "promptEn": "Triangles ABC and PQR are equiangular. AB = 6, PQ = 9 and BC = 8. Find QR.",
+            "answer": "12",
+            "explanation": "9/6 = 1.5 → QR = 12.",
+            "explanationEn": "The scale factor is 1.5, so QR = 12.",
+            "learningOutcome": "Use equiangular triangles"
+        },
+        {
+            "key": "g11-ch14-q04",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "2 m උස කණුවක සෙවණැල්ල 3 m යි. එම මොහොතේ ගසක සෙවණැල්ල 18 m නම් ගසේ උස කීයද? (m)",
+            "promptEn": "A 2 m pole casts a 3 m shadow. At the same time a tree casts an 18 m shadow. How tall is the tree? (m)",
+            "answer": "12",
+            "explanation": "2/3 = h/18 → h = 12.",
+            "explanationEn": "2/3 = h/18, so h = 12.",
+            "learningOutcome": "Solve problems with similar triangles"
+        },
+        {
+            "key": "g11-ch14-q05",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "සමරූපී ත්‍රිකෝණ දෙකක අනුරූප පාද 3 : 5 අනුපාතයේ ඇත. කුඩා එකේ පරිමිතිය 24 cm නම් විශාල එකේ පරිමිතිය කීයද? (cm)",
+            "promptEn": "Two similar triangles have corresponding sides in ratio 3 : 5. The smaller has perimeter 24 cm. Find the larger perimeter. (cm)",
+            "answer": "40",
+            "explanation": "24 × 5/3 = 40.",
+            "explanationEn": "24 × 5/3 = 40.",
+            "learningOutcome": "Use similar triangles"
+        },
+        {
+            "key": "g11-ch14-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ABC හි DE ∥ BC. AD = x, DB = 4, AE = 3, EC = 6 නම් x කීයද?",
+            "promptEn": "In triangle ABC, DE ∥ BC. AD = x, DB = 4, AE = 3, EC = 6. Find x.",
+            "answer": "2",
+            "explanation": "x/4 = 3/6 → x = 2.",
+            "explanationEn": "x/4 = 3/6, so x = 2.",
+            "learningOutcome": "Use the proportional division theorem"
+        },
+        {
+            "key": "g11-ch14-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "△ABC හි ∠A = 50° හා ∠B = 60°. △PQR ට සමකෝණී නම් ∠R කීයද? (අංශක)",
+            "promptEn": "In triangle ABC, ∠A = 50° and ∠B = 60°. Triangle PQR is equiangular to it. Find ∠R. (degrees)",
+            "answer": "70",
+            "explanation": "180 − 110 = 70.",
+            "explanationEn": "180 − 110 = 70.",
+            "learningOutcome": "Understand equiangular triangles"
+        },
+        {
+            "key": "g11-ch14-q08",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "සමකෝණී ත්‍රිකෝණ යනු කුමක්ද?",
+            "promptEn": "What are equiangular triangles?",
+            "options": [
+                "අනුරූප කෝණ සමාන ත්‍රිකෝණ",
+                "පාද සියල්ල සමාන ත්‍රිකෝණ",
+                "වර්ගඵලය සමාන ත්‍රිකෝණ",
+                "සෘජුකෝණී ත්‍රිකෝණ පමණි"
+            ],
+            "optionsEn": [
+                "Triangles with equal corresponding angles",
+                "Triangles with all sides equal",
+                "Triangles with equal area",
+                "Only right triangles"
+            ],
+            "correct": 0,
+            "explanation": "කෝණ තුනම සමාන.",
+            "explanationEn": "All three angles match.",
+            "learningOutcome": "Understand equiangular triangles"
+        },
+        {
+            "key": "g11-ch14-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණවල අනුරූප පාද පිළිබඳ සත්‍ය කුමක්ද?",
+            "promptEn": "What is true about corresponding sides of equiangular triangles?",
+            "options": [
+                "සමානුපාතික වේ",
+                "සමාන වේ",
+                "ලම්බ වේ",
+                "සමාන්තර වේ"
+            ],
+            "optionsEn": [
+                "They are proportional",
+                "They are equal",
+                "They are perpendicular",
+                "They are parallel"
+            ],
+            "correct": 0,
+            "explanation": "ප්‍රමේයය.",
+            "explanationEn": "The theorem.",
+            "learningOutcome": "Use equiangular triangles"
+        },
+        {
+            "key": "g11-ch14-q10",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණ දෙකක් සමකෝණී බව පෙන්වීමට කෝණ කීයක් සමාන බව පෙන්විය යුතුද?",
+            "promptEn": "How many pairs of equal angles must be shown to prove two triangles equiangular?",
+            "options": [
+                "2",
+                "1",
+                "3",
+                "0"
+            ],
+            "optionsEn": [
+                "2",
+                "1",
+                "3",
+                "0"
+            ],
+            "correct": 0,
+            "explanation": "කෝණ දෙකක් සමාන නම් තුන්වැන්න ද සමාන (එකතුව 180°).",
+            "explanationEn": "If two match, the third does too (sum 180°).",
+            "learningOutcome": "Understand equiangular triangles"
+        },
+        {
+            "key": "g11-ch14-q11",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "ABC හි DE ∥ BC හා AD : DB = 2 : 3. DE : BC කුමක්ද?",
+            "promptEn": "In triangle ABC, DE ∥ BC and AD : DB = 2 : 3. What is DE : BC?",
+            "options": [
+                "2 : 5",
+                "2 : 3",
+                "3 : 5",
+                "4 : 9"
+            ],
+            "optionsEn": [
+                "2 : 5",
+                "2 : 3",
+                "3 : 5",
+                "4 : 9"
+            ],
+            "correct": 0,
+            "explanation": "AD : AB = 2 : 5.",
+            "explanationEn": "AD : AB = 2 : 5.",
+            "learningOutcome": "Use equiangular triangles"
+        },
+        {
+            "key": "g11-ch14-q12",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "සියලු සමපාද ත්‍රිකෝණ සමකෝණී වේ.",
+            "promptEn": "All equilateral triangles are equiangular to each other.",
+            "correct": 0,
+            "explanation": "සියලු කෝණ 60°.",
+            "explanationEn": "All angles are 60°.",
+            "learningOutcome": "Understand equiangular triangles"
+        },
+        {
+            "key": "g11-ch14-q13",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ සැමවිටම අංගසම වේ.",
+            "promptEn": "Equiangular triangles are always congruent.",
+            "correct": 1,
+            "explanation": "ප්‍රමාණය වෙනස් විය හැක.",
+            "explanationEn": "They can be different sizes.",
+            "learningOutcome": "Understand equiangular triangles"
+        },
+        {
+            "key": "g11-ch14-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "ත්‍රිකෝණයක පාද දෙකක් සමානුපාතිකව බෙදන රේඛාව තුන්වන පාදයට සමාන්තර වේ.",
+            "promptEn": "A line that divides two sides of a triangle proportionally is parallel to the third side.",
+            "correct": 0,
+            "explanation": "විලෝම ප්‍රමේයය.",
+            "explanationEn": "The converse theorem.",
+            "learningOutcome": "Use the converse of the proportional division theorem"
+        },
+        {
+            "key": "g11-ch14-q15",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සමරූපී ත්‍රිකෝණ දෙකක අනුරූප පාද 4 cm හා 10 cm යි. විශාල ත්‍රිකෝණයේ තවත් පාදයක් 15 cm නම් කුඩා එකේ අනුරූප පාදය කීයද? (cm)",
+            "promptEn": "Corresponding sides of two similar triangles are 4 cm and 10 cm. Another side of the larger is 15 cm. Find the matching side of the smaller. (cm)",
+            "answer": "6",
+            "explanation": "15 × 4/10 = 6.",
+            "explanationEn": "15 × 4/10 = 6.",
+            "learningOutcome": "Use similar triangles"
+        },
+        {
+            "key": "g11-ch14-g001",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 3. පාදය 6 cm → ?",
+            "promptEn": "Similar triangles, scale factor 3. A side of 6 cm becomes?",
+            "options": [
+                "16 cm",
+                "21 cm",
+                "19 cm",
+                "18 cm"
+            ],
+            "optionsEn": [
+                "16 cm",
+                "21 cm",
+                "19 cm",
+                "18 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 18 cm",
+            "explanationEn": "Correct answer: 18 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g002",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 2. පාදය 9 cm → ?",
+            "promptEn": "Similar triangles, scale factor 2. A side of 9 cm becomes?",
+            "options": [
+                "16 cm",
+                "21 cm",
+                "19 cm",
+                "18 cm"
+            ],
+            "optionsEn": [
+                "16 cm",
+                "21 cm",
+                "19 cm",
+                "18 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 18 cm",
+            "explanationEn": "Correct answer: 18 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g003",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 2. පාදය 2 cm → ?",
+            "promptEn": "Similar triangles, scale factor 2. A side of 2 cm becomes?",
+            "options": [
+                "2 cm",
+                "7 cm",
+                "5 cm",
+                "4 cm"
+            ],
+            "optionsEn": [
+                "2 cm",
+                "7 cm",
+                "5 cm",
+                "4 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4 cm",
+            "explanationEn": "Correct answer: 4 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g004",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 3. පාදය 5 cm → ?",
+            "promptEn": "Similar triangles, scale factor 3. A side of 5 cm becomes?",
+            "options": [
+                "16 cm",
+                "18 cm",
+                "13 cm",
+                "15 cm"
+            ],
+            "optionsEn": [
+                "16 cm",
+                "18 cm",
+                "13 cm",
+                "15 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 15 cm",
+            "explanationEn": "Correct answer: 15 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g005",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 4. පාදය 8 cm → ?",
+            "promptEn": "Similar triangles, scale factor 4. A side of 8 cm becomes?",
+            "options": [
+                "32 cm",
+                "30 cm",
+                "33 cm",
+                "42 cm"
+            ],
+            "optionsEn": [
+                "32 cm",
+                "30 cm",
+                "33 cm",
+                "42 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 32 cm",
+            "explanationEn": "Correct answer: 32 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g006",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 2. පාදය 5 cm → ?",
+            "promptEn": "Similar triangles, scale factor 2. A side of 5 cm becomes?",
+            "options": [
+                "8 cm",
+                "10 cm",
+                "13 cm",
+                "11 cm"
+            ],
+            "optionsEn": [
+                "8 cm",
+                "10 cm",
+                "13 cm",
+                "11 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 10 cm",
+            "explanationEn": "Correct answer: 10 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g007",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 4. පාදය 3 cm → ?",
+            "promptEn": "Similar triangles, scale factor 4. A side of 3 cm becomes?",
+            "options": [
+                "13 cm",
+                "10 cm",
+                "12 cm",
+                "15 cm"
+            ],
+            "optionsEn": [
+                "13 cm",
+                "10 cm",
+                "12 cm",
+                "15 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 12 cm",
+            "explanationEn": "Correct answer: 12 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g008",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 4. පාදය 9 cm → ?",
+            "promptEn": "Similar triangles, scale factor 4. A side of 9 cm becomes?",
+            "options": [
+                "36 cm",
+                "46 cm",
+                "37 cm",
+                "34 cm"
+            ],
+            "optionsEn": [
+                "36 cm",
+                "46 cm",
+                "37 cm",
+                "34 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 36 cm",
+            "explanationEn": "Correct answer: 36 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g009",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 4. පාදය 7 cm → ?",
+            "promptEn": "Similar triangles, scale factor 4. A side of 7 cm becomes?",
+            "options": [
+                "26 cm",
+                "38 cm",
+                "29 cm",
+                "28 cm"
+            ],
+            "optionsEn": [
+                "26 cm",
+                "38 cm",
+                "29 cm",
+                "28 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 28 cm",
+            "explanationEn": "Correct answer: 28 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g010",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 2. පාදය 7 cm → ?",
+            "promptEn": "Similar triangles, scale factor 2. A side of 7 cm becomes?",
+            "options": [
+                "15 cm",
+                "14 cm",
+                "12 cm",
+                "17 cm"
+            ],
+            "optionsEn": [
+                "15 cm",
+                "14 cm",
+                "12 cm",
+                "17 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 14 cm",
+            "explanationEn": "Correct answer: 14 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g011",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 4. පාදය 2 cm → ?",
+            "promptEn": "Similar triangles, scale factor 4. A side of 2 cm becomes?",
+            "options": [
+                "8 cm",
+                "11 cm",
+                "6 cm",
+                "9 cm"
+            ],
+            "optionsEn": [
+                "8 cm",
+                "11 cm",
+                "6 cm",
+                "9 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8 cm",
+            "explanationEn": "Correct answer: 8 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g012",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 2. පාදය 6 cm → ?",
+            "promptEn": "Similar triangles, scale factor 2. A side of 6 cm becomes?",
+            "options": [
+                "13 cm",
+                "12 cm",
+                "10 cm",
+                "15 cm"
+            ],
+            "optionsEn": [
+                "13 cm",
+                "12 cm",
+                "10 cm",
+                "15 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 12 cm",
+            "explanationEn": "Correct answer: 12 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g013",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 4. පාදය 4 cm → ?",
+            "promptEn": "Similar triangles, scale factor 4. A side of 4 cm becomes?",
+            "options": [
+                "19 cm",
+                "16 cm",
+                "17 cm",
+                "14 cm"
+            ],
+            "optionsEn": [
+                "19 cm",
+                "16 cm",
+                "17 cm",
+                "14 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 16 cm",
+            "explanationEn": "Correct answer: 16 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g014",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 3. පාදය 9 cm → ?",
+            "promptEn": "Similar triangles, scale factor 3. A side of 9 cm becomes?",
+            "options": [
+                "27 cm",
+                "25 cm",
+                "28 cm",
+                "37 cm"
+            ],
+            "optionsEn": [
+                "27 cm",
+                "25 cm",
+                "28 cm",
+                "37 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 27 cm",
+            "explanationEn": "Correct answer: 27 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g015",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 3. පාදය 3 cm → ?",
+            "promptEn": "Similar triangles, scale factor 3. A side of 3 cm becomes?",
+            "options": [
+                "7 cm",
+                "9 cm",
+                "10 cm",
+                "12 cm"
+            ],
+            "optionsEn": [
+                "7 cm",
+                "9 cm",
+                "10 cm",
+                "12 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 9 cm",
+            "explanationEn": "Correct answer: 9 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g016",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 3. පාදය 4 cm → ?",
+            "promptEn": "Similar triangles, scale factor 3. A side of 4 cm becomes?",
+            "options": [
+                "15 cm",
+                "10 cm",
+                "13 cm",
+                "12 cm"
+            ],
+            "optionsEn": [
+                "15 cm",
+                "10 cm",
+                "13 cm",
+                "12 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 12 cm",
+            "explanationEn": "Correct answer: 12 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g017",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 2. පාදය 4 cm → ?",
+            "promptEn": "Similar triangles, scale factor 2. A side of 4 cm becomes?",
+            "options": [
+                "6 cm",
+                "11 cm",
+                "9 cm",
+                "8 cm"
+            ],
+            "optionsEn": [
+                "6 cm",
+                "11 cm",
+                "9 cm",
+                "8 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8 cm",
+            "explanationEn": "Correct answer: 8 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g018",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 3. පාදය 2 cm → ?",
+            "promptEn": "Similar triangles, scale factor 3. A side of 2 cm becomes?",
+            "options": [
+                "4 cm",
+                "7 cm",
+                "6 cm",
+                "9 cm"
+            ],
+            "optionsEn": [
+                "4 cm",
+                "7 cm",
+                "6 cm",
+                "9 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6 cm",
+            "explanationEn": "Correct answer: 6 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g019",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 3. පාදය 7 cm → ?",
+            "promptEn": "Similar triangles, scale factor 3. A side of 7 cm becomes?",
+            "options": [
+                "31 cm",
+                "19 cm",
+                "21 cm",
+                "22 cm"
+            ],
+            "optionsEn": [
+                "31 cm",
+                "19 cm",
+                "21 cm",
+                "22 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 21 cm",
+            "explanationEn": "Correct answer: 21 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g020",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 3. පාදය 8 cm → ?",
+            "promptEn": "Similar triangles, scale factor 3. A side of 8 cm becomes?",
+            "options": [
+                "22 cm",
+                "25 cm",
+                "34 cm",
+                "24 cm"
+            ],
+            "optionsEn": [
+                "22 cm",
+                "25 cm",
+                "34 cm",
+                "24 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 24 cm",
+            "explanationEn": "Correct answer: 24 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g021",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 2. පාදය 8 cm → ?",
+            "promptEn": "Similar triangles, scale factor 2. A side of 8 cm becomes?",
+            "options": [
+                "19 cm",
+                "17 cm",
+                "14 cm",
+                "16 cm"
+            ],
+            "optionsEn": [
+                "19 cm",
+                "17 cm",
+                "14 cm",
+                "16 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 16 cm",
+            "explanationEn": "Correct answer: 16 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g022",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 4. පාදය 5 cm → ?",
+            "promptEn": "Similar triangles, scale factor 4. A side of 5 cm becomes?",
+            "options": [
+                "18 cm",
+                "30 cm",
+                "21 cm",
+                "20 cm"
+            ],
+            "optionsEn": [
+                "18 cm",
+                "30 cm",
+                "21 cm",
+                "20 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 20 cm",
+            "explanationEn": "Correct answer: 20 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g023",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 4. පාදය 6 cm → ?",
+            "promptEn": "Similar triangles, scale factor 4. A side of 6 cm becomes?",
+            "options": [
+                "24 cm",
+                "34 cm",
+                "22 cm",
+                "25 cm"
+            ],
+            "optionsEn": [
+                "24 cm",
+                "34 cm",
+                "22 cm",
+                "25 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 24 cm",
+            "explanationEn": "Correct answer: 24 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        },
+        {
+            "key": "g11-ch14-g024",
+            "generated": true,
+            "topic": "similar",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමකෝණී ත්‍රිකෝණ, පරිමාණ සාධකය 2. පාදය 3 cm → ?",
+            "promptEn": "Similar triangles, scale factor 2. A side of 3 cm becomes?",
+            "options": [
+                "9 cm",
+                "4 cm",
+                "6 cm",
+                "7 cm"
+            ],
+            "optionsEn": [
+                "9 cm",
+                "4 cm",
+                "6 cm",
+                "7 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6 cm",
+            "explanationEn": "Correct answer: 6 cm",
+            "learningOutcome": "Equiangular Triangles: practice (similar)"
+        }
+    ]
 }

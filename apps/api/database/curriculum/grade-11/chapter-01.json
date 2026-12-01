@@ -1,241 +1,3616 @@
 {
- "number": 1,
- "part": 1,
- "title": "තාත්වික සංඛ්‍යා",
- "titleEn": "Real Numbers",
- "outcomes": [
-  "සංඛ්‍යා කුලක විමර්ශනය",
-  "කරණී ආශ්‍රිත මූලික ගණිත කර්ම"
- ],
- "outcomesEn": [
-  "Investigate number sets",
-  "Carry out basic operations with surds"
- ],
- "questions": [
-  {
-   "key": "g11-ch01-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පහත සංඛ්‍යා අතරින් අපරිමේය සංඛ්‍යාව කුමක්ද?",
-   "promptEn": "Which of these numbers is irrational?",
-   "options": [
-    "√2",
-    "√9",
-    "0.25",
-    "3/7"
-   ],
-   "optionsEn": [
-    "√2",
-    "√9",
-    "0.25",
-    "3/7"
-   ],
-   "correct": 0,
-   "explanation": "√2 භාග ලෙස ලිවිය නොහැක.",
-   "explanationEn": "√2 cannot be written as a fraction.",
-   "learningOutcome": "Investigate number sets"
-  },
-  {
-   "key": "g11-ch01-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "−5 අයත් වන්නේ කුමන සංඛ්‍යා කුලකයටද?",
-   "promptEn": "Which number set does −5 belong to?",
-   "options": [
-    "නිඛිල",
-    "ස්වාභාවික සංඛ්‍යා",
-    "අපරිමේය සංඛ්‍යා",
-    "පූර්ණ සංඛ්‍යා පමණි"
-   ],
-   "optionsEn": [
-    "Integers",
-    "Natural numbers",
-    "Irrational numbers",
-    "Only whole numbers"
-   ],
-   "correct": 0,
-   "explanation": "−5 සෘණ නිඛිලයකි.",
-   "explanationEn": "−5 is a negative integer.",
-   "learningOutcome": "Investigate number sets"
-  },
-  {
-   "key": "g11-ch01-q03",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "සෑම පරිමේය සංඛ්‍යාවක්ම තාත්වික සංඛ්‍යාවකි.",
-   "promptEn": "Every rational number is a real number.",
-   "correct": 0,
-   "explanation": "තාත්වික සංඛ්‍යා = පරිමේය + අපරිමේය.",
-   "explanationEn": "Real numbers are the rationals together with the irrationals.",
-   "learningOutcome": "Investigate number sets"
-  },
-  {
-   "key": "g11-ch01-q04",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "0.333... (පුනරාවර්තන) අපරිමේය සංඛ්‍යාවකි.",
-   "promptEn": "0.333... (recurring) is an irrational number.",
-   "correct": 1,
-   "explanation": "0.333... = 1/3, පරිමේයයි.",
-   "explanationEn": "0.333... = 1/3, which is rational.",
-   "learningOutcome": "Investigate number sets"
-  },
-  {
-   "key": "g11-ch01-q05",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "√3 × √12 හි අගය කීයද?",
-   "promptEn": "What is √3 × √12?",
-   "answer": "6",
-   "explanation": "√36 = 6.",
-   "explanationEn": "√36 = 6.",
-   "learningOutcome": "Multiply surds"
-  },
-  {
-   "key": "g11-ch01-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "√50 = a√2 නම් a කීයද?",
-   "promptEn": "If √50 = a√2, find a.",
-   "answer": "5",
-   "explanation": "√50 = √(25 × 2) = 5√2.",
-   "explanationEn": "√50 = √(25 × 2) = 5√2.",
-   "learningOutcome": "Simplify surds"
-  },
-  {
-   "key": "g11-ch01-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "3√5 + 4√5 = k√5 නම් k කීයද?",
-   "promptEn": "If 3√5 + 4√5 = k√5, find k.",
-   "answer": "7",
-   "explanation": "සමාන කරණී එකතු කරයි.",
-   "explanationEn": "Add like surds.",
-   "learningOutcome": "Add surds"
-  },
-  {
-   "key": "g11-ch01-q08",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "√18 + √8 = k√2 නම් k කීයද?",
-   "promptEn": "If √18 + √8 = k√2, find k.",
-   "answer": "5",
-   "explanation": "3√2 + 2√2 = 5√2.",
-   "explanationEn": "3√2 + 2√2 = 5√2.",
-   "learningOutcome": "Add surds"
-  },
-  {
-   "key": "g11-ch01-q09",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "√75 − √27 = k√3 නම් k කීයද?",
-   "promptEn": "If √75 − √27 = k√3, find k.",
-   "answer": "2",
-   "explanation": "5√3 − 3√3 = 2√3.",
-   "explanationEn": "5√3 − 3√3 = 2√3.",
-   "learningOutcome": "Subtract surds"
-  },
-  {
-   "key": "g11-ch01-q10",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "(√5 + 2)(√5 − 2) හි අගය කීයද?",
-   "promptEn": "What is (√5 + 2)(√5 − 2)?",
-   "answer": "1",
-   "explanation": "5 − 4 = 1.",
-   "explanationEn": "5 − 4 = 1.",
-   "learningOutcome": "Multiply surds"
-  },
-  {
-   "key": "g11-ch01-q11",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "2√3 × 3√3 හි අගය කීයද?",
-   "promptEn": "What is 2√3 × 3√3?",
-   "answer": "18",
-   "explanation": "6 × 3 = 18.",
-   "explanationEn": "6 × 3 = 18.",
-   "learningOutcome": "Multiply surds"
-  },
-  {
-   "key": "g11-ch01-q12",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "6/√3 හි හරය පරිමේය කළ විට කුමක්ද?",
-   "promptEn": "Rationalize the denominator of 6/√3.",
-   "options": [
-    "2√3",
-    "6√3",
-    "√3/6",
-    "3√2"
-   ],
-   "optionsEn": [
-    "2√3",
-    "6√3",
-    "√3/6",
-    "3√2"
-   ],
-   "correct": 0,
-   "explanation": "6√3/3 = 2√3.",
-   "explanationEn": "6√3/3 = 2√3.",
-   "learningOutcome": "Rationalize denominators"
-  },
-  {
-   "key": "g11-ch01-q13",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "√48 සරලම කරණී ආකාරයෙන් කුමක්ද?",
-   "promptEn": "Write √48 in simplest surd form.",
-   "options": [
-    "4√3",
-    "3√4",
-    "2√12",
-    "16√3"
-   ],
-   "optionsEn": [
-    "4√3",
-    "3√4",
-    "2√12",
-    "16√3"
-   ],
-   "correct": 0,
-   "explanation": "√(16 × 3) = 4√3.",
-   "explanationEn": "√(16 × 3) = 4√3.",
-   "learningOutcome": "Simplify surds"
-  },
-  {
-   "key": "g11-ch01-q14",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "1/(√3 − 1) හි හරය පරිමේය කළ විට කුමක්ද?",
-   "promptEn": "Rationalize the denominator of 1/(√3 − 1).",
-   "options": [
-    "(√3 + 1)/2",
-    "√3 + 1",
-    "(√3 − 1)/2",
-    "(√3 + 1)/4"
-   ],
-   "optionsEn": [
-    "(√3 + 1)/2",
-    "√3 + 1",
-    "(√3 − 1)/2",
-    "(√3 + 1)/4"
-   ],
-   "correct": 0,
-   "explanation": "(√3 + 1) න් ගුණ කළ විට හරය 3 − 1 = 2.",
-   "explanationEn": "Multiplying by (√3 + 1) gives denominator 3 − 1 = 2.",
-   "learningOutcome": "Rationalize denominators"
-  },
-  {
-   "key": "g11-ch01-q15",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "√2 + √3 = √5 වේ.",
-   "promptEn": "√2 + √3 = √5.",
-   "correct": 1,
-   "explanation": "√2 + √3 ≈ 3.15, √5 ≈ 2.24.",
-   "explanationEn": "√2 + √3 ≈ 3.15 but √5 ≈ 2.24.",
-   "learningOutcome": "Add surds"
-  }
- ]
+    "number": 1,
+    "part": 1,
+    "title": "තාත්වික සංඛ්‍යා",
+    "titleEn": "Real Numbers",
+    "outcomes": [
+        "සංඛ්‍යා කුලක විමර්ශනය",
+        "කරණී ආශ්‍රිත මූලික ගණිත කර්ම"
+    ],
+    "outcomesEn": [
+        "Investigate number sets",
+        "Carry out basic operations with surds"
+    ],
+    "questions": [
+        {
+            "key": "g11-ch01-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පහත සංඛ්‍යා අතරින් අපරිමේය සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "Which of these numbers is irrational?",
+            "options": [
+                "√2",
+                "√9",
+                "0.25",
+                "3/7"
+            ],
+            "optionsEn": [
+                "√2",
+                "√9",
+                "0.25",
+                "3/7"
+            ],
+            "correct": 0,
+            "explanation": "√2 භාග ලෙස ලිවිය නොහැක.",
+            "explanationEn": "√2 cannot be written as a fraction.",
+            "learningOutcome": "Investigate number sets"
+        },
+        {
+            "key": "g11-ch01-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "−5 අයත් වන්නේ කුමන සංඛ්‍යා කුලකයටද?",
+            "promptEn": "Which number set does −5 belong to?",
+            "options": [
+                "නිඛිල",
+                "ස්වාභාවික සංඛ්‍යා",
+                "අපරිමේය සංඛ්‍යා",
+                "පූර්ණ සංඛ්‍යා පමණි"
+            ],
+            "optionsEn": [
+                "Integers",
+                "Natural numbers",
+                "Irrational numbers",
+                "Only whole numbers"
+            ],
+            "correct": 0,
+            "explanation": "−5 සෘණ නිඛිලයකි.",
+            "explanationEn": "−5 is a negative integer.",
+            "learningOutcome": "Investigate number sets"
+        },
+        {
+            "key": "g11-ch01-q03",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "සෑම පරිමේය සංඛ්‍යාවක්ම තාත්වික සංඛ්‍යාවකි.",
+            "promptEn": "Every rational number is a real number.",
+            "correct": 0,
+            "explanation": "තාත්වික සංඛ්‍යා = පරිමේය + අපරිමේය.",
+            "explanationEn": "Real numbers are the rationals together with the irrationals.",
+            "learningOutcome": "Investigate number sets"
+        },
+        {
+            "key": "g11-ch01-q04",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "0.333... (පුනරාවර්තන) අපරිමේය සංඛ්‍යාවකි.",
+            "promptEn": "0.333... (recurring) is an irrational number.",
+            "correct": 1,
+            "explanation": "0.333... = 1/3, පරිමේයයි.",
+            "explanationEn": "0.333... = 1/3, which is rational.",
+            "learningOutcome": "Investigate number sets"
+        },
+        {
+            "key": "g11-ch01-q05",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "√3 × √12 හි අගය කීයද?",
+            "promptEn": "What is √3 × √12?",
+            "answer": "6",
+            "explanation": "√36 = 6.",
+            "explanationEn": "√36 = 6.",
+            "learningOutcome": "Multiply surds"
+        },
+        {
+            "key": "g11-ch01-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "√50 = a√2 නම් a කීයද?",
+            "promptEn": "If √50 = a√2, find a.",
+            "answer": "5",
+            "explanation": "√50 = √(25 × 2) = 5√2.",
+            "explanationEn": "√50 = √(25 × 2) = 5√2.",
+            "learningOutcome": "Simplify surds"
+        },
+        {
+            "key": "g11-ch01-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "3√5 + 4√5 = k√5 නම් k කීයද?",
+            "promptEn": "If 3√5 + 4√5 = k√5, find k.",
+            "answer": "7",
+            "explanation": "සමාන කරණී එකතු කරයි.",
+            "explanationEn": "Add like surds.",
+            "learningOutcome": "Add surds"
+        },
+        {
+            "key": "g11-ch01-q08",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "√18 + √8 = k√2 නම් k කීයද?",
+            "promptEn": "If √18 + √8 = k√2, find k.",
+            "answer": "5",
+            "explanation": "3√2 + 2√2 = 5√2.",
+            "explanationEn": "3√2 + 2√2 = 5√2.",
+            "learningOutcome": "Add surds"
+        },
+        {
+            "key": "g11-ch01-q09",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "√75 − √27 = k√3 නම් k කීයද?",
+            "promptEn": "If √75 − √27 = k√3, find k.",
+            "answer": "2",
+            "explanation": "5√3 − 3√3 = 2√3.",
+            "explanationEn": "5√3 − 3√3 = 2√3.",
+            "learningOutcome": "Subtract surds"
+        },
+        {
+            "key": "g11-ch01-q10",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "(√5 + 2)(√5 − 2) හි අගය කීයද?",
+            "promptEn": "What is (√5 + 2)(√5 − 2)?",
+            "answer": "1",
+            "explanation": "5 − 4 = 1.",
+            "explanationEn": "5 − 4 = 1.",
+            "learningOutcome": "Multiply surds"
+        },
+        {
+            "key": "g11-ch01-q11",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "2√3 × 3√3 හි අගය කීයද?",
+            "promptEn": "What is 2√3 × 3√3?",
+            "answer": "18",
+            "explanation": "6 × 3 = 18.",
+            "explanationEn": "6 × 3 = 18.",
+            "learningOutcome": "Multiply surds"
+        },
+        {
+            "key": "g11-ch01-q12",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6/√3 හි හරය පරිමේය කළ විට කුමක්ද?",
+            "promptEn": "Rationalize the denominator of 6/√3.",
+            "options": [
+                "2√3",
+                "6√3",
+                "√3/6",
+                "3√2"
+            ],
+            "optionsEn": [
+                "2√3",
+                "6√3",
+                "√3/6",
+                "3√2"
+            ],
+            "correct": 0,
+            "explanation": "6√3/3 = 2√3.",
+            "explanationEn": "6√3/3 = 2√3.",
+            "learningOutcome": "Rationalize denominators"
+        },
+        {
+            "key": "g11-ch01-q13",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√48 සරලම කරණී ආකාරයෙන් කුමක්ද?",
+            "promptEn": "Write √48 in simplest surd form.",
+            "options": [
+                "4√3",
+                "3√4",
+                "2√12",
+                "16√3"
+            ],
+            "optionsEn": [
+                "4√3",
+                "3√4",
+                "2√12",
+                "16√3"
+            ],
+            "correct": 0,
+            "explanation": "√(16 × 3) = 4√3.",
+            "explanationEn": "√(16 × 3) = 4√3.",
+            "learningOutcome": "Simplify surds"
+        },
+        {
+            "key": "g11-ch01-q14",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "1/(√3 − 1) හි හරය පරිමේය කළ විට කුමක්ද?",
+            "promptEn": "Rationalize the denominator of 1/(√3 − 1).",
+            "options": [
+                "(√3 + 1)/2",
+                "√3 + 1",
+                "(√3 − 1)/2",
+                "(√3 + 1)/4"
+            ],
+            "optionsEn": [
+                "(√3 + 1)/2",
+                "√3 + 1",
+                "(√3 − 1)/2",
+                "(√3 + 1)/4"
+            ],
+            "correct": 0,
+            "explanation": "(√3 + 1) න් ගුණ කළ විට හරය 3 − 1 = 2.",
+            "explanationEn": "Multiplying by (√3 + 1) gives denominator 3 − 1 = 2.",
+            "learningOutcome": "Rationalize denominators"
+        },
+        {
+            "key": "g11-ch01-q15",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "√2 + √3 = √5 වේ.",
+            "promptEn": "√2 + √3 = √5.",
+            "correct": 1,
+            "explanation": "√2 + √3 ≈ 3.15, √5 ≈ 2.24.",
+            "explanationEn": "√2 + √3 ≈ 3.15 but √5 ≈ 2.24.",
+            "learningOutcome": "Add surds"
+        },
+        {
+            "key": "g11-ch01-g001",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අපරිමේය සංඛ්‍යාව?",
+            "promptEn": "Which is irrational?",
+            "options": [
+                "0.25",
+                "3/7",
+                "√2",
+                "√25"
+            ],
+            "optionsEn": [
+                "0.25",
+                "3/7",
+                "√2",
+                "√25"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: √2",
+            "explanationEn": "Correct answer: √2",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g002",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අපරිමේය සංඛ්‍යාව?",
+            "promptEn": "Which is irrational?",
+            "options": [
+                "0.25",
+                "√4",
+                "√6",
+                "3/7"
+            ],
+            "optionsEn": [
+                "0.25",
+                "√4",
+                "√6",
+                "3/7"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: √6",
+            "explanationEn": "Correct answer: √6",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g003",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අපරිමේය සංඛ්‍යාව?",
+            "promptEn": "Which is irrational?",
+            "options": [
+                "√3",
+                "3/7",
+                "0.25",
+                "√4"
+            ],
+            "optionsEn": [
+                "√3",
+                "3/7",
+                "0.25",
+                "√4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: √3",
+            "explanationEn": "Correct answer: √3",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g004",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√32 සරල කරන්න",
+            "promptEn": "Simplify √32",
+            "options": [
+                "4√3",
+                "16√2",
+                "2√4",
+                "4√2"
+            ],
+            "optionsEn": [
+                "4√3",
+                "16√2",
+                "2√4",
+                "4√2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4√2",
+            "explanationEn": "Correct answer: 4√2",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g005",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√45 සරල කරන්න",
+            "promptEn": "Simplify √45",
+            "options": [
+                "3√5",
+                "5√3",
+                "9√5",
+                "3√6"
+            ],
+            "optionsEn": [
+                "3√5",
+                "5√3",
+                "9√5",
+                "3√6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3√5",
+            "explanationEn": "Correct answer: 3√5",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g006",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√175 සරල කරන්න",
+            "promptEn": "Simplify √175",
+            "options": [
+                "7√5",
+                "25√7",
+                "5√7",
+                "5√8"
+            ],
+            "optionsEn": [
+                "7√5",
+                "25√7",
+                "5√7",
+                "5√8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5√7",
+            "explanationEn": "Correct answer: 5√7",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g007",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√18 සරල කරන්න",
+            "promptEn": "Simplify √18",
+            "options": [
+                "2√3",
+                "9√2",
+                "3√3",
+                "3√2"
+            ],
+            "optionsEn": [
+                "2√3",
+                "9√2",
+                "3√3",
+                "3√2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3√2",
+            "explanationEn": "Correct answer: 3√2",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g008",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අපරිමේය සංඛ්‍යාව?",
+            "promptEn": "Which is irrational?",
+            "options": [
+                "0.25",
+                "3/7",
+                "√5",
+                "√4"
+            ],
+            "optionsEn": [
+                "0.25",
+                "3/7",
+                "√5",
+                "√4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: √5",
+            "explanationEn": "Correct answer: √5",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g009",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√80 සරල කරන්න",
+            "promptEn": "Simplify √80",
+            "options": [
+                "5√4",
+                "4√6",
+                "16√5",
+                "4√5"
+            ],
+            "optionsEn": [
+                "5√4",
+                "4√6",
+                "16√5",
+                "4√5"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4√5",
+            "explanationEn": "Correct answer: 4√5",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g010",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√12 සරල කරන්න",
+            "promptEn": "Simplify √12",
+            "options": [
+                "3√2",
+                "2√3",
+                "2√4",
+                "4√3"
+            ],
+            "optionsEn": [
+                "3√2",
+                "2√3",
+                "2√4",
+                "4√3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2√3",
+            "explanationEn": "Correct answer: 2√3",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g011",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√75 සරල කරන්න",
+            "promptEn": "Simplify √75",
+            "options": [
+                "5√3",
+                "3√5",
+                "5√4",
+                "25√3"
+            ],
+            "optionsEn": [
+                "5√3",
+                "3√5",
+                "5√4",
+                "25√3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5√3",
+            "explanationEn": "Correct answer: 5√3",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g012",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අපරිමේය සංඛ්‍යාව?",
+            "promptEn": "Which is irrational?",
+            "options": [
+                "3/7",
+                "0.25",
+                "√7",
+                "√16"
+            ],
+            "optionsEn": [
+                "3/7",
+                "0.25",
+                "√7",
+                "√16"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: √7",
+            "explanationEn": "Correct answer: √7",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g013",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√63 සරල කරන්න",
+            "promptEn": "Simplify √63",
+            "options": [
+                "7√3",
+                "9√7",
+                "3√8",
+                "3√7"
+            ],
+            "optionsEn": [
+                "7√3",
+                "9√7",
+                "3√8",
+                "3√7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3√7",
+            "explanationEn": "Correct answer: 3√7",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g014",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√24 සරල කරන්න",
+            "promptEn": "Simplify √24",
+            "options": [
+                "2√6",
+                "2√7",
+                "6√2",
+                "4√6"
+            ],
+            "optionsEn": [
+                "2√6",
+                "2√7",
+                "6√2",
+                "4√6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2√6",
+            "explanationEn": "Correct answer: 2√6",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g015",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√20 සරල කරන්න",
+            "promptEn": "Simplify √20",
+            "options": [
+                "2√5",
+                "5√2",
+                "4√5",
+                "2√6"
+            ],
+            "optionsEn": [
+                "2√5",
+                "5√2",
+                "4√5",
+                "2√6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2√5",
+            "explanationEn": "Correct answer: 2√5",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g016",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√54 සරල කරන්න",
+            "promptEn": "Simplify √54",
+            "options": [
+                "6√3",
+                "3√6",
+                "3√7",
+                "9√6"
+            ],
+            "optionsEn": [
+                "6√3",
+                "3√6",
+                "3√7",
+                "9√6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3√6",
+            "explanationEn": "Correct answer: 3√6",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g017",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√50 සරල කරන්න",
+            "promptEn": "Simplify √50",
+            "options": [
+                "2√5",
+                "5√2",
+                "25√2",
+                "5√3"
+            ],
+            "optionsEn": [
+                "2√5",
+                "5√2",
+                "25√2",
+                "5√3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5√2",
+            "explanationEn": "Correct answer: 5√2",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g018",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√112 සරල කරන්න",
+            "promptEn": "Simplify √112",
+            "options": [
+                "4√8",
+                "7√4",
+                "16√7",
+                "4√7"
+            ],
+            "optionsEn": [
+                "4√8",
+                "7√4",
+                "16√7",
+                "4√7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4√7",
+            "explanationEn": "Correct answer: 4√7",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g019",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√150 සරල කරන්න",
+            "promptEn": "Simplify √150",
+            "options": [
+                "25√6",
+                "6√5",
+                "5√6",
+                "5√7"
+            ],
+            "optionsEn": [
+                "25√6",
+                "6√5",
+                "5√6",
+                "5√7"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5√6",
+            "explanationEn": "Correct answer: 5√6",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g020",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√48 සරල කරන්න",
+            "promptEn": "Simplify √48",
+            "options": [
+                "3√4",
+                "4√3",
+                "4√4",
+                "16√3"
+            ],
+            "optionsEn": [
+                "3√4",
+                "4√3",
+                "4√4",
+                "16√3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4√3",
+            "explanationEn": "Correct answer: 4√3",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g021",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√96 සරල කරන්න",
+            "promptEn": "Simplify √96",
+            "options": [
+                "4√6",
+                "6√4",
+                "4√7",
+                "16√6"
+            ],
+            "optionsEn": [
+                "4√6",
+                "6√4",
+                "4√7",
+                "16√6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4√6",
+            "explanationEn": "Correct answer: 4√6",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g022",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6√2 + 7√2",
+            "promptEn": "6√2 + 7√2",
+            "options": [
+                "13√4",
+                "14√2",
+                "42√2",
+                "13√2"
+            ],
+            "optionsEn": [
+                "13√4",
+                "14√2",
+                "42√2",
+                "13√2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 13√2",
+            "explanationEn": "Correct answer: 13√2",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g023",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7√7 + 5√7",
+            "promptEn": "7√7 + 5√7",
+            "options": [
+                "35√7",
+                "12√14",
+                "12√7",
+                "13√7"
+            ],
+            "optionsEn": [
+                "35√7",
+                "12√14",
+                "12√7",
+                "13√7"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 12√7",
+            "explanationEn": "Correct answer: 12√7",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g024",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6√3 = √?",
+            "promptEn": "6√3 as a single square root",
+            "options": [
+                "√18",
+                "√9",
+                "√108",
+                "√39"
+            ],
+            "optionsEn": [
+                "√18",
+                "√9",
+                "√108",
+                "√39"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: √108",
+            "explanationEn": "Correct answer: √108",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g025",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "0.7̇ භාගයක් ලෙස",
+            "promptEn": "0.7̇ as a fraction",
+            "options": [
+                "7/99",
+                "7/10",
+                "7/9",
+                "8/9"
+            ],
+            "optionsEn": [
+                "7/99",
+                "7/10",
+                "7/9",
+                "8/9"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 7/9",
+            "explanationEn": "Correct answer: 7/9",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g026",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4√5 = √?",
+            "promptEn": "4√5 as a single square root",
+            "options": [
+                "√80",
+                "√20",
+                "√21",
+                "√9"
+            ],
+            "optionsEn": [
+                "√80",
+                "√20",
+                "√21",
+                "√9"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: √80",
+            "explanationEn": "Correct answer: √80",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g027",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√90 සරල කරන්න",
+            "promptEn": "Simplify √90",
+            "options": [
+                "3√11",
+                "9√10",
+                "3√10",
+                "10√3"
+            ],
+            "optionsEn": [
+                "3√11",
+                "9√10",
+                "3√10",
+                "10√3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3√10",
+            "explanationEn": "Correct answer: 3√10",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g028",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "0.8̇ භාගයක් ලෙස",
+            "promptEn": "0.8̇ as a fraction",
+            "options": [
+                "8/99",
+                "1/1",
+                "8/9",
+                "4/5"
+            ],
+            "optionsEn": [
+                "8/99",
+                "1/1",
+                "8/9",
+                "4/5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8/9",
+            "explanationEn": "Correct answer: 8/9",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g029",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√2 × √32",
+            "promptEn": "√2 × √32",
+            "options": [
+                "11",
+                "8",
+                "6",
+                "9"
+            ],
+            "optionsEn": [
+                "11",
+                "8",
+                "6",
+                "9"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g030",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√250 සරල කරන්න",
+            "promptEn": "Simplify √250",
+            "options": [
+                "25√10",
+                "5√10",
+                "10√5",
+                "5√11"
+            ],
+            "optionsEn": [
+                "25√10",
+                "5√10",
+                "10√5",
+                "5√11"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5√10",
+            "explanationEn": "Correct answer: 5√10",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g031",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6√2 = √?",
+            "promptEn": "6√2 as a single square root",
+            "options": [
+                "√72",
+                "√8",
+                "√12",
+                "√38"
+            ],
+            "optionsEn": [
+                "√72",
+                "√8",
+                "√12",
+                "√38"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: √72",
+            "explanationEn": "Correct answer: √72",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g032",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√99 සරල කරන්න",
+            "promptEn": "Simplify √99",
+            "options": [
+                "3√12",
+                "9√11",
+                "3√11",
+                "11√3"
+            ],
+            "optionsEn": [
+                "3√12",
+                "9√11",
+                "3√11",
+                "11√3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3√11",
+            "explanationEn": "Correct answer: 3√11",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g033",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4√11 = √?",
+            "promptEn": "4√11 as a single square root",
+            "options": [
+                "√27",
+                "√15",
+                "√44",
+                "√176"
+            ],
+            "optionsEn": [
+                "√27",
+                "√15",
+                "√44",
+                "√176"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: √176",
+            "explanationEn": "Correct answer: √176",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g034",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√275 සරල කරන්න",
+            "promptEn": "Simplify √275",
+            "options": [
+                "5√11",
+                "11√5",
+                "5√12",
+                "25√11"
+            ],
+            "optionsEn": [
+                "5√11",
+                "11√5",
+                "5√12",
+                "25√11"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5√11",
+            "explanationEn": "Correct answer: 5√11",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g035",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√2 × √50",
+            "promptEn": "√2 × √50",
+            "options": [
+                "8",
+                "10",
+                "11",
+                "13"
+            ],
+            "optionsEn": [
+                "8",
+                "10",
+                "11",
+                "13"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g036",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "0.3̇ භාගයක් ලෙස",
+            "promptEn": "0.3̇ as a fraction",
+            "options": [
+                "4/9",
+                "3/10",
+                "1/3",
+                "1/33"
+            ],
+            "optionsEn": [
+                "4/9",
+                "3/10",
+                "1/3",
+                "1/33"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1/3",
+            "explanationEn": "Correct answer: 1/3",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g037",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√3 × √75",
+            "promptEn": "√3 × √75",
+            "options": [
+                "18",
+                "15",
+                "13",
+                "16"
+            ],
+            "optionsEn": [
+                "18",
+                "15",
+                "13",
+                "16"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 15",
+            "explanationEn": "Correct answer: 15",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g038",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "0.6̇ භාගයක් ලෙස",
+            "promptEn": "0.6̇ as a fraction",
+            "options": [
+                "3/5",
+                "2/33",
+                "2/3",
+                "7/9"
+            ],
+            "optionsEn": [
+                "3/5",
+                "2/33",
+                "2/3",
+                "7/9"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2/3",
+            "explanationEn": "Correct answer: 2/3",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g039",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5√7 = √?",
+            "promptEn": "5√7 as a single square root",
+            "options": [
+                "√12",
+                "√32",
+                "√35",
+                "√175"
+            ],
+            "optionsEn": [
+                "√12",
+                "√32",
+                "√35",
+                "√175"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: √175",
+            "explanationEn": "Correct answer: √175",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g040",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√7 × √28",
+            "promptEn": "√7 × √28",
+            "options": [
+                "17",
+                "15",
+                "12",
+                "14"
+            ],
+            "optionsEn": [
+                "17",
+                "15",
+                "12",
+                "14"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 14",
+            "explanationEn": "Correct answer: 14",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g041",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6√10 = √?",
+            "promptEn": "6√10 as a single square root",
+            "options": [
+                "√46",
+                "√60",
+                "√16",
+                "√360"
+            ],
+            "optionsEn": [
+                "√46",
+                "√60",
+                "√16",
+                "√360"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: √360",
+            "explanationEn": "Correct answer: √360",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g042",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√11 × √99",
+            "promptEn": "√11 × √99",
+            "options": [
+                "43",
+                "34",
+                "33",
+                "31"
+            ],
+            "optionsEn": [
+                "43",
+                "34",
+                "33",
+                "31"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 33",
+            "explanationEn": "Correct answer: 33",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g043",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√396 සරල කරන්න",
+            "promptEn": "Simplify √396",
+            "options": [
+                "36√11",
+                "11√6",
+                "6√11",
+                "6√12"
+            ],
+            "optionsEn": [
+                "36√11",
+                "11√6",
+                "6√11",
+                "6√12"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6√11",
+            "explanationEn": "Correct answer: 6√11",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g044",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1√6 + 6√6",
+            "promptEn": "1√6 + 6√6",
+            "options": [
+                "8√6",
+                "7√12",
+                "7√6",
+                "6√6"
+            ],
+            "optionsEn": [
+                "8√6",
+                "7√12",
+                "7√6",
+                "6√6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 7√6",
+            "explanationEn": "Correct answer: 7√6",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g045",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√5 × √180",
+            "promptEn": "√5 × √180",
+            "options": [
+                "31",
+                "40",
+                "28",
+                "30"
+            ],
+            "optionsEn": [
+                "31",
+                "40",
+                "28",
+                "30"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 30",
+            "explanationEn": "Correct answer: 30",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g046",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√3 × √48",
+            "promptEn": "√3 × √48",
+            "options": [
+                "12",
+                "15",
+                "13",
+                "10"
+            ],
+            "optionsEn": [
+                "12",
+                "15",
+                "13",
+                "10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g047",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2√10 = √?",
+            "promptEn": "2√10 as a single square root",
+            "options": [
+                "√12",
+                "√40",
+                "√14",
+                "√20"
+            ],
+            "optionsEn": [
+                "√12",
+                "√40",
+                "√14",
+                "√20"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: √40",
+            "explanationEn": "Correct answer: √40",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g048",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4√3 + 5√3",
+            "promptEn": "4√3 + 5√3",
+            "options": [
+                "9√6",
+                "10√3",
+                "9√3",
+                "20√3"
+            ],
+            "optionsEn": [
+                "9√6",
+                "10√3",
+                "9√3",
+                "20√3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9√3",
+            "explanationEn": "Correct answer: 9√3",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g049",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4√7 = √?",
+            "promptEn": "4√7 as a single square root",
+            "options": [
+                "√23",
+                "√11",
+                "√28",
+                "√112"
+            ],
+            "optionsEn": [
+                "√23",
+                "√11",
+                "√28",
+                "√112"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: √112",
+            "explanationEn": "Correct answer: √112",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g050",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4√3 = √?",
+            "promptEn": "4√3 as a single square root",
+            "options": [
+                "√7",
+                "√19",
+                "√12",
+                "√48"
+            ],
+            "optionsEn": [
+                "√7",
+                "√19",
+                "√12",
+                "√48"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: √48",
+            "explanationEn": "Correct answer: √48",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g051",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5√11 + 4√11",
+            "promptEn": "5√11 + 4√11",
+            "options": [
+                "10√11",
+                "9√22",
+                "9√11",
+                "20√11"
+            ],
+            "optionsEn": [
+                "10√11",
+                "9√22",
+                "9√11",
+                "20√11"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9√11",
+            "explanationEn": "Correct answer: 9√11",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g052",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√6 × √54",
+            "promptEn": "√6 × √54",
+            "options": [
+                "16",
+                "18",
+                "19",
+                "21"
+            ],
+            "optionsEn": [
+                "16",
+                "18",
+                "19",
+                "21"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 18",
+            "explanationEn": "Correct answer: 18",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g053",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5√3 + 2√3",
+            "promptEn": "5√3 + 2√3",
+            "options": [
+                "10√3",
+                "7√6",
+                "8√3",
+                "7√3"
+            ],
+            "optionsEn": [
+                "10√3",
+                "7√6",
+                "8√3",
+                "7√3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7√3",
+            "explanationEn": "Correct answer: 7√3",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g054",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√7 × √175",
+            "promptEn": "√7 × √175",
+            "options": [
+                "36",
+                "45",
+                "33",
+                "35"
+            ],
+            "optionsEn": [
+                "36",
+                "45",
+                "33",
+                "35"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 35",
+            "explanationEn": "Correct answer: 35",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g055",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3√5 + 7√5",
+            "promptEn": "3√5 + 7√5",
+            "options": [
+                "21√5",
+                "11√5",
+                "10√5",
+                "10√10"
+            ],
+            "optionsEn": [
+                "21√5",
+                "11√5",
+                "10√5",
+                "10√10"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10√5",
+            "explanationEn": "Correct answer: 10√5",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g056",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "0.5̇ භාගයක් ලෙස",
+            "promptEn": "0.5̇ as a fraction",
+            "options": [
+                "5/99",
+                "5/9",
+                "2/3",
+                "1/2"
+            ],
+            "optionsEn": [
+                "5/99",
+                "5/9",
+                "2/3",
+                "1/2"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5/9",
+            "explanationEn": "Correct answer: 5/9",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g057",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4√3 + 7√3",
+            "promptEn": "4√3 + 7√3",
+            "options": [
+                "11√6",
+                "11√3",
+                "12√3",
+                "28√3"
+            ],
+            "optionsEn": [
+                "11√6",
+                "11√3",
+                "12√3",
+                "28√3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 11√3",
+            "explanationEn": "Correct answer: 11√3",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g058",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "0.1̇ භාගයක් ලෙස",
+            "promptEn": "0.1̇ as a fraction",
+            "options": [
+                "1/9",
+                "2/9",
+                "1/99",
+                "1/10"
+            ],
+            "optionsEn": [
+                "1/9",
+                "2/9",
+                "1/99",
+                "1/10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1/9",
+            "explanationEn": "Correct answer: 1/9",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g059",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√2 × √18",
+            "promptEn": "√2 × √18",
+            "options": [
+                "7",
+                "6",
+                "9",
+                "4"
+            ],
+            "optionsEn": [
+                "7",
+                "6",
+                "9",
+                "4"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g060",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√252 සරල කරන්න",
+            "promptEn": "Simplify √252",
+            "options": [
+                "6√8",
+                "7√6",
+                "6√7",
+                "36√7"
+            ],
+            "optionsEn": [
+                "6√8",
+                "7√6",
+                "6√7",
+                "36√7"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6√7",
+            "explanationEn": "Correct answer: 6√7",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g061",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4√6 = √?",
+            "promptEn": "4√6 as a single square root",
+            "options": [
+                "√22",
+                "√10",
+                "√96",
+                "√24"
+            ],
+            "optionsEn": [
+                "√22",
+                "√10",
+                "√96",
+                "√24"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: √96",
+            "explanationEn": "Correct answer: √96",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g062",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2√11 = √?",
+            "promptEn": "2√11 as a single square root",
+            "options": [
+                "√44",
+                "√22",
+                "√15",
+                "√13"
+            ],
+            "optionsEn": [
+                "√44",
+                "√22",
+                "√15",
+                "√13"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: √44",
+            "explanationEn": "Correct answer: √44",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g063",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√6 × √96",
+            "promptEn": "√6 × √96",
+            "options": [
+                "25",
+                "24",
+                "22",
+                "34"
+            ],
+            "optionsEn": [
+                "25",
+                "24",
+                "22",
+                "34"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 24",
+            "explanationEn": "Correct answer: 24",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g064",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7√2 + 7√2",
+            "promptEn": "7√2 + 7√2",
+            "options": [
+                "14√2",
+                "15√2",
+                "14√4",
+                "49√2"
+            ],
+            "optionsEn": [
+                "14√2",
+                "15√2",
+                "14√4",
+                "49√2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 14√2",
+            "explanationEn": "Correct answer: 14√2",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g065",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අපරිමේය සංඛ්‍යාව?",
+            "promptEn": "Which is irrational?",
+            "options": [
+                "3/7",
+                "0.25",
+                "√10",
+                "√4"
+            ],
+            "optionsEn": [
+                "3/7",
+                "0.25",
+                "√10",
+                "√4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: √10",
+            "explanationEn": "Correct answer: √10",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g066",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√10 × √360",
+            "promptEn": "√10 × √360",
+            "options": [
+                "61",
+                "60",
+                "70",
+                "58"
+            ],
+            "optionsEn": [
+                "61",
+                "60",
+                "70",
+                "58"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 60",
+            "explanationEn": "Correct answer: 60",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g067",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3√7 = √?",
+            "promptEn": "3√7 as a single square root",
+            "options": [
+                "√63",
+                "√16",
+                "√10",
+                "√21"
+            ],
+            "optionsEn": [
+                "√63",
+                "√16",
+                "√10",
+                "√21"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: √63",
+            "explanationEn": "Correct answer: √63",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g068",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5√3 = √?",
+            "promptEn": "5√3 as a single square root",
+            "options": [
+                "√28",
+                "√8",
+                "√15",
+                "√75"
+            ],
+            "optionsEn": [
+                "√28",
+                "√8",
+                "√15",
+                "√75"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: √75",
+            "explanationEn": "Correct answer: √75",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g069",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අපරිමේය සංඛ්‍යාව?",
+            "promptEn": "Which is irrational?",
+            "options": [
+                "0.25",
+                "3/7",
+                "√36",
+                "√11"
+            ],
+            "optionsEn": [
+                "0.25",
+                "3/7",
+                "√36",
+                "√11"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: √11",
+            "explanationEn": "Correct answer: √11",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g070",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3√11 + 3√11",
+            "promptEn": "3√11 + 3√11",
+            "options": [
+                "6√11",
+                "9√11",
+                "7√11",
+                "6√22"
+            ],
+            "optionsEn": [
+                "6√11",
+                "9√11",
+                "7√11",
+                "6√22"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 6√11",
+            "explanationEn": "Correct answer: 6√11",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g071",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2√6 = √?",
+            "promptEn": "2√6 as a single square root",
+            "options": [
+                "√24",
+                "√8",
+                "√12",
+                "√10"
+            ],
+            "optionsEn": [
+                "√24",
+                "√8",
+                "√12",
+                "√10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: √24",
+            "explanationEn": "Correct answer: √24",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g072",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3√6 = √?",
+            "promptEn": "3√6 as a single square root",
+            "options": [
+                "√54",
+                "√18",
+                "√15",
+                "√9"
+            ],
+            "optionsEn": [
+                "√54",
+                "√18",
+                "√15",
+                "√9"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: √54",
+            "explanationEn": "Correct answer: √54",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g073",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3√11 + 7√11",
+            "promptEn": "3√11 + 7√11",
+            "options": [
+                "10√22",
+                "10√11",
+                "11√11",
+                "21√11"
+            ],
+            "optionsEn": [
+                "10√22",
+                "10√11",
+                "11√11",
+                "21√11"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 10√11",
+            "explanationEn": "Correct answer: 10√11",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g074",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "0.4̇ භාගයක් ලෙස",
+            "promptEn": "0.4̇ as a fraction",
+            "options": [
+                "4/99",
+                "4/9",
+                "2/5",
+                "5/9"
+            ],
+            "optionsEn": [
+                "4/99",
+                "4/9",
+                "2/5",
+                "5/9"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4/9",
+            "explanationEn": "Correct answer: 4/9",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g075",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "0.2̇ භාගයක් ලෙස",
+            "promptEn": "0.2̇ as a fraction",
+            "options": [
+                "2/99",
+                "2/9",
+                "1/3",
+                "1/5"
+            ],
+            "optionsEn": [
+                "2/99",
+                "2/9",
+                "1/3",
+                "1/5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2/9",
+            "explanationEn": "Correct answer: 2/9",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g076",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√28 සරල කරන්න",
+            "promptEn": "Simplify √28",
+            "options": [
+                "2√7",
+                "2√8",
+                "7√2",
+                "4√7"
+            ],
+            "optionsEn": [
+                "2√7",
+                "2√8",
+                "7√2",
+                "4√7"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2√7",
+            "explanationEn": "Correct answer: 2√7",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g077",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√10 × √160",
+            "promptEn": "√10 × √160",
+            "options": [
+                "40",
+                "38",
+                "41",
+                "50"
+            ],
+            "optionsEn": [
+                "40",
+                "38",
+                "41",
+                "50"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 40",
+            "explanationEn": "Correct answer: 40",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g078",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7√10 + 6√10",
+            "promptEn": "7√10 + 6√10",
+            "options": [
+                "13√20",
+                "42√10",
+                "14√10",
+                "13√10"
+            ],
+            "optionsEn": [
+                "13√20",
+                "42√10",
+                "14√10",
+                "13√10"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 13√10",
+            "explanationEn": "Correct answer: 13√10",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g079",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7√11 + 6√11",
+            "promptEn": "7√11 + 6√11",
+            "options": [
+                "14√11",
+                "13√11",
+                "13√22",
+                "42√11"
+            ],
+            "optionsEn": [
+                "14√11",
+                "13√11",
+                "13√22",
+                "42√11"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 13√11",
+            "explanationEn": "Correct answer: 13√11",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g080",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√5 × √80",
+            "promptEn": "√5 × √80",
+            "options": [
+                "21",
+                "30",
+                "20",
+                "18"
+            ],
+            "optionsEn": [
+                "21",
+                "30",
+                "20",
+                "18"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 20",
+            "explanationEn": "Correct answer: 20",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g081",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√7 × √112",
+            "promptEn": "√7 × √112",
+            "options": [
+                "28",
+                "38",
+                "26",
+                "29"
+            ],
+            "optionsEn": [
+                "28",
+                "38",
+                "26",
+                "29"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 28",
+            "explanationEn": "Correct answer: 28",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g082",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3√6 + 6√6",
+            "promptEn": "3√6 + 6√6",
+            "options": [
+                "10√6",
+                "9√6",
+                "18√6",
+                "9√12"
+            ],
+            "optionsEn": [
+                "10√6",
+                "9√6",
+                "18√6",
+                "9√12"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 9√6",
+            "explanationEn": "Correct answer: 9√6",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g083",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4√3 + 3√3",
+            "promptEn": "4√3 + 3√3",
+            "options": [
+                "12√3",
+                "7√6",
+                "8√3",
+                "7√3"
+            ],
+            "optionsEn": [
+                "12√3",
+                "7√6",
+                "8√3",
+                "7√3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7√3",
+            "explanationEn": "Correct answer: 7√3",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g084",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2√7 = √?",
+            "promptEn": "2√7 as a single square root",
+            "options": [
+                "√11",
+                "√14",
+                "√28",
+                "√9"
+            ],
+            "optionsEn": [
+                "√11",
+                "√14",
+                "√28",
+                "√9"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: √28",
+            "explanationEn": "Correct answer: √28",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g085",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√2 × √72",
+            "promptEn": "√2 × √72",
+            "options": [
+                "12",
+                "10",
+                "15",
+                "13"
+            ],
+            "optionsEn": [
+                "12",
+                "10",
+                "15",
+                "13"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g086",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7√3 + 4√3",
+            "promptEn": "7√3 + 4√3",
+            "options": [
+                "12√3",
+                "11√6",
+                "11√3",
+                "28√3"
+            ],
+            "optionsEn": [
+                "12√3",
+                "11√6",
+                "11√3",
+                "28√3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 11√3",
+            "explanationEn": "Correct answer: 11√3",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g087",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√108 සරල කරන්න",
+            "promptEn": "Simplify √108",
+            "options": [
+                "36√3",
+                "6√3",
+                "3√6",
+                "6√4"
+            ],
+            "optionsEn": [
+                "36√3",
+                "6√3",
+                "3√6",
+                "6√4"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6√3",
+            "explanationEn": "Correct answer: 6√3",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g088",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5√2 = √?",
+            "promptEn": "5√2 as a single square root",
+            "options": [
+                "√10",
+                "√50",
+                "√7",
+                "√27"
+            ],
+            "optionsEn": [
+                "√10",
+                "√50",
+                "√7",
+                "√27"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: √50",
+            "explanationEn": "Correct answer: √50",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g089",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5√10 = √?",
+            "promptEn": "5√10 as a single square root",
+            "options": [
+                "√35",
+                "√15",
+                "√50",
+                "√250"
+            ],
+            "optionsEn": [
+                "√35",
+                "√15",
+                "√50",
+                "√250"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: √250",
+            "explanationEn": "Correct answer: √250",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g090",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5√6 + 1√6",
+            "promptEn": "5√6 + 1√6",
+            "options": [
+                "7√6",
+                "6√6",
+                "5√6",
+                "6√12"
+            ],
+            "optionsEn": [
+                "7√6",
+                "6√6",
+                "5√6",
+                "6√12"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6√6",
+            "explanationEn": "Correct answer: 6√6",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g091",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3√2 = √?",
+            "promptEn": "3√2 as a single square root",
+            "options": [
+                "√11",
+                "√6",
+                "√5",
+                "√18"
+            ],
+            "optionsEn": [
+                "√11",
+                "√6",
+                "√5",
+                "√18"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: √18",
+            "explanationEn": "Correct answer: √18",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g092",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√6 × √150",
+            "promptEn": "√6 × √150",
+            "options": [
+                "40",
+                "28",
+                "31",
+                "30"
+            ],
+            "optionsEn": [
+                "40",
+                "28",
+                "31",
+                "30"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 30",
+            "explanationEn": "Correct answer: 30",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g093",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1√10 + 3√10",
+            "promptEn": "1√10 + 3√10",
+            "options": [
+                "5√10",
+                "4√10",
+                "3√10",
+                "4√20"
+            ],
+            "optionsEn": [
+                "5√10",
+                "4√10",
+                "3√10",
+                "4√20"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4√10",
+            "explanationEn": "Correct answer: 4√10",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g094",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6√10 + 6√10",
+            "promptEn": "6√10 + 6√10",
+            "options": [
+                "12√10",
+                "13√10",
+                "12√20",
+                "36√10"
+            ],
+            "optionsEn": [
+                "12√10",
+                "13√10",
+                "12√20",
+                "36√10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 12√10",
+            "explanationEn": "Correct answer: 12√10",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g095",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2√5 = √?",
+            "promptEn": "2√5 as a single square root",
+            "options": [
+                "√7",
+                "√10",
+                "√20",
+                "√9"
+            ],
+            "optionsEn": [
+                "√7",
+                "√10",
+                "√20",
+                "√9"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: √20",
+            "explanationEn": "Correct answer: √20",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g096",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√176 සරල කරන්න",
+            "promptEn": "Simplify √176",
+            "options": [
+                "11√4",
+                "4√11",
+                "4√12",
+                "16√11"
+            ],
+            "optionsEn": [
+                "11√4",
+                "4√11",
+                "4√12",
+                "16√11"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4√11",
+            "explanationEn": "Correct answer: 4√11",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g097",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4√10 = √?",
+            "promptEn": "4√10 as a single square root",
+            "options": [
+                "√26",
+                "√160",
+                "√14",
+                "√40"
+            ],
+            "optionsEn": [
+                "√26",
+                "√160",
+                "√14",
+                "√40"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: √160",
+            "explanationEn": "Correct answer: √160",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g098",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6√2 + 5√2",
+            "promptEn": "6√2 + 5√2",
+            "options": [
+                "11√2",
+                "11√4",
+                "12√2",
+                "30√2"
+            ],
+            "optionsEn": [
+                "11√2",
+                "11√4",
+                "12√2",
+                "30√2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 11√2",
+            "explanationEn": "Correct answer: 11√2",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g099",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√10 × √250",
+            "promptEn": "√10 × √250",
+            "options": [
+                "48",
+                "51",
+                "50",
+                "60"
+            ],
+            "optionsEn": [
+                "48",
+                "51",
+                "50",
+                "60"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 50",
+            "explanationEn": "Correct answer: 50",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g100",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√11 × √176",
+            "promptEn": "√11 × √176",
+            "options": [
+                "44",
+                "42",
+                "54",
+                "45"
+            ],
+            "optionsEn": [
+                "44",
+                "42",
+                "54",
+                "45"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 44",
+            "explanationEn": "Correct answer: 44",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g101",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3√5 + 3√5",
+            "promptEn": "3√5 + 3√5",
+            "options": [
+                "6√10",
+                "6√5",
+                "9√5",
+                "7√5"
+            ],
+            "optionsEn": [
+                "6√10",
+                "6√5",
+                "9√5",
+                "7√5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6√5",
+            "explanationEn": "Correct answer: 6√5",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g102",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√5 × √45",
+            "promptEn": "√5 × √45",
+            "options": [
+                "16",
+                "18",
+                "13",
+                "15"
+            ],
+            "optionsEn": [
+                "16",
+                "18",
+                "13",
+                "15"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 15",
+            "explanationEn": "Correct answer: 15",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g103",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2√7 + 1√7",
+            "promptEn": "2√7 + 1√7",
+            "options": [
+                "3√7",
+                "2√7",
+                "4√7",
+                "3√14"
+            ],
+            "optionsEn": [
+                "3√7",
+                "2√7",
+                "4√7",
+                "3√14"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3√7",
+            "explanationEn": "Correct answer: 3√7",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g104",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5√3 + 6√3",
+            "promptEn": "5√3 + 6√3",
+            "options": [
+                "11√6",
+                "30√3",
+                "12√3",
+                "11√3"
+            ],
+            "optionsEn": [
+                "11√6",
+                "30√3",
+                "12√3",
+                "11√3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 11√3",
+            "explanationEn": "Correct answer: 11√3",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g105",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6√3 + 1√3",
+            "promptEn": "6√3 + 1√3",
+            "options": [
+                "8√3",
+                "7√6",
+                "6√3",
+                "7√3"
+            ],
+            "optionsEn": [
+                "8√3",
+                "7√6",
+                "6√3",
+                "7√3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7√3",
+            "explanationEn": "Correct answer: 7√3",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g106",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√5 × √20",
+            "promptEn": "√5 × √20",
+            "options": [
+                "10",
+                "8",
+                "11",
+                "13"
+            ],
+            "optionsEn": [
+                "10",
+                "8",
+                "11",
+                "13"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g107",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1√5 + 4√5",
+            "promptEn": "1√5 + 4√5",
+            "options": [
+                "5√10",
+                "6√5",
+                "4√5",
+                "5√5"
+            ],
+            "optionsEn": [
+                "5√10",
+                "6√5",
+                "4√5",
+                "5√5"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5√5",
+            "explanationEn": "Correct answer: 5√5",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g108",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2√3 = √?",
+            "promptEn": "2√3 as a single square root",
+            "options": [
+                "√7",
+                "√12",
+                "√5",
+                "√6"
+            ],
+            "optionsEn": [
+                "√7",
+                "√12",
+                "√5",
+                "√6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: √12",
+            "explanationEn": "Correct answer: √12",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g109",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4√7 + 2√7",
+            "promptEn": "4√7 + 2√7",
+            "options": [
+                "8√7",
+                "6√14",
+                "6√7",
+                "7√7"
+            ],
+            "optionsEn": [
+                "8√7",
+                "6√14",
+                "6√7",
+                "7√7"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6√7",
+            "explanationEn": "Correct answer: 6√7",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g110",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6√5 = √?",
+            "promptEn": "6√5 as a single square root",
+            "options": [
+                "√11",
+                "√30",
+                "√41",
+                "√180"
+            ],
+            "optionsEn": [
+                "√11",
+                "√30",
+                "√41",
+                "√180"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: √180",
+            "explanationEn": "Correct answer: √180",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g111",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3√5 = √?",
+            "promptEn": "3√5 as a single square root",
+            "options": [
+                "√14",
+                "√45",
+                "√15",
+                "√8"
+            ],
+            "optionsEn": [
+                "√14",
+                "√45",
+                "√15",
+                "√8"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: √45",
+            "explanationEn": "Correct answer: √45",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g112",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√7 × √252",
+            "promptEn": "√7 × √252",
+            "options": [
+                "43",
+                "52",
+                "42",
+                "40"
+            ],
+            "optionsEn": [
+                "43",
+                "52",
+                "42",
+                "40"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 42",
+            "explanationEn": "Correct answer: 42",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g113",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4√6 + 6√6",
+            "promptEn": "4√6 + 6√6",
+            "options": [
+                "24√6",
+                "10√6",
+                "11√6",
+                "10√12"
+            ],
+            "optionsEn": [
+                "24√6",
+                "10√6",
+                "11√6",
+                "10√12"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 10√6",
+            "explanationEn": "Correct answer: 10√6",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g114",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√3 × √108",
+            "promptEn": "√3 × √108",
+            "options": [
+                "18",
+                "16",
+                "19",
+                "21"
+            ],
+            "optionsEn": [
+                "18",
+                "16",
+                "19",
+                "21"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 18",
+            "explanationEn": "Correct answer: 18",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g115",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4√10 + 6√10",
+            "promptEn": "4√10 + 6√10",
+            "options": [
+                "10√20",
+                "11√10",
+                "24√10",
+                "10√10"
+            ],
+            "optionsEn": [
+                "10√20",
+                "11√10",
+                "24√10",
+                "10√10"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10√10",
+            "explanationEn": "Correct answer: 10√10",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g116",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7√2 + 5√2",
+            "promptEn": "7√2 + 5√2",
+            "options": [
+                "35√2",
+                "13√2",
+                "12√4",
+                "12√2"
+            ],
+            "optionsEn": [
+                "35√2",
+                "13√2",
+                "12√4",
+                "12√2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 12√2",
+            "explanationEn": "Correct answer: 12√2",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g117",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4√11 + 3√11",
+            "promptEn": "4√11 + 3√11",
+            "options": [
+                "7√11",
+                "12√11",
+                "8√11",
+                "7√22"
+            ],
+            "optionsEn": [
+                "7√11",
+                "12√11",
+                "8√11",
+                "7√22"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7√11",
+            "explanationEn": "Correct answer: 7√11",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g118",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3√3 + 6√3",
+            "promptEn": "3√3 + 6√3",
+            "options": [
+                "9√6",
+                "10√3",
+                "18√3",
+                "9√3"
+            ],
+            "optionsEn": [
+                "9√6",
+                "10√3",
+                "18√3",
+                "9√3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9√3",
+            "explanationEn": "Correct answer: 9√3",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g119",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7√5 + 4√5",
+            "promptEn": "7√5 + 4√5",
+            "options": [
+                "11√10",
+                "12√5",
+                "11√5",
+                "28√5"
+            ],
+            "optionsEn": [
+                "11√10",
+                "12√5",
+                "11√5",
+                "28√5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 11√5",
+            "explanationEn": "Correct answer: 11√5",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g120",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2√5 + 1√5",
+            "promptEn": "2√5 + 1√5",
+            "options": [
+                "3√10",
+                "2√5",
+                "3√5",
+                "4√5"
+            ],
+            "optionsEn": [
+                "3√10",
+                "2√5",
+                "3√5",
+                "4√5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3√5",
+            "explanationEn": "Correct answer: 3√5",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g121",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√72 සරල කරන්න",
+            "promptEn": "Simplify √72",
+            "options": [
+                "36√2",
+                "6√3",
+                "2√6",
+                "6√2"
+            ],
+            "optionsEn": [
+                "36√2",
+                "6√3",
+                "2√6",
+                "6√2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6√2",
+            "explanationEn": "Correct answer: 6√2",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g122",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7√3 + 5√3",
+            "promptEn": "7√3 + 5√3",
+            "options": [
+                "12√6",
+                "12√3",
+                "35√3",
+                "13√3"
+            ],
+            "optionsEn": [
+                "12√6",
+                "12√3",
+                "35√3",
+                "13√3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 12√3",
+            "explanationEn": "Correct answer: 12√3",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g123",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√180 සරල කරන්න",
+            "promptEn": "Simplify √180",
+            "options": [
+                "6√6",
+                "6√5",
+                "36√5",
+                "5√6"
+            ],
+            "optionsEn": [
+                "6√6",
+                "6√5",
+                "36√5",
+                "5√6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6√5",
+            "explanationEn": "Correct answer: 6√5",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g124",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5√6 = √?",
+            "promptEn": "5√6 as a single square root",
+            "options": [
+                "√150",
+                "√11",
+                "√30",
+                "√31"
+            ],
+            "optionsEn": [
+                "√150",
+                "√11",
+                "√30",
+                "√31"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: √150",
+            "explanationEn": "Correct answer: √150",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g125",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6√7 = √?",
+            "promptEn": "6√7 as a single square root",
+            "options": [
+                "√13",
+                "√43",
+                "√252",
+                "√42"
+            ],
+            "optionsEn": [
+                "√13",
+                "√43",
+                "√252",
+                "√42"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: √252",
+            "explanationEn": "Correct answer: √252",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g126",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3√2 + 3√2",
+            "promptEn": "3√2 + 3√2",
+            "options": [
+                "7√2",
+                "9√2",
+                "6√2",
+                "6√4"
+            ],
+            "optionsEn": [
+                "7√2",
+                "9√2",
+                "6√2",
+                "6√4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6√2",
+            "explanationEn": "Correct answer: 6√2",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g127",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√160 සරල කරන්න",
+            "promptEn": "Simplify √160",
+            "options": [
+                "4√10",
+                "4√11",
+                "10√4",
+                "16√10"
+            ],
+            "optionsEn": [
+                "4√10",
+                "4√11",
+                "10√4",
+                "16√10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4√10",
+            "explanationEn": "Correct answer: 4√10",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g128",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5√10 + 2√10",
+            "promptEn": "5√10 + 2√10",
+            "options": [
+                "7√10",
+                "8√10",
+                "10√10",
+                "7√20"
+            ],
+            "optionsEn": [
+                "7√10",
+                "8√10",
+                "10√10",
+                "7√20"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7√10",
+            "explanationEn": "Correct answer: 7√10",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g129",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5√10 + 7√10",
+            "promptEn": "5√10 + 7√10",
+            "options": [
+                "35√10",
+                "12√20",
+                "12√10",
+                "13√10"
+            ],
+            "optionsEn": [
+                "35√10",
+                "12√20",
+                "12√10",
+                "13√10"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 12√10",
+            "explanationEn": "Correct answer: 12√10",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g130",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5√7 + 3√7",
+            "promptEn": "5√7 + 3√7",
+            "options": [
+                "8√14",
+                "9√7",
+                "8√7",
+                "15√7"
+            ],
+            "optionsEn": [
+                "8√14",
+                "9√7",
+                "8√7",
+                "15√7"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8√7",
+            "explanationEn": "Correct answer: 8√7",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g131",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√11 × √396",
+            "promptEn": "√11 × √396",
+            "options": [
+                "66",
+                "64",
+                "76",
+                "67"
+            ],
+            "optionsEn": [
+                "66",
+                "64",
+                "76",
+                "67"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 66",
+            "explanationEn": "Correct answer: 66",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g132",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√40 සරල කරන්න",
+            "promptEn": "Simplify √40",
+            "options": [
+                "4√10",
+                "2√11",
+                "10√2",
+                "2√10"
+            ],
+            "optionsEn": [
+                "4√10",
+                "2√11",
+                "10√2",
+                "2√10"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2√10",
+            "explanationEn": "Correct answer: 2√10",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g133",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "√7 × √63",
+            "promptEn": "√7 × √63",
+            "options": [
+                "31",
+                "19",
+                "22",
+                "21"
+            ],
+            "optionsEn": [
+                "31",
+                "19",
+                "22",
+                "21"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 21",
+            "explanationEn": "Correct answer: 21",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g134",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6√6 + 2√6",
+            "promptEn": "6√6 + 2√6",
+            "options": [
+                "8√6",
+                "9√6",
+                "8√12",
+                "12√6"
+            ],
+            "optionsEn": [
+                "8√6",
+                "9√6",
+                "8√12",
+                "12√6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8√6",
+            "explanationEn": "Correct answer: 8√6",
+            "learningOutcome": "Real Numbers: practice (real)"
+        },
+        {
+            "key": "g11-ch01-g135",
+            "generated": true,
+            "topic": "real",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6√7 + 2√7",
+            "promptEn": "6√7 + 2√7",
+            "options": [
+                "9√7",
+                "12√7",
+                "8√7",
+                "8√14"
+            ],
+            "optionsEn": [
+                "9√7",
+                "12√7",
+                "8√7",
+                "8√14"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8√7",
+            "explanationEn": "Correct answer: 8√7",
+            "learningOutcome": "Real Numbers: practice (real)"
+        }
+    ]
 }

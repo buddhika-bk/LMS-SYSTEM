@@ -1,231 +1,1356 @@
 {
- "number": 13,
- "part": 2,
- "title": "වටැයීම හා විද්‍යාත්මක අංකනය",
- "titleEn": "Rounding Off and Scientific Notation",
- "outcomes": [
-  "විද්‍යාත්මක අංකනය හඳුනා ගැනීම හා මිලියන කාණ්ඩය දක්වා සංඛ්‍යා විද්‍යාත්මක අංකනයෙන් ලිවීම",
-  "විද්‍යාත්මක අංකනයෙන් දී ඇති සංඛ්‍යා සාමාන්‍ය ආකාරයට හැරවීම",
-  "සංඛ්‍යා ආසන්න දහයට, සියයට, දහසට හා දශමස්ථානයකට වටැයීම"
- ],
- "outcomesEn": [
-  "Write numbers up to millions in scientific notation",
-  "Convert numbers in scientific notation to normal form",
-  "Round numbers to the nearest ten, hundred, thousand and decimal place"
- ],
- "questions": [
-  {
-   "key": "g9-ch13-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "4 500 විද්‍යාත්මක අංකනයෙන් ලියූ විට කුමක්ද?",
-   "promptEn": "Write 4 500 in scientific notation.",
-   "options": [
-    "4.5 × 10³",
-    "45 × 10²",
-    "0.45 × 10⁴",
-    "4.5 × 10²"
-   ],
-   "optionsEn": [
-    "4.5 × 10³",
-    "45 × 10²",
-    "0.45 × 10⁴",
-    "4.5 × 10²"
-   ],
-   "correct": 0,
-   "explanation": "A × 10ⁿ ආකාරය, 1 ≤ A < 10: 4.5 × 10³.",
-   "explanationEn": "The form A × 10ⁿ with 1 ≤ A < 10: 4.5 × 10³.",
-   "learningOutcome": "Write numbers in scientific notation"
-  },
-  {
-   "key": "g9-ch13-q02",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "2 300 000 විද්‍යාත්මක අංකනයෙන් ලියූ විට කුමක්ද?",
-   "promptEn": "Write 2 300 000 in scientific notation.",
-   "options": [
-    "2.3 × 10⁶",
-    "23 × 10⁵",
-    "2.3 × 10⁵",
-    "0.23 × 10⁷"
-   ],
-   "optionsEn": [
-    "2.3 × 10⁶",
-    "23 × 10⁵",
-    "2.3 × 10⁵",
-    "0.23 × 10⁷"
-   ],
-   "correct": 0,
-   "explanation": "දශම තිත ස්ථාන 6 ක් වමට ගෙන යයි.",
-   "explanationEn": "The decimal point moves 6 places.",
-   "learningOutcome": "Write numbers in scientific notation"
-  },
-  {
-   "key": "g9-ch13-q03",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "0.0072 විද්‍යාත්මක අංකනයෙන් ලියූ විට කුමක්ද?",
-   "promptEn": "Write 0.0072 in scientific notation.",
-   "options": [
-    "7.2 × 10⁻³",
-    "72 × 10⁻⁴",
-    "7.2 × 10³",
-    "0.72 × 10⁻²"
-   ],
-   "optionsEn": [
-    "7.2 × 10⁻³",
-    "72 × 10⁻⁴",
-    "7.2 × 10³",
-    "0.72 × 10⁻²"
-   ],
-   "correct": 0,
-   "explanation": "දශම තිත දකුණට ස්ථාන 3 ක්: 10⁻³.",
-   "explanationEn": "The decimal point moves 3 places right: 10⁻³.",
-   "learningOutcome": "Write numbers in scientific notation"
-  },
-  {
-   "key": "g9-ch13-q04",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "3.6 × 10⁴ සාමාන්‍ය ආකාරයෙන් ලියන්න.",
-   "promptEn": "Write 3.6 × 10⁴ in normal form.",
-   "answer": "36000",
-   "explanation": "3.6 × 10 000 = 36 000.",
-   "explanationEn": "3.6 × 10 000 = 36 000.",
-   "learningOutcome": "Convert scientific notation to normal form"
-  },
-  {
-   "key": "g9-ch13-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "5.04 × 10² සාමාන්‍ය ආකාරයෙන් ලියන්න.",
-   "promptEn": "Write 5.04 × 10² in normal form.",
-   "answer": "504",
-   "explanation": "5.04 × 100 = 504.",
-   "explanationEn": "5.04 × 100 = 504.",
-   "learningOutcome": "Convert scientific notation to normal form"
-  },
-  {
-   "key": "g9-ch13-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "8.1 × 10⁻² සාමාන්‍ය ආකාරයෙන් ලියන්න.",
-   "promptEn": "Write 8.1 × 10⁻² in normal form.",
-   "answer": "0.081",
-   "explanation": "8.1 ÷ 100 = 0.081.",
-   "explanationEn": "8.1 ÷ 100 = 0.081.",
-   "learningOutcome": "Convert scientific notation to normal form"
-  },
-  {
-   "key": "g9-ch13-q07",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "3 748 ආසන්න සියයට වටයන්න.",
-   "promptEn": "Round 3 748 to the nearest hundred.",
-   "answer": "3700",
-   "explanation": "දහය ඉලක්කම 4 < 5 නිසා 3 700.",
-   "explanationEn": "The tens digit 4 is less than 5, so 3 700.",
-   "learningOutcome": "Round to the nearest hundred"
-  },
-  {
-   "key": "g9-ch13-q08",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "26 501 ආසන්න දහසට වටයන්න.",
-   "promptEn": "Round 26 501 to the nearest thousand.",
-   "answer": "27000",
-   "explanation": "සියය ඉලක්කම 5 නිසා ඉහළට: 27 000.",
-   "explanationEn": "The hundreds digit is 5, so round up: 27 000.",
-   "learningOutcome": "Round to the nearest thousand"
-  },
-  {
-   "key": "g9-ch13-q09",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "4.276 එක් දශමස්ථානයකට වටයන්න.",
-   "promptEn": "Round 4.276 to one decimal place.",
-   "answer": "4.3",
-   "explanation": "දෙවන දශමස්ථානය 7 ≥ 5 නිසා 4.3.",
-   "explanationEn": "The second decimal digit 7 is 5 or more, so 4.3.",
-   "learningOutcome": "Round to a decimal place"
-  },
-  {
-   "key": "g9-ch13-q10",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "0.0849 දශමස්ථාන දෙකකට වටයන්න.",
-   "promptEn": "Round 0.0849 to two decimal places.",
-   "answer": "0.08",
-   "explanation": "තුන්වන දශමස්ථානය 4 < 5 නිසා 0.08.",
-   "explanationEn": "The third decimal digit 4 is less than 5, so 0.08.",
-   "learningOutcome": "Round to decimal places"
-  },
-  {
-   "key": "g9-ch13-q11",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "විද්‍යාත්මක අංකනයේදී A × 10ⁿ හි A අගය 1 ≤ A < 10 විය යුතුය.",
-   "promptEn": "In scientific notation A × 10ⁿ, A must satisfy 1 ≤ A < 10.",
-   "correct": 0,
-   "explanation": "එය විද්‍යාත්මක අංකනයේ නීතියයි.",
-   "explanationEn": "That is the rule for scientific notation.",
-   "learningOutcome": "Write numbers in scientific notation"
-  },
-  {
-   "key": "g9-ch13-q12",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "25 × 10³ විද්‍යාත්මක අංකනයෙන් ලියා ඇත.",
-   "promptEn": "25 × 10³ is written in scientific notation.",
-   "correct": 1,
-   "explanation": "25 ≥ 10. නිවැරදි ආකාරය 2.5 × 10⁴.",
-   "explanationEn": "25 is not less than 10; the correct form is 2.5 × 10⁴.",
-   "learningOutcome": "Write numbers in scientific notation"
-  },
-  {
-   "key": "g9-ch13-q13",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "පෘථිවියේ සිට සූර්යයාට දුර ආසන්න වශයෙන් කිලෝමීටර 150 000 000 කි. එය විද්‍යාත්මක අංකනයෙන් කුමක්ද?",
-   "promptEn": "The sun is about 150 000 000 km from the earth. Write this in scientific notation.",
-   "options": [
-    "1.5 × 10⁸ km",
-    "15 × 10⁷ km",
-    "1.5 × 10⁹ km",
-    "1.5 × 10⁷ km"
-   ],
-   "optionsEn": [
-    "1.5 × 10⁸ km",
-    "15 × 10⁷ km",
-    "1.5 × 10⁹ km",
-    "1.5 × 10⁷ km"
-   ],
-   "correct": 0,
-   "explanation": "දශම තිත ස්ථාන 8 කි.",
-   "explanationEn": "The decimal point moves 8 places.",
-   "learningOutcome": "Write numbers in scientific notation"
-  },
-  {
-   "key": "g9-ch13-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "7 950 ආසන්න දහයට වටයූ විට 7 950 ම වේ.",
-   "promptEn": "7 950 rounded to the nearest ten is 7 950.",
-   "correct": 0,
-   "explanation": "ඒකක ඉලක්කම 0 නිසා වෙනසක් නැත.",
-   "explanationEn": "The ones digit is 0, so it does not change.",
-   "learningOutcome": "Round to the nearest ten"
-  },
-  {
-   "key": "g9-ch13-q15",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "9.96 එක් දශමස්ථානයකට වටයන්න.",
-   "promptEn": "Round 9.96 to one decimal place.",
-   "answer": "10",
-   "explanation": "9.96 → 10.0 (9.9 + 0.1 = 10.0).",
-   "explanationEn": "9.96 rounds up to 10.0.",
-   "learningOutcome": "Round to a decimal place"
-  }
- ]
+    "number": 13,
+    "part": 2,
+    "title": "වටැයීම හා විද්‍යාත්මක අංකනය",
+    "titleEn": "Rounding Off and Scientific Notation",
+    "outcomes": [
+        "විද්‍යාත්මක අංකනය හඳුනා ගැනීම හා මිලියන කාණ්ඩය දක්වා සංඛ්‍යා විද්‍යාත්මක අංකනයෙන් ලිවීම",
+        "විද්‍යාත්මක අංකනයෙන් දී ඇති සංඛ්‍යා සාමාන්‍ය ආකාරයට හැරවීම",
+        "සංඛ්‍යා ආසන්න දහයට, සියයට, දහසට හා දශමස්ථානයකට වටැයීම"
+    ],
+    "outcomesEn": [
+        "Write numbers up to millions in scientific notation",
+        "Convert numbers in scientific notation to normal form",
+        "Round numbers to the nearest ten, hundred, thousand and decimal place"
+    ],
+    "questions": [
+        {
+            "key": "g9-ch13-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "4 500 විද්‍යාත්මක අංකනයෙන් ලියූ විට කුමක්ද?",
+            "promptEn": "Write 4 500 in scientific notation.",
+            "options": [
+                "4.5 × 10³",
+                "45 × 10²",
+                "0.45 × 10⁴",
+                "4.5 × 10²"
+            ],
+            "optionsEn": [
+                "4.5 × 10³",
+                "45 × 10²",
+                "0.45 × 10⁴",
+                "4.5 × 10²"
+            ],
+            "correct": 0,
+            "explanation": "A × 10ⁿ ආකාරය, 1 ≤ A < 10: 4.5 × 10³.",
+            "explanationEn": "The form A × 10ⁿ with 1 ≤ A < 10: 4.5 × 10³.",
+            "learningOutcome": "Write numbers in scientific notation"
+        },
+        {
+            "key": "g9-ch13-q02",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 300 000 විද්‍යාත්මක අංකනයෙන් ලියූ විට කුමක්ද?",
+            "promptEn": "Write 2 300 000 in scientific notation.",
+            "options": [
+                "2.3 × 10⁶",
+                "23 × 10⁵",
+                "2.3 × 10⁵",
+                "0.23 × 10⁷"
+            ],
+            "optionsEn": [
+                "2.3 × 10⁶",
+                "23 × 10⁵",
+                "2.3 × 10⁵",
+                "0.23 × 10⁷"
+            ],
+            "correct": 0,
+            "explanation": "දශම තිත ස්ථාන 6 ක් වමට ගෙන යයි.",
+            "explanationEn": "The decimal point moves 6 places.",
+            "learningOutcome": "Write numbers in scientific notation"
+        },
+        {
+            "key": "g9-ch13-q03",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "0.0072 විද්‍යාත්මක අංකනයෙන් ලියූ විට කුමක්ද?",
+            "promptEn": "Write 0.0072 in scientific notation.",
+            "options": [
+                "7.2 × 10⁻³",
+                "72 × 10⁻⁴",
+                "7.2 × 10³",
+                "0.72 × 10⁻²"
+            ],
+            "optionsEn": [
+                "7.2 × 10⁻³",
+                "72 × 10⁻⁴",
+                "7.2 × 10³",
+                "0.72 × 10⁻²"
+            ],
+            "correct": 0,
+            "explanation": "දශම තිත දකුණට ස්ථාන 3 ක්: 10⁻³.",
+            "explanationEn": "The decimal point moves 3 places right: 10⁻³.",
+            "learningOutcome": "Write numbers in scientific notation"
+        },
+        {
+            "key": "g9-ch13-q04",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "3.6 × 10⁴ සාමාන්‍ය ආකාරයෙන් ලියන්න.",
+            "promptEn": "Write 3.6 × 10⁴ in normal form.",
+            "answer": "36000",
+            "explanation": "3.6 × 10 000 = 36 000.",
+            "explanationEn": "3.6 × 10 000 = 36 000.",
+            "learningOutcome": "Convert scientific notation to normal form"
+        },
+        {
+            "key": "g9-ch13-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "5.04 × 10² සාමාන්‍ය ආකාරයෙන් ලියන්න.",
+            "promptEn": "Write 5.04 × 10² in normal form.",
+            "answer": "504",
+            "explanation": "5.04 × 100 = 504.",
+            "explanationEn": "5.04 × 100 = 504.",
+            "learningOutcome": "Convert scientific notation to normal form"
+        },
+        {
+            "key": "g9-ch13-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "8.1 × 10⁻² සාමාන්‍ය ආකාරයෙන් ලියන්න.",
+            "promptEn": "Write 8.1 × 10⁻² in normal form.",
+            "answer": "0.081",
+            "explanation": "8.1 ÷ 100 = 0.081.",
+            "explanationEn": "8.1 ÷ 100 = 0.081.",
+            "learningOutcome": "Convert scientific notation to normal form"
+        },
+        {
+            "key": "g9-ch13-q07",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "3 748 ආසන්න සියයට වටයන්න.",
+            "promptEn": "Round 3 748 to the nearest hundred.",
+            "answer": "3700",
+            "explanation": "දහය ඉලක්කම 4 < 5 නිසා 3 700.",
+            "explanationEn": "The tens digit 4 is less than 5, so 3 700.",
+            "learningOutcome": "Round to the nearest hundred"
+        },
+        {
+            "key": "g9-ch13-q08",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "26 501 ආසන්න දහසට වටයන්න.",
+            "promptEn": "Round 26 501 to the nearest thousand.",
+            "answer": "27000",
+            "explanation": "සියය ඉලක්කම 5 නිසා ඉහළට: 27 000.",
+            "explanationEn": "The hundreds digit is 5, so round up: 27 000.",
+            "learningOutcome": "Round to the nearest thousand"
+        },
+        {
+            "key": "g9-ch13-q09",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "4.276 එක් දශමස්ථානයකට වටයන්න.",
+            "promptEn": "Round 4.276 to one decimal place.",
+            "answer": "4.3",
+            "explanation": "දෙවන දශමස්ථානය 7 ≥ 5 නිසා 4.3.",
+            "explanationEn": "The second decimal digit 7 is 5 or more, so 4.3.",
+            "learningOutcome": "Round to a decimal place"
+        },
+        {
+            "key": "g9-ch13-q10",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "0.0849 දශමස්ථාන දෙකකට වටයන්න.",
+            "promptEn": "Round 0.0849 to two decimal places.",
+            "answer": "0.08",
+            "explanation": "තුන්වන දශමස්ථානය 4 < 5 නිසා 0.08.",
+            "explanationEn": "The third decimal digit 4 is less than 5, so 0.08.",
+            "learningOutcome": "Round to decimal places"
+        },
+        {
+            "key": "g9-ch13-q11",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "විද්‍යාත්මක අංකනයේදී A × 10ⁿ හි A අගය 1 ≤ A < 10 විය යුතුය.",
+            "promptEn": "In scientific notation A × 10ⁿ, A must satisfy 1 ≤ A < 10.",
+            "correct": 0,
+            "explanation": "එය විද්‍යාත්මක අංකනයේ නීතියයි.",
+            "explanationEn": "That is the rule for scientific notation.",
+            "learningOutcome": "Write numbers in scientific notation"
+        },
+        {
+            "key": "g9-ch13-q12",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "25 × 10³ විද්‍යාත්මක අංකනයෙන් ලියා ඇත.",
+            "promptEn": "25 × 10³ is written in scientific notation.",
+            "correct": 1,
+            "explanation": "25 ≥ 10. නිවැරදි ආකාරය 2.5 × 10⁴.",
+            "explanationEn": "25 is not less than 10; the correct form is 2.5 × 10⁴.",
+            "learningOutcome": "Write numbers in scientific notation"
+        },
+        {
+            "key": "g9-ch13-q13",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "පෘථිවියේ සිට සූර්යයාට දුර ආසන්න වශයෙන් කිලෝමීටර 150 000 000 කි. එය විද්‍යාත්මක අංකනයෙන් කුමක්ද?",
+            "promptEn": "The sun is about 150 000 000 km from the earth. Write this in scientific notation.",
+            "options": [
+                "1.5 × 10⁸ km",
+                "15 × 10⁷ km",
+                "1.5 × 10⁹ km",
+                "1.5 × 10⁷ km"
+            ],
+            "optionsEn": [
+                "1.5 × 10⁸ km",
+                "15 × 10⁷ km",
+                "1.5 × 10⁹ km",
+                "1.5 × 10⁷ km"
+            ],
+            "correct": 0,
+            "explanation": "දශම තිත ස්ථාන 8 කි.",
+            "explanationEn": "The decimal point moves 8 places.",
+            "learningOutcome": "Write numbers in scientific notation"
+        },
+        {
+            "key": "g9-ch13-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "7 950 ආසන්න දහයට වටයූ විට 7 950 ම වේ.",
+            "promptEn": "7 950 rounded to the nearest ten is 7 950.",
+            "correct": 0,
+            "explanation": "ඒකක ඉලක්කම 0 නිසා වෙනසක් නැත.",
+            "explanationEn": "The ones digit is 0, so it does not change.",
+            "learningOutcome": "Round to the nearest ten"
+        },
+        {
+            "key": "g9-ch13-q15",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "9.96 එක් දශමස්ථානයකට වටයන්න.",
+            "promptEn": "Round 9.96 to one decimal place.",
+            "answer": "10",
+            "explanation": "9.96 → 10.0 (9.9 + 0.1 = 10.0).",
+            "explanationEn": "9.96 rounds up to 10.0.",
+            "learningOutcome": "Round to a decimal place"
+        },
+        {
+            "key": "g9-ch13-g001",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "140,000 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "140,000 in scientific notation",
+            "options": [
+                "1.4 × 10⁵",
+                "1.4 × 10⁶",
+                "14 × 10⁵",
+                "1.4 × 10⁴"
+            ],
+            "optionsEn": [
+                "1.4 × 10⁵",
+                "1.4 × 10⁶",
+                "14 × 10⁵",
+                "1.4 × 10⁴"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1.4 × 10⁵",
+            "explanationEn": "Correct answer: 1.4 × 10⁵",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g002",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4929 ආසන්න දහයට වටයන්න",
+            "promptEn": "Round 4929 to the nearest ten",
+            "options": [
+                "4930",
+                "5423",
+                "5030",
+                "3930"
+            ],
+            "optionsEn": [
+                "4930",
+                "5423",
+                "5030",
+                "3930"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4930",
+            "explanationEn": "Correct answer: 4930",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g003",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "80,000,000 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "80,000,000 in scientific notation",
+            "options": [
+                "80 × 10⁷",
+                "8 × 10⁶",
+                "8 × 10⁸",
+                "8 × 10⁷"
+            ],
+            "optionsEn": [
+                "80 × 10⁷",
+                "8 × 10⁶",
+                "8 × 10⁸",
+                "8 × 10⁷"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8 × 10⁷",
+            "explanationEn": "Correct answer: 8 × 10⁷",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g004",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5738 ආසන්න දහසට වටයන්න",
+            "promptEn": "Round 5738 to the nearest thousand",
+            "options": [
+                "5000",
+                "6600",
+                "6000",
+                "6100"
+            ],
+            "optionsEn": [
+                "5000",
+                "6600",
+                "6000",
+                "6100"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6000",
+            "explanationEn": "Correct answer: 6000",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g005",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "50,000 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "50,000 in scientific notation",
+            "options": [
+                "50 × 10⁴",
+                "5 × 10⁴",
+                "5 × 10⁵",
+                "5 × 10³"
+            ],
+            "optionsEn": [
+                "50 × 10⁴",
+                "5 × 10⁴",
+                "5 × 10⁵",
+                "5 × 10³"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5 × 10⁴",
+            "explanationEn": "Correct answer: 5 × 10⁴",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g006",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3282 ආසන්න සියයට වටයන්න",
+            "promptEn": "Round 3282 to the nearest hundred",
+            "options": [
+                "3630",
+                "3400",
+                "2300",
+                "3300"
+            ],
+            "optionsEn": [
+                "3630",
+                "3400",
+                "2300",
+                "3300"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3300",
+            "explanationEn": "Correct answer: 3300",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g007",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "56,000 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "56,000 in scientific notation",
+            "options": [
+                "5.6 × 10⁵",
+                "56 × 10⁴",
+                "5.6 × 10³",
+                "5.6 × 10⁴"
+            ],
+            "optionsEn": [
+                "5.6 × 10⁵",
+                "56 × 10⁴",
+                "5.6 × 10³",
+                "5.6 × 10⁴"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5.6 × 10⁴",
+            "explanationEn": "Correct answer: 5.6 × 10⁴",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g008",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4213 ආසන්න දහයට වටයන්න",
+            "promptEn": "Round 4213 to the nearest ten",
+            "options": [
+                "4210",
+                "3210",
+                "4631",
+                "4310"
+            ],
+            "optionsEn": [
+                "4210",
+                "3210",
+                "4631",
+                "4310"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4210",
+            "explanationEn": "Correct answer: 4210",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g009",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9,600,000 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "9,600,000 in scientific notation",
+            "options": [
+                "96 × 10⁶",
+                "9.6 × 10⁷",
+                "9.6 × 10⁵",
+                "9.6 × 10⁶"
+            ],
+            "optionsEn": [
+                "96 × 10⁶",
+                "9.6 × 10⁷",
+                "9.6 × 10⁵",
+                "9.6 × 10⁶"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9.6 × 10⁶",
+            "explanationEn": "Correct answer: 9.6 × 10⁶",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g010",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9793 ආසන්න සියයට වටයන්න",
+            "promptEn": "Round 9793 to the nearest hundred",
+            "options": [
+                "10780",
+                "8800",
+                "9800",
+                "9900"
+            ],
+            "optionsEn": [
+                "10780",
+                "8800",
+                "9800",
+                "9900"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9800",
+            "explanationEn": "Correct answer: 9800",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g011",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "75,000,000 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "75,000,000 in scientific notation",
+            "options": [
+                "7.5 × 10⁷",
+                "75 × 10⁷",
+                "7.5 × 10⁶",
+                "7.5 × 10⁸"
+            ],
+            "optionsEn": [
+                "7.5 × 10⁷",
+                "75 × 10⁷",
+                "7.5 × 10⁶",
+                "7.5 × 10⁸"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7.5 × 10⁷",
+            "explanationEn": "Correct answer: 7.5 × 10⁷",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g012",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9980 ආසන්න සියයට වටයන්න",
+            "promptEn": "Round 9980 to the nearest hundred",
+            "options": [
+                "10100",
+                "9000",
+                "11000",
+                "10000"
+            ],
+            "optionsEn": [
+                "10100",
+                "9000",
+                "11000",
+                "10000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10000",
+            "explanationEn": "Correct answer: 10000",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g013",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "84,000 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "84,000 in scientific notation",
+            "options": [
+                "8.4 × 10⁵",
+                "8.4 × 10⁴",
+                "8.4 × 10³",
+                "84 × 10⁴"
+            ],
+            "optionsEn": [
+                "8.4 × 10⁵",
+                "8.4 × 10⁴",
+                "8.4 × 10³",
+                "84 × 10⁴"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8.4 × 10⁴",
+            "explanationEn": "Correct answer: 8.4 × 10⁴",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g014",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2764 ආසන්න දහසට වටයන්න",
+            "promptEn": "Round 2764 to the nearest thousand",
+            "options": [
+                "3100",
+                "3300",
+                "2000",
+                "3000"
+            ],
+            "optionsEn": [
+                "3100",
+                "3300",
+                "2000",
+                "3000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3000",
+            "explanationEn": "Correct answer: 3000",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g015",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "150,000 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "150,000 in scientific notation",
+            "options": [
+                "1.5 × 10⁶",
+                "15 × 10⁵",
+                "1.5 × 10⁴",
+                "1.5 × 10⁵"
+            ],
+            "optionsEn": [
+                "1.5 × 10⁶",
+                "15 × 10⁵",
+                "1.5 × 10⁴",
+                "1.5 × 10⁵"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1.5 × 10⁵",
+            "explanationEn": "Correct answer: 1.5 × 10⁵",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g016",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2582 ආසන්න සියයට වටයන්න",
+            "promptEn": "Round 2582 to the nearest hundred",
+            "options": [
+                "2860",
+                "2700",
+                "1600",
+                "2600"
+            ],
+            "optionsEn": [
+                "2860",
+                "2700",
+                "1600",
+                "2600"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2600",
+            "explanationEn": "Correct answer: 2600",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g017",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2,800 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "2,800 in scientific notation",
+            "options": [
+                "2.8 × 10³",
+                "28 × 10³",
+                "2.8 × 10²",
+                "2.8 × 10⁴"
+            ],
+            "optionsEn": [
+                "2.8 × 10³",
+                "28 × 10³",
+                "2.8 × 10²",
+                "2.8 × 10⁴"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2.8 × 10³",
+            "explanationEn": "Correct answer: 2.8 × 10³",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g018",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2687 ආසන්න දහසට වටයන්න",
+            "promptEn": "Round 2687 to the nearest thousand",
+            "options": [
+                "3100",
+                "2000",
+                "3000",
+                "3300"
+            ],
+            "optionsEn": [
+                "3100",
+                "2000",
+                "3000",
+                "3300"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3000",
+            "explanationEn": "Correct answer: 3000",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g019",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5,400,000 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "5,400,000 in scientific notation",
+            "options": [
+                "5.4 × 10⁵",
+                "5.4 × 10⁷",
+                "54 × 10⁶",
+                "5.4 × 10⁶"
+            ],
+            "optionsEn": [
+                "5.4 × 10⁵",
+                "5.4 × 10⁷",
+                "54 × 10⁶",
+                "5.4 × 10⁶"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5.4 × 10⁶",
+            "explanationEn": "Correct answer: 5.4 × 10⁶",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g020",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3181 ආසන්න දහසට වටයන්න",
+            "promptEn": "Round 3181 to the nearest thousand",
+            "options": [
+                "3000",
+                "3100",
+                "2000",
+                "3300"
+            ],
+            "optionsEn": [
+                "3000",
+                "3100",
+                "2000",
+                "3300"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3000",
+            "explanationEn": "Correct answer: 3000",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g021",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3,800,000 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "3,800,000 in scientific notation",
+            "options": [
+                "3.8 × 10⁶",
+                "3.8 × 10⁵",
+                "3.8 × 10⁷",
+                "38 × 10⁶"
+            ],
+            "optionsEn": [
+                "3.8 × 10⁶",
+                "3.8 × 10⁵",
+                "3.8 × 10⁷",
+                "38 × 10⁶"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3.8 × 10⁶",
+            "explanationEn": "Correct answer: 3.8 × 10⁶",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g022",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3266 ආසන්න දහසට වටයන්න",
+            "promptEn": "Round 3266 to the nearest thousand",
+            "options": [
+                "3300",
+                "3100",
+                "2000",
+                "3000"
+            ],
+            "optionsEn": [
+                "3300",
+                "3100",
+                "2000",
+                "3000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3000",
+            "explanationEn": "Correct answer: 3000",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g023",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "750,000 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "750,000 in scientific notation",
+            "options": [
+                "75 × 10⁵",
+                "7.5 × 10⁵",
+                "7.5 × 10⁶",
+                "7.5 × 10⁴"
+            ],
+            "optionsEn": [
+                "75 × 10⁵",
+                "7.5 × 10⁵",
+                "7.5 × 10⁶",
+                "7.5 × 10⁴"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 7.5 × 10⁵",
+            "explanationEn": "Correct answer: 7.5 × 10⁵",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g024",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2769 ආසන්න සියයට වටයන්න",
+            "promptEn": "Round 2769 to the nearest hundred",
+            "options": [
+                "3080",
+                "1800",
+                "2900",
+                "2800"
+            ],
+            "optionsEn": [
+                "3080",
+                "1800",
+                "2900",
+                "2800"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2800",
+            "explanationEn": "Correct answer: 2800",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g025",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "50,000,000 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "50,000,000 in scientific notation",
+            "options": [
+                "5 × 10⁷",
+                "5 × 10⁶",
+                "50 × 10⁷",
+                "5 × 10⁸"
+            ],
+            "optionsEn": [
+                "5 × 10⁷",
+                "5 × 10⁶",
+                "50 × 10⁷",
+                "5 × 10⁸"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5 × 10⁷",
+            "explanationEn": "Correct answer: 5 × 10⁷",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g026",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2796 ආසන්න දහයට වටයන්න",
+            "promptEn": "Round 2796 to the nearest ten",
+            "options": [
+                "2800",
+                "1800",
+                "3080",
+                "2900"
+            ],
+            "optionsEn": [
+                "2800",
+                "1800",
+                "3080",
+                "2900"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2800",
+            "explanationEn": "Correct answer: 2800",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g027",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "85,000,000 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "85,000,000 in scientific notation",
+            "options": [
+                "8.5 × 10⁶",
+                "85 × 10⁷",
+                "8.5 × 10⁷",
+                "8.5 × 10⁸"
+            ],
+            "optionsEn": [
+                "8.5 × 10⁶",
+                "85 × 10⁷",
+                "8.5 × 10⁷",
+                "8.5 × 10⁸"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8.5 × 10⁷",
+            "explanationEn": "Correct answer: 8.5 × 10⁷",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g028",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2190 ආසන්න දහයට වටයන්න",
+            "promptEn": "Round 2190 to the nearest ten",
+            "options": [
+                "2290",
+                "2409",
+                "2190",
+                "1190"
+            ],
+            "optionsEn": [
+                "2290",
+                "2409",
+                "2190",
+                "1190"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2190",
+            "explanationEn": "Correct answer: 2190",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g029",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3,500 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "3,500 in scientific notation",
+            "options": [
+                "3.5 × 10⁴",
+                "35 × 10³",
+                "3.5 × 10³",
+                "3.5 × 10²"
+            ],
+            "optionsEn": [
+                "3.5 × 10⁴",
+                "35 × 10³",
+                "3.5 × 10³",
+                "3.5 × 10²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3.5 × 10³",
+            "explanationEn": "Correct answer: 3.5 × 10³",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g030",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4330 ආසන්න දහයට වටයන්න",
+            "promptEn": "Round 4330 to the nearest ten",
+            "options": [
+                "4763",
+                "4330",
+                "3330",
+                "4430"
+            ],
+            "optionsEn": [
+                "4763",
+                "4330",
+                "3330",
+                "4430"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4330",
+            "explanationEn": "Correct answer: 4330",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g031",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "14,000,000 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "14,000,000 in scientific notation",
+            "options": [
+                "1.4 × 10⁷",
+                "14 × 10⁷",
+                "1.4 × 10⁶",
+                "1.4 × 10⁸"
+            ],
+            "optionsEn": [
+                "1.4 × 10⁷",
+                "14 × 10⁷",
+                "1.4 × 10⁶",
+                "1.4 × 10⁸"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1.4 × 10⁷",
+            "explanationEn": "Correct answer: 1.4 × 10⁷",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g032",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4556 ආසන්න සියයට වටයන්න",
+            "promptEn": "Round 4556 to the nearest hundred",
+            "options": [
+                "4700",
+                "3600",
+                "4600",
+                "5060"
+            ],
+            "optionsEn": [
+                "4700",
+                "3600",
+                "4600",
+                "5060"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4600",
+            "explanationEn": "Correct answer: 4600",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g033",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "270,000 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "270,000 in scientific notation",
+            "options": [
+                "2.7 × 10⁴",
+                "2.7 × 10⁶",
+                "27 × 10⁵",
+                "2.7 × 10⁵"
+            ],
+            "optionsEn": [
+                "2.7 × 10⁴",
+                "2.7 × 10⁶",
+                "27 × 10⁵",
+                "2.7 × 10⁵"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2.7 × 10⁵",
+            "explanationEn": "Correct answer: 2.7 × 10⁵",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g034",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9779 ආසන්න දහයට වටයන්න",
+            "promptEn": "Round 9779 to the nearest ten",
+            "options": [
+                "8780",
+                "10758",
+                "9880",
+                "9780"
+            ],
+            "optionsEn": [
+                "8780",
+                "10758",
+                "9880",
+                "9780"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9780",
+            "explanationEn": "Correct answer: 9780",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g035",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1,100,000 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "1,100,000 in scientific notation",
+            "options": [
+                "1.1 × 10⁶",
+                "1.1 × 10⁷",
+                "1.1 × 10⁵",
+                "11 × 10⁶"
+            ],
+            "optionsEn": [
+                "1.1 × 10⁶",
+                "1.1 × 10⁷",
+                "1.1 × 10⁵",
+                "11 × 10⁶"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1.1 × 10⁶",
+            "explanationEn": "Correct answer: 1.1 × 10⁶",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g036",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4520 ආසන්න සියයට වටයන්න",
+            "promptEn": "Round 4520 to the nearest hundred",
+            "options": [
+                "3500",
+                "4600",
+                "4950",
+                "4500"
+            ],
+            "optionsEn": [
+                "3500",
+                "4600",
+                "4950",
+                "4500"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4500",
+            "explanationEn": "Correct answer: 4500",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g037",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "99,000,000 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "99,000,000 in scientific notation",
+            "options": [
+                "9.9 × 10⁸",
+                "99 × 10⁷",
+                "9.9 × 10⁶",
+                "9.9 × 10⁷"
+            ],
+            "optionsEn": [
+                "9.9 × 10⁸",
+                "99 × 10⁷",
+                "9.9 × 10⁶",
+                "9.9 × 10⁷"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9.9 × 10⁷",
+            "explanationEn": "Correct answer: 9.9 × 10⁷",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g038",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7544 ආසන්න දහයට වටයන්න",
+            "promptEn": "Round 7544 to the nearest ten",
+            "options": [
+                "7640",
+                "6540",
+                "7540",
+                "8294"
+            ],
+            "optionsEn": [
+                "7640",
+                "6540",
+                "7540",
+                "8294"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 7540",
+            "explanationEn": "Correct answer: 7540",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g039",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "13,000,000 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "13,000,000 in scientific notation",
+            "options": [
+                "1.3 × 10⁷",
+                "13 × 10⁷",
+                "1.3 × 10⁶",
+                "1.3 × 10⁸"
+            ],
+            "optionsEn": [
+                "1.3 × 10⁷",
+                "13 × 10⁷",
+                "1.3 × 10⁶",
+                "1.3 × 10⁸"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1.3 × 10⁷",
+            "explanationEn": "Correct answer: 1.3 × 10⁷",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g040",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4602 ආසන්න දහසට වටයන්න",
+            "promptEn": "Round 4602 to the nearest thousand",
+            "options": [
+                "5500",
+                "5100",
+                "5000",
+                "4000"
+            ],
+            "optionsEn": [
+                "5500",
+                "5100",
+                "5000",
+                "4000"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5000",
+            "explanationEn": "Correct answer: 5000",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g041",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "440,000 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "440,000 in scientific notation",
+            "options": [
+                "4.4 × 10⁶",
+                "4.4 × 10⁵",
+                "4.4 × 10⁴",
+                "44 × 10⁵"
+            ],
+            "optionsEn": [
+                "4.4 × 10⁶",
+                "4.4 × 10⁵",
+                "4.4 × 10⁴",
+                "44 × 10⁵"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4.4 × 10⁵",
+            "explanationEn": "Correct answer: 4.4 × 10⁵",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g042",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8584 ආසන්න දහයට වටයන්න",
+            "promptEn": "Round 8584 to the nearest ten",
+            "options": [
+                "7580",
+                "8580",
+                "9438",
+                "8680"
+            ],
+            "optionsEn": [
+                "7580",
+                "8580",
+                "9438",
+                "8680"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8580",
+            "explanationEn": "Correct answer: 8580",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g043",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7,800,000 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "7,800,000 in scientific notation",
+            "options": [
+                "78 × 10⁶",
+                "7.8 × 10⁷",
+                "7.8 × 10⁶",
+                "7.8 × 10⁵"
+            ],
+            "optionsEn": [
+                "78 × 10⁶",
+                "7.8 × 10⁷",
+                "7.8 × 10⁶",
+                "7.8 × 10⁵"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 7.8 × 10⁶",
+            "explanationEn": "Correct answer: 7.8 × 10⁶",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        },
+        {
+            "key": "g9-ch13-g044",
+            "generated": true,
+            "topic": "rounding",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3415 ආසන්න සියයට වටයන්න",
+            "promptEn": "Round 3415 to the nearest hundred",
+            "options": [
+                "2400",
+                "3740",
+                "3400",
+                "3500"
+            ],
+            "optionsEn": [
+                "2400",
+                "3740",
+                "3400",
+                "3500"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3400",
+            "explanationEn": "Correct answer: 3400",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (rounding)"
+        },
+        {
+            "key": "g9-ch13-g045",
+            "generated": true,
+            "topic": "scinot",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "45,000 විද්‍යාත්මක අංකනයෙන්",
+            "promptEn": "45,000 in scientific notation",
+            "options": [
+                "4.5 × 10⁵",
+                "4.5 × 10⁴",
+                "4.5 × 10³",
+                "45 × 10⁴"
+            ],
+            "optionsEn": [
+                "4.5 × 10⁵",
+                "4.5 × 10⁴",
+                "4.5 × 10³",
+                "45 × 10⁴"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4.5 × 10⁴",
+            "explanationEn": "Correct answer: 4.5 × 10⁴",
+            "learningOutcome": "Rounding Off and Scientific Notation: practice (scinot)"
+        }
+    ]
 }

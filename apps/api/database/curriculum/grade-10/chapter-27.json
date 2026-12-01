@@ -1,229 +1,754 @@
 {
- "number": 27,
- "part": 2,
- "title": "වෘත්තයක ජ්‍යා",
- "titleEn": "Chords of a Circle",
- "outcomes": [
-  "වෘත්තයක කේන්ද්‍රය ජ්‍යායක මධ්‍ය ලක්ෂ්‍යයට යා කරන රේඛාව ජ්‍යායට ලම්බ වන බව භාවිතය",
-  "කේන්ද්‍රයේ සිට ජ්‍යායකට ඇඳි ලම්බය ජ්‍යාය සමච්ඡේදනය කරන බව භාවිතය"
- ],
- "outcomesEn": [
-  "Use that the line joining the centre to the midpoint of a chord is perpendicular to the chord",
-  "Use that the perpendicular from the centre to a chord bisects the chord"
- ],
- "questions": [
-  {
-   "key": "g10-ch27-q01",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "වෘත්තයක කේන්ද්‍රයේ සිට ජ්‍යායකට ඇඳි ලම්බය ජ්‍යාය සමච්ඡේදනය කරයි.",
-   "promptEn": "The perpendicular from the centre of a circle to a chord bisects the chord.",
-   "correct": 0,
-   "explanation": "මෙය ජ්‍යා පිළිබඳ ප්‍රමේයයකි.",
-   "explanationEn": "This is a chord theorem.",
-   "learningOutcome": "Use the perpendicular bisector property"
-  },
-  {
-   "key": "g10-ch27-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "කේන්ද්‍රයේ සිට ජ්‍යායකට ඇඳි ලම්බය ජ්‍යාය හමු වන්නේ කුමන කෝණයකින්ද? (අංශක)",
-   "promptEn": "At what angle does the perpendicular from the centre meet a chord? (degrees)",
-   "answer": "90",
-   "explanation": "ලම්බයි → 90°.",
-   "explanationEn": "Perpendicular means 90°.",
-   "learningOutcome": "Use the perpendicular property"
-  },
-  {
-   "key": "g10-ch27-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ජ්‍යායක දිග 16 cm යි. කේන්ද්‍රයේ සිට ලම්බය එය හමු වන ලක්ෂ්‍යයේ සිට ජ්‍යායේ එක් අග්‍රයකට දුර කීයද? (cm)",
-   "promptEn": "A chord is 16 cm long. How far is it from the foot of the perpendicular from the centre to one end of the chord? (cm)",
-   "answer": "8",
-   "explanation": "ලම්බය ජ්‍යාය සමච්ඡේදනය කරයි → 16 ÷ 2 = 8.",
-   "explanationEn": "The perpendicular bisects the chord: 16 ÷ 2 = 8.",
-   "learningOutcome": "Use the perpendicular bisector property"
-  },
-  {
-   "key": "g10-ch27-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "අරය 5 cm වූ වෘත්තයක ජ්‍යායක් කේන්ද්‍රයේ සිට 3 cm දුරින් ඇත. ජ්‍යායේ දිග කීයද? (cm)",
-   "promptEn": "In a circle of radius 5 cm, a chord is 3 cm from the centre. How long is the chord? (cm)",
-   "answer": "8",
-   "explanation": "අර්ධ ජ්‍යාය = √(25 − 9) = 4. ජ්‍යාය = 8.",
-   "explanationEn": "Half-chord = √(25 − 9) = 4, so the chord is 8.",
-   "learningOutcome": "Find chord lengths"
-  },
-  {
-   "key": "g10-ch27-q05",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "අරය 13 cm වූ වෘත්තයක 24 cm ජ්‍යායක් ඇත. ජ්‍යායට කේන්ද්‍රයේ සිට දුර කීයද? (cm)",
-   "promptEn": "A circle of radius 13 cm has a chord 24 cm long. How far is the chord from the centre? (cm)",
-   "answer": "5",
-   "explanation": "√(13² − 12²) = √25 = 5.",
-   "explanationEn": "√(13² − 12²) = √25 = 5.",
-   "learningOutcome": "Find the distance of a chord from the centre"
-  },
-  {
-   "key": "g10-ch27-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "16 cm ජ්‍යායක් කේන්ද්‍රයේ සිට 6 cm දුරින් ඇත. වෘත්තයේ අරය කීයද? (cm)",
-   "promptEn": "A 16 cm chord is 6 cm from the centre. What is the radius? (cm)",
-   "answer": "10",
-   "explanation": "√(8² + 6²) = √100 = 10.",
-   "explanationEn": "√(8² + 6²) = √100 = 10.",
-   "learningOutcome": "Find the radius"
-  },
-  {
-   "key": "g10-ch27-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "අරය 10 cm වූ වෘත්තයක ජ්‍යායක් කේන්ද්‍රයේ සිට 8 cm දුරින් ඇත. ජ්‍යායේ දිග කීයද? (cm)",
-   "promptEn": "In a circle of radius 10 cm, a chord is 8 cm from the centre. How long is the chord? (cm)",
-   "answer": "12",
-   "explanation": "අර්ධ ජ්‍යාය = √(100 − 64) = 6. ජ්‍යාය = 12.",
-   "explanationEn": "Half-chord = √(100 − 64) = 6, so the chord is 12.",
-   "learningOutcome": "Find chord lengths"
-  },
-  {
-   "key": "g10-ch27-q08",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "වෘත්තයක කේන්ද්‍රය හරහා යන ජ්‍යාය හඳුන්වන්නේ කුමක් ලෙසද?",
-   "promptEn": "What is a chord through the centre of a circle called?",
-   "options": [
-    "විෂ්කම්භය",
-    "අරය",
-    "චාපය",
-    "ස්පර්ශකය"
-   ],
-   "optionsEn": [
-    "A diameter",
-    "A radius",
-    "An arc",
-    "A tangent"
-   ],
-   "correct": 0,
-   "explanation": "කේන්ද්‍රය හරහා යන දිගම ජ්‍යාය විෂ්කම්භයයි.",
-   "explanationEn": "The longest chord, through the centre, is the diameter.",
-   "learningOutcome": "Recognize chords"
-  },
-  {
-   "key": "g10-ch27-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "O කේන්ද්‍රය වන වෘත්තයක AB ජ්‍යායේ මධ්‍ය ලක්ෂ්‍යය M නම් OMA කෝණය කීයද?",
-   "promptEn": "O is the centre and M the midpoint of chord AB. What is angle OMA?",
-   "options": [
-    "90°",
-    "45°",
-    "60°",
-    "180°"
-   ],
-   "optionsEn": [
-    "90°",
-    "45°",
-    "60°",
-    "180°"
-   ],
-   "correct": 0,
-   "explanation": "කේන්ද්‍රය මධ්‍ය ලක්ෂ්‍යයට යා කරන රේඛාව ජ්‍යායට ලම්බයි.",
-   "explanationEn": "The line from the centre to the midpoint is perpendicular to the chord.",
-   "learningOutcome": "Use the midpoint property"
-  },
-  {
-   "key": "g10-ch27-q10",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "වෘත්තයක ජ්‍යාවල ලම්බ සමච්ඡේදක හමු වන්නේ කොතැනදීද?",
-   "promptEn": "Where do the perpendicular bisectors of chords of a circle meet?",
-   "options": [
-    "කේන්ද්‍රයේදී",
-    "පරිධියේදී",
-    "වෘත්තයෙන් පිටතදී",
-    "කිසිවිටෙක හමු නොවේ"
-   ],
-   "optionsEn": [
-    "At the centre",
-    "On the circumference",
-    "Outside the circle",
-    "They never meet"
-   ],
-   "correct": 0,
-   "explanation": "සෑම ජ්‍යායක ලම්බ සමච්ඡේදකයක්ම කේන්ද්‍රය හරහා යයි.",
-   "explanationEn": "Every chord's perpendicular bisector passes through the centre.",
-   "learningOutcome": "Use the perpendicular bisector property"
-  },
-  {
-   "key": "g10-ch27-q11",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "කේන්ද්‍රයට ආසන්න ජ්‍යාය කේන්ද්‍රයෙන් ඈත් ජ්‍යායට වඩා කෙටි වේ.",
-   "promptEn": "A chord nearer the centre is shorter than one farther away.",
-   "correct": 1,
-   "explanation": "කේන්ද්‍රයට ආසන්න ජ්‍යාය දිගු වේ.",
-   "explanationEn": "The chord nearer the centre is longer.",
-   "learningOutcome": "Compare chords"
-  },
-  {
-   "key": "g10-ch27-q12",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "එකම වෘත්තයක කේන්ද්‍රයේ සිට සමාන දුරින් ඇති ජ්‍යා දිගින් සමාන වේ.",
-   "promptEn": "In the same circle, chords equidistant from the centre are equal in length.",
-   "correct": 0,
-   "explanation": "පයිතගරස් ප්‍රමේයයෙන් අර්ධ ජ්‍යා සමාන වේ.",
-   "explanationEn": "By Pythagoras the half-chords are equal.",
-   "learningOutcome": "Compare chords"
-  },
-  {
-   "key": "g10-ch27-q13",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "අරය 25 cm වූ වෘත්තයක 48 cm ජ්‍යායක් කේන්ද්‍රයේ සිට කොපමණ දුරින්ද?",
-   "promptEn": "In a circle of radius 25 cm, how far from the centre is a 48 cm chord?",
-   "options": [
-    "7 cm",
-    "24 cm",
-    "23 cm",
-    "1 cm"
-   ],
-   "optionsEn": [
-    "7 cm",
-    "24 cm",
-    "23 cm",
-    "1 cm"
-   ],
-   "correct": 0,
-   "explanation": "√(625 − 576) = √49 = 7.",
-   "explanationEn": "√(625 − 576) = √49 = 7.",
-   "learningOutcome": "Find the distance of a chord from the centre"
-  },
-  {
-   "key": "g10-ch27-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "අරය 5 cm වූ වෘත්තයක 10 cm දිග ජ්‍යායක් කේන්ද්‍රය හරහා යයි.",
-   "promptEn": "In a circle of radius 5 cm, a 10 cm chord passes through the centre.",
-   "correct": 0,
-   "explanation": "10 cm = විෂ්කම්භය.",
-   "explanationEn": "10 cm is the diameter.",
-   "learningOutcome": "Recognize chords"
-  },
-  {
-   "key": "g10-ch27-q15",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ජ්‍යායක මධ්‍ය ලක්ෂ්‍යයේ සිට එක් අග්‍රයකට දුර 9 cm නම් ජ්‍යායේ දිග කීයද? (cm)",
-   "promptEn": "The distance from a chord's midpoint to one end is 9 cm. How long is the chord? (cm)",
-   "answer": "18",
-   "explanation": "9 × 2 = 18.",
-   "explanationEn": "9 × 2 = 18.",
-   "learningOutcome": "Use the midpoint property"
-  }
- ]
+    "number": 27,
+    "part": 2,
+    "title": "වෘත්තයක ජ්‍යා",
+    "titleEn": "Chords of a Circle",
+    "outcomes": [
+        "වෘත්තයක කේන්ද්‍රය ජ්‍යායක මධ්‍ය ලක්ෂ්‍යයට යා කරන රේඛාව ජ්‍යායට ලම්බ වන බව භාවිතය",
+        "කේන්ද්‍රයේ සිට ජ්‍යායකට ඇඳි ලම්බය ජ්‍යාය සමච්ඡේදනය කරන බව භාවිතය"
+    ],
+    "outcomesEn": [
+        "Use that the line joining the centre to the midpoint of a chord is perpendicular to the chord",
+        "Use that the perpendicular from the centre to a chord bisects the chord"
+    ],
+    "questions": [
+        {
+            "key": "g10-ch27-q01",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "වෘත්තයක කේන්ද්‍රයේ සිට ජ්‍යායකට ඇඳි ලම්බය ජ්‍යාය සමච්ඡේදනය කරයි.",
+            "promptEn": "The perpendicular from the centre of a circle to a chord bisects the chord.",
+            "correct": 0,
+            "explanation": "මෙය ජ්‍යා පිළිබඳ ප්‍රමේයයකි.",
+            "explanationEn": "This is a chord theorem.",
+            "learningOutcome": "Use the perpendicular bisector property"
+        },
+        {
+            "key": "g10-ch27-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "කේන්ද්‍රයේ සිට ජ්‍යායකට ඇඳි ලම්බය ජ්‍යාය හමු වන්නේ කුමන කෝණයකින්ද? (අංශක)",
+            "promptEn": "At what angle does the perpendicular from the centre meet a chord? (degrees)",
+            "answer": "90",
+            "explanation": "ලම්බයි → 90°.",
+            "explanationEn": "Perpendicular means 90°.",
+            "learningOutcome": "Use the perpendicular property"
+        },
+        {
+            "key": "g10-ch27-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ජ්‍යායක දිග 16 cm යි. කේන්ද්‍රයේ සිට ලම්බය එය හමු වන ලක්ෂ්‍යයේ සිට ජ්‍යායේ එක් අග්‍රයකට දුර කීයද? (cm)",
+            "promptEn": "A chord is 16 cm long. How far is it from the foot of the perpendicular from the centre to one end of the chord? (cm)",
+            "answer": "8",
+            "explanation": "ලම්බය ජ්‍යාය සමච්ඡේදනය කරයි → 16 ÷ 2 = 8.",
+            "explanationEn": "The perpendicular bisects the chord: 16 ÷ 2 = 8.",
+            "learningOutcome": "Use the perpendicular bisector property"
+        },
+        {
+            "key": "g10-ch27-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "අරය 5 cm වූ වෘත්තයක ජ්‍යායක් කේන්ද්‍රයේ සිට 3 cm දුරින් ඇත. ජ්‍යායේ දිග කීයද? (cm)",
+            "promptEn": "In a circle of radius 5 cm, a chord is 3 cm from the centre. How long is the chord? (cm)",
+            "answer": "8",
+            "explanation": "අර්ධ ජ්‍යාය = √(25 − 9) = 4. ජ්‍යාය = 8.",
+            "explanationEn": "Half-chord = √(25 − 9) = 4, so the chord is 8.",
+            "learningOutcome": "Find chord lengths"
+        },
+        {
+            "key": "g10-ch27-q05",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "අරය 13 cm වූ වෘත්තයක 24 cm ජ්‍යායක් ඇත. ජ්‍යායට කේන්ද්‍රයේ සිට දුර කීයද? (cm)",
+            "promptEn": "A circle of radius 13 cm has a chord 24 cm long. How far is the chord from the centre? (cm)",
+            "answer": "5",
+            "explanation": "√(13² − 12²) = √25 = 5.",
+            "explanationEn": "√(13² − 12²) = √25 = 5.",
+            "learningOutcome": "Find the distance of a chord from the centre"
+        },
+        {
+            "key": "g10-ch27-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "16 cm ජ්‍යායක් කේන්ද්‍රයේ සිට 6 cm දුරින් ඇත. වෘත්තයේ අරය කීයද? (cm)",
+            "promptEn": "A 16 cm chord is 6 cm from the centre. What is the radius? (cm)",
+            "answer": "10",
+            "explanation": "√(8² + 6²) = √100 = 10.",
+            "explanationEn": "√(8² + 6²) = √100 = 10.",
+            "learningOutcome": "Find the radius"
+        },
+        {
+            "key": "g10-ch27-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "අරය 10 cm වූ වෘත්තයක ජ්‍යායක් කේන්ද්‍රයේ සිට 8 cm දුරින් ඇත. ජ්‍යායේ දිග කීයද? (cm)",
+            "promptEn": "In a circle of radius 10 cm, a chord is 8 cm from the centre. How long is the chord? (cm)",
+            "answer": "12",
+            "explanation": "අර්ධ ජ්‍යාය = √(100 − 64) = 6. ජ්‍යාය = 12.",
+            "explanationEn": "Half-chord = √(100 − 64) = 6, so the chord is 12.",
+            "learningOutcome": "Find chord lengths"
+        },
+        {
+            "key": "g10-ch27-q08",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "වෘත්තයක කේන්ද්‍රය හරහා යන ජ්‍යාය හඳුන්වන්නේ කුමක් ලෙසද?",
+            "promptEn": "What is a chord through the centre of a circle called?",
+            "options": [
+                "විෂ්කම්භය",
+                "අරය",
+                "චාපය",
+                "ස්පර්ශකය"
+            ],
+            "optionsEn": [
+                "A diameter",
+                "A radius",
+                "An arc",
+                "A tangent"
+            ],
+            "correct": 0,
+            "explanation": "කේන්ද්‍රය හරහා යන දිගම ජ්‍යාය විෂ්කම්භයයි.",
+            "explanationEn": "The longest chord, through the centre, is the diameter.",
+            "learningOutcome": "Recognize chords"
+        },
+        {
+            "key": "g10-ch27-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "O කේන්ද්‍රය වන වෘත්තයක AB ජ්‍යායේ මධ්‍ය ලක්ෂ්‍යය M නම් OMA කෝණය කීයද?",
+            "promptEn": "O is the centre and M the midpoint of chord AB. What is angle OMA?",
+            "options": [
+                "90°",
+                "45°",
+                "60°",
+                "180°"
+            ],
+            "optionsEn": [
+                "90°",
+                "45°",
+                "60°",
+                "180°"
+            ],
+            "correct": 0,
+            "explanation": "කේන්ද්‍රය මධ්‍ය ලක්ෂ්‍යයට යා කරන රේඛාව ජ්‍යායට ලම්බයි.",
+            "explanationEn": "The line from the centre to the midpoint is perpendicular to the chord.",
+            "learningOutcome": "Use the midpoint property"
+        },
+        {
+            "key": "g10-ch27-q10",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "වෘත්තයක ජ්‍යාවල ලම්බ සමච්ඡේදක හමු වන්නේ කොතැනදීද?",
+            "promptEn": "Where do the perpendicular bisectors of chords of a circle meet?",
+            "options": [
+                "කේන්ද්‍රයේදී",
+                "පරිධියේදී",
+                "වෘත්තයෙන් පිටතදී",
+                "කිසිවිටෙක හමු නොවේ"
+            ],
+            "optionsEn": [
+                "At the centre",
+                "On the circumference",
+                "Outside the circle",
+                "They never meet"
+            ],
+            "correct": 0,
+            "explanation": "සෑම ජ්‍යායක ලම්බ සමච්ඡේදකයක්ම කේන්ද්‍රය හරහා යයි.",
+            "explanationEn": "Every chord's perpendicular bisector passes through the centre.",
+            "learningOutcome": "Use the perpendicular bisector property"
+        },
+        {
+            "key": "g10-ch27-q11",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "කේන්ද්‍රයට ආසන්න ජ්‍යාය කේන්ද්‍රයෙන් ඈත් ජ්‍යායට වඩා කෙටි වේ.",
+            "promptEn": "A chord nearer the centre is shorter than one farther away.",
+            "correct": 1,
+            "explanation": "කේන්ද්‍රයට ආසන්න ජ්‍යාය දිගු වේ.",
+            "explanationEn": "The chord nearer the centre is longer.",
+            "learningOutcome": "Compare chords"
+        },
+        {
+            "key": "g10-ch27-q12",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "එකම වෘත්තයක කේන්ද්‍රයේ සිට සමාන දුරින් ඇති ජ්‍යා දිගින් සමාන වේ.",
+            "promptEn": "In the same circle, chords equidistant from the centre are equal in length.",
+            "correct": 0,
+            "explanation": "පයිතගරස් ප්‍රමේයයෙන් අර්ධ ජ්‍යා සමාන වේ.",
+            "explanationEn": "By Pythagoras the half-chords are equal.",
+            "learningOutcome": "Compare chords"
+        },
+        {
+            "key": "g10-ch27-q13",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "අරය 25 cm වූ වෘත්තයක 48 cm ජ්‍යායක් කේන්ද්‍රයේ සිට කොපමණ දුරින්ද?",
+            "promptEn": "In a circle of radius 25 cm, how far from the centre is a 48 cm chord?",
+            "options": [
+                "7 cm",
+                "24 cm",
+                "23 cm",
+                "1 cm"
+            ],
+            "optionsEn": [
+                "7 cm",
+                "24 cm",
+                "23 cm",
+                "1 cm"
+            ],
+            "correct": 0,
+            "explanation": "√(625 − 576) = √49 = 7.",
+            "explanationEn": "√(625 − 576) = √49 = 7.",
+            "learningOutcome": "Find the distance of a chord from the centre"
+        },
+        {
+            "key": "g10-ch27-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "අරය 5 cm වූ වෘත්තයක 10 cm දිග ජ්‍යායක් කේන්ද්‍රය හරහා යයි.",
+            "promptEn": "In a circle of radius 5 cm, a 10 cm chord passes through the centre.",
+            "correct": 0,
+            "explanation": "10 cm = විෂ්කම්භය.",
+            "explanationEn": "10 cm is the diameter.",
+            "learningOutcome": "Recognize chords"
+        },
+        {
+            "key": "g10-ch27-q15",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ජ්‍යායක මධ්‍ය ලක්ෂ්‍යයේ සිට එක් අග්‍රයකට දුර 9 cm නම් ජ්‍යායේ දිග කීයද? (cm)",
+            "promptEn": "The distance from a chord's midpoint to one end is 9 cm. How long is the chord? (cm)",
+            "answer": "18",
+            "explanation": "9 × 2 = 18.",
+            "explanationEn": "9 × 2 = 18.",
+            "learningOutcome": "Use the midpoint property"
+        },
+        {
+            "key": "g10-ch27-g001",
+            "generated": true,
+            "topic": "chords",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ජ්‍යාය 24, කේන්ද්‍රයේ සිට දුර 9. අරය?",
+            "promptEn": "Chord 24 long, 9 from the centre. Radius?",
+            "options": [
+                "18",
+                "16",
+                "13",
+                "15"
+            ],
+            "optionsEn": [
+                "18",
+                "16",
+                "13",
+                "15"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 15",
+            "explanationEn": "Correct answer: 15",
+            "learningOutcome": "Chords of a Circle: practice (chords)"
+        },
+        {
+            "key": "g10-ch27-g002",
+            "generated": true,
+            "topic": "chords",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 15, කේන්ද්‍රයේ සිට දුර 9. ජ්‍යායේ දිග?",
+            "promptEn": "Radius 15, chord is 9 from the centre. Chord length?",
+            "options": [
+                "25",
+                "34",
+                "22",
+                "24"
+            ],
+            "optionsEn": [
+                "25",
+                "34",
+                "22",
+                "24"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 24",
+            "explanationEn": "Correct answer: 24",
+            "learningOutcome": "Chords of a Circle: practice (chords)"
+        },
+        {
+            "key": "g10-ch27-g003",
+            "generated": true,
+            "topic": "chords",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 10, ජ්‍යාය 12. කේන්ද්‍රයේ සිට දුර?",
+            "promptEn": "Radius 10, chord 12. Distance from the centre?",
+            "options": [
+                "8",
+                "11",
+                "6",
+                "9"
+            ],
+            "optionsEn": [
+                "8",
+                "11",
+                "6",
+                "9"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Chords of a Circle: practice (chords)"
+        },
+        {
+            "key": "g10-ch27-g004",
+            "generated": true,
+            "topic": "chords",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 13, ජ්‍යාය 10. කේන්ද්‍රයේ සිට දුර?",
+            "promptEn": "Radius 13, chord 10. Distance from the centre?",
+            "options": [
+                "15",
+                "13",
+                "10",
+                "12"
+            ],
+            "optionsEn": [
+                "15",
+                "13",
+                "10",
+                "12"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Chords of a Circle: practice (chords)"
+        },
+        {
+            "key": "g10-ch27-g005",
+            "generated": true,
+            "topic": "chords",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 5, කේන්ද්‍රයේ සිට දුර 4. ජ්‍යායේ දිග?",
+            "promptEn": "Radius 5, chord is 4 from the centre. Chord length?",
+            "options": [
+                "7",
+                "9",
+                "6",
+                "4"
+            ],
+            "optionsEn": [
+                "7",
+                "9",
+                "6",
+                "4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Chords of a Circle: practice (chords)"
+        },
+        {
+            "key": "g10-ch27-g006",
+            "generated": true,
+            "topic": "chords",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 17, ජ්‍යාය 30. කේන්ද්‍රයේ සිට දුර?",
+            "promptEn": "Radius 17, chord 30. Distance from the centre?",
+            "options": [
+                "11",
+                "9",
+                "6",
+                "8"
+            ],
+            "optionsEn": [
+                "11",
+                "9",
+                "6",
+                "8"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Chords of a Circle: practice (chords)"
+        },
+        {
+            "key": "g10-ch27-g007",
+            "generated": true,
+            "topic": "chords",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ජ්‍යාය 10, කේන්ද්‍රයේ සිට දුර 12. අරය?",
+            "promptEn": "Chord 10 long, 12 from the centre. Radius?",
+            "options": [
+                "11",
+                "14",
+                "13",
+                "16"
+            ],
+            "optionsEn": [
+                "11",
+                "14",
+                "13",
+                "16"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 13",
+            "explanationEn": "Correct answer: 13",
+            "learningOutcome": "Chords of a Circle: practice (chords)"
+        },
+        {
+            "key": "g10-ch27-g008",
+            "generated": true,
+            "topic": "chords",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 5, ජ්‍යාය 6. කේන්ද්‍රයේ සිට දුර?",
+            "promptEn": "Radius 5, chord 6. Distance from the centre?",
+            "options": [
+                "7",
+                "2",
+                "5",
+                "4"
+            ],
+            "optionsEn": [
+                "7",
+                "2",
+                "5",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Chords of a Circle: practice (chords)"
+        },
+        {
+            "key": "g10-ch27-g009",
+            "generated": true,
+            "topic": "chords",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 5, කේන්ද්‍රයේ සිට දුර 3. ජ්‍යායේ දිග?",
+            "promptEn": "Radius 5, chord is 3 from the centre. Chord length?",
+            "options": [
+                "9",
+                "8",
+                "6",
+                "11"
+            ],
+            "optionsEn": [
+                "9",
+                "8",
+                "6",
+                "11"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Chords of a Circle: practice (chords)"
+        },
+        {
+            "key": "g10-ch27-g010",
+            "generated": true,
+            "topic": "chords",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 17, කේන්ද්‍රයේ සිට දුර 8. ජ්‍යායේ දිග?",
+            "promptEn": "Radius 17, chord is 8 from the centre. Chord length?",
+            "options": [
+                "30",
+                "40",
+                "28",
+                "31"
+            ],
+            "optionsEn": [
+                "30",
+                "40",
+                "28",
+                "31"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 30",
+            "explanationEn": "Correct answer: 30",
+            "learningOutcome": "Chords of a Circle: practice (chords)"
+        },
+        {
+            "key": "g10-ch27-g011",
+            "generated": true,
+            "topic": "chords",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 17, ජ්‍යාය 16. කේන්ද්‍රයේ සිට දුර?",
+            "promptEn": "Radius 17, chord 16. Distance from the centre?",
+            "options": [
+                "16",
+                "15",
+                "18",
+                "13"
+            ],
+            "optionsEn": [
+                "16",
+                "15",
+                "18",
+                "13"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 15",
+            "explanationEn": "Correct answer: 15",
+            "learningOutcome": "Chords of a Circle: practice (chords)"
+        },
+        {
+            "key": "g10-ch27-g012",
+            "generated": true,
+            "topic": "chords",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 10, කේන්ද්‍රයේ සිට දුර 8. ජ්‍යායේ දිග?",
+            "promptEn": "Radius 10, chord is 8 from the centre. Chord length?",
+            "options": [
+                "15",
+                "10",
+                "12",
+                "13"
+            ],
+            "optionsEn": [
+                "15",
+                "10",
+                "12",
+                "13"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Chords of a Circle: practice (chords)"
+        },
+        {
+            "key": "g10-ch27-g013",
+            "generated": true,
+            "topic": "chords",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ජ්‍යාය 30, කේන්ද්‍රයේ සිට දුර 8. අරය?",
+            "promptEn": "Chord 30 long, 8 from the centre. Radius?",
+            "options": [
+                "20",
+                "18",
+                "15",
+                "17"
+            ],
+            "optionsEn": [
+                "20",
+                "18",
+                "15",
+                "17"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 17",
+            "explanationEn": "Correct answer: 17",
+            "learningOutcome": "Chords of a Circle: practice (chords)"
+        },
+        {
+            "key": "g10-ch27-g014",
+            "generated": true,
+            "topic": "chords",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ජ්‍යාය 12, කේන්ද්‍රයේ සිට දුර 8. අරය?",
+            "promptEn": "Chord 12 long, 8 from the centre. Radius?",
+            "options": [
+                "11",
+                "8",
+                "10",
+                "13"
+            ],
+            "optionsEn": [
+                "11",
+                "8",
+                "10",
+                "13"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Chords of a Circle: practice (chords)"
+        },
+        {
+            "key": "g10-ch27-g015",
+            "generated": true,
+            "topic": "chords",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 5, ජ්‍යාය 8. කේන්ද්‍රයේ සිට දුර?",
+            "promptEn": "Radius 5, chord 8. Distance from the centre?",
+            "options": [
+                "3",
+                "6",
+                "4",
+                "1"
+            ],
+            "optionsEn": [
+                "3",
+                "6",
+                "4",
+                "1"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Chords of a Circle: practice (chords)"
+        },
+        {
+            "key": "g10-ch27-g016",
+            "generated": true,
+            "topic": "chords",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 13, කේන්ද්‍රයේ සිට දුර 5. ජ්‍යායේ දිග?",
+            "promptEn": "Radius 13, chord is 5 from the centre. Chord length?",
+            "options": [
+                "34",
+                "22",
+                "24",
+                "25"
+            ],
+            "optionsEn": [
+                "34",
+                "22",
+                "24",
+                "25"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 24",
+            "explanationEn": "Correct answer: 24",
+            "learningOutcome": "Chords of a Circle: practice (chords)"
+        },
+        {
+            "key": "g10-ch27-g017",
+            "generated": true,
+            "topic": "chords",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ජ්‍යාය 16, කේන්ද්‍රයේ සිට දුර 6. අරය?",
+            "promptEn": "Chord 16 long, 6 from the centre. Radius?",
+            "options": [
+                "8",
+                "11",
+                "10",
+                "13"
+            ],
+            "optionsEn": [
+                "8",
+                "11",
+                "10",
+                "13"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Chords of a Circle: practice (chords)"
+        },
+        {
+            "key": "g10-ch27-g018",
+            "generated": true,
+            "topic": "chords",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 15, ජ්‍යාය 24. කේන්ද්‍රයේ සිට දුර?",
+            "promptEn": "Radius 15, chord 24. Distance from the centre?",
+            "options": [
+                "9",
+                "12",
+                "7",
+                "10"
+            ],
+            "optionsEn": [
+                "9",
+                "12",
+                "7",
+                "10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Chords of a Circle: practice (chords)"
+        },
+        {
+            "key": "g10-ch27-g019",
+            "generated": true,
+            "topic": "chords",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 13, ජ්‍යාය 24. කේන්ද්‍රයේ සිට දුර?",
+            "promptEn": "Radius 13, chord 24. Distance from the centre?",
+            "options": [
+                "5",
+                "6",
+                "3",
+                "8"
+            ],
+            "optionsEn": [
+                "5",
+                "6",
+                "3",
+                "8"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Chords of a Circle: practice (chords)"
+        },
+        {
+            "key": "g10-ch27-g020",
+            "generated": true,
+            "topic": "chords",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 13, කේන්ද්‍රයේ සිට දුර 12. ජ්‍යායේ දිග?",
+            "promptEn": "Radius 13, chord is 12 from the centre. Chord length?",
+            "options": [
+                "11",
+                "10",
+                "8",
+                "13"
+            ],
+            "optionsEn": [
+                "11",
+                "10",
+                "8",
+                "13"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Chords of a Circle: practice (chords)"
+        },
+        {
+            "key": "g10-ch27-g021",
+            "generated": true,
+            "topic": "chords",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 10, ජ්‍යාය 16. කේන්ද්‍රයේ සිට දුර?",
+            "promptEn": "Radius 10, chord 16. Distance from the centre?",
+            "options": [
+                "9",
+                "6",
+                "7",
+                "4"
+            ],
+            "optionsEn": [
+                "9",
+                "6",
+                "7",
+                "4"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Chords of a Circle: practice (chords)"
+        }
+    ]
 }

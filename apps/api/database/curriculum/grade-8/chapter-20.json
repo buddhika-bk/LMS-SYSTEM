@@ -1,221 +1,1946 @@
 {
- "number": 20,
- "part": 2,
- "title": "වර්ගඵලය",
- "titleEn": "Area",
- "outcomes": [
-  "ත්‍රිකෝණයක වර්ගඵලය සඳහා සූත්‍රය ලබා ගැනීම",
-  "ත්‍රිකෝණයක වර්ගඵලය ආශ්‍රිත ගැටලු විසඳීම",
-  "සංයුක්ත තල රූපවල වර්ගඵලය සෙවීම",
-  "ඝනකයක හා ඝනකාභයක පෘෂ්ඨ වර්ගඵලය සෙවීම"
- ],
- "outcomesEn": [
-  "Derive a formula for the area of a triangle",
-  "Solve problems on the area of a triangle",
-  "Find the area of composite plane figures",
-  "Find the surface area of a cube and a cuboid"
- ],
- "questions": [
-  {
-   "key": "g8-ch20-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "පාදම 10 cm හා උස 6 cm වන ත්‍රිකෝණයක වර්ගඵලය කීයද? (cm²)",
-   "promptEn": "Find the area of a triangle with base 10 cm and height 6 cm. (cm²)",
-   "answer": "30",
-   "explanation": "1/2 × 10 × 6 = 30 cm².",
-   "explanationEn": "1/2 × 10 × 6 = 30 cm².",
-   "learningOutcome": "Use the formula for the area of a triangle"
-  },
-  {
-   "key": "g8-ch20-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "පාදම 8 cm හා උස 5 cm වන ත්‍රිකෝණයක වර්ගඵලය කීයද? (cm²)",
-   "promptEn": "Find the area of a triangle with base 8 cm and height 5 cm. (cm²)",
-   "answer": "20",
-   "explanation": "1/2 × 8 × 5 = 20 cm².",
-   "explanationEn": "1/2 × 8 × 5 = 20 cm².",
-   "learningOutcome": "Use the formula for the area of a triangle"
-  },
-  {
-   "key": "g8-ch20-q03",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "ත්‍රිකෝණයක වර්ගඵලය සඳහා සූත්‍රය කුමක්ද? (b = පාදම, h = ලම්බ උස)",
-   "promptEn": "What is the formula for the area of a triangle? (b = base, h = perpendicular height)",
-   "options": [
-    "1/2 × b × h",
-    "b × h",
-    "2 × b × h",
-    "b + h"
-   ],
-   "optionsEn": [
-    "1/2 × b × h",
-    "b × h",
-    "2 × b × h",
-    "b + h"
-   ],
-   "correct": 0,
-   "explanation": "ත්‍රිකෝණයක් එම පාදම හා උස ඇති ඍජුකෝණාස්‍රයකින් අඩකි.",
-   "explanationEn": "A triangle is half of a rectangle with the same base and height.",
-   "learningOutcome": "Derive the formula for the area of a triangle"
-  },
-  {
-   "key": "g8-ch20-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "වර්ගඵලය 24 cm² වන ත්‍රිකෝණයක පාදම 8 cm නම් උස කීයද? (cm)",
-   "promptEn": "A triangle has area 24 cm² and base 8 cm. Find its height. (cm)",
-   "answer": "6",
-   "explanation": "1/2 × 8 × h = 24 → 4h = 24 → h = 6.",
-   "explanationEn": "1/2 × 8 × h = 24, so 4h = 24 and h = 6.",
-   "learningOutcome": "Solve problems on the area of a triangle"
-  },
-  {
-   "key": "g8-ch20-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ඍජුකෝණී ත්‍රිකෝණයක ඍජු කෝණය අඩංගු පාද 6 cm හා 8 cm නම් වර්ගඵලය කීයද? (cm²)",
-   "promptEn": "A right-angled triangle has the two sides at the right angle 6 cm and 8 cm. Find its area. (cm²)",
-   "answer": "24",
-   "explanation": "1/2 × 6 × 8 = 24 cm².",
-   "explanationEn": "1/2 × 6 × 8 = 24 cm².",
-   "learningOutcome": "Use the formula for the area of a triangle"
-  },
-  {
-   "key": "g8-ch20-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "10 cm × 6 cm ඍජුකෝණාස්‍රයක් හා පාදම 6 cm, උස 4 cm ත්‍රිකෝණයක් එකට තබා ඇති සංයුක්ත රූපයක වර්ගඵලය කීයද? (cm²)",
-   "promptEn": "A composite figure is a 10 cm × 6 cm rectangle plus a triangle with base 6 cm and height 4 cm. Find its total area. (cm²)",
-   "answer": "72",
-   "explanation": "60 + 1/2 × 6 × 4 = 60 + 12 = 72 cm².",
-   "explanationEn": "60 + 1/2 × 6 × 4 = 60 + 12 = 72 cm².",
-   "learningOutcome": "Find areas of composite figures"
-  },
-  {
-   "key": "g8-ch20-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "දාරය 3 cm වන ඝනකයක පෘෂ්ඨ වර්ගඵලය කීයද? (cm²)",
-   "promptEn": "Find the surface area of a cube with 3 cm edges. (cm²)",
-   "answer": "54",
-   "explanation": "මුහුණත් 6 × 3 × 3 = 54 cm².",
-   "explanationEn": "6 faces × 3 × 3 = 54 cm².",
-   "learningOutcome": "Find the surface area of a cube"
-  },
-  {
-   "key": "g8-ch20-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "5 cm × 4 cm × 3 cm ඝනකාභයක පෘෂ්ඨ වර්ගඵලය කීයද? (cm²)",
-   "promptEn": "Find the surface area of a 5 cm × 4 cm × 3 cm cuboid. (cm²)",
-   "answer": "94",
-   "explanation": "2(5 × 4 + 5 × 3 + 4 × 3) = 2(20 + 15 + 12) = 94 cm².",
-   "explanationEn": "2(5 × 4 + 5 × 3 + 4 × 3) = 2(20 + 15 + 12) = 94 cm².",
-   "learningOutcome": "Find the surface area of a cuboid"
-  },
-  {
-   "key": "g8-ch20-q09",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "එකම පාදම හා උස ඇති ත්‍රිකෝණයක වර්ගඵලය ඍජුකෝණාස්‍රයක වර්ගඵලයෙන් අඩකි.",
-   "promptEn": "A triangle has half the area of a rectangle with the same base and height.",
-   "correct": 0,
-   "explanation": "ඍජුකෝණාස්‍රය විකර්ණයකින් සමාන ත්‍රිකෝණ දෙකකට බෙදේ.",
-   "explanationEn": "A diagonal splits the rectangle into two equal triangles.",
-   "learningOutcome": "Derive the formula for the area of a triangle"
-  },
-  {
-   "key": "g8-ch20-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "ඝනකයක පෘෂ්ඨ වර්ගඵලය = දාරය × දාරය × දාරය වේ.",
-   "promptEn": "The surface area of a cube = edge × edge × edge.",
-   "correct": 1,
-   "explanation": "එය පරිමාවයි. පෘෂ්ඨ වර්ගඵලය = 6 × දාරය × දාරය.",
-   "explanationEn": "That is the volume. Surface area = 6 × edge × edge.",
-   "learningOutcome": "Find the surface area of a cube"
-  },
-  {
-   "key": "g8-ch20-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "12 m × 8 m බිමකින් පාදම 4 m, උස 3 m ත්‍රිකෝණාකාර කොටසක් ඉවත් කළේය. ඉතිරි වර්ගඵලය කීයද?",
-   "promptEn": "A triangle with base 4 m and height 3 m is cut from a 12 m × 8 m plot. What area remains?",
-   "options": [
-    "90 m²",
-    "84 m²",
-    "96 m²",
-    "102 m²"
-   ],
-   "optionsEn": [
-    "90 m²",
-    "84 m²",
-    "96 m²",
-    "102 m²"
-   ],
-   "correct": 0,
-   "explanation": "96 − 6 = 90 m².",
-   "explanationEn": "96 − 6 = 90 m².",
-   "learningOutcome": "Find areas of composite figures"
-  },
-  {
-   "key": "g8-ch20-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "පෘෂ්ඨ වර්ගඵලය 96 cm² වන ඝනකයක දාරයක දිග කීයද?",
-   "promptEn": "A cube has surface area 96 cm². How long is each edge?",
-   "options": [
-    "4 cm",
-    "16 cm",
-    "6 cm",
-    "8 cm"
-   ],
-   "optionsEn": [
-    "4 cm",
-    "16 cm",
-    "6 cm",
-    "8 cm"
-   ],
-   "correct": 0,
-   "explanation": "එක් මුහුණතක් 96 ÷ 6 = 16 cm². දාරය √16 = 4 cm.",
-   "explanationEn": "Each face is 96 ÷ 6 = 16 cm², so the edge is 4 cm.",
-   "learningOutcome": "Find the surface area of a cube"
-  },
-  {
-   "key": "g8-ch20-q13",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "මූඩියක් නැති 10 cm × 8 cm × 5 cm පෙට්ටියක පිටත පෘෂ්ඨ වර්ගඵලය කීයද? (cm²)",
-   "promptEn": "An open box (no lid) is 10 cm × 8 cm × 5 cm. What is its outer surface area? (cm²)",
-   "answer": "260",
-   "explanation": "පතුල 80 + දිග පැති 2 × 50 + කෙටි පැති 2 × 40 = 80 + 100 + 80 = 260.",
-   "explanationEn": "Base 80 + long sides 2 × 50 + short sides 2 × 40 = 260.",
-   "learningOutcome": "Find the surface area of a cuboid"
-  },
-  {
-   "key": "g8-ch20-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "ඝනකාභයක පෘෂ්ඨ වර්ගඵලය = 2(lb + lh + bh) වේ.",
-   "promptEn": "The surface area of a cuboid = 2(lb + lh + bh).",
-   "correct": 0,
-   "explanation": "සම්මුඛ මුහුණත් යුගල තුනක් ඇත.",
-   "explanationEn": "It has three pairs of equal opposite faces.",
-   "learningOutcome": "Find the surface area of a cuboid"
-  },
-  {
-   "key": "g8-ch20-q15",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "පාදම 12 cm හා උස 7 cm වන ත්‍රිකෝණයක වර්ගඵලය කීයද? (cm²)",
-   "promptEn": "Find the area of a triangle with base 12 cm and height 7 cm. (cm²)",
-   "answer": "42",
-   "explanation": "1/2 × 12 × 7 = 42 cm².",
-   "explanationEn": "1/2 × 12 × 7 = 42 cm².",
-   "learningOutcome": "Use the formula for the area of a triangle"
-  }
- ]
+    "number": 20,
+    "part": 2,
+    "title": "වර්ගඵලය",
+    "titleEn": "Area",
+    "outcomes": [
+        "ත්‍රිකෝණයක වර්ගඵලය සඳහා සූත්‍රය ලබා ගැනීම",
+        "ත්‍රිකෝණයක වර්ගඵලය ආශ්‍රිත ගැටලු විසඳීම",
+        "සංයුක්ත තල රූපවල වර්ගඵලය සෙවීම",
+        "ඝනකයක හා ඝනකාභයක පෘෂ්ඨ වර්ගඵලය සෙවීම"
+    ],
+    "outcomesEn": [
+        "Derive a formula for the area of a triangle",
+        "Solve problems on the area of a triangle",
+        "Find the area of composite plane figures",
+        "Find the surface area of a cube and a cuboid"
+    ],
+    "questions": [
+        {
+            "key": "g8-ch20-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "පාදම 10 cm හා උස 6 cm වන ත්‍රිකෝණයක වර්ගඵලය කීයද? (cm²)",
+            "promptEn": "Find the area of a triangle with base 10 cm and height 6 cm. (cm²)",
+            "answer": "30",
+            "explanation": "1/2 × 10 × 6 = 30 cm².",
+            "explanationEn": "1/2 × 10 × 6 = 30 cm².",
+            "learningOutcome": "Use the formula for the area of a triangle"
+        },
+        {
+            "key": "g8-ch20-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "පාදම 8 cm හා උස 5 cm වන ත්‍රිකෝණයක වර්ගඵලය කීයද? (cm²)",
+            "promptEn": "Find the area of a triangle with base 8 cm and height 5 cm. (cm²)",
+            "answer": "20",
+            "explanation": "1/2 × 8 × 5 = 20 cm².",
+            "explanationEn": "1/2 × 8 × 5 = 20 cm².",
+            "learningOutcome": "Use the formula for the area of a triangle"
+        },
+        {
+            "key": "g8-ch20-q03",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "ත්‍රිකෝණයක වර්ගඵලය සඳහා සූත්‍රය කුමක්ද? (b = පාදම, h = ලම්බ උස)",
+            "promptEn": "What is the formula for the area of a triangle? (b = base, h = perpendicular height)",
+            "options": [
+                "1/2 × b × h",
+                "b × h",
+                "2 × b × h",
+                "b + h"
+            ],
+            "optionsEn": [
+                "1/2 × b × h",
+                "b × h",
+                "2 × b × h",
+                "b + h"
+            ],
+            "correct": 0,
+            "explanation": "ත්‍රිකෝණයක් එම පාදම හා උස ඇති ඍජුකෝණාස්‍රයකින් අඩකි.",
+            "explanationEn": "A triangle is half of a rectangle with the same base and height.",
+            "learningOutcome": "Derive the formula for the area of a triangle"
+        },
+        {
+            "key": "g8-ch20-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "වර්ගඵලය 24 cm² වන ත්‍රිකෝණයක පාදම 8 cm නම් උස කීයද? (cm)",
+            "promptEn": "A triangle has area 24 cm² and base 8 cm. Find its height. (cm)",
+            "answer": "6",
+            "explanation": "1/2 × 8 × h = 24 → 4h = 24 → h = 6.",
+            "explanationEn": "1/2 × 8 × h = 24, so 4h = 24 and h = 6.",
+            "learningOutcome": "Solve problems on the area of a triangle"
+        },
+        {
+            "key": "g8-ch20-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ඍජුකෝණී ත්‍රිකෝණයක ඍජු කෝණය අඩංගු පාද 6 cm හා 8 cm නම් වර්ගඵලය කීයද? (cm²)",
+            "promptEn": "A right-angled triangle has the two sides at the right angle 6 cm and 8 cm. Find its area. (cm²)",
+            "answer": "24",
+            "explanation": "1/2 × 6 × 8 = 24 cm².",
+            "explanationEn": "1/2 × 6 × 8 = 24 cm².",
+            "learningOutcome": "Use the formula for the area of a triangle"
+        },
+        {
+            "key": "g8-ch20-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "10 cm × 6 cm ඍජුකෝණාස්‍රයක් හා පාදම 6 cm, උස 4 cm ත්‍රිකෝණයක් එකට තබා ඇති සංයුක්ත රූපයක වර්ගඵලය කීයද? (cm²)",
+            "promptEn": "A composite figure is a 10 cm × 6 cm rectangle plus a triangle with base 6 cm and height 4 cm. Find its total area. (cm²)",
+            "answer": "72",
+            "explanation": "60 + 1/2 × 6 × 4 = 60 + 12 = 72 cm².",
+            "explanationEn": "60 + 1/2 × 6 × 4 = 60 + 12 = 72 cm².",
+            "learningOutcome": "Find areas of composite figures"
+        },
+        {
+            "key": "g8-ch20-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "දාරය 3 cm වන ඝනකයක පෘෂ්ඨ වර්ගඵලය කීයද? (cm²)",
+            "promptEn": "Find the surface area of a cube with 3 cm edges. (cm²)",
+            "answer": "54",
+            "explanation": "මුහුණත් 6 × 3 × 3 = 54 cm².",
+            "explanationEn": "6 faces × 3 × 3 = 54 cm².",
+            "learningOutcome": "Find the surface area of a cube"
+        },
+        {
+            "key": "g8-ch20-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "5 cm × 4 cm × 3 cm ඝනකාභයක පෘෂ්ඨ වර්ගඵලය කීයද? (cm²)",
+            "promptEn": "Find the surface area of a 5 cm × 4 cm × 3 cm cuboid. (cm²)",
+            "answer": "94",
+            "explanation": "2(5 × 4 + 5 × 3 + 4 × 3) = 2(20 + 15 + 12) = 94 cm².",
+            "explanationEn": "2(5 × 4 + 5 × 3 + 4 × 3) = 2(20 + 15 + 12) = 94 cm².",
+            "learningOutcome": "Find the surface area of a cuboid"
+        },
+        {
+            "key": "g8-ch20-q09",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "එකම පාදම හා උස ඇති ත්‍රිකෝණයක වර්ගඵලය ඍජුකෝණාස්‍රයක වර්ගඵලයෙන් අඩකි.",
+            "promptEn": "A triangle has half the area of a rectangle with the same base and height.",
+            "correct": 0,
+            "explanation": "ඍජුකෝණාස්‍රය විකර්ණයකින් සමාන ත්‍රිකෝණ දෙකකට බෙදේ.",
+            "explanationEn": "A diagonal splits the rectangle into two equal triangles.",
+            "learningOutcome": "Derive the formula for the area of a triangle"
+        },
+        {
+            "key": "g8-ch20-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "ඝනකයක පෘෂ්ඨ වර්ගඵලය = දාරය × දාරය × දාරය වේ.",
+            "promptEn": "The surface area of a cube = edge × edge × edge.",
+            "correct": 1,
+            "explanation": "එය පරිමාවයි. පෘෂ්ඨ වර්ගඵලය = 6 × දාරය × දාරය.",
+            "explanationEn": "That is the volume. Surface area = 6 × edge × edge.",
+            "learningOutcome": "Find the surface area of a cube"
+        },
+        {
+            "key": "g8-ch20-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12 m × 8 m බිමකින් පාදම 4 m, උස 3 m ත්‍රිකෝණාකාර කොටසක් ඉවත් කළේය. ඉතිරි වර්ගඵලය කීයද?",
+            "promptEn": "A triangle with base 4 m and height 3 m is cut from a 12 m × 8 m plot. What area remains?",
+            "options": [
+                "90 m²",
+                "84 m²",
+                "96 m²",
+                "102 m²"
+            ],
+            "optionsEn": [
+                "90 m²",
+                "84 m²",
+                "96 m²",
+                "102 m²"
+            ],
+            "correct": 0,
+            "explanation": "96 − 6 = 90 m².",
+            "explanationEn": "96 − 6 = 90 m².",
+            "learningOutcome": "Find areas of composite figures"
+        },
+        {
+            "key": "g8-ch20-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "පෘෂ්ඨ වර්ගඵලය 96 cm² වන ඝනකයක දාරයක දිග කීයද?",
+            "promptEn": "A cube has surface area 96 cm². How long is each edge?",
+            "options": [
+                "4 cm",
+                "16 cm",
+                "6 cm",
+                "8 cm"
+            ],
+            "optionsEn": [
+                "4 cm",
+                "16 cm",
+                "6 cm",
+                "8 cm"
+            ],
+            "correct": 0,
+            "explanation": "එක් මුහුණතක් 96 ÷ 6 = 16 cm². දාරය √16 = 4 cm.",
+            "explanationEn": "Each face is 96 ÷ 6 = 16 cm², so the edge is 4 cm.",
+            "learningOutcome": "Find the surface area of a cube"
+        },
+        {
+            "key": "g8-ch20-q13",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "මූඩියක් නැති 10 cm × 8 cm × 5 cm පෙට්ටියක පිටත පෘෂ්ඨ වර්ගඵලය කීයද? (cm²)",
+            "promptEn": "An open box (no lid) is 10 cm × 8 cm × 5 cm. What is its outer surface area? (cm²)",
+            "answer": "260",
+            "explanation": "පතුල 80 + දිග පැති 2 × 50 + කෙටි පැති 2 × 40 = 80 + 100 + 80 = 260.",
+            "explanationEn": "Base 80 + long sides 2 × 50 + short sides 2 × 40 = 260.",
+            "learningOutcome": "Find the surface area of a cuboid"
+        },
+        {
+            "key": "g8-ch20-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "ඝනකාභයක පෘෂ්ඨ වර්ගඵලය = 2(lb + lh + bh) වේ.",
+            "promptEn": "The surface area of a cuboid = 2(lb + lh + bh).",
+            "correct": 0,
+            "explanation": "සම්මුඛ මුහුණත් යුගල තුනක් ඇත.",
+            "explanationEn": "It has three pairs of equal opposite faces.",
+            "learningOutcome": "Find the surface area of a cuboid"
+        },
+        {
+            "key": "g8-ch20-q15",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "පාදම 12 cm හා උස 7 cm වන ත්‍රිකෝණයක වර්ගඵලය කීයද? (cm²)",
+            "promptEn": "Find the area of a triangle with base 12 cm and height 7 cm. (cm²)",
+            "answer": "42",
+            "explanation": "1/2 × 12 × 7 = 42 cm².",
+            "explanationEn": "1/2 × 12 × 7 = 42 cm².",
+            "learningOutcome": "Use the formula for the area of a triangle"
+        },
+        {
+            "key": "g8-ch20-g001",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 24 cm, උස 10 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 24 cm, height 10 cm. Area?",
+            "options": [
+                "121 cm²",
+                "118 cm²",
+                "130 cm²",
+                "120 cm²"
+            ],
+            "optionsEn": [
+                "121 cm²",
+                "118 cm²",
+                "130 cm²",
+                "120 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 120 cm²",
+            "explanationEn": "Correct answer: 120 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g002",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 10 cm, උස 6 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 10 cm, height 6 cm. Area?",
+            "options": [
+                "31 cm²",
+                "28 cm²",
+                "40 cm²",
+                "30 cm²"
+            ],
+            "optionsEn": [
+                "31 cm²",
+                "28 cm²",
+                "40 cm²",
+                "30 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 30 cm²",
+            "explanationEn": "Correct answer: 30 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g003",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 24 cm, උස 7 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 24 cm, height 7 cm. Area?",
+            "options": [
+                "85 cm²",
+                "82 cm²",
+                "84 cm²",
+                "94 cm²"
+            ],
+            "optionsEn": [
+                "85 cm²",
+                "82 cm²",
+                "84 cm²",
+                "94 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 84 cm²",
+            "explanationEn": "Correct answer: 84 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g004",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 4 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 4 cm",
+            "options": [
+                "17 cm²",
+                "14 cm²",
+                "19 cm²",
+                "16 cm²"
+            ],
+            "optionsEn": [
+                "17 cm²",
+                "14 cm²",
+                "19 cm²",
+                "16 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 16 cm²",
+            "explanationEn": "Correct answer: 16 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g005",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 18 cm, උස 8 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 18 cm, height 8 cm. Area?",
+            "options": [
+                "72 cm²",
+                "73 cm²",
+                "82 cm²",
+                "70 cm²"
+            ],
+            "optionsEn": [
+                "72 cm²",
+                "73 cm²",
+                "82 cm²",
+                "70 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 72 cm²",
+            "explanationEn": "Correct answer: 72 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g006",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 11 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 11 cm",
+            "options": [
+                "119 cm²",
+                "131 cm²",
+                "121 cm²",
+                "122 cm²"
+            ],
+            "optionsEn": [
+                "119 cm²",
+                "131 cm²",
+                "121 cm²",
+                "122 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 121 cm²",
+            "explanationEn": "Correct answer: 121 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g007",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 24 cm, උස 9 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 24 cm, height 9 cm. Area?",
+            "options": [
+                "106 cm²",
+                "108 cm²",
+                "109 cm²",
+                "118 cm²"
+            ],
+            "optionsEn": [
+                "106 cm²",
+                "108 cm²",
+                "109 cm²",
+                "118 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 108 cm²",
+            "explanationEn": "Correct answer: 108 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g008",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 12 cm, පළල 6 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 12 cm × 6 cm rectangle",
+            "options": [
+                "82 cm²",
+                "73 cm²",
+                "72 cm²",
+                "70 cm²"
+            ],
+            "optionsEn": [
+                "82 cm²",
+                "73 cm²",
+                "72 cm²",
+                "70 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 72 cm²",
+            "explanationEn": "Correct answer: 72 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g009",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 10 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 10 cm",
+            "options": [
+                "100 cm²",
+                "101 cm²",
+                "110 cm²",
+                "98 cm²"
+            ],
+            "optionsEn": [
+                "100 cm²",
+                "101 cm²",
+                "110 cm²",
+                "98 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 100 cm²",
+            "explanationEn": "Correct answer: 100 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g010",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 2 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 2 cm",
+            "options": [
+                "7 cm²",
+                "5 cm²",
+                "2 cm²",
+                "4 cm²"
+            ],
+            "optionsEn": [
+                "7 cm²",
+                "5 cm²",
+                "2 cm²",
+                "4 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4 cm²",
+            "explanationEn": "Correct answer: 4 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g011",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 5 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 5 cm",
+            "options": [
+                "26 cm²",
+                "23 cm²",
+                "25 cm²",
+                "35 cm²"
+            ],
+            "optionsEn": [
+                "26 cm²",
+                "23 cm²",
+                "25 cm²",
+                "35 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 25 cm²",
+            "explanationEn": "Correct answer: 25 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g012",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 9 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 9 cm",
+            "options": [
+                "91 cm²",
+                "82 cm²",
+                "81 cm²",
+                "79 cm²"
+            ],
+            "optionsEn": [
+                "91 cm²",
+                "82 cm²",
+                "81 cm²",
+                "79 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 81 cm²",
+            "explanationEn": "Correct answer: 81 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g013",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 14 cm, උස 11 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 14 cm, height 11 cm. Area?",
+            "options": [
+                "75 cm²",
+                "87 cm²",
+                "78 cm²",
+                "77 cm²"
+            ],
+            "optionsEn": [
+                "75 cm²",
+                "87 cm²",
+                "78 cm²",
+                "77 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 77 cm²",
+            "explanationEn": "Correct answer: 77 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g014",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 7 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 7 cm",
+            "options": [
+                "59 cm²",
+                "47 cm²",
+                "50 cm²",
+                "49 cm²"
+            ],
+            "optionsEn": [
+                "59 cm²",
+                "47 cm²",
+                "50 cm²",
+                "49 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 49 cm²",
+            "explanationEn": "Correct answer: 49 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g015",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 8 cm, උස 8 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 8 cm, height 8 cm. Area?",
+            "options": [
+                "42 cm²",
+                "32 cm²",
+                "33 cm²",
+                "30 cm²"
+            ],
+            "optionsEn": [
+                "42 cm²",
+                "32 cm²",
+                "33 cm²",
+                "30 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 32 cm²",
+            "explanationEn": "Correct answer: 32 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g016",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 6 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 6 cm",
+            "options": [
+                "36 cm²",
+                "37 cm²",
+                "34 cm²",
+                "46 cm²"
+            ],
+            "optionsEn": [
+                "36 cm²",
+                "37 cm²",
+                "34 cm²",
+                "46 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 36 cm²",
+            "explanationEn": "Correct answer: 36 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g017",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 6 cm, උස 7 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 6 cm, height 7 cm. Area?",
+            "options": [
+                "19 cm²",
+                "22 cm²",
+                "31 cm²",
+                "21 cm²"
+            ],
+            "optionsEn": [
+                "19 cm²",
+                "22 cm²",
+                "31 cm²",
+                "21 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 21 cm²",
+            "explanationEn": "Correct answer: 21 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g018",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 15 cm, පළල 2 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 15 cm × 2 cm rectangle",
+            "options": [
+                "28 cm²",
+                "40 cm²",
+                "31 cm²",
+                "30 cm²"
+            ],
+            "optionsEn": [
+                "28 cm²",
+                "40 cm²",
+                "31 cm²",
+                "30 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 30 cm²",
+            "explanationEn": "Correct answer: 30 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g019",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 5 cm, පළල 3 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 5 cm × 3 cm rectangle",
+            "options": [
+                "16 cm²",
+                "15 cm²",
+                "18 cm²",
+                "13 cm²"
+            ],
+            "optionsEn": [
+                "16 cm²",
+                "15 cm²",
+                "18 cm²",
+                "13 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 15 cm²",
+            "explanationEn": "Correct answer: 15 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g020",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 8 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 8 cm",
+            "options": [
+                "65 cm²",
+                "64 cm²",
+                "62 cm²",
+                "74 cm²"
+            ],
+            "optionsEn": [
+                "65 cm²",
+                "64 cm²",
+                "62 cm²",
+                "74 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 64 cm²",
+            "explanationEn": "Correct answer: 64 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g021",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 12 cm සමචතුරස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a square with side 12 cm",
+            "options": [
+                "145 cm²",
+                "144 cm²",
+                "154 cm²",
+                "142 cm²"
+            ],
+            "optionsEn": [
+                "145 cm²",
+                "144 cm²",
+                "154 cm²",
+                "142 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 144 cm²",
+            "explanationEn": "Correct answer: 144 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g022",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 28 cm, උස 3 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 28 cm, height 3 cm. Area?",
+            "options": [
+                "40 cm²",
+                "43 cm²",
+                "42 cm²",
+                "52 cm²"
+            ],
+            "optionsEn": [
+                "40 cm²",
+                "43 cm²",
+                "42 cm²",
+                "52 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 42 cm²",
+            "explanationEn": "Correct answer: 42 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g023",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 10 cm, උස 11 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 10 cm, height 11 cm. Area?",
+            "options": [
+                "56 cm²",
+                "55 cm²",
+                "53 cm²",
+                "65 cm²"
+            ],
+            "optionsEn": [
+                "56 cm²",
+                "55 cm²",
+                "53 cm²",
+                "65 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 55 cm²",
+            "explanationEn": "Correct answer: 55 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g024",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 12 cm, පළල 2 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 12 cm × 2 cm rectangle",
+            "options": [
+                "24 cm²",
+                "25 cm²",
+                "34 cm²",
+                "22 cm²"
+            ],
+            "optionsEn": [
+                "24 cm²",
+                "25 cm²",
+                "34 cm²",
+                "22 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 24 cm²",
+            "explanationEn": "Correct answer: 24 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g025",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 11 cm, පළල 4 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 11 cm × 4 cm rectangle",
+            "options": [
+                "44 cm²",
+                "54 cm²",
+                "45 cm²",
+                "42 cm²"
+            ],
+            "optionsEn": [
+                "44 cm²",
+                "54 cm²",
+                "45 cm²",
+                "42 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 44 cm²",
+            "explanationEn": "Correct answer: 44 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g026",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 11 cm, පළල 6 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 11 cm × 6 cm rectangle",
+            "options": [
+                "67 cm²",
+                "66 cm²",
+                "76 cm²",
+                "64 cm²"
+            ],
+            "optionsEn": [
+                "67 cm²",
+                "66 cm²",
+                "76 cm²",
+                "64 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 66 cm²",
+            "explanationEn": "Correct answer: 66 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g027",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 26 cm, උස 6 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 26 cm, height 6 cm. Area?",
+            "options": [
+                "76 cm²",
+                "78 cm²",
+                "79 cm²",
+                "88 cm²"
+            ],
+            "optionsEn": [
+                "76 cm²",
+                "78 cm²",
+                "79 cm²",
+                "88 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 78 cm²",
+            "explanationEn": "Correct answer: 78 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g028",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 4 cm, පළල 2 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 4 cm × 2 cm rectangle",
+            "options": [
+                "8 cm²",
+                "11 cm²",
+                "9 cm²",
+                "6 cm²"
+            ],
+            "optionsEn": [
+                "8 cm²",
+                "11 cm²",
+                "9 cm²",
+                "6 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8 cm²",
+            "explanationEn": "Correct answer: 8 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g029",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 20 cm, උස 7 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 20 cm, height 7 cm. Area?",
+            "options": [
+                "70 cm²",
+                "68 cm²",
+                "71 cm²",
+                "80 cm²"
+            ],
+            "optionsEn": [
+                "70 cm²",
+                "68 cm²",
+                "71 cm²",
+                "80 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 70 cm²",
+            "explanationEn": "Correct answer: 70 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g030",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 13 cm, පළල 8 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 13 cm × 8 cm rectangle",
+            "options": [
+                "102 cm²",
+                "105 cm²",
+                "114 cm²",
+                "104 cm²"
+            ],
+            "optionsEn": [
+                "102 cm²",
+                "105 cm²",
+                "114 cm²",
+                "104 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 104 cm²",
+            "explanationEn": "Correct answer: 104 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g031",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 6 cm, උස 11 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 6 cm, height 11 cm. Area?",
+            "options": [
+                "34 cm²",
+                "33 cm²",
+                "31 cm²",
+                "43 cm²"
+            ],
+            "optionsEn": [
+                "34 cm²",
+                "33 cm²",
+                "31 cm²",
+                "43 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 33 cm²",
+            "explanationEn": "Correct answer: 33 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g032",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 16 cm, උස 3 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 16 cm, height 3 cm. Area?",
+            "options": [
+                "25 cm²",
+                "24 cm²",
+                "34 cm²",
+                "22 cm²"
+            ],
+            "optionsEn": [
+                "25 cm²",
+                "24 cm²",
+                "34 cm²",
+                "22 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 24 cm²",
+            "explanationEn": "Correct answer: 24 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g033",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 10 cm, පළල 11 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 10 cm × 11 cm rectangle",
+            "options": [
+                "110 cm²",
+                "120 cm²",
+                "111 cm²",
+                "108 cm²"
+            ],
+            "optionsEn": [
+                "110 cm²",
+                "120 cm²",
+                "111 cm²",
+                "108 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 110 cm²",
+            "explanationEn": "Correct answer: 110 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g034",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 14 cm, උස 7 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 14 cm, height 7 cm. Area?",
+            "options": [
+                "49 cm²",
+                "59 cm²",
+                "47 cm²",
+                "50 cm²"
+            ],
+            "optionsEn": [
+                "49 cm²",
+                "59 cm²",
+                "47 cm²",
+                "50 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 49 cm²",
+            "explanationEn": "Correct answer: 49 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g035",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 8 cm, උස 12 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 8 cm, height 12 cm. Area?",
+            "options": [
+                "48 cm²",
+                "49 cm²",
+                "58 cm²",
+                "46 cm²"
+            ],
+            "optionsEn": [
+                "48 cm²",
+                "49 cm²",
+                "58 cm²",
+                "46 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 48 cm²",
+            "explanationEn": "Correct answer: 48 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g036",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 12 cm, උස 11 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 12 cm, height 11 cm. Area?",
+            "options": [
+                "64 cm²",
+                "67 cm²",
+                "76 cm²",
+                "66 cm²"
+            ],
+            "optionsEn": [
+                "64 cm²",
+                "67 cm²",
+                "76 cm²",
+                "66 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 66 cm²",
+            "explanationEn": "Correct answer: 66 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g037",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 20 cm, උස 12 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 20 cm, height 12 cm. Area?",
+            "options": [
+                "121 cm²",
+                "120 cm²",
+                "118 cm²",
+                "130 cm²"
+            ],
+            "optionsEn": [
+                "121 cm²",
+                "120 cm²",
+                "118 cm²",
+                "130 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 120 cm²",
+            "explanationEn": "Correct answer: 120 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g038",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 6 cm, පළල 7 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 6 cm × 7 cm rectangle",
+            "options": [
+                "42 cm²",
+                "40 cm²",
+                "43 cm²",
+                "52 cm²"
+            ],
+            "optionsEn": [
+                "42 cm²",
+                "40 cm²",
+                "43 cm²",
+                "52 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 42 cm²",
+            "explanationEn": "Correct answer: 42 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g039",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 18 cm, උස 9 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 18 cm, height 9 cm. Area?",
+            "options": [
+                "81 cm²",
+                "91 cm²",
+                "82 cm²",
+                "79 cm²"
+            ],
+            "optionsEn": [
+                "81 cm²",
+                "91 cm²",
+                "82 cm²",
+                "79 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 81 cm²",
+            "explanationEn": "Correct answer: 81 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g040",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 15 cm, පළල 10 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 15 cm × 10 cm rectangle",
+            "options": [
+                "148 cm²",
+                "160 cm²",
+                "151 cm²",
+                "150 cm²"
+            ],
+            "optionsEn": [
+                "148 cm²",
+                "160 cm²",
+                "151 cm²",
+                "150 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 150 cm²",
+            "explanationEn": "Correct answer: 150 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g041",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 11 cm, පළල 2 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 11 cm × 2 cm rectangle",
+            "options": [
+                "23 cm²",
+                "32 cm²",
+                "20 cm²",
+                "22 cm²"
+            ],
+            "optionsEn": [
+                "23 cm²",
+                "32 cm²",
+                "20 cm²",
+                "22 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 22 cm²",
+            "explanationEn": "Correct answer: 22 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g042",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 15 cm, පළල 8 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 15 cm × 8 cm rectangle",
+            "options": [
+                "118 cm²",
+                "121 cm²",
+                "130 cm²",
+                "120 cm²"
+            ],
+            "optionsEn": [
+                "118 cm²",
+                "121 cm²",
+                "130 cm²",
+                "120 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 120 cm²",
+            "explanationEn": "Correct answer: 120 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g043",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 8 cm, පළල 4 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 8 cm × 4 cm rectangle",
+            "options": [
+                "30 cm²",
+                "42 cm²",
+                "32 cm²",
+                "33 cm²"
+            ],
+            "optionsEn": [
+                "30 cm²",
+                "42 cm²",
+                "32 cm²",
+                "33 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 32 cm²",
+            "explanationEn": "Correct answer: 32 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g044",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 22 cm, උස 7 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 22 cm, height 7 cm. Area?",
+            "options": [
+                "87 cm²",
+                "78 cm²",
+                "77 cm²",
+                "75 cm²"
+            ],
+            "optionsEn": [
+                "87 cm²",
+                "78 cm²",
+                "77 cm²",
+                "75 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 77 cm²",
+            "explanationEn": "Correct answer: 77 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g045",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 22 cm, උස 2 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 22 cm, height 2 cm. Area?",
+            "options": [
+                "20 cm²",
+                "23 cm²",
+                "32 cm²",
+                "22 cm²"
+            ],
+            "optionsEn": [
+                "20 cm²",
+                "23 cm²",
+                "32 cm²",
+                "22 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 22 cm²",
+            "explanationEn": "Correct answer: 22 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g046",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 8 cm, උස 5 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 8 cm, height 5 cm. Area?",
+            "options": [
+                "30 cm²",
+                "20 cm²",
+                "18 cm²",
+                "21 cm²"
+            ],
+            "optionsEn": [
+                "30 cm²",
+                "20 cm²",
+                "18 cm²",
+                "21 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 20 cm²",
+            "explanationEn": "Correct answer: 20 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g047",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 9 cm, පළල 3 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 9 cm × 3 cm rectangle",
+            "options": [
+                "37 cm²",
+                "28 cm²",
+                "27 cm²",
+                "25 cm²"
+            ],
+            "optionsEn": [
+                "37 cm²",
+                "28 cm²",
+                "27 cm²",
+                "25 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 27 cm²",
+            "explanationEn": "Correct answer: 27 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g048",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 11 cm, පළල 10 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 11 cm × 10 cm rectangle",
+            "options": [
+                "110 cm²",
+                "108 cm²",
+                "120 cm²",
+                "111 cm²"
+            ],
+            "optionsEn": [
+                "110 cm²",
+                "108 cm²",
+                "120 cm²",
+                "111 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 110 cm²",
+            "explanationEn": "Correct answer: 110 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g049",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 20 cm, උස 5 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 20 cm, height 5 cm. Area?",
+            "options": [
+                "51 cm²",
+                "48 cm²",
+                "60 cm²",
+                "50 cm²"
+            ],
+            "optionsEn": [
+                "51 cm²",
+                "48 cm²",
+                "60 cm²",
+                "50 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 50 cm²",
+            "explanationEn": "Correct answer: 50 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g050",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 7 cm, පළල 2 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 7 cm × 2 cm rectangle",
+            "options": [
+                "14 cm²",
+                "17 cm²",
+                "15 cm²",
+                "12 cm²"
+            ],
+            "optionsEn": [
+                "14 cm²",
+                "17 cm²",
+                "15 cm²",
+                "12 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 14 cm²",
+            "explanationEn": "Correct answer: 14 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g051",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 26 cm, උස 3 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 26 cm, height 3 cm. Area?",
+            "options": [
+                "37 cm²",
+                "39 cm²",
+                "49 cm²",
+                "40 cm²"
+            ],
+            "optionsEn": [
+                "37 cm²",
+                "39 cm²",
+                "49 cm²",
+                "40 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 39 cm²",
+            "explanationEn": "Correct answer: 39 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g052",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 5 cm, පළල 12 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 5 cm × 12 cm rectangle",
+            "options": [
+                "60 cm²",
+                "61 cm²",
+                "58 cm²",
+                "70 cm²"
+            ],
+            "optionsEn": [
+                "60 cm²",
+                "61 cm²",
+                "58 cm²",
+                "70 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 60 cm²",
+            "explanationEn": "Correct answer: 60 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g053",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 4 cm, පළල 4 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 4 cm × 4 cm rectangle",
+            "options": [
+                "19 cm²",
+                "14 cm²",
+                "16 cm²",
+                "17 cm²"
+            ],
+            "optionsEn": [
+                "19 cm²",
+                "14 cm²",
+                "16 cm²",
+                "17 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 16 cm²",
+            "explanationEn": "Correct answer: 16 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g054",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 12 cm, පළල 9 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 12 cm × 9 cm rectangle",
+            "options": [
+                "106 cm²",
+                "109 cm²",
+                "118 cm²",
+                "108 cm²"
+            ],
+            "optionsEn": [
+                "106 cm²",
+                "109 cm²",
+                "118 cm²",
+                "108 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 108 cm²",
+            "explanationEn": "Correct answer: 108 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g055",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 10 cm, පළල 4 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 10 cm × 4 cm rectangle",
+            "options": [
+                "40 cm²",
+                "50 cm²",
+                "38 cm²",
+                "41 cm²"
+            ],
+            "optionsEn": [
+                "40 cm²",
+                "50 cm²",
+                "38 cm²",
+                "41 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 40 cm²",
+            "explanationEn": "Correct answer: 40 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g056",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 6 cm, උස 12 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 6 cm, height 12 cm. Area?",
+            "options": [
+                "36 cm²",
+                "34 cm²",
+                "46 cm²",
+                "37 cm²"
+            ],
+            "optionsEn": [
+                "36 cm²",
+                "34 cm²",
+                "46 cm²",
+                "37 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 36 cm²",
+            "explanationEn": "Correct answer: 36 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g057",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 3 cm, පළල 3 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 3 cm × 3 cm rectangle",
+            "options": [
+                "9 cm²",
+                "7 cm²",
+                "10 cm²",
+                "12 cm²"
+            ],
+            "optionsEn": [
+                "9 cm²",
+                "7 cm²",
+                "10 cm²",
+                "12 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 9 cm²",
+            "explanationEn": "Correct answer: 9 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g058",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 6 cm, පළල 3 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 6 cm × 3 cm rectangle",
+            "options": [
+                "21 cm²",
+                "18 cm²",
+                "16 cm²",
+                "19 cm²"
+            ],
+            "optionsEn": [
+                "21 cm²",
+                "18 cm²",
+                "16 cm²",
+                "19 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 18 cm²",
+            "explanationEn": "Correct answer: 18 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g059",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 3 cm, පළල 7 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 3 cm × 7 cm rectangle",
+            "options": [
+                "21 cm²",
+                "31 cm²",
+                "19 cm²",
+                "22 cm²"
+            ],
+            "optionsEn": [
+                "21 cm²",
+                "31 cm²",
+                "19 cm²",
+                "22 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 21 cm²",
+            "explanationEn": "Correct answer: 21 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g060",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 4 cm, පළල 7 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 4 cm × 7 cm rectangle",
+            "options": [
+                "29 cm²",
+                "26 cm²",
+                "38 cm²",
+                "28 cm²"
+            ],
+            "optionsEn": [
+                "29 cm²",
+                "26 cm²",
+                "38 cm²",
+                "28 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 28 cm²",
+            "explanationEn": "Correct answer: 28 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g061",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 8 cm, පළල 3 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 8 cm × 3 cm rectangle",
+            "options": [
+                "22 cm²",
+                "25 cm²",
+                "34 cm²",
+                "24 cm²"
+            ],
+            "optionsEn": [
+                "22 cm²",
+                "25 cm²",
+                "34 cm²",
+                "24 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 24 cm²",
+            "explanationEn": "Correct answer: 24 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g062",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 4 cm, පළල 8 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 4 cm × 8 cm rectangle",
+            "options": [
+                "42 cm²",
+                "30 cm²",
+                "33 cm²",
+                "32 cm²"
+            ],
+            "optionsEn": [
+                "42 cm²",
+                "30 cm²",
+                "33 cm²",
+                "32 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 32 cm²",
+            "explanationEn": "Correct answer: 32 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g063",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 10 cm, පළල 10 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 10 cm × 10 cm rectangle",
+            "options": [
+                "101 cm²",
+                "98 cm²",
+                "110 cm²",
+                "100 cm²"
+            ],
+            "optionsEn": [
+                "101 cm²",
+                "98 cm²",
+                "110 cm²",
+                "100 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 100 cm²",
+            "explanationEn": "Correct answer: 100 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g064",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 9 cm, පළල 12 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 9 cm × 12 cm rectangle",
+            "options": [
+                "106 cm²",
+                "109 cm²",
+                "108 cm²",
+                "118 cm²"
+            ],
+            "optionsEn": [
+                "106 cm²",
+                "109 cm²",
+                "108 cm²",
+                "118 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 108 cm²",
+            "explanationEn": "Correct answer: 108 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g065",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 14 cm, උස 9 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 14 cm, height 9 cm. Area?",
+            "options": [
+                "63 cm²",
+                "73 cm²",
+                "64 cm²",
+                "61 cm²"
+            ],
+            "optionsEn": [
+                "63 cm²",
+                "73 cm²",
+                "64 cm²",
+                "61 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 63 cm²",
+            "explanationEn": "Correct answer: 63 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g066",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 14 cm, උස 4 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 14 cm, height 4 cm. Area?",
+            "options": [
+                "38 cm²",
+                "28 cm²",
+                "29 cm²",
+                "26 cm²"
+            ],
+            "optionsEn": [
+                "38 cm²",
+                "28 cm²",
+                "29 cm²",
+                "26 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 28 cm²",
+            "explanationEn": "Correct answer: 28 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g067",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 6 cm, උස 10 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 6 cm, height 10 cm. Area?",
+            "options": [
+                "30 cm²",
+                "40 cm²",
+                "31 cm²",
+                "28 cm²"
+            ],
+            "optionsEn": [
+                "30 cm²",
+                "40 cm²",
+                "31 cm²",
+                "28 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 30 cm²",
+            "explanationEn": "Correct answer: 30 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g068",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "දිග 4 cm, පළල 3 cm සෘජුකෝණාස්‍රයේ වර්ගඵලය",
+            "promptEn": "Area of a 4 cm × 3 cm rectangle",
+            "options": [
+                "15 cm²",
+                "13 cm²",
+                "10 cm²",
+                "12 cm²"
+            ],
+            "optionsEn": [
+                "15 cm²",
+                "13 cm²",
+                "10 cm²",
+                "12 cm²"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 12 cm²",
+            "explanationEn": "Correct answer: 12 cm²",
+            "learningOutcome": "Area: practice (area)"
+        },
+        {
+            "key": "g8-ch20-g069",
+            "generated": true,
+            "topic": "area",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදම 12 cm, උස 4 cm ත්‍රිකෝණයේ වර්ගඵලය",
+            "promptEn": "Triangle: base 12 cm, height 4 cm. Area?",
+            "options": [
+                "34 cm²",
+                "24 cm²",
+                "25 cm²",
+                "22 cm²"
+            ],
+            "optionsEn": [
+                "34 cm²",
+                "24 cm²",
+                "25 cm²",
+                "22 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 24 cm²",
+            "explanationEn": "Correct answer: 24 cm²",
+            "learningOutcome": "Area: practice (area)"
+        }
+    ]
 }

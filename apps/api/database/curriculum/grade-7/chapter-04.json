@@ -1,257 +1,2632 @@
 {
- "number": 4,
- "part": 1,
- "title": "සාධක හා ගුණාකාර",
- "titleEn": "Factors and Multiples",
- "outcomes": [
-  "පූර්ණ සංඛ්‍යාවක් 3, 4, 6 හෝ 9 න් බෙදේ දැයි පරීක්ෂා කිරීම",
-  "පූර්ණ සංඛ්‍යාවක සාධක හා ගුණාකාර සෙවීම",
-  "පූර්ණ සංඛ්‍යාවක ප්‍රථමක සාධක ලිවීම",
-  "මහා පොදු සාධකය හා කුඩාම පොදු ගුණාකාරය සෙවීම"
- ],
- "outcomesEn": [
-  "Examine whether a whole number is divisible by 3, 4, 6 or 9",
-  "Find the factors and write the multiples of a whole number",
-  "Write the prime factors of a whole number",
-  "Find the highest common factor (HCF) and the least common multiple (LCM)"
- ],
- "questions": [
-  {
-   "key": "g7-ch04-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පහත දැක්වෙන සංඛ්‍යා අතරින් 3 න් ඉතිරි නැතිව බෙදෙන්නේ කුමක්ද?",
-   "promptEn": "Which number is divisible by 3?",
-   "options": [
-    "471",
-    "472",
-    "473",
-    "470"
-   ],
-   "optionsEn": [
-    "471",
-    "472",
-    "473",
-    "470"
-   ],
-   "correct": 0,
-   "explanation": "ඉලක්කම්වල එකතුව 3 න් බෙදේ නම් සංඛ්‍යාව 3 න් බෙදේ. 4 + 7 + 1 = 12.",
-   "explanationEn": "A number is divisible by 3 if its digit sum is. 4 + 7 + 1 = 12.",
-   "learningOutcome": "Test divisibility by 3"
-  },
-  {
-   "key": "g7-ch04-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පහත දැක්වෙන සංඛ්‍යා අතරින් 9 න් ඉතිරි නැතිව බෙදෙන්නේ කුමක්ද?",
-   "promptEn": "Which number is divisible by 9?",
-   "options": [
-    "3 456",
-    "3 457",
-    "3 458",
-    "3 459"
-   ],
-   "optionsEn": [
-    "3 456",
-    "3 457",
-    "3 458",
-    "3 459"
-   ],
-   "correct": 0,
-   "explanation": "3 + 4 + 5 + 6 = 18, එය 9 න් බෙදේ.",
-   "explanationEn": "3 + 4 + 5 + 6 = 18, which is divisible by 9.",
-   "learningOutcome": "Test divisibility by 9"
-  },
-  {
-   "key": "g7-ch04-q03",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පහත දැක්වෙන සංඛ්‍යා අතරින් 4 න් ඉතිරි නැතිව බෙදෙන්නේ කුමක්ද?",
-   "promptEn": "Which number is divisible by 4?",
-   "options": [
-    "1 316",
-    "1 318",
-    "1 322",
-    "1 326"
-   ],
-   "optionsEn": [
-    "1 316",
-    "1 318",
-    "1 322",
-    "1 326"
-   ],
-   "correct": 0,
-   "explanation": "අවසාන ඉලක්කම් දෙකෙන් සෑදෙන සංඛ්‍යාව 4 න් බෙදේ නම් සංඛ්‍යාව 4 න් බෙදේ. 16 ÷ 4 = 4.",
-   "explanationEn": "A number is divisible by 4 if its last two digits are. 16 ÷ 4 = 4.",
-   "learningOutcome": "Test divisibility by 4"
-  },
-  {
-   "key": "g7-ch04-q04",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "2 න් හා 3 න් බෙදෙන සංඛ්‍යාවක් 6 න් ද බෙදේ.",
-   "promptEn": "A number divisible by both 2 and 3 is also divisible by 6.",
-   "correct": 0,
-   "explanation": "6 = 2 × 3. උදා: 48 → ඉරට්ටේ, ඉලක්කම් එකතුව 12 → 6 න් බෙදේ.",
-   "explanationEn": "6 = 2 × 3. Example: 48 is even and its digit sum 12 divides by 3, so 48 divides by 6.",
-   "learningOutcome": "Test divisibility by 6"
-  },
-  {
-   "key": "g7-ch04-q05",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "125 යන්න 6 න් ඉතිරි නැතිව බෙදේ.",
-   "promptEn": "125 is divisible by 6.",
-   "correct": 1,
-   "explanation": "125 ඔත්තේ නිසා 2 න් නොබෙදේ. එබැවින් 6 න් ද නොබෙදේ.",
-   "explanationEn": "125 is odd, so it is not divisible by 2, and so not by 6.",
-   "learningOutcome": "Test divisibility by 6"
-  },
-  {
-   "key": "g7-ch04-q06",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "36 හි ප්‍රථමක සාධකවල ගුණිතයක් ලෙස ලියූ විට කුමක්ද?",
-   "promptEn": "Write 36 as a product of prime factors.",
-   "options": [
-    "2 × 2 × 3 × 3",
-    "4 × 9",
-    "6 × 6",
-    "2 × 3 × 6"
-   ],
-   "optionsEn": [
-    "2 × 2 × 3 × 3",
-    "4 × 9",
-    "6 × 6",
-    "2 × 3 × 6"
-   ],
-   "correct": 0,
-   "explanation": "36 = 2 × 18 = 2 × 2 × 9 = 2 × 2 × 3 × 3. සියලු සාධක ප්‍රථමක විය යුතුය.",
-   "explanationEn": "36 = 2 × 18 = 2 × 2 × 9 = 2 × 2 × 3 × 3. All factors must be prime.",
-   "learningOutcome": "Write prime factors"
-  },
-  {
-   "key": "g7-ch04-q07",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "60 හි වෙනස් ප්‍රථමක සාධක මොනවාද?",
-   "promptEn": "What are the different prime factors of 60?",
-   "options": [
-    "2, 3, 5",
-    "2, 3, 4, 5",
-    "1, 2, 3, 5",
-    "2, 5, 6"
-   ],
-   "optionsEn": [
-    "2, 3, 5",
-    "2, 3, 4, 5",
-    "1, 2, 3, 5",
-    "2, 5, 6"
-   ],
-   "correct": 0,
-   "explanation": "60 = 2 × 2 × 3 × 5. වෙනස් ප්‍රථමක සාධක 2, 3, 5.",
-   "explanationEn": "60 = 2 × 2 × 3 × 5, so the different prime factors are 2, 3 and 5.",
-   "learningOutcome": "Write prime factors"
-  },
-  {
-   "key": "g7-ch04-q08",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "18 හා 24 හි මහා පොදු සාධකය (ම.පො.සා.) සොයන්න.",
-   "promptEn": "Find the highest common factor (HCF) of 18 and 24.",
-   "answer": "6",
-   "explanation": "18 = 2 × 3 × 3, 24 = 2 × 2 × 2 × 3. පොදු ප්‍රථමක සාධක 2 × 3 = 6.",
-   "explanationEn": "18 = 2 × 3 × 3 and 24 = 2 × 2 × 2 × 3. The common prime factors give 2 × 3 = 6.",
-   "learningOutcome": "Find the HCF"
-  },
-  {
-   "key": "g7-ch04-q09",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "4 හා 6 හි කුඩාම පොදු ගුණාකාරය (කු.පො.ගු.) සොයන්න.",
-   "promptEn": "Find the least common multiple (LCM) of 4 and 6.",
-   "answer": "12",
-   "explanation": "4 හි ගුණාකාර: 4, 8, 12 ... 6 හි ගුණාකාර: 6, 12 ... කුඩාම පොදු ගුණාකාරය 12.",
-   "explanationEn": "Multiples of 4: 4, 8, 12 ... Multiples of 6: 6, 12 ... The LCM is 12.",
-   "learningOutcome": "Find the LCM"
-  },
-  {
-   "key": "g7-ch04-q10",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "12, 18 හා 30 හි මහා පොදු සාධකය සොයන්න.",
-   "promptEn": "Find the HCF of 12, 18 and 30.",
-   "answer": "6",
-   "explanation": "12 = 2² × 3, 18 = 2 × 3², 30 = 2 × 3 × 5. පොදු: 2 × 3 = 6.",
-   "explanationEn": "12 = 2² × 3, 18 = 2 × 3², 30 = 2 × 3 × 5. Common: 2 × 3 = 6.",
-   "learningOutcome": "Find the HCF"
-  },
-  {
-   "key": "g7-ch04-q11",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "6, 8 හා 12 හි කුඩාම පොදු ගුණාකාරය සොයන්න.",
-   "promptEn": "Find the LCM of 6, 8 and 12.",
-   "answer": "24",
-   "explanation": "6 = 2 × 3, 8 = 2³, 12 = 2² × 3. කු.පො.ගු. = 2³ × 3 = 24.",
-   "explanationEn": "6 = 2 × 3, 8 = 2³, 12 = 2² × 3. LCM = 2³ × 3 = 24.",
-   "learningOutcome": "Find the LCM"
-  },
-  {
-   "key": "g7-ch04-q12",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "රතු පබළු 24 ක් හා නිල් පබළු 36 ක් ඇත. එක් එක් පැකට්ටුවේ එකම වර්ණයේ පබළු සමාන ගණනක් තිබෙන සේ, හැකි විශාලතම පබළු ගණන බැගින් පැකට් කළ විට එක් පැකට්ටුවක පබළු කීයද?",
-   "promptEn": "There are 24 red and 36 blue beads. They are packed in single-colour packets, all with the same number of beads, as large as possible. How many beads are in each packet?",
-   "answer": "12",
-   "explanation": "24 හා 36 හි ම.පො.සා. = 12.",
-   "explanationEn": "The HCF of 24 and 36 is 12.",
-   "learningOutcome": "Solve problems using the HCF"
-  },
-  {
-   "key": "g7-ch04-q13",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "එක් සීනුවක් සෑම මිනිත්තු 6 කට වරක් ද තවත් සීනුවක් සෑම මිනිත්තු 9 කට වරක් ද නාද වේ. දෙකම දැන් එකට නාද වූයේ නම්, ඊළඟට එකට නාද වන්නේ මිනිත්තු කීයකට පසුවද?",
-   "promptEn": "One bell rings every 6 minutes and another every 9 minutes. If they ring together now, after how many minutes will they next ring together?",
-   "answer": "18",
-   "explanation": "6 හා 9 හි කු.පො.ගු. = 18.",
-   "explanationEn": "The LCM of 6 and 9 is 18.",
-   "learningOutcome": "Solve problems using the LCM"
-  },
-  {
-   "key": "g7-ch04-q14",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "15 හි සියලු සාධක මොනවාද?",
-   "promptEn": "What are all the factors of 15?",
-   "options": [
-    "1, 3, 5, 15",
-    "3, 5",
-    "1, 15",
-    "1, 3, 5, 10, 15"
-   ],
-   "optionsEn": [
-    "1, 3, 5, 15",
-    "3, 5",
-    "1, 15",
-    "1, 3, 5, 10, 15"
-   ],
-   "correct": 0,
-   "explanation": "1 × 15 = 15 හා 3 × 5 = 15.",
-   "explanationEn": "1 × 15 = 15 and 3 × 5 = 15.",
-   "learningOutcome": "Find the factors of a whole number"
-  },
-  {
-   "key": "g7-ch04-q15",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "සංඛ්‍යා දෙකක ම.පො.සා. හා කු.පො.ගු. හි ගුණිතය, එම සංඛ්‍යා දෙකේ ගුණිතයට සමාන වේ. (උදා: 4 හා 6)",
-   "promptEn": "The product of the HCF and LCM of two numbers equals the product of the two numbers. (Example: 4 and 6)",
-   "correct": 0,
-   "explanation": "4 හා 6: ම.පො.සා. 2, කු.පො.ගු. 12. 2 × 12 = 24 = 4 × 6.",
-   "explanationEn": "For 4 and 6: HCF 2, LCM 12, and 2 × 12 = 24 = 4 × 6.",
-   "learningOutcome": "Relate the HCF and LCM"
-  }
- ]
+    "number": 4,
+    "part": 1,
+    "title": "සාධක හා ගුණාකාර",
+    "titleEn": "Factors and Multiples",
+    "outcomes": [
+        "පූර්ණ සංඛ්‍යාවක් 3, 4, 6 හෝ 9 න් බෙදේ දැයි පරීක්ෂා කිරීම",
+        "පූර්ණ සංඛ්‍යාවක සාධක හා ගුණාකාර සෙවීම",
+        "පූර්ණ සංඛ්‍යාවක ප්‍රථමක සාධක ලිවීම",
+        "මහා පොදු සාධකය හා කුඩාම පොදු ගුණාකාරය සෙවීම"
+    ],
+    "outcomesEn": [
+        "Examine whether a whole number is divisible by 3, 4, 6 or 9",
+        "Find the factors and write the multiples of a whole number",
+        "Write the prime factors of a whole number",
+        "Find the highest common factor (HCF) and the least common multiple (LCM)"
+    ],
+    "questions": [
+        {
+            "key": "g7-ch04-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පහත දැක්වෙන සංඛ්‍යා අතරින් 3 න් ඉතිරි නැතිව බෙදෙන්නේ කුමක්ද?",
+            "promptEn": "Which number is divisible by 3?",
+            "options": [
+                "471",
+                "472",
+                "473",
+                "470"
+            ],
+            "optionsEn": [
+                "471",
+                "472",
+                "473",
+                "470"
+            ],
+            "correct": 0,
+            "explanation": "ඉලක්කම්වල එකතුව 3 න් බෙදේ නම් සංඛ්‍යාව 3 න් බෙදේ. 4 + 7 + 1 = 12.",
+            "explanationEn": "A number is divisible by 3 if its digit sum is. 4 + 7 + 1 = 12.",
+            "learningOutcome": "Test divisibility by 3"
+        },
+        {
+            "key": "g7-ch04-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පහත දැක්වෙන සංඛ්‍යා අතරින් 9 න් ඉතිරි නැතිව බෙදෙන්නේ කුමක්ද?",
+            "promptEn": "Which number is divisible by 9?",
+            "options": [
+                "3 456",
+                "3 457",
+                "3 458",
+                "3 459"
+            ],
+            "optionsEn": [
+                "3 456",
+                "3 457",
+                "3 458",
+                "3 459"
+            ],
+            "correct": 0,
+            "explanation": "3 + 4 + 5 + 6 = 18, එය 9 න් බෙදේ.",
+            "explanationEn": "3 + 4 + 5 + 6 = 18, which is divisible by 9.",
+            "learningOutcome": "Test divisibility by 9"
+        },
+        {
+            "key": "g7-ch04-q03",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පහත දැක්වෙන සංඛ්‍යා අතරින් 4 න් ඉතිරි නැතිව බෙදෙන්නේ කුමක්ද?",
+            "promptEn": "Which number is divisible by 4?",
+            "options": [
+                "1 316",
+                "1 318",
+                "1 322",
+                "1 326"
+            ],
+            "optionsEn": [
+                "1 316",
+                "1 318",
+                "1 322",
+                "1 326"
+            ],
+            "correct": 0,
+            "explanation": "අවසාන ඉලක්කම් දෙකෙන් සෑදෙන සංඛ්‍යාව 4 න් බෙදේ නම් සංඛ්‍යාව 4 න් බෙදේ. 16 ÷ 4 = 4.",
+            "explanationEn": "A number is divisible by 4 if its last two digits are. 16 ÷ 4 = 4.",
+            "learningOutcome": "Test divisibility by 4"
+        },
+        {
+            "key": "g7-ch04-q04",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "2 න් හා 3 න් බෙදෙන සංඛ්‍යාවක් 6 න් ද බෙදේ.",
+            "promptEn": "A number divisible by both 2 and 3 is also divisible by 6.",
+            "correct": 0,
+            "explanation": "6 = 2 × 3. උදා: 48 → ඉරට්ටේ, ඉලක්කම් එකතුව 12 → 6 න් බෙදේ.",
+            "explanationEn": "6 = 2 × 3. Example: 48 is even and its digit sum 12 divides by 3, so 48 divides by 6.",
+            "learningOutcome": "Test divisibility by 6"
+        },
+        {
+            "key": "g7-ch04-q05",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "125 යන්න 6 න් ඉතිරි නැතිව බෙදේ.",
+            "promptEn": "125 is divisible by 6.",
+            "correct": 1,
+            "explanation": "125 ඔත්තේ නිසා 2 න් නොබෙදේ. එබැවින් 6 න් ද නොබෙදේ.",
+            "explanationEn": "125 is odd, so it is not divisible by 2, and so not by 6.",
+            "learningOutcome": "Test divisibility by 6"
+        },
+        {
+            "key": "g7-ch04-q06",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "36 හි ප්‍රථමක සාධකවල ගුණිතයක් ලෙස ලියූ විට කුමක්ද?",
+            "promptEn": "Write 36 as a product of prime factors.",
+            "options": [
+                "2 × 2 × 3 × 3",
+                "4 × 9",
+                "6 × 6",
+                "2 × 3 × 6"
+            ],
+            "optionsEn": [
+                "2 × 2 × 3 × 3",
+                "4 × 9",
+                "6 × 6",
+                "2 × 3 × 6"
+            ],
+            "correct": 0,
+            "explanation": "36 = 2 × 18 = 2 × 2 × 9 = 2 × 2 × 3 × 3. සියලු සාධක ප්‍රථමක විය යුතුය.",
+            "explanationEn": "36 = 2 × 18 = 2 × 2 × 9 = 2 × 2 × 3 × 3. All factors must be prime.",
+            "learningOutcome": "Write prime factors"
+        },
+        {
+            "key": "g7-ch04-q07",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "60 හි වෙනස් ප්‍රථමක සාධක මොනවාද?",
+            "promptEn": "What are the different prime factors of 60?",
+            "options": [
+                "2, 3, 5",
+                "2, 3, 4, 5",
+                "1, 2, 3, 5",
+                "2, 5, 6"
+            ],
+            "optionsEn": [
+                "2, 3, 5",
+                "2, 3, 4, 5",
+                "1, 2, 3, 5",
+                "2, 5, 6"
+            ],
+            "correct": 0,
+            "explanation": "60 = 2 × 2 × 3 × 5. වෙනස් ප්‍රථමක සාධක 2, 3, 5.",
+            "explanationEn": "60 = 2 × 2 × 3 × 5, so the different prime factors are 2, 3 and 5.",
+            "learningOutcome": "Write prime factors"
+        },
+        {
+            "key": "g7-ch04-q08",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "18 හා 24 හි මහා පොදු සාධකය (ම.පො.සා.) සොයන්න.",
+            "promptEn": "Find the highest common factor (HCF) of 18 and 24.",
+            "answer": "6",
+            "explanation": "18 = 2 × 3 × 3, 24 = 2 × 2 × 2 × 3. පොදු ප්‍රථමක සාධක 2 × 3 = 6.",
+            "explanationEn": "18 = 2 × 3 × 3 and 24 = 2 × 2 × 2 × 3. The common prime factors give 2 × 3 = 6.",
+            "learningOutcome": "Find the HCF"
+        },
+        {
+            "key": "g7-ch04-q09",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "4 හා 6 හි කුඩාම පොදු ගුණාකාරය (කු.පො.ගු.) සොයන්න.",
+            "promptEn": "Find the least common multiple (LCM) of 4 and 6.",
+            "answer": "12",
+            "explanation": "4 හි ගුණාකාර: 4, 8, 12 ... 6 හි ගුණාකාර: 6, 12 ... කුඩාම පොදු ගුණාකාරය 12.",
+            "explanationEn": "Multiples of 4: 4, 8, 12 ... Multiples of 6: 6, 12 ... The LCM is 12.",
+            "learningOutcome": "Find the LCM"
+        },
+        {
+            "key": "g7-ch04-q10",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "12, 18 හා 30 හි මහා පොදු සාධකය සොයන්න.",
+            "promptEn": "Find the HCF of 12, 18 and 30.",
+            "answer": "6",
+            "explanation": "12 = 2² × 3, 18 = 2 × 3², 30 = 2 × 3 × 5. පොදු: 2 × 3 = 6.",
+            "explanationEn": "12 = 2² × 3, 18 = 2 × 3², 30 = 2 × 3 × 5. Common: 2 × 3 = 6.",
+            "learningOutcome": "Find the HCF"
+        },
+        {
+            "key": "g7-ch04-q11",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "6, 8 හා 12 හි කුඩාම පොදු ගුණාකාරය සොයන්න.",
+            "promptEn": "Find the LCM of 6, 8 and 12.",
+            "answer": "24",
+            "explanation": "6 = 2 × 3, 8 = 2³, 12 = 2² × 3. කු.පො.ගු. = 2³ × 3 = 24.",
+            "explanationEn": "6 = 2 × 3, 8 = 2³, 12 = 2² × 3. LCM = 2³ × 3 = 24.",
+            "learningOutcome": "Find the LCM"
+        },
+        {
+            "key": "g7-ch04-q12",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "රතු පබළු 24 ක් හා නිල් පබළු 36 ක් ඇත. එක් එක් පැකට්ටුවේ එකම වර්ණයේ පබළු සමාන ගණනක් තිබෙන සේ, හැකි විශාලතම පබළු ගණන බැගින් පැකට් කළ විට එක් පැකට්ටුවක පබළු කීයද?",
+            "promptEn": "There are 24 red and 36 blue beads. They are packed in single-colour packets, all with the same number of beads, as large as possible. How many beads are in each packet?",
+            "answer": "12",
+            "explanation": "24 හා 36 හි ම.පො.සා. = 12.",
+            "explanationEn": "The HCF of 24 and 36 is 12.",
+            "learningOutcome": "Solve problems using the HCF"
+        },
+        {
+            "key": "g7-ch04-q13",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "එක් සීනුවක් සෑම මිනිත්තු 6 කට වරක් ද තවත් සීනුවක් සෑම මිනිත්තු 9 කට වරක් ද නාද වේ. දෙකම දැන් එකට නාද වූයේ නම්, ඊළඟට එකට නාද වන්නේ මිනිත්තු කීයකට පසුවද?",
+            "promptEn": "One bell rings every 6 minutes and another every 9 minutes. If they ring together now, after how many minutes will they next ring together?",
+            "answer": "18",
+            "explanation": "6 හා 9 හි කු.පො.ගු. = 18.",
+            "explanationEn": "The LCM of 6 and 9 is 18.",
+            "learningOutcome": "Solve problems using the LCM"
+        },
+        {
+            "key": "g7-ch04-q14",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "15 හි සියලු සාධක මොනවාද?",
+            "promptEn": "What are all the factors of 15?",
+            "options": [
+                "1, 3, 5, 15",
+                "3, 5",
+                "1, 15",
+                "1, 3, 5, 10, 15"
+            ],
+            "optionsEn": [
+                "1, 3, 5, 15",
+                "3, 5",
+                "1, 15",
+                "1, 3, 5, 10, 15"
+            ],
+            "correct": 0,
+            "explanation": "1 × 15 = 15 හා 3 × 5 = 15.",
+            "explanationEn": "1 × 15 = 15 and 3 × 5 = 15.",
+            "learningOutcome": "Find the factors of a whole number"
+        },
+        {
+            "key": "g7-ch04-q15",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "සංඛ්‍යා දෙකක ම.පො.සා. හා කු.පො.ගු. හි ගුණිතය, එම සංඛ්‍යා දෙකේ ගුණිතයට සමාන වේ. (උදා: 4 හා 6)",
+            "promptEn": "The product of the HCF and LCM of two numbers equals the product of the two numbers. (Example: 4 and 6)",
+            "correct": 0,
+            "explanation": "4 හා 6: ම.පො.සා. 2, කු.පො.ගු. 12. 2 × 12 = 24 = 4 × 6.",
+            "explanationEn": "For 4 and 6: HCF 2, LCM 12, and 2 × 12 = 24 = 4 × 6.",
+            "learningOutcome": "Relate the HCF and LCM"
+        },
+        {
+            "key": "g7-ch04-g001",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "30, 40 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 30 and 40",
+            "options": [
+                "13",
+                "8",
+                "11",
+                "10"
+            ],
+            "optionsEn": [
+                "13",
+                "8",
+                "11",
+                "10"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g002",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "16, 30 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 16 and 30",
+            "options": [
+                "240",
+                "238",
+                "250",
+                "241"
+            ],
+            "optionsEn": [
+                "240",
+                "238",
+                "250",
+                "241"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 240",
+            "explanationEn": "Correct answer: 240",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g003",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6, 12 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 6 and 12",
+            "options": [
+                "4",
+                "9",
+                "7",
+                "6"
+            ],
+            "optionsEn": [
+                "4",
+                "9",
+                "7",
+                "6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g004",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රථමක සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "Which is a prime number?",
+            "options": [
+                "21",
+                "15",
+                "9",
+                "23"
+            ],
+            "optionsEn": [
+                "21",
+                "15",
+                "9",
+                "23"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 23",
+            "explanationEn": "Correct answer: 23",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g005",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රථමක සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "Which is a prime number?",
+            "options": [
+                "15",
+                "21",
+                "9",
+                "11"
+            ],
+            "optionsEn": [
+                "15",
+                "21",
+                "9",
+                "11"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 11",
+            "explanationEn": "Correct answer: 11",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g006",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "28, 25 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 28 and 25",
+            "options": [
+                "698",
+                "701",
+                "700",
+                "710"
+            ],
+            "optionsEn": [
+                "698",
+                "701",
+                "700",
+                "710"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 700",
+            "explanationEn": "Correct answer: 700",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g007",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රථමක සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "Which is a prime number?",
+            "options": [
+                "13",
+                "21",
+                "9",
+                "15"
+            ],
+            "optionsEn": [
+                "13",
+                "21",
+                "9",
+                "15"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 13",
+            "explanationEn": "Correct answer: 13",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g008",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "48, 30 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 48 and 30",
+            "options": [
+                "9",
+                "4",
+                "6",
+                "7"
+            ],
+            "optionsEn": [
+                "9",
+                "4",
+                "6",
+                "7"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g009",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "42, 40 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 42 and 40",
+            "options": [
+                "840",
+                "838",
+                "850",
+                "841"
+            ],
+            "optionsEn": [
+                "840",
+                "838",
+                "850",
+                "841"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 840",
+            "explanationEn": "Correct answer: 840",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g010",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රථමක සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "Which is a prime number?",
+            "options": [
+                "21",
+                "15",
+                "17",
+                "9"
+            ],
+            "optionsEn": [
+                "21",
+                "15",
+                "17",
+                "9"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 17",
+            "explanationEn": "Correct answer: 17",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g011",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8, 12 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 8 and 12",
+            "options": [
+                "34",
+                "22",
+                "25",
+                "24"
+            ],
+            "optionsEn": [
+                "34",
+                "22",
+                "25",
+                "24"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 24",
+            "explanationEn": "Correct answer: 24",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g012",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "21, 16 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 21 and 16",
+            "options": [
+                "1",
+                "2",
+                "4",
+                "3"
+            ],
+            "optionsEn": [
+                "1",
+                "2",
+                "4",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g013",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12, 14 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 12 and 14",
+            "options": [
+                "84",
+                "85",
+                "94",
+                "82"
+            ],
+            "optionsEn": [
+                "84",
+                "85",
+                "94",
+                "82"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 84",
+            "explanationEn": "Correct answer: 84",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g014",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "24, 18 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 24 and 18",
+            "options": [
+                "7",
+                "6",
+                "9",
+                "4"
+            ],
+            "optionsEn": [
+                "7",
+                "6",
+                "9",
+                "4"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g015",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12, 18 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 12 and 18",
+            "options": [
+                "9",
+                "4",
+                "6",
+                "7"
+            ],
+            "optionsEn": [
+                "9",
+                "4",
+                "6",
+                "7"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g016",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "40, 45 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 40 and 45",
+            "options": [
+                "6",
+                "8",
+                "3",
+                "5"
+            ],
+            "optionsEn": [
+                "6",
+                "8",
+                "3",
+                "5"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g017",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "24, 20 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 24 and 20",
+            "options": [
+                "120",
+                "121",
+                "130",
+                "118"
+            ],
+            "optionsEn": [
+                "120",
+                "121",
+                "130",
+                "118"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 120",
+            "explanationEn": "Correct answer: 120",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g018",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රථමක සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "Which is a prime number?",
+            "options": [
+                "31",
+                "9",
+                "15",
+                "21"
+            ],
+            "optionsEn": [
+                "31",
+                "9",
+                "15",
+                "21"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 31",
+            "explanationEn": "Correct answer: 31",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g019",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රථමක සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "Which is a prime number?",
+            "options": [
+                "9",
+                "15",
+                "21",
+                "29"
+            ],
+            "optionsEn": [
+                "9",
+                "15",
+                "21",
+                "29"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 29",
+            "explanationEn": "Correct answer: 29",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g020",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "20, 15 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 20 and 15",
+            "options": [
+                "61",
+                "70",
+                "60",
+                "58"
+            ],
+            "optionsEn": [
+                "61",
+                "70",
+                "60",
+                "58"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 60",
+            "explanationEn": "Correct answer: 60",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g021",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "28, 24 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 28 and 24",
+            "options": [
+                "178",
+                "166",
+                "168",
+                "169"
+            ],
+            "optionsEn": [
+                "178",
+                "166",
+                "168",
+                "169"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 168",
+            "explanationEn": "Correct answer: 168",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g022",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6, 9 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 6 and 9",
+            "options": [
+                "3",
+                "4",
+                "1",
+                "6"
+            ],
+            "optionsEn": [
+                "3",
+                "4",
+                "1",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g023",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "20, 48 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 20 and 48",
+            "options": [
+                "250",
+                "238",
+                "241",
+                "240"
+            ],
+            "optionsEn": [
+                "250",
+                "238",
+                "241",
+                "240"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 240",
+            "explanationEn": "Correct answer: 240",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g024",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "32, 8 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 32 and 8",
+            "options": [
+                "33",
+                "30",
+                "32",
+                "42"
+            ],
+            "optionsEn": [
+                "33",
+                "30",
+                "32",
+                "42"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 32",
+            "explanationEn": "Correct answer: 32",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g025",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6, 32 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 6 and 32",
+            "options": [
+                "5",
+                "3",
+                "0",
+                "2"
+            ],
+            "optionsEn": [
+                "5",
+                "3",
+                "0",
+                "2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g026",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "30, 24 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 30 and 24",
+            "options": [
+                "121",
+                "130",
+                "120",
+                "118"
+            ],
+            "optionsEn": [
+                "121",
+                "130",
+                "120",
+                "118"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 120",
+            "explanationEn": "Correct answer: 120",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g027",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "30, 36 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 30 and 36",
+            "options": [
+                "181",
+                "178",
+                "190",
+                "180"
+            ],
+            "optionsEn": [
+                "181",
+                "178",
+                "190",
+                "180"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 180",
+            "explanationEn": "Correct answer: 180",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g028",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "25, 15 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 25 and 15",
+            "options": [
+                "6",
+                "8",
+                "5",
+                "3"
+            ],
+            "optionsEn": [
+                "6",
+                "8",
+                "5",
+                "3"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g029",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "36, 18 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 36 and 18",
+            "options": [
+                "18",
+                "16",
+                "19",
+                "21"
+            ],
+            "optionsEn": [
+                "18",
+                "16",
+                "19",
+                "21"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 18",
+            "explanationEn": "Correct answer: 18",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g030",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "48, 30 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 48 and 30",
+            "options": [
+                "250",
+                "241",
+                "238",
+                "240"
+            ],
+            "optionsEn": [
+                "250",
+                "241",
+                "238",
+                "240"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 240",
+            "explanationEn": "Correct answer: 240",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g031",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "30, 12 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 30 and 12",
+            "options": [
+                "60",
+                "58",
+                "61",
+                "70"
+            ],
+            "optionsEn": [
+                "60",
+                "58",
+                "61",
+                "70"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 60",
+            "explanationEn": "Correct answer: 60",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g032",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "21, 45 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 21 and 45",
+            "options": [
+                "3",
+                "1",
+                "6",
+                "4"
+            ],
+            "optionsEn": [
+                "3",
+                "1",
+                "6",
+                "4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g033",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "18, 27 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 18 and 27",
+            "options": [
+                "12",
+                "10",
+                "7",
+                "9"
+            ],
+            "optionsEn": [
+                "12",
+                "10",
+                "7",
+                "9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g034",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15, 16 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 15 and 16",
+            "options": [
+                "4",
+                "1",
+                "2",
+                "3"
+            ],
+            "optionsEn": [
+                "4",
+                "1",
+                "2",
+                "3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g035",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "45, 20 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 45 and 20",
+            "options": [
+                "181",
+                "190",
+                "178",
+                "180"
+            ],
+            "optionsEn": [
+                "181",
+                "190",
+                "178",
+                "180"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 180",
+            "explanationEn": "Correct answer: 180",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g036",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "54, 48 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 54 and 48",
+            "options": [
+                "9",
+                "4",
+                "6",
+                "7"
+            ],
+            "optionsEn": [
+                "9",
+                "4",
+                "6",
+                "7"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g037",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "24, 10 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 24 and 10",
+            "options": [
+                "2",
+                "0",
+                "5",
+                "3"
+            ],
+            "optionsEn": [
+                "2",
+                "0",
+                "5",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g038",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10, 48 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 10 and 48",
+            "options": [
+                "2",
+                "3",
+                "5",
+                "0"
+            ],
+            "optionsEn": [
+                "2",
+                "3",
+                "5",
+                "0"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g039",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රථමක සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "Which is a prime number?",
+            "options": [
+                "9",
+                "19",
+                "15",
+                "21"
+            ],
+            "optionsEn": [
+                "9",
+                "19",
+                "15",
+                "21"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 19",
+            "explanationEn": "Correct answer: 19",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g040",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10, 12 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 10 and 12",
+            "options": [
+                "61",
+                "60",
+                "58",
+                "70"
+            ],
+            "optionsEn": [
+                "61",
+                "60",
+                "58",
+                "70"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 60",
+            "explanationEn": "Correct answer: 60",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g041",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "18, 10 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 18 and 10",
+            "options": [
+                "2",
+                "0",
+                "3",
+                "5"
+            ],
+            "optionsEn": [
+                "2",
+                "0",
+                "3",
+                "5"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g042",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "27, 12 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 27 and 12",
+            "options": [
+                "4",
+                "3",
+                "1",
+                "6"
+            ],
+            "optionsEn": [
+                "4",
+                "3",
+                "1",
+                "6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g043",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10, 18 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 10 and 18",
+            "options": [
+                "88",
+                "90",
+                "91",
+                "100"
+            ],
+            "optionsEn": [
+                "88",
+                "90",
+                "91",
+                "100"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 90",
+            "explanationEn": "Correct answer: 90",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g044",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "18, 30 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 18 and 30",
+            "options": [
+                "4",
+                "9",
+                "6",
+                "7"
+            ],
+            "optionsEn": [
+                "4",
+                "9",
+                "6",
+                "7"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g045",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "20, 18 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 20 and 18",
+            "options": [
+                "180",
+                "178",
+                "181",
+                "190"
+            ],
+            "optionsEn": [
+                "180",
+                "178",
+                "181",
+                "190"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 180",
+            "explanationEn": "Correct answer: 180",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g046",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "18, 20 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 18 and 20",
+            "options": [
+                "0",
+                "3",
+                "2",
+                "5"
+            ],
+            "optionsEn": [
+                "0",
+                "3",
+                "2",
+                "5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g047",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6, 4 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 6 and 4",
+            "options": [
+                "12",
+                "13",
+                "15",
+                "10"
+            ],
+            "optionsEn": [
+                "12",
+                "13",
+                "15",
+                "10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g048",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8, 6 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 8 and 6",
+            "options": [
+                "24",
+                "34",
+                "22",
+                "25"
+            ],
+            "optionsEn": [
+                "24",
+                "34",
+                "22",
+                "25"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 24",
+            "explanationEn": "Correct answer: 24",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g049",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "36, 21 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 36 and 21",
+            "options": [
+                "262",
+                "253",
+                "250",
+                "252"
+            ],
+            "optionsEn": [
+                "262",
+                "253",
+                "250",
+                "252"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 252",
+            "explanationEn": "Correct answer: 252",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g050",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12, 30 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 12 and 30",
+            "options": [
+                "70",
+                "58",
+                "61",
+                "60"
+            ],
+            "optionsEn": [
+                "70",
+                "58",
+                "61",
+                "60"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 60",
+            "explanationEn": "Correct answer: 60",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g051",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රථමක සංඛ්‍යාව කුමක්ද?",
+            "promptEn": "Which is a prime number?",
+            "options": [
+                "15",
+                "7",
+                "21",
+                "9"
+            ],
+            "optionsEn": [
+                "15",
+                "7",
+                "21",
+                "9"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g052",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9, 24 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 9 and 24",
+            "options": [
+                "6",
+                "1",
+                "3",
+                "4"
+            ],
+            "optionsEn": [
+                "6",
+                "1",
+                "3",
+                "4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g053",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "48, 36 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 48 and 36",
+            "options": [
+                "12",
+                "10",
+                "15",
+                "13"
+            ],
+            "optionsEn": [
+                "12",
+                "10",
+                "15",
+                "13"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g054",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "18, 16 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 18 and 16",
+            "options": [
+                "142",
+                "144",
+                "154",
+                "145"
+            ],
+            "optionsEn": [
+                "142",
+                "144",
+                "154",
+                "145"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 144",
+            "explanationEn": "Correct answer: 144",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g055",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "27, 18 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 27 and 18",
+            "options": [
+                "10",
+                "7",
+                "12",
+                "9"
+            ],
+            "optionsEn": [
+                "10",
+                "7",
+                "12",
+                "9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g056",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "36, 24 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 36 and 24",
+            "options": [
+                "82",
+                "73",
+                "70",
+                "72"
+            ],
+            "optionsEn": [
+                "82",
+                "73",
+                "70",
+                "72"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 72",
+            "explanationEn": "Correct answer: 72",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g057",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "16, 8 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 16 and 8",
+            "options": [
+                "16",
+                "14",
+                "19",
+                "17"
+            ],
+            "optionsEn": [
+                "16",
+                "14",
+                "19",
+                "17"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 16",
+            "explanationEn": "Correct answer: 16",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g058",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15, 12 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 15 and 12",
+            "options": [
+                "70",
+                "61",
+                "58",
+                "60"
+            ],
+            "optionsEn": [
+                "70",
+                "61",
+                "58",
+                "60"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 60",
+            "explanationEn": "Correct answer: 60",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g059",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "21, 4 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 21 and 4",
+            "options": [
+                "94",
+                "85",
+                "82",
+                "84"
+            ],
+            "optionsEn": [
+                "94",
+                "85",
+                "82",
+                "84"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 84",
+            "explanationEn": "Correct answer: 84",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g060",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "20, 36 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 20 and 36",
+            "options": [
+                "180",
+                "181",
+                "178",
+                "190"
+            ],
+            "optionsEn": [
+                "180",
+                "181",
+                "178",
+                "190"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 180",
+            "explanationEn": "Correct answer: 180",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g061",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "54, 8 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 54 and 8",
+            "options": [
+                "217",
+                "214",
+                "226",
+                "216"
+            ],
+            "optionsEn": [
+                "217",
+                "214",
+                "226",
+                "216"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 216",
+            "explanationEn": "Correct answer: 216",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g062",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "18, 35 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 18 and 35",
+            "options": [
+                "1",
+                "2",
+                "3",
+                "4"
+            ],
+            "optionsEn": [
+                "1",
+                "2",
+                "3",
+                "4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g063",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "21, 12 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 21 and 12",
+            "options": [
+                "94",
+                "85",
+                "82",
+                "84"
+            ],
+            "optionsEn": [
+                "94",
+                "85",
+                "82",
+                "84"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 84",
+            "explanationEn": "Correct answer: 84",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g064",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "30, 18 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 30 and 18",
+            "options": [
+                "91",
+                "100",
+                "90",
+                "88"
+            ],
+            "optionsEn": [
+                "91",
+                "100",
+                "90",
+                "88"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 90",
+            "explanationEn": "Correct answer: 90",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g065",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4, 27 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 4 and 27",
+            "options": [
+                "2",
+                "3",
+                "1",
+                "4"
+            ],
+            "optionsEn": [
+                "2",
+                "3",
+                "1",
+                "4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g066",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "24, 54 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 24 and 54",
+            "options": [
+                "226",
+                "214",
+                "217",
+                "216"
+            ],
+            "optionsEn": [
+                "226",
+                "214",
+                "217",
+                "216"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 216",
+            "explanationEn": "Correct answer: 216",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g067",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "14, 8 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 14 and 8",
+            "options": [
+                "54",
+                "56",
+                "66",
+                "57"
+            ],
+            "optionsEn": [
+                "54",
+                "56",
+                "66",
+                "57"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 56",
+            "explanationEn": "Correct answer: 56",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g068",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15, 32 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 15 and 32",
+            "options": [
+                "3",
+                "4",
+                "2",
+                "1"
+            ],
+            "optionsEn": [
+                "3",
+                "4",
+                "2",
+                "1"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g069",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15, 15 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 15 and 15",
+            "options": [
+                "13",
+                "15",
+                "16",
+                "18"
+            ],
+            "optionsEn": [
+                "13",
+                "15",
+                "16",
+                "18"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 15",
+            "explanationEn": "Correct answer: 15",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g070",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "20, 14 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 20 and 14",
+            "options": [
+                "0",
+                "2",
+                "3",
+                "5"
+            ],
+            "optionsEn": [
+                "0",
+                "2",
+                "3",
+                "5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g071",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8, 4 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 8 and 4",
+            "options": [
+                "8",
+                "11",
+                "6",
+                "9"
+            ],
+            "optionsEn": [
+                "8",
+                "11",
+                "6",
+                "9"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g072",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12, 12 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 12 and 12",
+            "options": [
+                "10",
+                "15",
+                "12",
+                "13"
+            ],
+            "optionsEn": [
+                "10",
+                "15",
+                "12",
+                "13"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g073",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "30, 20 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 30 and 20",
+            "options": [
+                "10",
+                "11",
+                "13",
+                "8"
+            ],
+            "optionsEn": [
+                "10",
+                "11",
+                "13",
+                "8"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g074",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8, 48 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 8 and 48",
+            "options": [
+                "8",
+                "6",
+                "9",
+                "11"
+            ],
+            "optionsEn": [
+                "8",
+                "6",
+                "9",
+                "11"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g075",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "12, 12 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 12 and 12",
+            "options": [
+                "15",
+                "12",
+                "10",
+                "13"
+            ],
+            "optionsEn": [
+                "15",
+                "12",
+                "10",
+                "13"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g076",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "36, 20 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 36 and 20",
+            "options": [
+                "7",
+                "2",
+                "4",
+                "5"
+            ],
+            "optionsEn": [
+                "7",
+                "2",
+                "4",
+                "5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g077",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9, 24 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 9 and 24",
+            "options": [
+                "82",
+                "70",
+                "73",
+                "72"
+            ],
+            "optionsEn": [
+                "82",
+                "70",
+                "73",
+                "72"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 72",
+            "explanationEn": "Correct answer: 72",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g078",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "36, 36 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 36 and 36",
+            "options": [
+                "36",
+                "37",
+                "34",
+                "46"
+            ],
+            "optionsEn": [
+                "36",
+                "37",
+                "34",
+                "46"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 36",
+            "explanationEn": "Correct answer: 36",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g079",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "18, 36 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 18 and 36",
+            "options": [
+                "16",
+                "18",
+                "21",
+                "19"
+            ],
+            "optionsEn": [
+                "16",
+                "18",
+                "21",
+                "19"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 18",
+            "explanationEn": "Correct answer: 18",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g080",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "21, 10 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 21 and 10",
+            "options": [
+                "210",
+                "208",
+                "220",
+                "211"
+            ],
+            "optionsEn": [
+                "210",
+                "208",
+                "220",
+                "211"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 210",
+            "explanationEn": "Correct answer: 210",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g081",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "25, 12 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 25 and 12",
+            "options": [
+                "2",
+                "4",
+                "3",
+                "1"
+            ],
+            "optionsEn": [
+                "2",
+                "4",
+                "3",
+                "1"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g082",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15, 8 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 15 and 8",
+            "options": [
+                "120",
+                "118",
+                "130",
+                "121"
+            ],
+            "optionsEn": [
+                "120",
+                "118",
+                "130",
+                "121"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 120",
+            "explanationEn": "Correct answer: 120",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g083",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10, 21 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 10 and 21",
+            "options": [
+                "1",
+                "3",
+                "2",
+                "4"
+            ],
+            "optionsEn": [
+                "1",
+                "3",
+                "2",
+                "4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1",
+            "explanationEn": "Correct answer: 1",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g084",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10, 20 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 10 and 20",
+            "options": [
+                "30",
+                "18",
+                "21",
+                "20"
+            ],
+            "optionsEn": [
+                "30",
+                "18",
+                "21",
+                "20"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 20",
+            "explanationEn": "Correct answer: 20",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g085",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "18, 27 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 18 and 27",
+            "options": [
+                "64",
+                "52",
+                "54",
+                "55"
+            ],
+            "optionsEn": [
+                "64",
+                "52",
+                "54",
+                "55"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 54",
+            "explanationEn": "Correct answer: 54",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g086",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "24, 6 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 24 and 6",
+            "options": [
+                "4",
+                "6",
+                "7",
+                "9"
+            ],
+            "optionsEn": [
+                "4",
+                "6",
+                "7",
+                "9"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g087",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "30, 12 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 30 and 12",
+            "options": [
+                "7",
+                "6",
+                "4",
+                "9"
+            ],
+            "optionsEn": [
+                "7",
+                "6",
+                "4",
+                "9"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g088",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "40, 35 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 40 and 35",
+            "options": [
+                "8",
+                "5",
+                "6",
+                "3"
+            ],
+            "optionsEn": [
+                "8",
+                "5",
+                "6",
+                "3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g089",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10, 40 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 10 and 40",
+            "options": [
+                "40",
+                "41",
+                "38",
+                "50"
+            ],
+            "optionsEn": [
+                "40",
+                "41",
+                "38",
+                "50"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 40",
+            "explanationEn": "Correct answer: 40",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g090",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "48, 12 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 48 and 12",
+            "options": [
+                "12",
+                "13",
+                "15",
+                "10"
+            ],
+            "optionsEn": [
+                "12",
+                "13",
+                "15",
+                "10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g091",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8, 16 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 8 and 16",
+            "options": [
+                "6",
+                "8",
+                "11",
+                "9"
+            ],
+            "optionsEn": [
+                "6",
+                "8",
+                "11",
+                "9"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g092",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4, 42 හි කුඩා පොදු ගුණාකාරය",
+            "promptEn": "LCM of 4 and 42",
+            "options": [
+                "85",
+                "94",
+                "82",
+                "84"
+            ],
+            "optionsEn": [
+                "85",
+                "94",
+                "82",
+                "84"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 84",
+            "explanationEn": "Correct answer: 84",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g093",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "28, 16 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 28 and 16",
+            "options": [
+                "2",
+                "7",
+                "5",
+                "4"
+            ],
+            "optionsEn": [
+                "2",
+                "7",
+                "5",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g094",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6, 4 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 6 and 4",
+            "options": [
+                "5",
+                "3",
+                "0",
+                "2"
+            ],
+            "optionsEn": [
+                "5",
+                "3",
+                "0",
+                "2"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        },
+        {
+            "key": "g7-ch04-g095",
+            "generated": true,
+            "topic": "factors",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8, 30 හි මහා පොදු සාධකය",
+            "promptEn": "HCF of 8 and 30",
+            "options": [
+                "0",
+                "3",
+                "2",
+                "5"
+            ],
+            "optionsEn": [
+                "0",
+                "3",
+                "2",
+                "5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Factors and Multiples: practice (factors)"
+        }
+    ]
 }

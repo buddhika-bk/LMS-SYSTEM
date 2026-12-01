@@ -1,217 +1,742 @@
 {
- "number": 20,
- "part": 2,
- "title": "ද්‍රව මිනුම්",
- "titleEn": "Liquid Measurements",
- "outcomes": [
-  "මිලිලීටර හා ලීටරවලින් දැක්වෙන ද්‍රව ප්‍රමාණ පූර්ණ සංඛ්‍යාවකින් ගුණ කිරීම",
-  "මිලිලීටර හා ලීටරවලින් දැක්වෙන ද්‍රව ප්‍රමාණ පූර්ණ සංඛ්‍යාවකින් බෙදීම"
- ],
- "outcomesEn": [
-  "Multiply liquid quantities expressed in millilitres and litres by a whole number",
-  "Divide liquid quantities expressed in millilitres and litres by a whole number"
- ],
- "questions": [
-  {
-   "key": "g7-ch20-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "250 ml × 4 මිලිලීටරවලින් කීයද?",
-   "promptEn": "What is 250 ml × 4 in millilitres?",
-   "answer": "1000",
-   "explanation": "250 × 4 = 1000 ml = 1 l.",
-   "explanationEn": "250 × 4 = 1000 ml = 1 l.",
-   "learningOutcome": "Multiply liquid quantities"
-  },
-  {
-   "key": "g7-ch20-q02",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "1 l 300 ml × 3 මිලිලීටරවලින් කීයද?",
-   "promptEn": "What is 1 l 300 ml × 3 in millilitres?",
-   "answer": "3900",
-   "explanation": "1300 × 3 = 3900 ml (3 l 900 ml).",
-   "explanationEn": "1300 × 3 = 3900 ml (3 l 900 ml).",
-   "learningOutcome": "Multiply liquid quantities"
-  },
-  {
-   "key": "g7-ch20-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "2 l 450 ml × 5 මිලිලීටරවලින් කීයද?",
-   "promptEn": "What is 2 l 450 ml × 5 in millilitres?",
-   "answer": "12250",
-   "explanation": "2450 × 5 = 12 250 ml (12 l 250 ml).",
-   "explanationEn": "2450 × 5 = 12 250 ml (12 l 250 ml).",
-   "learningOutcome": "Multiply liquid quantities"
-  },
-  {
-   "key": "g7-ch20-q04",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "3 l සමාන කොටස් 6 කට බෙදූ විට එක් කොටසක් මිලිලීටරවලින් කීයද?",
-   "promptEn": "3 l is divided into 6 equal parts. How many millilitres is each part?",
-   "answer": "500",
-   "explanation": "3000 ÷ 6 = 500 ml.",
-   "explanationEn": "3000 ÷ 6 = 500 ml.",
-   "learningOutcome": "Divide liquid quantities"
-  },
-  {
-   "key": "g7-ch20-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "4 l 800 ml සමාන කොටස් 4 කට බෙදූ විට එක් කොටසක් මිලිලීටරවලින් කීයද?",
-   "promptEn": "4 l 800 ml is divided into 4 equal parts. How many millilitres is each part?",
-   "answer": "1200",
-   "explanation": "4800 ÷ 4 = 1200 ml (1 l 200 ml).",
-   "explanationEn": "4800 ÷ 4 = 1200 ml (1 l 200 ml).",
-   "learningOutcome": "Divide liquid quantities"
-  },
-  {
-   "key": "g7-ch20-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "7 l 500 ml කිරි, 250 ml කෝප්පවලට වත් කළ විට කෝප්ප කීයක් පිරවිය හැකිද?",
-   "promptEn": "How many 250 ml cups can be filled from 7 l 500 ml of milk?",
-   "answer": "30",
-   "explanation": "7500 ÷ 250 = 30.",
-   "explanationEn": "7500 ÷ 250 = 30.",
-   "learningOutcome": "Divide liquid quantities"
-  },
-  {
-   "key": "g7-ch20-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "පවුලක් දිනකට ජලය 1 l 750 ml බැගින් බොයි. සතියකට බොන ජල ප්‍රමාණය මිලිලීටරවලින් කීයද?",
-   "promptEn": "A family drinks 1 l 750 ml of water a day. How many millilitres do they drink in a week?",
-   "answer": "12250",
-   "explanation": "1750 × 7 = 12 250 ml (12 l 250 ml).",
-   "explanationEn": "1750 × 7 = 12 250 ml (12 l 250 ml).",
-   "learningOutcome": "Multiply liquid quantities"
-  },
-  {
-   "key": "g7-ch20-q08",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "500 ml බෝතල් 9 ක ඇති මුළු ජූස් ප්‍රමාණය කීයද?",
-   "promptEn": "How much juice is in 9 bottles of 500 ml each?",
-   "options": [
-    "4 l 500 ml",
-    "45 l",
-    "4 l 50 ml",
-    "5 l"
-   ],
-   "optionsEn": [
-    "4 l 500 ml",
-    "45 l",
-    "4 l 50 ml",
-    "5 l"
-   ],
-   "correct": 0,
-   "explanation": "500 × 9 = 4500 ml = 4 l 500 ml.",
-   "explanationEn": "500 × 9 = 4500 ml = 4 l 500 ml.",
-   "learningOutcome": "Multiply liquid quantities"
-  },
-  {
-   "key": "g7-ch20-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "6 l පැණි, 750 ml බෝතලවලට පිරවූ විට බෝතල් කීයක් අවශ්‍යද?",
-   "promptEn": "6 l of honey is put into 750 ml bottles. How many bottles are needed?",
-   "options": [
-    "8",
-    "6",
-    "9",
-    "12"
-   ],
-   "optionsEn": [
-    "8",
-    "6",
-    "9",
-    "12"
-   ],
-   "correct": 0,
-   "explanation": "6000 ÷ 750 = 8.",
-   "explanationEn": "6000 ÷ 750 = 8.",
-   "learningOutcome": "Divide liquid quantities"
-  },
-  {
-   "key": "g7-ch20-q10",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "200 ml × 5 = 1 l වේ.",
-   "promptEn": "200 ml × 5 = 1 l.",
-   "correct": 0,
-   "explanation": "200 × 5 = 1000 ml = 1 l.",
-   "explanationEn": "200 × 5 = 1000 ml = 1 l.",
-   "learningOutcome": "Multiply liquid quantities"
-  },
-  {
-   "key": "g7-ch20-q11",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "2 l ÷ 4 = 50 ml වේ.",
-   "promptEn": "2 l ÷ 4 = 50 ml.",
-   "correct": 1,
-   "explanation": "2000 ml ÷ 4 = 500 ml.",
-   "explanationEn": "2000 ml ÷ 4 = 500 ml.",
-   "learningOutcome": "Divide liquid quantities"
-  },
-  {
-   "key": "g7-ch20-q12",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ඖෂධ බෝතලයක 120 ml ඇත. දිනකට 5 ml හැඳි 3 ක් බැගින් බොන්නේ නම් බෝතලය දින කීයකට ප්‍රමාණවත්ද?",
-   "promptEn": "A medicine bottle holds 120 ml. If 3 spoons of 5 ml are taken each day, how many days will it last?",
-   "answer": "8",
-   "explanation": "දිනකට 15 ml. 120 ÷ 15 = 8.",
-   "explanationEn": "15 ml a day, and 120 ÷ 15 = 8.",
-   "learningOutcome": "Divide liquid quantities"
-  },
-  {
-   "key": "g7-ch20-q13",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "1 l 200 ml × 6 කීයද?",
-   "promptEn": "What is 1 l 200 ml × 6?",
-   "options": [
-    "7 l 200 ml",
-    "6 l 1200 ml",
-    "7 l 20 ml",
-    "72 l"
-   ],
-   "optionsEn": [
-    "7 l 200 ml",
-    "6 l 1200 ml",
-    "7 l 20 ml",
-    "72 l"
-   ],
-   "correct": 0,
-   "explanation": "1200 × 6 = 7200 ml = 7 l 200 ml.",
-   "explanationEn": "1200 × 6 = 7200 ml = 7 l 200 ml.",
-   "learningOutcome": "Multiply liquid quantities"
-  },
-  {
-   "key": "g7-ch20-q14",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ලීටර 20 ක ටැංකියකින් 2 l 500 ml බැගින් බාල්දි කීයක් පිරවිය හැකිද?",
-   "promptEn": "How many buckets of 2 l 500 ml can be filled from a 20 l tank?",
-   "answer": "8",
-   "explanation": "20 000 ÷ 2500 = 8.",
-   "explanationEn": "20 000 ÷ 2500 = 8.",
-   "learningOutcome": "Divide liquid quantities"
-  },
-  {
-   "key": "g7-ch20-q15",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "3 l 600 ml ÷ 3 = 1 l 200 ml වේ.",
-   "promptEn": "3 l 600 ml ÷ 3 = 1 l 200 ml.",
-   "correct": 0,
-   "explanation": "3600 ÷ 3 = 1200 ml = 1 l 200 ml.",
-   "explanationEn": "3600 ÷ 3 = 1200 ml = 1 l 200 ml.",
-   "learningOutcome": "Divide liquid quantities"
-  }
- ]
+    "number": 20,
+    "part": 2,
+    "title": "ද්‍රව මිනුම්",
+    "titleEn": "Liquid Measurements",
+    "outcomes": [
+        "මිලිලීටර හා ලීටරවලින් දැක්වෙන ද්‍රව ප්‍රමාණ පූර්ණ සංඛ්‍යාවකින් ගුණ කිරීම",
+        "මිලිලීටර හා ලීටරවලින් දැක්වෙන ද්‍රව ප්‍රමාණ පූර්ණ සංඛ්‍යාවකින් බෙදීම"
+    ],
+    "outcomesEn": [
+        "Multiply liquid quantities expressed in millilitres and litres by a whole number",
+        "Divide liquid quantities expressed in millilitres and litres by a whole number"
+    ],
+    "questions": [
+        {
+            "key": "g7-ch20-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "250 ml × 4 මිලිලීටරවලින් කීයද?",
+            "promptEn": "What is 250 ml × 4 in millilitres?",
+            "answer": "1000",
+            "explanation": "250 × 4 = 1000 ml = 1 l.",
+            "explanationEn": "250 × 4 = 1000 ml = 1 l.",
+            "learningOutcome": "Multiply liquid quantities"
+        },
+        {
+            "key": "g7-ch20-q02",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "1 l 300 ml × 3 මිලිලීටරවලින් කීයද?",
+            "promptEn": "What is 1 l 300 ml × 3 in millilitres?",
+            "answer": "3900",
+            "explanation": "1300 × 3 = 3900 ml (3 l 900 ml).",
+            "explanationEn": "1300 × 3 = 3900 ml (3 l 900 ml).",
+            "learningOutcome": "Multiply liquid quantities"
+        },
+        {
+            "key": "g7-ch20-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "2 l 450 ml × 5 මිලිලීටරවලින් කීයද?",
+            "promptEn": "What is 2 l 450 ml × 5 in millilitres?",
+            "answer": "12250",
+            "explanation": "2450 × 5 = 12 250 ml (12 l 250 ml).",
+            "explanationEn": "2450 × 5 = 12 250 ml (12 l 250 ml).",
+            "learningOutcome": "Multiply liquid quantities"
+        },
+        {
+            "key": "g7-ch20-q04",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "3 l සමාන කොටස් 6 කට බෙදූ විට එක් කොටසක් මිලිලීටරවලින් කීයද?",
+            "promptEn": "3 l is divided into 6 equal parts. How many millilitres is each part?",
+            "answer": "500",
+            "explanation": "3000 ÷ 6 = 500 ml.",
+            "explanationEn": "3000 ÷ 6 = 500 ml.",
+            "learningOutcome": "Divide liquid quantities"
+        },
+        {
+            "key": "g7-ch20-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "4 l 800 ml සමාන කොටස් 4 කට බෙදූ විට එක් කොටසක් මිලිලීටරවලින් කීයද?",
+            "promptEn": "4 l 800 ml is divided into 4 equal parts. How many millilitres is each part?",
+            "answer": "1200",
+            "explanation": "4800 ÷ 4 = 1200 ml (1 l 200 ml).",
+            "explanationEn": "4800 ÷ 4 = 1200 ml (1 l 200 ml).",
+            "learningOutcome": "Divide liquid quantities"
+        },
+        {
+            "key": "g7-ch20-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "7 l 500 ml කිරි, 250 ml කෝප්පවලට වත් කළ විට කෝප්ප කීයක් පිරවිය හැකිද?",
+            "promptEn": "How many 250 ml cups can be filled from 7 l 500 ml of milk?",
+            "answer": "30",
+            "explanation": "7500 ÷ 250 = 30.",
+            "explanationEn": "7500 ÷ 250 = 30.",
+            "learningOutcome": "Divide liquid quantities"
+        },
+        {
+            "key": "g7-ch20-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "පවුලක් දිනකට ජලය 1 l 750 ml බැගින් බොයි. සතියකට බොන ජල ප්‍රමාණය මිලිලීටරවලින් කීයද?",
+            "promptEn": "A family drinks 1 l 750 ml of water a day. How many millilitres do they drink in a week?",
+            "answer": "12250",
+            "explanation": "1750 × 7 = 12 250 ml (12 l 250 ml).",
+            "explanationEn": "1750 × 7 = 12 250 ml (12 l 250 ml).",
+            "learningOutcome": "Multiply liquid quantities"
+        },
+        {
+            "key": "g7-ch20-q08",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "500 ml බෝතල් 9 ක ඇති මුළු ජූස් ප්‍රමාණය කීයද?",
+            "promptEn": "How much juice is in 9 bottles of 500 ml each?",
+            "options": [
+                "4 l 500 ml",
+                "45 l",
+                "4 l 50 ml",
+                "5 l"
+            ],
+            "optionsEn": [
+                "4 l 500 ml",
+                "45 l",
+                "4 l 50 ml",
+                "5 l"
+            ],
+            "correct": 0,
+            "explanation": "500 × 9 = 4500 ml = 4 l 500 ml.",
+            "explanationEn": "500 × 9 = 4500 ml = 4 l 500 ml.",
+            "learningOutcome": "Multiply liquid quantities"
+        },
+        {
+            "key": "g7-ch20-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 l පැණි, 750 ml බෝතලවලට පිරවූ විට බෝතල් කීයක් අවශ්‍යද?",
+            "promptEn": "6 l of honey is put into 750 ml bottles. How many bottles are needed?",
+            "options": [
+                "8",
+                "6",
+                "9",
+                "12"
+            ],
+            "optionsEn": [
+                "8",
+                "6",
+                "9",
+                "12"
+            ],
+            "correct": 0,
+            "explanation": "6000 ÷ 750 = 8.",
+            "explanationEn": "6000 ÷ 750 = 8.",
+            "learningOutcome": "Divide liquid quantities"
+        },
+        {
+            "key": "g7-ch20-q10",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "200 ml × 5 = 1 l වේ.",
+            "promptEn": "200 ml × 5 = 1 l.",
+            "correct": 0,
+            "explanation": "200 × 5 = 1000 ml = 1 l.",
+            "explanationEn": "200 × 5 = 1000 ml = 1 l.",
+            "learningOutcome": "Multiply liquid quantities"
+        },
+        {
+            "key": "g7-ch20-q11",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "2 l ÷ 4 = 50 ml වේ.",
+            "promptEn": "2 l ÷ 4 = 50 ml.",
+            "correct": 1,
+            "explanation": "2000 ml ÷ 4 = 500 ml.",
+            "explanationEn": "2000 ml ÷ 4 = 500 ml.",
+            "learningOutcome": "Divide liquid quantities"
+        },
+        {
+            "key": "g7-ch20-q12",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ඖෂධ බෝතලයක 120 ml ඇත. දිනකට 5 ml හැඳි 3 ක් බැගින් බොන්නේ නම් බෝතලය දින කීයකට ප්‍රමාණවත්ද?",
+            "promptEn": "A medicine bottle holds 120 ml. If 3 spoons of 5 ml are taken each day, how many days will it last?",
+            "answer": "8",
+            "explanation": "දිනකට 15 ml. 120 ÷ 15 = 8.",
+            "explanationEn": "15 ml a day, and 120 ÷ 15 = 8.",
+            "learningOutcome": "Divide liquid quantities"
+        },
+        {
+            "key": "g7-ch20-q13",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "1 l 200 ml × 6 කීයද?",
+            "promptEn": "What is 1 l 200 ml × 6?",
+            "options": [
+                "7 l 200 ml",
+                "6 l 1200 ml",
+                "7 l 20 ml",
+                "72 l"
+            ],
+            "optionsEn": [
+                "7 l 200 ml",
+                "6 l 1200 ml",
+                "7 l 20 ml",
+                "72 l"
+            ],
+            "correct": 0,
+            "explanation": "1200 × 6 = 7200 ml = 7 l 200 ml.",
+            "explanationEn": "1200 × 6 = 7200 ml = 7 l 200 ml.",
+            "learningOutcome": "Multiply liquid quantities"
+        },
+        {
+            "key": "g7-ch20-q14",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ලීටර 20 ක ටැංකියකින් 2 l 500 ml බැගින් බාල්දි කීයක් පිරවිය හැකිද?",
+            "promptEn": "How many buckets of 2 l 500 ml can be filled from a 20 l tank?",
+            "answer": "8",
+            "explanation": "20 000 ÷ 2500 = 8.",
+            "explanationEn": "20 000 ÷ 2500 = 8.",
+            "learningOutcome": "Divide liquid quantities"
+        },
+        {
+            "key": "g7-ch20-q15",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "3 l 600 ml ÷ 3 = 1 l 200 ml වේ.",
+            "promptEn": "3 l 600 ml ÷ 3 = 1 l 200 ml.",
+            "correct": 0,
+            "explanation": "3600 ÷ 3 = 1200 ml = 1 l 200 ml.",
+            "explanationEn": "3600 ÷ 3 = 1200 ml = 1 l 200 ml.",
+            "learningOutcome": "Divide liquid quantities"
+        },
+        {
+            "key": "g7-ch20-g001",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 cm × 2 cm × 2 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 9 × 2 × 2 cm cuboid",
+            "options": [
+                "37 cm³",
+                "36 cm³",
+                "34 cm³",
+                "46 cm³"
+            ],
+            "optionsEn": [
+                "37 cm³",
+                "36 cm³",
+                "34 cm³",
+                "46 cm³"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 36 cm³",
+            "explanationEn": "Correct answer: 36 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g7-ch20-g002",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5000 cm³ = ? l",
+            "promptEn": "5000 cm³ = ? litres",
+            "options": [
+                "8",
+                "3",
+                "5",
+                "6"
+            ],
+            "optionsEn": [
+                "8",
+                "3",
+                "5",
+                "6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g7-ch20-g003",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 3 cm ඝනකයේ පරිමාව",
+            "promptEn": "Volume of a cube with side 3 cm",
+            "options": [
+                "27 cm³",
+                "25 cm³",
+                "28 cm³",
+                "37 cm³"
+            ],
+            "optionsEn": [
+                "27 cm³",
+                "25 cm³",
+                "28 cm³",
+                "37 cm³"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 27 cm³",
+            "explanationEn": "Correct answer: 27 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g7-ch20-g004",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3000 cm³ = ? l",
+            "promptEn": "3000 cm³ = ? litres",
+            "options": [
+                "3",
+                "4",
+                "1",
+                "6"
+            ],
+            "optionsEn": [
+                "3",
+                "4",
+                "1",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g7-ch20-g005",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 8 cm ඝනකයේ පරිමාව",
+            "promptEn": "Volume of a cube with side 8 cm",
+            "options": [
+                "513 cm³",
+                "512 cm³",
+                "522 cm³",
+                "510 cm³"
+            ],
+            "optionsEn": [
+                "513 cm³",
+                "512 cm³",
+                "522 cm³",
+                "510 cm³"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 512 cm³",
+            "explanationEn": "Correct answer: 512 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g7-ch20-g006",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 5 cm ඝනකයේ පරිමාව",
+            "promptEn": "Volume of a cube with side 5 cm",
+            "options": [
+                "125 cm³",
+                "126 cm³",
+                "123 cm³",
+                "135 cm³"
+            ],
+            "optionsEn": [
+                "125 cm³",
+                "126 cm³",
+                "123 cm³",
+                "135 cm³"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 125 cm³",
+            "explanationEn": "Correct answer: 125 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g7-ch20-g007",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 cm × 3 cm × 6 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 4 × 3 × 6 cm cuboid",
+            "options": [
+                "73 cm³",
+                "70 cm³",
+                "72 cm³",
+                "82 cm³"
+            ],
+            "optionsEn": [
+                "73 cm³",
+                "70 cm³",
+                "72 cm³",
+                "82 cm³"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 72 cm³",
+            "explanationEn": "Correct answer: 72 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g7-ch20-g008",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 6 cm ඝනකයේ පරිමාව",
+            "promptEn": "Volume of a cube with side 6 cm",
+            "options": [
+                "217 cm³",
+                "226 cm³",
+                "216 cm³",
+                "214 cm³"
+            ],
+            "optionsEn": [
+                "217 cm³",
+                "226 cm³",
+                "216 cm³",
+                "214 cm³"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 216 cm³",
+            "explanationEn": "Correct answer: 216 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g7-ch20-g009",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 cm × 4 cm × 2 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 9 × 4 × 2 cm cuboid",
+            "options": [
+                "73 cm³",
+                "72 cm³",
+                "82 cm³",
+                "70 cm³"
+            ],
+            "optionsEn": [
+                "73 cm³",
+                "72 cm³",
+                "82 cm³",
+                "70 cm³"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 72 cm³",
+            "explanationEn": "Correct answer: 72 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g7-ch20-g010",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 cm × 5 cm × 4 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 2 × 5 × 4 cm cuboid",
+            "options": [
+                "50 cm³",
+                "38 cm³",
+                "41 cm³",
+                "40 cm³"
+            ],
+            "optionsEn": [
+                "50 cm³",
+                "38 cm³",
+                "41 cm³",
+                "40 cm³"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 40 cm³",
+            "explanationEn": "Correct answer: 40 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g7-ch20-g011",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 4 cm ඝනකයේ පරිමාව",
+            "promptEn": "Volume of a cube with side 4 cm",
+            "options": [
+                "65 cm³",
+                "62 cm³",
+                "64 cm³",
+                "74 cm³"
+            ],
+            "optionsEn": [
+                "65 cm³",
+                "62 cm³",
+                "64 cm³",
+                "74 cm³"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 64 cm³",
+            "explanationEn": "Correct answer: 64 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g7-ch20-g012",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 cm × 4 cm × 5 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 2 × 4 × 5 cm cuboid",
+            "options": [
+                "38 cm³",
+                "41 cm³",
+                "50 cm³",
+                "40 cm³"
+            ],
+            "optionsEn": [
+                "38 cm³",
+                "41 cm³",
+                "50 cm³",
+                "40 cm³"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 40 cm³",
+            "explanationEn": "Correct answer: 40 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g7-ch20-g013",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 7 cm ඝනකයේ පරිමාව",
+            "promptEn": "Volume of a cube with side 7 cm",
+            "options": [
+                "341 cm³",
+                "343 cm³",
+                "344 cm³",
+                "353 cm³"
+            ],
+            "optionsEn": [
+                "341 cm³",
+                "343 cm³",
+                "344 cm³",
+                "353 cm³"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 343 cm³",
+            "explanationEn": "Correct answer: 343 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g7-ch20-g014",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 cm × 8 cm × 5 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 2 × 8 × 5 cm cuboid",
+            "options": [
+                "81 cm³",
+                "90 cm³",
+                "80 cm³",
+                "78 cm³"
+            ],
+            "optionsEn": [
+                "81 cm³",
+                "90 cm³",
+                "80 cm³",
+                "78 cm³"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 80 cm³",
+            "explanationEn": "Correct answer: 80 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g7-ch20-g015",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 cm × 8 cm × 3 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 7 × 8 × 3 cm cuboid",
+            "options": [
+                "178 cm³",
+                "168 cm³",
+                "169 cm³",
+                "166 cm³"
+            ],
+            "optionsEn": [
+                "178 cm³",
+                "168 cm³",
+                "169 cm³",
+                "166 cm³"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 168 cm³",
+            "explanationEn": "Correct answer: 168 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g7-ch20-g016",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10 cm × 5 cm × 5 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 10 × 5 × 5 cm cuboid",
+            "options": [
+                "251 cm³",
+                "250 cm³",
+                "260 cm³",
+                "248 cm³"
+            ],
+            "optionsEn": [
+                "251 cm³",
+                "250 cm³",
+                "260 cm³",
+                "248 cm³"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 250 cm³",
+            "explanationEn": "Correct answer: 250 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g7-ch20-g017",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6000 cm³ = ? l",
+            "promptEn": "6000 cm³ = ? litres",
+            "options": [
+                "7",
+                "4",
+                "9",
+                "6"
+            ],
+            "optionsEn": [
+                "7",
+                "4",
+                "9",
+                "6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g7-ch20-g018",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 cm × 2 cm × 3 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 9 × 2 × 3 cm cuboid",
+            "options": [
+                "52 cm³",
+                "55 cm³",
+                "64 cm³",
+                "54 cm³"
+            ],
+            "optionsEn": [
+                "52 cm³",
+                "55 cm³",
+                "64 cm³",
+                "54 cm³"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 54 cm³",
+            "explanationEn": "Correct answer: 54 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g7-ch20-g019",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 cm × 5 cm × 5 cm ඝනකාභයේ පරිමාව",
+            "promptEn": "Volume of a 3 × 5 × 5 cm cuboid",
+            "options": [
+                "73 cm³",
+                "75 cm³",
+                "76 cm³",
+                "85 cm³"
+            ],
+            "optionsEn": [
+                "73 cm³",
+                "75 cm³",
+                "76 cm³",
+                "85 cm³"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 75 cm³",
+            "explanationEn": "Correct answer: 75 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g7-ch20-g020",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාදය 2 cm ඝනකයේ පරිමාව",
+            "promptEn": "Volume of a cube with side 2 cm",
+            "options": [
+                "6 cm³",
+                "11 cm³",
+                "8 cm³",
+                "9 cm³"
+            ],
+            "optionsEn": [
+                "6 cm³",
+                "11 cm³",
+                "8 cm³",
+                "9 cm³"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8 cm³",
+            "explanationEn": "Correct answer: 8 cm³",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        },
+        {
+            "key": "g7-ch20-g021",
+            "generated": true,
+            "topic": "volume",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2000 cm³ = ? l",
+            "promptEn": "2000 cm³ = ? litres",
+            "options": [
+                "2",
+                "3",
+                "0",
+                "5"
+            ],
+            "optionsEn": [
+                "2",
+                "3",
+                "0",
+                "5"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Liquid Measurements: practice (volume)"
+        }
+    ]
 }

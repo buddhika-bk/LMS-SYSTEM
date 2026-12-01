@@ -1,241 +1,1366 @@
 {
- "number": 18,
- "part": 1,
- "title": "කුලක",
- "titleEn": "Sets",
- "outcomes": [
-  "කුලක විස්තර කිරීමේ ක්‍රම හඳුනා ගැනීම",
-  "වෙන් රූප සටහනක කුලක දෙකක ප්‍රදේශ හඳුනා ගැනීම හා අවයව ගණන සම්බන්ධ සූත්‍රය භාවිතයෙන් ගැටලු විසඳීම"
- ],
- "outcomesEn": [
-  "Identify methods of describing sets",
-  "Identify regions in a Venn diagram of two sets and solve problems using the formula for their numbers of elements"
- ],
- "questions": [
-  {
-   "key": "g10-ch18-q01",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "n(A) = 15, n(B) = 12 හා n(A ∩ B) = 5 නම් n(A ∪ B) කීයද?",
-   "promptEn": "n(A) = 15, n(B) = 12 and n(A ∩ B) = 5. Find n(A ∪ B).",
-   "answer": "22",
-   "explanation": "15 + 12 − 5 = 22.",
-   "explanationEn": "15 + 12 − 5 = 22.",
-   "learningOutcome": "Use the formula n(A ∪ B) = n(A) + n(B) − n(A ∩ B)"
-  },
-  {
-   "key": "g10-ch18-q02",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "n(A ∪ B) = 30, n(A) = 18 හා n(B) = 20 නම් n(A ∩ B) කීයද?",
-   "promptEn": "n(A ∪ B) = 30, n(A) = 18 and n(B) = 20. Find n(A ∩ B).",
-   "answer": "8",
-   "explanation": "18 + 20 − 30 = 8.",
-   "explanationEn": "18 + 20 − 30 = 8.",
-   "learningOutcome": "Use the formula for two sets"
-  },
-  {
-   "key": "g10-ch18-q03",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ළමයින් 40 දෙනෙකුගෙන් 25 ක් ගණිතයට ද 20 ක් විද්‍යාවට ද කැමති අතර 10 ක් දෙකටම කැමතිය. ගණිතයට පමණක් කැමති ළමයින් කී දෙනෙක්ද?",
-   "promptEn": "Of 40 children, 25 like maths, 20 like science and 10 like both. How many like only maths?",
-   "answer": "15",
-   "explanation": "25 − 10 = 15.",
-   "explanationEn": "25 − 10 = 15.",
-   "learningOutcome": "Identify regions in a Venn diagram"
-  },
-  {
-   "key": "g10-ch18-q04",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ළමයින් 40 දෙනෙකුගෙන් 25 ක් ගණිතයට ද 20 ක් විද්‍යාවට ද කැමති අතර 10 ක් දෙකටම කැමතිය. කිසිවකට කැමති නැති ළමයින් කී දෙනෙක්ද?",
-   "promptEn": "Of 40 children, 25 like maths, 20 like science and 10 like both. How many like neither?",
-   "answer": "5",
-   "explanation": "40 − (25 + 20 − 10) = 5.",
-   "explanationEn": "40 − (25 + 20 − 10) = 5.",
-   "learningOutcome": "Solve problems using Venn diagrams"
-  },
-  {
-   "key": "g10-ch18-q05",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ξ = 50, n(A) = 30, n(B) = 25, n(A ∩ B) = 12 නම් n((A ∪ B)') කීයද?",
-   "promptEn": "n(ξ) = 50, n(A) = 30, n(B) = 25 and n(A ∩ B) = 12. Find n((A ∪ B)').",
-   "answer": "7",
-   "explanation": "n(A ∪ B) = 43. 50 − 43 = 7.",
-   "explanationEn": "n(A ∪ B) = 43, so 50 − 43 = 7.",
-   "learningOutcome": "Solve problems using Venn diagrams"
-  },
-  {
-   "key": "g10-ch18-q06",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "A ∩ B' යන්නෙන් වෙන් රූප සටහනේ දැක්වෙන ප්‍රදේශය කුමක්ද?",
-   "promptEn": "Which Venn diagram region is A ∩ B'?",
-   "options": [
-    "A හි පමණක් ඇති අවයව",
-    "B හි පමණක් ඇති අවයව",
-    "A හා B දෙකටම පොදු අවයව",
-    "A හෝ B හි නැති අවයව"
-   ],
-   "optionsEn": [
-    "Elements in A only",
-    "Elements in B only",
-    "Elements in both A and B",
-    "Elements in neither"
-   ],
-   "correct": 0,
-   "explanation": "A හි ඇති නමුත් B හි නැති අවයව.",
-   "explanationEn": "Elements in A but not in B.",
-   "learningOutcome": "Identify regions in a Venn diagram"
-  },
-  {
-   "key": "g10-ch18-q07",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "(A ∪ B)' යන්නෙන් දැක්වෙන ප්‍රදේශය කුමක්ද?",
-   "promptEn": "Which region does (A ∪ B)' show?",
-   "options": [
-    "A හෝ B හි නැති අවයව",
-    "A හා B දෙකටම පොදු අවයව",
-    "A හි පමණක් ඇති අවයව",
-    "සියලු අවයව"
-   ],
-   "optionsEn": [
-    "Elements in neither A nor B",
-    "Elements in both",
-    "Elements in A only",
-    "All elements"
-   ],
-   "correct": 0,
-   "explanation": "මේලයේ අනුපූරකය = කිසිදු කුලකයක නැති අවයව.",
-   "explanationEn": "The complement of the union is the elements in neither set.",
-   "learningOutcome": "Identify regions in a Venn diagram"
-  },
-  {
-   "key": "g10-ch18-q08",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "{x : x යනු 10 ට අඩු ඔත්තේ ධන පූර්ණ සංඛ්‍යාවක්} කුලකය අවයව ලැයිස්තුවකින් ලියූ විට කුමක්ද?",
-   "promptEn": "Write {x : x is an odd positive whole number less than 10} by listing.",
-   "options": [
-    "{1, 3, 5, 7, 9}",
-    "{3, 5, 7, 9}",
-    "{1, 3, 5, 7}",
-    "{2, 4, 6, 8}"
-   ],
-   "optionsEn": [
-    "{1, 3, 5, 7, 9}",
-    "{3, 5, 7, 9}",
-    "{1, 3, 5, 7}",
-    "{2, 4, 6, 8}"
-   ],
-   "correct": 0,
-   "explanation": "10 ට අඩු ඔත්තේ ධන පූර්ණ සංඛ්‍යා.",
-   "explanationEn": "The odd positive whole numbers below 10.",
-   "learningOutcome": "Identify methods of describing sets"
-  },
-  {
-   "key": "g10-ch18-q09",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) වේ.",
-   "promptEn": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
-   "correct": 0,
-   "explanation": "ඡේදනය දෙවරක් ගණන් කිරීම වැළැක්වීමට අඩු කරයි.",
-   "explanationEn": "The intersection is subtracted so it is not counted twice.",
-   "learningOutcome": "Use the formula for two sets"
-  },
-  {
-   "key": "g10-ch18-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "A හා B වියුක්ත කුලක නම් n(A ∩ B) = n(A) වේ.",
-   "promptEn": "If A and B are disjoint, then n(A ∩ B) = n(A).",
-   "correct": 1,
-   "explanation": "වියුක්ත කුලකවල n(A ∩ B) = 0.",
-   "explanationEn": "For disjoint sets n(A ∩ B) = 0.",
-   "learningOutcome": "Identify regions in a Venn diagram"
-  },
-  {
-   "key": "g10-ch18-q11",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "n(A) = 12, n(B) = 9 නම් n(A ∪ B) ට ගත හැකි අවම අගය කීයද?",
-   "promptEn": "If n(A) = 12 and n(B) = 9, what is the least possible value of n(A ∪ B)?",
-   "options": [
-    "12",
-    "21",
-    "9",
-    "3"
-   ],
-   "optionsEn": [
-    "12",
-    "21",
-    "9",
-    "3"
-   ],
-   "correct": 0,
-   "explanation": "B ⊂ A වූ විට n(A ∪ B) = 12 වේ.",
-   "explanationEn": "When B ⊂ A, n(A ∪ B) = 12.",
-   "learningOutcome": "Use the formula for two sets"
-  },
-  {
-   "key": "g10-ch18-q12",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "n(A) = 20 හා n(A ∩ B) = 8 නම් n(A ∩ B') කීයද?",
-   "promptEn": "n(A) = 20 and n(A ∩ B) = 8. Find n(A ∩ B').",
-   "answer": "12",
-   "explanation": "A හි පමණක් = 20 − 8 = 12.",
-   "explanationEn": "A only = 20 − 8 = 12.",
-   "learningOutcome": "Identify regions in a Venn diagram"
-  },
-  {
-   "key": "g10-ch18-q13",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "n(A ∪ B) = n(A) + n(B) වන්නේ A හා B වියුක්ත වන විට පමණි.",
-   "promptEn": "n(A ∪ B) = n(A) + n(B) only when A and B are disjoint.",
-   "correct": 0,
-   "explanation": "එවිට n(A ∩ B) = 0.",
-   "explanationEn": "Then n(A ∩ B) = 0.",
-   "learningOutcome": "Use the formula for two sets"
-  },
-  {
-   "key": "g10-ch18-q14",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "n(ξ) = 60, n(A') = 25 නම් n(A) කීයද?",
-   "promptEn": "n(ξ) = 60 and n(A') = 25. Find n(A).",
-   "answer": "35",
-   "explanation": "60 − 25 = 35.",
-   "explanationEn": "60 − 25 = 35.",
-   "learningOutcome": "Identify regions in a Venn diagram"
-  },
-  {
-   "key": "g10-ch18-q15",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "කුලකයක් විස්තර කිරීමේ ක්‍රමයක් නොවන්නේ කුමක්ද?",
-   "promptEn": "Which is NOT a way of describing a set?",
-   "options": [
-    "වට ප්‍රස්තාරයක් ඇඳීම",
-    "අවයව ලැයිස්තුගත කිරීම",
-    "පොදු ලක්ෂණයක් ප්‍රකාශ කිරීම",
-    "වෙන් රූප සටහනකින් දැක්වීම"
-   ],
-   "optionsEn": [
-    "Drawing a pie chart",
-    "Listing the elements",
-    "Stating a common property",
-    "Showing a Venn diagram"
-   ],
-   "correct": 0,
-   "explanation": "වට ප්‍රස්තාර දත්ත නිරූපණයට භාවිත කරයි.",
-   "explanationEn": "Pie charts are for representing data, not describing sets.",
-   "learningOutcome": "Identify methods of describing sets"
-  }
- ]
+    "number": 18,
+    "part": 1,
+    "title": "කුලක",
+    "titleEn": "Sets",
+    "outcomes": [
+        "කුලක විස්තර කිරීමේ ක්‍රම හඳුනා ගැනීම",
+        "වෙන් රූප සටහනක කුලක දෙකක ප්‍රදේශ හඳුනා ගැනීම හා අවයව ගණන සම්බන්ධ සූත්‍රය භාවිතයෙන් ගැටලු විසඳීම"
+    ],
+    "outcomesEn": [
+        "Identify methods of describing sets",
+        "Identify regions in a Venn diagram of two sets and solve problems using the formula for their numbers of elements"
+    ],
+    "questions": [
+        {
+            "key": "g10-ch18-q01",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "n(A) = 15, n(B) = 12 හා n(A ∩ B) = 5 නම් n(A ∪ B) කීයද?",
+            "promptEn": "n(A) = 15, n(B) = 12 and n(A ∩ B) = 5. Find n(A ∪ B).",
+            "answer": "22",
+            "explanation": "15 + 12 − 5 = 22.",
+            "explanationEn": "15 + 12 − 5 = 22.",
+            "learningOutcome": "Use the formula n(A ∪ B) = n(A) + n(B) − n(A ∩ B)"
+        },
+        {
+            "key": "g10-ch18-q02",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "n(A ∪ B) = 30, n(A) = 18 හා n(B) = 20 නම් n(A ∩ B) කීයද?",
+            "promptEn": "n(A ∪ B) = 30, n(A) = 18 and n(B) = 20. Find n(A ∩ B).",
+            "answer": "8",
+            "explanation": "18 + 20 − 30 = 8.",
+            "explanationEn": "18 + 20 − 30 = 8.",
+            "learningOutcome": "Use the formula for two sets"
+        },
+        {
+            "key": "g10-ch18-q03",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ළමයින් 40 දෙනෙකුගෙන් 25 ක් ගණිතයට ද 20 ක් විද්‍යාවට ද කැමති අතර 10 ක් දෙකටම කැමතිය. ගණිතයට පමණක් කැමති ළමයින් කී දෙනෙක්ද?",
+            "promptEn": "Of 40 children, 25 like maths, 20 like science and 10 like both. How many like only maths?",
+            "answer": "15",
+            "explanation": "25 − 10 = 15.",
+            "explanationEn": "25 − 10 = 15.",
+            "learningOutcome": "Identify regions in a Venn diagram"
+        },
+        {
+            "key": "g10-ch18-q04",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ළමයින් 40 දෙනෙකුගෙන් 25 ක් ගණිතයට ද 20 ක් විද්‍යාවට ද කැමති අතර 10 ක් දෙකටම කැමතිය. කිසිවකට කැමති නැති ළමයින් කී දෙනෙක්ද?",
+            "promptEn": "Of 40 children, 25 like maths, 20 like science and 10 like both. How many like neither?",
+            "answer": "5",
+            "explanation": "40 − (25 + 20 − 10) = 5.",
+            "explanationEn": "40 − (25 + 20 − 10) = 5.",
+            "learningOutcome": "Solve problems using Venn diagrams"
+        },
+        {
+            "key": "g10-ch18-q05",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ξ = 50, n(A) = 30, n(B) = 25, n(A ∩ B) = 12 නම් n((A ∪ B)') කීයද?",
+            "promptEn": "n(ξ) = 50, n(A) = 30, n(B) = 25 and n(A ∩ B) = 12. Find n((A ∪ B)').",
+            "answer": "7",
+            "explanation": "n(A ∪ B) = 43. 50 − 43 = 7.",
+            "explanationEn": "n(A ∪ B) = 43, so 50 − 43 = 7.",
+            "learningOutcome": "Solve problems using Venn diagrams"
+        },
+        {
+            "key": "g10-ch18-q06",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "A ∩ B' යන්නෙන් වෙන් රූප සටහනේ දැක්වෙන ප්‍රදේශය කුමක්ද?",
+            "promptEn": "Which Venn diagram region is A ∩ B'?",
+            "options": [
+                "A හි පමණක් ඇති අවයව",
+                "B හි පමණක් ඇති අවයව",
+                "A හා B දෙකටම පොදු අවයව",
+                "A හෝ B හි නැති අවයව"
+            ],
+            "optionsEn": [
+                "Elements in A only",
+                "Elements in B only",
+                "Elements in both A and B",
+                "Elements in neither"
+            ],
+            "correct": 0,
+            "explanation": "A හි ඇති නමුත් B හි නැති අවයව.",
+            "explanationEn": "Elements in A but not in B.",
+            "learningOutcome": "Identify regions in a Venn diagram"
+        },
+        {
+            "key": "g10-ch18-q07",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "(A ∪ B)' යන්නෙන් දැක්වෙන ප්‍රදේශය කුමක්ද?",
+            "promptEn": "Which region does (A ∪ B)' show?",
+            "options": [
+                "A හෝ B හි නැති අවයව",
+                "A හා B දෙකටම පොදු අවයව",
+                "A හි පමණක් ඇති අවයව",
+                "සියලු අවයව"
+            ],
+            "optionsEn": [
+                "Elements in neither A nor B",
+                "Elements in both",
+                "Elements in A only",
+                "All elements"
+            ],
+            "correct": 0,
+            "explanation": "මේලයේ අනුපූරකය = කිසිදු කුලකයක නැති අවයව.",
+            "explanationEn": "The complement of the union is the elements in neither set.",
+            "learningOutcome": "Identify regions in a Venn diagram"
+        },
+        {
+            "key": "g10-ch18-q08",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "{x : x යනු 10 ට අඩු ඔත්තේ ධන පූර්ණ සංඛ්‍යාවක්} කුලකය අවයව ලැයිස්තුවකින් ලියූ විට කුමක්ද?",
+            "promptEn": "Write {x : x is an odd positive whole number less than 10} by listing.",
+            "options": [
+                "{1, 3, 5, 7, 9}",
+                "{3, 5, 7, 9}",
+                "{1, 3, 5, 7}",
+                "{2, 4, 6, 8}"
+            ],
+            "optionsEn": [
+                "{1, 3, 5, 7, 9}",
+                "{3, 5, 7, 9}",
+                "{1, 3, 5, 7}",
+                "{2, 4, 6, 8}"
+            ],
+            "correct": 0,
+            "explanation": "10 ට අඩු ඔත්තේ ධන පූර්ණ සංඛ්‍යා.",
+            "explanationEn": "The odd positive whole numbers below 10.",
+            "learningOutcome": "Identify methods of describing sets"
+        },
+        {
+            "key": "g10-ch18-q09",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) වේ.",
+            "promptEn": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+            "correct": 0,
+            "explanation": "ඡේදනය දෙවරක් ගණන් කිරීම වැළැක්වීමට අඩු කරයි.",
+            "explanationEn": "The intersection is subtracted so it is not counted twice.",
+            "learningOutcome": "Use the formula for two sets"
+        },
+        {
+            "key": "g10-ch18-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "A හා B වියුක්ත කුලක නම් n(A ∩ B) = n(A) වේ.",
+            "promptEn": "If A and B are disjoint, then n(A ∩ B) = n(A).",
+            "correct": 1,
+            "explanation": "වියුක්ත කුලකවල n(A ∩ B) = 0.",
+            "explanationEn": "For disjoint sets n(A ∩ B) = 0.",
+            "learningOutcome": "Identify regions in a Venn diagram"
+        },
+        {
+            "key": "g10-ch18-q11",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "n(A) = 12, n(B) = 9 නම් n(A ∪ B) ට ගත හැකි අවම අගය කීයද?",
+            "promptEn": "If n(A) = 12 and n(B) = 9, what is the least possible value of n(A ∪ B)?",
+            "options": [
+                "12",
+                "21",
+                "9",
+                "3"
+            ],
+            "optionsEn": [
+                "12",
+                "21",
+                "9",
+                "3"
+            ],
+            "correct": 0,
+            "explanation": "B ⊂ A වූ විට n(A ∪ B) = 12 වේ.",
+            "explanationEn": "When B ⊂ A, n(A ∪ B) = 12.",
+            "learningOutcome": "Use the formula for two sets"
+        },
+        {
+            "key": "g10-ch18-q12",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "n(A) = 20 හා n(A ∩ B) = 8 නම් n(A ∩ B') කීයද?",
+            "promptEn": "n(A) = 20 and n(A ∩ B) = 8. Find n(A ∩ B').",
+            "answer": "12",
+            "explanation": "A හි පමණක් = 20 − 8 = 12.",
+            "explanationEn": "A only = 20 − 8 = 12.",
+            "learningOutcome": "Identify regions in a Venn diagram"
+        },
+        {
+            "key": "g10-ch18-q13",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "n(A ∪ B) = n(A) + n(B) වන්නේ A හා B වියුක්ත වන විට පමණි.",
+            "promptEn": "n(A ∪ B) = n(A) + n(B) only when A and B are disjoint.",
+            "correct": 0,
+            "explanation": "එවිට n(A ∩ B) = 0.",
+            "explanationEn": "Then n(A ∩ B) = 0.",
+            "learningOutcome": "Use the formula for two sets"
+        },
+        {
+            "key": "g10-ch18-q14",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "n(ξ) = 60, n(A') = 25 නම් n(A) කීයද?",
+            "promptEn": "n(ξ) = 60 and n(A') = 25. Find n(A).",
+            "answer": "35",
+            "explanation": "60 − 25 = 35.",
+            "explanationEn": "60 − 25 = 35.",
+            "learningOutcome": "Identify regions in a Venn diagram"
+        },
+        {
+            "key": "g10-ch18-q15",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "කුලකයක් විස්තර කිරීමේ ක්‍රමයක් නොවන්නේ කුමක්ද?",
+            "promptEn": "Which is NOT a way of describing a set?",
+            "options": [
+                "වට ප්‍රස්තාරයක් ඇඳීම",
+                "අවයව ලැයිස්තුගත කිරීම",
+                "පොදු ලක්ෂණයක් ප්‍රකාශ කිරීම",
+                "වෙන් රූප සටහනකින් දැක්වීම"
+            ],
+            "optionsEn": [
+                "Drawing a pie chart",
+                "Listing the elements",
+                "Stating a common property",
+                "Showing a Venn diagram"
+            ],
+            "correct": 0,
+            "explanation": "වට ප්‍රස්තාර දත්ත නිරූපණයට භාවිත කරයි.",
+            "explanationEn": "Pie charts are for representing data, not describing sets.",
+            "learningOutcome": "Identify methods of describing sets"
+        },
+        {
+            "key": "g10-ch18-g001",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "{2, 4, 6} ∩ {4, 6, 8}",
+            "promptEn": "{2, 4, 6} ∩ {4, 6, 8}",
+            "options": [
+                "{4, 6}",
+                "{2, 8}",
+                "{2, 4, 6, 8}",
+                "{6}"
+            ],
+            "optionsEn": [
+                "{4, 6}",
+                "{2, 8}",
+                "{2, 4, 6, 8}",
+                "{6}"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: {4, 6}",
+            "explanationEn": "Correct answer: {4, 6}",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g002",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 14, n(B) = 6, n(A∩B) = 1. n(A∪B)?",
+            "promptEn": "n(A) = 14, n(B) = 6, n(A∩B) = 1. n(A∪B)?",
+            "options": [
+                "22",
+                "20",
+                "19",
+                "17"
+            ],
+            "optionsEn": [
+                "22",
+                "20",
+                "19",
+                "17"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 19",
+            "explanationEn": "Correct answer: 19",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g003",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 13, n(B) = 10, n(A∩B) = 3. n(A∪B)?",
+            "promptEn": "n(A) = 13, n(B) = 10, n(A∩B) = 3. n(A∪B)?",
+            "options": [
+                "21",
+                "20",
+                "18",
+                "30"
+            ],
+            "optionsEn": [
+                "21",
+                "20",
+                "18",
+                "30"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 20",
+            "explanationEn": "Correct answer: 20",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g004",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 7, n(B) = 11, n(A∩B) = 2. n(A∪B)?",
+            "promptEn": "n(A) = 7, n(B) = 11, n(A∩B) = 2. n(A∪B)?",
+            "options": [
+                "17",
+                "14",
+                "16",
+                "19"
+            ],
+            "optionsEn": [
+                "17",
+                "14",
+                "16",
+                "19"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 16",
+            "explanationEn": "Correct answer: 16",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g005",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "A = {1, 2, 3, 9}. n(A)?",
+            "promptEn": "A = {1, 2, 3, 6}. n(A)?",
+            "options": [
+                "2",
+                "7",
+                "5",
+                "4"
+            ],
+            "optionsEn": [
+                "2",
+                "7",
+                "5",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g006",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "A = {1, 2, 3, 7}. n(A)?",
+            "promptEn": "A = {1, 2, 3, 8}. n(A)?",
+            "options": [
+                "7",
+                "2",
+                "5",
+                "4"
+            ],
+            "optionsEn": [
+                "7",
+                "2",
+                "5",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g007",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "A = {1, 2, 3, 4}. n(A)?",
+            "promptEn": "A = {1, 2, 3, 5}. n(A)?",
+            "options": [
+                "4",
+                "7",
+                "5",
+                "2"
+            ],
+            "optionsEn": [
+                "4",
+                "7",
+                "5",
+                "2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g008",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 14, n(B) = 6, n(A∩B) = 2. n(A∪B)?",
+            "promptEn": "n(A) = 14, n(B) = 6, n(A∩B) = 2. n(A∪B)?",
+            "options": [
+                "16",
+                "18",
+                "19",
+                "21"
+            ],
+            "optionsEn": [
+                "16",
+                "18",
+                "19",
+                "21"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 18",
+            "explanationEn": "Correct answer: 18",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g009",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "A = {1, 2, 3, 9}. n(A)?",
+            "promptEn": "A = {1, 2, 3, 9}. n(A)?",
+            "options": [
+                "2",
+                "7",
+                "4",
+                "5"
+            ],
+            "optionsEn": [
+                "2",
+                "7",
+                "4",
+                "5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g010",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "A = {1, 2, 3, 5}. n(A)?",
+            "promptEn": "A = {1, 2, 3, 7}. n(A)?",
+            "options": [
+                "7",
+                "5",
+                "4",
+                "2"
+            ],
+            "optionsEn": [
+                "7",
+                "5",
+                "4",
+                "2"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g011",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 6, n(B) = 12, n(A∩B) = 3. n(A∪B)?",
+            "promptEn": "n(A) = 6, n(B) = 12, n(A∩B) = 3. n(A∪B)?",
+            "options": [
+                "13",
+                "18",
+                "15",
+                "16"
+            ],
+            "optionsEn": [
+                "13",
+                "18",
+                "15",
+                "16"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 15",
+            "explanationEn": "Correct answer: 15",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g012",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 14, n(B) = 11, n(A∩B) = 9. n(A∪B)?",
+            "promptEn": "n(A) = 14, n(B) = 11, n(A∩B) = 9. n(A∪B)?",
+            "options": [
+                "19",
+                "17",
+                "16",
+                "14"
+            ],
+            "optionsEn": [
+                "19",
+                "17",
+                "16",
+                "14"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 16",
+            "explanationEn": "Correct answer: 16",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g013",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 7, n(B) = 5, n(A∩B) = 3. n(A∪B)?",
+            "promptEn": "n(A) = 7, n(B) = 5, n(A∩B) = 3. n(A∪B)?",
+            "options": [
+                "9",
+                "12",
+                "10",
+                "7"
+            ],
+            "optionsEn": [
+                "9",
+                "12",
+                "10",
+                "7"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g014",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 15, n(B) = 5, n(A∩B) = 1. n(A∪B)?",
+            "promptEn": "n(A) = 15, n(B) = 5, n(A∩B) = 1. n(A∪B)?",
+            "options": [
+                "20",
+                "17",
+                "19",
+                "22"
+            ],
+            "optionsEn": [
+                "20",
+                "17",
+                "19",
+                "22"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 19",
+            "explanationEn": "Correct answer: 19",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g015",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 8, n(B) = 8, n(A∩B) = 5. n(A∪B)?",
+            "promptEn": "n(A) = 8, n(B) = 8, n(A∩B) = 5. n(A∪B)?",
+            "options": [
+                "12",
+                "11",
+                "9",
+                "14"
+            ],
+            "optionsEn": [
+                "12",
+                "11",
+                "9",
+                "14"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 11",
+            "explanationEn": "Correct answer: 11",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g016",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 15, n(B) = 13, n(A∩B) = 6. n(A∪B)?",
+            "promptEn": "n(A) = 15, n(B) = 13, n(A∩B) = 6. n(A∪B)?",
+            "options": [
+                "32",
+                "20",
+                "23",
+                "22"
+            ],
+            "optionsEn": [
+                "32",
+                "20",
+                "23",
+                "22"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 22",
+            "explanationEn": "Correct answer: 22",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g017",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 10, n(B) = 8, n(A∩B) = 4. n(A∪B)?",
+            "promptEn": "n(A) = 10, n(B) = 8, n(A∩B) = 4. n(A∪B)?",
+            "options": [
+                "14",
+                "15",
+                "17",
+                "12"
+            ],
+            "optionsEn": [
+                "14",
+                "15",
+                "17",
+                "12"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 14",
+            "explanationEn": "Correct answer: 14",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g018",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 10, n(B) = 6, n(A∩B) = 4. n(A∪B)?",
+            "promptEn": "n(A) = 10, n(B) = 6, n(A∩B) = 4. n(A∪B)?",
+            "options": [
+                "12",
+                "10",
+                "13",
+                "15"
+            ],
+            "optionsEn": [
+                "12",
+                "10",
+                "13",
+                "15"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g019",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 6, n(B) = 11, n(A∩B) = 4. n(A∪B)?",
+            "promptEn": "n(A) = 6, n(B) = 11, n(A∩B) = 4. n(A∪B)?",
+            "options": [
+                "13",
+                "14",
+                "16",
+                "11"
+            ],
+            "optionsEn": [
+                "13",
+                "14",
+                "16",
+                "11"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 13",
+            "explanationEn": "Correct answer: 13",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g020",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 5, n(B) = 12, n(A∩B) = 3. n(A∪B)?",
+            "promptEn": "n(A) = 5, n(B) = 12, n(A∩B) = 3. n(A∪B)?",
+            "options": [
+                "17",
+                "14",
+                "15",
+                "12"
+            ],
+            "optionsEn": [
+                "17",
+                "14",
+                "15",
+                "12"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 14",
+            "explanationEn": "Correct answer: 14",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g021",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 14, n(B) = 12, n(A∩B) = 4. n(A∪B)?",
+            "promptEn": "n(A) = 14, n(B) = 12, n(A∩B) = 4. n(A∪B)?",
+            "options": [
+                "20",
+                "22",
+                "32",
+                "23"
+            ],
+            "optionsEn": [
+                "20",
+                "22",
+                "32",
+                "23"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 22",
+            "explanationEn": "Correct answer: 22",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g022",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "A = {1, 2, 3, 7}. n(A)?",
+            "promptEn": "A = {1, 2, 3, 4}. n(A)?",
+            "options": [
+                "4",
+                "5",
+                "2",
+                "7"
+            ],
+            "optionsEn": [
+                "4",
+                "5",
+                "2",
+                "7"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g023",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 7, n(B) = 9, n(A∩B) = 1. n(A∪B)?",
+            "promptEn": "n(A) = 7, n(B) = 9, n(A∩B) = 1. n(A∪B)?",
+            "options": [
+                "18",
+                "15",
+                "13",
+                "16"
+            ],
+            "optionsEn": [
+                "18",
+                "15",
+                "13",
+                "16"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 15",
+            "explanationEn": "Correct answer: 15",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g024",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 13, n(B) = 11, n(A∩B) = 2. n(A∪B)?",
+            "promptEn": "n(A) = 13, n(B) = 11, n(A∩B) = 2. n(A∪B)?",
+            "options": [
+                "23",
+                "32",
+                "22",
+                "20"
+            ],
+            "optionsEn": [
+                "23",
+                "32",
+                "22",
+                "20"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 22",
+            "explanationEn": "Correct answer: 22",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g025",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 15, n(B) = 7, n(A∩B) = 2. n(A∪B)?",
+            "promptEn": "n(A) = 15, n(B) = 7, n(A∩B) = 2. n(A∪B)?",
+            "options": [
+                "30",
+                "20",
+                "18",
+                "21"
+            ],
+            "optionsEn": [
+                "30",
+                "20",
+                "18",
+                "21"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 20",
+            "explanationEn": "Correct answer: 20",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g026",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 11, n(B) = 6, n(A∩B) = 3. n(A∪B)?",
+            "promptEn": "n(A) = 11, n(B) = 6, n(A∩B) = 3. n(A∪B)?",
+            "options": [
+                "14",
+                "15",
+                "17",
+                "12"
+            ],
+            "optionsEn": [
+                "14",
+                "15",
+                "17",
+                "12"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 14",
+            "explanationEn": "Correct answer: 14",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g027",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 10, n(B) = 8, n(A∩B) = 5. n(A∪B)?",
+            "promptEn": "n(A) = 10, n(B) = 8, n(A∩B) = 5. n(A∪B)?",
+            "options": [
+                "14",
+                "13",
+                "16",
+                "11"
+            ],
+            "optionsEn": [
+                "14",
+                "13",
+                "16",
+                "11"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 13",
+            "explanationEn": "Correct answer: 13",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g028",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 13, n(B) = 9, n(A∩B) = 3. n(A∪B)?",
+            "promptEn": "n(A) = 13, n(B) = 9, n(A∩B) = 3. n(A∪B)?",
+            "options": [
+                "17",
+                "20",
+                "22",
+                "19"
+            ],
+            "optionsEn": [
+                "17",
+                "20",
+                "22",
+                "19"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 19",
+            "explanationEn": "Correct answer: 19",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g029",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 9, n(B) = 5, n(A∩B) = 3. n(A∪B)?",
+            "promptEn": "n(A) = 9, n(B) = 5, n(A∩B) = 3. n(A∪B)?",
+            "options": [
+                "11",
+                "12",
+                "9",
+                "14"
+            ],
+            "optionsEn": [
+                "11",
+                "12",
+                "9",
+                "14"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 11",
+            "explanationEn": "Correct answer: 11",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g030",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 15, n(B) = 7, n(A∩B) = 6. n(A∪B)?",
+            "promptEn": "n(A) = 15, n(B) = 7, n(A∩B) = 6. n(A∪B)?",
+            "options": [
+                "17",
+                "19",
+                "14",
+                "16"
+            ],
+            "optionsEn": [
+                "17",
+                "19",
+                "14",
+                "16"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 16",
+            "explanationEn": "Correct answer: 16",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g031",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 5, n(B) = 5, n(A∩B) = 4. n(A∪B)?",
+            "promptEn": "n(A) = 5, n(B) = 5, n(A∩B) = 4. n(A∪B)?",
+            "options": [
+                "6",
+                "4",
+                "9",
+                "7"
+            ],
+            "optionsEn": [
+                "6",
+                "4",
+                "9",
+                "7"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g032",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 12, n(B) = 5, n(A∩B) = 1. n(A∪B)?",
+            "promptEn": "n(A) = 12, n(B) = 5, n(A∩B) = 1. n(A∪B)?",
+            "options": [
+                "17",
+                "19",
+                "14",
+                "16"
+            ],
+            "optionsEn": [
+                "17",
+                "19",
+                "14",
+                "16"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 16",
+            "explanationEn": "Correct answer: 16",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g033",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 10, n(B) = 13, n(A∩B) = 3. n(A∪B)?",
+            "promptEn": "n(A) = 10, n(B) = 13, n(A∩B) = 3. n(A∪B)?",
+            "options": [
+                "21",
+                "18",
+                "30",
+                "20"
+            ],
+            "optionsEn": [
+                "21",
+                "18",
+                "30",
+                "20"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 20",
+            "explanationEn": "Correct answer: 20",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g034",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 9, n(B) = 6, n(A∩B) = 2. n(A∪B)?",
+            "promptEn": "n(A) = 9, n(B) = 6, n(A∩B) = 2. n(A∪B)?",
+            "options": [
+                "16",
+                "11",
+                "14",
+                "13"
+            ],
+            "optionsEn": [
+                "16",
+                "11",
+                "14",
+                "13"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 13",
+            "explanationEn": "Correct answer: 13",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g035",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 12, n(B) = 14, n(A∩B) = 4. n(A∪B)?",
+            "promptEn": "n(A) = 12, n(B) = 14, n(A∩B) = 4. n(A∪B)?",
+            "options": [
+                "23",
+                "20",
+                "22",
+                "32"
+            ],
+            "optionsEn": [
+                "23",
+                "20",
+                "22",
+                "32"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 22",
+            "explanationEn": "Correct answer: 22",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g036",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 15, n(B) = 10, n(A∩B) = 5. n(A∪B)?",
+            "promptEn": "n(A) = 15, n(B) = 10, n(A∩B) = 5. n(A∪B)?",
+            "options": [
+                "20",
+                "18",
+                "30",
+                "21"
+            ],
+            "optionsEn": [
+                "20",
+                "18",
+                "30",
+                "21"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 20",
+            "explanationEn": "Correct answer: 20",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g037",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 15, n(B) = 6, n(A∩B) = 1. n(A∪B)?",
+            "promptEn": "n(A) = 15, n(B) = 6, n(A∩B) = 1. n(A∪B)?",
+            "options": [
+                "18",
+                "20",
+                "21",
+                "30"
+            ],
+            "optionsEn": [
+                "18",
+                "20",
+                "21",
+                "30"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 20",
+            "explanationEn": "Correct answer: 20",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g038",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 6, n(B) = 8, n(A∩B) = 4. n(A∪B)?",
+            "promptEn": "n(A) = 6, n(B) = 8, n(A∩B) = 4. n(A∪B)?",
+            "options": [
+                "8",
+                "11",
+                "13",
+                "10"
+            ],
+            "optionsEn": [
+                "8",
+                "11",
+                "13",
+                "10"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g039",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 5, n(B) = 15, n(A∩B) = 2. n(A∪B)?",
+            "promptEn": "n(A) = 5, n(B) = 15, n(A∩B) = 2. n(A∪B)?",
+            "options": [
+                "18",
+                "21",
+                "16",
+                "19"
+            ],
+            "optionsEn": [
+                "18",
+                "21",
+                "16",
+                "19"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 18",
+            "explanationEn": "Correct answer: 18",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g040",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 9, n(B) = 13, n(A∩B) = 4. n(A∪B)?",
+            "promptEn": "n(A) = 9, n(B) = 13, n(A∩B) = 4. n(A∪B)?",
+            "options": [
+                "18",
+                "16",
+                "21",
+                "19"
+            ],
+            "optionsEn": [
+                "18",
+                "16",
+                "21",
+                "19"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 18",
+            "explanationEn": "Correct answer: 18",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g041",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 13, n(B) = 9, n(A∩B) = 4. n(A∪B)?",
+            "promptEn": "n(A) = 13, n(B) = 9, n(A∩B) = 4. n(A∪B)?",
+            "options": [
+                "18",
+                "19",
+                "16",
+                "21"
+            ],
+            "optionsEn": [
+                "18",
+                "19",
+                "16",
+                "21"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 18",
+            "explanationEn": "Correct answer: 18",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g042",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 13, n(B) = 7, n(A∩B) = 5. n(A∪B)?",
+            "promptEn": "n(A) = 13, n(B) = 7, n(A∩B) = 5. n(A∪B)?",
+            "options": [
+                "18",
+                "16",
+                "15",
+                "13"
+            ],
+            "optionsEn": [
+                "18",
+                "16",
+                "15",
+                "13"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 15",
+            "explanationEn": "Correct answer: 15",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g043",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 11, n(B) = 13, n(A∩B) = 6. n(A∪B)?",
+            "promptEn": "n(A) = 11, n(B) = 13, n(A∩B) = 6. n(A∪B)?",
+            "options": [
+                "18",
+                "19",
+                "21",
+                "16"
+            ],
+            "optionsEn": [
+                "18",
+                "19",
+                "21",
+                "16"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 18",
+            "explanationEn": "Correct answer: 18",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g044",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 7, n(B) = 14, n(A∩B) = 1. n(A∪B)?",
+            "promptEn": "n(A) = 7, n(B) = 14, n(A∩B) = 1. n(A∪B)?",
+            "options": [
+                "21",
+                "20",
+                "30",
+                "18"
+            ],
+            "optionsEn": [
+                "21",
+                "20",
+                "30",
+                "18"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 20",
+            "explanationEn": "Correct answer: 20",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g10-ch18-g045",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 8, n(B) = 9, n(A∩B) = 1. n(A∪B)?",
+            "promptEn": "n(A) = 8, n(B) = 9, n(A∩B) = 1. n(A∪B)?",
+            "options": [
+                "19",
+                "17",
+                "16",
+                "14"
+            ],
+            "optionsEn": [
+                "19",
+                "17",
+                "16",
+                "14"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 16",
+            "explanationEn": "Correct answer: 16",
+            "learningOutcome": "Sets: practice (sets)"
+        }
+    ]
 }

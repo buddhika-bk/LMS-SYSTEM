@@ -1,269 +1,2394 @@
 {
- "number": 2,
- "part": 1,
- "title": "ද්වීමය සංඛ්‍යා",
- "titleEn": "Binary Numbers",
- "outcomes": [
-  "ද්වීමය සංඛ්‍යා හඳුනා ගැනීම",
-  "දශමය සංඛ්‍යාවක් ද්වීමය සංඛ්‍යාවකට හා ද්වීමය සංඛ්‍යාවක් දශමය සංඛ්‍යාවකට පරිවර්තනය කිරීම",
-  "ද්වීමය සංඛ්‍යා එකතු කිරීම හා අඩු කිරීම",
-  "ද්වීමය සංඛ්‍යා භාවිත වන අවස්ථා හඳුනා ගැනීම"
- ],
- "outcomesEn": [
-  "Identify binary numbers",
-  "Convert between decimal and binary numbers",
-  "Add and subtract binary numbers",
-  "Identify where binary numbers are used"
- ],
- "questions": [
-  {
-   "key": "g9-ch02-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "ද්වීමය සංඛ්‍යා ලිවීමට භාවිත කරන ඉලක්කම් මොනවාද?",
-   "promptEn": "Which digits are used to write binary numbers?",
-   "options": [
-    "0 හා 1",
-    "0 සිට 9",
-    "1 හා 2",
-    "0, 1 හා 2"
-   ],
-   "optionsEn": [
-    "0 and 1",
-    "0 to 9",
-    "1 and 2",
-    "0, 1 and 2"
-   ],
-   "correct": 0,
-   "explanation": "ද්වීමය ක්‍රමයේ පාදය 2 නිසා ඉලක්කම් 0 හා 1 පමණි.",
-   "explanationEn": "Binary has base 2, so only the digits 0 and 1.",
-   "learningOutcome": "Identify binary numbers"
-  },
-  {
-   "key": "g9-ch02-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "101₂ දශමය සංඛ්‍යාවක් ලෙස කීයද?",
-   "promptEn": "What is 101₂ as a decimal number?",
-   "answer": "5",
-   "explanation": "1 × 4 + 0 × 2 + 1 × 1 = 5.",
-   "explanationEn": "1 × 4 + 0 × 2 + 1 × 1 = 5.",
-   "learningOutcome": "Convert binary to decimal"
-  },
-  {
-   "key": "g9-ch02-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "1101₂ දශමය සංඛ්‍යාවක් ලෙස කීයද?",
-   "promptEn": "What is 1101₂ as a decimal number?",
-   "answer": "13",
-   "explanation": "8 + 4 + 0 + 1 = 13.",
-   "explanationEn": "8 + 4 + 0 + 1 = 13.",
-   "learningOutcome": "Convert binary to decimal"
-  },
-  {
-   "key": "g9-ch02-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "10110₂ දශමය සංඛ්‍යාවක් ලෙස කීයද?",
-   "promptEn": "What is 10110₂ as a decimal number?",
-   "answer": "22",
-   "explanation": "16 + 0 + 4 + 2 + 0 = 22.",
-   "explanationEn": "16 + 0 + 4 + 2 + 0 = 22.",
-   "learningOutcome": "Convert binary to decimal"
-  },
-  {
-   "key": "g9-ch02-q05",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "6 ද්වීමය සංඛ්‍යාවක් ලෙස කුමක්ද?",
-   "promptEn": "What is 6 in binary?",
-   "options": [
-    "110₂",
-    "101₂",
-    "111₂",
-    "100₂"
-   ],
-   "optionsEn": [
-    "110₂",
-    "101₂",
-    "111₂",
-    "100₂"
-   ],
-   "correct": 0,
-   "explanation": "6 = 4 + 2 → 110₂.",
-   "explanationEn": "6 = 4 + 2, so 110₂.",
-   "learningOutcome": "Convert decimal to binary"
-  },
-  {
-   "key": "g9-ch02-q06",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "19 ද්වීමය සංඛ්‍යාවක් ලෙස කුමක්ද?",
-   "promptEn": "What is 19 in binary?",
-   "options": [
-    "10011₂",
-    "10101₂",
-    "11001₂",
-    "10010₂"
-   ],
-   "optionsEn": [
-    "10011₂",
-    "10101₂",
-    "11001₂",
-    "10010₂"
-   ],
-   "correct": 0,
-   "explanation": "19 = 16 + 2 + 1 → 10011₂.",
-   "explanationEn": "19 = 16 + 2 + 1, so 10011₂.",
-   "learningOutcome": "Convert decimal to binary"
-  },
-  {
-   "key": "g9-ch02-q07",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "101₂ + 11₂ හි අගය කුමක්ද?",
-   "promptEn": "What is 101₂ + 11₂?",
-   "options": [
-    "1000₂",
-    "112₂",
-    "110₂",
-    "1001₂"
-   ],
-   "optionsEn": [
-    "1000₂",
-    "112₂",
-    "110₂",
-    "1001₂"
-   ],
-   "correct": 0,
-   "explanation": "5 + 3 = 8 = 1000₂.",
-   "explanationEn": "5 + 3 = 8 = 1000₂.",
-   "learningOutcome": "Add binary numbers"
-  },
-  {
-   "key": "g9-ch02-q08",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "1100₂ − 101₂ හි අගය කුමක්ද?",
-   "promptEn": "What is 1100₂ − 101₂?",
-   "options": [
-    "111₂",
-    "1001₂",
-    "101₂",
-    "110₂"
-   ],
-   "optionsEn": [
-    "111₂",
-    "1001₂",
-    "101₂",
-    "110₂"
-   ],
-   "correct": 0,
-   "explanation": "12 − 5 = 7 = 111₂.",
-   "explanationEn": "12 − 5 = 7 = 111₂.",
-   "learningOutcome": "Subtract binary numbers"
-  },
-  {
-   "key": "g9-ch02-q09",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "2 ද්වීමය ක්‍රමයේ 10₂ ලෙස ලියයි.",
-   "promptEn": "2 is written as 10₂ in binary.",
-   "correct": 0,
-   "explanation": "1 × 2 + 0 × 1 = 2.",
-   "explanationEn": "1 × 2 + 0 × 1 = 2.",
-   "learningOutcome": "Convert decimal to binary"
-  },
-  {
-   "key": "g9-ch02-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "1 + 1 = 2₂ වේ.",
-   "promptEn": "1 + 1 = 2₂.",
-   "correct": 1,
-   "explanation": "ද්වීමය ක්‍රමයේ 2 ඉලක්කම නැත. 1₂ + 1₂ = 10₂.",
-   "explanationEn": "There is no digit 2 in binary: 1₂ + 1₂ = 10₂.",
-   "learningOutcome": "Add binary numbers"
-  },
-  {
-   "key": "g9-ch02-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පරිගණක ද්වීමය සංඛ්‍යා භාවිත කරන්නේ ඇයි?",
-   "promptEn": "Why do computers use binary numbers?",
-   "options": [
-    "විදුලි පරිපථවල ක්‍රියාත්මක (1) හා අක්‍රියාත්මක (0) අවස්ථා දෙකක් පමණක් ඇති නිසා",
-    "ඉලක්කම් 10 ක් ඇති නිසා",
-    "ද්වීමය සංඛ්‍යා දශමයට වඩා කෙටි නිසා",
-    "ගණනය කිරීම් නොකරන නිසා"
-   ],
-   "optionsEn": [
-    "Electric circuits have just two states, on (1) and off (0)",
-    "Because there are 10 digits",
-    "Binary numbers are shorter than decimal",
-    "Because they do not calculate"
-   ],
-   "correct": 0,
-   "explanation": "පරිපථයක ධාරාව ගලන (1) හෝ නොගලන (0) අවස්ථා දෙක ද්වීමය ඉලක්කම්වලට ගැළපේ.",
-   "explanationEn": "Current flowing (1) or not (0) matches the two binary digits.",
-   "learningOutcome": "Identify where binary numbers are used"
-  },
-  {
-   "key": "g9-ch02-q12",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "11111₂ දශමය සංඛ්‍යාවක් ලෙස කීයද?",
-   "promptEn": "What is 11111₂ as a decimal number?",
-   "answer": "31",
-   "explanation": "16 + 8 + 4 + 2 + 1 = 31.",
-   "explanationEn": "16 + 8 + 4 + 2 + 1 = 31.",
-   "learningOutcome": "Convert binary to decimal"
-  },
-  {
-   "key": "g9-ch02-q13",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "1000000₂ දශමය සංඛ්‍යාවක් ලෙස කීයද?",
-   "promptEn": "What is 1000000₂ as a decimal number?",
-   "answer": "64",
-   "explanation": "2⁶ = 64.",
-   "explanationEn": "2⁶ = 64.",
-   "learningOutcome": "Convert binary to decimal"
-  },
-  {
-   "key": "g9-ch02-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "ඕනෑම ඉරට්ටේ සංඛ්‍යාවක ද්වීමය ආකාරයේ අවසාන ඉලක්කම 0 වේ.",
-   "promptEn": "The last binary digit of any even number is 0.",
-   "correct": 0,
-   "explanation": "ඉරට්ටේ සංඛ්‍යා 2 න් බෙදේ, එබැවින් ඒකක ස්ථානයේ (2⁰) ඉලක්කම 0.",
-   "explanationEn": "Even numbers divide by 2, so the 2⁰ place digit is 0.",
-   "learningOutcome": "Identify binary numbers"
-  },
-  {
-   "key": "g9-ch02-q15",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "ද්වීමය සංඛ්‍යා ක්‍රමයේ පාදය කුමක්ද?",
-   "promptEn": "What is the base of the binary number system?",
-   "options": [
-    "2",
-    "10",
-    "1",
-    "8"
-   ],
-   "optionsEn": [
-    "2",
-    "10",
-    "1",
-    "8"
-   ],
-   "correct": 0,
-   "explanation": "ද්වීමය ක්‍රමය 2 පාදයෙන් යුක්තයි.",
-   "explanationEn": "The binary system is base 2.",
-   "learningOutcome": "Identify binary numbers"
-  }
- ]
+    "number": 2,
+    "part": 1,
+    "title": "ද්වීමය සංඛ්‍යා",
+    "titleEn": "Binary Numbers",
+    "outcomes": [
+        "ද්වීමය සංඛ්‍යා හඳුනා ගැනීම",
+        "දශමය සංඛ්‍යාවක් ද්වීමය සංඛ්‍යාවකට හා ද්වීමය සංඛ්‍යාවක් දශමය සංඛ්‍යාවකට පරිවර්තනය කිරීම",
+        "ද්වීමය සංඛ්‍යා එකතු කිරීම හා අඩු කිරීම",
+        "ද්වීමය සංඛ්‍යා භාවිත වන අවස්ථා හඳුනා ගැනීම"
+    ],
+    "outcomesEn": [
+        "Identify binary numbers",
+        "Convert between decimal and binary numbers",
+        "Add and subtract binary numbers",
+        "Identify where binary numbers are used"
+    ],
+    "questions": [
+        {
+            "key": "g9-ch02-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "ද්වීමය සංඛ්‍යා ලිවීමට භාවිත කරන ඉලක්කම් මොනවාද?",
+            "promptEn": "Which digits are used to write binary numbers?",
+            "options": [
+                "0 හා 1",
+                "0 සිට 9",
+                "1 හා 2",
+                "0, 1 හා 2"
+            ],
+            "optionsEn": [
+                "0 and 1",
+                "0 to 9",
+                "1 and 2",
+                "0, 1 and 2"
+            ],
+            "correct": 0,
+            "explanation": "ද්වීමය ක්‍රමයේ පාදය 2 නිසා ඉලක්කම් 0 හා 1 පමණි.",
+            "explanationEn": "Binary has base 2, so only the digits 0 and 1.",
+            "learningOutcome": "Identify binary numbers"
+        },
+        {
+            "key": "g9-ch02-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "101₂ දශමය සංඛ්‍යාවක් ලෙස කීයද?",
+            "promptEn": "What is 101₂ as a decimal number?",
+            "answer": "5",
+            "explanation": "1 × 4 + 0 × 2 + 1 × 1 = 5.",
+            "explanationEn": "1 × 4 + 0 × 2 + 1 × 1 = 5.",
+            "learningOutcome": "Convert binary to decimal"
+        },
+        {
+            "key": "g9-ch02-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "1101₂ දශමය සංඛ්‍යාවක් ලෙස කීයද?",
+            "promptEn": "What is 1101₂ as a decimal number?",
+            "answer": "13",
+            "explanation": "8 + 4 + 0 + 1 = 13.",
+            "explanationEn": "8 + 4 + 0 + 1 = 13.",
+            "learningOutcome": "Convert binary to decimal"
+        },
+        {
+            "key": "g9-ch02-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "10110₂ දශමය සංඛ්‍යාවක් ලෙස කීයද?",
+            "promptEn": "What is 10110₂ as a decimal number?",
+            "answer": "22",
+            "explanation": "16 + 0 + 4 + 2 + 0 = 22.",
+            "explanationEn": "16 + 0 + 4 + 2 + 0 = 22.",
+            "learningOutcome": "Convert binary to decimal"
+        },
+        {
+            "key": "g9-ch02-q05",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "6 ද්වීමය සංඛ්‍යාවක් ලෙස කුමක්ද?",
+            "promptEn": "What is 6 in binary?",
+            "options": [
+                "110₂",
+                "101₂",
+                "111₂",
+                "100₂"
+            ],
+            "optionsEn": [
+                "110₂",
+                "101₂",
+                "111₂",
+                "100₂"
+            ],
+            "correct": 0,
+            "explanation": "6 = 4 + 2 → 110₂.",
+            "explanationEn": "6 = 4 + 2, so 110₂.",
+            "learningOutcome": "Convert decimal to binary"
+        },
+        {
+            "key": "g9-ch02-q06",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "19 ද්වීමය සංඛ්‍යාවක් ලෙස කුමක්ද?",
+            "promptEn": "What is 19 in binary?",
+            "options": [
+                "10011₂",
+                "10101₂",
+                "11001₂",
+                "10010₂"
+            ],
+            "optionsEn": [
+                "10011₂",
+                "10101₂",
+                "11001₂",
+                "10010₂"
+            ],
+            "correct": 0,
+            "explanation": "19 = 16 + 2 + 1 → 10011₂.",
+            "explanationEn": "19 = 16 + 2 + 1, so 10011₂.",
+            "learningOutcome": "Convert decimal to binary"
+        },
+        {
+            "key": "g9-ch02-q07",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "101₂ + 11₂ හි අගය කුමක්ද?",
+            "promptEn": "What is 101₂ + 11₂?",
+            "options": [
+                "1000₂",
+                "112₂",
+                "110₂",
+                "1001₂"
+            ],
+            "optionsEn": [
+                "1000₂",
+                "112₂",
+                "110₂",
+                "1001₂"
+            ],
+            "correct": 0,
+            "explanation": "5 + 3 = 8 = 1000₂.",
+            "explanationEn": "5 + 3 = 8 = 1000₂.",
+            "learningOutcome": "Add binary numbers"
+        },
+        {
+            "key": "g9-ch02-q08",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "1100₂ − 101₂ හි අගය කුමක්ද?",
+            "promptEn": "What is 1100₂ − 101₂?",
+            "options": [
+                "111₂",
+                "1001₂",
+                "101₂",
+                "110₂"
+            ],
+            "optionsEn": [
+                "111₂",
+                "1001₂",
+                "101₂",
+                "110₂"
+            ],
+            "correct": 0,
+            "explanation": "12 − 5 = 7 = 111₂.",
+            "explanationEn": "12 − 5 = 7 = 111₂.",
+            "learningOutcome": "Subtract binary numbers"
+        },
+        {
+            "key": "g9-ch02-q09",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "2 ද්වීමය ක්‍රමයේ 10₂ ලෙස ලියයි.",
+            "promptEn": "2 is written as 10₂ in binary.",
+            "correct": 0,
+            "explanation": "1 × 2 + 0 × 1 = 2.",
+            "explanationEn": "1 × 2 + 0 × 1 = 2.",
+            "learningOutcome": "Convert decimal to binary"
+        },
+        {
+            "key": "g9-ch02-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "1 + 1 = 2₂ වේ.",
+            "promptEn": "1 + 1 = 2₂.",
+            "correct": 1,
+            "explanation": "ද්වීමය ක්‍රමයේ 2 ඉලක්කම නැත. 1₂ + 1₂ = 10₂.",
+            "explanationEn": "There is no digit 2 in binary: 1₂ + 1₂ = 10₂.",
+            "learningOutcome": "Add binary numbers"
+        },
+        {
+            "key": "g9-ch02-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරිගණක ද්වීමය සංඛ්‍යා භාවිත කරන්නේ ඇයි?",
+            "promptEn": "Why do computers use binary numbers?",
+            "options": [
+                "විදුලි පරිපථවල ක්‍රියාත්මක (1) හා අක්‍රියාත්මක (0) අවස්ථා දෙකක් පමණක් ඇති නිසා",
+                "ඉලක්කම් 10 ක් ඇති නිසා",
+                "ද්වීමය සංඛ්‍යා දශමයට වඩා කෙටි නිසා",
+                "ගණනය කිරීම් නොකරන නිසා"
+            ],
+            "optionsEn": [
+                "Electric circuits have just two states, on (1) and off (0)",
+                "Because there are 10 digits",
+                "Binary numbers are shorter than decimal",
+                "Because they do not calculate"
+            ],
+            "correct": 0,
+            "explanation": "පරිපථයක ධාරාව ගලන (1) හෝ නොගලන (0) අවස්ථා දෙක ද්වීමය ඉලක්කම්වලට ගැළපේ.",
+            "explanationEn": "Current flowing (1) or not (0) matches the two binary digits.",
+            "learningOutcome": "Identify where binary numbers are used"
+        },
+        {
+            "key": "g9-ch02-q12",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "11111₂ දශමය සංඛ්‍යාවක් ලෙස කීයද?",
+            "promptEn": "What is 11111₂ as a decimal number?",
+            "answer": "31",
+            "explanation": "16 + 8 + 4 + 2 + 1 = 31.",
+            "explanationEn": "16 + 8 + 4 + 2 + 1 = 31.",
+            "learningOutcome": "Convert binary to decimal"
+        },
+        {
+            "key": "g9-ch02-q13",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "1000000₂ දශමය සංඛ්‍යාවක් ලෙස කීයද?",
+            "promptEn": "What is 1000000₂ as a decimal number?",
+            "answer": "64",
+            "explanation": "2⁶ = 64.",
+            "explanationEn": "2⁶ = 64.",
+            "learningOutcome": "Convert binary to decimal"
+        },
+        {
+            "key": "g9-ch02-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "ඕනෑම ඉරට්ටේ සංඛ්‍යාවක ද්වීමය ආකාරයේ අවසාන ඉලක්කම 0 වේ.",
+            "promptEn": "The last binary digit of any even number is 0.",
+            "correct": 0,
+            "explanation": "ඉරට්ටේ සංඛ්‍යා 2 න් බෙදේ, එබැවින් ඒකක ස්ථානයේ (2⁰) ඉලක්කම 0.",
+            "explanationEn": "Even numbers divide by 2, so the 2⁰ place digit is 0.",
+            "learningOutcome": "Identify binary numbers"
+        },
+        {
+            "key": "g9-ch02-q15",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "ද්වීමය සංඛ්‍යා ක්‍රමයේ පාදය කුමක්ද?",
+            "promptEn": "What is the base of the binary number system?",
+            "options": [
+                "2",
+                "10",
+                "1",
+                "8"
+            ],
+            "optionsEn": [
+                "2",
+                "10",
+                "1",
+                "8"
+            ],
+            "correct": 0,
+            "explanation": "ද්වීමය ක්‍රමය 2 පාදයෙන් යුක්තයි.",
+            "explanationEn": "The binary system is base 2.",
+            "learningOutcome": "Identify binary numbers"
+        },
+        {
+            "key": "g9-ch02-g001",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "25 දෙකේ පාදයෙන්",
+            "promptEn": "25 in binary",
+            "options": [
+                "11001₂",
+                "11010₂",
+                "11000₂",
+                "11011₂"
+            ],
+            "optionsEn": [
+                "11001₂",
+                "11010₂",
+                "11000₂",
+                "11011₂"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 11001₂",
+            "explanationEn": "Correct answer: 11001₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g002",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11111₂ = ?",
+            "promptEn": "11111₂ in base ten",
+            "options": [
+                "32",
+                "31",
+                "29",
+                "41"
+            ],
+            "optionsEn": [
+                "32",
+                "31",
+                "29",
+                "41"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 31",
+            "explanationEn": "Correct answer: 31",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g003",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10000₂ = ?",
+            "promptEn": "10000₂ in base ten",
+            "options": [
+                "17",
+                "19",
+                "16",
+                "14"
+            ],
+            "optionsEn": [
+                "17",
+                "19",
+                "16",
+                "14"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 16",
+            "explanationEn": "Correct answer: 16",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g004",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11₂ = ?",
+            "promptEn": "11₂ in base ten",
+            "options": [
+                "6",
+                "1",
+                "4",
+                "3"
+            ],
+            "optionsEn": [
+                "6",
+                "1",
+                "4",
+                "3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g005",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 දෙකේ පාදයෙන්",
+            "promptEn": "3 in binary",
+            "options": [
+                "100₂",
+                "11₂",
+                "10₂",
+                "1₂"
+            ],
+            "optionsEn": [
+                "100₂",
+                "11₂",
+                "10₂",
+                "1₂"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 11₂",
+            "explanationEn": "Correct answer: 11₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g006",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "22 දෙකේ පාදයෙන්",
+            "promptEn": "22 in binary",
+            "options": [
+                "10101₂",
+                "10111₂",
+                "10100₂",
+                "10110₂"
+            ],
+            "optionsEn": [
+                "10101₂",
+                "10111₂",
+                "10100₂",
+                "10110₂"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10110₂",
+            "explanationEn": "Correct answer: 10110₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g007",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1011₂ = ?",
+            "promptEn": "1011₂ in base ten",
+            "options": [
+                "14",
+                "9",
+                "12",
+                "11"
+            ],
+            "optionsEn": [
+                "14",
+                "9",
+                "12",
+                "11"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 11",
+            "explanationEn": "Correct answer: 11",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g008",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10101₂ = ?",
+            "promptEn": "10101₂ in base ten",
+            "options": [
+                "31",
+                "21",
+                "19",
+                "22"
+            ],
+            "optionsEn": [
+                "31",
+                "21",
+                "19",
+                "22"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 21",
+            "explanationEn": "Correct answer: 21",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g009",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "15 දෙකේ පාදයෙන්",
+            "promptEn": "15 in binary",
+            "options": [
+                "1101₂",
+                "10000₂",
+                "1111₂",
+                "1110₂"
+            ],
+            "optionsEn": [
+                "1101₂",
+                "10000₂",
+                "1111₂",
+                "1110₂"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1111₂",
+            "explanationEn": "Correct answer: 1111₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g010",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1011010₂ = ?",
+            "promptEn": "1011010₂ in base ten",
+            "options": [
+                "88",
+                "90",
+                "100",
+                "91"
+            ],
+            "optionsEn": [
+                "88",
+                "90",
+                "100",
+                "91"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 90",
+            "explanationEn": "Correct answer: 90",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g011",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1001011₂ = ?",
+            "promptEn": "1001011₂ in base ten",
+            "options": [
+                "75",
+                "85",
+                "73",
+                "76"
+            ],
+            "optionsEn": [
+                "75",
+                "85",
+                "73",
+                "76"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 75",
+            "explanationEn": "Correct answer: 75",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g012",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1111000₂ = ?",
+            "promptEn": "1111000₂ in base ten",
+            "options": [
+                "118",
+                "121",
+                "120",
+                "130"
+            ],
+            "optionsEn": [
+                "118",
+                "121",
+                "120",
+                "130"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 120",
+            "explanationEn": "Correct answer: 120",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g013",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "126 දෙකේ පාදයෙන්",
+            "promptEn": "126 in binary",
+            "options": [
+                "1111100₂",
+                "1111111₂",
+                "1111101₂",
+                "1111110₂"
+            ],
+            "optionsEn": [
+                "1111100₂",
+                "1111111₂",
+                "1111101₂",
+                "1111110₂"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1111110₂",
+            "explanationEn": "Correct answer: 1111110₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g014",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11001₂ = ?",
+            "promptEn": "11001₂ in base ten",
+            "options": [
+                "26",
+                "25",
+                "23",
+                "35"
+            ],
+            "optionsEn": [
+                "26",
+                "25",
+                "23",
+                "35"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 25",
+            "explanationEn": "Correct answer: 25",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g015",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11000₂ = ?",
+            "promptEn": "11000₂ in base ten",
+            "options": [
+                "25",
+                "22",
+                "24",
+                "34"
+            ],
+            "optionsEn": [
+                "25",
+                "22",
+                "24",
+                "34"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 24",
+            "explanationEn": "Correct answer: 24",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g016",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "106 දෙකේ පාදයෙන්",
+            "promptEn": "106 in binary",
+            "options": [
+                "1101010₂",
+                "1101000₂",
+                "1101011₂",
+                "1101001₂"
+            ],
+            "optionsEn": [
+                "1101010₂",
+                "1101000₂",
+                "1101011₂",
+                "1101001₂"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1101010₂",
+            "explanationEn": "Correct answer: 1101010₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g017",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "78 දෙකේ පාදයෙන්",
+            "promptEn": "78 in binary",
+            "options": [
+                "1001100₂",
+                "1001110₂",
+                "1001111₂",
+                "1001101₂"
+            ],
+            "optionsEn": [
+                "1001100₂",
+                "1001110₂",
+                "1001111₂",
+                "1001101₂"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1001110₂",
+            "explanationEn": "Correct answer: 1001110₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g018",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1001000₂ = ?",
+            "promptEn": "1001000₂ in base ten",
+            "options": [
+                "73",
+                "70",
+                "82",
+                "72"
+            ],
+            "optionsEn": [
+                "73",
+                "70",
+                "82",
+                "72"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 72",
+            "explanationEn": "Correct answer: 72",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g019",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1100000₂ = ?",
+            "promptEn": "1100000₂ in base ten",
+            "options": [
+                "94",
+                "97",
+                "106",
+                "96"
+            ],
+            "optionsEn": [
+                "94",
+                "97",
+                "106",
+                "96"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 96",
+            "explanationEn": "Correct answer: 96",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g020",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1000₂ = ?",
+            "promptEn": "1000₂ in base ten",
+            "options": [
+                "11",
+                "6",
+                "9",
+                "8"
+            ],
+            "optionsEn": [
+                "11",
+                "6",
+                "9",
+                "8"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g021",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "40 දෙකේ පාදයෙන්",
+            "promptEn": "40 in binary",
+            "options": [
+                "100111₂",
+                "101001₂",
+                "101000₂",
+                "101010₂"
+            ],
+            "optionsEn": [
+                "100111₂",
+                "101001₂",
+                "101000₂",
+                "101010₂"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 101000₂",
+            "explanationEn": "Correct answer: 101000₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g022",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1000111₂ = ?",
+            "promptEn": "1000111₂ in base ten",
+            "options": [
+                "69",
+                "81",
+                "72",
+                "71"
+            ],
+            "optionsEn": [
+                "69",
+                "81",
+                "72",
+                "71"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 71",
+            "explanationEn": "Correct answer: 71",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g023",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "101 දෙකේ පාදයෙන්",
+            "promptEn": "101 in binary",
+            "options": [
+                "1100111₂",
+                "1100110₂",
+                "1100101₂",
+                "1100100₂"
+            ],
+            "optionsEn": [
+                "1100111₂",
+                "1100110₂",
+                "1100101₂",
+                "1100100₂"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1100101₂",
+            "explanationEn": "Correct answer: 1100101₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g024",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "111010₂ = ?",
+            "promptEn": "111010₂ in base ten",
+            "options": [
+                "68",
+                "56",
+                "58",
+                "59"
+            ],
+            "optionsEn": [
+                "68",
+                "56",
+                "58",
+                "59"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 58",
+            "explanationEn": "Correct answer: 58",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g025",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "41 දෙකේ පාදයෙන්",
+            "promptEn": "41 in binary",
+            "options": [
+                "101001₂",
+                "101000₂",
+                "101011₂",
+                "101010₂"
+            ],
+            "optionsEn": [
+                "101001₂",
+                "101000₂",
+                "101011₂",
+                "101010₂"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 101001₂",
+            "explanationEn": "Correct answer: 101001₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g026",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1110011₂ = ?",
+            "promptEn": "1110011₂ in base ten",
+            "options": [
+                "125",
+                "113",
+                "116",
+                "115"
+            ],
+            "optionsEn": [
+                "125",
+                "113",
+                "116",
+                "115"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 115",
+            "explanationEn": "Correct answer: 115",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g027",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "11010₂ = ?",
+            "promptEn": "11010₂ in base ten",
+            "options": [
+                "24",
+                "36",
+                "26",
+                "27"
+            ],
+            "optionsEn": [
+                "24",
+                "36",
+                "26",
+                "27"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 26",
+            "explanationEn": "Correct answer: 26",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g028",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "110001₂ = ?",
+            "promptEn": "110001₂ in base ten",
+            "options": [
+                "50",
+                "59",
+                "49",
+                "47"
+            ],
+            "optionsEn": [
+                "50",
+                "59",
+                "49",
+                "47"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 49",
+            "explanationEn": "Correct answer: 49",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g029",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "124 දෙකේ පාදයෙන්",
+            "promptEn": "124 in binary",
+            "options": [
+                "1111011₂",
+                "1111110₂",
+                "1111101₂",
+                "1111100₂"
+            ],
+            "optionsEn": [
+                "1111011₂",
+                "1111110₂",
+                "1111101₂",
+                "1111100₂"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1111100₂",
+            "explanationEn": "Correct answer: 1111100₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g030",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "107 දෙකේ පාදයෙන්",
+            "promptEn": "107 in binary",
+            "options": [
+                "1101001₂",
+                "1101010₂",
+                "1101100₂",
+                "1101011₂"
+            ],
+            "optionsEn": [
+                "1101001₂",
+                "1101010₂",
+                "1101100₂",
+                "1101011₂"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1101011₂",
+            "explanationEn": "Correct answer: 1101011₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g031",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "46 දෙකේ පාදයෙන්",
+            "promptEn": "46 in binary",
+            "options": [
+                "101101₂",
+                "101111₂",
+                "101110₂",
+                "101100₂"
+            ],
+            "optionsEn": [
+                "101101₂",
+                "101111₂",
+                "101110₂",
+                "101100₂"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 101110₂",
+            "explanationEn": "Correct answer: 101110₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g032",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1110₂ = ?",
+            "promptEn": "1110₂ in base ten",
+            "options": [
+                "12",
+                "15",
+                "14",
+                "17"
+            ],
+            "optionsEn": [
+                "12",
+                "15",
+                "14",
+                "17"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 14",
+            "explanationEn": "Correct answer: 14",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g033",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "113 දෙකේ පාදයෙන්",
+            "promptEn": "113 in binary",
+            "options": [
+                "1110000₂",
+                "1110010₂",
+                "1110011₂",
+                "1110001₂"
+            ],
+            "optionsEn": [
+                "1110000₂",
+                "1110010₂",
+                "1110011₂",
+                "1110001₂"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1110001₂",
+            "explanationEn": "Correct answer: 1110001₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g034",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "93 දෙකේ පාදයෙන්",
+            "promptEn": "93 in binary",
+            "options": [
+                "1011101₂",
+                "1011111₂",
+                "1011100₂",
+                "1011110₂"
+            ],
+            "optionsEn": [
+                "1011101₂",
+                "1011111₂",
+                "1011100₂",
+                "1011110₂"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1011101₂",
+            "explanationEn": "Correct answer: 1011101₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g035",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "58 දෙකේ පාදයෙන්",
+            "promptEn": "58 in binary",
+            "options": [
+                "111000₂",
+                "111001₂",
+                "111010₂",
+                "111011₂"
+            ],
+            "optionsEn": [
+                "111000₂",
+                "111001₂",
+                "111010₂",
+                "111011₂"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 111010₂",
+            "explanationEn": "Correct answer: 111010₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g036",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "95 දෙකේ පාදයෙන්",
+            "promptEn": "95 in binary",
+            "options": [
+                "1011101₂",
+                "1100000₂",
+                "1011110₂",
+                "1011111₂"
+            ],
+            "optionsEn": [
+                "1011101₂",
+                "1100000₂",
+                "1011110₂",
+                "1011111₂"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1011111₂",
+            "explanationEn": "Correct answer: 1011111₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g037",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 දෙකේ පාදයෙන්",
+            "promptEn": "7 in binary",
+            "options": [
+                "111₂",
+                "1000₂",
+                "101₂",
+                "110₂"
+            ],
+            "optionsEn": [
+                "111₂",
+                "1000₂",
+                "101₂",
+                "110₂"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 111₂",
+            "explanationEn": "Correct answer: 111₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g038",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 දෙකේ පාදයෙන්",
+            "promptEn": "6 in binary",
+            "options": [
+                "110₂",
+                "111₂",
+                "100₂",
+                "101₂"
+            ],
+            "optionsEn": [
+                "110₂",
+                "111₂",
+                "100₂",
+                "101₂"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 110₂",
+            "explanationEn": "Correct answer: 110₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g039",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "27 දෙකේ පාදයෙන්",
+            "promptEn": "27 in binary",
+            "options": [
+                "11011₂",
+                "11010₂",
+                "11100₂",
+                "11001₂"
+            ],
+            "optionsEn": [
+                "11011₂",
+                "11010₂",
+                "11100₂",
+                "11001₂"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 11011₂",
+            "explanationEn": "Correct answer: 11011₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g040",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1011011₂ = ?",
+            "promptEn": "1011011₂ in base ten",
+            "options": [
+                "92",
+                "101",
+                "89",
+                "91"
+            ],
+            "optionsEn": [
+                "92",
+                "101",
+                "89",
+                "91"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 91",
+            "explanationEn": "Correct answer: 91",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g041",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "110011₂ = ?",
+            "promptEn": "110011₂ in base ten",
+            "options": [
+                "52",
+                "49",
+                "61",
+                "51"
+            ],
+            "optionsEn": [
+                "52",
+                "49",
+                "61",
+                "51"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 51",
+            "explanationEn": "Correct answer: 51",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g042",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "51 දෙකේ පාදයෙන්",
+            "promptEn": "51 in binary",
+            "options": [
+                "110100₂",
+                "110001₂",
+                "110011₂",
+                "110010₂"
+            ],
+            "optionsEn": [
+                "110100₂",
+                "110001₂",
+                "110011₂",
+                "110010₂"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 110011₂",
+            "explanationEn": "Correct answer: 110011₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g043",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1100011₂ = ?",
+            "promptEn": "1100011₂ in base ten",
+            "options": [
+                "100",
+                "109",
+                "99",
+                "97"
+            ],
+            "optionsEn": [
+                "100",
+                "109",
+                "99",
+                "97"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 99",
+            "explanationEn": "Correct answer: 99",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g044",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "42 දෙකේ පාදයෙන්",
+            "promptEn": "42 in binary",
+            "options": [
+                "101011₂",
+                "101000₂",
+                "101010₂",
+                "101001₂"
+            ],
+            "optionsEn": [
+                "101011₂",
+                "101000₂",
+                "101010₂",
+                "101001₂"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 101010₂",
+            "explanationEn": "Correct answer: 101010₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g045",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "83 දෙකේ පාදයෙන්",
+            "promptEn": "83 in binary",
+            "options": [
+                "1010100₂",
+                "1010011₂",
+                "1010001₂",
+                "1010010₂"
+            ],
+            "optionsEn": [
+                "1010100₂",
+                "1010011₂",
+                "1010001₂",
+                "1010010₂"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1010011₂",
+            "explanationEn": "Correct answer: 1010011₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g046",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1101001₂ = ?",
+            "promptEn": "1101001₂ in base ten",
+            "options": [
+                "105",
+                "115",
+                "106",
+                "103"
+            ],
+            "optionsEn": [
+                "105",
+                "115",
+                "106",
+                "103"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 105",
+            "explanationEn": "Correct answer: 105",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g047",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1011000₂ = ?",
+            "promptEn": "1011000₂ in base ten",
+            "options": [
+                "86",
+                "89",
+                "98",
+                "88"
+            ],
+            "optionsEn": [
+                "86",
+                "89",
+                "98",
+                "88"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 88",
+            "explanationEn": "Correct answer: 88",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g048",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "87 දෙකේ පාදයෙන්",
+            "promptEn": "87 in binary",
+            "options": [
+                "1011000₂",
+                "1010110₂",
+                "1010101₂",
+                "1010111₂"
+            ],
+            "optionsEn": [
+                "1011000₂",
+                "1010110₂",
+                "1010101₂",
+                "1010111₂"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1010111₂",
+            "explanationEn": "Correct answer: 1010111₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g049",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10011₂ = ?",
+            "promptEn": "10011₂ in base ten",
+            "options": [
+                "20",
+                "19",
+                "17",
+                "22"
+            ],
+            "optionsEn": [
+                "20",
+                "19",
+                "17",
+                "22"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 19",
+            "explanationEn": "Correct answer: 19",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g050",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1010011₂ = ?",
+            "promptEn": "1010011₂ in base ten",
+            "options": [
+                "84",
+                "83",
+                "81",
+                "93"
+            ],
+            "optionsEn": [
+                "84",
+                "83",
+                "81",
+                "93"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 83",
+            "explanationEn": "Correct answer: 83",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g051",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "72 දෙකේ පාදයෙන්",
+            "promptEn": "72 in binary",
+            "options": [
+                "1001010₂",
+                "1001001₂",
+                "1000111₂",
+                "1001000₂"
+            ],
+            "optionsEn": [
+                "1001010₂",
+                "1001001₂",
+                "1000111₂",
+                "1001000₂"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1001000₂",
+            "explanationEn": "Correct answer: 1001000₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g052",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "48 දෙකේ පාදයෙන්",
+            "promptEn": "48 in binary",
+            "options": [
+                "110010₂",
+                "110000₂",
+                "110001₂",
+                "101111₂"
+            ],
+            "optionsEn": [
+                "110010₂",
+                "110000₂",
+                "110001₂",
+                "101111₂"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 110000₂",
+            "explanationEn": "Correct answer: 110000₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g053",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1001001₂ = ?",
+            "promptEn": "1001001₂ in base ten",
+            "options": [
+                "71",
+                "74",
+                "73",
+                "83"
+            ],
+            "optionsEn": [
+                "71",
+                "74",
+                "73",
+                "83"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 73",
+            "explanationEn": "Correct answer: 73",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g054",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "112 දෙකේ පාදයෙන්",
+            "promptEn": "112 in binary",
+            "options": [
+                "1101111₂",
+                "1110001₂",
+                "1110000₂",
+                "1110010₂"
+            ],
+            "optionsEn": [
+                "1101111₂",
+                "1110001₂",
+                "1110000₂",
+                "1110010₂"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1110000₂",
+            "explanationEn": "Correct answer: 1110000₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g055",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "116 දෙකේ පාදයෙන්",
+            "promptEn": "116 in binary",
+            "options": [
+                "1110101₂",
+                "1110011₂",
+                "1110100₂",
+                "1110110₂"
+            ],
+            "optionsEn": [
+                "1110101₂",
+                "1110011₂",
+                "1110100₂",
+                "1110110₂"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1110100₂",
+            "explanationEn": "Correct answer: 1110100₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g056",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "127 දෙකේ පාදයෙන්",
+            "promptEn": "127 in binary",
+            "options": [
+                "1111110₂",
+                "1111101₂",
+                "1111111₂",
+                "10000000₂"
+            ],
+            "optionsEn": [
+                "1111110₂",
+                "1111101₂",
+                "1111111₂",
+                "10000000₂"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1111111₂",
+            "explanationEn": "Correct answer: 1111111₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g057",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1011110₂ = ?",
+            "promptEn": "1011110₂ in base ten",
+            "options": [
+                "92",
+                "94",
+                "95",
+                "104"
+            ],
+            "optionsEn": [
+                "92",
+                "94",
+                "95",
+                "104"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 94",
+            "explanationEn": "Correct answer: 94",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g058",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1000110₂ = ?",
+            "promptEn": "1000110₂ in base ten",
+            "options": [
+                "80",
+                "68",
+                "70",
+                "71"
+            ],
+            "optionsEn": [
+                "80",
+                "68",
+                "70",
+                "71"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 70",
+            "explanationEn": "Correct answer: 70",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g059",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1111001₂ = ?",
+            "promptEn": "1111001₂ in base ten",
+            "options": [
+                "121",
+                "131",
+                "122",
+                "119"
+            ],
+            "optionsEn": [
+                "121",
+                "131",
+                "122",
+                "119"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 121",
+            "explanationEn": "Correct answer: 121",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g060",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "43 දෙකේ පාදයෙන්",
+            "promptEn": "43 in binary",
+            "options": [
+                "101001₂",
+                "101010₂",
+                "101100₂",
+                "101011₂"
+            ],
+            "optionsEn": [
+                "101001₂",
+                "101010₂",
+                "101100₂",
+                "101011₂"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 101011₂",
+            "explanationEn": "Correct answer: 101011₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g061",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1101010₂ = ?",
+            "promptEn": "1101010₂ in base ten",
+            "options": [
+                "116",
+                "106",
+                "107",
+                "104"
+            ],
+            "optionsEn": [
+                "116",
+                "106",
+                "107",
+                "104"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 106",
+            "explanationEn": "Correct answer: 106",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g062",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "109 දෙකේ පාදයෙන්",
+            "promptEn": "109 in binary",
+            "options": [
+                "1101110₂",
+                "1101100₂",
+                "1101101₂",
+                "1101111₂"
+            ],
+            "optionsEn": [
+                "1101110₂",
+                "1101100₂",
+                "1101101₂",
+                "1101111₂"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1101101₂",
+            "explanationEn": "Correct answer: 1101101₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g063",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "74 දෙකේ පාදයෙන්",
+            "promptEn": "74 in binary",
+            "options": [
+                "1001001₂",
+                "1001011₂",
+                "1001010₂",
+                "1001000₂"
+            ],
+            "optionsEn": [
+                "1001001₂",
+                "1001011₂",
+                "1001010₂",
+                "1001000₂"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1001010₂",
+            "explanationEn": "Correct answer: 1001010₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g064",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "29 දෙකේ පාදයෙන්",
+            "promptEn": "29 in binary",
+            "options": [
+                "11111₂",
+                "11110₂",
+                "11100₂",
+                "11101₂"
+            ],
+            "optionsEn": [
+                "11111₂",
+                "11110₂",
+                "11100₂",
+                "11101₂"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 11101₂",
+            "explanationEn": "Correct answer: 11101₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g065",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "28 දෙකේ පාදයෙන්",
+            "promptEn": "28 in binary",
+            "options": [
+                "11101₂",
+                "11110₂",
+                "11100₂",
+                "11011₂"
+            ],
+            "optionsEn": [
+                "11101₂",
+                "11110₂",
+                "11100₂",
+                "11011₂"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 11100₂",
+            "explanationEn": "Correct answer: 11100₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g066",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "73 දෙකේ පාදයෙන්",
+            "promptEn": "73 in binary",
+            "options": [
+                "1001010₂",
+                "1001011₂",
+                "1001001₂",
+                "1001000₂"
+            ],
+            "optionsEn": [
+                "1001010₂",
+                "1001011₂",
+                "1001001₂",
+                "1001000₂"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1001001₂",
+            "explanationEn": "Correct answer: 1001001₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g067",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "103 දෙකේ පාදයෙන්",
+            "promptEn": "103 in binary",
+            "options": [
+                "1100101₂",
+                "1100111₂",
+                "1100110₂",
+                "1101000₂"
+            ],
+            "optionsEn": [
+                "1100101₂",
+                "1100111₂",
+                "1100110₂",
+                "1101000₂"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1100111₂",
+            "explanationEn": "Correct answer: 1100111₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g068",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "123 දෙකේ පාදයෙන්",
+            "promptEn": "123 in binary",
+            "options": [
+                "1111001₂",
+                "1111011₂",
+                "1111010₂",
+                "1111100₂"
+            ],
+            "optionsEn": [
+                "1111001₂",
+                "1111011₂",
+                "1111010₂",
+                "1111100₂"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1111011₂",
+            "explanationEn": "Correct answer: 1111011₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g069",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "100011₂ = ?",
+            "promptEn": "100011₂ in base ten",
+            "options": [
+                "45",
+                "33",
+                "36",
+                "35"
+            ],
+            "optionsEn": [
+                "45",
+                "33",
+                "36",
+                "35"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 35",
+            "explanationEn": "Correct answer: 35",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g070",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "115 දෙකේ පාදයෙන්",
+            "promptEn": "115 in binary",
+            "options": [
+                "1110011₂",
+                "1110001₂",
+                "1110100₂",
+                "1110010₂"
+            ],
+            "optionsEn": [
+                "1110011₂",
+                "1110001₂",
+                "1110100₂",
+                "1110010₂"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1110011₂",
+            "explanationEn": "Correct answer: 1110011₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g071",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1110001₂ = ?",
+            "promptEn": "1110001₂ in base ten",
+            "options": [
+                "113",
+                "114",
+                "123",
+                "111"
+            ],
+            "optionsEn": [
+                "113",
+                "114",
+                "123",
+                "111"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 113",
+            "explanationEn": "Correct answer: 113",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g072",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "117 දෙකේ පාදයෙන්",
+            "promptEn": "117 in binary",
+            "options": [
+                "1110110₂",
+                "1110111₂",
+                "1110100₂",
+                "1110101₂"
+            ],
+            "optionsEn": [
+                "1110110₂",
+                "1110111₂",
+                "1110100₂",
+                "1110101₂"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1110101₂",
+            "explanationEn": "Correct answer: 1110101₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g073",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "64 දෙකේ පාදයෙන්",
+            "promptEn": "64 in binary",
+            "options": [
+                "1000010₂",
+                "1000001₂",
+                "1000000₂",
+                "111111₂"
+            ],
+            "optionsEn": [
+                "1000010₂",
+                "1000001₂",
+                "1000000₂",
+                "111111₂"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1000000₂",
+            "explanationEn": "Correct answer: 1000000₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g074",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "99 දෙකේ පාදයෙන්",
+            "promptEn": "99 in binary",
+            "options": [
+                "1100001₂",
+                "1100011₂",
+                "1100100₂",
+                "1100010₂"
+            ],
+            "optionsEn": [
+                "1100001₂",
+                "1100011₂",
+                "1100100₂",
+                "1100010₂"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1100011₂",
+            "explanationEn": "Correct answer: 1100011₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g075",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "26 දෙකේ පාදයෙන්",
+            "promptEn": "26 in binary",
+            "options": [
+                "11001₂",
+                "11011₂",
+                "11000₂",
+                "11010₂"
+            ],
+            "optionsEn": [
+                "11001₂",
+                "11011₂",
+                "11000₂",
+                "11010₂"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 11010₂",
+            "explanationEn": "Correct answer: 11010₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g076",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1011100₂ = ?",
+            "promptEn": "1011100₂ in base ten",
+            "options": [
+                "102",
+                "92",
+                "93",
+                "90"
+            ],
+            "optionsEn": [
+                "102",
+                "92",
+                "93",
+                "90"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 92",
+            "explanationEn": "Correct answer: 92",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g077",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1100₂ = ?",
+            "promptEn": "1100₂ in base ten",
+            "options": [
+                "10",
+                "13",
+                "15",
+                "12"
+            ],
+            "optionsEn": [
+                "10",
+                "13",
+                "15",
+                "12"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g078",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "102 දෙකේ පාදයෙන්",
+            "promptEn": "102 in binary",
+            "options": [
+                "1100111₂",
+                "1100101₂",
+                "1100100₂",
+                "1100110₂"
+            ],
+            "optionsEn": [
+                "1100111₂",
+                "1100101₂",
+                "1100100₂",
+                "1100110₂"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 1100110₂",
+            "explanationEn": "Correct answer: 1100110₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g079",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "100 දෙකේ පාදයෙන්",
+            "promptEn": "100 in binary",
+            "options": [
+                "1100100₂",
+                "1100101₂",
+                "1100110₂",
+                "1100011₂"
+            ],
+            "optionsEn": [
+                "1100100₂",
+                "1100101₂",
+                "1100110₂",
+                "1100011₂"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1100100₂",
+            "explanationEn": "Correct answer: 1100100₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g080",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "69 දෙකේ පාදයෙන්",
+            "promptEn": "69 in binary",
+            "options": [
+                "1000100₂",
+                "1000110₂",
+                "1000101₂",
+                "1000111₂"
+            ],
+            "optionsEn": [
+                "1000100₂",
+                "1000110₂",
+                "1000101₂",
+                "1000111₂"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1000101₂",
+            "explanationEn": "Correct answer: 1000101₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g081",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "63 දෙකේ පාදයෙන්",
+            "promptEn": "63 in binary",
+            "options": [
+                "1000000₂",
+                "111111₂",
+                "111110₂",
+                "111101₂"
+            ],
+            "optionsEn": [
+                "1000000₂",
+                "111111₂",
+                "111110₂",
+                "111101₂"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 111111₂",
+            "explanationEn": "Correct answer: 111111₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g082",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "10111₂ = ?",
+            "promptEn": "10111₂ in base ten",
+            "options": [
+                "23",
+                "21",
+                "33",
+                "24"
+            ],
+            "optionsEn": [
+                "23",
+                "21",
+                "33",
+                "24"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 23",
+            "explanationEn": "Correct answer: 23",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g083",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 දෙකේ පාදයෙන්",
+            "promptEn": "4 in binary",
+            "options": [
+                "110₂",
+                "11₂",
+                "100₂",
+                "101₂"
+            ],
+            "optionsEn": [
+                "110₂",
+                "11₂",
+                "100₂",
+                "101₂"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 100₂",
+            "explanationEn": "Correct answer: 100₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g084",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "13 දෙකේ පාදයෙන්",
+            "promptEn": "13 in binary",
+            "options": [
+                "1100₂",
+                "1110₂",
+                "1101₂",
+                "1111₂"
+            ],
+            "optionsEn": [
+                "1100₂",
+                "1110₂",
+                "1101₂",
+                "1111₂"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1101₂",
+            "explanationEn": "Correct answer: 1101₂",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        },
+        {
+            "key": "g9-ch02-g085",
+            "generated": true,
+            "topic": "binary",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1001₂ = ?",
+            "promptEn": "1001₂ in base ten",
+            "options": [
+                "7",
+                "12",
+                "9",
+                "10"
+            ],
+            "optionsEn": [
+                "7",
+                "12",
+                "9",
+                "10"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Binary Numbers: practice (binary)"
+        }
+    ]
 }

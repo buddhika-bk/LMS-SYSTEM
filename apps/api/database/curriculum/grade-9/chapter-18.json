@@ -1,243 +1,468 @@
 {
- "number": 18,
- "part": 2,
- "title": "වෘත්තයක පරිධිය",
- "titleEn": "Circumference of a Circle",
- "outcomes": [
-  "විවිධ ක්‍රම මඟින් වෘත්තයක විෂ්කම්භය සෙවීම",
-  "සූත්‍ර භාවිතයෙන් වෘත්තයක පරිධිය හා අර්ධ වෘත්තයක පරිමිතිය සෙවීම",
-  "වෘත්තයක පරිධිය ආශ්‍රිත ගැටලු විසඳීම"
- ],
- "outcomesEn": [
-  "Find the diameter of a circle by different methods",
-  "Find the circumference of a circle and the perimeter of a semicircle using formulae",
-  "Solve problems on the circumference of a circle"
- ],
- "questions": [
-  {
-   "key": "g9-ch18-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "වෘත්තයක පරිධිය සඳහා සූත්‍රය කුමක්ද? (r = අරය)",
-   "promptEn": "What is the formula for the circumference of a circle? (r = radius)",
-   "options": [
-    "2πr",
-    "πr²",
-    "πr",
-    "2r"
-   ],
-   "optionsEn": [
-    "2πr",
-    "πr²",
-    "πr",
-    "2r"
-   ],
-   "correct": 0,
-   "explanation": "පරිධිය = 2πr = πd.",
-   "explanationEn": "Circumference = 2πr = πd.",
-   "learningOutcome": "Find the circumference using a formula"
-  },
-  {
-   "key": "g9-ch18-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "අරය 7 cm වන වෘත්තයක පරිධිය කීයද? (π = 22/7, cm)",
-   "promptEn": "Find the circumference of a circle of radius 7 cm. (π = 22/7, cm)",
-   "answer": "44",
-   "explanation": "2 × 22/7 × 7 = 44 cm.",
-   "explanationEn": "2 × 22/7 × 7 = 44 cm.",
-   "learningOutcome": "Find the circumference using a formula"
-  },
-  {
-   "key": "g9-ch18-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "විෂ්කම්භය 14 cm වන වෘත්තයක පරිධිය කීයද? (π = 22/7, cm)",
-   "promptEn": "Find the circumference of a circle of diameter 14 cm. (π = 22/7, cm)",
-   "answer": "44",
-   "explanation": "πd = 22/7 × 14 = 44 cm.",
-   "explanationEn": "πd = 22/7 × 14 = 44 cm.",
-   "learningOutcome": "Find the circumference using a formula"
-  },
-  {
-   "key": "g9-ch18-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "අරය 21 cm වන වෘත්තයක පරිධිය කීයද? (π = 22/7, cm)",
-   "promptEn": "Find the circumference of a circle of radius 21 cm. (π = 22/7, cm)",
-   "answer": "132",
-   "explanation": "2 × 22/7 × 21 = 132 cm.",
-   "explanationEn": "2 × 22/7 × 21 = 132 cm.",
-   "learningOutcome": "Find the circumference using a formula"
-  },
-  {
-   "key": "g9-ch18-q05",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "පරිධිය 88 cm වන වෘත්තයක අරය කීයද? (π = 22/7, cm)",
-   "promptEn": "A circle has circumference 88 cm. Find its radius. (π = 22/7, cm)",
-   "answer": "14",
-   "explanation": "2 × 22/7 × r = 88 → r = 14 cm.",
-   "explanationEn": "2 × 22/7 × r = 88, so r = 14 cm.",
-   "learningOutcome": "Solve problems on circumference"
-  },
-  {
-   "key": "g9-ch18-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "අරය 7 cm වන අර්ධ වෘත්තයක පරිමිතිය කීයද? (π = 22/7, cm)",
-   "promptEn": "Find the perimeter of a semicircle of radius 7 cm. (π = 22/7, cm)",
-   "answer": "36",
-   "explanation": "චාපය 22 + විෂ්කම්භය 14 = 36 cm.",
-   "explanationEn": "Arc 22 + diameter 14 = 36 cm.",
-   "learningOutcome": "Find the perimeter of a semicircle"
-  },
-  {
-   "key": "g9-ch18-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "අරය 35 cm වන රෝදයක් එක් වටයක් කැරකෙන විට ගමන් කරන දුර කීයද? (π = 22/7, cm)",
-   "promptEn": "A wheel of radius 35 cm turns once. How far does it travel? (π = 22/7, cm)",
-   "answer": "220",
-   "explanation": "2 × 22/7 × 35 = 220 cm.",
-   "explanationEn": "2 × 22/7 × 35 = 220 cm.",
-   "learningOutcome": "Solve problems on circumference"
-  },
-  {
-   "key": "g9-ch18-q08",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "π හි ආසන්න අගය කුමක්ද?",
-   "promptEn": "What is an approximate value of π?",
-   "options": [
-    "3.14",
-    "2.14",
-    "4.13",
-    "31.4"
-   ],
-   "optionsEn": [
-    "3.14",
-    "2.14",
-    "4.13",
-    "31.4"
-   ],
-   "correct": 0,
-   "explanation": "π ≈ 3.14 ≈ 22/7.",
-   "explanationEn": "π ≈ 3.14 ≈ 22/7.",
-   "learningOutcome": "Find the circumference using a formula"
-  },
-  {
-   "key": "g9-ch18-q09",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "වෘත්තයක පරිධිය ÷ විෂ්කම්භය = π වේ.",
-   "promptEn": "Circumference ÷ diameter = π for any circle.",
-   "correct": 0,
-   "explanation": "C = πd නිසා C/d = π.",
-   "explanationEn": "C = πd, so C/d = π.",
-   "learningOutcome": "Find the circumference using a formula"
-  },
-  {
-   "key": "g9-ch18-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "අර්ධ වෘත්තයක පරිමිතිය πr වේ.",
-   "promptEn": "The perimeter of a semicircle is πr.",
-   "correct": 1,
-   "explanation": "චාපය πr හා විෂ්කම්භය 2r ද එකතු කළ යුතුය: πr + 2r.",
-   "explanationEn": "Add the arc πr and the diameter 2r: πr + 2r.",
-   "learningOutcome": "Find the perimeter of a semicircle"
-  },
-  {
-   "key": "g9-ch18-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "අරය දෙගුණ කළ විට වෘත්තයක පරිධියට කුමක් සිදු වේද?",
-   "promptEn": "If the radius of a circle is doubled, what happens to the circumference?",
-   "options": [
-    "දෙගුණ වේ",
-    "හතර ගුණ වේ",
-    "නොවෙනස්ව පවතී",
-    "අඩක් වේ"
-   ],
-   "optionsEn": [
-    "It doubles",
-    "It is multiplied by 4",
-    "It stays the same",
-    "It halves"
-   ],
-   "correct": 0,
-   "explanation": "C = 2πr නිසා r දෙගුණ වූ විට C ද දෙගුණ වේ.",
-   "explanationEn": "C = 2πr, so doubling r doubles C.",
-   "learningOutcome": "Solve problems on circumference"
-  },
-  {
-   "key": "g9-ch18-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "විෂ්කම්භය 70 cm රෝදයක් 100 වරක් කැරකෙන විට ගමන් කරන දුර කීයද? (π = 22/7)",
-   "promptEn": "A wheel of diameter 70 cm turns 100 times. How far does it travel? (π = 22/7)",
-   "options": [
-    "220 m",
-    "22 m",
-    "2200 m",
-    "70 m"
-   ],
-   "optionsEn": [
-    "220 m",
-    "22 m",
-    "2200 m",
-    "70 m"
-   ],
-   "correct": 0,
-   "explanation": "එක් වටයක් 220 cm. 100 × 220 = 22 000 cm = 220 m.",
-   "explanationEn": "One turn is 220 cm; 100 × 220 = 22 000 cm = 220 m.",
-   "learningOutcome": "Solve problems on circumference"
-  },
-  {
-   "key": "g9-ch18-q13",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "අරය 14 cm වන වෘත්තයක පරිධිය කීයද? (π = 22/7, cm)",
-   "promptEn": "Find the circumference of a circle of radius 14 cm. (π = 22/7, cm)",
-   "answer": "88",
-   "explanation": "2 × 22/7 × 14 = 88 cm.",
-   "explanationEn": "2 × 22/7 × 14 = 88 cm.",
-   "learningOutcome": "Find the circumference using a formula"
-  },
-  {
-   "key": "g9-ch18-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "132 cm පරිධියක් ඇති වෘත්තයක විෂ්කම්භය 42 cm වේ. (π = 22/7)",
-   "promptEn": "A circle with circumference 132 cm has diameter 42 cm. (π = 22/7)",
-   "correct": 0,
-   "explanation": "d = C/π = 132 × 7/22 = 42.",
-   "explanationEn": "d = C/π = 132 × 7/22 = 42.",
-   "learningOutcome": "Solve problems on circumference"
-  },
-  {
-   "key": "g9-ch18-q15",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "වෘත්තයක විෂ්කම්භය හා අරය අතර සම්බන්ධය කුමක්ද?",
-   "promptEn": "How are the diameter and radius of a circle related?",
-   "options": [
-    "d = 2r",
-    "d = r/2",
-    "d = r²",
-    "d = πr"
-   ],
-   "optionsEn": [
-    "d = 2r",
-    "d = r/2",
-    "d = r²",
-    "d = πr"
-   ],
-   "correct": 0,
-   "explanation": "විෂ්කම්භය අරය මෙන් දෙගුණයකි.",
-   "explanationEn": "The diameter is twice the radius.",
-   "learningOutcome": "Find the diameter of a circle"
-  }
- ]
+    "number": 18,
+    "part": 2,
+    "title": "වෘත්තයක පරිධිය",
+    "titleEn": "Circumference of a Circle",
+    "outcomes": [
+        "විවිධ ක්‍රම මඟින් වෘත්තයක විෂ්කම්භය සෙවීම",
+        "සූත්‍ර භාවිතයෙන් වෘත්තයක පරිධිය හා අර්ධ වෘත්තයක පරිමිතිය සෙවීම",
+        "වෘත්තයක පරිධිය ආශ්‍රිත ගැටලු විසඳීම"
+    ],
+    "outcomesEn": [
+        "Find the diameter of a circle by different methods",
+        "Find the circumference of a circle and the perimeter of a semicircle using formulae",
+        "Solve problems on the circumference of a circle"
+    ],
+    "questions": [
+        {
+            "key": "g9-ch18-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "වෘත්තයක පරිධිය සඳහා සූත්‍රය කුමක්ද? (r = අරය)",
+            "promptEn": "What is the formula for the circumference of a circle? (r = radius)",
+            "options": [
+                "2πr",
+                "πr²",
+                "πr",
+                "2r"
+            ],
+            "optionsEn": [
+                "2πr",
+                "πr²",
+                "πr",
+                "2r"
+            ],
+            "correct": 0,
+            "explanation": "පරිධිය = 2πr = πd.",
+            "explanationEn": "Circumference = 2πr = πd.",
+            "learningOutcome": "Find the circumference using a formula"
+        },
+        {
+            "key": "g9-ch18-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "අරය 7 cm වන වෘත්තයක පරිධිය කීයද? (π = 22/7, cm)",
+            "promptEn": "Find the circumference of a circle of radius 7 cm. (π = 22/7, cm)",
+            "answer": "44",
+            "explanation": "2 × 22/7 × 7 = 44 cm.",
+            "explanationEn": "2 × 22/7 × 7 = 44 cm.",
+            "learningOutcome": "Find the circumference using a formula"
+        },
+        {
+            "key": "g9-ch18-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "විෂ්කම්භය 14 cm වන වෘත්තයක පරිධිය කීයද? (π = 22/7, cm)",
+            "promptEn": "Find the circumference of a circle of diameter 14 cm. (π = 22/7, cm)",
+            "answer": "44",
+            "explanation": "πd = 22/7 × 14 = 44 cm.",
+            "explanationEn": "πd = 22/7 × 14 = 44 cm.",
+            "learningOutcome": "Find the circumference using a formula"
+        },
+        {
+            "key": "g9-ch18-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "අරය 21 cm වන වෘත්තයක පරිධිය කීයද? (π = 22/7, cm)",
+            "promptEn": "Find the circumference of a circle of radius 21 cm. (π = 22/7, cm)",
+            "answer": "132",
+            "explanation": "2 × 22/7 × 21 = 132 cm.",
+            "explanationEn": "2 × 22/7 × 21 = 132 cm.",
+            "learningOutcome": "Find the circumference using a formula"
+        },
+        {
+            "key": "g9-ch18-q05",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "පරිධිය 88 cm වන වෘත්තයක අරය කීයද? (π = 22/7, cm)",
+            "promptEn": "A circle has circumference 88 cm. Find its radius. (π = 22/7, cm)",
+            "answer": "14",
+            "explanation": "2 × 22/7 × r = 88 → r = 14 cm.",
+            "explanationEn": "2 × 22/7 × r = 88, so r = 14 cm.",
+            "learningOutcome": "Solve problems on circumference"
+        },
+        {
+            "key": "g9-ch18-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "අරය 7 cm වන අර්ධ වෘත්තයක පරිමිතිය කීයද? (π = 22/7, cm)",
+            "promptEn": "Find the perimeter of a semicircle of radius 7 cm. (π = 22/7, cm)",
+            "answer": "36",
+            "explanation": "චාපය 22 + විෂ්කම්භය 14 = 36 cm.",
+            "explanationEn": "Arc 22 + diameter 14 = 36 cm.",
+            "learningOutcome": "Find the perimeter of a semicircle"
+        },
+        {
+            "key": "g9-ch18-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "අරය 35 cm වන රෝදයක් එක් වටයක් කැරකෙන විට ගමන් කරන දුර කීයද? (π = 22/7, cm)",
+            "promptEn": "A wheel of radius 35 cm turns once. How far does it travel? (π = 22/7, cm)",
+            "answer": "220",
+            "explanation": "2 × 22/7 × 35 = 220 cm.",
+            "explanationEn": "2 × 22/7 × 35 = 220 cm.",
+            "learningOutcome": "Solve problems on circumference"
+        },
+        {
+            "key": "g9-ch18-q08",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "π හි ආසන්න අගය කුමක්ද?",
+            "promptEn": "What is an approximate value of π?",
+            "options": [
+                "3.14",
+                "2.14",
+                "4.13",
+                "31.4"
+            ],
+            "optionsEn": [
+                "3.14",
+                "2.14",
+                "4.13",
+                "31.4"
+            ],
+            "correct": 0,
+            "explanation": "π ≈ 3.14 ≈ 22/7.",
+            "explanationEn": "π ≈ 3.14 ≈ 22/7.",
+            "learningOutcome": "Find the circumference using a formula"
+        },
+        {
+            "key": "g9-ch18-q09",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "වෘත්තයක පරිධිය ÷ විෂ්කම්භය = π වේ.",
+            "promptEn": "Circumference ÷ diameter = π for any circle.",
+            "correct": 0,
+            "explanation": "C = πd නිසා C/d = π.",
+            "explanationEn": "C = πd, so C/d = π.",
+            "learningOutcome": "Find the circumference using a formula"
+        },
+        {
+            "key": "g9-ch18-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "අර්ධ වෘත්තයක පරිමිතිය πr වේ.",
+            "promptEn": "The perimeter of a semicircle is πr.",
+            "correct": 1,
+            "explanation": "චාපය πr හා විෂ්කම්භය 2r ද එකතු කළ යුතුය: πr + 2r.",
+            "explanationEn": "Add the arc πr and the diameter 2r: πr + 2r.",
+            "learningOutcome": "Find the perimeter of a semicircle"
+        },
+        {
+            "key": "g9-ch18-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය දෙගුණ කළ විට වෘත්තයක පරිධියට කුමක් සිදු වේද?",
+            "promptEn": "If the radius of a circle is doubled, what happens to the circumference?",
+            "options": [
+                "දෙගුණ වේ",
+                "හතර ගුණ වේ",
+                "නොවෙනස්ව පවතී",
+                "අඩක් වේ"
+            ],
+            "optionsEn": [
+                "It doubles",
+                "It is multiplied by 4",
+                "It stays the same",
+                "It halves"
+            ],
+            "correct": 0,
+            "explanation": "C = 2πr නිසා r දෙගුණ වූ විට C ද දෙගුණ වේ.",
+            "explanationEn": "C = 2πr, so doubling r doubles C.",
+            "learningOutcome": "Solve problems on circumference"
+        },
+        {
+            "key": "g9-ch18-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "විෂ්කම්භය 70 cm රෝදයක් 100 වරක් කැරකෙන විට ගමන් කරන දුර කීයද? (π = 22/7)",
+            "promptEn": "A wheel of diameter 70 cm turns 100 times. How far does it travel? (π = 22/7)",
+            "options": [
+                "220 m",
+                "22 m",
+                "2200 m",
+                "70 m"
+            ],
+            "optionsEn": [
+                "220 m",
+                "22 m",
+                "2200 m",
+                "70 m"
+            ],
+            "correct": 0,
+            "explanation": "එක් වටයක් 220 cm. 100 × 220 = 22 000 cm = 220 m.",
+            "explanationEn": "One turn is 220 cm; 100 × 220 = 22 000 cm = 220 m.",
+            "learningOutcome": "Solve problems on circumference"
+        },
+        {
+            "key": "g9-ch18-q13",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "අරය 14 cm වන වෘත්තයක පරිධිය කීයද? (π = 22/7, cm)",
+            "promptEn": "Find the circumference of a circle of radius 14 cm. (π = 22/7, cm)",
+            "answer": "88",
+            "explanation": "2 × 22/7 × 14 = 88 cm.",
+            "explanationEn": "2 × 22/7 × 14 = 88 cm.",
+            "learningOutcome": "Find the circumference using a formula"
+        },
+        {
+            "key": "g9-ch18-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "132 cm පරිධියක් ඇති වෘත්තයක විෂ්කම්භය 42 cm වේ. (π = 22/7)",
+            "promptEn": "A circle with circumference 132 cm has diameter 42 cm. (π = 22/7)",
+            "correct": 0,
+            "explanation": "d = C/π = 132 × 7/22 = 42.",
+            "explanationEn": "d = C/π = 132 × 7/22 = 42.",
+            "learningOutcome": "Solve problems on circumference"
+        },
+        {
+            "key": "g9-ch18-q15",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "වෘත්තයක විෂ්කම්භය හා අරය අතර සම්බන්ධය කුමක්ද?",
+            "promptEn": "How are the diameter and radius of a circle related?",
+            "options": [
+                "d = 2r",
+                "d = r/2",
+                "d = r²",
+                "d = πr"
+            ],
+            "optionsEn": [
+                "d = 2r",
+                "d = r/2",
+                "d = r²",
+                "d = πr"
+            ],
+            "correct": 0,
+            "explanation": "විෂ්කම්භය අරය මෙන් දෙගුණයකි.",
+            "explanationEn": "The diameter is twice the radius.",
+            "learningOutcome": "Find the diameter of a circle"
+        },
+        {
+            "key": "g9-ch18-g001",
+            "generated": true,
+            "topic": "circumference",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 21 cm වෘත්තයේ වර්ගඵලය (π = 22/7)",
+            "promptEn": "Area of a circle, radius 21 cm (π = 22/7)",
+            "options": [
+                "1524.6 cm²",
+                "386 cm²",
+                "1386 cm²",
+                "1486 cm²"
+            ],
+            "optionsEn": [
+                "1524.6 cm²",
+                "386 cm²",
+                "1386 cm²",
+                "1486 cm²"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 1386 cm²",
+            "explanationEn": "Correct answer: 1386 cm²",
+            "learningOutcome": "Circumference of a Circle: practice (circumference)"
+        },
+        {
+            "key": "g9-ch18-g002",
+            "generated": true,
+            "topic": "circumference",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 7 cm වෘත්තයේ පරිධිය (π = 22/7)",
+            "promptEn": "Circumference, radius 7 cm (π = 22/7)",
+            "options": [
+                "54 cm",
+                "45 cm",
+                "44 cm",
+                "42 cm"
+            ],
+            "optionsEn": [
+                "54 cm",
+                "45 cm",
+                "44 cm",
+                "42 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 44 cm",
+            "explanationEn": "Correct answer: 44 cm",
+            "learningOutcome": "Circumference of a Circle: practice (circumference)"
+        },
+        {
+            "key": "g9-ch18-g003",
+            "generated": true,
+            "topic": "circumference",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 14 cm වෘත්තයේ පරිධිය (π = 22/7)",
+            "promptEn": "Circumference, radius 14 cm (π = 22/7)",
+            "options": [
+                "89 cm",
+                "98 cm",
+                "86 cm",
+                "88 cm"
+            ],
+            "optionsEn": [
+                "89 cm",
+                "98 cm",
+                "86 cm",
+                "88 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 88 cm",
+            "explanationEn": "Correct answer: 88 cm",
+            "learningOutcome": "Circumference of a Circle: practice (circumference)"
+        },
+        {
+            "key": "g9-ch18-g004",
+            "generated": true,
+            "topic": "circumference",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 35 cm වෘත්තයේ වර්ගඵලය (π = 22/7)",
+            "promptEn": "Area of a circle, radius 35 cm (π = 22/7)",
+            "options": [
+                "3850 cm²",
+                "4235 cm²",
+                "3950 cm²",
+                "2850 cm²"
+            ],
+            "optionsEn": [
+                "3850 cm²",
+                "4235 cm²",
+                "3950 cm²",
+                "2850 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3850 cm²",
+            "explanationEn": "Correct answer: 3850 cm²",
+            "learningOutcome": "Circumference of a Circle: practice (circumference)"
+        },
+        {
+            "key": "g9-ch18-g005",
+            "generated": true,
+            "topic": "circumference",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 42 cm වෘත්තයේ වර්ගඵලය (π = 22/7)",
+            "promptEn": "Area of a circle, radius 42 cm (π = 22/7)",
+            "options": [
+                "5544 cm²",
+                "6098.4 cm²",
+                "4544 cm²",
+                "5644 cm²"
+            ],
+            "optionsEn": [
+                "5544 cm²",
+                "6098.4 cm²",
+                "4544 cm²",
+                "5644 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5544 cm²",
+            "explanationEn": "Correct answer: 5544 cm²",
+            "learningOutcome": "Circumference of a Circle: practice (circumference)"
+        },
+        {
+            "key": "g9-ch18-g006",
+            "generated": true,
+            "topic": "circumference",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 28 cm වෘත්තයේ වර්ගඵලය (π = 22/7)",
+            "promptEn": "Area of a circle, radius 28 cm (π = 22/7)",
+            "options": [
+                "2710.4 cm²",
+                "2464 cm²",
+                "1464 cm²",
+                "2564 cm²"
+            ],
+            "optionsEn": [
+                "2710.4 cm²",
+                "2464 cm²",
+                "1464 cm²",
+                "2564 cm²"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2464 cm²",
+            "explanationEn": "Correct answer: 2464 cm²",
+            "learningOutcome": "Circumference of a Circle: practice (circumference)"
+        },
+        {
+            "key": "g9-ch18-g007",
+            "generated": true,
+            "topic": "circumference",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 42 cm වෘත්තයේ පරිධිය (π = 22/7)",
+            "promptEn": "Circumference, radius 42 cm (π = 22/7)",
+            "options": [
+                "264 cm",
+                "265 cm",
+                "274 cm",
+                "262 cm"
+            ],
+            "optionsEn": [
+                "264 cm",
+                "265 cm",
+                "274 cm",
+                "262 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 264 cm",
+            "explanationEn": "Correct answer: 264 cm",
+            "learningOutcome": "Circumference of a Circle: practice (circumference)"
+        },
+        {
+            "key": "g9-ch18-g008",
+            "generated": true,
+            "topic": "circumference",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 14 cm වෘත්තයේ වර්ගඵලය (π = 22/7)",
+            "promptEn": "Area of a circle, radius 14 cm (π = 22/7)",
+            "options": [
+                "616 cm²",
+                "614 cm²",
+                "617 cm²",
+                "626 cm²"
+            ],
+            "optionsEn": [
+                "616 cm²",
+                "614 cm²",
+                "617 cm²",
+                "626 cm²"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 616 cm²",
+            "explanationEn": "Correct answer: 616 cm²",
+            "learningOutcome": "Circumference of a Circle: practice (circumference)"
+        },
+        {
+            "key": "g9-ch18-g009",
+            "generated": true,
+            "topic": "circumference",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය 21 cm වෘත්තයේ පරිධිය (π = 22/7)",
+            "promptEn": "Circumference, radius 21 cm (π = 22/7)",
+            "options": [
+                "130 cm",
+                "142 cm",
+                "132 cm",
+                "133 cm"
+            ],
+            "optionsEn": [
+                "130 cm",
+                "142 cm",
+                "132 cm",
+                "133 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 132 cm",
+            "explanationEn": "Correct answer: 132 cm",
+            "learningOutcome": "Circumference of a Circle: practice (circumference)"
+        }
+    ]
 }

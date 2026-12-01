@@ -1,241 +1,766 @@
 {
- "number": 26,
- "part": 2,
- "title": "දත්ත නිරූපණය හා අර්ථකථනය",
- "titleEn": "Data Representation and Interpretation",
- "outcomes": [
-  "දත්ත තීරු ප්‍රස්තාර හා බහු තීරු ප්‍රස්තාර මඟින් නිරූපණය කිරීම",
-  "තීරු ප්‍රස්තාර හා බහු තීරු ප්‍රස්තාරවල නිරූපිත දත්ත අර්ථකථනය කිරීම"
- ],
- "outcomesEn": [
-  "Represent data in column (bar) graphs and multiple column graphs",
-  "Interpret data represented in column graphs and multiple column graphs"
- ],
- "questions": [
-  {
-   "key": "g7-ch26-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "තීරු ප්‍රස්තාරයක එක් එක් තීරුවේ උසින් දැක්වෙන්නේ කුමක්ද?",
-   "promptEn": "In a column graph, what does the height of each column show?",
-   "options": [
-    "එම වර්ගයේ ප්‍රමාණය හෝ සංඛ්‍යාව",
-    "තීරුවේ වර්ණය",
-    "තීරුවේ පළල",
-    "තීරු අතර දුර"
-   ],
-   "optionsEn": [
-    "The amount or number for that category",
-    "The colour of the column",
-    "The width of the column",
-    "The gap between columns"
-   ],
-   "correct": 0,
-   "explanation": "තීරුවක උස මඟින් අදාළ වර්ගයේ අගය දක්වයි.",
-   "explanationEn": "A column's height shows the value for its category.",
-   "learningOutcome": "Interpret column graphs"
-  },
-  {
-   "key": "g7-ch26-q02",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "තීරු ප්‍රස්තාරයක සියලු තීරු එකම පළලින් යුක්ත විය යුතුය.",
-   "promptEn": "All columns in a column graph should have the same width.",
-   "correct": 0,
-   "explanation": "තීරුවල උස පමණක් අගය දක්වන නිසා පළල සමාන විය යුතුය.",
-   "explanationEn": "Only the height shows the value, so widths should be equal.",
-   "learningOutcome": "Represent data in column graphs"
-  },
-  {
-   "key": "g7-ch26-q03",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "තීරු ප්‍රස්තාරයක: සඳුදා පැමිණි සිසුන් 30, අඟහරුවාදා 35, බදාදා 28. අඟහරුවාදා පැමිණි සිසුන් ගණන කීයද?",
-   "promptEn": "A column graph shows students present: Monday 30, Tuesday 35, Wednesday 28. How many were present on Tuesday?",
-   "answer": "35",
-   "explanation": "අඟහරුවාදා තීරුව 35 දක්වයි.",
-   "explanationEn": "The Tuesday column shows 35.",
-   "learningOutcome": "Interpret column graphs"
-  },
-  {
-   "key": "g7-ch26-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "තීරු ප්‍රස්තාරයක: සඳුදා පැමිණි සිසුන් 30, අඟහරුවාදා 35, බදාදා 28. දින තුනේ මුළු පැමිණීම කීයද?",
-   "promptEn": "Students present: Monday 30, Tuesday 35, Wednesday 28. What is the total attendance for the three days?",
-   "answer": "93",
-   "explanation": "30 + 35 + 28 = 93.",
-   "explanationEn": "30 + 35 + 28 = 93.",
-   "learningOutcome": "Interpret column graphs"
-  },
-  {
-   "key": "g7-ch26-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "තීරු ප්‍රස්තාරයක: සඳුදා පැමිණි සිසුන් 30, අඟහරුවාදා 35, බදාදා 28. වැඩිම හා අඩුම පැමිණීම අතර වෙනස කීයද?",
-   "promptEn": "Students present: Monday 30, Tuesday 35, Wednesday 28. What is the difference between the highest and lowest attendance?",
-   "answer": "7",
-   "explanation": "35 − 28 = 7.",
-   "explanationEn": "35 − 28 = 7.",
-   "learningOutcome": "Interpret column graphs"
-  },
-  {
-   "key": "g7-ch26-q06",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පන්ති දෙකක පිරිමි හා ගැහැනු ළමයින් ගණන එකම ප්‍රස්තාරයක සංසන්දනය කිරීමට වඩාත් සුදුසු ප්‍රස්තාරය කුමක්ද?",
-   "promptEn": "Which graph is best for comparing boys and girls in two classes on the same graph?",
-   "options": [
-    "බහු තීරු ප්‍රස්තාරය",
-    "චිත්‍ර ප්‍රස්තාරය එකක් පමණි",
-    "සංඛ්‍යා රේඛාව",
-    "වෙන් රූප සටහන"
-   ],
-   "optionsEn": [
-    "Multiple column graph",
-    "A single picture graph",
-    "Number line",
-    "Venn diagram"
-   ],
-   "correct": 0,
-   "explanation": "බහු තීරු ප්‍රස්තාරයක එක් එක් පන්තියට තීරු දෙකක් (පිරිමි, ගැහැනු) පැත්තෙන් පැත්තට ඇඳිය හැක.",
-   "explanationEn": "A multiple column graph puts two columns (boys, girls) side by side for each class.",
-   "learningOutcome": "Represent data in multiple column graphs"
-  },
-  {
-   "key": "g7-ch26-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "බහු තීරු ප්‍රස්තාරයක: 7A පන්තියේ පිරිමි 18, ගැහැනු 22; 7B පන්තියේ පිරිමි 20, ගැහැනු 19. 7A පන්තියේ මුළු ළමයින් ගණන කීයද?",
-   "promptEn": "A multiple column graph shows 7A: 18 boys, 22 girls; 7B: 20 boys, 19 girls. How many children are in 7A?",
-   "answer": "40",
-   "explanation": "18 + 22 = 40.",
-   "explanationEn": "18 + 22 = 40.",
-   "learningOutcome": "Interpret multiple column graphs"
-  },
-  {
-   "key": "g7-ch26-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "බහු තීරු ප්‍රස්තාරයක: 7A පන්තියේ පිරිමි 18, ගැහැනු 22; 7B පන්තියේ පිරිමි 20, ගැහැනු 19. පන්ති දෙකේම ගැහැනු ළමයින් ගණන කීයද?",
-   "promptEn": "7A: 18 boys, 22 girls; 7B: 20 boys, 19 girls. How many girls are there in both classes?",
-   "answer": "41",
-   "explanation": "22 + 19 = 41.",
-   "explanationEn": "22 + 19 = 41.",
-   "learningOutcome": "Interpret multiple column graphs"
-  },
-  {
-   "key": "g7-ch26-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "7A පන්තියේ පිරිමි 18, ගැහැනු 22; 7B පන්තියේ පිරිමි 20, ගැහැනු 19. පිරිමි ළමයින්ට වඩා ගැහැනු ළමයින් වැඩි පන්තිය කුමක්ද?",
-   "promptEn": "7A: 18 boys, 22 girls; 7B: 20 boys, 19 girls. In which class are there more girls than boys?",
-   "options": [
-    "7A",
-    "7B",
-    "දෙකේම",
-    "කිසිවක නැත"
-   ],
-   "optionsEn": [
-    "7A",
-    "7B",
-    "Both",
-    "Neither"
-   ],
-   "correct": 0,
-   "explanation": "7A: 22 > 18. 7B: 19 < 20.",
-   "explanationEn": "7A: 22 > 18, but 7B: 19 < 20.",
-   "learningOutcome": "Interpret multiple column graphs"
-  },
-  {
-   "key": "g7-ch26-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "තීරු ප්‍රස්තාරයක සිරස් අක්ෂයේ පරිමාණය ශුන්‍යයෙන් ආරම්භ නොකළහොත් තීරු සංසන්දනය නොමඟ යැවිය හැක.",
-   "promptEn": "If a column graph's vertical scale does not start at zero, comparing columns can be misleading.",
-   "correct": 0,
-   "explanation": "පරිමාණය 0 න් ආරම්භ නොවන විට කුඩා වෙනස්කම් විශාල ලෙස පෙනේ.",
-   "explanationEn": "When the scale does not start at 0, small differences look large.",
-   "learningOutcome": "Interpret column graphs"
-  },
-  {
-   "key": "g7-ch26-q11",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "ප්‍රියතම පලතුරු: අඹ 12, කෙසෙල් 8, පැපොල් 4. සිරස් අක්ෂයේ එක් කොටුවක් ළමයින් 2 දෙනෙක් නම් අඹ තීරුවේ උස කොටු කීයද?",
-   "promptEn": "Favourite fruit: mango 12, banana 8, papaya 4. If one square on the vertical axis stands for 2 children, how many squares tall is the mango column?",
-   "options": [
-    "6",
-    "12",
-    "24",
-    "4"
-   ],
-   "optionsEn": [
-    "6",
-    "12",
-    "24",
-    "4"
-   ],
-   "correct": 0,
-   "explanation": "12 ÷ 2 = 6.",
-   "explanationEn": "12 ÷ 2 = 6.",
-   "learningOutcome": "Represent data in column graphs"
-  },
-  {
-   "key": "g7-ch26-q12",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ප්‍රියතම පලතුරු: අඹ 12, කෙසෙල් 8, පැපොල් 4. සමීක්ෂණයට සහභාගී වූ මුළු ළමයින් ගණන කීයද?",
-   "promptEn": "Favourite fruit: mango 12, banana 8, papaya 4. How many children took part in the survey?",
-   "answer": "24",
-   "explanation": "12 + 8 + 4 = 24.",
-   "explanationEn": "12 + 8 + 4 = 24.",
-   "learningOutcome": "Interpret column graphs"
-  },
-  {
-   "key": "g7-ch26-q13",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "ප්‍රියතම පලතුරු: අඹ 12, කෙසෙල් 8, පැපොල් 4. අඹ තෝරා ගත්තේ පැපොල් තෝරා ගත් ගණන මෙන් තුන් ගුණයකි.",
-   "promptEn": "Favourite fruit: mango 12, banana 8, papaya 4. Three times as many chose mango as chose papaya.",
-   "correct": 0,
-   "explanation": "12 = 3 × 4.",
-   "explanationEn": "12 = 3 × 4.",
-   "learningOutcome": "Interpret column graphs"
-  },
-  {
-   "key": "g7-ch26-q14",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "තීරු ප්‍රස්තාරයක තිරස් අක්ෂය සාමාන්‍යයෙන් දක්වන්නේ කුමක්ද?",
-   "promptEn": "What does the horizontal axis of a column graph usually show?",
-   "options": [
-    "දත්ත වර්ග (උදා: දින, පලතුරු)",
-    "සංඛ්‍යාත (ගණන)",
-    "ප්‍රතිශත පමණි",
-    "කාලය පමණි"
-   ],
-   "optionsEn": [
-    "The categories (e.g. days, fruits)",
-    "The frequencies (counts)",
-    "Only percentages",
-    "Only time"
-   ],
-   "correct": 0,
-   "explanation": "තිරස් අක්ෂයේ වර්ග ද සිරස් අක්ෂයේ ගණන ද දක්වයි.",
-   "explanationEn": "Categories go along the horizontal axis and counts up the vertical axis.",
-   "learningOutcome": "Represent data in column graphs"
-  },
-  {
-   "key": "g7-ch26-q15",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "තීරු ප්‍රස්තාරයක: ජනවාරි වර්ෂාපතනය 150 mm, පෙබරවාරි 90 mm, මාර්තු 120 mm. ජනවාරියේ වර්ෂාපතනය මාර්තුවට වඩා කොපමණ වැඩිද? (mm වලින්)",
-   "promptEn": "A column graph shows rainfall: January 150 mm, February 90 mm, March 120 mm. How much more rain fell in January than in March, in mm?",
-   "answer": "30",
-   "explanation": "150 − 120 = 30 mm.",
-   "explanationEn": "150 − 120 = 30 mm.",
-   "learningOutcome": "Interpret column graphs"
-  }
- ]
+    "number": 26,
+    "part": 2,
+    "title": "දත්ත නිරූපණය හා අර්ථකථනය",
+    "titleEn": "Data Representation and Interpretation",
+    "outcomes": [
+        "දත්ත තීරු ප්‍රස්තාර හා බහු තීරු ප්‍රස්තාර මඟින් නිරූපණය කිරීම",
+        "තීරු ප්‍රස්තාර හා බහු තීරු ප්‍රස්තාරවල නිරූපිත දත්ත අර්ථකථනය කිරීම"
+    ],
+    "outcomesEn": [
+        "Represent data in column (bar) graphs and multiple column graphs",
+        "Interpret data represented in column graphs and multiple column graphs"
+    ],
+    "questions": [
+        {
+            "key": "g7-ch26-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "තීරු ප්‍රස්තාරයක එක් එක් තීරුවේ උසින් දැක්වෙන්නේ කුමක්ද?",
+            "promptEn": "In a column graph, what does the height of each column show?",
+            "options": [
+                "එම වර්ගයේ ප්‍රමාණය හෝ සංඛ්‍යාව",
+                "තීරුවේ වර්ණය",
+                "තීරුවේ පළල",
+                "තීරු අතර දුර"
+            ],
+            "optionsEn": [
+                "The amount or number for that category",
+                "The colour of the column",
+                "The width of the column",
+                "The gap between columns"
+            ],
+            "correct": 0,
+            "explanation": "තීරුවක උස මඟින් අදාළ වර්ගයේ අගය දක්වයි.",
+            "explanationEn": "A column's height shows the value for its category.",
+            "learningOutcome": "Interpret column graphs"
+        },
+        {
+            "key": "g7-ch26-q02",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "තීරු ප්‍රස්තාරයක සියලු තීරු එකම පළලින් යුක්ත විය යුතුය.",
+            "promptEn": "All columns in a column graph should have the same width.",
+            "correct": 0,
+            "explanation": "තීරුවල උස පමණක් අගය දක්වන නිසා පළල සමාන විය යුතුය.",
+            "explanationEn": "Only the height shows the value, so widths should be equal.",
+            "learningOutcome": "Represent data in column graphs"
+        },
+        {
+            "key": "g7-ch26-q03",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "තීරු ප්‍රස්තාරයක: සඳුදා පැමිණි සිසුන් 30, අඟහරුවාදා 35, බදාදා 28. අඟහරුවාදා පැමිණි සිසුන් ගණන කීයද?",
+            "promptEn": "A column graph shows students present: Monday 30, Tuesday 35, Wednesday 28. How many were present on Tuesday?",
+            "answer": "35",
+            "explanation": "අඟහරුවාදා තීරුව 35 දක්වයි.",
+            "explanationEn": "The Tuesday column shows 35.",
+            "learningOutcome": "Interpret column graphs"
+        },
+        {
+            "key": "g7-ch26-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "තීරු ප්‍රස්තාරයක: සඳුදා පැමිණි සිසුන් 30, අඟහරුවාදා 35, බදාදා 28. දින තුනේ මුළු පැමිණීම කීයද?",
+            "promptEn": "Students present: Monday 30, Tuesday 35, Wednesday 28. What is the total attendance for the three days?",
+            "answer": "93",
+            "explanation": "30 + 35 + 28 = 93.",
+            "explanationEn": "30 + 35 + 28 = 93.",
+            "learningOutcome": "Interpret column graphs"
+        },
+        {
+            "key": "g7-ch26-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "තීරු ප්‍රස්තාරයක: සඳුදා පැමිණි සිසුන් 30, අඟහරුවාදා 35, බදාදා 28. වැඩිම හා අඩුම පැමිණීම අතර වෙනස කීයද?",
+            "promptEn": "Students present: Monday 30, Tuesday 35, Wednesday 28. What is the difference between the highest and lowest attendance?",
+            "answer": "7",
+            "explanation": "35 − 28 = 7.",
+            "explanationEn": "35 − 28 = 7.",
+            "learningOutcome": "Interpret column graphs"
+        },
+        {
+            "key": "g7-ch26-q06",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පන්ති දෙකක පිරිමි හා ගැහැනු ළමයින් ගණන එකම ප්‍රස්තාරයක සංසන්දනය කිරීමට වඩාත් සුදුසු ප්‍රස්තාරය කුමක්ද?",
+            "promptEn": "Which graph is best for comparing boys and girls in two classes on the same graph?",
+            "options": [
+                "බහු තීරු ප්‍රස්තාරය",
+                "චිත්‍ර ප්‍රස්තාරය එකක් පමණි",
+                "සංඛ්‍යා රේඛාව",
+                "වෙන් රූප සටහන"
+            ],
+            "optionsEn": [
+                "Multiple column graph",
+                "A single picture graph",
+                "Number line",
+                "Venn diagram"
+            ],
+            "correct": 0,
+            "explanation": "බහු තීරු ප්‍රස්තාරයක එක් එක් පන්තියට තීරු දෙකක් (පිරිමි, ගැහැනු) පැත්තෙන් පැත්තට ඇඳිය හැක.",
+            "explanationEn": "A multiple column graph puts two columns (boys, girls) side by side for each class.",
+            "learningOutcome": "Represent data in multiple column graphs"
+        },
+        {
+            "key": "g7-ch26-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "බහු තීරු ප්‍රස්තාරයක: 7A පන්තියේ පිරිමි 18, ගැහැනු 22; 7B පන්තියේ පිරිමි 20, ගැහැනු 19. 7A පන්තියේ මුළු ළමයින් ගණන කීයද?",
+            "promptEn": "A multiple column graph shows 7A: 18 boys, 22 girls; 7B: 20 boys, 19 girls. How many children are in 7A?",
+            "answer": "40",
+            "explanation": "18 + 22 = 40.",
+            "explanationEn": "18 + 22 = 40.",
+            "learningOutcome": "Interpret multiple column graphs"
+        },
+        {
+            "key": "g7-ch26-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "බහු තීරු ප්‍රස්තාරයක: 7A පන්තියේ පිරිමි 18, ගැහැනු 22; 7B පන්තියේ පිරිමි 20, ගැහැනු 19. පන්ති දෙකේම ගැහැනු ළමයින් ගණන කීයද?",
+            "promptEn": "7A: 18 boys, 22 girls; 7B: 20 boys, 19 girls. How many girls are there in both classes?",
+            "answer": "41",
+            "explanation": "22 + 19 = 41.",
+            "explanationEn": "22 + 19 = 41.",
+            "learningOutcome": "Interpret multiple column graphs"
+        },
+        {
+            "key": "g7-ch26-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7A පන්තියේ පිරිමි 18, ගැහැනු 22; 7B පන්තියේ පිරිමි 20, ගැහැනු 19. පිරිමි ළමයින්ට වඩා ගැහැනු ළමයින් වැඩි පන්තිය කුමක්ද?",
+            "promptEn": "7A: 18 boys, 22 girls; 7B: 20 boys, 19 girls. In which class are there more girls than boys?",
+            "options": [
+                "7A",
+                "7B",
+                "දෙකේම",
+                "කිසිවක නැත"
+            ],
+            "optionsEn": [
+                "7A",
+                "7B",
+                "Both",
+                "Neither"
+            ],
+            "correct": 0,
+            "explanation": "7A: 22 > 18. 7B: 19 < 20.",
+            "explanationEn": "7A: 22 > 18, but 7B: 19 < 20.",
+            "learningOutcome": "Interpret multiple column graphs"
+        },
+        {
+            "key": "g7-ch26-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "තීරු ප්‍රස්තාරයක සිරස් අක්ෂයේ පරිමාණය ශුන්‍යයෙන් ආරම්භ නොකළහොත් තීරු සංසන්දනය නොමඟ යැවිය හැක.",
+            "promptEn": "If a column graph's vertical scale does not start at zero, comparing columns can be misleading.",
+            "correct": 0,
+            "explanation": "පරිමාණය 0 න් ආරම්භ නොවන විට කුඩා වෙනස්කම් විශාල ලෙස පෙනේ.",
+            "explanationEn": "When the scale does not start at 0, small differences look large.",
+            "learningOutcome": "Interpret column graphs"
+        },
+        {
+            "key": "g7-ch26-q11",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "ප්‍රියතම පලතුරු: අඹ 12, කෙසෙල් 8, පැපොල් 4. සිරස් අක්ෂයේ එක් කොටුවක් ළමයින් 2 දෙනෙක් නම් අඹ තීරුවේ උස කොටු කීයද?",
+            "promptEn": "Favourite fruit: mango 12, banana 8, papaya 4. If one square on the vertical axis stands for 2 children, how many squares tall is the mango column?",
+            "options": [
+                "6",
+                "12",
+                "24",
+                "4"
+            ],
+            "optionsEn": [
+                "6",
+                "12",
+                "24",
+                "4"
+            ],
+            "correct": 0,
+            "explanation": "12 ÷ 2 = 6.",
+            "explanationEn": "12 ÷ 2 = 6.",
+            "learningOutcome": "Represent data in column graphs"
+        },
+        {
+            "key": "g7-ch26-q12",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ප්‍රියතම පලතුරු: අඹ 12, කෙසෙල් 8, පැපොල් 4. සමීක්ෂණයට සහභාගී වූ මුළු ළමයින් ගණන කීයද?",
+            "promptEn": "Favourite fruit: mango 12, banana 8, papaya 4. How many children took part in the survey?",
+            "answer": "24",
+            "explanation": "12 + 8 + 4 = 24.",
+            "explanationEn": "12 + 8 + 4 = 24.",
+            "learningOutcome": "Interpret column graphs"
+        },
+        {
+            "key": "g7-ch26-q13",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "ප්‍රියතම පලතුරු: අඹ 12, කෙසෙල් 8, පැපොල් 4. අඹ තෝරා ගත්තේ පැපොල් තෝරා ගත් ගණන මෙන් තුන් ගුණයකි.",
+            "promptEn": "Favourite fruit: mango 12, banana 8, papaya 4. Three times as many chose mango as chose papaya.",
+            "correct": 0,
+            "explanation": "12 = 3 × 4.",
+            "explanationEn": "12 = 3 × 4.",
+            "learningOutcome": "Interpret column graphs"
+        },
+        {
+            "key": "g7-ch26-q14",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "තීරු ප්‍රස්තාරයක තිරස් අක්ෂය සාමාන්‍යයෙන් දක්වන්නේ කුමක්ද?",
+            "promptEn": "What does the horizontal axis of a column graph usually show?",
+            "options": [
+                "දත්ත වර්ග (උදා: දින, පලතුරු)",
+                "සංඛ්‍යාත (ගණන)",
+                "ප්‍රතිශත පමණි",
+                "කාලය පමණි"
+            ],
+            "optionsEn": [
+                "The categories (e.g. days, fruits)",
+                "The frequencies (counts)",
+                "Only percentages",
+                "Only time"
+            ],
+            "correct": 0,
+            "explanation": "තිරස් අක්ෂයේ වර්ග ද සිරස් අක්ෂයේ ගණන ද දක්වයි.",
+            "explanationEn": "Categories go along the horizontal axis and counts up the vertical axis.",
+            "learningOutcome": "Represent data in column graphs"
+        },
+        {
+            "key": "g7-ch26-q15",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "තීරු ප්‍රස්තාරයක: ජනවාරි වර්ෂාපතනය 150 mm, පෙබරවාරි 90 mm, මාර්තු 120 mm. ජනවාරියේ වර්ෂාපතනය මාර්තුවට වඩා කොපමණ වැඩිද? (mm වලින්)",
+            "promptEn": "A column graph shows rainfall: January 150 mm, February 90 mm, March 120 mm. How much more rain fell in January than in March, in mm?",
+            "answer": "30",
+            "explanation": "150 − 120 = 30 mm.",
+            "explanationEn": "150 − 120 = 30 mm.",
+            "learningOutcome": "Interpret column graphs"
+        },
+        {
+            "key": "g7-ch26-g001",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 3, 6, 7, 8, 9",
+            "promptEn": "Median of 3, 6, 7, 8, 9",
+            "options": [
+                "10",
+                "5",
+                "8",
+                "7"
+            ],
+            "optionsEn": [
+                "10",
+                "5",
+                "8",
+                "7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g7-ch26-g002",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 5, 6, 8, 11, 12",
+            "promptEn": "Range of 5, 6, 8, 11, 12",
+            "options": [
+                "7",
+                "10",
+                "5",
+                "8"
+            ],
+            "optionsEn": [
+                "7",
+                "10",
+                "5",
+                "8"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g7-ch26-g003",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 3, 6, 6, 8, 9",
+            "promptEn": "Median of 3, 6, 6, 8, 9",
+            "options": [
+                "6",
+                "9",
+                "4",
+                "7"
+            ],
+            "optionsEn": [
+                "6",
+                "9",
+                "4",
+                "7"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g7-ch26-g004",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 3, 7, 8, 9, 9",
+            "promptEn": "Median of 3, 7, 8, 9, 9",
+            "options": [
+                "11",
+                "8",
+                "9",
+                "6"
+            ],
+            "optionsEn": [
+                "11",
+                "8",
+                "9",
+                "6"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g7-ch26-g005",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 4, 6, 6, 8, 9",
+            "promptEn": "Median of 4, 6, 6, 8, 9",
+            "options": [
+                "4",
+                "9",
+                "7",
+                "6"
+            ],
+            "optionsEn": [
+                "4",
+                "9",
+                "7",
+                "6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g7-ch26-g006",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 3, 9, 10, 12",
+            "promptEn": "Median of 2, 3, 9, 10, 12",
+            "options": [
+                "9",
+                "10",
+                "7",
+                "12"
+            ],
+            "optionsEn": [
+                "9",
+                "10",
+                "7",
+                "12"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g7-ch26-g007",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 2, 7, 8, 11, 11",
+            "promptEn": "Range of 2, 7, 8, 11, 11",
+            "options": [
+                "12",
+                "7",
+                "10",
+                "9"
+            ],
+            "optionsEn": [
+                "12",
+                "7",
+                "10",
+                "9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g7-ch26-g008",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 5, 7, 7, 8",
+            "promptEn": "Median of 2, 5, 7, 7, 8",
+            "options": [
+                "5",
+                "8",
+                "7",
+                "10"
+            ],
+            "optionsEn": [
+                "5",
+                "8",
+                "7",
+                "10"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g7-ch26-g009",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 6, 9, 10, 11",
+            "promptEn": "Median of 2, 6, 9, 10, 11",
+            "options": [
+                "12",
+                "9",
+                "10",
+                "7"
+            ],
+            "optionsEn": [
+                "12",
+                "9",
+                "10",
+                "7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g7-ch26-g010",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 5, 8, 11, 12, 12",
+            "promptEn": "Range of 5, 8, 11, 12, 12",
+            "options": [
+                "7",
+                "5",
+                "8",
+                "10"
+            ],
+            "optionsEn": [
+                "7",
+                "5",
+                "8",
+                "10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g7-ch26-g011",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 2, 2, 7, 7, 11",
+            "promptEn": "Range of 2, 2, 7, 7, 11",
+            "options": [
+                "10",
+                "9",
+                "7",
+                "12"
+            ],
+            "optionsEn": [
+                "10",
+                "9",
+                "7",
+                "12"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g7-ch26-g012",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 3, 3, 10, 12, 12",
+            "promptEn": "Range of 3, 3, 10, 12, 12",
+            "options": [
+                "9",
+                "12",
+                "10",
+                "7"
+            ],
+            "optionsEn": [
+                "9",
+                "12",
+                "10",
+                "7"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g7-ch26-g013",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 3, 5, 7, 9, 10",
+            "promptEn": "Median of 3, 5, 7, 9, 10",
+            "options": [
+                "7",
+                "10",
+                "8",
+                "5"
+            ],
+            "optionsEn": [
+                "7",
+                "10",
+                "8",
+                "5"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g7-ch26-g014",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 5, 6, 6, 12",
+            "promptEn": "Median of 2, 5, 6, 6, 12",
+            "options": [
+                "7",
+                "6",
+                "4",
+                "9"
+            ],
+            "optionsEn": [
+                "7",
+                "6",
+                "4",
+                "9"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g7-ch26-g015",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 2, 4, 4, 6, 9",
+            "promptEn": "Range of 2, 4, 4, 6, 9",
+            "options": [
+                "8",
+                "5",
+                "10",
+                "7"
+            ],
+            "optionsEn": [
+                "8",
+                "5",
+                "10",
+                "7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g7-ch26-g016",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 4, 4, 4, 8, 8",
+            "promptEn": "Median of 4, 4, 4, 8, 8",
+            "options": [
+                "7",
+                "5",
+                "4",
+                "2"
+            ],
+            "optionsEn": [
+                "7",
+                "5",
+                "4",
+                "2"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g7-ch26-g017",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 4, 5, 11, 11",
+            "promptEn": "Median of 2, 4, 5, 11, 11",
+            "options": [
+                "3",
+                "8",
+                "5",
+                "6"
+            ],
+            "optionsEn": [
+                "3",
+                "8",
+                "5",
+                "6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g7-ch26-g018",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යන්‍යය: 6, 6, 9, 9, 10",
+            "promptEn": "Mean of 6, 6, 9, 9, 10",
+            "options": [
+                "6",
+                "9",
+                "11",
+                "8"
+            ],
+            "optionsEn": [
+                "6",
+                "9",
+                "11",
+                "8"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g7-ch26-g019",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 3, 7, 9, 9, 12",
+            "promptEn": "Range of 3, 7, 9, 9, 12",
+            "options": [
+                "7",
+                "10",
+                "12",
+                "9"
+            ],
+            "optionsEn": [
+                "7",
+                "10",
+                "12",
+                "9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g7-ch26-g020",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 5, 5, 7, 8",
+            "promptEn": "Median of 2, 5, 5, 7, 8",
+            "options": [
+                "5",
+                "6",
+                "3",
+                "8"
+            ],
+            "optionsEn": [
+                "5",
+                "6",
+                "3",
+                "8"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g7-ch26-g021",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 3, 4, 8, 11, 11",
+            "promptEn": "Median of 3, 4, 8, 11, 11",
+            "options": [
+                "9",
+                "6",
+                "8",
+                "11"
+            ],
+            "optionsEn": [
+                "9",
+                "6",
+                "8",
+                "11"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        }
+    ]
 }

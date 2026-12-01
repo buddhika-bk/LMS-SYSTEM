@@ -1,227 +1,752 @@
 {
- "number": 9,
- "part": 1,
- "title": "ත්‍රිකෝණ II",
- "titleEn": "Triangles II",
- "outcomes": [
-  "සමද්විපාද ත්‍රිකෝණ පිළිබඳ ප්‍රමේයය හා එහි විලෝමය යොදා ගැටලු විසඳීම"
- ],
- "outcomesEn": [
-  "Solve problems using the isosceles triangle theorem and its converse"
- ],
- "questions": [
-  {
-   "key": "g10-ch09-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "ත්‍රිකෝණයක පාද දෙකක් සමාන නම් ඒවාට සම්මුඛ කෝණ ගැන කුමක් සත්‍යද?",
-   "promptEn": "If two sides of a triangle are equal, what is true about the angles opposite them?",
-   "options": [
-    "ඒවා සමාන වේ",
-    "එකතුව 90°",
-    "එකක් අනෙකේ දෙගුණයකි",
-    "ඒවා ඍජු කෝණ ය"
-   ],
-   "optionsEn": [
-    "They are equal",
-    "They add to 90°",
-    "One is double the other",
-    "They are right angles"
-   ],
-   "correct": 0,
-   "explanation": "සමද්විපාද ත්‍රිකෝණ ප්‍රමේයය.",
-   "explanationEn": "The isosceles triangle theorem.",
-   "learningOutcome": "Use the isosceles triangle theorem"
-  },
-  {
-   "key": "g10-ch09-q02",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ත්‍රිකෝණයක කෝණ දෙකක් සමාන නම් ඒවාට සම්මුඛ පාද ගැන කුමක් සත්‍යද?",
-   "promptEn": "If two angles of a triangle are equal, what is true about the sides opposite them?",
-   "options": [
-    "ඒවා සමාන වේ",
-    "ඒවා සමාන්තර වේ",
-    "ඒවා ලම්බ වේ",
-    "එකක් අනෙකේ දෙගුණයකි"
-   ],
-   "optionsEn": [
-    "They are equal",
-    "They are parallel",
-    "They are perpendicular",
-    "One is double the other"
-   ],
-   "correct": 0,
-   "explanation": "සමද්විපාද ත්‍රිකෝණ ප්‍රමේයයේ විලෝමය.",
-   "explanationEn": "The converse of the isosceles triangle theorem.",
-   "learningOutcome": "Use the converse"
-  },
-  {
-   "key": "g10-ch09-q03",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "AB = AC වන ABC ත්‍රිකෝණයේ ∠B = 65° නම් ∠C අංශක කීයද?",
-   "promptEn": "In triangle ABC with AB = AC, ∠B = 65°. Find ∠C.",
-   "answer": "65",
-   "explanation": "සමාන පාදවලට සම්මුඛ කෝණ සමාන වේ.",
-   "explanationEn": "Angles opposite equal sides are equal.",
-   "learningOutcome": "Use the isosceles triangle theorem"
-  },
-  {
-   "key": "g10-ch09-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "AB = AC වන ABC ත්‍රිකෝණයේ ∠B = 65° නම් ∠A අංශක කීයද?",
-   "promptEn": "In triangle ABC with AB = AC, ∠B = 65°. Find ∠A.",
-   "answer": "50",
-   "explanation": "180 − 2 × 65 = 50°.",
-   "explanationEn": "180 − 2 × 65 = 50°.",
-   "learningOutcome": "Use the isosceles triangle theorem"
-  },
-  {
-   "key": "g10-ch09-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "PQ = PR වන PQR ත්‍රිකෝණයේ ∠P = 36° නම් ∠Q අංශක කීයද?",
-   "promptEn": "In triangle PQR with PQ = PR, ∠P = 36°. Find ∠Q.",
-   "answer": "72",
-   "explanation": "(180 − 36) ÷ 2 = 72°.",
-   "explanationEn": "(180 − 36) ÷ 2 = 72°.",
-   "learningOutcome": "Use the isosceles triangle theorem"
-  },
-  {
-   "key": "g10-ch09-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ABC ත්‍රිකෝණයේ ∠B = ∠C = 55° හා AB = 8 cm නම් AC කීයද? (cm)",
-   "promptEn": "In triangle ABC, ∠B = ∠C = 55° and AB = 8 cm. Find AC. (cm)",
-   "answer": "8",
-   "explanation": "සමාන කෝණවලට සම්මුඛ පාද සමාන වේ.",
-   "explanationEn": "Sides opposite equal angles are equal.",
-   "learningOutcome": "Use the converse"
-  },
-  {
-   "key": "g10-ch09-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "AB = AC වන ABC ත්‍රිකෝණයේ BC පාදය D දක්වා දික් කර ඇත. ∠ACD = 110° නම් ∠A අංශක කීයද?",
-   "promptEn": "In triangle ABC with AB = AC, BC is extended to D and ∠ACD = 110°. Find ∠A.",
-   "answer": "40",
-   "explanation": "∠ACB = 70 = ∠B. ∠A = 180 − 140 = 40°.",
-   "explanationEn": "∠ACB = 70 = ∠B, so ∠A = 180 − 140 = 40°.",
-   "learningOutcome": "Solve problems on isosceles triangles"
-  },
-  {
-   "key": "g10-ch09-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "සමද්විපාද ත්‍රිකෝණයක පාදම කෝණයක් ශීර්ෂ කෝණය මෙන් දෙගුණයකි. ශීර්ෂ කෝණය අංශක කීයද?",
-   "promptEn": "Each base angle of an isosceles triangle is twice the apex angle. Find the apex angle.",
-   "answer": "36",
-   "explanation": "x + 2x + 2x = 180 → x = 36°.",
-   "explanationEn": "x + 2x + 2x = 180, so x = 36°.",
-   "learningOutcome": "Solve problems on isosceles triangles"
-  },
-  {
-   "key": "g10-ch09-q09",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "සමපාද ත්‍රිකෝණයක් සමද්විපාද ත්‍රිකෝණයක විශේෂ අවස්ථාවකි.",
-   "promptEn": "An equilateral triangle is a special isosceles triangle.",
-   "correct": 0,
-   "explanation": "එහි අවම වශයෙන් පාද දෙකක් සමාන ය (ඇත්ත වශයෙන් තුනම).",
-   "explanationEn": "It has at least two equal sides (in fact all three).",
-   "learningOutcome": "Use the isosceles triangle theorem"
-  },
-  {
-   "key": "g10-ch09-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "සමද්විපාද ත්‍රිකෝණයක පාදම කෝණ දෙකම මහා කෝණ විය හැක.",
-   "promptEn": "Both base angles of an isosceles triangle can be obtuse.",
-   "correct": 1,
-   "explanation": "මහා කෝණ දෙකක එකතුව 180° ඉක්මවයි.",
-   "explanationEn": "Two obtuse angles would add to more than 180°.",
-   "learningOutcome": "Solve problems on isosceles triangles"
-  },
-  {
-   "key": "g10-ch09-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "සමද්විපාද ත්‍රිකෝණයක ශීර්ෂ කෝණය 90° නම් පාදම කෝණ කීයද?",
-   "promptEn": "An isosceles triangle has a 90° apex angle. What are its base angles?",
-   "options": [
-    "45° බැගින්",
-    "90° බැගින්",
-    "60° බැගින්",
-    "30° බැගින්"
-   ],
-   "optionsEn": [
-    "45° each",
-    "90° each",
-    "60° each",
-    "30° each"
-   ],
-   "correct": 0,
-   "explanation": "(180 − 90) ÷ 2 = 45°.",
-   "explanationEn": "(180 − 90) ÷ 2 = 45°.",
-   "learningOutcome": "Use the isosceles triangle theorem"
-  },
-  {
-   "key": "g10-ch09-q12",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "AB = AC වන ABC ත්‍රිකෝණයේ A සිට BC ට ඇඳි ලම්බය AD නම් BD හා DC ගැන කුමක් සත්‍යද?",
-   "promptEn": "In triangle ABC with AB = AC, AD is perpendicular from A to BC. What is true about BD and DC?",
-   "options": [
-    "BD = DC",
-    "BD > DC",
-    "BD < DC",
-    "BD = 2DC"
-   ],
-   "optionsEn": [
-    "BD = DC",
-    "BD > DC",
-    "BD < DC",
-    "BD = 2DC"
-   ],
-   "correct": 0,
-   "explanation": "△ABD ≡ △ACD (ක.පා.), එබැවින් BD = DC.",
-   "explanationEn": "△ABD ≡ △ACD by RHS, so BD = DC.",
-   "learningOutcome": "Prove riders using isosceles triangles"
-  },
-  {
-   "key": "g10-ch09-q13",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "ත්‍රිකෝණයක කෝණ 50°, 50° හා 80° නම් එය සමද්විපාද ත්‍රිකෝණයකි.",
-   "promptEn": "A triangle with angles 50°, 50° and 80° is isosceles.",
-   "correct": 0,
-   "explanation": "සමාන කෝණ දෙකක් ඇති නිසා සමාන පාද දෙකක් ඇත.",
-   "explanationEn": "It has two equal angles, so two equal sides.",
-   "learningOutcome": "Use the converse"
-  },
-  {
-   "key": "g10-ch09-q14",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "සමද්විපාද ත්‍රිකෝණයක ශීර්ෂ කෝණය 100° නම් එක් පාදම කෝණයක් අංශක කීයද?",
-   "promptEn": "An isosceles triangle has apex angle 100°. Find one base angle.",
-   "answer": "40",
-   "explanation": "(180 − 100) ÷ 2 = 40°.",
-   "explanationEn": "(180 − 100) ÷ 2 = 40°.",
-   "learningOutcome": "Use the isosceles triangle theorem"
-  },
-  {
-   "key": "g10-ch09-q15",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "XY = XZ වන XYZ ත්‍රිකෝණයේ ∠Y = (2a + 10)° හා ∠Z = (3a − 15)° නම් a කීයද?",
-   "promptEn": "In triangle XYZ with XY = XZ, ∠Y = (2a + 10)° and ∠Z = (3a − 15)°. Find a.",
-   "answer": "25",
-   "explanation": "2a + 10 = 3a − 15 → a = 25.",
-   "explanationEn": "2a + 10 = 3a − 15, so a = 25.",
-   "learningOutcome": "Solve problems on isosceles triangles"
-  }
- ]
+    "number": 9,
+    "part": 1,
+    "title": "ත්‍රිකෝණ II",
+    "titleEn": "Triangles II",
+    "outcomes": [
+        "සමද්විපාද ත්‍රිකෝණ පිළිබඳ ප්‍රමේයය හා එහි විලෝමය යොදා ගැටලු විසඳීම"
+    ],
+    "outcomesEn": [
+        "Solve problems using the isosceles triangle theorem and its converse"
+    ],
+    "questions": [
+        {
+            "key": "g10-ch09-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "ත්‍රිකෝණයක පාද දෙකක් සමාන නම් ඒවාට සම්මුඛ කෝණ ගැන කුමක් සත්‍යද?",
+            "promptEn": "If two sides of a triangle are equal, what is true about the angles opposite them?",
+            "options": [
+                "ඒවා සමාන වේ",
+                "එකතුව 90°",
+                "එකක් අනෙකේ දෙගුණයකි",
+                "ඒවා ඍජු කෝණ ය"
+            ],
+            "optionsEn": [
+                "They are equal",
+                "They add to 90°",
+                "One is double the other",
+                "They are right angles"
+            ],
+            "correct": 0,
+            "explanation": "සමද්විපාද ත්‍රිකෝණ ප්‍රමේයය.",
+            "explanationEn": "The isosceles triangle theorem.",
+            "learningOutcome": "Use the isosceles triangle theorem"
+        },
+        {
+            "key": "g10-ch09-q02",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ දෙකක් සමාන නම් ඒවාට සම්මුඛ පාද ගැන කුමක් සත්‍යද?",
+            "promptEn": "If two angles of a triangle are equal, what is true about the sides opposite them?",
+            "options": [
+                "ඒවා සමාන වේ",
+                "ඒවා සමාන්තර වේ",
+                "ඒවා ලම්බ වේ",
+                "එකක් අනෙකේ දෙගුණයකි"
+            ],
+            "optionsEn": [
+                "They are equal",
+                "They are parallel",
+                "They are perpendicular",
+                "One is double the other"
+            ],
+            "correct": 0,
+            "explanation": "සමද්විපාද ත්‍රිකෝණ ප්‍රමේයයේ විලෝමය.",
+            "explanationEn": "The converse of the isosceles triangle theorem.",
+            "learningOutcome": "Use the converse"
+        },
+        {
+            "key": "g10-ch09-q03",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "AB = AC වන ABC ත්‍රිකෝණයේ ∠B = 65° නම් ∠C අංශක කීයද?",
+            "promptEn": "In triangle ABC with AB = AC, ∠B = 65°. Find ∠C.",
+            "answer": "65",
+            "explanation": "සමාන පාදවලට සම්මුඛ කෝණ සමාන වේ.",
+            "explanationEn": "Angles opposite equal sides are equal.",
+            "learningOutcome": "Use the isosceles triangle theorem"
+        },
+        {
+            "key": "g10-ch09-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "AB = AC වන ABC ත්‍රිකෝණයේ ∠B = 65° නම් ∠A අංශක කීයද?",
+            "promptEn": "In triangle ABC with AB = AC, ∠B = 65°. Find ∠A.",
+            "answer": "50",
+            "explanation": "180 − 2 × 65 = 50°.",
+            "explanationEn": "180 − 2 × 65 = 50°.",
+            "learningOutcome": "Use the isosceles triangle theorem"
+        },
+        {
+            "key": "g10-ch09-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "PQ = PR වන PQR ත්‍රිකෝණයේ ∠P = 36° නම් ∠Q අංශක කීයද?",
+            "promptEn": "In triangle PQR with PQ = PR, ∠P = 36°. Find ∠Q.",
+            "answer": "72",
+            "explanation": "(180 − 36) ÷ 2 = 72°.",
+            "explanationEn": "(180 − 36) ÷ 2 = 72°.",
+            "learningOutcome": "Use the isosceles triangle theorem"
+        },
+        {
+            "key": "g10-ch09-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ABC ත්‍රිකෝණයේ ∠B = ∠C = 55° හා AB = 8 cm නම් AC කීයද? (cm)",
+            "promptEn": "In triangle ABC, ∠B = ∠C = 55° and AB = 8 cm. Find AC. (cm)",
+            "answer": "8",
+            "explanation": "සමාන කෝණවලට සම්මුඛ පාද සමාන වේ.",
+            "explanationEn": "Sides opposite equal angles are equal.",
+            "learningOutcome": "Use the converse"
+        },
+        {
+            "key": "g10-ch09-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "AB = AC වන ABC ත්‍රිකෝණයේ BC පාදය D දක්වා දික් කර ඇත. ∠ACD = 110° නම් ∠A අංශක කීයද?",
+            "promptEn": "In triangle ABC with AB = AC, BC is extended to D and ∠ACD = 110°. Find ∠A.",
+            "answer": "40",
+            "explanation": "∠ACB = 70 = ∠B. ∠A = 180 − 140 = 40°.",
+            "explanationEn": "∠ACB = 70 = ∠B, so ∠A = 180 − 140 = 40°.",
+            "learningOutcome": "Solve problems on isosceles triangles"
+        },
+        {
+            "key": "g10-ch09-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "සමද්විපාද ත්‍රිකෝණයක පාදම කෝණයක් ශීර්ෂ කෝණය මෙන් දෙගුණයකි. ශීර්ෂ කෝණය අංශක කීයද?",
+            "promptEn": "Each base angle of an isosceles triangle is twice the apex angle. Find the apex angle.",
+            "answer": "36",
+            "explanation": "x + 2x + 2x = 180 → x = 36°.",
+            "explanationEn": "x + 2x + 2x = 180, so x = 36°.",
+            "learningOutcome": "Solve problems on isosceles triangles"
+        },
+        {
+            "key": "g10-ch09-q09",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "සමපාද ත්‍රිකෝණයක් සමද්විපාද ත්‍රිකෝණයක විශේෂ අවස්ථාවකි.",
+            "promptEn": "An equilateral triangle is a special isosceles triangle.",
+            "correct": 0,
+            "explanation": "එහි අවම වශයෙන් පාද දෙකක් සමාන ය (ඇත්ත වශයෙන් තුනම).",
+            "explanationEn": "It has at least two equal sides (in fact all three).",
+            "learningOutcome": "Use the isosceles triangle theorem"
+        },
+        {
+            "key": "g10-ch09-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "සමද්විපාද ත්‍රිකෝණයක පාදම කෝණ දෙකම මහා කෝණ විය හැක.",
+            "promptEn": "Both base angles of an isosceles triangle can be obtuse.",
+            "correct": 1,
+            "explanation": "මහා කෝණ දෙකක එකතුව 180° ඉක්මවයි.",
+            "explanationEn": "Two obtuse angles would add to more than 180°.",
+            "learningOutcome": "Solve problems on isosceles triangles"
+        },
+        {
+            "key": "g10-ch09-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සමද්විපාද ත්‍රිකෝණයක ශීර්ෂ කෝණය 90° නම් පාදම කෝණ කීයද?",
+            "promptEn": "An isosceles triangle has a 90° apex angle. What are its base angles?",
+            "options": [
+                "45° බැගින්",
+                "90° බැගින්",
+                "60° බැගින්",
+                "30° බැගින්"
+            ],
+            "optionsEn": [
+                "45° each",
+                "90° each",
+                "60° each",
+                "30° each"
+            ],
+            "correct": 0,
+            "explanation": "(180 − 90) ÷ 2 = 45°.",
+            "explanationEn": "(180 − 90) ÷ 2 = 45°.",
+            "learningOutcome": "Use the isosceles triangle theorem"
+        },
+        {
+            "key": "g10-ch09-q12",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "AB = AC වන ABC ත්‍රිකෝණයේ A සිට BC ට ඇඳි ලම්බය AD නම් BD හා DC ගැන කුමක් සත්‍යද?",
+            "promptEn": "In triangle ABC with AB = AC, AD is perpendicular from A to BC. What is true about BD and DC?",
+            "options": [
+                "BD = DC",
+                "BD > DC",
+                "BD < DC",
+                "BD = 2DC"
+            ],
+            "optionsEn": [
+                "BD = DC",
+                "BD > DC",
+                "BD < DC",
+                "BD = 2DC"
+            ],
+            "correct": 0,
+            "explanation": "△ABD ≡ △ACD (ක.පා.), එබැවින් BD = DC.",
+            "explanationEn": "△ABD ≡ △ACD by RHS, so BD = DC.",
+            "learningOutcome": "Prove riders using isosceles triangles"
+        },
+        {
+            "key": "g10-ch09-q13",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "ත්‍රිකෝණයක කෝණ 50°, 50° හා 80° නම් එය සමද්විපාද ත්‍රිකෝණයකි.",
+            "promptEn": "A triangle with angles 50°, 50° and 80° is isosceles.",
+            "correct": 0,
+            "explanation": "සමාන කෝණ දෙකක් ඇති නිසා සමාන පාද දෙකක් ඇත.",
+            "explanationEn": "It has two equal angles, so two equal sides.",
+            "learningOutcome": "Use the converse"
+        },
+        {
+            "key": "g10-ch09-q14",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "සමද්විපාද ත්‍රිකෝණයක ශීර්ෂ කෝණය 100° නම් එක් පාදම කෝණයක් අංශක කීයද?",
+            "promptEn": "An isosceles triangle has apex angle 100°. Find one base angle.",
+            "answer": "40",
+            "explanation": "(180 − 100) ÷ 2 = 40°.",
+            "explanationEn": "(180 − 100) ÷ 2 = 40°.",
+            "learningOutcome": "Use the isosceles triangle theorem"
+        },
+        {
+            "key": "g10-ch09-q15",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "XY = XZ වන XYZ ත්‍රිකෝණයේ ∠Y = (2a + 10)° හා ∠Z = (3a − 15)° නම් a කීයද?",
+            "promptEn": "In triangle XYZ with XY = XZ, ∠Y = (2a + 10)° and ∠Z = (3a − 15)°. Find a.",
+            "answer": "25",
+            "explanation": "2a + 10 = 3a − 15 → a = 25.",
+            "explanationEn": "2a + 10 = 3a − 15, so a = 25.",
+            "learningOutcome": "Solve problems on isosceles triangles"
+        },
+        {
+            "key": "g10-ch09-g001",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 78°, 29°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 78° and 29°. Third angle?",
+            "options": [
+                "73°",
+                "83°",
+                "71°",
+                "74°"
+            ],
+            "optionsEn": [
+                "73°",
+                "83°",
+                "71°",
+                "74°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 73°",
+            "explanationEn": "Correct answer: 73°",
+            "learningOutcome": "Triangles II: practice (triangles)"
+        },
+        {
+            "key": "g10-ch09-g002",
+            "generated": true,
+            "topic": "congruence",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ΔABC ≡ ΔPQR, AB = 11 cm. PQ = ?",
+            "promptEn": "ΔABC ≡ ΔPQR and AB = 11 cm. PQ = ?",
+            "options": [
+                "12 cm",
+                "9 cm",
+                "14 cm",
+                "11 cm"
+            ],
+            "optionsEn": [
+                "12 cm",
+                "9 cm",
+                "14 cm",
+                "11 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 11 cm",
+            "explanationEn": "Correct answer: 11 cm",
+            "learningOutcome": "Triangles II: practice (congruence)"
+        },
+        {
+            "key": "g10-ch09-g003",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද තුනම සමාන ත්‍රිකෝණය",
+            "promptEn": "A triangle with three equal sides",
+            "options": [
+                "සමපාද",
+                "සෘජුකෝණී",
+                "විෂමපාද",
+                "සමද්විපාද"
+            ],
+            "optionsEn": [
+                "equilateral",
+                "right-angled",
+                "scalene",
+                "isosceles"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: සමපාද",
+            "explanationEn": "Correct answer: equilateral",
+            "learningOutcome": "Triangles II: practice (triangles)"
+        },
+        {
+            "key": "g10-ch09-g004",
+            "generated": true,
+            "topic": "congruence",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "සෘජුකෝණී: කර්ණය හා පාදයක් සමානයි — අංගසම අවස්ථාව?",
+            "promptEn": "Right triangles: hypotenuse and one side equal: which congruence case?",
+            "options": [
+                "SAS",
+                "RHS",
+                "SSS",
+                "AAS"
+            ],
+            "optionsEn": [
+                "SAS",
+                "RHS",
+                "SSS",
+                "AAS"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: RHS",
+            "explanationEn": "Correct answer: RHS",
+            "learningOutcome": "Triangles II: practice (congruence)"
+        },
+        {
+            "key": "g10-ch09-g005",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 49°, 34°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 49° and 34°. Third angle?",
+            "options": [
+                "98°",
+                "97°",
+                "107°",
+                "95°"
+            ],
+            "optionsEn": [
+                "98°",
+                "97°",
+                "107°",
+                "95°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 97°",
+            "explanationEn": "Correct answer: 97°",
+            "learningOutcome": "Triangles II: practice (triangles)"
+        },
+        {
+            "key": "g10-ch09-g006",
+            "generated": true,
+            "topic": "congruence",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද දෙකක් හා අතර කෝණය සමානයි — අංගසම අවස්ථාව?",
+            "promptEn": "Two sides and the included angle equal: which congruence case?",
+            "options": [
+                "AAS",
+                "SAS",
+                "RHS",
+                "SSS"
+            ],
+            "optionsEn": [
+                "AAS",
+                "SAS",
+                "RHS",
+                "SSS"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: SAS",
+            "explanationEn": "Correct answer: SAS",
+            "learningOutcome": "Triangles II: practice (congruence)"
+        },
+        {
+            "key": "g10-ch09-g007",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 69° + 22°",
+            "promptEn": "Exterior angle opposite 69° and 22°?",
+            "options": [
+                "92°",
+                "89°",
+                "101°",
+                "91°"
+            ],
+            "optionsEn": [
+                "92°",
+                "89°",
+                "101°",
+                "91°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 91°",
+            "explanationEn": "Correct answer: 91°",
+            "learningOutcome": "Triangles II: practice (triangles)"
+        },
+        {
+            "key": "g10-ch09-g008",
+            "generated": true,
+            "topic": "congruence",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පාද තුනම සමානයි — අංගසම අවස්ථාව?",
+            "promptEn": "All three sides equal: which congruence case?",
+            "options": [
+                "AAS",
+                "SAS",
+                "RHS",
+                "SSS"
+            ],
+            "optionsEn": [
+                "AAS",
+                "SAS",
+                "RHS",
+                "SSS"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: SSS",
+            "explanationEn": "Correct answer: SSS",
+            "learningOutcome": "Triangles II: practice (congruence)"
+        },
+        {
+            "key": "g10-ch09-g009",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 50° + 30°",
+            "promptEn": "Exterior angle opposite 50° and 30°?",
+            "options": [
+                "80°",
+                "90°",
+                "81°",
+                "78°"
+            ],
+            "optionsEn": [
+                "80°",
+                "90°",
+                "81°",
+                "78°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 80°",
+            "explanationEn": "Correct answer: 80°",
+            "learningOutcome": "Triangles II: practice (triangles)"
+        },
+        {
+            "key": "g10-ch09-g010",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 39° + 84°",
+            "promptEn": "Exterior angle opposite 39° and 84°?",
+            "options": [
+                "121°",
+                "123°",
+                "133°",
+                "124°"
+            ],
+            "optionsEn": [
+                "121°",
+                "123°",
+                "133°",
+                "124°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 123°",
+            "explanationEn": "Correct answer: 123°",
+            "learningOutcome": "Triangles II: practice (triangles)"
+        },
+        {
+            "key": "g10-ch09-g011",
+            "generated": true,
+            "topic": "congruence",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ΔABC ≡ ΔPQR, AB = 9 cm. PQ = ?",
+            "promptEn": "ΔABC ≡ ΔPQR and AB = 9 cm. PQ = ?",
+            "options": [
+                "12 cm",
+                "10 cm",
+                "7 cm",
+                "9 cm"
+            ],
+            "optionsEn": [
+                "12 cm",
+                "10 cm",
+                "7 cm",
+                "9 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9 cm",
+            "explanationEn": "Correct answer: 9 cm",
+            "learningOutcome": "Triangles II: practice (congruence)"
+        },
+        {
+            "key": "g10-ch09-g012",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 58° + 89°",
+            "promptEn": "Exterior angle opposite 58° and 89°?",
+            "options": [
+                "148°",
+                "157°",
+                "147°",
+                "145°"
+            ],
+            "optionsEn": [
+                "148°",
+                "157°",
+                "147°",
+                "145°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 147°",
+            "explanationEn": "Correct answer: 147°",
+            "learningOutcome": "Triangles II: practice (triangles)"
+        },
+        {
+            "key": "g10-ch09-g013",
+            "generated": true,
+            "topic": "congruence",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ΔABC ≡ ΔPQR, AB = 4 cm. PQ = ?",
+            "promptEn": "ΔABC ≡ ΔPQR and AB = 4 cm. PQ = ?",
+            "options": [
+                "7 cm",
+                "4 cm",
+                "5 cm",
+                "2 cm"
+            ],
+            "optionsEn": [
+                "7 cm",
+                "4 cm",
+                "5 cm",
+                "2 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 4 cm",
+            "explanationEn": "Correct answer: 4 cm",
+            "learningOutcome": "Triangles II: practice (congruence)"
+        },
+        {
+            "key": "g10-ch09-g014",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 75° + 87°",
+            "promptEn": "Exterior angle opposite 75° and 87°?",
+            "options": [
+                "163°",
+                "172°",
+                "160°",
+                "162°"
+            ],
+            "optionsEn": [
+                "163°",
+                "172°",
+                "160°",
+                "162°"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 162°",
+            "explanationEn": "Correct answer: 162°",
+            "learningOutcome": "Triangles II: practice (triangles)"
+        },
+        {
+            "key": "g10-ch09-g015",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 75°, 40°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 75° and 40°. Third angle?",
+            "options": [
+                "65°",
+                "63°",
+                "66°",
+                "75°"
+            ],
+            "optionsEn": [
+                "65°",
+                "63°",
+                "66°",
+                "75°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 65°",
+            "explanationEn": "Correct answer: 65°",
+            "learningOutcome": "Triangles II: practice (triangles)"
+        },
+        {
+            "key": "g10-ch09-g016",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 44° + 60°",
+            "promptEn": "Exterior angle opposite 44° and 60°?",
+            "options": [
+                "104°",
+                "114°",
+                "102°",
+                "105°"
+            ],
+            "optionsEn": [
+                "104°",
+                "114°",
+                "102°",
+                "105°"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 104°",
+            "explanationEn": "Correct answer: 104°",
+            "learningOutcome": "Triangles II: practice (triangles)"
+        },
+        {
+            "key": "g10-ch09-g017",
+            "generated": true,
+            "topic": "congruence",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ΔABC ≡ ΔPQR, AB = 14 cm. PQ = ?",
+            "promptEn": "ΔABC ≡ ΔPQR and AB = 14 cm. PQ = ?",
+            "options": [
+                "14 cm",
+                "12 cm",
+                "17 cm",
+                "15 cm"
+            ],
+            "optionsEn": [
+                "14 cm",
+                "12 cm",
+                "17 cm",
+                "15 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 14 cm",
+            "explanationEn": "Correct answer: 14 cm",
+            "learningOutcome": "Triangles II: practice (congruence)"
+        },
+        {
+            "key": "g10-ch09-g018",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 30° + 49°",
+            "promptEn": "Exterior angle opposite 30° and 49°?",
+            "options": [
+                "89°",
+                "79°",
+                "77°",
+                "80°"
+            ],
+            "optionsEn": [
+                "89°",
+                "79°",
+                "77°",
+                "80°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 79°",
+            "explanationEn": "Correct answer: 79°",
+            "learningOutcome": "Triangles II: practice (triangles)"
+        },
+        {
+            "key": "g10-ch09-g019",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ත්‍රිකෝණයක කෝණ 45°, 22°. තුන්වන කෝණය?",
+            "promptEn": "A triangle has angles 45° and 22°. Third angle?",
+            "options": [
+                "123°",
+                "113°",
+                "111°",
+                "114°"
+            ],
+            "optionsEn": [
+                "123°",
+                "113°",
+                "111°",
+                "114°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 113°",
+            "explanationEn": "Correct answer: 113°",
+            "learningOutcome": "Triangles II: practice (triangles)"
+        },
+        {
+            "key": "g10-ch09-g020",
+            "generated": true,
+            "topic": "triangles",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර කෝණය = 51° + 37°",
+            "promptEn": "Exterior angle opposite 51° and 37°?",
+            "options": [
+                "86°",
+                "98°",
+                "88°",
+                "89°"
+            ],
+            "optionsEn": [
+                "86°",
+                "98°",
+                "88°",
+                "89°"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 88°",
+            "explanationEn": "Correct answer: 88°",
+            "learningOutcome": "Triangles II: practice (triangles)"
+        },
+        {
+            "key": "g10-ch09-g021",
+            "generated": true,
+            "topic": "congruence",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ΔABC ≡ ΔPQR, AB = 7 cm. PQ = ?",
+            "promptEn": "ΔABC ≡ ΔPQR and AB = 7 cm. PQ = ?",
+            "options": [
+                "7 cm",
+                "10 cm",
+                "5 cm",
+                "8 cm"
+            ],
+            "optionsEn": [
+                "7 cm",
+                "10 cm",
+                "5 cm",
+                "8 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7 cm",
+            "explanationEn": "Correct answer: 7 cm",
+            "learningOutcome": "Triangles II: practice (congruence)"
+        }
+    ]
 }

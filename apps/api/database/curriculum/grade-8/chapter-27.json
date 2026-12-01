@@ -1,219 +1,1044 @@
 {
- "number": 27,
- "part": 2,
- "title": "දත්ත නිරූපණය හා අර්ථකථනය",
- "titleEn": "Data Representation and Interpretation",
- "outcomes": [
-  "දත්ත කඳ හා කොළ සටහනකින් නිරූපණය කිරීම",
-  "කඳ හා කොළ සටහනක් භාවිතයෙන් උපරිම අගය, අවම අගය හා පරාසය සෙවීම",
-  "අමු දත්තවල මාතය, මධ්‍යස්ථය, මධ්‍යන්‍යය හා පරාසය සෙවීම"
- ],
- "outcomesEn": [
-  "Represent data in a stem and leaf diagram",
-  "Find the maximum, minimum and range using a stem and leaf diagram",
-  "Find the mode, median, mean and range of raw data"
- ],
- "questions": [
-  {
-   "key": "g8-ch27-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "4, 7, 7, 9, 3, 7, 5 දත්තවල මාතය කුමක්ද?",
-   "promptEn": "What is the mode of 4, 7, 7, 9, 3, 7, 5?",
-   "answer": "7",
-   "explanation": "වැඩිම වාර ගණනක් (3 වරක්) ඇති අගය 7.",
-   "explanationEn": "7 appears most often (3 times).",
-   "learningOutcome": "Find the mode"
-  },
-  {
-   "key": "g8-ch27-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "3, 8, 5, 10, 4 දත්තවල පරාසය කීයද?",
-   "promptEn": "What is the range of 3, 8, 5, 10, 4?",
-   "answer": "7",
-   "explanation": "උපරිම − අවම = 10 − 3 = 7.",
-   "explanationEn": "Maximum − minimum = 10 − 3 = 7.",
-   "learningOutcome": "Find the range"
-  },
-  {
-   "key": "g8-ch27-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "2, 4, 6, 8, 10 දත්තවල මධ්‍යන්‍යය කීයද?",
-   "promptEn": "What is the mean of 2, 4, 6, 8, 10?",
-   "answer": "6",
-   "explanation": "එකතුව 30 ÷ 5 = 6.",
-   "explanationEn": "Total 30 ÷ 5 = 6.",
-   "learningOutcome": "Find the mean"
-  },
-  {
-   "key": "g8-ch27-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "7, 3, 9, 5, 1 දත්තවල මධ්‍යස්ථය කීයද?",
-   "promptEn": "What is the median of 7, 3, 9, 5, 1?",
-   "answer": "5",
-   "explanation": "පිළිවෙළට: 1, 3, 5, 7, 9. මැද අගය 5.",
-   "explanationEn": "In order: 1, 3, 5, 7, 9. The middle value is 5.",
-   "learningOutcome": "Find the median"
-  },
-  {
-   "key": "g8-ch27-q05",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "4, 8, 6, 2 දත්තවල මධ්‍යස්ථය කීයද?",
-   "promptEn": "What is the median of 4, 8, 6, 2?",
-   "answer": "5",
-   "explanation": "පිළිවෙළට: 2, 4, 6, 8. මැද අගයන් දෙකේ මධ්‍යන්‍යය (4 + 6) ÷ 2 = 5.",
-   "explanationEn": "In order: 2, 4, 6, 8. The mean of the two middle values is (4 + 6) ÷ 2 = 5.",
-   "learningOutcome": "Find the median"
-  },
-  {
-   "key": "g8-ch27-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ලකුණු 12, 15, 18, 15, 20 හි මධ්‍යන්‍යය කීයද?",
-   "promptEn": "Find the mean of the marks 12, 15, 18, 15, 20.",
-   "answer": "16",
-   "explanation": "එකතුව 80 ÷ 5 = 16.",
-   "explanationEn": "Total 80 ÷ 5 = 16.",
-   "learningOutcome": "Find the mean"
-  },
-  {
-   "key": "g8-ch27-q07",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "කඳ හා කොළ සටහනක \"3 | 2 5 8\" යන්නෙන් දැක්වෙන අගයන් මොනවාද? (කඳ = දහය)",
-   "promptEn": "In a stem and leaf diagram, what values does \"3 | 2 5 8\" show? (stem = tens)",
-   "options": [
-    "32, 35, 38",
-    "3, 2, 5, 8",
-    "23, 53, 83",
-    "325, 8"
-   ],
-   "optionsEn": [
-    "32, 35, 38",
-    "3, 2, 5, 8",
-    "23, 53, 83",
-    "325, 8"
-   ],
-   "correct": 0,
-   "explanation": "කඳ 3 (දහය) හා කොළ 2, 5, 8 (ඒකක): 32, 35, 38.",
-   "explanationEn": "Stem 3 (tens) with leaves 2, 5, 8 (ones): 32, 35, 38.",
-   "learningOutcome": "Read a stem and leaf diagram"
-  },
-  {
-   "key": "g8-ch27-q08",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "කඳ හා කොළ සටහනක: 1 | 4 7, 2 | 0 3 9, 3 | 1. උපරිම අගය කීයද?",
-   "promptEn": "A stem and leaf diagram shows 1 | 4 7, 2 | 0 3 9, 3 | 1. What is the maximum value?",
-   "answer": "31",
-   "explanation": "අවසාන කඳ 3 හා කොළ 1: 31.",
-   "explanationEn": "The last stem 3 with leaf 1 gives 31.",
-   "learningOutcome": "Find the maximum from a stem and leaf diagram"
-  },
-  {
-   "key": "g8-ch27-q09",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "කඳ හා කොළ සටහනක: 1 | 4 7, 2 | 0 3 9, 3 | 1. පරාසය කීයද?",
-   "promptEn": "A stem and leaf diagram shows 1 | 4 7, 2 | 0 3 9, 3 | 1. What is the range?",
-   "answer": "17",
-   "explanation": "උපරිම 31, අවම 14. 31 − 14 = 17.",
-   "explanationEn": "Maximum 31, minimum 14: 31 − 14 = 17.",
-   "learningOutcome": "Find the range from a stem and leaf diagram"
-  },
-  {
-   "key": "g8-ch27-q10",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "මධ්‍යස්ථය සෙවීමට පෙර දත්ත පිළිවෙළට සකස් කළ යුතුය.",
-   "promptEn": "Data must be put in order before finding the median.",
-   "correct": 0,
-   "explanation": "මධ්‍යස්ථය යනු පිළිවෙළට සකසූ දත්තවල මැද අගයයි.",
-   "explanationEn": "The median is the middle value of the ordered data.",
-   "learningOutcome": "Find the median"
-  },
-  {
-   "key": "g8-ch27-q11",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "දත්ත කුලකයකට තිබිය හැක්කේ එක් මාතයක් පමණි.",
-   "promptEn": "A data set can have only one mode.",
-   "correct": 1,
-   "explanation": "වැඩිම වාර ගණනක් ඇති අගයන් දෙකක් හෝ කිහිපයක් තිබිය හැක.",
-   "explanationEn": "Two or more values can share the highest frequency.",
-   "learningOutcome": "Find the mode"
-  },
-  {
-   "key": "g8-ch27-q12",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "5, 5, 6, 8, 8 දත්තවල මාතය කුමක්ද?",
-   "promptEn": "What is the mode of 5, 5, 6, 8, 8?",
-   "options": [
-    "5 හා 8",
-    "5 පමණි",
-    "8 පමණි",
-    "6"
-   ],
-   "optionsEn": [
-    "5 and 8",
-    "Only 5",
-    "Only 8",
-    "6"
-   ],
-   "correct": 0,
-   "explanation": "5 හා 8 දෙකම දෙවරක් ඇත.",
-   "explanationEn": "5 and 8 both appear twice.",
-   "learningOutcome": "Find the mode"
-  },
-  {
-   "key": "g8-ch27-q13",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "සංඛ්‍යා 4 ක මධ්‍යන්‍යය 10 කි. එයින් තුනක් 8, 12, 9 නම් හතරවැන්න කීයද?",
-   "promptEn": "The mean of 4 numbers is 10. Three of them are 8, 12 and 9. What is the fourth?",
-   "answer": "11",
-   "explanation": "එකතුව 40. 40 − (8 + 12 + 9) = 11.",
-   "explanationEn": "The total is 40, so 40 − (8 + 12 + 9) = 11.",
-   "learningOutcome": "Find the mean"
-  },
-  {
-   "key": "g8-ch27-q14",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "2, 3, 3, 4, 100 දත්ත කුලකයට වඩාත් සුදුසු සාමාන්‍ය අගය කුමක්ද?",
-   "promptEn": "For the data 2, 3, 3, 4, 100, which average best describes a typical value?",
-   "options": [
-    "මධ්‍යස්ථය (3)",
-    "මධ්‍යන්‍යය (22.4)",
-    "පරාසය (98)",
-    "උපරිම අගය (100)"
-   ],
-   "optionsEn": [
-    "The median (3)",
-    "The mean (22.4)",
-    "The range (98)",
-    "The maximum (100)"
-   ],
-   "correct": 0,
-   "explanation": "100 අතිශය අගයක් නිසා මධ්‍යන්‍යය විශාල වේ. මධ්‍යස්ථය 3 සාමාන්‍ය අගය හොඳින් දක්වයි.",
-   "explanationEn": "The extreme value 100 pulls the mean up; the median 3 shows a typical value better.",
-   "learningOutcome": "Interpret mean and median"
-  },
-  {
-   "key": "g8-ch27-q15",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "6, 6, 6, 6 දත්තවල පරාසය 0 වේ.",
-   "promptEn": "The range of 6, 6, 6, 6 is 0.",
-   "correct": 0,
-   "explanation": "6 − 6 = 0.",
-   "explanationEn": "6 − 6 = 0.",
-   "learningOutcome": "Find the range"
-  }
- ]
+    "number": 27,
+    "part": 2,
+    "title": "දත්ත නිරූපණය හා අර්ථකථනය",
+    "titleEn": "Data Representation and Interpretation",
+    "outcomes": [
+        "දත්ත කඳ හා කොළ සටහනකින් නිරූපණය කිරීම",
+        "කඳ හා කොළ සටහනක් භාවිතයෙන් උපරිම අගය, අවම අගය හා පරාසය සෙවීම",
+        "අමු දත්තවල මාතය, මධ්‍යස්ථය, මධ්‍යන්‍යය හා පරාසය සෙවීම"
+    ],
+    "outcomesEn": [
+        "Represent data in a stem and leaf diagram",
+        "Find the maximum, minimum and range using a stem and leaf diagram",
+        "Find the mode, median, mean and range of raw data"
+    ],
+    "questions": [
+        {
+            "key": "g8-ch27-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "4, 7, 7, 9, 3, 7, 5 දත්තවල මාතය කුමක්ද?",
+            "promptEn": "What is the mode of 4, 7, 7, 9, 3, 7, 5?",
+            "answer": "7",
+            "explanation": "වැඩිම වාර ගණනක් (3 වරක්) ඇති අගය 7.",
+            "explanationEn": "7 appears most often (3 times).",
+            "learningOutcome": "Find the mode"
+        },
+        {
+            "key": "g8-ch27-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "3, 8, 5, 10, 4 දත්තවල පරාසය කීයද?",
+            "promptEn": "What is the range of 3, 8, 5, 10, 4?",
+            "answer": "7",
+            "explanation": "උපරිම − අවම = 10 − 3 = 7.",
+            "explanationEn": "Maximum − minimum = 10 − 3 = 7.",
+            "learningOutcome": "Find the range"
+        },
+        {
+            "key": "g8-ch27-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "2, 4, 6, 8, 10 දත්තවල මධ්‍යන්‍යය කීයද?",
+            "promptEn": "What is the mean of 2, 4, 6, 8, 10?",
+            "answer": "6",
+            "explanation": "එකතුව 30 ÷ 5 = 6.",
+            "explanationEn": "Total 30 ÷ 5 = 6.",
+            "learningOutcome": "Find the mean"
+        },
+        {
+            "key": "g8-ch27-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "7, 3, 9, 5, 1 දත්තවල මධ්‍යස්ථය කීයද?",
+            "promptEn": "What is the median of 7, 3, 9, 5, 1?",
+            "answer": "5",
+            "explanation": "පිළිවෙළට: 1, 3, 5, 7, 9. මැද අගය 5.",
+            "explanationEn": "In order: 1, 3, 5, 7, 9. The middle value is 5.",
+            "learningOutcome": "Find the median"
+        },
+        {
+            "key": "g8-ch27-q05",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "4, 8, 6, 2 දත්තවල මධ්‍යස්ථය කීයද?",
+            "promptEn": "What is the median of 4, 8, 6, 2?",
+            "answer": "5",
+            "explanation": "පිළිවෙළට: 2, 4, 6, 8. මැද අගයන් දෙකේ මධ්‍යන්‍යය (4 + 6) ÷ 2 = 5.",
+            "explanationEn": "In order: 2, 4, 6, 8. The mean of the two middle values is (4 + 6) ÷ 2 = 5.",
+            "learningOutcome": "Find the median"
+        },
+        {
+            "key": "g8-ch27-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ලකුණු 12, 15, 18, 15, 20 හි මධ්‍යන්‍යය කීයද?",
+            "promptEn": "Find the mean of the marks 12, 15, 18, 15, 20.",
+            "answer": "16",
+            "explanation": "එකතුව 80 ÷ 5 = 16.",
+            "explanationEn": "Total 80 ÷ 5 = 16.",
+            "learningOutcome": "Find the mean"
+        },
+        {
+            "key": "g8-ch27-q07",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "කඳ හා කොළ සටහනක \"3 | 2 5 8\" යන්නෙන් දැක්වෙන අගයන් මොනවාද? (කඳ = දහය)",
+            "promptEn": "In a stem and leaf diagram, what values does \"3 | 2 5 8\" show? (stem = tens)",
+            "options": [
+                "32, 35, 38",
+                "3, 2, 5, 8",
+                "23, 53, 83",
+                "325, 8"
+            ],
+            "optionsEn": [
+                "32, 35, 38",
+                "3, 2, 5, 8",
+                "23, 53, 83",
+                "325, 8"
+            ],
+            "correct": 0,
+            "explanation": "කඳ 3 (දහය) හා කොළ 2, 5, 8 (ඒකක): 32, 35, 38.",
+            "explanationEn": "Stem 3 (tens) with leaves 2, 5, 8 (ones): 32, 35, 38.",
+            "learningOutcome": "Read a stem and leaf diagram"
+        },
+        {
+            "key": "g8-ch27-q08",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "කඳ හා කොළ සටහනක: 1 | 4 7, 2 | 0 3 9, 3 | 1. උපරිම අගය කීයද?",
+            "promptEn": "A stem and leaf diagram shows 1 | 4 7, 2 | 0 3 9, 3 | 1. What is the maximum value?",
+            "answer": "31",
+            "explanation": "අවසාන කඳ 3 හා කොළ 1: 31.",
+            "explanationEn": "The last stem 3 with leaf 1 gives 31.",
+            "learningOutcome": "Find the maximum from a stem and leaf diagram"
+        },
+        {
+            "key": "g8-ch27-q09",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "කඳ හා කොළ සටහනක: 1 | 4 7, 2 | 0 3 9, 3 | 1. පරාසය කීයද?",
+            "promptEn": "A stem and leaf diagram shows 1 | 4 7, 2 | 0 3 9, 3 | 1. What is the range?",
+            "answer": "17",
+            "explanation": "උපරිම 31, අවම 14. 31 − 14 = 17.",
+            "explanationEn": "Maximum 31, minimum 14: 31 − 14 = 17.",
+            "learningOutcome": "Find the range from a stem and leaf diagram"
+        },
+        {
+            "key": "g8-ch27-q10",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "මධ්‍යස්ථය සෙවීමට පෙර දත්ත පිළිවෙළට සකස් කළ යුතුය.",
+            "promptEn": "Data must be put in order before finding the median.",
+            "correct": 0,
+            "explanation": "මධ්‍යස්ථය යනු පිළිවෙළට සකසූ දත්තවල මැද අගයයි.",
+            "explanationEn": "The median is the middle value of the ordered data.",
+            "learningOutcome": "Find the median"
+        },
+        {
+            "key": "g8-ch27-q11",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "දත්ත කුලකයකට තිබිය හැක්කේ එක් මාතයක් පමණි.",
+            "promptEn": "A data set can have only one mode.",
+            "correct": 1,
+            "explanation": "වැඩිම වාර ගණනක් ඇති අගයන් දෙකක් හෝ කිහිපයක් තිබිය හැක.",
+            "explanationEn": "Two or more values can share the highest frequency.",
+            "learningOutcome": "Find the mode"
+        },
+        {
+            "key": "g8-ch27-q12",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5, 5, 6, 8, 8 දත්තවල මාතය කුමක්ද?",
+            "promptEn": "What is the mode of 5, 5, 6, 8, 8?",
+            "options": [
+                "5 හා 8",
+                "5 පමණි",
+                "8 පමණි",
+                "6"
+            ],
+            "optionsEn": [
+                "5 and 8",
+                "Only 5",
+                "Only 8",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "5 හා 8 දෙකම දෙවරක් ඇත.",
+            "explanationEn": "5 and 8 both appear twice.",
+            "learningOutcome": "Find the mode"
+        },
+        {
+            "key": "g8-ch27-q13",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "සංඛ්‍යා 4 ක මධ්‍යන්‍යය 10 කි. එයින් තුනක් 8, 12, 9 නම් හතරවැන්න කීයද?",
+            "promptEn": "The mean of 4 numbers is 10. Three of them are 8, 12 and 9. What is the fourth?",
+            "answer": "11",
+            "explanation": "එකතුව 40. 40 − (8 + 12 + 9) = 11.",
+            "explanationEn": "The total is 40, so 40 − (8 + 12 + 9) = 11.",
+            "learningOutcome": "Find the mean"
+        },
+        {
+            "key": "g8-ch27-q14",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "2, 3, 3, 4, 100 දත්ත කුලකයට වඩාත් සුදුසු සාමාන්‍ය අගය කුමක්ද?",
+            "promptEn": "For the data 2, 3, 3, 4, 100, which average best describes a typical value?",
+            "options": [
+                "මධ්‍යස්ථය (3)",
+                "මධ්‍යන්‍යය (22.4)",
+                "පරාසය (98)",
+                "උපරිම අගය (100)"
+            ],
+            "optionsEn": [
+                "The median (3)",
+                "The mean (22.4)",
+                "The range (98)",
+                "The maximum (100)"
+            ],
+            "correct": 0,
+            "explanation": "100 අතිශය අගයක් නිසා මධ්‍යන්‍යය විශාල වේ. මධ්‍යස්ථය 3 සාමාන්‍ය අගය හොඳින් දක්වයි.",
+            "explanationEn": "The extreme value 100 pulls the mean up; the median 3 shows a typical value better.",
+            "learningOutcome": "Interpret mean and median"
+        },
+        {
+            "key": "g8-ch27-q15",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "6, 6, 6, 6 දත්තවල පරාසය 0 වේ.",
+            "promptEn": "The range of 6, 6, 6, 6 is 0.",
+            "correct": 0,
+            "explanation": "6 − 6 = 0.",
+            "explanationEn": "6 − 6 = 0.",
+            "learningOutcome": "Find the range"
+        },
+        {
+            "key": "g8-ch27-g001",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 3, 4, 6, 10, 11",
+            "promptEn": "Median of 3, 4, 6, 10, 11",
+            "options": [
+                "9",
+                "6",
+                "7",
+                "4"
+            ],
+            "optionsEn": [
+                "9",
+                "6",
+                "7",
+                "4"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g002",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 2, 7, 8, 9, 10",
+            "promptEn": "Range of 2, 7, 8, 9, 10",
+            "options": [
+                "11",
+                "6",
+                "9",
+                "8"
+            ],
+            "optionsEn": [
+                "11",
+                "6",
+                "9",
+                "8"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g003",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 8, 8, 10, 12",
+            "promptEn": "Median of 2, 8, 8, 10, 12",
+            "options": [
+                "6",
+                "9",
+                "11",
+                "8"
+            ],
+            "optionsEn": [
+                "6",
+                "9",
+                "11",
+                "8"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g004",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 4, 5, 8, 8, 12",
+            "promptEn": "Range of 4, 5, 8, 8, 12",
+            "options": [
+                "6",
+                "11",
+                "9",
+                "8"
+            ],
+            "optionsEn": [
+                "6",
+                "11",
+                "9",
+                "8"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g005",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 2, 3, 6, 7, 11",
+            "promptEn": "Range of 2, 3, 6, 7, 11",
+            "options": [
+                "10",
+                "7",
+                "9",
+                "12"
+            ],
+            "optionsEn": [
+                "10",
+                "7",
+                "9",
+                "12"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g006",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 4, 11, 11, 12, 12",
+            "promptEn": "Median of 4, 11, 11, 12, 12",
+            "options": [
+                "12",
+                "11",
+                "9",
+                "14"
+            ],
+            "optionsEn": [
+                "12",
+                "11",
+                "9",
+                "14"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 11",
+            "explanationEn": "Correct answer: 11",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g007",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 3, 5, 8, 9, 10",
+            "promptEn": "Range of 3, 5, 8, 9, 10",
+            "options": [
+                "8",
+                "5",
+                "7",
+                "10"
+            ],
+            "optionsEn": [
+                "8",
+                "5",
+                "7",
+                "10"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g008",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 3, 4, 7, 8",
+            "promptEn": "Median of 2, 3, 4, 7, 8",
+            "options": [
+                "4",
+                "5",
+                "7",
+                "2"
+            ],
+            "optionsEn": [
+                "4",
+                "5",
+                "7",
+                "2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g009",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යන්‍යය: 2, 4, 5, 8, 11",
+            "promptEn": "Mean of 2, 4, 5, 8, 11",
+            "options": [
+                "4",
+                "7",
+                "9",
+                "6"
+            ],
+            "optionsEn": [
+                "4",
+                "7",
+                "9",
+                "6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g010",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 6, 7, 9, 9",
+            "promptEn": "Median of 2, 6, 7, 9, 9",
+            "options": [
+                "7",
+                "8",
+                "10",
+                "5"
+            ],
+            "optionsEn": [
+                "7",
+                "8",
+                "10",
+                "5"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g011",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 3, 5, 10, 12, 12",
+            "promptEn": "Median of 3, 5, 10, 12, 12",
+            "options": [
+                "13",
+                "11",
+                "8",
+                "10"
+            ],
+            "optionsEn": [
+                "13",
+                "11",
+                "8",
+                "10"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g012",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 2, 3, 7, 11, 12",
+            "promptEn": "Range of 2, 3, 7, 11, 12",
+            "options": [
+                "11",
+                "10",
+                "13",
+                "8"
+            ],
+            "optionsEn": [
+                "11",
+                "10",
+                "13",
+                "8"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g013",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 4, 6, 7, 11",
+            "promptEn": "Median of 2, 4, 6, 7, 11",
+            "options": [
+                "9",
+                "6",
+                "4",
+                "7"
+            ],
+            "optionsEn": [
+                "9",
+                "6",
+                "4",
+                "7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g014",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 3, 6, 7, 10",
+            "promptEn": "Median of 2, 3, 6, 7, 10",
+            "options": [
+                "4",
+                "6",
+                "7",
+                "9"
+            ],
+            "optionsEn": [
+                "4",
+                "6",
+                "7",
+                "9"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g015",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 3, 3, 5, 6, 7",
+            "promptEn": "Median of 3, 3, 5, 6, 7",
+            "options": [
+                "6",
+                "3",
+                "5",
+                "8"
+            ],
+            "optionsEn": [
+                "6",
+                "3",
+                "5",
+                "8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g016",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 2, 6, 6, 7, 9",
+            "promptEn": "Range of 2, 6, 6, 7, 9",
+            "options": [
+                "10",
+                "8",
+                "5",
+                "7"
+            ],
+            "optionsEn": [
+                "10",
+                "8",
+                "5",
+                "7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g017",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යන්‍යය: 2, 5, 10, 11, 12",
+            "promptEn": "Mean of 2, 5, 10, 11, 12",
+            "options": [
+                "8",
+                "11",
+                "9",
+                "6"
+            ],
+            "optionsEn": [
+                "8",
+                "11",
+                "9",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g018",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 3, 6, 7, 11, 12",
+            "promptEn": "Median of 3, 6, 7, 11, 12",
+            "options": [
+                "10",
+                "8",
+                "5",
+                "7"
+            ],
+            "optionsEn": [
+                "10",
+                "8",
+                "5",
+                "7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g019",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 3, 4, 6, 7, 12",
+            "promptEn": "Range of 3, 4, 6, 7, 12",
+            "options": [
+                "9",
+                "7",
+                "12",
+                "10"
+            ],
+            "optionsEn": [
+                "9",
+                "7",
+                "12",
+                "10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g020",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 2, 6, 7, 10, 11",
+            "promptEn": "Range of 2, 6, 7, 10, 11",
+            "options": [
+                "7",
+                "12",
+                "10",
+                "9"
+            ],
+            "optionsEn": [
+                "7",
+                "12",
+                "10",
+                "9"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g021",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 4, 6, 10, 11, 12",
+            "promptEn": "Median of 4, 6, 10, 11, 12",
+            "options": [
+                "13",
+                "11",
+                "10",
+                "8"
+            ],
+            "optionsEn": [
+                "13",
+                "11",
+                "10",
+                "8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g022",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යන්‍යය: 2, 7, 10, 10, 11",
+            "promptEn": "Mean of 2, 7, 10, 10, 11",
+            "options": [
+                "8",
+                "11",
+                "9",
+                "6"
+            ],
+            "optionsEn": [
+                "8",
+                "11",
+                "9",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g023",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 4, 7, 8, 9, 10",
+            "promptEn": "Range of 4, 7, 8, 9, 10",
+            "options": [
+                "6",
+                "7",
+                "4",
+                "9"
+            ],
+            "optionsEn": [
+                "6",
+                "7",
+                "4",
+                "9"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g024",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 3, 4, 7, 7, 10",
+            "promptEn": "Median of 3, 4, 7, 7, 10",
+            "options": [
+                "10",
+                "5",
+                "8",
+                "7"
+            ],
+            "optionsEn": [
+                "10",
+                "5",
+                "8",
+                "7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g025",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 2, 2, 6, 9, 9",
+            "promptEn": "Range of 2, 2, 6, 9, 9",
+            "options": [
+                "7",
+                "5",
+                "8",
+                "10"
+            ],
+            "optionsEn": [
+                "7",
+                "5",
+                "8",
+                "10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g026",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යන්‍යය: 2, 3, 7, 7, 11",
+            "promptEn": "Mean of 2, 3, 7, 7, 11",
+            "options": [
+                "4",
+                "6",
+                "9",
+                "7"
+            ],
+            "optionsEn": [
+                "4",
+                "6",
+                "9",
+                "7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g027",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 3, 6, 9, 11",
+            "promptEn": "Median of 2, 3, 6, 9, 11",
+            "options": [
+                "6",
+                "9",
+                "7",
+                "4"
+            ],
+            "optionsEn": [
+                "6",
+                "9",
+                "7",
+                "4"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g028",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 3, 4, 6, 8, 11",
+            "promptEn": "Range of 3, 4, 6, 8, 11",
+            "options": [
+                "8",
+                "6",
+                "9",
+                "11"
+            ],
+            "optionsEn": [
+                "8",
+                "6",
+                "9",
+                "11"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g029",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 5, 6, 7, 7, 9",
+            "promptEn": "Range of 5, 6, 7, 7, 9",
+            "options": [
+                "7",
+                "5",
+                "4",
+                "2"
+            ],
+            "optionsEn": [
+                "7",
+                "5",
+                "4",
+                "2"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g030",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 3, 4, 8, 11",
+            "promptEn": "Median of 2, 3, 4, 8, 11",
+            "options": [
+                "4",
+                "5",
+                "2",
+                "7"
+            ],
+            "optionsEn": [
+                "4",
+                "5",
+                "2",
+                "7"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g031",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 3, 6, 6, 11, 12",
+            "promptEn": "Median of 3, 6, 6, 11, 12",
+            "options": [
+                "9",
+                "6",
+                "4",
+                "7"
+            ],
+            "optionsEn": [
+                "9",
+                "6",
+                "4",
+                "7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g032",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 6, 10, 10, 10, 10",
+            "promptEn": "Range of 6, 10, 10, 10, 10",
+            "options": [
+                "5",
+                "2",
+                "7",
+                "4"
+            ],
+            "optionsEn": [
+                "5",
+                "2",
+                "7",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        },
+        {
+            "key": "g8-ch27-g033",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 4, 5, 9, 11, 12",
+            "promptEn": "Range of 4, 5, 9, 11, 12",
+            "options": [
+                "11",
+                "6",
+                "9",
+                "8"
+            ],
+            "optionsEn": [
+                "11",
+                "6",
+                "9",
+                "8"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Data Representation and Interpretation: practice (data)"
+        }
+    ]
 }

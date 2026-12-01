@@ -1,231 +1,731 @@
 {
- "number": 16,
- "part": 2,
- "title": "ගුණෝත්තර ශ්‍රේඪි",
- "titleEn": "Geometric Progressions",
- "outcomes": [
-  "ගුණෝත්තර ශ්‍රේඪි හඳුනා ගැනීම",
-  "n වන පදය හා පළමු පද n හි එකතුව සඳහා සූත්‍ර භාවිතය",
-  "ගුණෝත්තර ශ්‍රේඪි ආශ්‍රිත ගැටලු විසඳීම"
- ],
- "outcomesEn": [
-  "Identify geometric progressions",
-  "Use the formulae for the nth term and the sum of the first n terms",
-  "Solve problems on geometric progressions"
- ],
- "questions": [
-  {
-   "key": "g11-ch16-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "2, 6, 18, 54, ... ගුණෝත්තර ශ්‍රේඪියේ පොදු අනුපාතය කීයද?",
-   "promptEn": "What is the common ratio of the GP 2, 6, 18, 54, ...?",
-   "answer": "3",
-   "explanation": "6 ÷ 2 = 3.",
-   "explanationEn": "6 ÷ 2 = 3.",
-   "learningOutcome": "Identify geometric progressions"
-  },
-  {
-   "key": "g11-ch16-q02",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "3, 6, 12, ... ගුණෝත්තර ශ්‍රේඪියේ 6 වන පදය කීයද?",
-   "promptEn": "What is the 6th term of the GP 3, 6, 12, ...?",
-   "answer": "96",
-   "explanation": "Tₙ = arⁿ⁻¹ = 3 × 2⁵ = 96.",
-   "explanationEn": "Tₙ = arⁿ⁻¹ = 3 × 2⁵ = 96.",
-   "learningOutcome": "Find the nth term of a GP"
-  },
-  {
-   "key": "g11-ch16-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "64, 32, 16, ... ගුණෝත්තර ශ්‍රේඪියේ 5 වන පදය කීයද?",
-   "promptEn": "What is the 5th term of the GP 64, 32, 16, ...?",
-   "answer": "4",
-   "explanation": "64 × (½)⁴ = 4.",
-   "explanationEn": "64 × (½)⁴ = 4.",
-   "learningOutcome": "Find the nth term of a GP"
-  },
-  {
-   "key": "g11-ch16-q04",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "1, 2, 4, ... ගුණෝත්තර ශ්‍රේඪියේ පළමු පද 8 හි එකතුව කීයද?",
-   "promptEn": "What is the sum of the first 8 terms of the GP 1, 2, 4, ...?",
-   "answer": "255",
-   "explanation": "Sₙ = a(rⁿ − 1)/(r − 1) = 2⁸ − 1 = 255.",
-   "explanationEn": "Sₙ = a(rⁿ − 1)/(r − 1) = 2⁸ − 1 = 255.",
-   "learningOutcome": "Find the sum of a GP"
-  },
-  {
-   "key": "g11-ch16-q05",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "2, 6, 18, ... ගුණෝත්තර ශ්‍රේඪියේ පළමු පද 4 හි එකතුව කීයද?",
-   "promptEn": "What is the sum of the first 4 terms of the GP 2, 6, 18, ...?",
-   "answer": "80",
-   "explanation": "2 + 6 + 18 + 54 = 80.",
-   "explanationEn": "2 + 6 + 18 + 54 = 80.",
-   "learningOutcome": "Find the sum of a GP"
-  },
-  {
-   "key": "g11-ch16-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "5, 10, 20, ... ගුණෝත්තර ශ්‍රේඪියේ 320 යනු කීවෙනි පදයද?",
-   "promptEn": "Which term of the GP 5, 10, 20, ... is 320?",
-   "answer": "7",
-   "explanation": "5 × 2ⁿ⁻¹ = 320 → 2ⁿ⁻¹ = 64 → n = 7.",
-   "explanationEn": "5 × 2ⁿ⁻¹ = 320, so 2ⁿ⁻¹ = 64 and n = 7.",
-   "learningOutcome": "Find the position of a term"
-  },
-  {
-   "key": "g11-ch16-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ගුණෝත්තර ශ්‍රේඪියක පළමු පදය 4 හා 3 වන පදය 36 නම් ධන පොදු අනුපාතය කීයද?",
-   "promptEn": "A GP has first term 4 and third term 36. What is the positive common ratio?",
-   "answer": "3",
-   "explanation": "4r² = 36 → r = 3.",
-   "explanationEn": "4r² = 36, so r = 3.",
-   "learningOutcome": "Solve problems on GPs"
-  },
-  {
-   "key": "g11-ch16-q08",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "ගුණෝත්තර ශ්‍රේඪියක n වන පදය සඳහා සූත්‍රය කුමක්ද?",
-   "promptEn": "What is the formula for the nth term of a GP?",
-   "options": [
-    "arⁿ⁻¹",
-    "arⁿ",
-    "a + (n − 1)r",
-    "a(n − 1)r"
-   ],
-   "optionsEn": [
-    "arⁿ⁻¹",
-    "arⁿ",
-    "a + (n − 1)r",
-    "a(n − 1)r"
-   ],
-   "correct": 0,
-   "explanation": "Tₙ = arⁿ⁻¹.",
-   "explanationEn": "Tₙ = arⁿ⁻¹.",
-   "learningOutcome": "Find the nth term of a GP"
-  },
-  {
-   "key": "g11-ch16-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පහත දැක්වෙන ඒවා අතරින් ගුණෝත්තර ශ්‍රේඪියක් කුමක්ද?",
-   "promptEn": "Which of these is a geometric progression?",
-   "options": [
-    "5, 15, 45, 135, ...",
-    "5, 10, 15, 20, ...",
-    "1, 4, 9, 16, ...",
-    "2, 3, 5, 8, ..."
-   ],
-   "optionsEn": [
-    "5, 15, 45, 135, ...",
-    "5, 10, 15, 20, ...",
-    "1, 4, 9, 16, ...",
-    "2, 3, 5, 8, ..."
-   ],
-   "correct": 0,
-   "explanation": "නියත අනුපාතය 3.",
-   "explanationEn": "Constant ratio 3.",
-   "learningOutcome": "Identify geometric progressions"
-  },
-  {
-   "key": "g11-ch16-q10",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "81, 27, 9, 3, ... ගුණෝත්තර ශ්‍රේඪියේ පොදු අනුපාතය කුමක්ද?",
-   "promptEn": "What is the common ratio of the GP 81, 27, 9, 3, ...?",
-   "options": [
-    "1/3",
-    "3",
-    "−3",
-    "1/9"
-   ],
-   "optionsEn": [
-    "1/3",
-    "3",
-    "−3",
-    "1/9"
-   ],
-   "correct": 0,
-   "explanation": "27 ÷ 81 = 1/3.",
-   "explanationEn": "27 ÷ 81 = 1/3.",
-   "learningOutcome": "Identify geometric progressions"
-  },
-  {
-   "key": "g11-ch16-q11",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "බැක්ටීරියා ගණනක් සෑම පැයකම දෙගුණ වේ. මුලින් 100 ක් නම් පැය 5 කට පසු ගණන කීයද?",
-   "promptEn": "A bacteria count doubles every hour. Starting at 100, how many are there after 5 hours?",
-   "options": [
-    "3 200",
-    "1 600",
-    "500",
-    "6 400"
-   ],
-   "optionsEn": [
-    "3 200",
-    "1 600",
-    "500",
-    "6 400"
-   ],
-   "correct": 0,
-   "explanation": "100 × 2⁵ = 3200.",
-   "explanationEn": "100 × 2⁵ = 3200.",
-   "learningOutcome": "Solve problems on GPs"
-  },
-  {
-   "key": "g11-ch16-q12",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "ගුණෝත්තර ශ්‍රේඪියක යාබද පද දෙකක අනුපාතය නියතයකි.",
-   "promptEn": "In a GP, the ratio of consecutive terms is constant.",
-   "correct": 0,
-   "explanation": "එය පොදු අනුපාතයයි.",
-   "explanationEn": "That is the common ratio.",
-   "learningOutcome": "Identify geometric progressions"
-  },
-  {
-   "key": "g11-ch16-q13",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "2, 4, 6, 8, ... ගුණෝත්තර ශ්‍රේඪියකි.",
-   "promptEn": "2, 4, 6, 8, ... is a geometric progression.",
-   "correct": 1,
-   "explanation": "අනුපාත 2, 1.5, ... වෙනස් ය; එය සමාන්තර ශ්‍රේඪියකි.",
-   "explanationEn": "The ratios 2, 1.5, ... vary; it is an arithmetic progression.",
-   "learningOutcome": "Identify geometric progressions"
-  },
-  {
-   "key": "g11-ch16-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "පොදු අනුපාතය සෘණ වන ගුණෝත්තර ශ්‍රේඪියක පදවල ලකුණු මාරුවෙන් මාරුවට වෙනස් වේ.",
-   "promptEn": "In a GP with a negative common ratio, the signs of the terms alternate.",
-   "correct": 0,
-   "explanation": "උදා: 1, −2, 4, −8, ...",
-   "explanationEn": "For example 1, −2, 4, −8, ...",
-   "learningOutcome": "Identify geometric progressions"
-  },
-  {
-   "key": "g11-ch16-q15",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "1, −2, 4, −8, ... ගුණෝත්තර ශ්‍රේඪියේ 6 වන පදය කීයද?",
-   "promptEn": "What is the 6th term of the GP 1, −2, 4, −8, ...?",
-   "answer": "-32",
-   "explanation": "1 × (−2)⁵ = −32.",
-   "explanationEn": "1 × (−2)⁵ = −32.",
-   "learningOutcome": "Find the nth term of a GP"
-  }
- ]
+    "number": 16,
+    "part": 2,
+    "title": "ගුණෝත්තර ශ්‍රේඪි",
+    "titleEn": "Geometric Progressions",
+    "outcomes": [
+        "ගුණෝත්තර ශ්‍රේඪි හඳුනා ගැනීම",
+        "n වන පදය හා පළමු පද n හි එකතුව සඳහා සූත්‍ර භාවිතය",
+        "ගුණෝත්තර ශ්‍රේඪි ආශ්‍රිත ගැටලු විසඳීම"
+    ],
+    "outcomesEn": [
+        "Identify geometric progressions",
+        "Use the formulae for the nth term and the sum of the first n terms",
+        "Solve problems on geometric progressions"
+    ],
+    "questions": [
+        {
+            "key": "g11-ch16-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "2, 6, 18, 54, ... ගුණෝත්තර ශ්‍රේඪියේ පොදු අනුපාතය කීයද?",
+            "promptEn": "What is the common ratio of the GP 2, 6, 18, 54, ...?",
+            "answer": "3",
+            "explanation": "6 ÷ 2 = 3.",
+            "explanationEn": "6 ÷ 2 = 3.",
+            "learningOutcome": "Identify geometric progressions"
+        },
+        {
+            "key": "g11-ch16-q02",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "3, 6, 12, ... ගුණෝත්තර ශ්‍රේඪියේ 6 වන පදය කීයද?",
+            "promptEn": "What is the 6th term of the GP 3, 6, 12, ...?",
+            "answer": "96",
+            "explanation": "Tₙ = arⁿ⁻¹ = 3 × 2⁵ = 96.",
+            "explanationEn": "Tₙ = arⁿ⁻¹ = 3 × 2⁵ = 96.",
+            "learningOutcome": "Find the nth term of a GP"
+        },
+        {
+            "key": "g11-ch16-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "64, 32, 16, ... ගුණෝත්තර ශ්‍රේඪියේ 5 වන පදය කීයද?",
+            "promptEn": "What is the 5th term of the GP 64, 32, 16, ...?",
+            "answer": "4",
+            "explanation": "64 × (½)⁴ = 4.",
+            "explanationEn": "64 × (½)⁴ = 4.",
+            "learningOutcome": "Find the nth term of a GP"
+        },
+        {
+            "key": "g11-ch16-q04",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "1, 2, 4, ... ගුණෝත්තර ශ්‍රේඪියේ පළමු පද 8 හි එකතුව කීයද?",
+            "promptEn": "What is the sum of the first 8 terms of the GP 1, 2, 4, ...?",
+            "answer": "255",
+            "explanation": "Sₙ = a(rⁿ − 1)/(r − 1) = 2⁸ − 1 = 255.",
+            "explanationEn": "Sₙ = a(rⁿ − 1)/(r − 1) = 2⁸ − 1 = 255.",
+            "learningOutcome": "Find the sum of a GP"
+        },
+        {
+            "key": "g11-ch16-q05",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "2, 6, 18, ... ගුණෝත්තර ශ්‍රේඪියේ පළමු පද 4 හි එකතුව කීයද?",
+            "promptEn": "What is the sum of the first 4 terms of the GP 2, 6, 18, ...?",
+            "answer": "80",
+            "explanation": "2 + 6 + 18 + 54 = 80.",
+            "explanationEn": "2 + 6 + 18 + 54 = 80.",
+            "learningOutcome": "Find the sum of a GP"
+        },
+        {
+            "key": "g11-ch16-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "5, 10, 20, ... ගුණෝත්තර ශ්‍රේඪියේ 320 යනු කීවෙනි පදයද?",
+            "promptEn": "Which term of the GP 5, 10, 20, ... is 320?",
+            "answer": "7",
+            "explanation": "5 × 2ⁿ⁻¹ = 320 → 2ⁿ⁻¹ = 64 → n = 7.",
+            "explanationEn": "5 × 2ⁿ⁻¹ = 320, so 2ⁿ⁻¹ = 64 and n = 7.",
+            "learningOutcome": "Find the position of a term"
+        },
+        {
+            "key": "g11-ch16-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ගුණෝත්තර ශ්‍රේඪියක පළමු පදය 4 හා 3 වන පදය 36 නම් ධන පොදු අනුපාතය කීයද?",
+            "promptEn": "A GP has first term 4 and third term 36. What is the positive common ratio?",
+            "answer": "3",
+            "explanation": "4r² = 36 → r = 3.",
+            "explanationEn": "4r² = 36, so r = 3.",
+            "learningOutcome": "Solve problems on GPs"
+        },
+        {
+            "key": "g11-ch16-q08",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "ගුණෝත්තර ශ්‍රේඪියක n වන පදය සඳහා සූත්‍රය කුමක්ද?",
+            "promptEn": "What is the formula for the nth term of a GP?",
+            "options": [
+                "arⁿ⁻¹",
+                "arⁿ",
+                "a + (n − 1)r",
+                "a(n − 1)r"
+            ],
+            "optionsEn": [
+                "arⁿ⁻¹",
+                "arⁿ",
+                "a + (n − 1)r",
+                "a(n − 1)r"
+            ],
+            "correct": 0,
+            "explanation": "Tₙ = arⁿ⁻¹.",
+            "explanationEn": "Tₙ = arⁿ⁻¹.",
+            "learningOutcome": "Find the nth term of a GP"
+        },
+        {
+            "key": "g11-ch16-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පහත දැක්වෙන ඒවා අතරින් ගුණෝත්තර ශ්‍රේඪියක් කුමක්ද?",
+            "promptEn": "Which of these is a geometric progression?",
+            "options": [
+                "5, 15, 45, 135, ...",
+                "5, 10, 15, 20, ...",
+                "1, 4, 9, 16, ...",
+                "2, 3, 5, 8, ..."
+            ],
+            "optionsEn": [
+                "5, 15, 45, 135, ...",
+                "5, 10, 15, 20, ...",
+                "1, 4, 9, 16, ...",
+                "2, 3, 5, 8, ..."
+            ],
+            "correct": 0,
+            "explanation": "නියත අනුපාතය 3.",
+            "explanationEn": "Constant ratio 3.",
+            "learningOutcome": "Identify geometric progressions"
+        },
+        {
+            "key": "g11-ch16-q10",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "81, 27, 9, 3, ... ගුණෝත්තර ශ්‍රේඪියේ පොදු අනුපාතය කුමක්ද?",
+            "promptEn": "What is the common ratio of the GP 81, 27, 9, 3, ...?",
+            "options": [
+                "1/3",
+                "3",
+                "−3",
+                "1/9"
+            ],
+            "optionsEn": [
+                "1/3",
+                "3",
+                "−3",
+                "1/9"
+            ],
+            "correct": 0,
+            "explanation": "27 ÷ 81 = 1/3.",
+            "explanationEn": "27 ÷ 81 = 1/3.",
+            "learningOutcome": "Identify geometric progressions"
+        },
+        {
+            "key": "g11-ch16-q11",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "බැක්ටීරියා ගණනක් සෑම පැයකම දෙගුණ වේ. මුලින් 100 ක් නම් පැය 5 කට පසු ගණන කීයද?",
+            "promptEn": "A bacteria count doubles every hour. Starting at 100, how many are there after 5 hours?",
+            "options": [
+                "3 200",
+                "1 600",
+                "500",
+                "6 400"
+            ],
+            "optionsEn": [
+                "3 200",
+                "1 600",
+                "500",
+                "6 400"
+            ],
+            "correct": 0,
+            "explanation": "100 × 2⁵ = 3200.",
+            "explanationEn": "100 × 2⁵ = 3200.",
+            "learningOutcome": "Solve problems on GPs"
+        },
+        {
+            "key": "g11-ch16-q12",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "ගුණෝත්තර ශ්‍රේඪියක යාබද පද දෙකක අනුපාතය නියතයකි.",
+            "promptEn": "In a GP, the ratio of consecutive terms is constant.",
+            "correct": 0,
+            "explanation": "එය පොදු අනුපාතයයි.",
+            "explanationEn": "That is the common ratio.",
+            "learningOutcome": "Identify geometric progressions"
+        },
+        {
+            "key": "g11-ch16-q13",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "2, 4, 6, 8, ... ගුණෝත්තර ශ්‍රේඪියකි.",
+            "promptEn": "2, 4, 6, 8, ... is a geometric progression.",
+            "correct": 1,
+            "explanation": "අනුපාත 2, 1.5, ... වෙනස් ය; එය සමාන්තර ශ්‍රේඪියකි.",
+            "explanationEn": "The ratios 2, 1.5, ... vary; it is an arithmetic progression.",
+            "learningOutcome": "Identify geometric progressions"
+        },
+        {
+            "key": "g11-ch16-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "පොදු අනුපාතය සෘණ වන ගුණෝත්තර ශ්‍රේඪියක පදවල ලකුණු මාරුවෙන් මාරුවට වෙනස් වේ.",
+            "promptEn": "In a GP with a negative common ratio, the signs of the terms alternate.",
+            "correct": 0,
+            "explanation": "උදා: 1, −2, 4, −8, ...",
+            "explanationEn": "For example 1, −2, 4, −8, ...",
+            "learningOutcome": "Identify geometric progressions"
+        },
+        {
+            "key": "g11-ch16-q15",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "1, −2, 4, −8, ... ගුණෝත්තර ශ්‍රේඪියේ 6 වන පදය කීයද?",
+            "promptEn": "What is the 6th term of the GP 1, −2, 4, −8, ...?",
+            "answer": "-32",
+            "explanation": "1 × (−2)⁵ = −32.",
+            "explanationEn": "1 × (−2)⁵ = −32.",
+            "learningOutcome": "Find the nth term of a GP"
+        },
+        {
+            "key": "g11-ch16-g001",
+            "generated": true,
+            "topic": "gp",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2, 4, … : පොදු අනුපාතය",
+            "promptEn": "Common ratio of 2, 4, 8, …",
+            "options": [
+                "0",
+                "2",
+                "5",
+                "3"
+            ],
+            "optionsEn": [
+                "0",
+                "2",
+                "5",
+                "3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Geometric Progressions: practice (gp)"
+        },
+        {
+            "key": "g11-ch16-g002",
+            "generated": true,
+            "topic": "gp",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4, 8, … : පොදු අනුපාතය",
+            "promptEn": "Common ratio of 4, 8, 16, …",
+            "options": [
+                "2",
+                "3",
+                "5",
+                "0"
+            ],
+            "optionsEn": [
+                "2",
+                "3",
+                "5",
+                "0"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Geometric Progressions: practice (gp)"
+        },
+        {
+            "key": "g11-ch16-g003",
+            "generated": true,
+            "topic": "gp",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3, 6, … : පොදු අනුපාතය",
+            "promptEn": "Common ratio of 3, 6, 12, …",
+            "options": [
+                "5",
+                "2",
+                "0",
+                "3"
+            ],
+            "optionsEn": [
+                "5",
+                "2",
+                "0",
+                "3"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Geometric Progressions: practice (gp)"
+        },
+        {
+            "key": "g11-ch16-g004",
+            "generated": true,
+            "topic": "gp",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1, 2, … : පොදු අනුපාතය",
+            "promptEn": "Common ratio of 1, 2, 4, …",
+            "options": [
+                "3",
+                "2",
+                "0",
+                "5"
+            ],
+            "optionsEn": [
+                "3",
+                "2",
+                "0",
+                "5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Geometric Progressions: practice (gp)"
+        },
+        {
+            "key": "g11-ch16-g005",
+            "generated": true,
+            "topic": "gp",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5, 15, … : පොදු අනුපාතය",
+            "promptEn": "Common ratio of 5, 15, 45, …",
+            "options": [
+                "1",
+                "4",
+                "3",
+                "6"
+            ],
+            "optionsEn": [
+                "1",
+                "4",
+                "3",
+                "6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Geometric Progressions: practice (gp)"
+        },
+        {
+            "key": "g11-ch16-g006",
+            "generated": true,
+            "topic": "gp",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3, 9, … : පොදු අනුපාතය",
+            "promptEn": "Common ratio of 3, 9, 27, …",
+            "options": [
+                "6",
+                "4",
+                "1",
+                "3"
+            ],
+            "optionsEn": [
+                "6",
+                "4",
+                "1",
+                "3"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Geometric Progressions: practice (gp)"
+        },
+        {
+            "key": "g11-ch16-g007",
+            "generated": true,
+            "topic": "gp",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4, 8, 16, … ඊළඟ පදය",
+            "promptEn": "Next term: 4, 8, 16, …",
+            "options": [
+                "30",
+                "33",
+                "42",
+                "32"
+            ],
+            "optionsEn": [
+                "30",
+                "33",
+                "42",
+                "32"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 32",
+            "explanationEn": "Correct answer: 32",
+            "learningOutcome": "Geometric Progressions: practice (gp)"
+        },
+        {
+            "key": "g11-ch16-g008",
+            "generated": true,
+            "topic": "gp",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4, 12, … : පොදු අනුපාතය",
+            "promptEn": "Common ratio of 4, 12, 36, …",
+            "options": [
+                "6",
+                "1",
+                "3",
+                "4"
+            ],
+            "optionsEn": [
+                "6",
+                "1",
+                "3",
+                "4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Geometric Progressions: practice (gp)"
+        },
+        {
+            "key": "g11-ch16-g009",
+            "generated": true,
+            "topic": "gp",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5, 15, 45, … ඊළඟ පදය",
+            "promptEn": "Next term: 5, 15, 45, …",
+            "options": [
+                "136",
+                "135",
+                "133",
+                "145"
+            ],
+            "optionsEn": [
+                "136",
+                "135",
+                "133",
+                "145"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 135",
+            "explanationEn": "Correct answer: 135",
+            "learningOutcome": "Geometric Progressions: practice (gp)"
+        },
+        {
+            "key": "g11-ch16-g010",
+            "generated": true,
+            "topic": "gp",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2, 6, … : පොදු අනුපාතය",
+            "promptEn": "Common ratio of 2, 6, 18, …",
+            "options": [
+                "1",
+                "6",
+                "3",
+                "4"
+            ],
+            "optionsEn": [
+                "1",
+                "6",
+                "3",
+                "4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Geometric Progressions: practice (gp)"
+        },
+        {
+            "key": "g11-ch16-g011",
+            "generated": true,
+            "topic": "gp",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3, 6, 12, … ඊළඟ පදය",
+            "promptEn": "Next term: 3, 6, 12, …",
+            "options": [
+                "34",
+                "25",
+                "24",
+                "22"
+            ],
+            "optionsEn": [
+                "34",
+                "25",
+                "24",
+                "22"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 24",
+            "explanationEn": "Correct answer: 24",
+            "learningOutcome": "Geometric Progressions: practice (gp)"
+        },
+        {
+            "key": "g11-ch16-g012",
+            "generated": true,
+            "topic": "gp",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1, 3, … : පොදු අනුපාතය",
+            "promptEn": "Common ratio of 1, 3, 9, …",
+            "options": [
+                "3",
+                "4",
+                "1",
+                "6"
+            ],
+            "optionsEn": [
+                "3",
+                "4",
+                "1",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Geometric Progressions: practice (gp)"
+        },
+        {
+            "key": "g11-ch16-g013",
+            "generated": true,
+            "topic": "gp",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1, 3, 9, … ඊළඟ පදය",
+            "promptEn": "Next term: 1, 3, 9, …",
+            "options": [
+                "37",
+                "25",
+                "27",
+                "28"
+            ],
+            "optionsEn": [
+                "37",
+                "25",
+                "27",
+                "28"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 27",
+            "explanationEn": "Correct answer: 27",
+            "learningOutcome": "Geometric Progressions: practice (gp)"
+        },
+        {
+            "key": "g11-ch16-g014",
+            "generated": true,
+            "topic": "gp",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1, 2, 4, … ඊළඟ පදය",
+            "promptEn": "Next term: 1, 2, 4, …",
+            "options": [
+                "8",
+                "11",
+                "9",
+                "6"
+            ],
+            "optionsEn": [
+                "8",
+                "11",
+                "9",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Geometric Progressions: practice (gp)"
+        },
+        {
+            "key": "g11-ch16-g015",
+            "generated": true,
+            "topic": "gp",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4, 12, 36, … ඊළඟ පදය",
+            "promptEn": "Next term: 4, 12, 36, …",
+            "options": [
+                "108",
+                "118",
+                "106",
+                "109"
+            ],
+            "optionsEn": [
+                "108",
+                "118",
+                "106",
+                "109"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 108",
+            "explanationEn": "Correct answer: 108",
+            "learningOutcome": "Geometric Progressions: practice (gp)"
+        },
+        {
+            "key": "g11-ch16-g016",
+            "generated": true,
+            "topic": "gp",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2, 6, 18, … ඊළඟ පදය",
+            "promptEn": "Next term: 2, 6, 18, …",
+            "options": [
+                "54",
+                "52",
+                "55",
+                "64"
+            ],
+            "optionsEn": [
+                "54",
+                "52",
+                "55",
+                "64"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 54",
+            "explanationEn": "Correct answer: 54",
+            "learningOutcome": "Geometric Progressions: practice (gp)"
+        },
+        {
+            "key": "g11-ch16-g017",
+            "generated": true,
+            "topic": "gp",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5, 10, 20, … ඊළඟ පදය",
+            "promptEn": "Next term: 5, 10, 20, …",
+            "options": [
+                "41",
+                "38",
+                "40",
+                "50"
+            ],
+            "optionsEn": [
+                "41",
+                "38",
+                "40",
+                "50"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 40",
+            "explanationEn": "Correct answer: 40",
+            "learningOutcome": "Geometric Progressions: practice (gp)"
+        },
+        {
+            "key": "g11-ch16-g018",
+            "generated": true,
+            "topic": "gp",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5, 10, … : පොදු අනුපාතය",
+            "promptEn": "Common ratio of 5, 10, 20, …",
+            "options": [
+                "0",
+                "2",
+                "3",
+                "5"
+            ],
+            "optionsEn": [
+                "0",
+                "2",
+                "3",
+                "5"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2",
+            "explanationEn": "Correct answer: 2",
+            "learningOutcome": "Geometric Progressions: practice (gp)"
+        },
+        {
+            "key": "g11-ch16-g019",
+            "generated": true,
+            "topic": "gp",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3, 9, 27, … ඊළඟ පදය",
+            "promptEn": "Next term: 3, 9, 27, …",
+            "options": [
+                "82",
+                "79",
+                "81",
+                "91"
+            ],
+            "optionsEn": [
+                "82",
+                "79",
+                "81",
+                "91"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 81",
+            "explanationEn": "Correct answer: 81",
+            "learningOutcome": "Geometric Progressions: practice (gp)"
+        },
+        {
+            "key": "g11-ch16-g020",
+            "generated": true,
+            "topic": "gp",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2, 4, 8, … ඊළඟ පදය",
+            "promptEn": "Next term: 2, 4, 8, …",
+            "options": [
+                "19",
+                "17",
+                "16",
+                "14"
+            ],
+            "optionsEn": [
+                "19",
+                "17",
+                "16",
+                "14"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 16",
+            "explanationEn": "Correct answer: 16",
+            "learningOutcome": "Geometric Progressions: practice (gp)"
+        }
+    ]
 }

@@ -1,255 +1,4880 @@
 {
- "number": 2,
- "part": 1,
- "title": "ස්ථානීය අගය",
- "titleEn": "Place Value",
- "outcomes": [
-  "පූර්ණ සංඛ්‍යාවක එක් එක් ඉලක්කමට අදාළ ස්ථානීය අගය දැන ගැනීම",
-  "පූර්ණ සංඛ්‍යාවක එක් එක් ඉලක්කමෙන් නිරූපණය වන අගය දැන ගැනීම",
-  "බිලියන කාණ්ඩය දක්වා සංඛ්‍යා කියවීම හා වචනවලින් ලිවීම"
- ],
- "outcomesEn": [
-  "Know the place value corresponding to the position of each digit in a whole number",
-  "Know the value represented by each digit in a whole number",
-  "Read and write in words numbers up to the billions period"
- ],
- "questions": [
-  {
-   "key": "g6-ch02-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "5 734 216 සංඛ්‍යාවේ 7 ඉලක්කමේ ස්ථානීය අගය කුමක්ද?",
-   "promptEn": "What is the place value of the digit 7 in 5 734 216?",
-   "options": [
-    "දහස්",
-    "දස දහස්",
-    "ලක්ෂ",
-    "මිලියන"
-   ],
-   "optionsEn": [
-    "Thousands",
-    "Ten thousands",
-    "Hundred thousands",
-    "Millions"
-   ],
-   "correct": 2,
-   "explanation": "දකුණේ සිට ස්ථාන: ඒකක, දහය, සියය, දහස, දස දහස, ලක්ෂ. 7 ඇත්තේ ලක්ෂ (සිය දහස්) ස්ථානයේය.",
-   "explanationEn": "From the right: ones, tens, hundreds, thousands, ten thousands, hundred thousands. The 7 is in the hundred thousands place.",
-   "learningOutcome": "Identify the place value of a digit"
-  },
-  {
-   "key": "g6-ch02-q02",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "5 734 216 සංඛ්‍යාවේ 7 ඉලක්කමෙන් නිරූපණය වන අගය කීයද?",
-   "promptEn": "What value does the digit 7 represent in 5 734 216?",
-   "answer": "700000",
-   "explanation": "7 ලක්ෂ ස්ථානයේ ඇති නිසා එහි අගය 7 × 100 000 = 700 000.",
-   "explanationEn": "The 7 is in the hundred thousands place, so its value is 7 × 100 000 = 700 000.",
-   "learningOutcome": "Find the value represented by a digit"
-  },
-  {
-   "key": "g6-ch02-q03",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "48 305 සංඛ්‍යාවේ 8 ඉලක්කමෙන් නිරූපණය වන අගය කීයද?",
-   "promptEn": "What value does the digit 8 represent in 48 305?",
-   "answer": "8000",
-   "explanation": "8 ඇත්තේ දහස් ස්ථානයේය. 8 × 1000 = 8000.",
-   "explanationEn": "The 8 is in the thousands place. 8 × 1000 = 8000.",
-   "learningOutcome": "Find the value represented by a digit"
-  },
-  {
-   "key": "g6-ch02-q04",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "\"දෙලක්ෂ පනස් දහස් තුන්සිය දොළහ\" ඉලක්කමෙන් ලියූ විට කුමක්ද?",
-   "promptEn": "Write \"two hundred and fifty thousand three hundred and twelve\" in numerals.",
-   "options": [
-    "250 312",
-    "25 312",
-    "2 050 312",
-    "250 3012"
-   ],
-   "optionsEn": [
-    "250 312",
-    "25 312",
-    "2 050 312",
-    "250 3012"
-   ],
-   "correct": 0,
-   "explanation": "ලක්ෂ 2, දස දහස් 5, දහස් 0, සියය 3, දහය 1, ඒකක 2 → 250 312.",
-   "explanationEn": "2 hundred thousands, 5 ten thousands, 0 thousands, 3 hundreds, 1 ten, 2 ones → 250 312.",
-   "learningOutcome": "Write numbers in numerals from words"
-  },
-  {
-   "key": "g6-ch02-q05",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "3 000 000 000 සංඛ්‍යාව වචනවලින් ලියූ විට කුමක්ද?",
-   "promptEn": "How is 3 000 000 000 written in words?",
-   "options": [
-    "මිලියන තුනයි",
-    "බිලියන තුනයි",
-    "ලක්ෂ තුනයි",
-    "මිලියන තිහයි"
-   ],
-   "optionsEn": [
-    "Three million",
-    "Three billion",
-    "Three hundred thousand",
-    "Thirty million"
-   ],
-   "correct": 1,
-   "explanation": "බිලියනයක් = 1 000 000 000. එබැවින් 3 000 000 000 = බිලියන තුනයි.",
-   "explanationEn": "One billion = 1 000 000 000, so 3 000 000 000 is three billion.",
-   "learningOutcome": "Read numbers up to the billions period"
-  },
-  {
-   "key": "g6-ch02-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "90 000 තුළ දහස් කීයක් තිබේද?",
-   "promptEn": "How many thousands are there in 90 000?",
-   "answer": "90",
-   "explanation": "90 000 = 90 × 1000. එබැවින් දහස් 90 කි.",
-   "explanationEn": "90 000 = 90 × 1000, so there are 90 thousands.",
-   "learningOutcome": "Relate place values"
-  },
-  {
-   "key": "g6-ch02-q07",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "6 452 ප්‍රසාරිත ආකාරයෙන් ලියූ විට නිවැරදි පිළිතුර කුමක්ද?",
-   "promptEn": "Which shows 6 452 in expanded form?",
-   "options": [
-    "6000 + 400 + 50 + 2",
-    "600 + 40 + 5 + 2",
-    "6000 + 40 + 5 + 2",
-    "6 + 4 + 5 + 2"
-   ],
-   "optionsEn": [
-    "6000 + 400 + 50 + 2",
-    "600 + 40 + 5 + 2",
-    "6000 + 40 + 5 + 2",
-    "6 + 4 + 5 + 2"
-   ],
-   "correct": 0,
-   "explanation": "එක් එක් ඉලක්කමේ අගය: 6 දහස් = 6000, 4 සියය = 400, 5 දහය = 50, 2 ඒකක = 2.",
-   "explanationEn": "The value of each digit: 6 thousands = 6000, 4 hundreds = 400, 5 tens = 50, 2 ones = 2.",
-   "learningOutcome": "Write a number using the value of each digit"
-  },
-  {
-   "key": "g6-ch02-q08",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "407 සංඛ්‍යාවේ 0 ඉලක්කමෙන් දැක්වෙන්නේ දහය ස්ථානයේ කිසිවක් නැති බවයි.",
-   "promptEn": "In 407, the digit 0 shows that there is nothing in the tens place.",
-   "correct": 0,
-   "explanation": "407 = සියය 4, දහය 0, ඒකක 7. 0 මඟින් දහය ස්ථානය හිස් බව දක්වයි.",
-   "explanationEn": "407 = 4 hundreds, 0 tens, 7 ones. The 0 holds the empty tens place.",
-   "learningOutcome": "Understand zero as a place holder"
-  },
-  {
-   "key": "g6-ch02-q09",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "12345678 සංඛ්‍යාව සම්මත ආකාරයෙන් ලියන්නේ 12 345 678 ලෙසය.",
-   "promptEn": "The number 12345678 is written in standard form as 12 345 678.",
-   "correct": 0,
-   "explanation": "සම්මත ආකාරයේදී දකුණේ සිට ඉලක්කම් තුන බැගින් කාණ්ඩ කර අතර කුඩා ඉඩක් තබයි.",
-   "explanationEn": "In standard form digits are grouped in threes from the right with a small space between groups.",
-   "learningOutcome": "Write numbers in standard form"
-  },
-  {
-   "key": "g6-ch02-q10",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "2 806 491 සංඛ්‍යාවේ දස දහස් ස්ථානයේ ඇති ඉලක්කම කුමක්ද?",
-   "promptEn": "Which digit is in the ten thousands place of 2 806 491?",
-   "answer": "0",
-   "explanation": "2 806 491: ඒකක 1, දහය 9, සියය 4, දහස් 6, දස දහස් 0, ලක්ෂ 8, මිලියන 2.",
-   "explanationEn": "2 806 491: ones 1, tens 9, hundreds 4, thousands 6, ten thousands 0, hundred thousands 8, millions 2.",
-   "learningOutcome": "Identify the digit in a given place"
-  },
-  {
-   "key": "g6-ch02-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "4 050 000 වචනවලින් ලියූ විට කුමක්ද?",
-   "promptEn": "How is 4 050 000 written in words?",
-   "options": [
-    "මිලියන හතරයි දහස් පනහයි",
-    "මිලියන හතරයි ලක්ෂ පහයි",
-    "ලක්ෂ හතළිස් පහයි",
-    "මිලියන හතළිහයි දහස් පහයි"
-   ],
-   "optionsEn": [
-    "Four million fifty thousand",
-    "Four million five hundred thousand",
-    "Forty-five hundred thousand",
-    "Forty million five thousand"
-   ],
-   "correct": 0,
-   "explanation": "4 050 000 = මිලියන 4 + දහස් 50.",
-   "explanationEn": "4 050 000 = 4 millions + 50 thousands.",
-   "learningOutcome": "Read numbers in the millions period"
-  },
-  {
-   "key": "g6-ch02-q12",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "ලක්ෂයක් (සිය දහසක්) යනු කීයද? ඉලක්කමෙන් ලියන්න.",
-   "promptEn": "Write one hundred thousand in numerals.",
-   "answer": "100000",
-   "explanation": "සිය දහසක් = 100 × 1000 = 100 000.",
-   "explanationEn": "One hundred thousand = 100 × 1000 = 100 000.",
-   "learningOutcome": "Know the values of places"
-  },
-  {
-   "key": "g6-ch02-q13",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "පහත දැක්වෙන සංඛ්‍යා අතරින් 5 ඉලක්කමෙන් 5000 නිරූපණය වන්නේ කුමකද?",
-   "promptEn": "In which number does the digit 5 represent 5000?",
-   "options": [
-    "25 310",
-    "52 310",
-    "35 120",
-    "13 205"
-   ],
-   "optionsEn": [
-    "25 310",
-    "52 310",
-    "35 120",
-    "13 205"
-   ],
-   "correct": 0,
-   "explanation": "25 310 හි 5 ඇත්තේ දහස් ස්ථානයේය, එබැවින් එහි අගය 5000.",
-   "explanationEn": "In 25 310 the 5 is in the thousands place, so it represents 5000.",
-   "learningOutcome": "Find the value represented by a digit"
-  },
-  {
-   "key": "g6-ch02-q14",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "මිලියනයක් යනු දහස් දහසකි.",
-   "promptEn": "One million is one thousand thousands.",
-   "correct": 0,
-   "explanation": "1000 × 1000 = 1 000 000 = මිලියනය.",
-   "explanationEn": "1000 × 1000 = 1 000 000 = one million.",
-   "learningOutcome": "Relate the periods of a number"
-  },
-  {
-   "key": "g6-ch02-q15",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "7 007 000 සංඛ්‍යාවේ ඇති 7 ඉලක්කම් දෙකෙන් නිරූපණය වන අගයන්ගේ එකතුව කීයද?",
-   "promptEn": "In 7 007 000, what is the sum of the values represented by the two 7s?",
-   "answer": "7007000",
-   "explanation": "එක් 7 ක් මිලියන ස්ථානයේ (7 000 000) හා අනෙක දහස් ස්ථානයේ (7000). එකතුව 7 007 000.",
-   "explanationEn": "One 7 is in the millions place (7 000 000) and the other in the thousands place (7000). Their sum is 7 007 000.",
-   "learningOutcome": "Find the values represented by digits"
-  }
- ]
+    "number": 2,
+    "part": 1,
+    "title": "ස්ථානීය අගය",
+    "titleEn": "Place Value",
+    "outcomes": [
+        "පූර්ණ සංඛ්‍යාවක එක් එක් ඉලක්කමට අදාළ ස්ථානීය අගය දැන ගැනීම",
+        "පූර්ණ සංඛ්‍යාවක එක් එක් ඉලක්කමෙන් නිරූපණය වන අගය දැන ගැනීම",
+        "බිලියන කාණ්ඩය දක්වා සංඛ්‍යා කියවීම හා වචනවලින් ලිවීම"
+    ],
+    "outcomesEn": [
+        "Know the place value corresponding to the position of each digit in a whole number",
+        "Know the value represented by each digit in a whole number",
+        "Read and write in words numbers up to the billions period"
+    ],
+    "questions": [
+        {
+            "key": "g6-ch02-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "5 734 216 සංඛ්‍යාවේ 7 ඉලක්කමේ ස්ථානීය අගය කුමක්ද?",
+            "promptEn": "What is the place value of the digit 7 in 5 734 216?",
+            "options": [
+                "දහස්",
+                "දස දහස්",
+                "ලක්ෂ",
+                "මිලියන"
+            ],
+            "optionsEn": [
+                "Thousands",
+                "Ten thousands",
+                "Hundred thousands",
+                "Millions"
+            ],
+            "correct": 2,
+            "explanation": "දකුණේ සිට ස්ථාන: ඒකක, දහය, සියය, දහස, දස දහස, ලක්ෂ. 7 ඇත්තේ ලක්ෂ (සිය දහස්) ස්ථානයේය.",
+            "explanationEn": "From the right: ones, tens, hundreds, thousands, ten thousands, hundred thousands. The 7 is in the hundred thousands place.",
+            "learningOutcome": "Identify the place value of a digit"
+        },
+        {
+            "key": "g6-ch02-q02",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "5 734 216 සංඛ්‍යාවේ 7 ඉලක්කමෙන් නිරූපණය වන අගය කීයද?",
+            "promptEn": "What value does the digit 7 represent in 5 734 216?",
+            "answer": "700000",
+            "explanation": "7 ලක්ෂ ස්ථානයේ ඇති නිසා එහි අගය 7 × 100 000 = 700 000.",
+            "explanationEn": "The 7 is in the hundred thousands place, so its value is 7 × 100 000 = 700 000.",
+            "learningOutcome": "Find the value represented by a digit"
+        },
+        {
+            "key": "g6-ch02-q03",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "48 305 සංඛ්‍යාවේ 8 ඉලක්කමෙන් නිරූපණය වන අගය කීයද?",
+            "promptEn": "What value does the digit 8 represent in 48 305?",
+            "answer": "8000",
+            "explanation": "8 ඇත්තේ දහස් ස්ථානයේය. 8 × 1000 = 8000.",
+            "explanationEn": "The 8 is in the thousands place. 8 × 1000 = 8000.",
+            "learningOutcome": "Find the value represented by a digit"
+        },
+        {
+            "key": "g6-ch02-q04",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "\"දෙලක්ෂ පනස් දහස් තුන්සිය දොළහ\" ඉලක්කමෙන් ලියූ විට කුමක්ද?",
+            "promptEn": "Write \"two hundred and fifty thousand three hundred and twelve\" in numerals.",
+            "options": [
+                "250 312",
+                "25 312",
+                "2 050 312",
+                "250 3012"
+            ],
+            "optionsEn": [
+                "250 312",
+                "25 312",
+                "2 050 312",
+                "250 3012"
+            ],
+            "correct": 0,
+            "explanation": "ලක්ෂ 2, දස දහස් 5, දහස් 0, සියය 3, දහය 1, ඒකක 2 → 250 312.",
+            "explanationEn": "2 hundred thousands, 5 ten thousands, 0 thousands, 3 hundreds, 1 ten, 2 ones → 250 312.",
+            "learningOutcome": "Write numbers in numerals from words"
+        },
+        {
+            "key": "g6-ch02-q05",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 000 000 000 සංඛ්‍යාව වචනවලින් ලියූ විට කුමක්ද?",
+            "promptEn": "How is 3 000 000 000 written in words?",
+            "options": [
+                "මිලියන තුනයි",
+                "බිලියන තුනයි",
+                "ලක්ෂ තුනයි",
+                "මිලියන තිහයි"
+            ],
+            "optionsEn": [
+                "Three million",
+                "Three billion",
+                "Three hundred thousand",
+                "Thirty million"
+            ],
+            "correct": 1,
+            "explanation": "බිලියනයක් = 1 000 000 000. එබැවින් 3 000 000 000 = බිලියන තුනයි.",
+            "explanationEn": "One billion = 1 000 000 000, so 3 000 000 000 is three billion.",
+            "learningOutcome": "Read numbers up to the billions period"
+        },
+        {
+            "key": "g6-ch02-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "90 000 තුළ දහස් කීයක් තිබේද?",
+            "promptEn": "How many thousands are there in 90 000?",
+            "answer": "90",
+            "explanation": "90 000 = 90 × 1000. එබැවින් දහස් 90 කි.",
+            "explanationEn": "90 000 = 90 × 1000, so there are 90 thousands.",
+            "learningOutcome": "Relate place values"
+        },
+        {
+            "key": "g6-ch02-q07",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "6 452 ප්‍රසාරිත ආකාරයෙන් ලියූ විට නිවැරදි පිළිතුර කුමක්ද?",
+            "promptEn": "Which shows 6 452 in expanded form?",
+            "options": [
+                "6000 + 400 + 50 + 2",
+                "600 + 40 + 5 + 2",
+                "6000 + 40 + 5 + 2",
+                "6 + 4 + 5 + 2"
+            ],
+            "optionsEn": [
+                "6000 + 400 + 50 + 2",
+                "600 + 40 + 5 + 2",
+                "6000 + 40 + 5 + 2",
+                "6 + 4 + 5 + 2"
+            ],
+            "correct": 0,
+            "explanation": "එක් එක් ඉලක්කමේ අගය: 6 දහස් = 6000, 4 සියය = 400, 5 දහය = 50, 2 ඒකක = 2.",
+            "explanationEn": "The value of each digit: 6 thousands = 6000, 4 hundreds = 400, 5 tens = 50, 2 ones = 2.",
+            "learningOutcome": "Write a number using the value of each digit"
+        },
+        {
+            "key": "g6-ch02-q08",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "407 සංඛ්‍යාවේ 0 ඉලක්කමෙන් දැක්වෙන්නේ දහය ස්ථානයේ කිසිවක් නැති බවයි.",
+            "promptEn": "In 407, the digit 0 shows that there is nothing in the tens place.",
+            "correct": 0,
+            "explanation": "407 = සියය 4, දහය 0, ඒකක 7. 0 මඟින් දහය ස්ථානය හිස් බව දක්වයි.",
+            "explanationEn": "407 = 4 hundreds, 0 tens, 7 ones. The 0 holds the empty tens place.",
+            "learningOutcome": "Understand zero as a place holder"
+        },
+        {
+            "key": "g6-ch02-q09",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "12345678 සංඛ්‍යාව සම්මත ආකාරයෙන් ලියන්නේ 12 345 678 ලෙසය.",
+            "promptEn": "The number 12345678 is written in standard form as 12 345 678.",
+            "correct": 0,
+            "explanation": "සම්මත ආකාරයේදී දකුණේ සිට ඉලක්කම් තුන බැගින් කාණ්ඩ කර අතර කුඩා ඉඩක් තබයි.",
+            "explanationEn": "In standard form digits are grouped in threes from the right with a small space between groups.",
+            "learningOutcome": "Write numbers in standard form"
+        },
+        {
+            "key": "g6-ch02-q10",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "2 806 491 සංඛ්‍යාවේ දස දහස් ස්ථානයේ ඇති ඉලක්කම කුමක්ද?",
+            "promptEn": "Which digit is in the ten thousands place of 2 806 491?",
+            "answer": "0",
+            "explanation": "2 806 491: ඒකක 1, දහය 9, සියය 4, දහස් 6, දස දහස් 0, ලක්ෂ 8, මිලියන 2.",
+            "explanationEn": "2 806 491: ones 1, tens 9, hundreds 4, thousands 6, ten thousands 0, hundred thousands 8, millions 2.",
+            "learningOutcome": "Identify the digit in a given place"
+        },
+        {
+            "key": "g6-ch02-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 050 000 වචනවලින් ලියූ විට කුමක්ද?",
+            "promptEn": "How is 4 050 000 written in words?",
+            "options": [
+                "මිලියන හතරයි දහස් පනහයි",
+                "මිලියන හතරයි ලක්ෂ පහයි",
+                "ලක්ෂ හතළිස් පහයි",
+                "මිලියන හතළිහයි දහස් පහයි"
+            ],
+            "optionsEn": [
+                "Four million fifty thousand",
+                "Four million five hundred thousand",
+                "Forty-five hundred thousand",
+                "Forty million five thousand"
+            ],
+            "correct": 0,
+            "explanation": "4 050 000 = මිලියන 4 + දහස් 50.",
+            "explanationEn": "4 050 000 = 4 millions + 50 thousands.",
+            "learningOutcome": "Read numbers in the millions period"
+        },
+        {
+            "key": "g6-ch02-q12",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "ලක්ෂයක් (සිය දහසක්) යනු කීයද? ඉලක්කමෙන් ලියන්න.",
+            "promptEn": "Write one hundred thousand in numerals.",
+            "answer": "100000",
+            "explanation": "සිය දහසක් = 100 × 1000 = 100 000.",
+            "explanationEn": "One hundred thousand = 100 × 1000 = 100 000.",
+            "learningOutcome": "Know the values of places"
+        },
+        {
+            "key": "g6-ch02-q13",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පහත දැක්වෙන සංඛ්‍යා අතරින් 5 ඉලක්කමෙන් 5000 නිරූපණය වන්නේ කුමකද?",
+            "promptEn": "In which number does the digit 5 represent 5000?",
+            "options": [
+                "25 310",
+                "52 310",
+                "35 120",
+                "13 205"
+            ],
+            "optionsEn": [
+                "25 310",
+                "52 310",
+                "35 120",
+                "13 205"
+            ],
+            "correct": 0,
+            "explanation": "25 310 හි 5 ඇත්තේ දහස් ස්ථානයේය, එබැවින් එහි අගය 5000.",
+            "explanationEn": "In 25 310 the 5 is in the thousands place, so it represents 5000.",
+            "learningOutcome": "Find the value represented by a digit"
+        },
+        {
+            "key": "g6-ch02-q14",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "මිලියනයක් යනු දහස් දහසකි.",
+            "promptEn": "One million is one thousand thousands.",
+            "correct": 0,
+            "explanation": "1000 × 1000 = 1 000 000 = මිලියනය.",
+            "explanationEn": "1000 × 1000 = 1 000 000 = one million.",
+            "learningOutcome": "Relate the periods of a number"
+        },
+        {
+            "key": "g6-ch02-q15",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "7 007 000 සංඛ්‍යාවේ ඇති 7 ඉලක්කම් දෙකෙන් නිරූපණය වන අගයන්ගේ එකතුව කීයද?",
+            "promptEn": "In 7 007 000, what is the sum of the values represented by the two 7s?",
+            "answer": "7007000",
+            "explanation": "එක් 7 ක් මිලියන ස්ථානයේ (7 000 000) හා අනෙක දහස් ස්ථානයේ (7000). එකතුව 7 007 000.",
+            "explanationEn": "One 7 is in the millions place (7 000 000) and the other in the thousands place (7000). Their sum is 7 007 000.",
+            "learningOutcome": "Find the values represented by digits"
+        },
+        {
+            "key": "g6-ch02-g001",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 හි ස්ථානීය අගය: 72,140",
+            "promptEn": "Value of the digit 1 in 72,140",
+            "options": [
+                "101",
+                "110",
+                "98",
+                "100"
+            ],
+            "optionsEn": [
+                "101",
+                "110",
+                "98",
+                "100"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 100",
+            "explanationEn": "Correct answer: 100",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g002",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 52,421",
+            "promptEn": "Value of the digit 4 in 52,421",
+            "options": [
+                "401",
+                "398",
+                "410",
+                "400"
+            ],
+            "optionsEn": [
+                "401",
+                "398",
+                "410",
+                "400"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 400",
+            "explanationEn": "Correct answer: 400",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g003",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 හි ස්ථානීය අගය: 32,098",
+            "promptEn": "Value of the digit 3 in 32,098",
+            "options": [
+                "30,000",
+                "33,000",
+                "29,000",
+                "30,100"
+            ],
+            "optionsEn": [
+                "30,000",
+                "33,000",
+                "29,000",
+                "30,100"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 30,000",
+            "explanationEn": "Correct answer: 30,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g004",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 හි ස්ථානීය අගය: 72,159",
+            "promptEn": "Value of the digit 5 in 72,159",
+            "options": [
+                "60",
+                "51",
+                "48",
+                "50"
+            ],
+            "optionsEn": [
+                "60",
+                "51",
+                "48",
+                "50"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 50",
+            "explanationEn": "Correct answer: 50",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g005",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 හි ස්ථානීය අගය: 64,029",
+            "promptEn": "Value of the digit 6 in 64,029",
+            "options": [
+                "66,000",
+                "59,000",
+                "60,100",
+                "60,000"
+            ],
+            "optionsEn": [
+                "66,000",
+                "59,000",
+                "60,100",
+                "60,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 60,000",
+            "explanationEn": "Correct answer: 60,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g006",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 81,066",
+            "promptEn": "Value of the digit 8 in 81,066",
+            "options": [
+                "88,000",
+                "79,000",
+                "80,100",
+                "80,000"
+            ],
+            "optionsEn": [
+                "88,000",
+                "79,000",
+                "80,100",
+                "80,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 80,000",
+            "explanationEn": "Correct answer: 80,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g007",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 70,047",
+            "promptEn": "Value of the digit 4 in 70,047",
+            "options": [
+                "38",
+                "50",
+                "41",
+                "40"
+            ],
+            "optionsEn": [
+                "38",
+                "50",
+                "41",
+                "40"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 40",
+            "explanationEn": "Correct answer: 40",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g008",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 හි ස්ථානීය අගය: 89,634",
+            "promptEn": "Value of the digit 6 in 89,634",
+            "options": [
+                "610",
+                "600",
+                "598",
+                "601"
+            ],
+            "optionsEn": [
+                "610",
+                "600",
+                "598",
+                "601"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 600",
+            "explanationEn": "Correct answer: 600",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g009",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 47,765",
+            "promptEn": "Value of the digit 4 in 47,765",
+            "options": [
+                "39,000",
+                "44,000",
+                "40,000",
+                "40,100"
+            ],
+            "optionsEn": [
+                "39,000",
+                "44,000",
+                "40,000",
+                "40,100"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 40,000",
+            "explanationEn": "Correct answer: 40,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g010",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 හි ස්ථානීය අගය: 14,784",
+            "promptEn": "Value of the digit 1 in 14,784",
+            "options": [
+                "9,000",
+                "10,100",
+                "10,000",
+                "11,000"
+            ],
+            "optionsEn": [
+                "9,000",
+                "10,100",
+                "10,000",
+                "11,000"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10,000",
+            "explanationEn": "Correct answer: 10,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g011",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 74,222",
+            "promptEn": "Value of the digit 7 in 74,222",
+            "options": [
+                "70,100",
+                "77,000",
+                "70,000",
+                "69,000"
+            ],
+            "optionsEn": [
+                "70,100",
+                "77,000",
+                "70,000",
+                "69,000"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 70,000",
+            "explanationEn": "Correct answer: 70,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g012",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 හි ස්ථානීය අගය: 21,730",
+            "promptEn": "Value of the digit 1 in 21,730",
+            "options": [
+                "1,000",
+                "0",
+                "1,100",
+                "10,000"
+            ],
+            "optionsEn": [
+                "1,000",
+                "0",
+                "1,100",
+                "10,000"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1,000",
+            "explanationEn": "Correct answer: 1,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g013",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 45,890",
+            "promptEn": "Value of the digit 4 in 45,890",
+            "options": [
+                "40,000",
+                "44,000",
+                "39,000",
+                "40,100"
+            ],
+            "optionsEn": [
+                "40,000",
+                "44,000",
+                "39,000",
+                "40,100"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 40,000",
+            "explanationEn": "Correct answer: 40,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g014",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 78,658",
+            "promptEn": "Value of the digit 7 in 78,658",
+            "options": [
+                "70,100",
+                "69,000",
+                "77,000",
+                "70,000"
+            ],
+            "optionsEn": [
+                "70,100",
+                "69,000",
+                "77,000",
+                "70,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 70,000",
+            "explanationEn": "Correct answer: 70,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g015",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 හි ස්ථානීය අගය: 33,612",
+            "promptEn": "Value of the digit 1 in 33,612",
+            "options": [
+                "11",
+                "10",
+                "13",
+                "8"
+            ],
+            "optionsEn": [
+                "11",
+                "10",
+                "13",
+                "8"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g016",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 හි ස්ථානීය අගය: 61,895",
+            "promptEn": "Value of the digit 1 in 61,895",
+            "options": [
+                "1,000",
+                "1,100",
+                "10,000",
+                "0"
+            ],
+            "optionsEn": [
+                "1,000",
+                "1,100",
+                "10,000",
+                "0"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1,000",
+            "explanationEn": "Correct answer: 1,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g017",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 95,419",
+            "promptEn": "Value of the digit 4 in 95,419",
+            "options": [
+                "400",
+                "401",
+                "410",
+                "398"
+            ],
+            "optionsEn": [
+                "400",
+                "401",
+                "410",
+                "398"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 400",
+            "explanationEn": "Correct answer: 400",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g018",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 හි ස්ථානීය අගය: 23,607",
+            "promptEn": "Value of the digit 3 in 23,607",
+            "options": [
+                "3,100",
+                "3,300",
+                "2,000",
+                "3,000"
+            ],
+            "optionsEn": [
+                "3,100",
+                "3,300",
+                "2,000",
+                "3,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 3,000",
+            "explanationEn": "Correct answer: 3,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g019",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 හි ස්ථානීය අගය: 29,210",
+            "promptEn": "Value of the digit 1 in 29,210",
+            "options": [
+                "8",
+                "11",
+                "10",
+                "13"
+            ],
+            "optionsEn": [
+                "8",
+                "11",
+                "10",
+                "13"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g020",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 හි ස්ථානීය අගය: 38,925",
+            "promptEn": "Value of the digit 2 in 38,925",
+            "options": [
+                "18",
+                "30",
+                "21",
+                "20"
+            ],
+            "optionsEn": [
+                "18",
+                "30",
+                "21",
+                "20"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 20",
+            "explanationEn": "Correct answer: 20",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g021",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 හි ස්ථානීය අගය: 23,994",
+            "promptEn": "Value of the digit 2 in 23,994",
+            "options": [
+                "20,100",
+                "20,000",
+                "19,000",
+                "22,000"
+            ],
+            "optionsEn": [
+                "20,100",
+                "20,000",
+                "19,000",
+                "22,000"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 20,000",
+            "explanationEn": "Correct answer: 20,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g022",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 හි ස්ථානීය අගය: 98,300",
+            "promptEn": "Value of the digit 9 in 98,300",
+            "options": [
+                "89,000",
+                "90,100",
+                "99,000",
+                "90,000"
+            ],
+            "optionsEn": [
+                "89,000",
+                "90,100",
+                "99,000",
+                "90,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 90,000",
+            "explanationEn": "Correct answer: 90,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g023",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 හි ස්ථානීය අගය: 46,188",
+            "promptEn": "Value of the digit 6 in 46,188",
+            "options": [
+                "5,000",
+                "6,600",
+                "6,000",
+                "6,100"
+            ],
+            "optionsEn": [
+                "5,000",
+                "6,600",
+                "6,000",
+                "6,100"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6,000",
+            "explanationEn": "Correct answer: 6,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g024",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 හි ස්ථානීය අගය: 62,188",
+            "promptEn": "Value of the digit 1 in 62,188",
+            "options": [
+                "110",
+                "101",
+                "98",
+                "100"
+            ],
+            "optionsEn": [
+                "110",
+                "101",
+                "98",
+                "100"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 100",
+            "explanationEn": "Correct answer: 100",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g025",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 හි ස්ථානීය අගය: 27,891",
+            "promptEn": "Value of the digit 9 in 27,891",
+            "options": [
+                "90",
+                "88",
+                "100",
+                "91"
+            ],
+            "optionsEn": [
+                "90",
+                "88",
+                "100",
+                "91"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 90",
+            "explanationEn": "Correct answer: 90",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g026",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 හි ස්ථානීය අගය: 78,672",
+            "promptEn": "Value of the digit 6 in 78,672",
+            "options": [
+                "598",
+                "601",
+                "600",
+                "610"
+            ],
+            "optionsEn": [
+                "598",
+                "601",
+                "600",
+                "610"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 600",
+            "explanationEn": "Correct answer: 600",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g027",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 හි ස්ථානීය අගය: 45,013",
+            "promptEn": "Value of the digit 1 in 45,013",
+            "options": [
+                "8",
+                "11",
+                "13",
+                "10"
+            ],
+            "optionsEn": [
+                "8",
+                "11",
+                "13",
+                "10"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g028",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 82,241",
+            "promptEn": "Value of the digit 8 in 82,241",
+            "options": [
+                "88,000",
+                "80,100",
+                "79,000",
+                "80,000"
+            ],
+            "optionsEn": [
+                "88,000",
+                "80,100",
+                "79,000",
+                "80,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 80,000",
+            "explanationEn": "Correct answer: 80,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g029",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 හි ස්ථානීය අගය: 99,185",
+            "promptEn": "Value of the digit 1 in 99,185",
+            "options": [
+                "100",
+                "101",
+                "98",
+                "110"
+            ],
+            "optionsEn": [
+                "100",
+                "101",
+                "98",
+                "110"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 100",
+            "explanationEn": "Correct answer: 100",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g030",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 හි ස්ථානීය අගය: 52,322",
+            "promptEn": "Value of the digit 5 in 52,322",
+            "options": [
+                "50,100",
+                "55,000",
+                "50,000",
+                "49,000"
+            ],
+            "optionsEn": [
+                "50,100",
+                "55,000",
+                "50,000",
+                "49,000"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 50,000",
+            "explanationEn": "Correct answer: 50,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g031",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 48,031",
+            "promptEn": "Value of the digit 4 in 48,031",
+            "options": [
+                "39,000",
+                "44,000",
+                "40,100",
+                "40,000"
+            ],
+            "optionsEn": [
+                "39,000",
+                "44,000",
+                "40,100",
+                "40,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 40,000",
+            "explanationEn": "Correct answer: 40,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g032",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 24,310",
+            "promptEn": "Value of the digit 4 in 24,310",
+            "options": [
+                "4,000",
+                "4,100",
+                "4,400",
+                "3,000"
+            ],
+            "optionsEn": [
+                "4,000",
+                "4,100",
+                "4,400",
+                "3,000"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4,000",
+            "explanationEn": "Correct answer: 4,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g033",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 හි ස්ථානීය අගය: 49,560",
+            "promptEn": "Value of the digit 6 in 49,560",
+            "options": [
+                "58",
+                "61",
+                "60",
+                "70"
+            ],
+            "optionsEn": [
+                "58",
+                "61",
+                "60",
+                "70"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 60",
+            "explanationEn": "Correct answer: 60",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g034",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 74,152",
+            "promptEn": "Value of the digit 7 in 74,152",
+            "options": [
+                "77,000",
+                "69,000",
+                "70,000",
+                "70,100"
+            ],
+            "optionsEn": [
+                "77,000",
+                "69,000",
+                "70,000",
+                "70,100"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 70,000",
+            "explanationEn": "Correct answer: 70,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g035",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 හි ස්ථානීය අගය: 23,846",
+            "promptEn": "Value of the digit 2 in 23,846",
+            "options": [
+                "20,000",
+                "20,100",
+                "19,000",
+                "22,000"
+            ],
+            "optionsEn": [
+                "20,000",
+                "20,100",
+                "19,000",
+                "22,000"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 20,000",
+            "explanationEn": "Correct answer: 20,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g036",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 60,949",
+            "promptEn": "Value of the digit 4 in 60,949",
+            "options": [
+                "50",
+                "40",
+                "38",
+                "41"
+            ],
+            "optionsEn": [
+                "50",
+                "40",
+                "38",
+                "41"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 40",
+            "explanationEn": "Correct answer: 40",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g037",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 42,326",
+            "promptEn": "Value of the digit 4 in 42,326",
+            "options": [
+                "40,100",
+                "44,000",
+                "40,000",
+                "39,000"
+            ],
+            "optionsEn": [
+                "40,100",
+                "44,000",
+                "40,000",
+                "39,000"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 40,000",
+            "explanationEn": "Correct answer: 40,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g038",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 18,479",
+            "promptEn": "Value of the digit 7 in 18,479",
+            "options": [
+                "68",
+                "71",
+                "80",
+                "70"
+            ],
+            "optionsEn": [
+                "68",
+                "71",
+                "80",
+                "70"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 70",
+            "explanationEn": "Correct answer: 70",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g039",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 හි ස්ථානීය අගය: 59,711",
+            "promptEn": "Value of the digit 5 in 59,711",
+            "options": [
+                "50,000",
+                "55,000",
+                "50,100",
+                "49,000"
+            ],
+            "optionsEn": [
+                "50,000",
+                "55,000",
+                "50,100",
+                "49,000"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 50,000",
+            "explanationEn": "Correct answer: 50,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g040",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 හි ස්ථානීය අගය: 25,635",
+            "promptEn": "Value of the digit 3 in 25,635",
+            "options": [
+                "31",
+                "40",
+                "28",
+                "30"
+            ],
+            "optionsEn": [
+                "31",
+                "40",
+                "28",
+                "30"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 30",
+            "explanationEn": "Correct answer: 30",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g041",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 70,620",
+            "promptEn": "Value of the digit 7 in 70,620",
+            "options": [
+                "70,100",
+                "70,000",
+                "69,000",
+                "77,000"
+            ],
+            "optionsEn": [
+                "70,100",
+                "70,000",
+                "69,000",
+                "77,000"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 70,000",
+            "explanationEn": "Correct answer: 70,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g042",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 හි ස්ථානීය අගය: 89,361",
+            "promptEn": "Value of the digit 3 in 89,361",
+            "options": [
+                "300",
+                "310",
+                "301",
+                "298"
+            ],
+            "optionsEn": [
+                "300",
+                "310",
+                "301",
+                "298"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 300",
+            "explanationEn": "Correct answer: 300",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g043",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 හි ස්ථානීය අගය: 15,097",
+            "promptEn": "Value of the digit 5 in 15,097",
+            "options": [
+                "4,000",
+                "5,000",
+                "5,500",
+                "5,100"
+            ],
+            "optionsEn": [
+                "4,000",
+                "5,000",
+                "5,500",
+                "5,100"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5,000",
+            "explanationEn": "Correct answer: 5,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g044",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 හි ස්ථානීය අගය: 64,195",
+            "promptEn": "Value of the digit 1 in 64,195",
+            "options": [
+                "98",
+                "101",
+                "110",
+                "100"
+            ],
+            "optionsEn": [
+                "98",
+                "101",
+                "110",
+                "100"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 100",
+            "explanationEn": "Correct answer: 100",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g045",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 හි ස්ථානීය අගය: 57,869",
+            "promptEn": "Value of the digit 6 in 57,869",
+            "options": [
+                "60",
+                "58",
+                "61",
+                "70"
+            ],
+            "optionsEn": [
+                "60",
+                "58",
+                "61",
+                "70"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 60",
+            "explanationEn": "Correct answer: 60",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g046",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 83,478",
+            "promptEn": "Value of the digit 7 in 83,478",
+            "options": [
+                "71",
+                "80",
+                "68",
+                "70"
+            ],
+            "optionsEn": [
+                "71",
+                "80",
+                "68",
+                "70"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 70",
+            "explanationEn": "Correct answer: 70",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g047",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 හි ස්ථානීය අගය: 46,500",
+            "promptEn": "Value of the digit 5 in 46,500",
+            "options": [
+                "510",
+                "500",
+                "501",
+                "498"
+            ],
+            "optionsEn": [
+                "510",
+                "500",
+                "501",
+                "498"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 500",
+            "explanationEn": "Correct answer: 500",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g048",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 41,072",
+            "promptEn": "Value of the digit 4 in 41,072",
+            "options": [
+                "40,100",
+                "39,000",
+                "44,000",
+                "40,000"
+            ],
+            "optionsEn": [
+                "40,100",
+                "39,000",
+                "44,000",
+                "40,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 40,000",
+            "explanationEn": "Correct answer: 40,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g049",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 හි ස්ථානීය අගය: 94,184",
+            "promptEn": "Value of the digit 9 in 94,184",
+            "options": [
+                "90,100",
+                "90,000",
+                "99,000",
+                "89,000"
+            ],
+            "optionsEn": [
+                "90,100",
+                "90,000",
+                "99,000",
+                "89,000"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 90,000",
+            "explanationEn": "Correct answer: 90,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g050",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 හි ස්ථානීය අගය: 15,334",
+            "promptEn": "Value of the digit 1 in 15,334",
+            "options": [
+                "9,000",
+                "10,100",
+                "11,000",
+                "10,000"
+            ],
+            "optionsEn": [
+                "9,000",
+                "10,100",
+                "11,000",
+                "10,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10,000",
+            "explanationEn": "Correct answer: 10,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g051",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 හි ස්ථානීය අගය: 31,051",
+            "promptEn": "Value of the digit 5 in 31,051",
+            "options": [
+                "51",
+                "50",
+                "48",
+                "60"
+            ],
+            "optionsEn": [
+                "51",
+                "50",
+                "48",
+                "60"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 50",
+            "explanationEn": "Correct answer: 50",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g052",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 47,289",
+            "promptEn": "Value of the digit 7 in 47,289",
+            "options": [
+                "7,700",
+                "6,000",
+                "7,100",
+                "7,000"
+            ],
+            "optionsEn": [
+                "7,700",
+                "6,000",
+                "7,100",
+                "7,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7,000",
+            "explanationEn": "Correct answer: 7,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g053",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 හි ස්ථානීය අගය: 79,338",
+            "promptEn": "Value of the digit 9 in 79,338",
+            "options": [
+                "9,100",
+                "9,900",
+                "9,000",
+                "8,000"
+            ],
+            "optionsEn": [
+                "9,100",
+                "9,900",
+                "9,000",
+                "8,000"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9,000",
+            "explanationEn": "Correct answer: 9,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g054",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 හි ස්ථානීය අගය: 20,155",
+            "promptEn": "Value of the digit 2 in 20,155",
+            "options": [
+                "19,000",
+                "20,100",
+                "22,000",
+                "20,000"
+            ],
+            "optionsEn": [
+                "19,000",
+                "20,100",
+                "22,000",
+                "20,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 20,000",
+            "explanationEn": "Correct answer: 20,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g055",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 හි ස්ථානීය අගය: 30,942",
+            "promptEn": "Value of the digit 9 in 30,942",
+            "options": [
+                "898",
+                "901",
+                "900",
+                "910"
+            ],
+            "optionsEn": [
+                "898",
+                "901",
+                "900",
+                "910"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 900",
+            "explanationEn": "Correct answer: 900",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g056",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 හි ස්ථානීය අගය: 36,923",
+            "promptEn": "Value of the digit 9 in 36,923",
+            "options": [
+                "898",
+                "901",
+                "910",
+                "900"
+            ],
+            "optionsEn": [
+                "898",
+                "901",
+                "910",
+                "900"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 900",
+            "explanationEn": "Correct answer: 900",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g057",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 හි ස්ථානීය අගය: 92,470",
+            "promptEn": "Value of the digit 9 in 92,470",
+            "options": [
+                "99,000",
+                "90,100",
+                "90,000",
+                "89,000"
+            ],
+            "optionsEn": [
+                "99,000",
+                "90,100",
+                "90,000",
+                "89,000"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 90,000",
+            "explanationEn": "Correct answer: 90,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g058",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 51,142",
+            "promptEn": "Value of the digit 4 in 51,142",
+            "options": [
+                "38",
+                "40",
+                "50",
+                "41"
+            ],
+            "optionsEn": [
+                "38",
+                "40",
+                "50",
+                "41"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 40",
+            "explanationEn": "Correct answer: 40",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g059",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 62,812",
+            "promptEn": "Value of the digit 8 in 62,812",
+            "options": [
+                "801",
+                "810",
+                "800",
+                "798"
+            ],
+            "optionsEn": [
+                "801",
+                "810",
+                "800",
+                "798"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 800",
+            "explanationEn": "Correct answer: 800",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g060",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 හි ස්ථානීය අගය: 51,691",
+            "promptEn": "Value of the digit 5 in 51,691",
+            "options": [
+                "55,000",
+                "50,000",
+                "49,000",
+                "50,100"
+            ],
+            "optionsEn": [
+                "55,000",
+                "50,000",
+                "49,000",
+                "50,100"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 50,000",
+            "explanationEn": "Correct answer: 50,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g061",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 හි ස්ථානීය අගය: 54,964",
+            "promptEn": "Value of the digit 9 in 54,964",
+            "options": [
+                "910",
+                "901",
+                "898",
+                "900"
+            ],
+            "optionsEn": [
+                "910",
+                "901",
+                "898",
+                "900"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 900",
+            "explanationEn": "Correct answer: 900",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g062",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 හි ස්ථානීය අගය: 12,601",
+            "promptEn": "Value of the digit 2 in 12,601",
+            "options": [
+                "2,000",
+                "1,000",
+                "2,200",
+                "2,100"
+            ],
+            "optionsEn": [
+                "2,000",
+                "1,000",
+                "2,200",
+                "2,100"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2,000",
+            "explanationEn": "Correct answer: 2,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g063",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 15,672",
+            "promptEn": "Value of the digit 7 in 15,672",
+            "options": [
+                "68",
+                "71",
+                "70",
+                "80"
+            ],
+            "optionsEn": [
+                "68",
+                "71",
+                "70",
+                "80"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 70",
+            "explanationEn": "Correct answer: 70",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g064",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 85,723",
+            "promptEn": "Value of the digit 7 in 85,723",
+            "options": [
+                "701",
+                "710",
+                "700",
+                "698"
+            ],
+            "optionsEn": [
+                "701",
+                "710",
+                "700",
+                "698"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 700",
+            "explanationEn": "Correct answer: 700",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g065",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 හි ස්ථානීය අගය: 18,008",
+            "promptEn": "Value of the digit 1 in 18,008",
+            "options": [
+                "11,000",
+                "10,100",
+                "10,000",
+                "9,000"
+            ],
+            "optionsEn": [
+                "11,000",
+                "10,100",
+                "10,000",
+                "9,000"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10,000",
+            "explanationEn": "Correct answer: 10,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g066",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 හි ස්ථානීය අගය: 93,915",
+            "promptEn": "Value of the digit 1 in 93,915",
+            "options": [
+                "10",
+                "11",
+                "13",
+                "8"
+            ],
+            "optionsEn": [
+                "10",
+                "11",
+                "13",
+                "8"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g067",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 24,971",
+            "promptEn": "Value of the digit 7 in 24,971",
+            "options": [
+                "68",
+                "80",
+                "70",
+                "71"
+            ],
+            "optionsEn": [
+                "68",
+                "80",
+                "70",
+                "71"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 70",
+            "explanationEn": "Correct answer: 70",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g068",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 13,824",
+            "promptEn": "Value of the digit 8 in 13,824",
+            "options": [
+                "810",
+                "800",
+                "801",
+                "798"
+            ],
+            "optionsEn": [
+                "810",
+                "800",
+                "801",
+                "798"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 800",
+            "explanationEn": "Correct answer: 800",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g069",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 47,118",
+            "promptEn": "Value of the digit 7 in 47,118",
+            "options": [
+                "7,000",
+                "6,000",
+                "7,700",
+                "7,100"
+            ],
+            "optionsEn": [
+                "7,000",
+                "6,000",
+                "7,700",
+                "7,100"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7,000",
+            "explanationEn": "Correct answer: 7,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g070",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 හි ස්ථානීය අගය: 27,658",
+            "promptEn": "Value of the digit 2 in 27,658",
+            "options": [
+                "20,000",
+                "20,100",
+                "22,000",
+                "19,000"
+            ],
+            "optionsEn": [
+                "20,000",
+                "20,100",
+                "22,000",
+                "19,000"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 20,000",
+            "explanationEn": "Correct answer: 20,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g071",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 58,614",
+            "promptEn": "Value of the digit 8 in 58,614",
+            "options": [
+                "7,000",
+                "8,800",
+                "8,100",
+                "8,000"
+            ],
+            "optionsEn": [
+                "7,000",
+                "8,800",
+                "8,100",
+                "8,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8,000",
+            "explanationEn": "Correct answer: 8,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g072",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 46,237",
+            "promptEn": "Value of the digit 4 in 46,237",
+            "options": [
+                "40,100",
+                "44,000",
+                "39,000",
+                "40,000"
+            ],
+            "optionsEn": [
+                "40,100",
+                "44,000",
+                "39,000",
+                "40,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 40,000",
+            "explanationEn": "Correct answer: 40,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g073",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 86,656",
+            "promptEn": "Value of the digit 8 in 86,656",
+            "options": [
+                "79,000",
+                "80,100",
+                "88,000",
+                "80,000"
+            ],
+            "optionsEn": [
+                "79,000",
+                "80,100",
+                "88,000",
+                "80,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 80,000",
+            "explanationEn": "Correct answer: 80,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g074",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 57,652",
+            "promptEn": "Value of the digit 7 in 57,652",
+            "options": [
+                "6,000",
+                "7,000",
+                "7,700",
+                "7,100"
+            ],
+            "optionsEn": [
+                "6,000",
+                "7,000",
+                "7,700",
+                "7,100"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 7,000",
+            "explanationEn": "Correct answer: 7,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g075",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 හි ස්ථානීය අගය: 35,199",
+            "promptEn": "Value of the digit 3 in 35,199",
+            "options": [
+                "29,000",
+                "30,000",
+                "30,100",
+                "33,000"
+            ],
+            "optionsEn": [
+                "29,000",
+                "30,000",
+                "30,100",
+                "33,000"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 30,000",
+            "explanationEn": "Correct answer: 30,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g076",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 20,676",
+            "promptEn": "Value of the digit 7 in 20,676",
+            "options": [
+                "70",
+                "68",
+                "71",
+                "80"
+            ],
+            "optionsEn": [
+                "70",
+                "68",
+                "71",
+                "80"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 70",
+            "explanationEn": "Correct answer: 70",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g077",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 22,782",
+            "promptEn": "Value of the digit 8 in 22,782",
+            "options": [
+                "80",
+                "78",
+                "90",
+                "81"
+            ],
+            "optionsEn": [
+                "80",
+                "78",
+                "90",
+                "81"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 80",
+            "explanationEn": "Correct answer: 80",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g078",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 හි ස්ථානීය අගය: 32,879",
+            "promptEn": "Value of the digit 3 in 32,879",
+            "options": [
+                "33,000",
+                "30,000",
+                "30,100",
+                "29,000"
+            ],
+            "optionsEn": [
+                "33,000",
+                "30,000",
+                "30,100",
+                "29,000"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 30,000",
+            "explanationEn": "Correct answer: 30,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g079",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 43,521",
+            "promptEn": "Value of the digit 4 in 43,521",
+            "options": [
+                "40,000",
+                "39,000",
+                "40,100",
+                "44,000"
+            ],
+            "optionsEn": [
+                "40,000",
+                "39,000",
+                "40,100",
+                "44,000"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 40,000",
+            "explanationEn": "Correct answer: 40,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g080",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 46,335",
+            "promptEn": "Value of the digit 4 in 46,335",
+            "options": [
+                "39,000",
+                "40,100",
+                "44,000",
+                "40,000"
+            ],
+            "optionsEn": [
+                "39,000",
+                "40,100",
+                "44,000",
+                "40,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 40,000",
+            "explanationEn": "Correct answer: 40,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g081",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 38,315",
+            "promptEn": "Value of the digit 8 in 38,315",
+            "options": [
+                "7,000",
+                "8,100",
+                "8,000",
+                "8,800"
+            ],
+            "optionsEn": [
+                "7,000",
+                "8,100",
+                "8,000",
+                "8,800"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8,000",
+            "explanationEn": "Correct answer: 8,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g082",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 හි ස්ථානීය අගය: 24,900",
+            "promptEn": "Value of the digit 9 in 24,900",
+            "options": [
+                "900",
+                "910",
+                "898",
+                "901"
+            ],
+            "optionsEn": [
+                "900",
+                "910",
+                "898",
+                "901"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 900",
+            "explanationEn": "Correct answer: 900",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g083",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 22,079",
+            "promptEn": "Value of the digit 7 in 22,079",
+            "options": [
+                "80",
+                "68",
+                "71",
+                "70"
+            ],
+            "optionsEn": [
+                "80",
+                "68",
+                "71",
+                "70"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 70",
+            "explanationEn": "Correct answer: 70",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g084",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 හි ස්ථානීය අගය: 91,522",
+            "promptEn": "Value of the digit 5 in 91,522",
+            "options": [
+                "501",
+                "498",
+                "500",
+                "510"
+            ],
+            "optionsEn": [
+                "501",
+                "498",
+                "500",
+                "510"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 500",
+            "explanationEn": "Correct answer: 500",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g085",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 හි ස්ථානීය අගය: 34,519",
+            "promptEn": "Value of the digit 1 in 34,519",
+            "options": [
+                "13",
+                "8",
+                "11",
+                "10"
+            ],
+            "optionsEn": [
+                "13",
+                "8",
+                "11",
+                "10"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g086",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 හි ස්ථානීය අගය: 15,932",
+            "promptEn": "Value of the digit 1 in 15,932",
+            "options": [
+                "10,100",
+                "9,000",
+                "11,000",
+                "10,000"
+            ],
+            "optionsEn": [
+                "10,100",
+                "9,000",
+                "11,000",
+                "10,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 10,000",
+            "explanationEn": "Correct answer: 10,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g087",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 14,687",
+            "promptEn": "Value of the digit 4 in 14,687",
+            "options": [
+                "4,000",
+                "4,100",
+                "3,000",
+                "4,400"
+            ],
+            "optionsEn": [
+                "4,000",
+                "4,100",
+                "3,000",
+                "4,400"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4,000",
+            "explanationEn": "Correct answer: 4,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g088",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 හි ස්ථානීය අගය: 82,013",
+            "promptEn": "Value of the digit 1 in 82,013",
+            "options": [
+                "13",
+                "11",
+                "10",
+                "8"
+            ],
+            "optionsEn": [
+                "13",
+                "11",
+                "10",
+                "8"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g089",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 හි ස්ථානීය අගය: 98,513",
+            "promptEn": "Value of the digit 9 in 98,513",
+            "options": [
+                "89,000",
+                "90,100",
+                "90,000",
+                "99,000"
+            ],
+            "optionsEn": [
+                "89,000",
+                "90,100",
+                "90,000",
+                "99,000"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 90,000",
+            "explanationEn": "Correct answer: 90,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g090",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 හි ස්ථානීය අගය: 29,974",
+            "promptEn": "Value of the digit 2 in 29,974",
+            "options": [
+                "22,000",
+                "20,100",
+                "19,000",
+                "20,000"
+            ],
+            "optionsEn": [
+                "22,000",
+                "20,100",
+                "19,000",
+                "20,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 20,000",
+            "explanationEn": "Correct answer: 20,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g091",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 12,439",
+            "promptEn": "Value of the digit 4 in 12,439",
+            "options": [
+                "400",
+                "398",
+                "401",
+                "410"
+            ],
+            "optionsEn": [
+                "400",
+                "398",
+                "401",
+                "410"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 400",
+            "explanationEn": "Correct answer: 400",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g092",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 හි ස්ථානීය අගය: 80,031",
+            "promptEn": "Value of the digit 3 in 80,031",
+            "options": [
+                "28",
+                "40",
+                "30",
+                "31"
+            ],
+            "optionsEn": [
+                "28",
+                "40",
+                "30",
+                "31"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 30",
+            "explanationEn": "Correct answer: 30",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g093",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 73,525",
+            "promptEn": "Value of the digit 7 in 73,525",
+            "options": [
+                "77,000",
+                "70,100",
+                "69,000",
+                "70,000"
+            ],
+            "optionsEn": [
+                "77,000",
+                "70,100",
+                "69,000",
+                "70,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 70,000",
+            "explanationEn": "Correct answer: 70,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g094",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 හි ස්ථානීය අගය: 68,052",
+            "promptEn": "Value of the digit 6 in 68,052",
+            "options": [
+                "60,100",
+                "66,000",
+                "59,000",
+                "60,000"
+            ],
+            "optionsEn": [
+                "60,100",
+                "66,000",
+                "59,000",
+                "60,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 60,000",
+            "explanationEn": "Correct answer: 60,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g095",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 82,740",
+            "promptEn": "Value of the digit 8 in 82,740",
+            "options": [
+                "80,100",
+                "79,000",
+                "88,000",
+                "80,000"
+            ],
+            "optionsEn": [
+                "80,100",
+                "79,000",
+                "88,000",
+                "80,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 80,000",
+            "explanationEn": "Correct answer: 80,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g096",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 64,097",
+            "promptEn": "Value of the digit 4 in 64,097",
+            "options": [
+                "3,000",
+                "4,100",
+                "4,400",
+                "4,000"
+            ],
+            "optionsEn": [
+                "3,000",
+                "4,100",
+                "4,400",
+                "4,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4,000",
+            "explanationEn": "Correct answer: 4,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g097",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 හි ස්ථානීය අගය: 52,139",
+            "promptEn": "Value of the digit 5 in 52,139",
+            "options": [
+                "49,000",
+                "55,000",
+                "50,100",
+                "50,000"
+            ],
+            "optionsEn": [
+                "49,000",
+                "55,000",
+                "50,100",
+                "50,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 50,000",
+            "explanationEn": "Correct answer: 50,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g098",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 හි ස්ථානීය අගය: 95,363",
+            "promptEn": "Value of the digit 5 in 95,363",
+            "options": [
+                "5,100",
+                "5,500",
+                "5,000",
+                "4,000"
+            ],
+            "optionsEn": [
+                "5,100",
+                "5,500",
+                "5,000",
+                "4,000"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5,000",
+            "explanationEn": "Correct answer: 5,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g099",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 හි ස්ථානීය අගය: 54,496",
+            "promptEn": "Value of the digit 9 in 54,496",
+            "options": [
+                "91",
+                "100",
+                "90",
+                "88"
+            ],
+            "optionsEn": [
+                "91",
+                "100",
+                "90",
+                "88"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 90",
+            "explanationEn": "Correct answer: 90",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g100",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 94,137",
+            "promptEn": "Value of the digit 4 in 94,137",
+            "options": [
+                "3,000",
+                "4,100",
+                "4,000",
+                "4,400"
+            ],
+            "optionsEn": [
+                "3,000",
+                "4,100",
+                "4,000",
+                "4,400"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4,000",
+            "explanationEn": "Correct answer: 4,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g101",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 හි ස්ථානීය අගය: 89,256",
+            "promptEn": "Value of the digit 9 in 89,256",
+            "options": [
+                "9,900",
+                "8,000",
+                "9,000",
+                "9,100"
+            ],
+            "optionsEn": [
+                "9,900",
+                "8,000",
+                "9,000",
+                "9,100"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9,000",
+            "explanationEn": "Correct answer: 9,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g102",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 11,836",
+            "promptEn": "Value of the digit 8 in 11,836",
+            "options": [
+                "800",
+                "801",
+                "798",
+                "810"
+            ],
+            "optionsEn": [
+                "800",
+                "801",
+                "798",
+                "810"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 800",
+            "explanationEn": "Correct answer: 800",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g103",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 98,066",
+            "promptEn": "Value of the digit 8 in 98,066",
+            "options": [
+                "8,100",
+                "8,800",
+                "8,000",
+                "7,000"
+            ],
+            "optionsEn": [
+                "8,100",
+                "8,800",
+                "8,000",
+                "7,000"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8,000",
+            "explanationEn": "Correct answer: 8,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g104",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 හි ස්ථානීය අගය: 33,615",
+            "promptEn": "Value of the digit 6 in 33,615",
+            "options": [
+                "600",
+                "598",
+                "610",
+                "601"
+            ],
+            "optionsEn": [
+                "600",
+                "598",
+                "610",
+                "601"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 600",
+            "explanationEn": "Correct answer: 600",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g105",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 හි ස්ථානීය අගය: 10,592",
+            "promptEn": "Value of the digit 1 in 10,592",
+            "options": [
+                "11,000",
+                "10,000",
+                "9,000",
+                "10,100"
+            ],
+            "optionsEn": [
+                "11,000",
+                "10,000",
+                "9,000",
+                "10,100"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 10,000",
+            "explanationEn": "Correct answer: 10,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g106",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 හි ස්ථානීය අගය: 53,875",
+            "promptEn": "Value of the digit 3 in 53,875",
+            "options": [
+                "3,300",
+                "2,000",
+                "3,000",
+                "3,100"
+            ],
+            "optionsEn": [
+                "3,300",
+                "2,000",
+                "3,000",
+                "3,100"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3,000",
+            "explanationEn": "Correct answer: 3,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g107",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 හි ස්ථානීය අගය: 98,883",
+            "promptEn": "Value of the digit 9 in 98,883",
+            "options": [
+                "89,000",
+                "90,100",
+                "99,000",
+                "90,000"
+            ],
+            "optionsEn": [
+                "89,000",
+                "90,100",
+                "99,000",
+                "90,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 90,000",
+            "explanationEn": "Correct answer: 90,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g108",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 හි ස්ථානීය අගය: 98,138",
+            "promptEn": "Value of the digit 1 in 98,138",
+            "options": [
+                "110",
+                "101",
+                "100",
+                "98"
+            ],
+            "optionsEn": [
+                "110",
+                "101",
+                "100",
+                "98"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 100",
+            "explanationEn": "Correct answer: 100",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g109",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 හි ස්ථානීය අගය: 29,883",
+            "promptEn": "Value of the digit 2 in 29,883",
+            "options": [
+                "20,100",
+                "20,000",
+                "22,000",
+                "19,000"
+            ],
+            "optionsEn": [
+                "20,100",
+                "20,000",
+                "22,000",
+                "19,000"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 20,000",
+            "explanationEn": "Correct answer: 20,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g110",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 හි ස්ථානීය අගය: 43,085",
+            "promptEn": "Value of the digit 3 in 43,085",
+            "options": [
+                "3,000",
+                "2,000",
+                "3,100",
+                "3,300"
+            ],
+            "optionsEn": [
+                "3,000",
+                "2,000",
+                "3,100",
+                "3,300"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3,000",
+            "explanationEn": "Correct answer: 3,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g111",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 හි ස්ථානීය අගය: 86,341",
+            "promptEn": "Value of the digit 6 in 86,341",
+            "options": [
+                "5,000",
+                "6,100",
+                "6,600",
+                "6,000"
+            ],
+            "optionsEn": [
+                "5,000",
+                "6,100",
+                "6,600",
+                "6,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6,000",
+            "explanationEn": "Correct answer: 6,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g112",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 හි ස්ථානීය අගය: 21,403",
+            "promptEn": "Value of the digit 1 in 21,403",
+            "options": [
+                "1,100",
+                "1,000",
+                "0",
+                "10,000"
+            ],
+            "optionsEn": [
+                "1,100",
+                "1,000",
+                "0",
+                "10,000"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1,000",
+            "explanationEn": "Correct answer: 1,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g113",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 21,866",
+            "promptEn": "Value of the digit 8 in 21,866",
+            "options": [
+                "810",
+                "798",
+                "800",
+                "801"
+            ],
+            "optionsEn": [
+                "810",
+                "798",
+                "800",
+                "801"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 800",
+            "explanationEn": "Correct answer: 800",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g114",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 25,403",
+            "promptEn": "Value of the digit 4 in 25,403",
+            "options": [
+                "398",
+                "410",
+                "400",
+                "401"
+            ],
+            "optionsEn": [
+                "398",
+                "410",
+                "400",
+                "401"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 400",
+            "explanationEn": "Correct answer: 400",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g115",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 හි ස්ථානීය අගය: 82,694",
+            "promptEn": "Value of the digit 6 in 82,694",
+            "options": [
+                "600",
+                "601",
+                "610",
+                "598"
+            ],
+            "optionsEn": [
+                "600",
+                "601",
+                "610",
+                "598"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 600",
+            "explanationEn": "Correct answer: 600",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g116",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 80,093",
+            "promptEn": "Value of the digit 8 in 80,093",
+            "options": [
+                "88,000",
+                "79,000",
+                "80,000",
+                "80,100"
+            ],
+            "optionsEn": [
+                "88,000",
+                "79,000",
+                "80,000",
+                "80,100"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 80,000",
+            "explanationEn": "Correct answer: 80,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g117",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 හි ස්ථානීය අගය: 22,637",
+            "promptEn": "Value of the digit 3 in 22,637",
+            "options": [
+                "28",
+                "31",
+                "40",
+                "30"
+            ],
+            "optionsEn": [
+                "28",
+                "31",
+                "40",
+                "30"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 30",
+            "explanationEn": "Correct answer: 30",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g118",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 හි ස්ථානීය අගය: 27,954",
+            "promptEn": "Value of the digit 2 in 27,954",
+            "options": [
+                "20,000",
+                "22,000",
+                "20,100",
+                "19,000"
+            ],
+            "optionsEn": [
+                "20,000",
+                "22,000",
+                "20,100",
+                "19,000"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 20,000",
+            "explanationEn": "Correct answer: 20,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g119",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 36,769",
+            "promptEn": "Value of the digit 7 in 36,769",
+            "options": [
+                "700",
+                "710",
+                "701",
+                "698"
+            ],
+            "optionsEn": [
+                "700",
+                "710",
+                "701",
+                "698"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 700",
+            "explanationEn": "Correct answer: 700",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g120",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 71,516",
+            "promptEn": "Value of the digit 7 in 71,516",
+            "options": [
+                "77,000",
+                "70,000",
+                "70,100",
+                "69,000"
+            ],
+            "optionsEn": [
+                "77,000",
+                "70,000",
+                "70,100",
+                "69,000"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 70,000",
+            "explanationEn": "Correct answer: 70,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g121",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 හි ස්ථානීය අගය: 28,678",
+            "promptEn": "Value of the digit 2 in 28,678",
+            "options": [
+                "19,000",
+                "20,000",
+                "22,000",
+                "20,100"
+            ],
+            "optionsEn": [
+                "19,000",
+                "20,000",
+                "22,000",
+                "20,100"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 20,000",
+            "explanationEn": "Correct answer: 20,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g122",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 26,672",
+            "promptEn": "Value of the digit 7 in 26,672",
+            "options": [
+                "68",
+                "80",
+                "70",
+                "71"
+            ],
+            "optionsEn": [
+                "68",
+                "80",
+                "70",
+                "71"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 70",
+            "explanationEn": "Correct answer: 70",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g123",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 හි ස්ථානීය අගය: 59,022",
+            "promptEn": "Value of the digit 9 in 59,022",
+            "options": [
+                "9,100",
+                "9,000",
+                "8,000",
+                "9,900"
+            ],
+            "optionsEn": [
+                "9,100",
+                "9,000",
+                "8,000",
+                "9,900"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 9,000",
+            "explanationEn": "Correct answer: 9,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g124",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 75,482",
+            "promptEn": "Value of the digit 8 in 75,482",
+            "options": [
+                "78",
+                "90",
+                "80",
+                "81"
+            ],
+            "optionsEn": [
+                "78",
+                "90",
+                "80",
+                "81"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 80",
+            "explanationEn": "Correct answer: 80",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g125",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 26,247",
+            "promptEn": "Value of the digit 4 in 26,247",
+            "options": [
+                "50",
+                "38",
+                "41",
+                "40"
+            ],
+            "optionsEn": [
+                "50",
+                "38",
+                "41",
+                "40"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 40",
+            "explanationEn": "Correct answer: 40",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g126",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 හි ස්ථානීය අගය: 62,609",
+            "promptEn": "Value of the digit 2 in 62,609",
+            "options": [
+                "2,100",
+                "2,000",
+                "2,200",
+                "1,000"
+            ],
+            "optionsEn": [
+                "2,100",
+                "2,000",
+                "2,200",
+                "1,000"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 2,000",
+            "explanationEn": "Correct answer: 2,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g127",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 හි ස්ථානීය අගය: 28,670",
+            "promptEn": "Value of the digit 2 in 28,670",
+            "options": [
+                "19,000",
+                "22,000",
+                "20,000",
+                "20,100"
+            ],
+            "optionsEn": [
+                "19,000",
+                "22,000",
+                "20,000",
+                "20,100"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 20,000",
+            "explanationEn": "Correct answer: 20,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g128",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 29,187",
+            "promptEn": "Value of the digit 8 in 29,187",
+            "options": [
+                "81",
+                "90",
+                "78",
+                "80"
+            ],
+            "optionsEn": [
+                "81",
+                "90",
+                "78",
+                "80"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 80",
+            "explanationEn": "Correct answer: 80",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g129",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 හි ස්ථානීය අගය: 86,431",
+            "promptEn": "Value of the digit 6 in 86,431",
+            "options": [
+                "5,000",
+                "6,000",
+                "6,600",
+                "6,100"
+            ],
+            "optionsEn": [
+                "5,000",
+                "6,000",
+                "6,600",
+                "6,100"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6,000",
+            "explanationEn": "Correct answer: 6,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g130",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 හි ස්ථානීය අගය: 32,383",
+            "promptEn": "Value of the digit 2 in 32,383",
+            "options": [
+                "2,200",
+                "2,100",
+                "1,000",
+                "2,000"
+            ],
+            "optionsEn": [
+                "2,200",
+                "2,100",
+                "1,000",
+                "2,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 2,000",
+            "explanationEn": "Correct answer: 2,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g131",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 46,515",
+            "promptEn": "Value of the digit 4 in 46,515",
+            "options": [
+                "40,100",
+                "39,000",
+                "44,000",
+                "40,000"
+            ],
+            "optionsEn": [
+                "40,100",
+                "39,000",
+                "44,000",
+                "40,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 40,000",
+            "explanationEn": "Correct answer: 40,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g132",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 57,131",
+            "promptEn": "Value of the digit 7 in 57,131",
+            "options": [
+                "7,000",
+                "7,100",
+                "7,700",
+                "6,000"
+            ],
+            "optionsEn": [
+                "7,000",
+                "7,100",
+                "7,700",
+                "6,000"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7,000",
+            "explanationEn": "Correct answer: 7,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g133",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 27,254",
+            "promptEn": "Value of the digit 7 in 27,254",
+            "options": [
+                "7,100",
+                "7,700",
+                "6,000",
+                "7,000"
+            ],
+            "optionsEn": [
+                "7,100",
+                "7,700",
+                "6,000",
+                "7,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7,000",
+            "explanationEn": "Correct answer: 7,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g134",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 28,840",
+            "promptEn": "Value of the digit 4 in 28,840",
+            "options": [
+                "40",
+                "50",
+                "38",
+                "41"
+            ],
+            "optionsEn": [
+                "40",
+                "50",
+                "38",
+                "41"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 40",
+            "explanationEn": "Correct answer: 40",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g135",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 95,793",
+            "promptEn": "Value of the digit 7 in 95,793",
+            "options": [
+                "710",
+                "698",
+                "701",
+                "700"
+            ],
+            "optionsEn": [
+                "710",
+                "698",
+                "701",
+                "700"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 700",
+            "explanationEn": "Correct answer: 700",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g136",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 78,026",
+            "promptEn": "Value of the digit 7 in 78,026",
+            "options": [
+                "69,000",
+                "70,100",
+                "77,000",
+                "70,000"
+            ],
+            "optionsEn": [
+                "69,000",
+                "70,100",
+                "77,000",
+                "70,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 70,000",
+            "explanationEn": "Correct answer: 70,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g137",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 හි ස්ථානීය අගය: 10,973",
+            "promptEn": "Value of the digit 9 in 10,973",
+            "options": [
+                "898",
+                "910",
+                "900",
+                "901"
+            ],
+            "optionsEn": [
+                "898",
+                "910",
+                "900",
+                "901"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 900",
+            "explanationEn": "Correct answer: 900",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g138",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 හි ස්ථානීය අගය: 21,935",
+            "promptEn": "Value of the digit 1 in 21,935",
+            "options": [
+                "1,000",
+                "10,000",
+                "0",
+                "1,100"
+            ],
+            "optionsEn": [
+                "1,000",
+                "10,000",
+                "0",
+                "1,100"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 1,000",
+            "explanationEn": "Correct answer: 1,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g139",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 හි ස්ථානීය අගය: 61,153",
+            "promptEn": "Value of the digit 5 in 61,153",
+            "options": [
+                "60",
+                "50",
+                "48",
+                "51"
+            ],
+            "optionsEn": [
+                "60",
+                "50",
+                "48",
+                "51"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 50",
+            "explanationEn": "Correct answer: 50",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g140",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 හි ස්ථානීය අගය: 79,641",
+            "promptEn": "Value of the digit 9 in 79,641",
+            "options": [
+                "9,100",
+                "8,000",
+                "9,900",
+                "9,000"
+            ],
+            "optionsEn": [
+                "9,100",
+                "8,000",
+                "9,900",
+                "9,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 9,000",
+            "explanationEn": "Correct answer: 9,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g141",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 හි ස්ථානීය අගය: 18,536",
+            "promptEn": "Value of the digit 5 in 18,536",
+            "options": [
+                "510",
+                "500",
+                "498",
+                "501"
+            ],
+            "optionsEn": [
+                "510",
+                "500",
+                "498",
+                "501"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 500",
+            "explanationEn": "Correct answer: 500",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g142",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 38,171",
+            "promptEn": "Value of the digit 7 in 38,171",
+            "options": [
+                "71",
+                "80",
+                "70",
+                "68"
+            ],
+            "optionsEn": [
+                "71",
+                "80",
+                "70",
+                "68"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 70",
+            "explanationEn": "Correct answer: 70",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g143",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 හි ස්ථානීය අගය: 65,011",
+            "promptEn": "Value of the digit 6 in 65,011",
+            "options": [
+                "59,000",
+                "60,100",
+                "60,000",
+                "66,000"
+            ],
+            "optionsEn": [
+                "59,000",
+                "60,100",
+                "60,000",
+                "66,000"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 60,000",
+            "explanationEn": "Correct answer: 60,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g144",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 89,345",
+            "promptEn": "Value of the digit 8 in 89,345",
+            "options": [
+                "79,000",
+                "88,000",
+                "80,000",
+                "80,100"
+            ],
+            "optionsEn": [
+                "79,000",
+                "88,000",
+                "80,000",
+                "80,100"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 80,000",
+            "explanationEn": "Correct answer: 80,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g145",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 හි ස්ථානීය අගය: 89,883",
+            "promptEn": "Value of the digit 9 in 89,883",
+            "options": [
+                "9,000",
+                "9,100",
+                "9,900",
+                "8,000"
+            ],
+            "optionsEn": [
+                "9,000",
+                "9,100",
+                "9,900",
+                "8,000"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 9,000",
+            "explanationEn": "Correct answer: 9,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g146",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 හි ස්ථානීය අගය: 97,687",
+            "promptEn": "Value of the digit 6 in 97,687",
+            "options": [
+                "610",
+                "598",
+                "600",
+                "601"
+            ],
+            "optionsEn": [
+                "610",
+                "598",
+                "600",
+                "601"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 600",
+            "explanationEn": "Correct answer: 600",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g147",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 හි ස්ථානීය අගය: 70,588",
+            "promptEn": "Value of the digit 5 in 70,588",
+            "options": [
+                "510",
+                "501",
+                "498",
+                "500"
+            ],
+            "optionsEn": [
+                "510",
+                "501",
+                "498",
+                "500"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 500",
+            "explanationEn": "Correct answer: 500",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g148",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 58,253",
+            "promptEn": "Value of the digit 8 in 58,253",
+            "options": [
+                "8,000",
+                "8,100",
+                "8,800",
+                "7,000"
+            ],
+            "optionsEn": [
+                "8,000",
+                "8,100",
+                "8,800",
+                "7,000"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8,000",
+            "explanationEn": "Correct answer: 8,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g149",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 12,387",
+            "promptEn": "Value of the digit 8 in 12,387",
+            "options": [
+                "90",
+                "80",
+                "78",
+                "81"
+            ],
+            "optionsEn": [
+                "90",
+                "80",
+                "78",
+                "81"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 80",
+            "explanationEn": "Correct answer: 80",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g150",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 හි ස්ථානීය අගය: 20,550",
+            "promptEn": "Value of the digit 2 in 20,550",
+            "options": [
+                "19,000",
+                "20,000",
+                "20,100",
+                "22,000"
+            ],
+            "optionsEn": [
+                "19,000",
+                "20,000",
+                "20,100",
+                "22,000"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 20,000",
+            "explanationEn": "Correct answer: 20,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g151",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 හි ස්ථානීය අගය: 24,943",
+            "promptEn": "Value of the digit 2 in 24,943",
+            "options": [
+                "20,100",
+                "20,000",
+                "22,000",
+                "19,000"
+            ],
+            "optionsEn": [
+                "20,100",
+                "20,000",
+                "22,000",
+                "19,000"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 20,000",
+            "explanationEn": "Correct answer: 20,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g152",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 හි ස්ථානීය අගය: 73,140",
+            "promptEn": "Value of the digit 3 in 73,140",
+            "options": [
+                "3,300",
+                "3,000",
+                "3,100",
+                "2,000"
+            ],
+            "optionsEn": [
+                "3,300",
+                "3,000",
+                "3,100",
+                "2,000"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3,000",
+            "explanationEn": "Correct answer: 3,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g153",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "4 හි ස්ථානීය අගය: 97,646",
+            "promptEn": "Value of the digit 4 in 97,646",
+            "options": [
+                "50",
+                "40",
+                "38",
+                "41"
+            ],
+            "optionsEn": [
+                "50",
+                "40",
+                "38",
+                "41"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 40",
+            "explanationEn": "Correct answer: 40",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g154",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 76,354",
+            "promptEn": "Value of the digit 7 in 76,354",
+            "options": [
+                "70,000",
+                "70,100",
+                "69,000",
+                "77,000"
+            ],
+            "optionsEn": [
+                "70,000",
+                "70,100",
+                "69,000",
+                "77,000"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 70,000",
+            "explanationEn": "Correct answer: 70,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g155",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "1 හි ස්ථානීය අගය: 71,820",
+            "promptEn": "Value of the digit 1 in 71,820",
+            "options": [
+                "1,100",
+                "1,000",
+                "0",
+                "10,000"
+            ],
+            "optionsEn": [
+                "1,100",
+                "1,000",
+                "0",
+                "10,000"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 1,000",
+            "explanationEn": "Correct answer: 1,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g156",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 හි ස්ථානීය අගය: 14,298",
+            "promptEn": "Value of the digit 2 in 14,298",
+            "options": [
+                "198",
+                "200",
+                "201",
+                "210"
+            ],
+            "optionsEn": [
+                "198",
+                "200",
+                "201",
+                "210"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 200",
+            "explanationEn": "Correct answer: 200",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g157",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 හි ස්ථානීය අගය: 62,418",
+            "promptEn": "Value of the digit 2 in 62,418",
+            "options": [
+                "1,000",
+                "2,100",
+                "2,000",
+                "2,200"
+            ],
+            "optionsEn": [
+                "1,000",
+                "2,100",
+                "2,000",
+                "2,200"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 2,000",
+            "explanationEn": "Correct answer: 2,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g158",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 58,239",
+            "promptEn": "Value of the digit 8 in 58,239",
+            "options": [
+                "7,000",
+                "8,800",
+                "8,100",
+                "8,000"
+            ],
+            "optionsEn": [
+                "7,000",
+                "8,800",
+                "8,100",
+                "8,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 8,000",
+            "explanationEn": "Correct answer: 8,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g159",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 හි ස්ථානීය අගය: 69,503",
+            "promptEn": "Value of the digit 5 in 69,503",
+            "options": [
+                "501",
+                "500",
+                "510",
+                "498"
+            ],
+            "optionsEn": [
+                "501",
+                "500",
+                "510",
+                "498"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 500",
+            "explanationEn": "Correct answer: 500",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g160",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 හි ස්ථානීය අගය: 68,386",
+            "promptEn": "Value of the digit 3 in 68,386",
+            "options": [
+                "310",
+                "301",
+                "298",
+                "300"
+            ],
+            "optionsEn": [
+                "310",
+                "301",
+                "298",
+                "300"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 300",
+            "explanationEn": "Correct answer: 300",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g161",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 හි ස්ථානීය අගය: 67,216",
+            "promptEn": "Value of the digit 2 in 67,216",
+            "options": [
+                "200",
+                "198",
+                "210",
+                "201"
+            ],
+            "optionsEn": [
+                "200",
+                "198",
+                "210",
+                "201"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 200",
+            "explanationEn": "Correct answer: 200",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g162",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 33,822",
+            "promptEn": "Value of the digit 8 in 33,822",
+            "options": [
+                "800",
+                "810",
+                "801",
+                "798"
+            ],
+            "optionsEn": [
+                "800",
+                "810",
+                "801",
+                "798"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 800",
+            "explanationEn": "Correct answer: 800",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g163",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 හි ස්ථානීය අගය: 95,420",
+            "promptEn": "Value of the digit 9 in 95,420",
+            "options": [
+                "90,100",
+                "90,000",
+                "89,000",
+                "99,000"
+            ],
+            "optionsEn": [
+                "90,100",
+                "90,000",
+                "89,000",
+                "99,000"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 90,000",
+            "explanationEn": "Correct answer: 90,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g164",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 හි ස්ථානීය අගය: 23,393",
+            "promptEn": "Value of the digit 2 in 23,393",
+            "options": [
+                "22,000",
+                "20,100",
+                "19,000",
+                "20,000"
+            ],
+            "optionsEn": [
+                "22,000",
+                "20,100",
+                "19,000",
+                "20,000"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 20,000",
+            "explanationEn": "Correct answer: 20,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g165",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 හි ස්ථානීය අගය: 23,563",
+            "promptEn": "Value of the digit 6 in 23,563",
+            "options": [
+                "60",
+                "61",
+                "70",
+                "58"
+            ],
+            "optionsEn": [
+                "60",
+                "61",
+                "70",
+                "58"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 60",
+            "explanationEn": "Correct answer: 60",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g166",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 87,651",
+            "promptEn": "Value of the digit 8 in 87,651",
+            "options": [
+                "88,000",
+                "79,000",
+                "80,000",
+                "80,100"
+            ],
+            "optionsEn": [
+                "88,000",
+                "79,000",
+                "80,000",
+                "80,100"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 80,000",
+            "explanationEn": "Correct answer: 80,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g167",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 හි ස්ථානීය අගය: 69,441",
+            "promptEn": "Value of the digit 6 in 69,441",
+            "options": [
+                "60,100",
+                "59,000",
+                "60,000",
+                "66,000"
+            ],
+            "optionsEn": [
+                "60,100",
+                "59,000",
+                "60,000",
+                "66,000"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 60,000",
+            "explanationEn": "Correct answer: 60,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g168",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 හි ස්ථානීය අගය: 30,027",
+            "promptEn": "Value of the digit 3 in 30,027",
+            "options": [
+                "29,000",
+                "30,100",
+                "30,000",
+                "33,000"
+            ],
+            "optionsEn": [
+                "29,000",
+                "30,100",
+                "30,000",
+                "33,000"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 30,000",
+            "explanationEn": "Correct answer: 30,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g169",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 හි ස්ථානීය අගය: 35,169",
+            "promptEn": "Value of the digit 6 in 35,169",
+            "options": [
+                "61",
+                "58",
+                "70",
+                "60"
+            ],
+            "optionsEn": [
+                "61",
+                "58",
+                "70",
+                "60"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 60",
+            "explanationEn": "Correct answer: 60",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g170",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 හි ස්ථානීය අගය: 13,506",
+            "promptEn": "Value of the digit 3 in 13,506",
+            "options": [
+                "3,100",
+                "3,000",
+                "2,000",
+                "3,300"
+            ],
+            "optionsEn": [
+                "3,100",
+                "3,000",
+                "2,000",
+                "3,300"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3,000",
+            "explanationEn": "Correct answer: 3,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g171",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 49,285",
+            "promptEn": "Value of the digit 8 in 49,285",
+            "options": [
+                "90",
+                "81",
+                "78",
+                "80"
+            ],
+            "optionsEn": [
+                "90",
+                "81",
+                "78",
+                "80"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 80",
+            "explanationEn": "Correct answer: 80",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g172",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 හි ස්ථානීය අගය: 75,808",
+            "promptEn": "Value of the digit 5 in 75,808",
+            "options": [
+                "5,100",
+                "5,000",
+                "4,000",
+                "5,500"
+            ],
+            "optionsEn": [
+                "5,100",
+                "5,000",
+                "4,000",
+                "5,500"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5,000",
+            "explanationEn": "Correct answer: 5,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g173",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 හි ස්ථානීය අගය: 62,409",
+            "promptEn": "Value of the digit 2 in 62,409",
+            "options": [
+                "2,000",
+                "2,200",
+                "2,100",
+                "1,000"
+            ],
+            "optionsEn": [
+                "2,000",
+                "2,200",
+                "2,100",
+                "1,000"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 2,000",
+            "explanationEn": "Correct answer: 2,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g174",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 හි ස්ථානීය අගය: 77,528",
+            "promptEn": "Value of the digit 5 in 77,528",
+            "options": [
+                "501",
+                "510",
+                "500",
+                "498"
+            ],
+            "optionsEn": [
+                "501",
+                "510",
+                "500",
+                "498"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 500",
+            "explanationEn": "Correct answer: 500",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g175",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 හි ස්ථානීය අගය: 46,953",
+            "promptEn": "Value of the digit 5 in 46,953",
+            "options": [
+                "51",
+                "50",
+                "60",
+                "48"
+            ],
+            "optionsEn": [
+                "51",
+                "50",
+                "60",
+                "48"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 50",
+            "explanationEn": "Correct answer: 50",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g176",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 හි ස්ථානීය අගය: 15,379",
+            "promptEn": "Value of the digit 5 in 15,379",
+            "options": [
+                "5,500",
+                "5,000",
+                "5,100",
+                "4,000"
+            ],
+            "optionsEn": [
+                "5,500",
+                "5,000",
+                "5,100",
+                "4,000"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 5,000",
+            "explanationEn": "Correct answer: 5,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g177",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "2 හි ස්ථානීය අගය: 23,099",
+            "promptEn": "Value of the digit 2 in 23,099",
+            "options": [
+                "20,000",
+                "22,000",
+                "20,100",
+                "19,000"
+            ],
+            "optionsEn": [
+                "20,000",
+                "22,000",
+                "20,100",
+                "19,000"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 20,000",
+            "explanationEn": "Correct answer: 20,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g178",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 හි ස්ථානීය අගය: 69,798",
+            "promptEn": "Value of the digit 6 in 69,798",
+            "options": [
+                "60,000",
+                "60,100",
+                "59,000",
+                "66,000"
+            ],
+            "optionsEn": [
+                "60,000",
+                "60,100",
+                "59,000",
+                "66,000"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 60,000",
+            "explanationEn": "Correct answer: 60,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g179",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 44,871",
+            "promptEn": "Value of the digit 8 in 44,871",
+            "options": [
+                "800",
+                "801",
+                "798",
+                "810"
+            ],
+            "optionsEn": [
+                "800",
+                "801",
+                "798",
+                "810"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 800",
+            "explanationEn": "Correct answer: 800",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g180",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "3 හි ස්ථානීය අගය: 63,590",
+            "promptEn": "Value of the digit 3 in 63,590",
+            "options": [
+                "3,000",
+                "3,100",
+                "2,000",
+                "3,300"
+            ],
+            "optionsEn": [
+                "3,000",
+                "3,100",
+                "2,000",
+                "3,300"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 3,000",
+            "explanationEn": "Correct answer: 3,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g181",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "5 හි ස්ථානීය අගය: 53,792",
+            "promptEn": "Value of the digit 5 in 53,792",
+            "options": [
+                "50,000",
+                "55,000",
+                "49,000",
+                "50,100"
+            ],
+            "optionsEn": [
+                "50,000",
+                "55,000",
+                "49,000",
+                "50,100"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 50,000",
+            "explanationEn": "Correct answer: 50,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g182",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "6 හි ස්ථානීය අගය: 46,225",
+            "promptEn": "Value of the digit 6 in 46,225",
+            "options": [
+                "6,100",
+                "5,000",
+                "6,000",
+                "6,600"
+            ],
+            "optionsEn": [
+                "6,100",
+                "5,000",
+                "6,000",
+                "6,600"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6,000",
+            "explanationEn": "Correct answer: 6,000",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g183",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "8 හි ස්ථානීය අගය: 26,286",
+            "promptEn": "Value of the digit 8 in 26,286",
+            "options": [
+                "80",
+                "81",
+                "90",
+                "78"
+            ],
+            "optionsEn": [
+                "80",
+                "81",
+                "90",
+                "78"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 80",
+            "explanationEn": "Correct answer: 80",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g184",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "9 හි ස්ථානීය අගය: 10,951",
+            "promptEn": "Value of the digit 9 in 10,951",
+            "options": [
+                "900",
+                "910",
+                "901",
+                "898"
+            ],
+            "optionsEn": [
+                "900",
+                "910",
+                "901",
+                "898"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 900",
+            "explanationEn": "Correct answer: 900",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        },
+        {
+            "key": "g6-ch02-g185",
+            "generated": true,
+            "topic": "placevalue",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "7 හි ස්ථානීය අගය: 52,071",
+            "promptEn": "Value of the digit 7 in 52,071",
+            "options": [
+                "71",
+                "70",
+                "68",
+                "80"
+            ],
+            "optionsEn": [
+                "71",
+                "70",
+                "68",
+                "80"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 70",
+            "explanationEn": "Correct answer: 70",
+            "learningOutcome": "Place Value: practice (placevalue)"
+        }
+    ]
 }

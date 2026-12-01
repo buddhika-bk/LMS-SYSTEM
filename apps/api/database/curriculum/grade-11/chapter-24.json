@@ -1,229 +1,454 @@
 {
- "number": 24,
- "part": 3,
- "title": "කුලක",
- "titleEn": "Sets",
- "outcomes": [
-  "වෙන් රූප සටහනක ප්‍රදේශ හඳුනා ගැනීම හා කුලක අංකනයෙන් ප්‍රකාශ කිරීම",
-  "කුලක තුනක් ඇතුළත් වෙන් රූප සටහන් භාවිතයෙන් ගැටලු විසඳීම"
- ],
- "outcomesEn": [
-  "Identify and describe regions of a Venn diagram in set notation",
-  "Solve problems with Venn diagrams of three sets"
- ],
- "questions": [
-  {
-   "key": "g11-ch24-q01",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "A ∩ B යනු කුමක්ද?",
-   "promptEn": "What is A ∩ B?",
-   "options": [
-    "A හා B දෙකටම අයත් අවයව",
-    "A හෝ B ට අයත් අවයව",
-    "A ට පමණක් අයත් අවයව",
-    "කිසිවකට අයත් නොවන අවයව"
-   ],
-   "optionsEn": [
-    "Elements in both A and B",
-    "Elements in A or B",
-    "Elements only in A",
-    "Elements in neither"
-   ],
-   "correct": 0,
-   "explanation": "ඡේදනය.",
-   "explanationEn": "The intersection.",
-   "learningOutcome": "Use set notation"
-  },
-  {
-   "key": "g11-ch24-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "A' යනු කුමක්ද?",
-   "promptEn": "What is A'?",
-   "options": [
-    "A ට අයත් නොවන සර්වත්‍ර කුලකයේ අවයව",
-    "A හි සියලු අවයව",
-    "හිස් කුලකය",
-    "A ∩ B"
-   ],
-   "optionsEn": [
-    "Elements of the universal set not in A",
-    "All elements of A",
-    "The empty set",
-    "A ∩ B"
-   ],
-   "correct": 0,
-   "explanation": "A හි අනුපූරකය.",
-   "explanationEn": "The complement of A.",
-   "learningOutcome": "Use set notation"
-  },
-  {
-   "key": "g11-ch24-q03",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "A ∩ B' ප්‍රදේශයෙන් දැක්වෙන්නේ කුමක්ද?",
-   "promptEn": "What does the region A ∩ B' show?",
-   "options": [
-    "A ට අයත් නමුත් B ට අයත් නොවන අවයව",
-    "A හා B දෙකටම අයත් අවයව",
-    "B ට පමණක් අයත් අවයව",
-    "A ∪ B"
-   ],
-   "optionsEn": [
-    "Elements in A but not in B",
-    "Elements in both A and B",
-    "Elements only in B",
-    "A ∪ B"
-   ],
-   "correct": 0,
-   "explanation": "A පමණි.",
-   "explanationEn": "Only A.",
-   "learningOutcome": "Describe Venn diagram regions"
-  },
-  {
-   "key": "g11-ch24-q04",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "කුලක තුනක වෙන් රූප සටහනක ප්‍රදේශ කීයක් තිබේද? (පිටත ප්‍රදේශය ඇතුළුව)",
-   "promptEn": "How many regions does a three-set Venn diagram have, including the outside?",
-   "options": [
-    "8",
-    "7",
-    "6",
-    "9"
-   ],
-   "optionsEn": [
-    "8",
-    "7",
-    "6",
-    "9"
-   ],
-   "correct": 0,
-   "explanation": "2³ = 8.",
-   "explanationEn": "2³ = 8.",
-   "learningOutcome": "Describe Venn diagram regions"
-  },
-  {
-   "key": "g11-ch24-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "n(A) = 20, n(B) = 15, n(A ∩ B) = 6 නම් n(A ∪ B) කීයද?",
-   "promptEn": "n(A) = 20, n(B) = 15 and n(A ∩ B) = 6. Find n(A ∪ B).",
-   "answer": "29",
-   "explanation": "20 + 15 − 6 = 29.",
-   "explanationEn": "20 + 15 − 6 = 29.",
-   "learningOutcome": "Solve problems with Venn diagrams"
-  },
-  {
-   "key": "g11-ch24-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "n(A) = 20 හා n(A ∩ B) = 6 නම් A ට පමණක් අයත් අවයව කීයද?",
-   "promptEn": "n(A) = 20 and n(A ∩ B) = 6. How many elements are only in A?",
-   "answer": "14",
-   "explanation": "20 − 6 = 14.",
-   "explanationEn": "20 − 6 = 14.",
-   "learningOutcome": "Solve problems with Venn diagrams"
-  },
-  {
-   "key": "g11-ch24-q07",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "n(A ∩ B ∩ C) = 3 හා n(A ∩ B) = 8 නම් A හා B ට පමණක් (C නොවන) අයත් අවයව කීයද?",
-   "promptEn": "n(A ∩ B ∩ C) = 3 and n(A ∩ B) = 8. How many elements are in A and B but not C?",
-   "answer": "5",
-   "explanation": "8 − 3 = 5.",
-   "explanationEn": "8 − 3 = 5.",
-   "learningOutcome": "Solve problems with three sets"
-  },
-  {
-   "key": "g11-ch24-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ළමුන් 50 ක් අතරින් 30 ක් ගණිතයට, 25 ක් විද්‍යාවට කැමතියි; 10 ක් දෙකටම කැමතියි. කිසිවකට කැමති නැති ළමුන් කීයද?",
-   "promptEn": "Of 50 children, 30 like maths, 25 like science and 10 like both. How many like neither?",
-   "answer": "5",
-   "explanation": "50 − (30 + 25 − 10) = 5.",
-   "explanationEn": "50 − (30 + 25 − 10) = 5.",
-   "learningOutcome": "Solve problems with Venn diagrams"
-  },
-  {
-   "key": "g11-ch24-q09",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "n(A) = 12, n(B) = 10, n(C) = 8; යුගල ඡේදන එක එකක් 4 ද, n(A ∩ B ∩ C) = 2 ද නම් n(A ∪ B ∪ C) කීයද?",
-   "promptEn": "n(A) = 12, n(B) = 10, n(C) = 8, each pairwise intersection is 4, and n(A ∩ B ∩ C) = 2. Find n(A ∪ B ∪ C).",
-   "answer": "20",
-   "explanation": "30 − 12 + 2 = 20.",
-   "explanationEn": "30 − 12 + 2 = 20.",
-   "learningOutcome": "Solve problems with three sets"
-  },
-  {
-   "key": "g11-ch24-q10",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "n(ξ) = 40 හා n(A ∪ B) = 33 නම් n((A ∪ B)') කීයද?",
-   "promptEn": "n(ξ) = 40 and n(A ∪ B) = 33. Find n((A ∪ B)').",
-   "answer": "7",
-   "explanation": "40 − 33 = 7.",
-   "explanationEn": "40 − 33 = 7.",
-   "learningOutcome": "Use set notation"
-  },
-  {
-   "key": "g11-ch24-q11",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "A = {1, 2, 3, 4} හා B = {3, 4, 5} නම් n(A ∩ B) කීයද?",
-   "promptEn": "A = {1, 2, 3, 4} and B = {3, 4, 5}. Find n(A ∩ B).",
-   "answer": "2",
-   "explanation": "{3, 4}.",
-   "explanationEn": "{3, 4}.",
-   "learningOutcome": "Use set notation"
-  },
-  {
-   "key": "g11-ch24-q12",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "A ∪ B හි A ∩ B හි සියලු අවයව අඩංගු වේ.",
-   "promptEn": "A ∪ B contains every element of A ∩ B.",
-   "correct": 0,
-   "explanation": "ඡේදනය සංයෝජනයේ උප කුලකයකි.",
-   "explanationEn": "The intersection is a subset of the union.",
-   "learningOutcome": "Use set notation"
-  },
-  {
-   "key": "g11-ch24-q13",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "(A ∪ B)' = A' ∪ B' වේ.",
-   "promptEn": "(A ∪ B)' = A' ∪ B'.",
-   "correct": 1,
-   "explanation": "(A ∪ B)' = A' ∩ B'.",
-   "explanationEn": "(A ∪ B)' = A' ∩ B'.",
-   "learningOutcome": "Use set notation"
-  },
-  {
-   "key": "g11-ch24-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "A ∩ B = ∅ නම් n(A ∪ B) = n(A) + n(B) වේ.",
-   "promptEn": "If A ∩ B = ∅, then n(A ∪ B) = n(A) + n(B).",
-   "correct": 0,
-   "explanation": "පොදු අවයව නැති නිසා.",
-   "explanationEn": "There are no shared elements.",
-   "learningOutcome": "Use set notation"
-  },
-  {
-   "key": "g11-ch24-q15",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "A = {2, 4, 6, 8} හා B = {1, 2, 3, 4} නම් n(A ∪ B) කීයද?",
-   "promptEn": "A = {2, 4, 6, 8} and B = {1, 2, 3, 4}. Find n(A ∪ B).",
-   "answer": "6",
-   "explanation": "{1, 2, 3, 4, 6, 8}.",
-   "explanationEn": "{1, 2, 3, 4, 6, 8}.",
-   "learningOutcome": "Use set notation"
-  }
- ]
+    "number": 24,
+    "part": 3,
+    "title": "කුලක",
+    "titleEn": "Sets",
+    "outcomes": [
+        "වෙන් රූප සටහනක ප්‍රදේශ හඳුනා ගැනීම හා කුලක අංකනයෙන් ප්‍රකාශ කිරීම",
+        "කුලක තුනක් ඇතුළත් වෙන් රූප සටහන් භාවිතයෙන් ගැටලු විසඳීම"
+    ],
+    "outcomesEn": [
+        "Identify and describe regions of a Venn diagram in set notation",
+        "Solve problems with Venn diagrams of three sets"
+    ],
+    "questions": [
+        {
+            "key": "g11-ch24-q01",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "A ∩ B යනු කුමක්ද?",
+            "promptEn": "What is A ∩ B?",
+            "options": [
+                "A හා B දෙකටම අයත් අවයව",
+                "A හෝ B ට අයත් අවයව",
+                "A ට පමණක් අයත් අවයව",
+                "කිසිවකට අයත් නොවන අවයව"
+            ],
+            "optionsEn": [
+                "Elements in both A and B",
+                "Elements in A or B",
+                "Elements only in A",
+                "Elements in neither"
+            ],
+            "correct": 0,
+            "explanation": "ඡේදනය.",
+            "explanationEn": "The intersection.",
+            "learningOutcome": "Use set notation"
+        },
+        {
+            "key": "g11-ch24-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "A' යනු කුමක්ද?",
+            "promptEn": "What is A'?",
+            "options": [
+                "A ට අයත් නොවන සර්වත්‍ර කුලකයේ අවයව",
+                "A හි සියලු අවයව",
+                "හිස් කුලකය",
+                "A ∩ B"
+            ],
+            "optionsEn": [
+                "Elements of the universal set not in A",
+                "All elements of A",
+                "The empty set",
+                "A ∩ B"
+            ],
+            "correct": 0,
+            "explanation": "A හි අනුපූරකය.",
+            "explanationEn": "The complement of A.",
+            "learningOutcome": "Use set notation"
+        },
+        {
+            "key": "g11-ch24-q03",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "A ∩ B' ප්‍රදේශයෙන් දැක්වෙන්නේ කුමක්ද?",
+            "promptEn": "What does the region A ∩ B' show?",
+            "options": [
+                "A ට අයත් නමුත් B ට අයත් නොවන අවයව",
+                "A හා B දෙකටම අයත් අවයව",
+                "B ට පමණක් අයත් අවයව",
+                "A ∪ B"
+            ],
+            "optionsEn": [
+                "Elements in A but not in B",
+                "Elements in both A and B",
+                "Elements only in B",
+                "A ∪ B"
+            ],
+            "correct": 0,
+            "explanation": "A පමණි.",
+            "explanationEn": "Only A.",
+            "learningOutcome": "Describe Venn diagram regions"
+        },
+        {
+            "key": "g11-ch24-q04",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "කුලක තුනක වෙන් රූප සටහනක ප්‍රදේශ කීයක් තිබේද? (පිටත ප්‍රදේශය ඇතුළුව)",
+            "promptEn": "How many regions does a three-set Venn diagram have, including the outside?",
+            "options": [
+                "8",
+                "7",
+                "6",
+                "9"
+            ],
+            "optionsEn": [
+                "8",
+                "7",
+                "6",
+                "9"
+            ],
+            "correct": 0,
+            "explanation": "2³ = 8.",
+            "explanationEn": "2³ = 8.",
+            "learningOutcome": "Describe Venn diagram regions"
+        },
+        {
+            "key": "g11-ch24-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "n(A) = 20, n(B) = 15, n(A ∩ B) = 6 නම් n(A ∪ B) කීයද?",
+            "promptEn": "n(A) = 20, n(B) = 15 and n(A ∩ B) = 6. Find n(A ∪ B).",
+            "answer": "29",
+            "explanation": "20 + 15 − 6 = 29.",
+            "explanationEn": "20 + 15 − 6 = 29.",
+            "learningOutcome": "Solve problems with Venn diagrams"
+        },
+        {
+            "key": "g11-ch24-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "n(A) = 20 හා n(A ∩ B) = 6 නම් A ට පමණක් අයත් අවයව කීයද?",
+            "promptEn": "n(A) = 20 and n(A ∩ B) = 6. How many elements are only in A?",
+            "answer": "14",
+            "explanation": "20 − 6 = 14.",
+            "explanationEn": "20 − 6 = 14.",
+            "learningOutcome": "Solve problems with Venn diagrams"
+        },
+        {
+            "key": "g11-ch24-q07",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "n(A ∩ B ∩ C) = 3 හා n(A ∩ B) = 8 නම් A හා B ට පමණක් (C නොවන) අයත් අවයව කීයද?",
+            "promptEn": "n(A ∩ B ∩ C) = 3 and n(A ∩ B) = 8. How many elements are in A and B but not C?",
+            "answer": "5",
+            "explanation": "8 − 3 = 5.",
+            "explanationEn": "8 − 3 = 5.",
+            "learningOutcome": "Solve problems with three sets"
+        },
+        {
+            "key": "g11-ch24-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ළමුන් 50 ක් අතරින් 30 ක් ගණිතයට, 25 ක් විද්‍යාවට කැමතියි; 10 ක් දෙකටම කැමතියි. කිසිවකට කැමති නැති ළමුන් කීයද?",
+            "promptEn": "Of 50 children, 30 like maths, 25 like science and 10 like both. How many like neither?",
+            "answer": "5",
+            "explanation": "50 − (30 + 25 − 10) = 5.",
+            "explanationEn": "50 − (30 + 25 − 10) = 5.",
+            "learningOutcome": "Solve problems with Venn diagrams"
+        },
+        {
+            "key": "g11-ch24-q09",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "n(A) = 12, n(B) = 10, n(C) = 8; යුගල ඡේදන එක එකක් 4 ද, n(A ∩ B ∩ C) = 2 ද නම් n(A ∪ B ∪ C) කීයද?",
+            "promptEn": "n(A) = 12, n(B) = 10, n(C) = 8, each pairwise intersection is 4, and n(A ∩ B ∩ C) = 2. Find n(A ∪ B ∪ C).",
+            "answer": "20",
+            "explanation": "30 − 12 + 2 = 20.",
+            "explanationEn": "30 − 12 + 2 = 20.",
+            "learningOutcome": "Solve problems with three sets"
+        },
+        {
+            "key": "g11-ch24-q10",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "n(ξ) = 40 හා n(A ∪ B) = 33 නම් n((A ∪ B)') කීයද?",
+            "promptEn": "n(ξ) = 40 and n(A ∪ B) = 33. Find n((A ∪ B)').",
+            "answer": "7",
+            "explanation": "40 − 33 = 7.",
+            "explanationEn": "40 − 33 = 7.",
+            "learningOutcome": "Use set notation"
+        },
+        {
+            "key": "g11-ch24-q11",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "A = {1, 2, 3, 4} හා B = {3, 4, 5} නම් n(A ∩ B) කීයද?",
+            "promptEn": "A = {1, 2, 3, 4} and B = {3, 4, 5}. Find n(A ∩ B).",
+            "answer": "2",
+            "explanation": "{3, 4}.",
+            "explanationEn": "{3, 4}.",
+            "learningOutcome": "Use set notation"
+        },
+        {
+            "key": "g11-ch24-q12",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "A ∪ B හි A ∩ B හි සියලු අවයව අඩංගු වේ.",
+            "promptEn": "A ∪ B contains every element of A ∩ B.",
+            "correct": 0,
+            "explanation": "ඡේදනය සංයෝජනයේ උප කුලකයකි.",
+            "explanationEn": "The intersection is a subset of the union.",
+            "learningOutcome": "Use set notation"
+        },
+        {
+            "key": "g11-ch24-q13",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "(A ∪ B)' = A' ∪ B' වේ.",
+            "promptEn": "(A ∪ B)' = A' ∪ B'.",
+            "correct": 1,
+            "explanation": "(A ∪ B)' = A' ∩ B'.",
+            "explanationEn": "(A ∪ B)' = A' ∩ B'.",
+            "learningOutcome": "Use set notation"
+        },
+        {
+            "key": "g11-ch24-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "A ∩ B = ∅ නම් n(A ∪ B) = n(A) + n(B) වේ.",
+            "promptEn": "If A ∩ B = ∅, then n(A ∪ B) = n(A) + n(B).",
+            "correct": 0,
+            "explanation": "පොදු අවයව නැති නිසා.",
+            "explanationEn": "There are no shared elements.",
+            "learningOutcome": "Use set notation"
+        },
+        {
+            "key": "g11-ch24-q15",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "A = {2, 4, 6, 8} හා B = {1, 2, 3, 4} නම් n(A ∪ B) කීයද?",
+            "promptEn": "A = {2, 4, 6, 8} and B = {1, 2, 3, 4}. Find n(A ∪ B).",
+            "answer": "6",
+            "explanation": "{1, 2, 3, 4, 6, 8}.",
+            "explanationEn": "{1, 2, 3, 4, 6, 8}.",
+            "learningOutcome": "Use set notation"
+        },
+        {
+            "key": "g11-ch24-g001",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "A = {1, 2, 3, 5}. n(A)?",
+            "promptEn": "A = {1, 2, 3, 4}. n(A)?",
+            "options": [
+                "7",
+                "2",
+                "5",
+                "4"
+            ],
+            "optionsEn": [
+                "7",
+                "2",
+                "5",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g11-ch24-g002",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "{2, 4, 6} ∩ {4, 6, 8}",
+            "promptEn": "{2, 4, 6} ∩ {4, 6, 8}",
+            "options": [
+                "{6}",
+                "{2, 8}",
+                "{2, 4, 6, 8}",
+                "{4, 6}"
+            ],
+            "optionsEn": [
+                "{6}",
+                "{2, 8}",
+                "{2, 4, 6, 8}",
+                "{4, 6}"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: {4, 6}",
+            "explanationEn": "Correct answer: {4, 6}",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g11-ch24-g003",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "A = {1, 2, 3, 6}. n(A)?",
+            "promptEn": "A = {1, 2, 3, 7}. n(A)?",
+            "options": [
+                "2",
+                "7",
+                "4",
+                "5"
+            ],
+            "optionsEn": [
+                "2",
+                "7",
+                "4",
+                "5"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g11-ch24-g004",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 10, n(B) = 15, n(A∩B) = 3. n(A∪B)?",
+            "promptEn": "n(A) = 10, n(B) = 15, n(A∩B) = 3. n(A∪B)?",
+            "options": [
+                "22",
+                "23",
+                "20",
+                "32"
+            ],
+            "optionsEn": [
+                "22",
+                "23",
+                "20",
+                "32"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 22",
+            "explanationEn": "Correct answer: 22",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g11-ch24-g005",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "A = {1, 2, 3, 5}. n(A)?",
+            "promptEn": "A = {1, 2, 3, 5}. n(A)?",
+            "options": [
+                "4",
+                "2",
+                "7",
+                "5"
+            ],
+            "optionsEn": [
+                "4",
+                "2",
+                "7",
+                "5"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g11-ch24-g006",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 13, n(B) = 13, n(A∩B) = 3. n(A∪B)?",
+            "promptEn": "n(A) = 13, n(B) = 13, n(A∩B) = 3. n(A∪B)?",
+            "options": [
+                "24",
+                "33",
+                "23",
+                "21"
+            ],
+            "optionsEn": [
+                "24",
+                "33",
+                "23",
+                "21"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 23",
+            "explanationEn": "Correct answer: 23",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g11-ch24-g007",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 5, n(B) = 10, n(A∩B) = 3. n(A∪B)?",
+            "promptEn": "n(A) = 5, n(B) = 10, n(A∩B) = 3. n(A∪B)?",
+            "options": [
+                "15",
+                "13",
+                "10",
+                "12"
+            ],
+            "optionsEn": [
+                "15",
+                "13",
+                "10",
+                "12"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 12",
+            "explanationEn": "Correct answer: 12",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g11-ch24-g008",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "A = {1, 2, 3, 4}. n(A)?",
+            "promptEn": "A = {1, 2, 3, 6}. n(A)?",
+            "options": [
+                "4",
+                "7",
+                "5",
+                "2"
+            ],
+            "optionsEn": [
+                "4",
+                "7",
+                "5",
+                "2"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Sets: practice (sets)"
+        },
+        {
+            "key": "g11-ch24-g009",
+            "generated": true,
+            "topic": "sets",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "n(A) = 11, n(B) = 15, n(A∩B) = 3. n(A∪B)?",
+            "promptEn": "n(A) = 11, n(B) = 15, n(A∩B) = 3. n(A∪B)?",
+            "options": [
+                "23",
+                "24",
+                "21",
+                "33"
+            ],
+            "optionsEn": [
+                "23",
+                "24",
+                "21",
+                "33"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 23",
+            "explanationEn": "Correct answer: 23",
+            "learningOutcome": "Sets: practice (sets)"
+        }
+    ]
 }

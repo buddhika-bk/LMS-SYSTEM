@@ -57,6 +57,54 @@ class QuizTest extends TestCase
         $this->getJson("/api/v1/game/quiz-attempts/{$attempt['id']}")->assertJsonPath('questions.0.prompt', $order[0]);
     }
 
+    public function test_every_quiz_has_ten_minutes_and_late_answers_are_refused_then_it_submits_itself(): void
+    {
+        $this->actingAs($this->demo('student'));
+        $attempt = $this->postJson("/api/v1/game/levels/{$this->level1}/quiz-attempts")->assertOk()
+            ->assertJsonPath('timeLimitSeconds', 600)->assertJsonPath('secondsLeft', 600)->json();
+        $this->getJson("/api/v1/game/levels/{$this->level1}")->assertJsonPath('level.timeLimitMinutes', 10);
+        [$first, $second, $third] = $attempt['questions'];
+
+        // Answers count up to the deadline (plus a few seconds' grace for slow connections).
+        $this->travel(9)->minutes();
+        $this->getJson("/api/v1/game/quiz-attempts/{$attempt['id']}")->assertJsonPath('status', 'in_progress')->assertJsonPath('secondsLeft', 60);
+        $this->putJson("/api/v1/game/quiz-attempts/{$attempt['id']}/answers/{$first['id']}", ['answer' => $this->answerFor($first['id'])])->assertOk();
+        $this->travel(63)->seconds();
+        $this->putJson("/api/v1/game/quiz-attempts/{$attempt['id']}/answers/{$second['id']}", ['answer' => $this->answerFor($second['id'])])->assertOk();
+
+        // After that, an answer is refused and the quiz is submitted with the answers given in time.
+        $this->travel(5)->seconds();
+        $this->putJson("/api/v1/game/quiz-attempts/{$attempt['id']}/answers/{$third['id']}", ['answer' => $this->answerFor($third['id'])])
+            ->assertStatus(409)->assertJsonPath('timeUp', true);
+        $this->getJson("/api/v1/game/quiz-attempts/{$attempt['id']}")->assertJsonPath('status', 'submitted')
+            ->assertJsonPath('secondsLeft', 0)->assertJsonPath('result.timedOut', true)->assertJsonPath('result.score', 2)
+            ->assertJsonPath('result.passed', false);
+    }
+
+    public function test_a_quiz_left_open_past_its_time_is_submitted_when_the_student_returns(): void
+    {
+        $this->actingAs($this->demo('student'));
+        $attempt = $this->postJson("/api/v1/game/levels/{$this->level1}/quiz-attempts")->assertOk()->json();
+        foreach ($attempt['questions'] as $question) {
+            $this->putJson("/api/v1/game/quiz-attempts/{$attempt['id']}/answers/{$question['id']}", ['answer' => $this->answerFor($question['id'])])->assertOk();
+        }
+
+        // The student closes the tab. Twenty minutes later the level page shows the quiz as submitted (and passed).
+        $this->travel(20)->minutes();
+        $this->getJson("/api/v1/game/levels/{$this->level1}")->assertOk()->assertJsonPath('level.state', 'completed');
+        $closed = DB::table('game_attempts')->find($attempt['id']);
+        $this->assertSame('submitted', $closed->status);
+        $this->assertTrue((bool) $closed->timed_out);
+        $this->assertSame('available', $this->levelState($this->level2), 'Answers saved in time still pass the level');
+
+        // Starting again opens a fresh attempt with a fresh 10 minutes.
+        $again = $this->postJson("/api/v1/game/levels/{$this->level1}/quiz-attempts")->assertOk()->assertJsonPath('secondsLeft', 600)->json();
+        $this->assertNotSame($attempt['id'], $again['id']);
+
+        // Submitting on time is never marked as timed out.
+        $this->postJson("/api/v1/game/quiz-attempts/{$again['id']}/submit")->assertOk()->assertJsonPath('result.timedOut', false);
+    }
+
     public function test_answers_save_and_restore_then_server_marks_pass_and_unlocks_next_level(): void
     {
         $this->actingAs($this->demo('student'));

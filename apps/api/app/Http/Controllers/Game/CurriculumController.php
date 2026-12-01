@@ -60,7 +60,7 @@ class CurriculumController
         DB::transaction(function () use ($game, $level) {
             $level = DB::table('game_levels')->lockForUpdate()->find($level->id);
             abort_if($level->mapping_status === self::APPROVED, 409, 'This mapping is already approved.');
-            $problems = $this->checklist($level)['problems'];
+            $problems = self::checklist($level)['problems'];
             if ($problems) {
                 throw ValidationException::withMessages(['mapping' => $problems]);
             }
@@ -87,7 +87,7 @@ class CurriculumController
             abort_if($game->user()->role !== 'admin' && (int) $level->mapping_submitted_by === (int) $game->user()->id, 403,
                 'A different teacher or an administrator must review this mapping.');
             $approve = $data['decision'] === 'approve';
-            if ($approve && ($problems = $this->checklist($level)['problems'])) {
+            if ($approve && ($problems = self::checklist($level)['problems'])) {
                 throw ValidationException::withMessages(['mapping' => $problems]);
             }
             DB::table('game_levels')->where('id', $level->id)->update([
@@ -109,7 +109,7 @@ class CurriculumController
     }
 
     /** What still blocks submission or approval. */
-    private function checklist(object $level): array
+    public static function checklist(object $level): array
     {
         $outcomes = json_decode($level->learning_outcomes ?? '[]', true) ?: [];
         $pool = GameProgress::poolSizes(collect([$level->id]))[$level->id] ?? 0;
@@ -133,7 +133,7 @@ class CurriculumController
 
     private function present(GameAccess $game, object $level): array
     {
-        $check = $this->checklist($level);
+        $check = self::checklist($level);
         $names = DB::table('users')->whereIn('id', array_filter([$level->mapping_submitted_by, $level->mapping_reviewed_by]))->pluck('name', 'id');
         $user = $game->user();
 

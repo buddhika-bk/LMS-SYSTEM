@@ -1,227 +1,752 @@
 {
- "number": 23,
- "part": 2,
- "title": "දත්ත අර්ථකථනය",
- "titleEn": "Data Interpretation",
- "outcomes": [
-  "චිත්‍ර ප්‍රස්තාර හා වගුවල නිරූපණය කර ඇති දත්ත අර්ථකථනය කිරීම"
- ],
- "outcomesEn": [
-  "Interpret the data represented in picture graphs and tables"
- ],
- "questions": [
-  {
-   "key": "g6-ch23-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "පාසල් පුස්තකාලයෙන් දින 5 ක දී ණයට ගත් පොත් ගණන: සඳුදා 12, අඟහරුවාදා 8, බදාදා 15, බ්‍රහස්පතින්දා 10, සිකුරාදා 5. බදාදා ණයට ගත් පොත් ගණන කීයද?",
-   "promptEn": "Books borrowed from the school library over 5 days: Monday 12, Tuesday 8, Wednesday 15, Thursday 10, Friday 5. How many books were borrowed on Wednesday?",
-   "answer": "15",
-   "explanation": "වගුවේ බදාදා ඉදිරියේ 15 ඇත.",
-   "explanationEn": "The table shows 15 for Wednesday.",
-   "learningOutcome": "Read data from a table"
-  },
-  {
-   "key": "g6-ch23-q02",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පාසල් පුස්තකාලයෙන් දින 5 ක දී ණයට ගත් පොත් ගණන: සඳුදා 12, අඟහරුවාදා 8, බදාදා 15, බ්‍රහස්පතින්දා 10, සිකුරාදා 5. වැඩිම පොත් ගණනක් ණයට ගත් දිනය කුමක්ද?",
-   "promptEn": "Books borrowed over 5 days: Monday 12, Tuesday 8, Wednesday 15, Thursday 10, Friday 5. On which day were the most books borrowed?",
-   "options": [
-    "බදාදා",
-    "සඳුදා",
-    "බ්‍රහස්පතින්දා",
-    "සිකුරාදා"
-   ],
-   "optionsEn": [
-    "Wednesday",
-    "Monday",
-    "Thursday",
-    "Friday"
-   ],
-   "correct": 0,
-   "explanation": "විශාලතම අගය 15 යි, එය බදාදාය.",
-   "explanationEn": "The largest value is 15, on Wednesday.",
-   "learningOutcome": "Interpret data in a table"
-  },
-  {
-   "key": "g6-ch23-q03",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "පාසල් පුස්තකාලයෙන් දින 5 ක දී ණයට ගත් පොත් ගණන: සඳුදා 12, අඟහරුවාදා 8, බදාදා 15, බ්‍රහස්පතින්දා 10, සිකුරාදා 5. අඩුම පොත් ගණනක් ණයට ගත් දිනය කුමක්ද?",
-   "promptEn": "Books borrowed over 5 days: Monday 12, Tuesday 8, Wednesday 15, Thursday 10, Friday 5. On which day were the fewest books borrowed?",
-   "options": [
-    "සිකුරාදා",
-    "අඟහරුවාදා",
-    "සඳුදා",
-    "බදාදා"
-   ],
-   "optionsEn": [
-    "Friday",
-    "Tuesday",
-    "Monday",
-    "Wednesday"
-   ],
-   "correct": 0,
-   "explanation": "කුඩාම අගය 5 යි, එය සිකුරාදාය.",
-   "explanationEn": "The smallest value is 5, on Friday.",
-   "learningOutcome": "Interpret data in a table"
-  },
-  {
-   "key": "g6-ch23-q04",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "පාසල් පුස්තකාලයෙන් දින 5 ක දී ණයට ගත් පොත් ගණන: සඳුදා 12, අඟහරුවාදා 8, බදාදා 15, බ්‍රහස්පතින්දා 10, සිකුරාදා 5. දින 5 තුළ ණයට ගත් මුළු පොත් ගණන කීයද?",
-   "promptEn": "Books borrowed over 5 days: Monday 12, Tuesday 8, Wednesday 15, Thursday 10, Friday 5. How many books were borrowed in total?",
-   "answer": "50",
-   "explanation": "12 + 8 + 15 + 10 + 5 = 50.",
-   "explanationEn": "12 + 8 + 15 + 10 + 5 = 50.",
-   "learningOutcome": "Interpret data in a table"
-  },
-  {
-   "key": "g6-ch23-q05",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "පාසල් පුස්තකාලයෙන් දින 5 ක දී ණයට ගත් පොත් ගණන: සඳුදා 12, අඟහරුවාදා 8, බදාදා 15, බ්‍රහස්පතින්දා 10, සිකුරාදා 5. බදාදා සඳුදාට වඩා කොපමණ පොත් වැඩිපුර ණයට ගත්තාද?",
-   "promptEn": "Books borrowed over 5 days: Monday 12, Tuesday 8, Wednesday 15, Thursday 10, Friday 5. How many more books were borrowed on Wednesday than on Monday?",
-   "answer": "3",
-   "explanation": "15 − 12 = 3.",
-   "explanationEn": "15 − 12 = 3.",
-   "learningOutcome": "Compare data in a table"
-  },
-  {
-   "key": "g6-ch23-q06",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "චිත්‍ර ප්‍රස්තාරයක එක් රූපයකින් ළමයින් 5 දෙනෙක් නිරූපණය වේ. 6 ශ්‍රේණියට රූප 7 ක් ද 7 ශ්‍රේණියට රූප 5 ක් ද ඇත. 6 ශ්‍රේණියේ ළමයින් ගණන කීයද?",
-   "promptEn": "In a picture graph one picture stands for 5 children. Grade 6 has 7 pictures and Grade 7 has 5 pictures. How many children are in Grade 6?",
-   "answer": "35",
-   "explanation": "7 × 5 = 35.",
-   "explanationEn": "7 × 5 = 35.",
-   "learningOutcome": "Interpret picture graphs"
-  },
-  {
-   "key": "g6-ch23-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "චිත්‍ර ප්‍රස්තාරයක එක් රූපයකින් ළමයින් 5 දෙනෙක් නිරූපණය වේ. 6 ශ්‍රේණියට රූප 7 ක් ද 7 ශ්‍රේණියට රූප 5 ක් ද ඇත. 6 ශ්‍රේණියේ 7 ශ්‍රේණියට වඩා කොපමණ ළමයින් වැඩිපුර සිටීද?",
-   "promptEn": "In a picture graph one picture stands for 5 children. Grade 6 has 7 pictures and Grade 7 has 5 pictures. How many more children are in Grade 6 than in Grade 7?",
-   "answer": "10",
-   "explanation": "6 ශ්‍රේණිය 35, 7 ශ්‍රේණිය 25. 35 − 25 = 10. (රූප 2 × 5 = 10)",
-   "explanationEn": "Grade 6 has 35 and Grade 7 has 25, so 35 − 25 = 10. (2 pictures × 5 = 10)",
-   "learningOutcome": "Compare data in picture graphs"
-  },
-  {
-   "key": "g6-ch23-q08",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "චිත්‍ර ප්‍රස්තාරයක එක් රූපයකින් ළමයින් 5 දෙනෙක් නිරූපණය වේ. 6 ශ්‍රේණියට රූප 7 ක් ද 7 ශ්‍රේණියට රූප 5 ක් ද ඇත. ශ්‍රේණි දෙකේම මුළු ළමයින් ගණන කීයද?",
-   "promptEn": "In a picture graph one picture stands for 5 children. Grade 6 has 7 pictures and Grade 7 has 5 pictures. How many children are there in both grades?",
-   "answer": "60",
-   "explanation": "(7 + 5) × 5 = 12 × 5 = 60.",
-   "explanationEn": "(7 + 5) × 5 = 12 × 5 = 60.",
-   "learningOutcome": "Interpret picture graphs"
-  },
-  {
-   "key": "g6-ch23-q09",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "දත්ත අර්ථකථනය යනු වගු හා ප්‍රස්තාරවල ඇති දත්ත වලින් තොරතුරු ලබා ගැනීමයි.",
-   "promptEn": "Data interpretation means drawing information from data shown in tables and graphs.",
-   "correct": 0,
-   "explanation": "වගු හා ප්‍රස්තාර කියවා නිගමනවලට එළඹීම දත්ත අර්ථකථනයයි.",
-   "explanationEn": "Reading tables and graphs to reach conclusions is data interpretation.",
-   "learningOutcome": "Understand data interpretation"
-  },
-  {
-   "key": "g6-ch23-q10",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "ප්‍රියතම ක්‍රීඩා: ක්‍රිකට් 14, පාපන්දු 9, නෙට්බෝල් 11. පාපන්දු තෝරා ගත් ළමයින් නෙට්බෝල් තෝරා ගත් අයට වඩා වැඩිය.",
-   "promptEn": "Favourite sports: cricket 14, football 9, netball 11. More children chose football than netball.",
-   "correct": 1,
-   "explanation": "පාපන්දු 9 < නෙට්බෝල් 11.",
-   "explanationEn": "Football 9 is less than netball 11.",
-   "learningOutcome": "Compare data in a table"
-  },
-  {
-   "key": "g6-ch23-q11",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ප්‍රියතම ක්‍රීඩා: ක්‍රිකට් 14, පාපන්දු 9, නෙට්බෝල් 11. ක්‍රීඩා ප්‍රියතාව අනුව අවරෝහණ පිළිවෙළ (වැඩි සිට අඩු) කුමක්ද?",
-   "promptEn": "Favourite sports: cricket 14, football 9, netball 11. What is the order from most to least popular?",
-   "options": [
-    "ක්‍රිකට්, නෙට්බෝල්, පාපන්දු",
-    "පාපන්දු, නෙට්බෝල්, ක්‍රිකට්",
-    "නෙට්බෝල්, ක්‍රිකට්, පාපන්දු",
-    "ක්‍රිකට්, පාපන්දු, නෙට්බෝල්"
-   ],
-   "optionsEn": [
-    "Cricket, netball, football",
-    "Football, netball, cricket",
-    "Netball, cricket, football",
-    "Cricket, football, netball"
-   ],
-   "correct": 0,
-   "explanation": "14 > 11 > 9.",
-   "explanationEn": "14 > 11 > 9.",
-   "learningOutcome": "Interpret data in a table"
-  },
-  {
-   "key": "g6-ch23-q12",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "ප්‍රියතම ක්‍රීඩා: ක්‍රිකට් 14, පාපන්දු 9, නෙට්බෝල් 11. සමීක්ෂණයට සහභාගී වූ මුළු ළමයින් ගණන කීයද?",
-   "promptEn": "Favourite sports: cricket 14, football 9, netball 11. How many children took part in the survey?",
-   "answer": "34",
-   "explanation": "14 + 9 + 11 = 34.",
-   "explanationEn": "14 + 9 + 11 = 34.",
-   "learningOutcome": "Interpret data in a table"
-  },
-  {
-   "key": "g6-ch23-q13",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "චිත්‍ර ප්‍රස්තාරයක එක් රූපයකින් පොල් ගෙඩි 10 ක් නිරූපණය වේ. පළමු සතියට රූප 4 ක් ද දෙවන සතියට රූප 6 ක් ද ඇත. පහත ප්‍රකාශ අතරින් නිවැරදි වන්නේ කුමක්ද?",
-   "promptEn": "In a picture graph one picture stands for 10 coconuts. Week 1 has 4 pictures and week 2 has 6 pictures. Which statement is correct?",
-   "options": [
-    "දෙවන සතියේ පොල් ගෙඩි 20 ක් වැඩිපුර කැඩිණි",
-    "දෙවන සතියේ පොල් ගෙඩි 2 ක් වැඩිපුර කැඩිණි",
-    "සති දෙකේදීම පොල් ගෙඩි 10 ක් කැඩිණි",
-    "පළමු සතියේ වැඩිපුර කැඩිණි"
-   ],
-   "optionsEn": [
-    "20 more coconuts were picked in week 2",
-    "2 more coconuts were picked in week 2",
-    "10 coconuts were picked in the two weeks",
-    "More were picked in week 1"
-   ],
-   "correct": 0,
-   "explanation": "(6 − 4) × 10 = 20. දෙවන සතියේ 20 ක් වැඩිපුර කැඩිණි.",
-   "explanationEn": "(6 − 4) × 10 = 20, so 20 more were picked in week 2.",
-   "learningOutcome": "Interpret picture graphs"
-  },
-  {
-   "key": "g6-ch23-q14",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ප්‍රියතම පලතුරු: අඹ 18, කෙසෙල් 12, අන්නාසි 6. අඹ තෝරා ගත් ළමයින් ගණන අන්නාසි තෝරා ගත් අයට වඩා කී ගුණයක්ද?",
-   "promptEn": "Favourite fruits: mango 18, banana 12, pineapple 6. How many times as many children chose mango as chose pineapple?",
-   "answer": "3",
-   "explanation": "18 ÷ 6 = 3.",
-   "explanationEn": "18 ÷ 6 = 3.",
-   "learningOutcome": "Interpret data in a table"
-  },
-  {
-   "key": "g6-ch23-q15",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "ප්‍රියතම පලතුරු: අඹ 18, කෙසෙල් 12, අන්නාසි 6. කෙසෙල් හා අන්නාසි තෝරා ගත් ළමයින් ගණන එකතුව අඹ තෝරා ගත් අයට සමානය.",
-   "promptEn": "Favourite fruits: mango 18, banana 12, pineapple 6. The number who chose banana and pineapple together equals the number who chose mango.",
-   "correct": 0,
-   "explanation": "12 + 6 = 18.",
-   "explanationEn": "12 + 6 = 18.",
-   "learningOutcome": "Interpret data in a table"
-  }
- ]
+    "number": 23,
+    "part": 2,
+    "title": "දත්ත අර්ථකථනය",
+    "titleEn": "Data Interpretation",
+    "outcomes": [
+        "චිත්‍ර ප්‍රස්තාර හා වගුවල නිරූපණය කර ඇති දත්ත අර්ථකථනය කිරීම"
+    ],
+    "outcomesEn": [
+        "Interpret the data represented in picture graphs and tables"
+    ],
+    "questions": [
+        {
+            "key": "g6-ch23-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "පාසල් පුස්තකාලයෙන් දින 5 ක දී ණයට ගත් පොත් ගණන: සඳුදා 12, අඟහරුවාදා 8, බදාදා 15, බ්‍රහස්පතින්දා 10, සිකුරාදා 5. බදාදා ණයට ගත් පොත් ගණන කීයද?",
+            "promptEn": "Books borrowed from the school library over 5 days: Monday 12, Tuesday 8, Wednesday 15, Thursday 10, Friday 5. How many books were borrowed on Wednesday?",
+            "answer": "15",
+            "explanation": "වගුවේ බදාදා ඉදිරියේ 15 ඇත.",
+            "explanationEn": "The table shows 15 for Wednesday.",
+            "learningOutcome": "Read data from a table"
+        },
+        {
+            "key": "g6-ch23-q02",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පාසල් පුස්තකාලයෙන් දින 5 ක දී ණයට ගත් පොත් ගණන: සඳුදා 12, අඟහරුවාදා 8, බදාදා 15, බ්‍රහස්පතින්දා 10, සිකුරාදා 5. වැඩිම පොත් ගණනක් ණයට ගත් දිනය කුමක්ද?",
+            "promptEn": "Books borrowed over 5 days: Monday 12, Tuesday 8, Wednesday 15, Thursday 10, Friday 5. On which day were the most books borrowed?",
+            "options": [
+                "බදාදා",
+                "සඳුදා",
+                "බ්‍රහස්පතින්දා",
+                "සිකුරාදා"
+            ],
+            "optionsEn": [
+                "Wednesday",
+                "Monday",
+                "Thursday",
+                "Friday"
+            ],
+            "correct": 0,
+            "explanation": "විශාලතම අගය 15 යි, එය බදාදාය.",
+            "explanationEn": "The largest value is 15, on Wednesday.",
+            "learningOutcome": "Interpret data in a table"
+        },
+        {
+            "key": "g6-ch23-q03",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "පාසල් පුස්තකාලයෙන් දින 5 ක දී ණයට ගත් පොත් ගණන: සඳුදා 12, අඟහරුවාදා 8, බදාදා 15, බ්‍රහස්පතින්දා 10, සිකුරාදා 5. අඩුම පොත් ගණනක් ණයට ගත් දිනය කුමක්ද?",
+            "promptEn": "Books borrowed over 5 days: Monday 12, Tuesday 8, Wednesday 15, Thursday 10, Friday 5. On which day were the fewest books borrowed?",
+            "options": [
+                "සිකුරාදා",
+                "අඟහරුවාදා",
+                "සඳුදා",
+                "බදාදා"
+            ],
+            "optionsEn": [
+                "Friday",
+                "Tuesday",
+                "Monday",
+                "Wednesday"
+            ],
+            "correct": 0,
+            "explanation": "කුඩාම අගය 5 යි, එය සිකුරාදාය.",
+            "explanationEn": "The smallest value is 5, on Friday.",
+            "learningOutcome": "Interpret data in a table"
+        },
+        {
+            "key": "g6-ch23-q04",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "පාසල් පුස්තකාලයෙන් දින 5 ක දී ණයට ගත් පොත් ගණන: සඳුදා 12, අඟහරුවාදා 8, බදාදා 15, බ්‍රහස්පතින්දා 10, සිකුරාදා 5. දින 5 තුළ ණයට ගත් මුළු පොත් ගණන කීයද?",
+            "promptEn": "Books borrowed over 5 days: Monday 12, Tuesday 8, Wednesday 15, Thursday 10, Friday 5. How many books were borrowed in total?",
+            "answer": "50",
+            "explanation": "12 + 8 + 15 + 10 + 5 = 50.",
+            "explanationEn": "12 + 8 + 15 + 10 + 5 = 50.",
+            "learningOutcome": "Interpret data in a table"
+        },
+        {
+            "key": "g6-ch23-q05",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "පාසල් පුස්තකාලයෙන් දින 5 ක දී ණයට ගත් පොත් ගණන: සඳුදා 12, අඟහරුවාදා 8, බදාදා 15, බ්‍රහස්පතින්දා 10, සිකුරාදා 5. බදාදා සඳුදාට වඩා කොපමණ පොත් වැඩිපුර ණයට ගත්තාද?",
+            "promptEn": "Books borrowed over 5 days: Monday 12, Tuesday 8, Wednesday 15, Thursday 10, Friday 5. How many more books were borrowed on Wednesday than on Monday?",
+            "answer": "3",
+            "explanation": "15 − 12 = 3.",
+            "explanationEn": "15 − 12 = 3.",
+            "learningOutcome": "Compare data in a table"
+        },
+        {
+            "key": "g6-ch23-q06",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "චිත්‍ර ප්‍රස්තාරයක එක් රූපයකින් ළමයින් 5 දෙනෙක් නිරූපණය වේ. 6 ශ්‍රේණියට රූප 7 ක් ද 7 ශ්‍රේණියට රූප 5 ක් ද ඇත. 6 ශ්‍රේණියේ ළමයින් ගණන කීයද?",
+            "promptEn": "In a picture graph one picture stands for 5 children. Grade 6 has 7 pictures and Grade 7 has 5 pictures. How many children are in Grade 6?",
+            "answer": "35",
+            "explanation": "7 × 5 = 35.",
+            "explanationEn": "7 × 5 = 35.",
+            "learningOutcome": "Interpret picture graphs"
+        },
+        {
+            "key": "g6-ch23-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "චිත්‍ර ප්‍රස්තාරයක එක් රූපයකින් ළමයින් 5 දෙනෙක් නිරූපණය වේ. 6 ශ්‍රේණියට රූප 7 ක් ද 7 ශ්‍රේණියට රූප 5 ක් ද ඇත. 6 ශ්‍රේණියේ 7 ශ්‍රේණියට වඩා කොපමණ ළමයින් වැඩිපුර සිටීද?",
+            "promptEn": "In a picture graph one picture stands for 5 children. Grade 6 has 7 pictures and Grade 7 has 5 pictures. How many more children are in Grade 6 than in Grade 7?",
+            "answer": "10",
+            "explanation": "6 ශ්‍රේණිය 35, 7 ශ්‍රේණිය 25. 35 − 25 = 10. (රූප 2 × 5 = 10)",
+            "explanationEn": "Grade 6 has 35 and Grade 7 has 25, so 35 − 25 = 10. (2 pictures × 5 = 10)",
+            "learningOutcome": "Compare data in picture graphs"
+        },
+        {
+            "key": "g6-ch23-q08",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "චිත්‍ර ප්‍රස්තාරයක එක් රූපයකින් ළමයින් 5 දෙනෙක් නිරූපණය වේ. 6 ශ්‍රේණියට රූප 7 ක් ද 7 ශ්‍රේණියට රූප 5 ක් ද ඇත. ශ්‍රේණි දෙකේම මුළු ළමයින් ගණන කීයද?",
+            "promptEn": "In a picture graph one picture stands for 5 children. Grade 6 has 7 pictures and Grade 7 has 5 pictures. How many children are there in both grades?",
+            "answer": "60",
+            "explanation": "(7 + 5) × 5 = 12 × 5 = 60.",
+            "explanationEn": "(7 + 5) × 5 = 12 × 5 = 60.",
+            "learningOutcome": "Interpret picture graphs"
+        },
+        {
+            "key": "g6-ch23-q09",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "දත්ත අර්ථකථනය යනු වගු හා ප්‍රස්තාරවල ඇති දත්ත වලින් තොරතුරු ලබා ගැනීමයි.",
+            "promptEn": "Data interpretation means drawing information from data shown in tables and graphs.",
+            "correct": 0,
+            "explanation": "වගු හා ප්‍රස්තාර කියවා නිගමනවලට එළඹීම දත්ත අර්ථකථනයයි.",
+            "explanationEn": "Reading tables and graphs to reach conclusions is data interpretation.",
+            "learningOutcome": "Understand data interpretation"
+        },
+        {
+            "key": "g6-ch23-q10",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "ප්‍රියතම ක්‍රීඩා: ක්‍රිකට් 14, පාපන්දු 9, නෙට්බෝල් 11. පාපන්දු තෝරා ගත් ළමයින් නෙට්බෝල් තෝරා ගත් අයට වඩා වැඩිය.",
+            "promptEn": "Favourite sports: cricket 14, football 9, netball 11. More children chose football than netball.",
+            "correct": 1,
+            "explanation": "පාපන්දු 9 < නෙට්බෝල් 11.",
+            "explanationEn": "Football 9 is less than netball 11.",
+            "learningOutcome": "Compare data in a table"
+        },
+        {
+            "key": "g6-ch23-q11",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ප්‍රියතම ක්‍රීඩා: ක්‍රිකට් 14, පාපන්දු 9, නෙට්බෝල් 11. ක්‍රීඩා ප්‍රියතාව අනුව අවරෝහණ පිළිවෙළ (වැඩි සිට අඩු) කුමක්ද?",
+            "promptEn": "Favourite sports: cricket 14, football 9, netball 11. What is the order from most to least popular?",
+            "options": [
+                "ක්‍රිකට්, නෙට්බෝල්, පාපන්දු",
+                "පාපන්දු, නෙට්බෝල්, ක්‍රිකට්",
+                "නෙට්බෝල්, ක්‍රිකට්, පාපන්දු",
+                "ක්‍රිකට්, පාපන්දු, නෙට්බෝල්"
+            ],
+            "optionsEn": [
+                "Cricket, netball, football",
+                "Football, netball, cricket",
+                "Netball, cricket, football",
+                "Cricket, football, netball"
+            ],
+            "correct": 0,
+            "explanation": "14 > 11 > 9.",
+            "explanationEn": "14 > 11 > 9.",
+            "learningOutcome": "Interpret data in a table"
+        },
+        {
+            "key": "g6-ch23-q12",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "ප්‍රියතම ක්‍රීඩා: ක්‍රිකට් 14, පාපන්දු 9, නෙට්බෝල් 11. සමීක්ෂණයට සහභාගී වූ මුළු ළමයින් ගණන කීයද?",
+            "promptEn": "Favourite sports: cricket 14, football 9, netball 11. How many children took part in the survey?",
+            "answer": "34",
+            "explanation": "14 + 9 + 11 = 34.",
+            "explanationEn": "14 + 9 + 11 = 34.",
+            "learningOutcome": "Interpret data in a table"
+        },
+        {
+            "key": "g6-ch23-q13",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "චිත්‍ර ප්‍රස්තාරයක එක් රූපයකින් පොල් ගෙඩි 10 ක් නිරූපණය වේ. පළමු සතියට රූප 4 ක් ද දෙවන සතියට රූප 6 ක් ද ඇත. පහත ප්‍රකාශ අතරින් නිවැරදි වන්නේ කුමක්ද?",
+            "promptEn": "In a picture graph one picture stands for 10 coconuts. Week 1 has 4 pictures and week 2 has 6 pictures. Which statement is correct?",
+            "options": [
+                "දෙවන සතියේ පොල් ගෙඩි 20 ක් වැඩිපුර කැඩිණි",
+                "දෙවන සතියේ පොල් ගෙඩි 2 ක් වැඩිපුර කැඩිණි",
+                "සති දෙකේදීම පොල් ගෙඩි 10 ක් කැඩිණි",
+                "පළමු සතියේ වැඩිපුර කැඩිණි"
+            ],
+            "optionsEn": [
+                "20 more coconuts were picked in week 2",
+                "2 more coconuts were picked in week 2",
+                "10 coconuts were picked in the two weeks",
+                "More were picked in week 1"
+            ],
+            "correct": 0,
+            "explanation": "(6 − 4) × 10 = 20. දෙවන සතියේ 20 ක් වැඩිපුර කැඩිණි.",
+            "explanationEn": "(6 − 4) × 10 = 20, so 20 more were picked in week 2.",
+            "learningOutcome": "Interpret picture graphs"
+        },
+        {
+            "key": "g6-ch23-q14",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ප්‍රියතම පලතුරු: අඹ 18, කෙසෙල් 12, අන්නාසි 6. අඹ තෝරා ගත් ළමයින් ගණන අන්නාසි තෝරා ගත් අයට වඩා කී ගුණයක්ද?",
+            "promptEn": "Favourite fruits: mango 18, banana 12, pineapple 6. How many times as many children chose mango as chose pineapple?",
+            "answer": "3",
+            "explanation": "18 ÷ 6 = 3.",
+            "explanationEn": "18 ÷ 6 = 3.",
+            "learningOutcome": "Interpret data in a table"
+        },
+        {
+            "key": "g6-ch23-q15",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "ප්‍රියතම පලතුරු: අඹ 18, කෙසෙල් 12, අන්නාසි 6. කෙසෙල් හා අන්නාසි තෝරා ගත් ළමයින් ගණන එකතුව අඹ තෝරා ගත් අයට සමානය.",
+            "promptEn": "Favourite fruits: mango 18, banana 12, pineapple 6. The number who chose banana and pineapple together equals the number who chose mango.",
+            "correct": 0,
+            "explanation": "12 + 6 = 18.",
+            "explanationEn": "12 + 6 = 18.",
+            "learningOutcome": "Interpret data in a table"
+        },
+        {
+            "key": "g6-ch23-g001",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 4, 6, 8, 9, 12",
+            "promptEn": "Median of 4, 6, 8, 9, 12",
+            "options": [
+                "8",
+                "11",
+                "9",
+                "6"
+            ],
+            "optionsEn": [
+                "8",
+                "11",
+                "9",
+                "6"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Data Interpretation: practice (data)"
+        },
+        {
+            "key": "g6-ch23-g002",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 2, 6, 7, 9",
+            "promptEn": "Median of 2, 2, 6, 7, 9",
+            "options": [
+                "7",
+                "6",
+                "4",
+                "9"
+            ],
+            "optionsEn": [
+                "7",
+                "6",
+                "4",
+                "9"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Data Interpretation: practice (data)"
+        },
+        {
+            "key": "g6-ch23-g003",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 6, 7, 7, 11",
+            "promptEn": "Median of 2, 6, 7, 7, 11",
+            "options": [
+                "7",
+                "8",
+                "5",
+                "10"
+            ],
+            "optionsEn": [
+                "7",
+                "8",
+                "5",
+                "10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Interpretation: practice (data)"
+        },
+        {
+            "key": "g6-ch23-g004",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 4, 7, 9, 10, 11",
+            "promptEn": "Median of 4, 7, 9, 10, 11",
+            "options": [
+                "10",
+                "9",
+                "7",
+                "12"
+            ],
+            "optionsEn": [
+                "10",
+                "9",
+                "7",
+                "12"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Data Interpretation: practice (data)"
+        },
+        {
+            "key": "g6-ch23-g005",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 3, 3, 6, 8, 11",
+            "promptEn": "Range of 3, 3, 6, 8, 11",
+            "options": [
+                "9",
+                "11",
+                "8",
+                "6"
+            ],
+            "optionsEn": [
+                "9",
+                "11",
+                "8",
+                "6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Data Interpretation: practice (data)"
+        },
+        {
+            "key": "g6-ch23-g006",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 2, 3, 5, 6",
+            "promptEn": "Median of 2, 2, 3, 5, 6",
+            "options": [
+                "1",
+                "6",
+                "3",
+                "4"
+            ],
+            "optionsEn": [
+                "1",
+                "6",
+                "3",
+                "4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Data Interpretation: practice (data)"
+        },
+        {
+            "key": "g6-ch23-g007",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 4, 7, 9, 11",
+            "promptEn": "Median of 2, 4, 7, 9, 11",
+            "options": [
+                "10",
+                "5",
+                "8",
+                "7"
+            ],
+            "optionsEn": [
+                "10",
+                "5",
+                "8",
+                "7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Interpretation: practice (data)"
+        },
+        {
+            "key": "g6-ch23-g008",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යන්‍යය: 2, 2, 8, 8, 10",
+            "promptEn": "Mean of 2, 2, 8, 8, 10",
+            "options": [
+                "9",
+                "4",
+                "7",
+                "6"
+            ],
+            "optionsEn": [
+                "9",
+                "4",
+                "7",
+                "6"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Data Interpretation: practice (data)"
+        },
+        {
+            "key": "g6-ch23-g009",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 3, 6, 7, 9, 12",
+            "promptEn": "Median of 3, 6, 7, 9, 12",
+            "options": [
+                "10",
+                "8",
+                "5",
+                "7"
+            ],
+            "optionsEn": [
+                "10",
+                "8",
+                "5",
+                "7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Interpretation: practice (data)"
+        },
+        {
+            "key": "g6-ch23-g010",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 3, 9, 10, 11",
+            "promptEn": "Median of 2, 3, 9, 10, 11",
+            "options": [
+                "12",
+                "9",
+                "10",
+                "7"
+            ],
+            "optionsEn": [
+                "12",
+                "9",
+                "10",
+                "7"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Data Interpretation: practice (data)"
+        },
+        {
+            "key": "g6-ch23-g011",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 2, 6, 7, 9, 11",
+            "promptEn": "Range of 2, 6, 7, 9, 11",
+            "options": [
+                "10",
+                "12",
+                "9",
+                "7"
+            ],
+            "optionsEn": [
+                "10",
+                "12",
+                "9",
+                "7"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 9",
+            "explanationEn": "Correct answer: 9",
+            "learningOutcome": "Data Interpretation: practice (data)"
+        },
+        {
+            "key": "g6-ch23-g012",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 2, 2, 7, 8, 9",
+            "promptEn": "Range of 2, 2, 7, 8, 9",
+            "options": [
+                "7",
+                "5",
+                "8",
+                "10"
+            ],
+            "optionsEn": [
+                "7",
+                "5",
+                "8",
+                "10"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Interpretation: practice (data)"
+        },
+        {
+            "key": "g6-ch23-g013",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 3, 4, 9, 11, 11",
+            "promptEn": "Range of 3, 4, 9, 11, 11",
+            "options": [
+                "6",
+                "11",
+                "8",
+                "9"
+            ],
+            "optionsEn": [
+                "6",
+                "11",
+                "8",
+                "9"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Data Interpretation: practice (data)"
+        },
+        {
+            "key": "g6-ch23-g014",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 5, 8, 9, 9, 11",
+            "promptEn": "Range of 5, 8, 9, 9, 11",
+            "options": [
+                "7",
+                "9",
+                "6",
+                "4"
+            ],
+            "optionsEn": [
+                "7",
+                "9",
+                "6",
+                "4"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 6",
+            "explanationEn": "Correct answer: 6",
+            "learningOutcome": "Data Interpretation: practice (data)"
+        },
+        {
+            "key": "g6-ch23-g015",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 6, 6, 8, 9, 11",
+            "promptEn": "Range of 6, 6, 8, 9, 11",
+            "options": [
+                "8",
+                "3",
+                "5",
+                "6"
+            ],
+            "optionsEn": [
+                "8",
+                "3",
+                "5",
+                "6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Data Interpretation: practice (data)"
+        },
+        {
+            "key": "g6-ch23-g016",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "පරාසය: 2, 2, 10, 10, 12",
+            "promptEn": "Range of 2, 2, 10, 10, 12",
+            "options": [
+                "10",
+                "11",
+                "8",
+                "13"
+            ],
+            "optionsEn": [
+                "10",
+                "11",
+                "8",
+                "13"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 10",
+            "explanationEn": "Correct answer: 10",
+            "learningOutcome": "Data Interpretation: practice (data)"
+        },
+        {
+            "key": "g6-ch23-g017",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 3, 3, 5, 5, 11",
+            "promptEn": "Median of 3, 3, 5, 5, 11",
+            "options": [
+                "8",
+                "3",
+                "6",
+                "5"
+            ],
+            "optionsEn": [
+                "8",
+                "3",
+                "6",
+                "5"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 5",
+            "explanationEn": "Correct answer: 5",
+            "learningOutcome": "Data Interpretation: practice (data)"
+        },
+        {
+            "key": "g6-ch23-g018",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 4, 4, 4, 9, 10",
+            "promptEn": "Median of 4, 4, 4, 9, 10",
+            "options": [
+                "5",
+                "7",
+                "2",
+                "4"
+            ],
+            "optionsEn": [
+                "5",
+                "7",
+                "2",
+                "4"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 4",
+            "explanationEn": "Correct answer: 4",
+            "learningOutcome": "Data Interpretation: practice (data)"
+        },
+        {
+            "key": "g6-ch23-g019",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 7, 8, 8, 9, 12",
+            "promptEn": "Median of 7, 8, 8, 9, 12",
+            "options": [
+                "11",
+                "9",
+                "8",
+                "6"
+            ],
+            "optionsEn": [
+                "11",
+                "9",
+                "8",
+                "6"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 8",
+            "explanationEn": "Correct answer: 8",
+            "learningOutcome": "Data Interpretation: practice (data)"
+        },
+        {
+            "key": "g6-ch23-g020",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 4, 4, 7, 7, 12",
+            "promptEn": "Median of 4, 4, 7, 7, 12",
+            "options": [
+                "5",
+                "10",
+                "8",
+                "7"
+            ],
+            "optionsEn": [
+                "5",
+                "10",
+                "8",
+                "7"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 7",
+            "explanationEn": "Correct answer: 7",
+            "learningOutcome": "Data Interpretation: practice (data)"
+        },
+        {
+            "key": "g6-ch23-g021",
+            "generated": true,
+            "topic": "data",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "මධ්‍යස්ථය: 2, 3, 3, 6, 7",
+            "promptEn": "Median of 2, 3, 3, 6, 7",
+            "options": [
+                "6",
+                "3",
+                "4",
+                "1"
+            ],
+            "optionsEn": [
+                "6",
+                "3",
+                "4",
+                "1"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 3",
+            "explanationEn": "Correct answer: 3",
+            "learningOutcome": "Data Interpretation: practice (data)"
+        }
+    ]
 }

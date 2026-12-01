@@ -1,231 +1,1056 @@
 {
- "number": 22,
- "part": 3,
- "title": "ස්පර්ශක",
- "titleEn": "Tangents",
- "outcomes": [
-  "වෘත්තයක් මත ලක්ෂ්‍යයක් හරහා ඇඳි ස්පර්ශකය හා එහි ලක්ෂණ",
-  "බාහිර ලක්ෂ්‍යයක සිට වෘත්තයකට ඇඳි ස්පර්ශක හා ඒවායේ ලක්ෂණ",
-  "ඒකාන්තර වෘත්ත ඛණ්ඩයේ කෝණ"
- ],
- "outcomesEn": [
-  "Identify the tangent at a point on a circle and its properties",
-  "Identify tangents from an external point and their properties",
-  "Use angles in the alternate segment"
- ],
- "questions": [
-  {
-   "key": "g11-ch22-q01",
-   "format": "numeric",
-   "difficulty": 1,
-   "prompt": "වෘත්තයක ස්පර්ශකය හා ස්පර්ශ ලක්ෂ්‍යයට ඇඳි අරය අතර කෝණය කීයද? (අංශක)",
-   "promptEn": "What is the angle between a tangent and the radius at the point of contact? (degrees)",
-   "answer": "90",
-   "explanation": "ස්පර්ශකය අරයට ලම්බයි.",
-   "explanationEn": "The tangent is perpendicular to the radius.",
-   "learningOutcome": "Use the tangent–radius property"
-  },
-  {
-   "key": "g11-ch22-q02",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "P බාහිර ලක්ෂ්‍යයේ සිට වෘත්තයට ඇඳි ස්පර්ශක PA හා PB යි. PA = 9 cm නම් PB කීයද? (cm)",
-   "promptEn": "PA and PB are tangents from an external point P. PA = 9 cm. Find PB. (cm)",
-   "answer": "9",
-   "explanation": "බාහිර ලක්ෂ්‍යයක සිට ස්පර්ශක සමාන.",
-   "explanationEn": "Tangents from an external point are equal.",
-   "learningOutcome": "Use tangents from an external point"
-  },
-  {
-   "key": "g11-ch22-q03",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "අරය 5 cm වූ වෘත්තයක කේන්ද්‍රයේ සිට 13 cm දුරින් ඇති ලක්ෂ්‍යයක සිට ස්පර්ශකයේ දිග කීයද? (cm)",
-   "promptEn": "A point is 13 cm from the centre of a circle of radius 5 cm. How long is the tangent from it? (cm)",
-   "answer": "12",
-   "explanation": "√(169 − 25) = 12.",
-   "explanationEn": "√(169 − 25) = 12.",
-   "learningOutcome": "Use the tangent–radius property"
-  },
-  {
-   "key": "g11-ch22-q04",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "ස්පර්ශකයේ දිග 8 cm හා ලක්ෂ්‍යයේ සිට කේන්ද්‍රයට දුර 10 cm නම් අරය කීයද? (cm)",
-   "promptEn": "A tangent from a point is 8 cm long and the point is 10 cm from the centre. Find the radius. (cm)",
-   "answer": "6",
-   "explanation": "√(100 − 64) = 6.",
-   "explanationEn": "√(100 − 64) = 6.",
-   "learningOutcome": "Use the tangent–radius property"
-  },
-  {
-   "key": "g11-ch22-q05",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "P සිට ස්පර්ශක PA හා PB යි; O කේන්ද්‍රයයි. ∠APB = 50° නම් ∠AOB කීයද? (අංශක)",
-   "promptEn": "PA and PB are tangents from P to a circle with centre O. ∠APB = 50°. Find ∠AOB. (degrees)",
-   "answer": "130",
-   "explanation": "OAPB හි ∠A = ∠B = 90° → 360 − 180 − 50 = 130.",
-   "explanationEn": "In OAPB, ∠A = ∠B = 90°, so 360 − 180 − 50 = 130.",
-   "learningOutcome": "Use tangents from an external point"
-  },
-  {
-   "key": "g11-ch22-q06",
-   "format": "numeric",
-   "difficulty": 3,
-   "prompt": "P සිට ස්පර්ශක PA හා PB යි. ∠APB = 60° නම් ∠PAB කීයද? (අංශක)",
-   "promptEn": "PA and PB are tangents from P. ∠APB = 60°. Find ∠PAB. (degrees)",
-   "answer": "60",
-   "explanation": "PA = PB → (180 − 60) ÷ 2 = 60.",
-   "explanationEn": "PA = PB, so (180 − 60) ÷ 2 = 60.",
-   "learningOutcome": "Use tangents from an external point"
-  },
-  {
-   "key": "g11-ch22-q07",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "A හිදී ස්පර්ශකය හා AB ජ්‍යාය අතර කෝණය 40° යි. ඒකාන්තර ඛණ්ඩයේ C ලක්ෂ්‍යයක ∠ACB කීයද? (අංශක)",
-   "promptEn": "The angle between the tangent at A and chord AB is 40°. Find ∠ACB for a point C in the alternate segment. (degrees)",
-   "answer": "40",
-   "explanation": "ඒකාන්තර වෘත්ත ඛණ්ඩ ප්‍රමේයය.",
-   "explanationEn": "The alternate segment theorem.",
-   "learningOutcome": "Use the alternate segment theorem"
-  },
-  {
-   "key": "g11-ch22-q08",
-   "format": "mcq",
-   "difficulty": 1,
-   "prompt": "වෘත්තයක් එක් ලක්ෂ්‍යයකදී පමණක් ස්පර්ශ කරන රේඛාව කුමක්ද?",
-   "promptEn": "What is a line that touches a circle at exactly one point called?",
-   "options": [
-    "ස්පර්ශකය",
-    "ජ්‍යාය",
-    "ඡේදකය",
-    "විෂ්කම්භය"
-   ],
-   "optionsEn": [
-    "A tangent",
-    "A chord",
-    "A secant",
-    "A diameter"
-   ],
-   "correct": 0,
-   "explanation": "අර්ථ දැක්වීම.",
-   "explanationEn": "The definition.",
-   "learningOutcome": "Identify tangents"
-  },
-  {
-   "key": "g11-ch22-q09",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "බාහිර ලක්ෂ්‍යයක සිට වෘත්තයකට ඇඳිය හැකි ස්පර්ශක ගණන කීයද?",
-   "promptEn": "How many tangents can be drawn to a circle from an external point?",
-   "options": [
-    "2",
-    "1",
-    "3",
-    "අනන්ත"
-   ],
-   "optionsEn": [
-    "2",
-    "1",
-    "3",
-    "Infinitely many"
-   ],
-   "correct": 0,
-   "explanation": "ස්පර්ශක දෙකක්.",
-   "explanationEn": "Two tangents.",
-   "learningOutcome": "Use tangents from an external point"
-  },
-  {
-   "key": "g11-ch22-q10",
-   "format": "mcq",
-   "difficulty": 2,
-   "prompt": "ඒකාන්තර වෘත්ත ඛණ්ඩ ප්‍රමේයය කුමක්ද?",
-   "promptEn": "What does the alternate segment theorem state?",
-   "options": [
-    "ස්පර්ශකය හා ජ්‍යාය අතර කෝණය ඒකාන්තර ඛණ්ඩයේ කෝණයට සමාන ය",
-    "ස්පර්ශක දෙක සමාන ය",
-    "ස්පර්ශකය අරයට ලම්බ ය",
-    "සම්මුඛ කෝණ පරිපූරක ය"
-   ],
-   "optionsEn": [
-    "The tangent–chord angle equals the angle in the alternate segment",
-    "Two tangents are equal",
-    "The tangent is perpendicular to the radius",
-    "Opposite angles are supplementary"
-   ],
-   "correct": 0,
-   "explanation": "ප්‍රමේයයේ ප්‍රකාශය.",
-   "explanationEn": "The statement of the theorem.",
-   "learningOutcome": "Use the alternate segment theorem"
-  },
-  {
-   "key": "g11-ch22-q11",
-   "format": "mcq",
-   "difficulty": 3,
-   "prompt": "P සිට ස්පර්ශක PA, PB හා O කේන්ද්‍රය නම් OP රේඛාව ගැන සත්‍ය කුමක්ද?",
-   "promptEn": "PA and PB are tangents from P and O is the centre. What is true about OP?",
-   "options": [
-    "එය ∠APB සමච්ඡේදනය කරයි",
-    "එය PA ට ලම්බ ය",
-    "එය AB ට සමාන්තර ය",
-    "එය අරයට සමාන ය"
-   ],
-   "optionsEn": [
-    "It bisects ∠APB",
-    "It is perpendicular to PA",
-    "It is parallel to AB",
-    "It equals the radius"
-   ],
-   "correct": 0,
-   "explanation": "△OAP ≡ △OBP.",
-   "explanationEn": "Triangles OAP and OBP are congruent.",
-   "learningOutcome": "Use tangents from an external point"
-  },
-  {
-   "key": "g11-ch22-q12",
-   "format": "true_false",
-   "difficulty": 1,
-   "prompt": "වෘත්තයක් මත ඕනෑම ලක්ෂ්‍යයකදී එක් ස්පර්ශකයක් පමණක් ඇඳිය හැක.",
-   "promptEn": "Only one tangent can be drawn at a point on a circle.",
-   "correct": 0,
-   "explanation": "අරයට ලම්බ රේඛාව එකකි.",
-   "explanationEn": "There is only one line perpendicular to the radius there.",
-   "learningOutcome": "Identify tangents"
-  },
-  {
-   "key": "g11-ch22-q13",
-   "format": "true_false",
-   "difficulty": 2,
-   "prompt": "බාහිර ලක්ෂ්‍යයක සිට ඇඳි ස්පර්ශක දෙක දිගින් වෙනස් වේ.",
-   "promptEn": "The two tangents from an external point have different lengths.",
-   "correct": 1,
-   "explanation": "ඒවා සමාන ය.",
-   "explanationEn": "They are equal.",
-   "learningOutcome": "Use tangents from an external point"
-  },
-  {
-   "key": "g11-ch22-q14",
-   "format": "true_false",
-   "difficulty": 3,
-   "prompt": "ස්පර්ශ ලක්ෂ්‍යයේදී ස්පර්ශකයට ලම්බව ඇඳි රේඛාව කේන්ද්‍රය හරහා යයි.",
-   "promptEn": "The line perpendicular to a tangent at the point of contact passes through the centre.",
-   "correct": 0,
-   "explanation": "එය අරය දිගේ ඇත.",
-   "explanationEn": "It lies along the radius.",
-   "learningOutcome": "Use the tangent–radius property"
-  },
-  {
-   "key": "g11-ch22-q15",
-   "format": "numeric",
-   "difficulty": 2,
-   "prompt": "P සිට ස්පර්ශක PA හා PB යි. ∠PAB = 65° නම් ∠APB කීයද? (අංශක)",
-   "promptEn": "PA and PB are tangents from P. ∠PAB = 65°. Find ∠APB. (degrees)",
-   "answer": "50",
-   "explanation": "∠PBA = 65° → 180 − 130 = 50.",
-   "explanationEn": "∠PBA = 65°, so 180 − 130 = 50.",
-   "learningOutcome": "Use tangents from an external point"
-  }
- ]
+    "number": 22,
+    "part": 3,
+    "title": "ස්පර්ශක",
+    "titleEn": "Tangents",
+    "outcomes": [
+        "වෘත්තයක් මත ලක්ෂ්‍යයක් හරහා ඇඳි ස්පර්ශකය හා එහි ලක්ෂණ",
+        "බාහිර ලක්ෂ්‍යයක සිට වෘත්තයකට ඇඳි ස්පර්ශක හා ඒවායේ ලක්ෂණ",
+        "ඒකාන්තර වෘත්ත ඛණ්ඩයේ කෝණ"
+    ],
+    "outcomesEn": [
+        "Identify the tangent at a point on a circle and its properties",
+        "Identify tangents from an external point and their properties",
+        "Use angles in the alternate segment"
+    ],
+    "questions": [
+        {
+            "key": "g11-ch22-q01",
+            "format": "numeric",
+            "difficulty": 1,
+            "prompt": "වෘත්තයක ස්පර්ශකය හා ස්පර්ශ ලක්ෂ්‍යයට ඇඳි අරය අතර කෝණය කීයද? (අංශක)",
+            "promptEn": "What is the angle between a tangent and the radius at the point of contact? (degrees)",
+            "answer": "90",
+            "explanation": "ස්පර්ශකය අරයට ලම්බයි.",
+            "explanationEn": "The tangent is perpendicular to the radius.",
+            "learningOutcome": "Use the tangent–radius property"
+        },
+        {
+            "key": "g11-ch22-q02",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "P බාහිර ලක්ෂ්‍යයේ සිට වෘත්තයට ඇඳි ස්පර්ශක PA හා PB යි. PA = 9 cm නම් PB කීයද? (cm)",
+            "promptEn": "PA and PB are tangents from an external point P. PA = 9 cm. Find PB. (cm)",
+            "answer": "9",
+            "explanation": "බාහිර ලක්ෂ්‍යයක සිට ස්පර්ශක සමාන.",
+            "explanationEn": "Tangents from an external point are equal.",
+            "learningOutcome": "Use tangents from an external point"
+        },
+        {
+            "key": "g11-ch22-q03",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "අරය 5 cm වූ වෘත්තයක කේන්ද්‍රයේ සිට 13 cm දුරින් ඇති ලක්ෂ්‍යයක සිට ස්පර්ශකයේ දිග කීයද? (cm)",
+            "promptEn": "A point is 13 cm from the centre of a circle of radius 5 cm. How long is the tangent from it? (cm)",
+            "answer": "12",
+            "explanation": "√(169 − 25) = 12.",
+            "explanationEn": "√(169 − 25) = 12.",
+            "learningOutcome": "Use the tangent–radius property"
+        },
+        {
+            "key": "g11-ch22-q04",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "ස්පර්ශකයේ දිග 8 cm හා ලක්ෂ්‍යයේ සිට කේන්ද්‍රයට දුර 10 cm නම් අරය කීයද? (cm)",
+            "promptEn": "A tangent from a point is 8 cm long and the point is 10 cm from the centre. Find the radius. (cm)",
+            "answer": "6",
+            "explanation": "√(100 − 64) = 6.",
+            "explanationEn": "√(100 − 64) = 6.",
+            "learningOutcome": "Use the tangent–radius property"
+        },
+        {
+            "key": "g11-ch22-q05",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "P සිට ස්පර්ශක PA හා PB යි; O කේන්ද්‍රයයි. ∠APB = 50° නම් ∠AOB කීයද? (අංශක)",
+            "promptEn": "PA and PB are tangents from P to a circle with centre O. ∠APB = 50°. Find ∠AOB. (degrees)",
+            "answer": "130",
+            "explanation": "OAPB හි ∠A = ∠B = 90° → 360 − 180 − 50 = 130.",
+            "explanationEn": "In OAPB, ∠A = ∠B = 90°, so 360 − 180 − 50 = 130.",
+            "learningOutcome": "Use tangents from an external point"
+        },
+        {
+            "key": "g11-ch22-q06",
+            "format": "numeric",
+            "difficulty": 3,
+            "prompt": "P සිට ස්පර්ශක PA හා PB යි. ∠APB = 60° නම් ∠PAB කීයද? (අංශක)",
+            "promptEn": "PA and PB are tangents from P. ∠APB = 60°. Find ∠PAB. (degrees)",
+            "answer": "60",
+            "explanation": "PA = PB → (180 − 60) ÷ 2 = 60.",
+            "explanationEn": "PA = PB, so (180 − 60) ÷ 2 = 60.",
+            "learningOutcome": "Use tangents from an external point"
+        },
+        {
+            "key": "g11-ch22-q07",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "A හිදී ස්පර්ශකය හා AB ජ්‍යාය අතර කෝණය 40° යි. ඒකාන්තර ඛණ්ඩයේ C ලක්ෂ්‍යයක ∠ACB කීයද? (අංශක)",
+            "promptEn": "The angle between the tangent at A and chord AB is 40°. Find ∠ACB for a point C in the alternate segment. (degrees)",
+            "answer": "40",
+            "explanation": "ඒකාන්තර වෘත්ත ඛණ්ඩ ප්‍රමේයය.",
+            "explanationEn": "The alternate segment theorem.",
+            "learningOutcome": "Use the alternate segment theorem"
+        },
+        {
+            "key": "g11-ch22-q08",
+            "format": "mcq",
+            "difficulty": 1,
+            "prompt": "වෘත්තයක් එක් ලක්ෂ්‍යයකදී පමණක් ස්පර්ශ කරන රේඛාව කුමක්ද?",
+            "promptEn": "What is a line that touches a circle at exactly one point called?",
+            "options": [
+                "ස්පර්ශකය",
+                "ජ්‍යාය",
+                "ඡේදකය",
+                "විෂ්කම්භය"
+            ],
+            "optionsEn": [
+                "A tangent",
+                "A chord",
+                "A secant",
+                "A diameter"
+            ],
+            "correct": 0,
+            "explanation": "අර්ථ දැක්වීම.",
+            "explanationEn": "The definition.",
+            "learningOutcome": "Identify tangents"
+        },
+        {
+            "key": "g11-ch22-q09",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයක සිට වෘත්තයකට ඇඳිය හැකි ස්පර්ශක ගණන කීයද?",
+            "promptEn": "How many tangents can be drawn to a circle from an external point?",
+            "options": [
+                "2",
+                "1",
+                "3",
+                "අනන්ත"
+            ],
+            "optionsEn": [
+                "2",
+                "1",
+                "3",
+                "Infinitely many"
+            ],
+            "correct": 0,
+            "explanation": "ස්පර්ශක දෙකක්.",
+            "explanationEn": "Two tangents.",
+            "learningOutcome": "Use tangents from an external point"
+        },
+        {
+            "key": "g11-ch22-q10",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "ඒකාන්තර වෘත්ත ඛණ්ඩ ප්‍රමේයය කුමක්ද?",
+            "promptEn": "What does the alternate segment theorem state?",
+            "options": [
+                "ස්පර්ශකය හා ජ්‍යාය අතර කෝණය ඒකාන්තර ඛණ්ඩයේ කෝණයට සමාන ය",
+                "ස්පර්ශක දෙක සමාන ය",
+                "ස්පර්ශකය අරයට ලම්බ ය",
+                "සම්මුඛ කෝණ පරිපූරක ය"
+            ],
+            "optionsEn": [
+                "The tangent–chord angle equals the angle in the alternate segment",
+                "Two tangents are equal",
+                "The tangent is perpendicular to the radius",
+                "Opposite angles are supplementary"
+            ],
+            "correct": 0,
+            "explanation": "ප්‍රමේයයේ ප්‍රකාශය.",
+            "explanationEn": "The statement of the theorem.",
+            "learningOutcome": "Use the alternate segment theorem"
+        },
+        {
+            "key": "g11-ch22-q11",
+            "format": "mcq",
+            "difficulty": 3,
+            "prompt": "P සිට ස්පර්ශක PA, PB හා O කේන්ද්‍රය නම් OP රේඛාව ගැන සත්‍ය කුමක්ද?",
+            "promptEn": "PA and PB are tangents from P and O is the centre. What is true about OP?",
+            "options": [
+                "එය ∠APB සමච්ඡේදනය කරයි",
+                "එය PA ට ලම්බ ය",
+                "එය AB ට සමාන්තර ය",
+                "එය අරයට සමාන ය"
+            ],
+            "optionsEn": [
+                "It bisects ∠APB",
+                "It is perpendicular to PA",
+                "It is parallel to AB",
+                "It equals the radius"
+            ],
+            "correct": 0,
+            "explanation": "△OAP ≡ △OBP.",
+            "explanationEn": "Triangles OAP and OBP are congruent.",
+            "learningOutcome": "Use tangents from an external point"
+        },
+        {
+            "key": "g11-ch22-q12",
+            "format": "true_false",
+            "difficulty": 1,
+            "prompt": "වෘත්තයක් මත ඕනෑම ලක්ෂ්‍යයකදී එක් ස්පර්ශකයක් පමණක් ඇඳිය හැක.",
+            "promptEn": "Only one tangent can be drawn at a point on a circle.",
+            "correct": 0,
+            "explanation": "අරයට ලම්බ රේඛාව එකකි.",
+            "explanationEn": "There is only one line perpendicular to the radius there.",
+            "learningOutcome": "Identify tangents"
+        },
+        {
+            "key": "g11-ch22-q13",
+            "format": "true_false",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයක සිට ඇඳි ස්පර්ශක දෙක දිගින් වෙනස් වේ.",
+            "promptEn": "The two tangents from an external point have different lengths.",
+            "correct": 1,
+            "explanation": "ඒවා සමාන ය.",
+            "explanationEn": "They are equal.",
+            "learningOutcome": "Use tangents from an external point"
+        },
+        {
+            "key": "g11-ch22-q14",
+            "format": "true_false",
+            "difficulty": 3,
+            "prompt": "ස්පර්ශ ලක්ෂ්‍යයේදී ස්පර්ශකයට ලම්බව ඇඳි රේඛාව කේන්ද්‍රය හරහා යයි.",
+            "promptEn": "The line perpendicular to a tangent at the point of contact passes through the centre.",
+            "correct": 0,
+            "explanation": "එය අරය දිගේ ඇත.",
+            "explanationEn": "It lies along the radius.",
+            "learningOutcome": "Use the tangent–radius property"
+        },
+        {
+            "key": "g11-ch22-q15",
+            "format": "numeric",
+            "difficulty": 2,
+            "prompt": "P සිට ස්පර්ශක PA හා PB යි. ∠PAB = 65° නම් ∠APB කීයද? (අංශක)",
+            "promptEn": "PA and PB are tangents from P. ∠PAB = 65°. Find ∠APB. (degrees)",
+            "answer": "50",
+            "explanation": "∠PBA = 65° → 180 − 130 = 50.",
+            "explanationEn": "∠PBA = 65°, so 180 − 130 = 50.",
+            "learningOutcome": "Use tangents from an external point"
+        },
+        {
+            "key": "g11-ch22-g001",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "අරය හා ස්පර්ශකය අතර කෝණය",
+            "promptEn": "Angle between a radius and the tangent",
+            "options": [
+                "100°",
+                "90°",
+                "91°",
+                "88°"
+            ],
+            "optionsEn": [
+                "100°",
+                "90°",
+                "91°",
+                "88°"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 90°",
+            "explanationEn": "Correct answer: 90°",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g002",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 66 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 66 cm. The other tangent?",
+            "options": [
+                "66 cm",
+                "67 cm",
+                "76 cm",
+                "64 cm"
+            ],
+            "optionsEn": [
+                "66 cm",
+                "67 cm",
+                "76 cm",
+                "64 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 66 cm",
+            "explanationEn": "Correct answer: 66 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g003",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 54 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 54 cm. The other tangent?",
+            "options": [
+                "54 cm",
+                "64 cm",
+                "52 cm",
+                "55 cm"
+            ],
+            "optionsEn": [
+                "54 cm",
+                "64 cm",
+                "52 cm",
+                "55 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 54 cm",
+            "explanationEn": "Correct answer: 54 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g004",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 27 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 27 cm. The other tangent?",
+            "options": [
+                "25 cm",
+                "37 cm",
+                "28 cm",
+                "27 cm"
+            ],
+            "optionsEn": [
+                "25 cm",
+                "37 cm",
+                "28 cm",
+                "27 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 27 cm",
+            "explanationEn": "Correct answer: 27 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g005",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 67 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 67 cm. The other tangent?",
+            "options": [
+                "65 cm",
+                "67 cm",
+                "77 cm",
+                "68 cm"
+            ],
+            "optionsEn": [
+                "65 cm",
+                "67 cm",
+                "77 cm",
+                "68 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 67 cm",
+            "explanationEn": "Correct answer: 67 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g006",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 31 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 31 cm. The other tangent?",
+            "options": [
+                "41 cm",
+                "32 cm",
+                "31 cm",
+                "29 cm"
+            ],
+            "optionsEn": [
+                "41 cm",
+                "32 cm",
+                "31 cm",
+                "29 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 31 cm",
+            "explanationEn": "Correct answer: 31 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g007",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 64 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 64 cm. The other tangent?",
+            "options": [
+                "62 cm",
+                "64 cm",
+                "74 cm",
+                "65 cm"
+            ],
+            "optionsEn": [
+                "62 cm",
+                "64 cm",
+                "74 cm",
+                "65 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 64 cm",
+            "explanationEn": "Correct answer: 64 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g008",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 26 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 26 cm. The other tangent?",
+            "options": [
+                "26 cm",
+                "27 cm",
+                "36 cm",
+                "24 cm"
+            ],
+            "optionsEn": [
+                "26 cm",
+                "27 cm",
+                "36 cm",
+                "24 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 26 cm",
+            "explanationEn": "Correct answer: 26 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g009",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 32 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 32 cm. The other tangent?",
+            "options": [
+                "32 cm",
+                "42 cm",
+                "30 cm",
+                "33 cm"
+            ],
+            "optionsEn": [
+                "32 cm",
+                "42 cm",
+                "30 cm",
+                "33 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 32 cm",
+            "explanationEn": "Correct answer: 32 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g010",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 38 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 38 cm. The other tangent?",
+            "options": [
+                "38 cm",
+                "48 cm",
+                "39 cm",
+                "36 cm"
+            ],
+            "optionsEn": [
+                "38 cm",
+                "48 cm",
+                "39 cm",
+                "36 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 38 cm",
+            "explanationEn": "Correct answer: 38 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g011",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 42 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 42 cm. The other tangent?",
+            "options": [
+                "43 cm",
+                "52 cm",
+                "40 cm",
+                "42 cm"
+            ],
+            "optionsEn": [
+                "43 cm",
+                "52 cm",
+                "40 cm",
+                "42 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 42 cm",
+            "explanationEn": "Correct answer: 42 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g012",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 43 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 43 cm. The other tangent?",
+            "options": [
+                "41 cm",
+                "43 cm",
+                "44 cm",
+                "53 cm"
+            ],
+            "optionsEn": [
+                "41 cm",
+                "43 cm",
+                "44 cm",
+                "53 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 43 cm",
+            "explanationEn": "Correct answer: 43 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g013",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 44 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 44 cm. The other tangent?",
+            "options": [
+                "54 cm",
+                "44 cm",
+                "45 cm",
+                "42 cm"
+            ],
+            "optionsEn": [
+                "54 cm",
+                "44 cm",
+                "45 cm",
+                "42 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 44 cm",
+            "explanationEn": "Correct answer: 44 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g014",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 70 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 70 cm. The other tangent?",
+            "options": [
+                "71 cm",
+                "68 cm",
+                "80 cm",
+                "70 cm"
+            ],
+            "optionsEn": [
+                "71 cm",
+                "68 cm",
+                "80 cm",
+                "70 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 70 cm",
+            "explanationEn": "Correct answer: 70 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g015",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 41 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 41 cm. The other tangent?",
+            "options": [
+                "51 cm",
+                "42 cm",
+                "41 cm",
+                "39 cm"
+            ],
+            "optionsEn": [
+                "51 cm",
+                "42 cm",
+                "41 cm",
+                "39 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 41 cm",
+            "explanationEn": "Correct answer: 41 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g016",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 68 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 68 cm. The other tangent?",
+            "options": [
+                "66 cm",
+                "69 cm",
+                "68 cm",
+                "78 cm"
+            ],
+            "optionsEn": [
+                "66 cm",
+                "69 cm",
+                "68 cm",
+                "78 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 68 cm",
+            "explanationEn": "Correct answer: 68 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g017",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 46 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 46 cm. The other tangent?",
+            "options": [
+                "46 cm",
+                "56 cm",
+                "44 cm",
+                "47 cm"
+            ],
+            "optionsEn": [
+                "46 cm",
+                "56 cm",
+                "44 cm",
+                "47 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 46 cm",
+            "explanationEn": "Correct answer: 46 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g018",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 59 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 59 cm. The other tangent?",
+            "options": [
+                "59 cm",
+                "57 cm",
+                "69 cm",
+                "60 cm"
+            ],
+            "optionsEn": [
+                "59 cm",
+                "57 cm",
+                "69 cm",
+                "60 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 59 cm",
+            "explanationEn": "Correct answer: 59 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g019",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 29 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 29 cm. The other tangent?",
+            "options": [
+                "39 cm",
+                "30 cm",
+                "29 cm",
+                "27 cm"
+            ],
+            "optionsEn": [
+                "39 cm",
+                "30 cm",
+                "29 cm",
+                "27 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 29 cm",
+            "explanationEn": "Correct answer: 29 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g020",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 65 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 65 cm. The other tangent?",
+            "options": [
+                "75 cm",
+                "65 cm",
+                "66 cm",
+                "63 cm"
+            ],
+            "optionsEn": [
+                "75 cm",
+                "65 cm",
+                "66 cm",
+                "63 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 65 cm",
+            "explanationEn": "Correct answer: 65 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g021",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 21 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 21 cm. The other tangent?",
+            "options": [
+                "19 cm",
+                "21 cm",
+                "31 cm",
+                "22 cm"
+            ],
+            "optionsEn": [
+                "19 cm",
+                "21 cm",
+                "31 cm",
+                "22 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 21 cm",
+            "explanationEn": "Correct answer: 21 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g022",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 56 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 56 cm. The other tangent?",
+            "options": [
+                "56 cm",
+                "66 cm",
+                "57 cm",
+                "54 cm"
+            ],
+            "optionsEn": [
+                "56 cm",
+                "66 cm",
+                "57 cm",
+                "54 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 56 cm",
+            "explanationEn": "Correct answer: 56 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g023",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 47 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 47 cm. The other tangent?",
+            "options": [
+                "45 cm",
+                "57 cm",
+                "47 cm",
+                "48 cm"
+            ],
+            "optionsEn": [
+                "45 cm",
+                "57 cm",
+                "47 cm",
+                "48 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 47 cm",
+            "explanationEn": "Correct answer: 47 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g024",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 25 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 25 cm. The other tangent?",
+            "options": [
+                "25 cm",
+                "23 cm",
+                "35 cm",
+                "26 cm"
+            ],
+            "optionsEn": [
+                "25 cm",
+                "23 cm",
+                "35 cm",
+                "26 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 25 cm",
+            "explanationEn": "Correct answer: 25 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g025",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 34 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 34 cm. The other tangent?",
+            "options": [
+                "34 cm",
+                "35 cm",
+                "44 cm",
+                "32 cm"
+            ],
+            "optionsEn": [
+                "34 cm",
+                "35 cm",
+                "44 cm",
+                "32 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 34 cm",
+            "explanationEn": "Correct answer: 34 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g026",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 48 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 48 cm. The other tangent?",
+            "options": [
+                "48 cm",
+                "58 cm",
+                "49 cm",
+                "46 cm"
+            ],
+            "optionsEn": [
+                "48 cm",
+                "58 cm",
+                "49 cm",
+                "46 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 48 cm",
+            "explanationEn": "Correct answer: 48 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g027",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 49 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 49 cm. The other tangent?",
+            "options": [
+                "49 cm",
+                "47 cm",
+                "59 cm",
+                "50 cm"
+            ],
+            "optionsEn": [
+                "49 cm",
+                "47 cm",
+                "59 cm",
+                "50 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 49 cm",
+            "explanationEn": "Correct answer: 49 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g028",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 23 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 23 cm. The other tangent?",
+            "options": [
+                "24 cm",
+                "23 cm",
+                "33 cm",
+                "21 cm"
+            ],
+            "optionsEn": [
+                "24 cm",
+                "23 cm",
+                "33 cm",
+                "21 cm"
+            ],
+            "correct": 1,
+            "explanation": "නිවැරදි පිළිතුර: 23 cm",
+            "explanationEn": "Correct answer: 23 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g029",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 50 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 50 cm. The other tangent?",
+            "options": [
+                "50 cm",
+                "48 cm",
+                "51 cm",
+                "60 cm"
+            ],
+            "optionsEn": [
+                "50 cm",
+                "48 cm",
+                "51 cm",
+                "60 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 50 cm",
+            "explanationEn": "Correct answer: 50 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g030",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 51 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 51 cm. The other tangent?",
+            "options": [
+                "51 cm",
+                "61 cm",
+                "52 cm",
+                "49 cm"
+            ],
+            "optionsEn": [
+                "51 cm",
+                "61 cm",
+                "52 cm",
+                "49 cm"
+            ],
+            "correct": 0,
+            "explanation": "නිවැරදි පිළිතුර: 51 cm",
+            "explanationEn": "Correct answer: 51 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g031",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 53 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 53 cm. The other tangent?",
+            "options": [
+                "63 cm",
+                "54 cm",
+                "51 cm",
+                "53 cm"
+            ],
+            "optionsEn": [
+                "63 cm",
+                "54 cm",
+                "51 cm",
+                "53 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 53 cm",
+            "explanationEn": "Correct answer: 53 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g032",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 33 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 33 cm. The other tangent?",
+            "options": [
+                "43 cm",
+                "31 cm",
+                "33 cm",
+                "34 cm"
+            ],
+            "optionsEn": [
+                "43 cm",
+                "31 cm",
+                "33 cm",
+                "34 cm"
+            ],
+            "correct": 2,
+            "explanation": "නිවැරදි පිළිතුර: 33 cm",
+            "explanationEn": "Correct answer: 33 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        },
+        {
+            "key": "g11-ch22-g033",
+            "generated": true,
+            "topic": "tangents",
+            "format": "mcq",
+            "difficulty": 2,
+            "prompt": "බාහිර ලක්ෂ්‍යයේ සිට ස්පර්ශකයක දිග 62 cm. අනෙක් ස්පර්ශකයේ දිග?",
+            "promptEn": "One tangent from a point is 62 cm. The other tangent?",
+            "options": [
+                "63 cm",
+                "60 cm",
+                "72 cm",
+                "62 cm"
+            ],
+            "optionsEn": [
+                "63 cm",
+                "60 cm",
+                "72 cm",
+                "62 cm"
+            ],
+            "correct": 3,
+            "explanation": "නිවැරදි පිළිතුර: 62 cm",
+            "explanationEn": "Correct answer: 62 cm",
+            "learningOutcome": "Tangents: practice (tangents)"
+        }
+    ]
 }
