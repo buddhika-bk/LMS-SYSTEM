@@ -2,7 +2,15 @@
 .game-loading { color: var(--muted); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-.game-dashboard { display: grid; grid-template-columns: minmax(0, 1fr) minmax(250px, 31%); gap: 18px; align-items: start; }
+.game-dashboard { display: grid; grid-template-columns: minmax(0, 1fr) minmax(250px, 31%); gap: 18px; align-items: stretch; }
+.game-dashboard > .game-aside { align-self: start; }
+.game-main { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.game-main .game-hero { min-height: 190px; }
+.dashboard-map { flex: 1; display: flex; flex-direction: column; gap: 10px; min-height: 460px; padding: 18px; }
+.dashboard-map .road-scroll.dashboard-road, .road-skeleton { flex: 1 1 0; min-height: 380px; max-height: none; border-width: 3px; }
+.road-skeleton { border-radius: 22px; background: linear-gradient(100deg, #ffffff22 30%, #ffffff66 50%, #ffffff22 70%) 0 0 / 200% 100%, #c9d8cf; animation: road-shimmer 1.4s linear infinite; }
+@keyframes road-shimmer { to { background-position: -200% 0, 0 0; } }
+.map-hint { margin: 0; text-align: center; }
 .game-aside { display: grid; gap: 14px; }
 .game-hero { display: grid; gap: 10px; justify-items: start; min-height: 230px; align-content: center; padding: 28px; color: #fff; border: 0; }
 .game-hero h2 { font-size: 22px; }

@@ -32,7 +32,7 @@ final class GeminiClient
      *
      * @throws \RuntimeException when no model produced an answer
      */
-    public function generate(string $system, array $turns, array $schema, int $maxTokens = 4096): array
+    public function generate(string $system, array $turns, array $schema, int $maxTokens = 4096, ?string $thinking = null): array
     {
         $body = [
             'systemInstruction' => ['parts' => [['text' => $system]]],
@@ -41,9 +41,9 @@ final class GeminiClient
                 'responseMimeType' => 'application/json',
                 'responseSchema' => $schema,
                 'maxOutputTokens' => $maxTokens,
-                'temperature' => 0.4,
-                // Teaching answers don't need long hidden reasoning; low thinking keeps replies quick.
-                'thinkingConfig' => ['thinkingLevel' => (string) config('learning.gemini_thinking', 'low')],
+                // Gemini 3 models reason best at their default temperature, so it is not lowered. Problems get deeper
+                // thinking (checked working); concept questions stay quick.
+                'thinkingConfig' => ['thinkingLevel' => $thinking ?? (string) config('learning.gemini_thinking', 'low')],
             ],
         ];
         $deadline = microtime(true) + (int) config('learning.gemini_total_seconds', 100);

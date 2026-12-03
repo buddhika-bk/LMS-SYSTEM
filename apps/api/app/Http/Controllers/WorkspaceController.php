@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Domain\Notifications;
 use App\Domain\Progress;
+use App\Domain\Subscriptions;
 use App\Domain\WorkspaceAccess;
 use Illuminate\Http\Request;
 use Illuminate\Support\Collection;
@@ -42,7 +43,7 @@ class WorkspaceController
         $members = DB::table('class_members')->whereIn('class_id', $classes->pluck('id'))
             ->whereIn('user_id', $student ? [$user->id] : $students->pluck('id'))->get();
 
-        return [
+        $payload = [
             'user' => AuthController::profile($user),
             'institution' => ['id' => $institution->id, 'name' => $institution->name, 'demo' => (bool) $institution->demo],
             'topics' => $student || $teacher ? $access->topics()->orderBy('id')->get()->map(function ($topic) use ($topicProgress) {
@@ -122,7 +123,18 @@ class WorkspaceController
                     'studentId' => $link->student_id, 'studentName' => $link->student_name,
                     'verifiedAt' => $link->verified_at, 'consentedAt' => $link->consented_at,
                 ]) : [],
+            // Students: their own subscription; parents: each child's (for renewal reminders and the lock screen).
+            'subscription' => $student ? Subscriptions::brief($user) : null,
+            'childSubscriptions' => $parent ? $access->children()->orderBy('users.name')->get()
+                ->map(fn ($child) => Subscriptions::brief($child))->values() : [],
         ];
+        if ($payload['subscription']['locked'] ?? false) {
+            // An expired student gets no lesson content until the subscription is renewed.
+            $payload['topics'] = [];
+            $payload['assignments'] = [];
+        }
+
+        return $payload;
     }
 
     public static function textbook(object $textbook, bool $includePages = true): array

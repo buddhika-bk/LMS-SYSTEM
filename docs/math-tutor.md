@@ -1,41 +1,61 @@
-# Math tutor
+# Maths tutor
 
-Students (and teachers) ask maths questions in **Sinhala, English or Singlish** and get a step-by-step explanation based on the Grade 6–11 textbooks.
+Students and teachers open **Math tutor** (`/tutor`), pick a grade (6–11) and a lesson, then ask in Sinhala, English or Singlish.
 
-## How it works
+## How an answer is built
 
-1. **Syllabus knowledge base.** `php artisan tutor:import-syllabus` reads `textbooks/grade-6 … grade-11/text/en-p*.txt` and stores every page (`syllabus_pages`) and every chapter with its official lesson name and "By studying this lesson…" objectives (`syllabus_chapters`). Currently 169 lessons and 3,078 pages. Re-run it when textbook files change.
-   - The Sinhala-medium text files use the old FM font encoding (not Unicode), so they cannot be searched. The English-medium books cover the same syllabus page for page; Sinhala lesson names come from the curriculum lessons (`topics`).
-2. **Finding the right pages.** `SyllabusSearch` maps Sinhala and Singlish words to the textbook's terms (`MathGlossary`, about 100 maths terms), matches Sinhala/English lesson names, weights rare words higher, and looks in earlier grades for prerequisite topics. A lesson chosen in the chat narrows the search.
-3. **Answering.**
-   - **AI explanations (recommended):** the tutor sends the question, the best textbook pages and the grade's syllabus outline to the AI provider set by `TUTOR_PROVIDER`:
-     - `gemini` (default): Google Gemini with `GEMINI_API_KEY`. Models in `GEMINI_MODELS` are tried in order; when one is busy (503), rate-limited (429) or unavailable, the next one answers.
-     - `anthropic`: Claude with `ANTHROPIC_API_KEY` (`TUTOR_MODEL`, default `claude-opus-5-5`, effort `TUTOR_EFFORT`).
-     It replies in the student's language and style, explains step by step, works through an example, gives a practice question, and cites the textbook pages.
-   - **Textbook mode:** without a key (or if the AI service fails) it answers from the textbook: the lesson, what it teaches, key sentences, page references, and exact step-by-step working for number questions (fractions, order of operations, percentages, simple equations).
-4. **Language.** "Auto" mirrors the question: Sinhala script → Sinhala, Singlish (Sinhala in English letters) → Singlish, otherwise English. Students can also choose the reply language, including **සිංහල + English**: the full explanation in Sinhala, then the same in English. Singlish replies are written the way students chat (for example "Mulinma denominators deka samana karanna one").
-5. **History.** Each conversation is saved for its owner (`tutor_conversations`, `tutor_messages`); follow-up questions use the earlier turns as context.
+For each question, `app/Domain/Tutor/TutorKnowledge.php` gathers everything the system already holds for the chosen grade and lesson. It's like a notebook of sources:
 
-## Turning on AI explanations
+| Source | Where it comes from |
+|---|---|
+| **Lesson** | Lesson name (English and Sinhala) and "you will be able to" objectives (`syllabus_chapters`, `topics`) |
+| **Textbook pages** | Best-matching pages of the national textbook, chosen lesson first (`syllabus_pages`, via `SyllabusSearch`) |
+| **Question bank** | The lesson's approved questions with checked answers and Sinhala/English explanations (`questions`) |
+| **Tutes and assignments** | Teacher materials for the lesson: titles and instructions (`lesson_worksheets`, `lesson_assignments`) |
+| **Exact result** | For calculations (fractions, mixed numbers, brackets, percentages, `ax + b = c`), `LocalSolver` works out the answer exactly |
 
-Add the key to `apps/api/.env` (git-ignored, never commit it):
+The question bank and the exact result count as checked answers:
+- **Same question as the bank:** if the student asks a question that matches a bank question, the bank's answer is passed on as checked.
+- **The AI must agree:** the AI is told its final answer must match the checked answer.
+- **Wrong answers are replaced:** if the AI's final answer differs from the exact result, the exact result replaces it.
+
+## Prompt and languages
+
+- **Instructions:** `app/Domain/Tutor/TutorPrompt.php` sets the rules: solve, check a second way, show every step, and give one answer line.
+- **Style guide:** only the guide for the reply language is sent, with a full worked example, so the AI copies one clear style.
+  - **Sinhala:** Sinhala-medium textbook terms, in natural Sinhala word order.
+  - **Singlish:** Sinhala written in English letters, WhatsApp style, with no Sinhala letters anywhere.
+  - **English.**
+  - **Sinhala then English.**
+- **Terms list:** the Sinhala/Singlish maths terms come from `MathGlossary.php`. Add a term there and it's used both for search and in the prompt.
+- **Choosing the reply language:** on Auto, the tutor replies in the language of the question. A short follow-up like "ok next" keeps the language the student was already using.
+
+## Settings (`apps/api/.env`)
 
 ```
-TUTOR_PROVIDER=gemini
-GEMINI_API_KEY=your-gemini-key
+TUTOR_PROVIDER=gemini          # or anthropic
+GEMINI_API_KEY=
+GEMINI_THINKING=low            # concept questions
+GEMINI_THINKING_SOLVE=high     # questions with numbers to calculate or solve
 ```
 
-or, for Claude, `TUTOR_PROVIDER=anthropic` with `ANTHROPIC_API_KEY=your-key`. Restart the API server (`php artisan config:clear` if config is cached). The chat header then shows **AI explanations · Gemini** instead of **Textbook mode**. Answers can take 20–90 seconds when Google's models are busy; if every model fails, the student gets the textbook answer instead of an error.
+Without a key, or if every model fails, the tutor answers straight from the gathered material:
+- the exact working for a calculation;
+- otherwise a matching bank answer with its explanation;
+- otherwise the lesson objectives and the textbook's key sentences.
 
-Student questions and the matching textbook pages are sent to the chosen provider's API when AI explanations are on.
+## Limits
 
-## API
+- **Tute and assignment PDFs:** only their titles and instructions are read, not the text inside the PDF.
+- **Grade 11, Lesson 7:** this lesson has no objectives in the imported textbook text.
 
-| Method | Path | |
-|---|---|---|
-| GET | `/api/v1/tutor/status` | AI on/off, provider, grades, lesson and page counts |
-| POST | `/api/v1/tutor/ask` | `message`, optional `conversationId`, `topicId`, `language` (`auto`/`si`/`en`/`singlish`/`both`), `grade` (teachers) |
-| GET | `/api/v1/tutor/conversations` | the user's conversations |
-| GET / DELETE | `/api/v1/tutor/conversations/{id}` | one conversation's messages / delete it |
+Tests: `apps/api/tests/Feature/MathTutorTest.php`.
 
-Code: `apps/api/app/Domain/Tutor/*`, `app/Http/Controllers/MathTutorController.php`, `apps/web/src/hub/tutor.tsx`. Tests: `tests/Feature/MathTutorTest.php`.
+## Translating an answer
+
+- **Translate buttons:** every AI answer has "සිංහලට පරිවර්තනය" and "Translate to English" buttons. The button for the answer's own language is hidden. "Original" switches back.
+- **What's translated:** the explanation, the final answer and the follow-up questions. Numbers and working are kept exactly as they are.
+- **Endpoint:** `POST /api/v1/tutor/messages/{id}/translate` with `to: si|en`, handled by `TutorTranslator.php`.
+- **Saved translations:** each translation is stored on the message (`tutor_messages.translations`), so asking again or reopening the conversation is instant.
+- **Speed:** translation uses `GEMINI_THINKING_TRANSLATE` (default `minimal`) and takes about 10 seconds.
+- **Who can use it:** only the conversation's owner. It needs the AI tutor to be switched on.

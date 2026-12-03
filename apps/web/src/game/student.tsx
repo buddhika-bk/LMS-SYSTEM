@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { Link, useNavigate, useParams } from 'react-router-dom'
 import { api } from '../api'
 import { useLanguage, type Translate } from '../language'
 import { Button, Empty, Icon, Notice, PageTitle, Progress, SectionTitle, type IconName } from '../ui'
@@ -51,6 +51,7 @@ export function GameHome() {
       <Link className="button primary" to={`/game/worlds/${world.id}`}><Icon name="map" size={18} />{t(' සිතියම විවෘත කරන්න', ' Open map')}</Link>
     </PageTitle>
     <div className="game-dashboard">
+      <div className="game-main">
       <section className={`panel game-hero ${isMatureGrade(world.grade) ? 'mature' : 'playful'}`}>
         <span className="hero-tag"><Icon name="game" size={16} /> {world.name}</span>
         {levels.current ? <>
@@ -62,6 +63,8 @@ export function GameHome() {
           <p>{levels.published ? t('ඔබේ ගුරුවරයා තවත් මට්ටම් එක් කරනු ඇත.', 'Your teacher may add more levels.') : t('ඔබේ ගුරුවරයා ප්‍රශ්න සකස් කරමින් සිටී.', 'Your teacher is preparing the questions.')}</p>
         </>}
       </section>
+      <DashboardMap worldId={world.id} />
+      </div>
       <aside className="game-aside">
         <section className="panel character-card">
           <SectionTitle title={t('මගේ චරිතය', 'My character')} />
@@ -108,23 +111,10 @@ export function GameWorldMap() {
   const [character, setCharacter] = useState<Character>()
   const [view, setView] = useState<'map' | 'list'>('map')
   const [selected, setSelected] = useState<MapNode>()
-  const scroller = useRef<HTMLDivElement>(null)
   useEffect(() => { api<Character>('/game/character').then(setCharacter).catch(() => undefined) }, [])
-  const current = data?.nodes.find(node => node.state === 'available' || node.state === 'in_progress')
-  // Open the map scrolled to the student's current level (level 1 sits at the bottom).
-  useEffect(() => {
-    const box = scroller.current
-    const pin = box?.querySelector<HTMLElement>('.road-pin.current') ?? box?.querySelector<HTMLElement>('.road-pin')
-    if (box && pin) box.scrollTop = pin.offsetTop - box.clientHeight / 2
-  }, [data, view])
   if (error) return <Notice>{error}</Notice>
   if (!data) return <Loading />
   const { world, nodes } = data
-  const height = mapHeight(nodes.length)
-  const theme = themeFor(world.grade, height)
-  const points = levelPoints(nodes.length, theme)
-  const pct = (index: number) => ({ left: `${points[index].x / MAP_WIDTH * 100}%`, top: `${points[index].y / height * 100}%` })
-  const currentIndex = current ? nodes.indexOf(current) : -1
 
   return <div className={`game-page world-g${world.grade}`}>
     <Link className="text-link back-link" to="/game"><Icon name="back" size={18} />{t(' ක්‍රීඩා ප්‍රකාරය', ' Game Mode')}</Link>
@@ -137,30 +127,77 @@ export function GameWorldMap() {
 
     {view === 'map' ? <div className="map-layout">
       <div className="map-frame">
-        <div className={`road-scroll theme-${theme.name}`} ref={scroller} tabIndex={0} aria-label={t('ලෝක සිතියම', 'World map')}>
-          <div className="road-map" style={{ aspectRatio: `${MAP_WIDTH} / ${height}`, ['--accent' as string]: theme.accent }}>
-            <RoadScenery grade={world.grade} count={nodes.length} />
-            {character && !character.needsSetup && currentIndex >= 0 && <div className="road-avatar" style={pct(currentIndex)} aria-hidden="true">
-              <Avatar base={character.basePresentation} equipped={character.equipped} size={70} label="" bare />
-            </div>}
-            {nodes.map((node, index) => {
-              const stars = levelStars(node)
-              return <button key={node.id} type="button" style={pct(index)}
-                className={`road-pin ${node.state} ${node.reason === 'not_published' ? 'soon' : ''} ${selected?.id === node.id ? 'selected' : ''} ${current?.id === node.id ? 'current' : ''}`}
-                aria-label={`${t('මට්ටම', 'Level')} ${node.number}: ${stateLabel(t, node.state, node.reason)}${stars ? t(`, තරු ${stars}`, `, ${stars} of 3 stars`) : ''}${node.miniGame ? t(', ප්‍රසාද ක්‍රීඩාව සහිතයි', ', has a bonus game') : ''}`}
-                onClick={() => setSelected(node)}>
-                <span className="pin-banner">{node.state === 'locked' ? <Icon name="lock" size={24} /> : node.number}</span>
-                <span className="pin-stars" aria-hidden="true">{[1, 2, 3].map(star => <span key={star} className={star <= stars ? 'on' : ''}>★</span>)}</span>
-                {node.miniGame && <span className="pin-bonus" aria-hidden="true">◆</span>}
-              </button>
-            })}
-          </div>
-        </div>
+        <RoadView world={world} nodes={nodes} character={character} selectedId={selected?.id} onPick={setSelected} />
         <div className="map-toolbar"><MapLegend /></div>
       </div>
       <LevelSheet node={selected} close={() => setSelected(undefined)} />
     </div> : <LevelList nodes={nodes} />}
   </div>
+}
+
+/**
+ * The winding level road for one grade world. Used full size on the world map page and as a live preview on the
+ * Game Mode dashboard; it opens scrolled to the student's current level (level 1 sits at the bottom).
+ */
+function RoadView({ world, nodes, character, selectedId, onPick, className = '' }: {
+  world: WorldMap['world']; nodes: MapNode[]; character?: Character; selectedId?: number; onPick: (node: MapNode) => void; className?: string
+}) {
+  const { t } = useLanguage()
+  const scroller = useRef<HTMLDivElement>(null)
+  const current = nodes.find(node => node.state === 'available' || node.state === 'in_progress')
+  useEffect(() => {
+    const box = scroller.current
+    const pin = box?.querySelector<HTMLElement>('.road-pin.current') ?? box?.querySelector<HTMLElement>('.road-pin')
+    if (box && pin) box.scrollTop = pin.offsetTop - box.clientHeight / 2
+  }, [nodes])
+  const height = mapHeight(nodes.length)
+  const theme = themeFor(world.grade, height)
+  const points = levelPoints(nodes.length, theme)
+  const pct = (index: number) => ({ left: `${points[index].x / MAP_WIDTH * 100}%`, top: `${points[index].y / height * 100}%` })
+  const currentIndex = current ? nodes.indexOf(current) : -1
+  return <div className={`road-scroll theme-${theme.name} ${className}`} ref={scroller} tabIndex={0} aria-label={t('ලෝක සිතියම', 'World map')}>
+    <div className="road-map" style={{ aspectRatio: `${MAP_WIDTH} / ${height}`, ['--accent' as string]: theme.accent }}>
+      <RoadScenery grade={world.grade} count={nodes.length} />
+      {character && !character.needsSetup && currentIndex >= 0 && <div className="road-avatar" style={pct(currentIndex)} aria-hidden="true">
+        <Avatar base={character.basePresentation} equipped={character.equipped} size={70} label="" bare />
+      </div>}
+      {nodes.map((node, index) => {
+        const stars = levelStars(node)
+        return <button key={node.id} type="button" style={pct(index)}
+          className={`road-pin ${node.state} ${node.reason === 'not_published' ? 'soon' : ''} ${selectedId === node.id ? 'selected' : ''} ${current?.id === node.id ? 'current' : ''}`}
+          aria-label={`${t('මට්ටම', 'Level')} ${node.number}: ${stateLabel(t, node.state, node.reason)}${stars ? t(`, තරු ${stars}`, `, ${stars} of 3 stars`) : ''}${node.miniGame ? t(', ප්‍රසාද ක්‍රීඩාව සහිතයි', ', has a bonus game') : ''}`}
+          onClick={() => onPick(node)}>
+          <span className="pin-banner">{node.state === 'locked' ? <Icon name="lock" size={24} /> : node.number}</span>
+          <span className="pin-stars" aria-hidden="true">{[1, 2, 3].map(star => <span key={star} className={star <= stars ? 'on' : ''}>★</span>)}</span>
+          {node.miniGame && <span className="pin-bonus" aria-hidden="true">◆</span>}
+        </button>
+      })}
+    </div>
+  </div>
+}
+
+/** Dashboard preview of the world map: fills the space under the hero card; open levels go straight to their briefing. */
+function DashboardMap({ worldId }: { worldId: number }) {
+  const { t } = useLanguage()
+  const navigate = useNavigate()
+  const { data } = useLoad<WorldMap>(`/game/worlds/${worldId}/map`)
+  const [character, setCharacter] = useState<Character>()
+  const [hint, setHint] = useState('')
+  useEffect(() => { api<Character>('/game/character').then(setCharacter).catch(() => undefined) }, [])
+  function pick(node: MapNode) {
+    if (node.state !== 'locked') return navigate(`/game/levels/${node.id}`)
+    setHint(node.reason === 'not_published'
+      ? t(`මට්ටම ${node.number} ඉක්මනින් විවෘත වේ.`, `Level ${node.number} opens soon.`)
+      : t(`මට්ටම ${node.number} විවෘත කිරීමට පෙර මට්ටම සමත් වන්න.`, `Pass the previous level to unlock level ${node.number}.`))
+  }
+  return <section className="panel dashboard-map" aria-label={t('ලෝක සිතියම', 'World map')}>
+    <SectionTitle title={t('මගේ මට්ටම් මාවත', 'My level road')}>
+      <Link className="text-link" to={`/game/worlds/${worldId}`}>{t('සම්පූර්ණ සිතියම', 'Full map')} <Icon name="right" size={15} /></Link>
+    </SectionTitle>
+    {data ? <RoadView world={data.world} nodes={data.nodes} character={character} className="dashboard-road" onPick={pick} />
+      : <div className="road-skeleton" aria-hidden="true" />}
+    <p className="meta map-hint" role="status">{hint || t('විවෘත කිරීමට මට්ටමක් තට්ටු කරන්න.', 'Tap a level to open it.')}</p>
+  </section>
 }
 
 function MapLegend() {

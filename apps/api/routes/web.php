@@ -63,3 +63,4 @@ Route::prefix('api/v1')->group(function () {
 });
 
 require __DIR__.'/messages.php';
+require __DIR__.'/subscriptions.php';

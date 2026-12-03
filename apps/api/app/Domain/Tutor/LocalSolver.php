@@ -21,6 +21,10 @@ final class LocalSolver
         if (preg_match('/(\d+(?:\.\d+)?)\s*%\s*(?:of|න්|ක|ke|ka)?\s*(\d+(?:\.\d+)?)/u', $text, $m)) {
             return self::percent($m[1], $m[2], $language);
         }
+        // A single mixed number ("2 3/4 as an improper fraction"): whole × denominator + numerator.
+        if (preg_match('/^\D*?(?<!\d)(\d+)\s+(\d+)\s*\/\s*(\d+)(?![\d\/])\D*$/u', $text, $m) && (int) $m[3] > 0) {
+            return self::mixed((int) $m[1], (int) $m[2], (int) $m[3], $language);
+        }
         if (preg_match('/(?<![a-z])(-?\d*)\s*([a-z])\s*([+-])\s*(\d+)\s*=\s*(-?\d+)/', $text, $m)) {
             return self::linear($m, $language);
         }
@@ -83,6 +87,21 @@ final class LocalSolver
             self::say($language, 'හරය එලෙසම තබා ලව '.($op === '+' ? 'එකතු' : 'අඩු')." කරන්න: ($left $sym $right)/$lcd = $top/$lcd", ($op === '+' ? 'Add' : 'Subtract')." the numerators and keep the denominator: ($left $sym $right)/$lcd = $top/$lcd",
                 "Haraya ehemama thiyala lawa ".($op === '+' ? 'ekathu' : 'adu')." karanna: ($left $sym $right)/$lcd = $top/$lcd"),
             self::say($language, "සරලම ආකාරයෙන් පිළිතුර: $result", "Answer in simplest form: $result", "Saralama widihata uththaraya: $result"),
+        ]];
+    }
+
+    private static function mixed(int $whole, int $top, int $bottom, string $language): array
+    {
+        $product = $whole * $bottom;
+        $numerator = $product + $top;
+
+        return ['answer' => "$numerator/$bottom", 'steps' => [
+            self::say($language, "පූර්ණ සංඛ්‍යාව හරයෙන් ගුණ කරන්න: $whole × $bottom = $product", "Multiply the whole number by the denominator: $whole × $bottom = $product",
+                "Whole number eka denominator eken guna karanna: $whole × $bottom = $product"),
+            self::say($language, "එයට ලවය එකතු කරන්න: $product + $top = $numerator", "Add the numerator: $product + $top = $numerator",
+                "Eekata numerator eka ekathu karanna: $product + $top = $numerator"),
+            self::say($language, "හරය එලෙසම තබන්න: $whole $top/$bottom = $numerator/$bottom", "Keep the same denominator: $whole $top/$bottom = $numerator/$bottom",
+                "Denominator eka ehemama thiyanna: $whole $top/$bottom = $numerator/$bottom"),
         ]];
     }
 

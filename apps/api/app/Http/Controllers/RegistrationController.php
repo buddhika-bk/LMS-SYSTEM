@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Domain\Notifications;
+use App\Domain\Subscriptions;
 use App\Models\User;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
@@ -93,6 +94,7 @@ class RegistrationController
             $class = DB::table('classes')->where('institution_id', $institution)->where('grade', $grade)->orderBy('id')->value('id')
                 ?? DB::table('classes')->insertGetId(['institution_id' => $institution, 'name' => "Grade $grade", 'grade' => $grade]);
             DB::table('class_members')->insertOrIgnore(['class_id' => $class, 'user_id' => $student->id]);
+            Subscriptions::forStudent(DB::table('users')->find($student->id)); // the 14-day free trial starts now
 
             foreach ([[$student, 'registration.student_created'], ...($existingParent ? [] : [[$parent, 'registration.parent_created']])] as [$user, $action]) {
                 DB::table('audit_logs')->insert(['institution_id' => $institution, 'actor_id' => $user->id, 'action' => $action, 'resource' => 'user:'.$user->id, 'created_at' => now()]);

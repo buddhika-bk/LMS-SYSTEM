@@ -2,6 +2,7 @@ import { useLanguage, type Locale, type Theme } from './language'
 import { lazy, Suspense, useCallback, useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react'
 import { Link, NavLink, Navigate, Route, Routes, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
 import { MathBackdrop } from './backdrop'
+import { RenewalBanner, SubscriptionLocked } from './subscription-lock'
 import './auth.css'
 import { api, ApiError, type Role, type User, type Workspace } from './api'
 import { displayWorkspace } from './demo-language'
@@ -15,7 +16,7 @@ import { Brand, Button, dateLabel, Empty, Field, Icon, Notice, PageTitle, type I
 
 const menu: Record<Role, { path: string; text: readonly [string, string]; icon: IconName }[]> = {
   student: [
-    { path: '/', text: ["මුල් පිටුව", "Home"] as const, icon: 'home' },
+    { path: '/dashboard', text: ["මුල් පිටුව", "Home"] as const, icon: 'home' },
     { path: '/topics', text: ["ගණිත පාඩම්", "Math lessons"] as const, icon: 'book' },
     { path: '/practice', text: ["පුහුණුව", "Practice"] as const, icon: 'calculator' },
     { path: '/tutes', text: ['මගේ ටියුට්', 'My tutes'], icon: 'file' },
@@ -24,7 +25,7 @@ const menu: Record<Role, { path: string; text: readonly [string, string]; icon: 
     { path: '/progress', text: ["මගේ ප්‍රගතිය", "My progress"] as const, icon: 'bars' },
   ],
   teacher: [
-    { path: '/', text: ["ගුරු වැඩබිම", "Teacher dashboard"] as const, icon: 'home' },
+    { path: '/dashboard', text: ["ගුරු වැඩබිම", "Teacher dashboard"] as const, icon: 'home' },
     { path: '/classes', text: ["පන්ති සහ සිසුන්", "Classes and students"] as const, icon: 'school' },
     { path: '/textbooks', text: ['පාඩම් ගොනු', 'Lesson files'], icon: 'book' },
     { path: '/questions', text: ["ප්‍රශ්න බැංකුව", "Question bank"] as const, icon: 'calculator' },
@@ -32,15 +33,17 @@ const menu: Record<Role, { path: string; text: readonly [string, string]; icon: 
     { path: '/reviews', text: ["පිළිතුරු සමාලෝචනය", "Review answers"] as const, icon: 'check' },
     { path: '/tutor', text: ["ගණිත සහායක", "Math tutor"] as const, icon: 'spark' },
     { path: '/messages', text: ['පණිවිඩ', 'Messages'], icon: 'messages' },
+    { path: '/payments', text: ['දායක ගෙවීම්', 'Subscription payments'], icon: 'coins' },
   ],
   parent: [
-    { path: '/', text: ["දරුවන්ගේ ප්‍රගතිය", "Learner progress"] as const, icon: 'chart' },
+    { path: '/dashboard', text: ["දරුවන්ගේ ප්‍රගතිය", "Learner progress"] as const, icon: 'chart' },
     { path: '/preferences', text: ["දැනුම්දීම් සැකසුම්", "Notification settings"] as const, icon: 'settings' },
   ],
   admin: [
-    { path: '/', text: ["පරිපාලන වැඩබිම", "Admin dashboard"] as const, icon: 'home' },
+    { path: '/dashboard', text: ["පරිපාලන වැඩබිම", "Admin dashboard"] as const, icon: 'home' },
     { path: '/classes', text: ["පන්ති සහ සිසුන්", "Classes and students"] as const, icon: 'school' },
     { path: '/users', text: ["ගිණුම් සහ භාරකරුවන්", "Accounts and guardians"] as const, icon: 'people' },
+    { path: '/payments', text: ['දායක ගෙවීම්', 'Subscription payments'], icon: 'coins' },
     { path: '/audit', text: ["විගණන සටහන්", "Audit log"] as const, icon: 'file' },
   ],
 }
@@ -53,6 +56,8 @@ const gameMenu: Partial<Record<Role, { path: string; text: readonly [string, str
 // Game Mode is loaded on demand so it never adds to the main bundle (Phaser joins later).
 const LandingPage = lazy(() => import('./landing').then(module => ({ default: module.LandingPage })))
 const Register = lazy(() => import('./register').then(module => ({ default: module.Register })))
+const Checkout = lazy(() => import('./subscription').then(module => ({ default: module.Checkout })))
+const PaymentApprovals = lazy(() => import('./subscription').then(module => ({ default: module.PaymentApprovals })))
 const MathTutorPage = lazy(() => import('./hub/tutor').then(module => ({ default: module.MathTutorPage })))
 const LessonsHub = lazy(() => import('./hub/student').then(module => ({ default: module.LessonsHub })))
 const LessonHub = lazy(() => import('./hub/student').then(module => ({ default: module.LessonHub })))
@@ -79,7 +84,7 @@ const GameManagement = lazy(() => import('./game/management').then(module => ({ 
 const GameWorldManagement = lazy(() => import('./game/management').then(module => ({ default: module.GameWorldManagement })))
 
 const demoIcons: Record<Role, IconName> = { student: 'school', teacher: 'book', parent: 'people', admin: 'settings' }
-const publicRoutes = ['/login', '/demo-login', '/register', '/forgot-password', '/reset-password', '/privacy', '/help']
+const publicRoutes = ['/', '/home', '/login', '/demo-login', '/register', '/forgot-password', '/reset-password', '/privacy', '/help']
 type Preferences = Pick<User, 'locale' | 'theme'>
 type SavePreferences = (changes: Partial<Preferences>) => Promise<void>
 
@@ -116,6 +121,11 @@ export function App() {
     window.addEventListener('session-expired', expired)
     return () => window.removeEventListener('session-expired', expired)
   }, [t])
+  useEffect(() => {
+    const lapsed = () => { void refresh() }
+    window.addEventListener('subscription-expired', lapsed)
+    return () => window.removeEventListener('subscription-expired', lapsed)
+  }, [refresh])
   useEffect(() => { window.scrollTo(0, 0) }, [location.pathname])
   useEffect(() => {
     if (accountLocale) setLocale(accountLocale)
@@ -152,7 +162,7 @@ export function App() {
     }
     await refresh()
     // Stay on the page the user was on (e.g. after a session timeout); only the login page goes home.
-    if (['/login', '/demo-login', '/register'].includes(location.pathname)) navigate('/')
+    if (['/login', '/demo-login', '/register', '/', '/home'].includes(location.pathname)) navigate('/dashboard')
   }
 
   /** The registration endpoint has already signed the new student or parent in. */
@@ -163,7 +173,7 @@ export function App() {
       finally { guestChanges.current = {} }
     }
     await refresh()
-    navigate('/')
+    navigate('/dashboard')
   }
 
   async function signOut() {
@@ -181,10 +191,18 @@ export function App() {
       <Route path="/forgot-password" element={<ResetPassword />} />
       <Route path="/reset-password" element={<ResetPassword reset />} />
       <Route path="/" element={<Suspense fallback={null}><LandingPage appearance={<AppearanceControls save={savePreferences} />} /></Suspense>} />
+      <Route path="/home" element={<Navigate to="/" replace />} />
       <Route path="/register" element={<Suspense fallback={null}><Register onRegistered={registered} /></Suspense>} />
       <Route path="/demo-login" element={<SignIn demoMode signIn={signIn} connectionError={connectionError} appearance={<AppearanceControls save={savePreferences} />} />} />
       <Route path="*" element={<SignIn signIn={signIn} connectionError={connectionError} appearance={<AppearanceControls save={savePreferences} />} />} />
     </Routes>
+  }
+
+  // Separate addresses: the public home page is always "/" (also for signed-in users, outside the workspace shell);
+  // the workspace starts at "/dashboard". The old "/home" address points to the home page.
+  if (location.pathname === '/home') return <Navigate to="/" replace />
+  if (location.pathname === '/') {
+    return <Suspense fallback={null}><LandingPage signedInAs={data.user.name} appearance={<AppearanceControls save={savePreferences} />} /></Suspense>
   }
 
   return <Shell data={displayWorkspace(data, locale)} signOut={signOut} connectionError={connectionError} refresh={refresh}
@@ -385,7 +403,7 @@ function Shell({ data, signOut, connectionError, refresh, savePreferences, prefe
   savePreferences: SavePreferences; preferenceError: string
 }) {
   const { t } = useLanguage()
-  const { user, institution } = data
+  const { user } = data
   const location = useLocation()
   const [menuOpen, setMenuOpen] = useState(false)
   const [signOutError, setSignOutError] = useState('')
@@ -399,10 +417,13 @@ function Shell({ data, signOut, connectionError, refresh, savePreferences, prefe
   const gameEnabled = Boolean(data.features?.game)
   const gameItem = gameEnabled ? gameMenu[user.role] : undefined
   const navItems = gameItem ? [...menu[user.role].slice(0, user.role === 'student' ? 4 : menu[user.role].length), gameItem, ...(user.role === 'student' ? menu.student.slice(4) : [])] : menu[user.role]
-  const activePage = navItems.find(item => item.path === '/' ? location.pathname === '/' : location.pathname.startsWith(item.path))
+  const activePage = navItems.find(item => item.path === '/dashboard' ? location.pathname === '/dashboard' : location.pathname.startsWith(item.path))
   const props = { data, refresh }
   const isStaff = user.role === 'teacher' || user.role === 'admin'
   const canMessage = user.role === 'student' || user.role === 'teacher'
+  // An expired student keeps their profile, subscription, checkout, messages and help; everything else shows the lock screen.
+  const locked = user.role === 'student' && Boolean(data.subscription?.locked)
+  const openWhileLocked = ['/profile', '/checkout', '/messages', '/help', '/privacy'].includes(location.pathname)
 
   // iPhone-style tab bar on small screens: the first four destinations, then "More" opens the full menu as a sheet.
   const tabItems = navItems.slice(0, 4)
@@ -411,10 +432,10 @@ function Shell({ data, signOut, connectionError, refresh, savePreferences, prefe
     <a href="#main-content" className="skip-link">{t("ප්‍රධාන අන්තර්ගතයට යන්න", "Skip to main content")}</a>
     {menuOpen && <button tabIndex={-1} className="nav-scrim" type="button" aria-label={t("මෙනුව වසන්න", "Close menu")} onClick={() => setMenuOpen(false)} />}
     <aside className={`sidebar ${menuOpen ? 'open' : ''}`} id="sidebar">
-      <Link to="/" className="sidebar-brand" aria-label={t("mathsfirst.lk මුල් පිටුව", "mathsfirst.lk home")}><Brand /></Link>
+      <Link to="/dashboard" className="sidebar-brand" aria-label={t("mathsfirst.lk මුල් පිටුව", "mathsfirst.lk home")}><Brand /></Link>
       <div className="sidebar-main">
         <p className="sidebar-label">{t("වැඩබිම", "Workspace")}</p>
-        <nav aria-label={t("ප්‍රධාන මෙනුව", "Main navigation")}>{navItems.map(item => <NavLink key={item.path} end={item.path === '/'} to={item.path} className="nav-link">
+        <nav aria-label={t("ප්‍රධාන මෙනුව", "Main navigation")}>{navItems.map(item => <NavLink key={item.path} end={item.path === '/dashboard'} to={item.path} className="nav-link">
           {({ isActive }) => <><Icon name={item.icon} size={21} filled={isActive} /><span>{t(...item.text)}</span></>}</NavLink>)}</nav>
       </div>
       <div className="sidebar-bottom">
@@ -426,20 +447,19 @@ function Shell({ data, signOut, connectionError, refresh, savePreferences, prefe
     <div className="shell-body">
       <header className="topbar">
         <div className="breadcrumb"><Button className="mobile-menu icon-button" variant="outline" aria-label={t("මෙනුව විවෘත කරන්න", "Open menu")} aria-expanded={menuOpen} aria-controls="sidebar" onClick={() => setMenuOpen(!menuOpen)}><Icon name={menuOpen ? 'close' : 'menu'} /></Button>
-          <span className="crumb-parent">{t("වැඩබිම", "Workspace")}</span><span className="crumb-divider" aria-hidden="true">/</span><strong>{activePage ? t(...activePage.text) : location.pathname === '/profile' ? t('මගේ පැතිකඩ', 'My profile') : location.pathname === '/help' ? t("උදව්", "Help") : APP_NAME}</strong></div>
+          <span className="crumb-parent">{t("වැඩබිම", "Workspace")}</span><span className="crumb-divider" aria-hidden="true">/</span><strong>{activePage ? t(...activePage.text) : location.pathname === '/profile' ? t('මගේ පැතිකඩ', 'My profile') : location.pathname === '/checkout' ? t('ගෙවීම', 'Checkout') : location.pathname === '/help' ? t("උදව්", "Help") : APP_NAME}</strong></div>
         <div className="topbar-actions">
-          {institution.demo && <span className="demo-label">{t("ආදර්ශ වැඩබිම", "Demo workspace")}</span>}
           <AppearanceControls save={savePreferences} />
           <Notifications data={data} refresh={refresh} />
           <details key={location.pathname} className="popover details-account"><summary aria-label={t("ගිණුම් මෙනුව", "Account menu")}><ProfileAvatar user={user} /><strong>{user.name.split(' ')[0]}</strong><span aria-hidden="true">⌄</span></summary>
             <div className="popover-panel"><strong>{user.name}</strong><p>{user.email}</p>
-              <div className="account-links"><Link className="text-link" to="/profile">{t('පැතිකඩ සංස්කරණය', 'Edit profile')}</Link><Link className="text-link" to="/privacy">{t("පෞද්ගලිකත්වය", "Privacy")}</Link></div>
+              <div className="account-links"><Link className="text-link" to="/">{t('මුල් පිටුව (වෙබ් අඩවිය)', 'Home page')}</Link><Link className="text-link" to="/profile">{t('පැතිකඩ සංස්කරණය', 'Edit profile')}</Link>{(user.role === 'student' || user.role === 'parent') && <Link className="text-link" to="/profile?tab=subscription">{t('දායකත්වය', 'Subscription')}</Link>}<Link className="text-link" to="/privacy">{t("පෞද්ගලිකත්වය", "Privacy")}</Link></div>
               <Button variant="outline" className="full" onClick={() => { void signOut().catch(reason => setSignOutError(reason.message)) }}>{t("පිටවෙන්න", "Sign out")}</Button></div>
           </details>
         </div>
       </header>
       <nav className="tab-bar" aria-label={t('ප්‍රධාන ටැබ්', 'Main tabs')}>
-        {tabItems.map(item => <NavLink key={item.path} end={item.path === '/'} to={item.path} className="tab-item" aria-label={t(...item.text)}>
+        {tabItems.map(item => <NavLink key={item.path} end={item.path === '/dashboard'} to={item.path} className="tab-item" aria-label={t(...item.text)}>
           {({ isActive }) => <><Icon name={item.icon} size={22} filled={isActive} /><span>{t(...item.text)}</span></>}</NavLink>)}
         <button type="button" className={`tab-item ${menuOpen ? 'active' : ''}`} aria-label={t('තවත්', 'More')} aria-expanded={menuOpen} aria-controls="sidebar" onClick={() => setMenuOpen(!menuOpen)}>
           <Icon name={menuOpen ? 'close' : 'grid'} size={22} filled={menuOpen} /><span>{t('තවත්', 'More')}</span></button>
@@ -448,7 +468,9 @@ function Shell({ data, signOut, connectionError, refresh, savePreferences, prefe
         {connectionError && <Notice tone="info">{connectionError} <Button variant="text" onClick={() => void refresh()}>{t("නැවත උත්සාහ කරන්න", "Try again")}</Button></Notice>}
         {signOutError && <Notice>{signOutError}</Notice>}
         {preferenceError && <Notice>{preferenceError}</Notice>}
+        {!locked && <RenewalBanner self={user.role === 'student'} items={user.role === 'student' ? (data.subscription ? [data.subscription] : []) : data.childSubscriptions ?? []} />}
         <Suspense fallback={<p role="status">{t('පූරණය වෙමින්…', 'Loading…')}</p>}>
+        {locked && !openWhileLocked ? <SubscriptionLocked subscription={data.subscription!} /> :
         <Routes>
           {gameEnabled && user.role === 'student' && <>
             <Route path="/game" element={<GameHome />} />
@@ -468,7 +490,7 @@ function Shell({ data, signOut, connectionError, refresh, savePreferences, prefe
             {user.role === 'teacher' && <Route path="/game/manage/import" element={<QuestionImport />} />}
             {user.role === 'teacher' && <Route path="/game/manage/questions" element={<QuestionAuthoring />} />}
           </>}
-          <Route path="/" element={user.role === 'student' ? <StudentHome data={data} /> : user.role === 'parent' ? <ParentHome data={data} /> : <StaffHome data={data} />} />
+          <Route path="/dashboard" element={user.role === 'student' ? <StudentHome data={data} /> : user.role === 'parent' ? <ParentHome data={data} /> : <StaffHome data={data} />} />
           {user.role === 'student' && <>
             <Route path="/topics" element={<LessonsHub data={data} />} />
             <Route path="/topics/:id" element={<LessonHub key={location.pathname} data={data} />} />
@@ -484,6 +506,8 @@ function Shell({ data, signOut, connectionError, refresh, savePreferences, prefe
             <Route path="/messages" element={<Messages key={user.id} user={user} />} />
           </>}
           {isStaff && <Route path="/classes" element={<Classes {...props} />} />}
+          {isStaff && <Route path="/payments" element={<PaymentApprovals />} />}
+          {(user.role === 'student' || user.role === 'parent') && <Route path="/checkout" element={<Checkout />} />}
           {user.role === 'teacher' && <>
             <Route path="/textbooks" element={<TeacherLessonFiles {...props} />} />
             <Route path="/tutes/:id/class-progress" element={<TeacherTuteProgress key={location.pathname} topics={data.topics} />} />
@@ -499,9 +523,11 @@ function Shell({ data, signOut, connectionError, refresh, savePreferences, prefe
           <Route path="/profile" element={<Profile {...props} preferences={<AppearanceControls save={savePreferences} captions />} />} />
           <Route path="/help" element={<PublicInformation help inside />} />
           <Route path="/privacy" element={<PublicInformation inside />} />
-          <Route path="/login" element={<Navigate to="/" replace />} />
-          <Route path="*" element={<><Empty title={t("මෙම පිටුව ලබා ගත නොහැක", "This page is unavailable")} /><Link to="/" className="back-link text-link"><Icon name="back" size={18} />{t(" මුල් පිටුවට යන්න", " Go to home")}</Link></>} />
-        </Routes>
+          <Route path="/login" element={<Navigate to="/dashboard" replace />} />
+          <Route path="/register" element={<Navigate to="/dashboard" replace />} />
+          <Route path="/demo-login" element={<Navigate to="/dashboard" replace />} />
+          <Route path="*" element={<><Empty title={t("මෙම පිටුව ලබා ගත නොහැක", "This page is unavailable")} /><Link to="/dashboard" className="back-link text-link"><Icon name="back" size={18} />{t(" මගේ වැඩබිමට යන්න", " Go to my dashboard")}</Link></>} />
+        </Routes>}
         </Suspense>
       </main>
       <SiteFooter />

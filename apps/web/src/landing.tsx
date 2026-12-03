@@ -4,7 +4,8 @@ import { MathBackdrop } from './backdrop'
 import { useLanguage } from './language'
 import { APP_NAME, Brand, Icon, SiteFooter, type IconName } from './ui'
 import { TEACHER_PHONE_DISPLAY, TEACHER_PHONE_INTL, whatsappLink } from './contact'
-import { ParentPhone, StudentPhone } from './phone-demo'
+import { ParentPhone, PhoneFrame, StudentPhone } from './phone-demo'
+import { APK_URL, PLAY_STORE_URL } from './app-links'
 import './landing.css'
 
 const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -155,7 +156,7 @@ function Words({ text, start = 0, className = '' }: { text: string; start?: numb
   return <span className={`words ${className}`}>{text.split(' ').map((word, i) => <Fragment key={i}>{i > 0 && ' '}<span className="word" style={{ '--w': start + i } as CSSProperties}>{word}</span></Fragment>)}</span>
 }
 
-export function LandingPage({ appearance }: { appearance: ReactNode }) {
+export function LandingPage({ appearance, signedInAs }: { appearance: ReactNode; signedInAs?: string }) {
   const { t } = useLanguage()
   const root = useRef<HTMLDivElement>(null)
   const [menu, setMenu] = useState(false)
@@ -171,7 +172,7 @@ export function LandingPage({ appearance }: { appearance: ReactNode }) {
   const whatsapp = whatsappLink(t('ආයුබෝවන් සර්, mathsfirst.lk ගණිත පන්ති ගැන විස්තර දැනගන්න කැමතියි.', 'Hello Sir, I would like to know more about the mathsfirst.lk maths classes.'))
   const nav: [string, string][] = [
     ['#modules', t('පද්ධතිය', 'Modules')], ['#students', t('සිසුන්ට', 'Students')], ['#parents', t('දෙමාපියන්ට', 'Parents')],
-    ['#how', t('භාවිතය', 'How it works')], ['#classes', t('පන්ති', 'Classes')], ['#contact', t('සම්බන්ධ වන්න', 'Contact')],
+    ['#pricing', t('මිල', 'Pricing')], ['#app', t('ඇප්', 'App')], ['#contact', t('සම්බන්ධ වන්න', 'Contact')],
   ]
 
   const modules: [IconName, string, string][] = [
@@ -209,8 +210,6 @@ export function LandingPage({ appearance }: { appearance: ReactNode }) {
     ['spark', t('ප්‍රශ්න අසන්න', 'Ask the maths tutor'), t('ගැටලුවක් ආවොත් සිංහලෙන්, ඉංග්‍රීසියෙන් හෝ සිංග්ලිෂ් වලින් අහන්න.', 'Stuck? Ask in Sinhala, English or Singlish and get steps.')],
     ['pulse', t('ප්‍රගතිය බලන්න', 'Track your progress'), t('දුර්වල තැන් නැවත පුහුණු වන්න — දෙමාපියන්ද ඔබේ ප්‍රගතිය දකියි.', 'Revisit weak topics — your parents see your progress too.')],
   ]
-  const topics = [t('භාග', 'Fractions'), t('දශම', 'Decimals'), t('වීජ ගණිතය', 'Algebra'), t('ජ්‍යාමිතිය', 'Geometry'), t('ප්‍රතිශත', 'Percentages'),
-    t('සමීකරණ', 'Equations'), t('පයිතගරස්', 'Pythagoras'), t('ත්‍රිකෝණමිතිය', 'Trigonometry'), t('සම්භාවිතාව', 'Probability'), t('ලඝුගණක', 'Logarithms'), t('කුලක', 'Sets'), t('ප්‍රස්තාර', 'Graphs')]
 
   return <><MathBackdrop /><div className="landing" ref={root}>
     <div className="scroll-progress" aria-hidden="true" />
@@ -222,8 +221,10 @@ export function LandingPage({ appearance }: { appearance: ReactNode }) {
       </nav>
       <div className="landing-actions">
         {appearance}
-        <Link to="/login" className="button outline nav-login"><Icon name="login" size={18} />{t('පිවිසෙන්න', 'Log in')}</Link>
-        <Link to="/register" className="button gold nav-signup"><Icon name="personAdd" size={18} />{t('ලියාපදිංචි වන්න', 'Sign up')}</Link>
+        {signedInAs
+          ? <Link to="/dashboard" className="button gold nav-signup nav-dashboard"><Icon name="home" size={18} />{t('මගේ වැඩබිම', 'My dashboard')}</Link>
+          : <><Link to="/login" className="button outline nav-login"><Icon name="login" size={18} />{t('පිවිසෙන්න', 'Log in')}</Link>
+            <Link to="/register" className="button gold nav-signup"><Icon name="personAdd" size={18} />{t('ලියාපදිංචි වන්න', 'Sign up')}</Link></>}
         <button type="button" className="button outline icon-button landing-menu" aria-expanded={menu} aria-label={t('මෙනුව', 'Menu')} onClick={() => setMenu(!menu)}>
           <Icon name={menu ? 'close' : 'menu'} />
         </button>
@@ -243,7 +244,9 @@ export function LandingPage({ appearance }: { appearance: ReactNode }) {
             <Link to="/register" className="button gold" data-magnetic><Icon name="school" size={19} />{t('සිසුවෙකු ලෙස ලියාපදිංචි වන්න', 'Sign up as a student')}</Link>
             <Link to="/register?as=parent" className="button outline" data-magnetic><Icon name="people" size={19} />{t('දෙමාපියෙකු ලෙස ලියාපදිංචි වන්න', 'Sign up as a parent')}</Link>
           </div>
-          <p className="hero-login">{t('දැනටමත් ගිණුමක් තිබේද?', 'Already have an account?')} <Link to="/login">{t('පිවිසෙන්න', 'Log in')} <Icon name="right" size={14} /></Link></p>
+          <p className="hero-login">{signedInAs
+            ? <>{t(`${signedInAs} ලෙස පිවිසී ඇත.`, `Signed in as ${signedInAs}.`)} <Link to="/dashboard">{t('මගේ වැඩබිමට යන්න', 'Go to my dashboard')} <Icon name="right" size={14} /></Link></>
+            : <>{t('දැනටමත් ගිණුමක් තිබේද?', 'Already have an account?')} <Link to="/login">{t('පිවිසෙන්න', 'Log in')} <Icon name="right" size={14} /></Link></>}</p>
           <ul className="hero-stats">
             <li><strong>6–11</strong><span>{t('ශ්‍රේණි', 'Grades')}</span></li>
             <li><CountUp to={600} /><span>{t('ක්‍රීඩා මට්ටම්', 'Game levels')}</span></li>
@@ -265,12 +268,6 @@ export function LandingPage({ appearance }: { appearance: ReactNode }) {
           </div>
         </div>
         <a href="#modules" className="scroll-cue" aria-label={t('පහළට යන්න', 'Scroll down')}><span /><Icon name="down" size={16} /></a>
-      </section>
-
-      {/* ---------------------------------------------------------------- topic marquee */}
-      <section className="marquee" aria-hidden="true" data-depth>
-        <div className="marquee-row">{[...topics, ...topics].map((topic, i) => <span key={i}>{topic}<i>✦</i></span>)}</div>
-        <div className="marquee-row reverse">{[...topics.slice().reverse(), ...topics.slice().reverse()].map((topic, i) => <span key={i}>{topic}<i>∑</i></span>)}</div>
       </section>
 
       {/* ---------------------------------------------------------------- modules */}
@@ -367,6 +364,9 @@ export function LandingPage({ appearance }: { appearance: ReactNode }) {
         </div>
       </section>
 
+      <Pricing />
+      <AppDownload />
+
       {/* ---------------------------------------------------------------- contact */}
       <section className="landing-section" id="contact" data-depth>
         <SectionHead icon="call" eyebrow={t('සම්බන්ධ වන්න', 'Contact')} title={t('ප්‍රශ්නයක් තිබේද? අපිට කතා කරන්න', 'Questions? Talk to us')}
@@ -408,4 +408,175 @@ export function LandingPage({ appearance }: { appearance: ReactNode }) {
       <Icon name="whatsapp" size={30} />
     </a>
   </div></>
+}
+
+/** Rupee amount that rolls smoothly to a new value (used when switching monthly/annual billing). */
+function RollingNumber({ value }: { value: number }) {
+  const [shown, setShown] = useState(value)
+  const from = useRef(value)
+  useEffect(() => {
+    if (reducedMotion()) { setShown(value); from.current = value; return }
+    const start = performance.now(), begin = from.current
+    let raf = 0
+    const step = (now: number) => {
+      const k = Math.min(1, (now - start) / 650)
+      const next = Math.round(begin + (value - begin) * (1 - Math.pow(1 - k, 3)))
+      setShown(next); from.current = next
+      if (k < 1) raf = requestAnimationFrame(step)
+    }
+    raf = requestAnimationFrame(step)
+    // Browsers pause animation frames in hidden tabs; make sure the right price always lands.
+    const settle = window.setTimeout(() => { cancelAnimationFrame(raf); setShown(value); from.current = value }, 800)
+    return () => { cancelAnimationFrame(raf); window.clearTimeout(settle) }
+  }, [value])
+  return <>{shown.toLocaleString('en')}</>
+}
+
+type Billing = 'monthly' | 'annual'
+const rupees = (value: number) => `Rs. ${value.toLocaleString('en')}`
+
+/** Subscription plans: Grade 6–8 and Grade 9–11, monthly or annual, each with a 14-day free trial. */
+function Pricing() {
+  const { t } = useLanguage()
+  const [billing, setBilling] = useState<Billing>('monthly')
+  const plans = [
+    { id: 'junior', grades: '6–8', name: t('කනිෂ්ඨ', 'Junior'), icon: 'school' as IconName, monthly: 799, annual: 7998, featured: false,
+      tagline: t('6, 7 සහ 8 ශ්‍රේණි සඳහා ශක්තිමත් පදනමක්.', 'Strong foundations for Grades 6, 7 and 8.'),
+      perks: [t('6–8 ශ්‍රේණි විෂය නිර්දේශය, සිංහල සහ ඉංග්‍රීසි', 'Grade 6–8 syllabus, Sinhala and English'), t('ඔබේ ශ්‍රේණියට ක්‍රීඩා මට්ටම් 100', '100 Game Mode levels for your grade'),
+        t('පුහුණුව සහ ක්ෂණික ලකුණු', 'Practice with instant marking'), t('ඕනෑම වේලාවක ගණිත සහායක', 'Maths tutor, any time'), t('දෙමාපිය ගිණුම සහ වාර්තා', 'Parent account and reports')] },
+    { id: 'senior', grades: '9–11', name: t('ජ්‍යෙෂ්ඨ', 'Senior'), icon: 'trophy' as IconName, monthly: 999, annual: 9998, featured: true,
+      tagline: t('9, 10 සහ 11 ශ්‍රේණි — සා/පෙළ දක්වා.', 'Grades 9, 10 and 11 — all the way to O/L.'),
+      perks: [t('9–11 ශ්‍රේණි විෂය නිර්දේශය, සිංහල සහ ඉංග්‍රීසි', 'Grade 9–11 syllabus, Sinhala and English'), t('ඔබේ ශ්‍රේණියට ක්‍රීඩා මට්ටම් 100', '100 Game Mode levels for your grade'),
+        t('සා/පෙළ ඉලක්ක කළ පුහුණුව', 'Practice that builds towards O/L'), t('ඕනෑම වේලාවක ගණිත සහායක', 'Maths tutor, any time'), t('දෙමාපිය ගිණුම සහ වාර්තා', 'Parent account and reports')] },
+  ]
+  const services: [IconName, string, string][] = [
+    ['book', t('සම්පූර්ණ පාඩම්', 'Every lesson'), t('පෙළපොතට අනුව පාඩම්, වැඩ කළ උදාහරණ සහ සාරාංශ.', 'Textbook-based lessons, worked examples and summaries.')],
+    ['calculator', t('පුහුණු ප්‍රශ්න', 'Practice questions'), t('එක් එක් පාඩමට ප්‍රශ්න, ක්ෂණික ලකුණු සහ පැහැදිලි කිරීම්.', 'Questions for every lesson with instant marks and explanations.')],
+    ['game', t('ක්‍රීඩා ප්‍රකාරය', 'Game Mode'), t('මිනිත්තු 10ක ප්‍රශ්නාවලි, XP, කාසි සහ පාඩම් ක්‍රීඩා.', '10-minute quizzes, XP, coins and lesson games.')],
+    ['spark', t('ගණිත සහායක', 'Maths tutor'), t('සිංහල, ඉංග්‍රීසි හෝ සිංග්ලිෂ් වලින් පියවරෙන් පියවර උදව්.', 'Step-by-step help in Sinhala, English or Singlish.')],
+    ['file', t('ටියුට් සහ පැවරුම්', 'Tutes & assignments'), t('ගුරුවරයාගේ ටියුට් බාගෙන පිළිතුරු උඩුගත කරන්න.', 'Download the teacher’s tutes and upload your answers.')],
+    ['chart', t('ප්‍රගති වාර්තා', 'Progress reports'), t('දුර්වල මාතෘකා සහ ලකුණු — සිසුන්ට සහ දෙමාපියන්ට.', 'Weak topics and scores — for students and parents.')],
+    ['messages', t('ගුරු පණිවිඩ', 'Teacher messages'), t('ප්‍රශ්න සහ නිවේදන කෙලින්ම ගුරුවරයාගෙන්.', 'Questions and notices straight from the teacher.')],
+    ['phone', t('ජංගම ඇප් එක', 'Mobile app'), t('එකම ගිණුමෙන් දුරකථනයෙන් සහ පරිගණකයෙන්.', 'The same account on phone and computer.')],
+  ]
+  return <section className="landing-section pricing" id="pricing" data-depth>
+    <SectionHead icon="gift" eyebrow={t('දායකත්ව සැලසුම්', 'Subscription plans')} title={t('ඔබේ ශ්‍රේණියට ගැළපෙන සැලසුම', 'A plan for every grade')}
+      text={t('දින 14ක් නොමිලේ උත්සාහ කරන්න. පසුව මාසිකව හෝ වාර්ෂිකව — වාර්ෂිකව ගෙවා තවත් ඉතිරි කරගන්න.', 'Try everything free for 14 days. Then pay monthly or yearly — and save more with yearly.')} />
+    <div className="billing-switch" role="radiogroup" aria-label={t('ගෙවීමේ කාලය', 'Billing period')} data-reveal data-billing={billing}>
+      <span className="billing-thumb" aria-hidden="true" />
+      {(['monthly', 'annual'] as Billing[]).map(option => <button key={option} type="button" role="radio" aria-checked={billing === option} onClick={() => setBilling(option)}>
+        {option === 'monthly' ? t('මාසික', 'Monthly') : <>{t('වාර්ෂික', 'Annual')} <em>{t('17% ඉතිරියි', 'Save 17%')}</em></>}
+      </button>)}
+    </div>
+    <div className="plan-grid">{plans.map((plan, index) => {
+      const price = billing === 'monthly' ? plan.monthly : plan.annual
+      const saving = plan.monthly * 12 - plan.annual
+      return <TiltCard key={plan.id} index={index} delay={index * 120} className={`plan-card ${plan.featured ? 'featured' : ''}`}>
+        <span className="plan-glyph" aria-hidden="true">{plan.grades}</span>
+        <span className="trial-ribbon"><Icon name="gift" size={14} filled />{t('දින 14 නොමිලේ', '14 days free')}</span>
+        <div className="plan-head">
+          <span className="plan-icon"><Icon name={plan.icon} size={26} filled /></span>
+          <div><small>{t(`${plan.grades} ශ්‍රේණි`, `Grade ${plan.grades}`)}</small><h3>{plan.name}</h3></div>
+          {plan.featured && <span className="plan-badge"><Icon name="star" size={13} filled />{t('සා/පෙළ සූදානම', 'O/L ready')}</span>}
+        </div>
+        <p className="plan-tagline">{plan.tagline}</p>
+        <div className="plan-price">
+          <span className="currency">Rs.</span><strong><RollingNumber value={price} /></strong>
+          <span className="per">/ {billing === 'monthly' ? t('මසකට', 'month') : t('වසරකට', 'year')}</span>
+        </div>
+        <p className="plan-note">{billing === 'annual'
+          ? <><Icon name="tick" size={14} />{t(`මසකට ${rupees(Math.round(plan.annual / 12))} පමණ · ${rupees(saving)} ඉතිරියි`, `About ${rupees(Math.round(plan.annual / 12))} a month · save ${rupees(saving)}`)}</>
+          : <><Icon name="gift" size={14} />{t(`වාර්ෂිකව ගෙවා ${rupees(saving)} ඉතිරි කරගන්න`, `Switch to yearly and save ${rupees(saving)}`)}</>}</p>
+        <ul className="plan-perks">{plan.perks.map(perk => <li key={perk}><Icon name="tick" size={15} />{perk}</li>)}</ul>
+        <Link to="/register" className={`button ${plan.featured ? 'gold' : 'primary'} full`}><Icon name="rocket" size={18} />{t('දින 14ක නොමිලේ අත්හදා බැලීම අරඹන්න', 'Start 14-day free trial')}</Link>
+      </TiltCard>
+    })}</div>
+    <div className="services" data-reveal>
+      <h3><Icon name="layers" size={18} filled />{t('සෑම සැලසුමකම ඇතුළත් සේවා', 'Included in every plan')}</h3>
+      <ul>{services.map(([icon, title, text], index) => <li key={title} style={{ '--k': index } as CSSProperties}>
+        <span><Icon name={icon} size={20} filled /></span><div><strong>{title}</strong><p>{text}</p></div>
+      </li>)}</ul>
+      <p className="pricing-foot">{t('මිල ගණන් ශ්‍රී ලංකා රුපියල්වලින්. ගෙවීම් ගැන ප්‍රශ්න ඇත්නම් WhatsApp කරන්න.', 'Prices in Sri Lankan rupees. Questions about payment? Message us on WhatsApp.')}</p>
+    </div>
+  </section>
+}
+
+/** The phone in the app section: an install screen that downloads, installs and opens the app, on a loop. */
+function InstallPhone() {
+  const { t } = useLanguage()
+  const [progress, setProgress] = useState(reducedMotion() ? 100 : 0)
+  useEffect(() => {
+    if (reducedMotion()) return
+    let value = 0
+    const id = window.setInterval(() => { value = value >= 160 ? 0 : value + 2; setProgress(Math.min(100, value)) }, 60)
+    return () => window.clearInterval(id)
+  }, [])
+  const done = progress >= 100
+  return <PhoneFrame tilt="left" label={t('mathsfirst.lk ජංගම ඇප් එක ස්ථාපනය කිරීම', 'Installing the mathsfirst.lk mobile app')}>
+    <div className="install-screen">
+      <div className={`install-icon ${done ? 'ready' : ''}`} aria-hidden="true">
+        <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" /><circle className="ring" cx="50" cy="50" r="46" style={{ strokeDashoffset: 289 - 289 * progress / 100 }} /></svg>
+        <span>∑</span>
+      </div>
+      <strong className="install-name">mathsfirst.lk</strong>
+      <span className="install-dev">Sarath C. Pathirana</span>
+      <div className="install-tags"><span>{t('අධ්‍යාපනය', 'Education')}</span><span>{t('6–11 ශ්‍රේණි', 'Grades 6–11')}</span><span>{t('සිං / ඉං', 'Sin / Eng')}</span></div>
+      <div className={`install-button ${done ? 'ready' : ''}`}>
+        <i style={{ width: `${progress}%` }} />
+        <span>{done ? t('විවෘත කරන්න', 'Open') : t(`ස්ථාපනය වෙමින්… ${progress}%`, `Installing… ${progress}%`)}</span>
+      </div>
+      <div className="install-shots" aria-hidden="true">
+        <div className="shot s1"><Icon name="game" size={20} filled /><b>{t('ක්‍රීඩා', 'Game')}</b><i /><i /></div>
+        <div className="shot s2"><Icon name="spark" size={20} filled /><b>{t('සහායක', 'Tutor')}</b><i /><i /></div>
+        <div className="shot s3"><Icon name="chart" size={20} filled /><b>{t('වාර්තා', 'Reports')}</b><i /><i /></div>
+      </div>
+      <ul className="install-points">
+        <li><Icon name="bell" size={15} filled />{t('ප්‍රශ්නාවලි සහ පණිවිඩ දැනුම්දීම්', 'Quiz and message alerts')}</li>
+        <li><Icon name="shield" size={15} filled />{t('ඔබේ ගිණුමෙන්ම පිවිසෙන්න', 'Log in with your own account')}</li>
+      </ul>
+    </div>
+  </PhoneFrame>
+}
+
+/** Download the Android app: Google Play (when the store link is set) or the APK file straight from the site. */
+function AppDownload() {
+  const { t } = useLanguage()
+  const steps: [IconName, string, string][] = [
+    ['download', t('බාගන්න', 'Download'), t('Google Play වෙතින් හෝ APK ගොනුව කෙලින්ම.', 'From Google Play, or the APK file directly.')],
+    ['android', t('ස්ථාපනය කරන්න', 'Install'), t('APK සඳහා Android ඉල්ලන විට මෙම මූලාශ්‍රයට අවසර දෙන්න.', 'For the APK, allow this source when Android asks.')],
+    ['login', t('පිවිසෙන්න', 'Log in'), t('ඔබේ mathsfirst.lk ඊමේල් සහ මුරපදයෙන්.', 'With your mathsfirst.lk email and password.')],
+  ]
+  return <section className="landing-section app-section" id="app" data-depth>
+    <div className="app-panel" data-reveal>
+      <span className="app-orb o1" aria-hidden="true" /><span className="app-orb o2" aria-hidden="true" />
+      <span className="app-glyph a1" aria-hidden="true">π</span><span className="app-glyph a2" aria-hidden="true">√x</span><span className="app-glyph a3" aria-hidden="true">∞</span>
+      <div className="app-copy">
+        <span className="eyebrow app-eyebrow"><Icon name="phone" size={15} filled />{t('mathsfirst.lk ජංගම ඇප් එක', 'The mathsfirst.lk mobile app')}</span>
+        <h2>{t('ගණිතය, ', 'Maths in ')}<span className="app-gold">{t('ඔබේ සාක්කුවේ.', 'your pocket.')}</span></h2>
+        <p>{t('පාඩම්, ක්‍රීඩා ප්‍රකාරය, ගණිත සහායකයා සහ දෙමාපිය වාර්තා — ඔබේ Android දුරකථනයෙන් ඕනෑම තැනක. වෙබ් අඩවියේ ගිණුමම භාවිත කරන්න.',
+          'Lessons, Game Mode, the maths tutor and parent reports — anywhere, on your Android phone. Use the same account as the website.')}</p>
+        <div className="store-buttons">
+          {PLAY_STORE_URL
+            ? <a className="store-badge play" href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" data-magnetic>
+              <Icon name="playStore" size={30} /><span><small>{t('ලබා ගන්න', 'GET IT ON')}</small><strong>Google Play</strong></span></a>
+            : <span className="store-badge play soon" aria-disabled="true">
+              <Icon name="playStore" size={30} /><span><small>{t('ඉක්මනින්', 'COMING SOON')}</small><strong>Google Play</strong></span></span>}
+          <a className="store-badge apk" href={APK_URL} download data-magnetic>
+            <Icon name="android" size={30} /><span><small>{t('කෙලින්ම බාගන්න', 'DOWNLOAD THE')}</small><strong>{t('APK ගොනුව', 'APK file')}</strong></span>
+            <Icon name="download" size={18} /></a>
+        </div>
+        <ol className="app-steps">{steps.map(([icon, title, text], index) => <li key={title} style={{ '--k': index } as CSSProperties}>
+          <span className="app-step-num">{index + 1}</span>
+          <div><strong><Icon name={icon} size={16} filled />{title}</strong><p>{text}</p></div>
+        </li>)}</ol>
+      </div>
+      <div className="app-visual">
+        <div className="app-halo" aria-hidden="true" />
+        <span className="dl-chip c1" aria-hidden="true"><Icon name="bell" size={14} filled />{t('නව ප්‍රශ්නාවලිය සූදානම්', 'New quiz ready')}</span>
+        <span className="dl-chip c2" aria-hidden="true"><Icon name="trophy" size={14} filled />+70 XP</span>
+        <span className="dl-chip c3" aria-hidden="true"><Icon name="android" size={14} />Android</span>
+        <InstallPhone />
+      </div>
+    </div>
+  </section>
 }

@@ -270,9 +270,12 @@ h1, h2, h3 { letter-spacing: -.022em; }
 :root .brand .wordmark { display: inline-flex; align-items: baseline; font-size: 17px; font-weight: 800; letter-spacing: -.03em; line-height: 1.1; }
 :root .wordmark-gold { color: var(--gold); }
 :root .wordmark-tld { opacity: .7; font-weight: 700; }
-:root .brand div > span { margin-top: 3px; font-size: 7.5px; letter-spacing: .2em; color: #c6d2f3; }
+:root .brand div > span { margin-top: 3px; font-size: 7.5px; letter-spacing: .2em; color: #c6d2f3; white-space: nowrap; }
 .login-visual .wordmark, .sidebar .wordmark { color: #fff; }
 :root .main-content .brand .wordmark, :root .loading-screen .wordmark { color: var(--ink); }
+/* On light glass (home page bar, mobile top bar) the pale caption disappeared: use deep gold there, bright gold in dark mode. */
+:root :is(.landing-brand, .main-content, .loading-screen) .brand div > span { color: var(--gold-deep); font-weight: 800; }
+:root[data-theme="dark"] :is(.landing-brand, .main-content, .loading-screen) .brand div > span { color: var(--gold); }
 
 /* ------------------------------------------------------------------ language and theme switches */
 .quick-settings { display: inline-flex; align-items: center; gap: 10px; }

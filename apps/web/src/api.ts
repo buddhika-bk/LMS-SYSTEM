@@ -51,6 +51,13 @@ export type Workspace = {
   guardianLinks: { guardianId: number; guardianName: string; studentId: number; studentName: string; verifiedAt: string; consentedAt: string }[]
   notifications: { id: number; title: string; message: string; path: string; createdAt: string; readAt: string | null }[]
   features?: { game: boolean }
+  subscription?: SubscriptionBrief | null
+  childSubscriptions?: SubscriptionBrief[]
+}
+/** A student's subscription at a glance (workspace payload; see subscription-lock.tsx). */
+export type SubscriptionBrief = {
+  studentId: number; name: string; plan: 'junior' | 'senior'; status: 'trial' | 'active' | 'expiring' | 'expired'
+  expiresAt: string; daysLeft: number; locked: boolean; pending: boolean
 }
 export type TutorResult = {
   answer: string
@@ -103,6 +110,10 @@ export async function api<T>(path: string, method = 'GET', body?: object, extraH
     csrfToken = ''
     window.dispatchEvent(new CustomEvent('session-expired'))
     throw new ApiError(401, english ? 'Your session has ended. Please sign in again.' : 'ඔබේ පිවිසුම් කාලය අවසන්. කරුණාකර නැවත පිවිසෙන්න.')
+  }
+  if (response.status === 402 && result?.code === 'subscription_expired') {
+    // The student's subscription ran out mid-session: the app reloads the workspace and shows the lock screen.
+    window.dispatchEvent(new CustomEvent('subscription-expired'))
   }
   if (!response.ok) {
     const fields = result?.errors as Record<string, string[]> | undefined

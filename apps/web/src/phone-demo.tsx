@@ -7,7 +7,7 @@ import { Icon, type IconName } from './ui'
  * miniature of the real mobile app. Tabs work, the quiz can be answered, the tutor chat replies, and the parent
  * view switches between children. Until a visitor taps, the demo plays through its tabs on its own.
  */
-function PhoneFrame({ children, tilt = 'left', label }: { children: ReactNode; tilt?: 'left' | 'right'; label: string }) {
+export function PhoneFrame({ children, tilt = 'left', label }: { children: ReactNode; tilt?: 'left' | 'right'; label: string }) {
   const [time, setTime] = useState(() => new Date())
   useEffect(() => { const id = window.setInterval(() => setTime(new Date()), 30000); return () => window.clearInterval(id) }, [])
   return <div className={`phone tilt-${tilt}`} role="group" aria-label={label}>

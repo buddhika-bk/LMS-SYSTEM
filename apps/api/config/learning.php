@@ -13,6 +13,10 @@ return [
     'gemini_models' => env('GEMINI_MODELS', 'gemini-3.8-flash,gemini-3.5-flash,gemini-3.1-flash-lite'),
     'gemini_model_seconds' => (int) env('GEMINI_MODEL_SECONDS', 45),
     'gemini_thinking' => env('GEMINI_THINKING', 'low'),
+    // Deeper reasoning for questions with numbers to calculate or solve, so the working is checked.
+    'gemini_thinking_solve' => env('GEMINI_THINKING_SOLVE', 'high'),
+    // Translating an answer needs no reasoning, so it uses the lightest level for speed.
+    'gemini_thinking_translate' => env('GEMINI_THINKING_TRANSLATE', 'minimal'),
     'gemini_total_seconds' => (int) env('GEMINI_TOTAL_SECONDS', 120),
     'anthropic_key' => env('ANTHROPIC_API_KEY'),
     'tutor_model' => env('TUTOR_MODEL', 'claude-opus-5-5'),
@@ -20,6 +24,16 @@ return [
     // Public sign-up from the home page (student + parent together). Families join this institution (default: the first).
     'registration_enabled' => (bool) env('REGISTRATION_ENABLED', true),
     'registration_institution' => env('REGISTRATION_INSTITUTION_ID'),
+    // Bank account shown on the subscription checkout page (app/Domain/Subscriptions.php). Until the account number is
+    // set, families are asked to contact the teacher on WhatsApp for the details.
+    // Lock learning for students whose subscription has expired (app/Http/Middleware/EnsureActiveSubscription.php).
+    'subscription_lock' => (bool) env('SUBSCRIPTION_LOCK', true),
+    'bank_transfer' => [
+        'bank_name' => env('BANK_NAME'),
+        'branch' => env('BANK_BRANCH'),
+        'account_name' => env('BANK_ACCOUNT_NAME'),
+        'account_number' => env('BANK_ACCOUNT_NUMBER'),
+    ],
     // Game Mode add-on (docs/game-module-architecture.md). Off by default for gradual rollout.
     'game_enabled' => (bool) env('GAME_ENABLED', false),
     // Levels can be published only after a second teacher or an administrator approves the curriculum mapping.

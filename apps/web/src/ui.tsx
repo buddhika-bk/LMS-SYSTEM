@@ -5,6 +5,7 @@ import {
   sunny, sunnyOutline, moon, moonOutline, language, languageOutline, globe, globeOutline,
   logoWhatsapp, call, callOutline, mail, mailOutline, videocam, videocamOutline, location, locationOutline, shieldCheckmark, shieldCheckmarkOutline,
   trophy, trophyOutline, rocket, rocketOutline, bulb, bulbOutline, layers, layersOutline, person, personOutline, personAdd, personAddOutline,
+  logoGooglePlaystore, logoAndroid, download, downloadOutline, phonePortrait, phonePortraitOutline, gift, giftOutline,
   logIn, logInOutline, arrowDown, arrowDownOutline, checkmark, checkmarkOutline, playCircle, playCircleOutline, easel, easelOutline, timer, timerOutline, pulse, pulseOutline,
 } from 'ionicons/icons'
 
@@ -57,6 +58,8 @@ const icons = {
   play: [playCircleOutline, playCircle], easel: [easelOutline, easel], timer: [timerOutline, timer], pulse: [pulseOutline, pulse],
   sun: [sunnyOutline, sunny], moon: [moonOutline, moon], language: [languageOutline, language], globe: [globeOutline, globe],
   grid: [gridOutline, grid],
+  playStore: [logoGooglePlaystore, logoGooglePlaystore], android: [logoAndroid, logoAndroid], download: [downloadOutline, download],
+  phone: [phonePortraitOutline, phonePortrait], gift: [giftOutline, gift],
 } satisfies Record<string, [string, string]>
 export type IconName = keyof typeof icons
 

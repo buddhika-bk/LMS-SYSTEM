@@ -104,6 +104,16 @@ final class MathGlossary
         [['real numbers', 'irrational', 'surd'], ['තාත්වික සංඛ්‍යා', 'අපරිමේය'], ['thathwika sankya', 'aparimeya']],
     ];
 
+    /**
+     * The glossary as prompt lines, "English = Sinhala-medium term (Singlish spelling)", so the tutor writes the
+     * exact terms of the Sinhala-medium textbooks and the spellings students use.
+     */
+    public static function promptLines(bool $singlish): string
+    {
+        return collect(self::TERMS)->map(fn ($term) => sprintf('%s = %s%s', $term[0][0], $term[1][0],
+            $singlish && isset($term[2][0]) ? ' ('.$term[2][0].')' : ''))->implode("\n");
+    }
+
     /** English search terms implied by a question written in Sinhala, Singlish or English. */
     public static function englishTerms(string $question): array
     {
