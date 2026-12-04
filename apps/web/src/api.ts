@@ -104,6 +104,54 @@ export async function api<T>(path: string, method = 'GET', body?: object, extraH
     throw new ApiError(0, english ? 'The connection was lost. Try again.' : 'සම්බන්ධතාවය අහිමි වුණා. නැවත උත්සාහ කරන්න.')
   }
   const result = await response.json().catch(() => null)
+  if (!response.ok) failure(response, result, path, english)
+  if (result?.csrfToken) csrfToken = result.csrfToken
+  if (path === '/auth/logout') csrfToken = ''
+  return result as T
+}
+
+/**
+ * POST to an endpoint that answers with server-sent events (the math tutor's streamed answers): onEvent is called
+ * for each event as it arrives, and the promise resolves when the stream ends. Errors before the stream starts
+ * (validation, sign-in, subscription) are thrown as ApiError, like api().
+ */
+export async function apiStream(path: string, body: object | FormData, onEvent: (event: string, data: unknown) => void) {
+  const english = document.documentElement.lang === 'en'
+  if (!csrfToken) csrfToken = (await api<{ csrfToken: string }>('/auth/csrf')).csrfToken
+  let response: Response
+  try {
+    response = await fetch('/api/v1' + path, {
+      method: 'POST',
+      credentials: 'same-origin',
+      // FormData (files) sets its own multipart Content-Type.
+      headers: { Accept: 'application/json, text/event-stream', 'Accept-Language': english ? 'en' : 'si', 'X-CSRF-TOKEN': csrfToken,
+        ...(body instanceof FormData ? {} : { 'Content-Type': 'application/json' }) },
+      body: body instanceof FormData ? body : JSON.stringify(body),
+    })
+  } catch {
+    throw new ApiError(0, english ? 'The connection was lost. Try again.' : 'සම්බන්ධතාවය අහිමි වුණා. නැවත උත්සාහ කරන්න.')
+  }
+  if (!response.ok || !response.body) failure(response, await response.json().catch(() => null), path, english)
+  const reader = response.body!.getReader()
+  const decoder = new TextDecoder()
+  let buffer = ''
+  for (;;) {
+    const { done, value } = await reader.read()
+    buffer += decoder.decode(value, { stream: !done })
+    let end: number
+    while ((end = buffer.indexOf('\n\n')) >= 0) {
+      const block = buffer.slice(0, end)
+      buffer = buffer.slice(end + 2)
+      const event = /^event: (.*)$/m.exec(block)?.[1] ?? 'message'
+      const data = /^data: (.*)$/m.exec(block)?.[1]
+      if (data !== undefined) onEvent(event, JSON.parse(data))
+    }
+    if (done) return
+  }
+}
+
+/** Turn an error response into an ApiError (and tell the app when the session or subscription ended). */
+function failure(response: Response, result: { message?: string; code?: string; errors?: Record<string, string[]> } | null, path: string, english: boolean): never {
   if (response.status === 419) csrfToken = ''
   if (response.status === 401 && !path.startsWith('/auth/')) {
     // The sign-in session ended (idle timeout or signed out elsewhere): let the app return to the sign-in page.
@@ -115,14 +163,9 @@ export async function api<T>(path: string, method = 'GET', body?: object, extraH
     // The student's subscription ran out mid-session: the app reloads the workspace and shows the lock screen.
     window.dispatchEvent(new CustomEvent('subscription-expired'))
   }
-  if (!response.ok) {
-    const fields = result?.errors as Record<string, string[]> | undefined
-    const message = response.status >= 500
-      ? (english ? 'The service is unavailable. Try again.' : 'සේවාවට සම්බන්ධ වීමට නොහැකි වුණා. නැවත උත්සාහ කරන්න.')
-      : (fields && Object.values(fields)[0]?.[0]) || result?.message || (english ? 'Could not complete this action.' : 'මෙම ක්‍රියාව සම්පූර්ණ කිරීමට නොහැකි වුණා.')
-    throw new ApiError(response.status, message, fields ?? {})
-  }
-  if (result?.csrfToken) csrfToken = result.csrfToken
-  if (path === '/auth/logout') csrfToken = ''
-  return result as T
+  const fields = result?.errors
+  const message = response.status >= 500
+    ? (english ? 'The service is unavailable. Try again.' : 'සේවාවට සම්බන්ධ වීමට නොහැකි වුණා. නැවත උත්සාහ කරන්න.')
+    : (fields && Object.values(fields)[0]?.[0]) || result?.message || (english ? 'Could not complete this action.' : 'මෙම ක්‍රියාව සම්පූර්ණ කිරීමට නොහැකි වුණා.')
+  throw new ApiError(response.status, message, fields ?? {})
 }

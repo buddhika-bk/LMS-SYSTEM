@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ganitha Mithura LMS — System Architecture, Database and Security Report</title>
+<style>
+  @page { size: A4; margin: 16mm 15mm 18mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Arial, sans-serif; color: #1c2433; font-size: 10.5pt; line-height: 1.5; margin: 0; }
+  h1 { font-size: 24pt; margin: 0 0 6px; color: #12306b; }
+  h2 { font-size: 15pt; color: #12306b; border-bottom: 2px solid #d5def0; padding-bottom: 4px; margin: 22px 0 10px; break-after: avoid; }
+  h3 { font-size: 11.5pt; color: #24427f; margin: 14px 0 6px; break-after: avoid; }
+  p { margin: 0 0 8px; }
+  ul, ol { margin: 0 0 8px 18px; padding: 0; }
+  li { margin-bottom: 3px; }
+  code { font-family: Consolas, monospace; font-size: 9pt; background: #eef2f9; padding: 0 3px; border-radius: 3px; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 12px; font-size: 9.5pt; break-inside: auto; }
+  th, td { border: 1px solid #cfd8e8; padding: 5px 7px; text-align: left; vertical-align: top; }
+  th { background: #e8eef9; color: #12306b; }
+  tr { break-inside: avoid; }
+  .cover { height: 250mm; display: flex; flex-direction: column; justify-content: center; break-after: page; }
+  .cover .tag { color: #5a6b8c; font-size: 12pt; margin-bottom: 30px; }
+  .cover .meta { margin-top: 40px; font-size: 10pt; color: #5a6b8c; }
+  .cover .bar { width: 80px; height: 6px; background: #2f6fde; border-radius: 3px; margin-bottom: 20px; }
+  .toc li { margin-bottom: 4px; }
+  figure { margin: 8px 0 14px; break-inside: avoid; text-align: center; }
+  figcaption { font-size: 9pt; color: #5a6b8c; margin-top: 4px; }
+  svg { max-width: 100%; height: auto; }
+  .note { background: #f3f7ff; border-left: 4px solid #2f6fde; padding: 7px 10px; margin: 8px 0 12px; font-size: 9.5pt; }
+  .warn { background: #fff7ec; border-left: 4px solid #e08a1e; padding: 7px 10px; margin: 8px 0 12px; font-size: 9.5pt; }
+  .page-break { break-before: page; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+</style>
+</head>
+<body>
+
+<section class="cover">
+  <div class="bar"></div>
+  <h1>Ganitha Mithura LMS</h1>
+  <div class="tag">System Architecture, Database and Security Report</div>
+  <p>This report explains how the Ganitha Mithura Grade 6–11 mathematics learning platform is built. It covers:</p>
+  <ul>
+    <li>the parts of the system and how they connect;</li>
+    <li>how data is stored in the database;</li>
+    <li>how the web app talks to the backend;</li>
+    <li>the security controls that protect students, parents, teachers and the school.</li>
+  </ul>
+  <div class="meta">
+    Version 1.0 · December 2026<br>
+    Source: the <code>game-module</code> branch of the LMS SYSTEM repository<br>
+    Covers: React web app, Laravel API, MySQL / SQLite database, Redis, AI service, Gemini / Claude maths tutor
+  </div>
+</section>
+
+<h2>Contents</h2>
+<ol class="toc">
+  <li>System overview and technology stack</li>
+  <li>System architecture diagram</li>
+  <li>How a request travels through the system</li>
+  <li>Database: how it works</li>
+  <li>How the frontend, backend, database and AI connect</li>
+  <li>Security controls</li>
+  <li>Deployment checklist and recommendations</li>
+</ol>
+
+<h2>1. System overview and technology stack</h2>
+<p>Ganitha Mithura is a bilingual (Sinhala / English) learning platform. It has four workspaces:</p>
+<ul>
+  <li><b>Student:</b> lessons, practice, tutes, quizzes, Game Mode and the AI maths tutor.</li>
+  <li><b>Teacher:</b> classes, assignments, lesson files and reviewing student work.</li>
+  <li><b>Parent / guardian:</b> a linked child's progress and their subscription.</li>
+  <li><b>Administrator:</b> users, the institution, subscription payment approval and audit logs.</li>
+</ul>
+<p>The system follows a simple three-tier design: a single-page web app, a REST API and a relational database. Two kinds of support service sit beside them: an internal AI service, and outside AI models for the maths tutor.</p>
+
+<table>
+  <tr><th style="width:24%">Layer</th><th style="width:30%">Technology</th><th>Role</th></tr>
+  <tr><td>Frontend (web app)</td><td>React 19, TypeScript, Vite 6, React Router 7, Phaser 3</td><td>Screens for every role, Game Mode (Phaser) and the maths tutor chat. It builds to static files.</td></tr>
+  <tr><td>Web server / gateway</td><td>Nginx</td><td>Serves the built web app, forwards <code>/api/*</code> to PHP and adds the security headers.</td></tr>
+  <tr><td>Backend API</td><td>Laravel 12 on PHP 8.2+ (PHP-FPM)</td><td>Business logic, authentication, access control, file uploads and the AI tutor. It serves JSON over <code>/api/v1</code>.</td></tr>
+  <tr><td>Database</td><td>MySQL 8.4 in production (Docker); SQLite for local development</td><td>All platform data: users, classes, lessons, attempts, game progress, tutor chats and subscriptions.</td></tr>
+  <tr><td>Cache and queue</td><td>Redis 7 (Docker); the database cache / sync queue locally</td><td>Fast cache, AI circuit-breaker flags and the background job queue.</td></tr>
+  <tr><td>Background workers</td><td>Laravel queue worker and scheduler</td><td>Textbook extraction jobs and scheduled tasks such as subscription expiry.</td></tr>
+  <tr><td>Internal AI service</td><td>Python FastAPI</td><td>Textbook PDF extraction, answer marking, question drafting and handwriting checks. It is reachable only from inside the system.</td></tr>
+  <tr><td>External AI</td><td>Google Gemini (with Google Search grounding) or Anthropic Claude</td><td>Step-by-step maths tutor answers, reading uploaded photos and PDFs, and translation.</td></tr>
+  <tr><td>File storage</td><td>Private disk volume (S3 supported through Flysystem)</td><td>Textbooks, tutes, student work, profile photos and tutor attachments. None of it is public.</td></tr>
+</table>
+
+<h2 class="page-break">2. System architecture diagram</h2>
+<p>The diagram shows each component, the network it sits on and how the components talk to each other. In the Docker deployment there are three separate networks:</p>
+<ul>
+  <li><b>web</b>: the public-facing network.</li>
+  <li><b>data</b>: internal only, for the database and Redis.</li>
+  <li><b>ai</b>: internal only, for the AI service.</li>
+</ul>
+<p>Only Nginx is exposed to the browser.</p>
+
+<figure>
+<svg viewBox="0 0 760 560" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial" font-size="12">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b4a66"/></marker>
+  </defs>
+  <!-- users -->
+  <rect x="250" y="10" width="260" height="56" rx="10" fill="#fff" stroke="#3b4a66"/>
+  <text x="380" y="33" text-anchor="middle" font-weight="700">Users (web browser / phone)</text>
+  <text x="380" y="52" text-anchor="middle" fill="#5a6b8c" font-size="11">Student · Teacher · Parent · Admin</text>
+  <line x1="380" y1="66" x2="380" y2="104" stroke="#3b4a66" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="390" y="90" fill="#5a6b8c" font-size="11">HTTPS (TLS at proxy) · same origin</text>
+
+  <!-- web network -->
+  <rect x="20" y="108" width="720" height="150" rx="12" fill="#eef4ff" stroke="#7ea3e6" stroke-dasharray="5 4"/>
+  <text x="34" y="128" fill="#2f5fb3" font-weight="700" font-size="11">Network: web (public-facing)</text>
+  <rect x="60" y="140" width="260" height="98" rx="10" fill="#fff" stroke="#2f6fde"/>
+  <text x="190" y="163" text-anchor="middle" font-weight="700">Nginx (web container)</text>
+  <text x="190" y="182" text-anchor="middle" font-size="11">Serves the React build (static files)</text>
+  <text x="190" y="198" text-anchor="middle" font-size="11">Proxies /api/* and /up → PHP-FPM</text>
+  <text x="190" y="214" text-anchor="middle" font-size="11">CSP · X-Frame-Options · nosniff</text>
+  <text x="190" y="230" text-anchor="middle" font-size="11">Upload limit 24 MB</text>
+  <rect x="440" y="140" width="270" height="98" rx="10" fill="#fff" stroke="#2f6fde"/>
+  <text x="575" y="163" text-anchor="middle" font-weight="700">Laravel 12 API (PHP-FPM :9000)</text>
+  <text x="575" y="182" text-anchor="middle" font-size="11">REST JSON /api/v1 · sessions + CSRF</text>
+  <text x="575" y="198" text-anchor="middle" font-size="11">Roles · tenant scoping · rate limits</text>
+  <text x="575" y="214" text-anchor="middle" font-size="11">Maths tutor (SSE streaming)</text>
+  <text x="575" y="230" text-anchor="middle" font-size="11">Subscription lock · audit log</text>
+  <line x1="320" y1="189" x2="436" y2="189" stroke="#3b4a66" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="378" y="182" text-anchor="middle" fill="#5a6b8c" font-size="10.5">FastCGI</text>
+
+  <!-- data network -->
+  <rect x="20" y="290" width="440" height="160" rx="12" fill="#eefaf2" stroke="#5fb37f" stroke-dasharray="5 4"/>
+  <text x="34" y="310" fill="#2c8a52" font-weight="700" font-size="11">Network: data (internal — no internet)</text>
+  <rect x="40" y="322" width="190" height="56" rx="10" fill="#fff" stroke="#2c8a52"/>
+  <text x="135" y="345" text-anchor="middle" font-weight="700">MySQL 8.4</text>
+  <text x="135" y="363" text-anchor="middle" font-size="11">utf8mb4 · persistent volume</text>
+  <rect x="250" y="322" width="190" height="56" rx="10" fill="#fff" stroke="#2c8a52"/>
+  <text x="345" y="345" text-anchor="middle" font-weight="700">Redis 7</text>
+  <text x="345" y="363" text-anchor="middle" font-size="11">cache · queue · AOF on</text>
+  <rect x="40" y="388" width="190" height="50" rx="10" fill="#fff" stroke="#2c8a52"/>
+  <text x="135" y="408" text-anchor="middle" font-weight="700">Queue worker</text>
+  <text x="135" y="425" text-anchor="middle" font-size="11">textbook extraction jobs</text>
+  <rect x="250" y="388" width="190" height="50" rx="10" fill="#fff" stroke="#2c8a52"/>
+  <text x="345" y="408" text-anchor="middle" font-weight="700">Scheduler</text>
+  <text x="345" y="425" text-anchor="middle" font-size="11">timed tasks (expiry etc.)</text>
+
+  <!-- ai network -->
+  <rect x="480" y="290" width="260" height="160" rx="12" fill="#fbf1ff" stroke="#b07fd6" stroke-dasharray="5 4"/>
+  <text x="494" y="310" fill="#8240b5" font-weight="700" font-size="11">Network: ai (internal)</text>
+  <rect x="500" y="322" width="220" height="112" rx="10" fill="#fff" stroke="#8240b5"/>
+  <text x="610" y="345" text-anchor="middle" font-weight="700">AI service (Python FastAPI)</text>
+  <text x="610" y="364" text-anchor="middle" font-size="11">Bearer service token required</text>
+  <text x="610" y="380" text-anchor="middle" font-size="11">PDF extraction · marking</text>
+  <text x="610" y="396" text-anchor="middle" font-size="11">question drafts · handwriting</text>
+  <text x="610" y="412" text-anchor="middle" font-size="11">read-only FS · 512 MB limit</text>
+
+  <!-- links from API -->
+  <path d="M470,238 L300,286" stroke="#3b4a66" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <text x="200" y="272" fill="#5a6b8c" font-size="10.5">SQL (PDO) · Redis</text>
+  <line x1="610" y1="238" x2="610" y2="318" stroke="#3b4a66" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="618" y="280" fill="#5a6b8c" font-size="10.5">HTTP + token</text>
+
+  <!-- storage + external -->
+  <rect x="40" y="478" width="300" height="66" rx="10" fill="#fff" stroke="#3b4a66"/>
+  <text x="190" y="501" text-anchor="middle" font-weight="700">Private file storage</text>
+  <text x="190" y="519" text-anchor="middle" font-size="11">volume private-uploads (or S3)</text>
+  <text x="190" y="535" text-anchor="middle" font-size="11">read / written only by the API</text>
+  <rect x="420" y="478" width="320" height="66" rx="10" fill="#fff8ec" stroke="#e08a1e"/>
+  <text x="580" y="501" text-anchor="middle" font-weight="700">External AI (internet)</text>
+  <text x="580" y="519" text-anchor="middle" font-size="11">Google Gemini + Google Search grounding</text>
+  <text x="580" y="535" text-anchor="middle" font-size="11">or Anthropic Claude — key header only</text>
+  <path d="M705,238 C745,300 745,420 705,474" stroke="#e08a1e" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <text x="752" y="320" fill="#b06a10" font-size="10.5" transform="rotate(90 752 320)">HTTPS</text>
+</svg>
+<figcaption>Figure 1. Components, networks and connections (Docker Compose deployment)</figcaption>
+</figure>
+
+<h3>Component responsibilities</h3>
+<ul>
+  <li><b>Nginx</b> is the only entry point. It serves the compiled React app. Every path starting with <code>/api/</code> is passed to PHP-FPM, so the app and the API share one origin, which removes the need for CORS. Hidden files and direct <code>.php</code> paths return 404.</li>
+  <li><b>Laravel API</b> holds all the rules. Each feature is a route file (tutor, game, lesson hub, messages, subscriptions…) with a controller, plus domain classes under <code>app/Domain</code>.</li>
+  <li><b>Queue worker</b> runs slow work, such as extracting text from uploaded textbooks, outside the web request. Jobs are retried up to 3 times with a 120-second timeout.</li>
+  <li><b>AI service</b> is a private helper for textbook ingestion, marking and question drafts. It has no public port, rejects any call without the shared service token, and runs with a read-only file system.</li>
+  <li><b>External AI</b> is called only by the API, never by the browser. Gemini models are tried in order. A model that is busy or out of quota is skipped for a while (circuit breaker), so students still get an answer.</li>
+</ul>
+
+<h3>Local development layout (without Docker)</h3>
+<table>
+  <tr><th>Process</th><th>Address</th><th>Notes</th></tr>
+  <tr><td>Vite dev server (React)</td><td>127.0.0.1:5173</td><td>Proxies <code>/api</code> to the Laravel server</td></tr>
+  <tr><td>Laravel <code>php artisan serve</code></td><td>127.0.0.1:8030</td><td>SQLite file <code>database/database.sqlite</code>; database cache; sync queue</td></tr>
+  <tr><td>AI service (uvicorn)</td><td>127.0.0.1:8000</td><td>Same service-token check as in Docker</td></tr>
+</table>
+
+<h2 class="page-break">3. How a request travels through the system</h2>
+<h3>3.1 Normal API request (for example, a student opens a lesson)</h3>
+<figure>
+<svg viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial" font-size="11.5">
+  <defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b4a66"/></marker></defs>
+  <g font-weight="700" text-anchor="middle">
+    <rect x="10" y="10" width="120" height="34" rx="8" fill="#e8eef9" stroke="#2f6fde"/><text x="70" y="32">Browser (React)</text>
+    <rect x="165" y="10" width="110" height="34" rx="8" fill="#e8eef9" stroke="#2f6fde"/><text x="220" y="32">Nginx</text>
+    <rect x="310" y="10" width="160" height="34" rx="8" fill="#e8eef9" stroke="#2f6fde"/><text x="390" y="32">Laravel middleware</text>
+    <rect x="505" y="10" width="120" height="34" rx="8" fill="#e8eef9" stroke="#2f6fde"/><text x="565" y="32">Controller</text>
+    <rect x="655" y="10" width="95" height="34" rx="8" fill="#eefaf2" stroke="#2c8a52"/><text x="702" y="32">Database</text>
+  </g>
+  <g stroke="#b8c4da" stroke-dasharray="3 3"><line x1="70" y1="44" x2="70" y2="320"/><line x1="220" y1="44" x2="220" y2="320"/><line x1="390" y1="44" x2="390" y2="320"/><line x1="565" y1="44" x2="565" y2="320"/><line x1="702" y1="44" x2="702" y2="320"/></g>
+  <g stroke="#3b4a66" stroke-width="1.4" fill="none">
+    <line x1="70" y1="70" x2="216" y2="70" marker-end="url(#b)"/>
+    <line x1="220" y1="98" x2="386" y2="98" marker-end="url(#b)"/>
+    <line x1="390" y1="160" x2="561" y2="160" marker-end="url(#b)"/>
+    <line x1="565" y1="190" x2="698" y2="190" marker-end="url(#b)"/>
+    <line x1="702" y1="218" x2="569" y2="218" marker-end="url(#b)"/>
+    <line x1="565" y1="248" x2="394" y2="248" marker-end="url(#b)"/>
+    <line x1="390" y1="276" x2="224" y2="276" marker-end="url(#b)"/>
+    <line x1="220" y1="304" x2="74" y2="304" marker-end="url(#b)"/>
+  </g>
+  <text x="76" y="64">GET /api/v1/… + session cookie + X-CSRF-TOKEN</text>
+  <text x="226" y="92">FastCGI to PHP-FPM</text>
+  <text x="398" y="116">1 RequestMetadata: request ID</text>
+  <text x="398" y="130">2 Session + CSRF check, auth</text>
+  <text x="398" y="144">3 Rate limit · subscription lock</text>
+  <text x="398" y="156">4 Route →</text>
+  <text x="571" y="184">WorkspaceAccess:</text>
+  <text x="571" y="204" fill="#2c8a52">role + institution_id</text>
+  <text x="578" y="232">rows</text>
+  <text x="400" y="242">JSON (only fields the role may see)</text>
+  <text x="228" y="270">+ X-Request-ID, Cache-Control: no-store</text>
+  <text x="80" y="298">+ CSP / frame / nosniff headers</text>
+</svg>
+<figcaption>Figure 2. The life of an authenticated API request</figcaption>
+</figure>
+
+<ol>
+  <li><b>Browser.</b> The web app calls <code>api()</code> in <code>apps/web/src/api.ts</code>.
+    <ul>
+      <li>It sends the request to the same origin with <code>credentials: 'same-origin'</code>, so the session cookie goes with it.</li>
+      <li>Requests that change data also carry the CSRF token, which the app fetches once from <code>/api/v1/auth/csrf</code>.</li>
+    </ul>
+  </li>
+  <li><b>Nginx</b> passes <code>/api/*</code> to PHP-FPM and adds the browser security headers to every response.</li>
+  <li><b>Laravel middleware</b>, in order:
+    <ul>
+      <li>gives the request a unique ID for logs;</li>
+      <li>loads the encrypted session;</li>
+      <li>checks the CSRF token;</li>
+      <li>requires a signed-in user;</li>
+      <li>applies rate limits;</li>
+      <li>blocks learning routes when a student's subscription has expired (HTTP 402).</li>
+    </ul>
+  </li>
+  <li><b>Controller and domain code.</b> <code>WorkspaceAccess</code> checks the user is active and has the right role. It then reads data only through <code>tenantQuery()</code>, which always adds <code>institution_id = &lt;user's school&gt;</code>.</li>
+  <li><b>Response.</b> JSON goes back with <code>Cache-Control: no-store</code> and the request ID. Errors under <code>/api</code> are always JSON, never HTML stack traces.</li>
+</ol>
+
+<h3>3.2 Maths tutor request (streamed answer with optional photo)</h3>
+<ol>
+  <li>The student types a question and may attach up to 3 photos or PDFs (8 MB each). Large photos are shrunk in the browser first.</li>
+  <li>The app posts to <code>/api/v1/tutor/ask/stream</code> as multipart form data.</li>
+  <li>The API checks each file's type and size and stores it privately under <code>tutor-attachments/{user}</code>.</li>
+  <li>The API searches the Sinhala and English textbook pages stored in <code>syllabus_pages</code> and runs the local solver for exact answers.</li>
+  <li>It builds the prompt and calls Gemini (or Claude). Google Search is used only for concept questions the textbooks don't cover.</li>
+  <li>The answer streams back as server-sent events (<code>start</code>, <code>delta</code>, <code>done</code>), so the steps appear while they are being written.</li>
+  <li>The finished answer is saved in <code>tutor_messages</code> with its steps, check, practice question and sources.</li>
+</ol>
+
+<h2 class="page-break">4. Database: how it works</h2>
+<h3>4.1 Engines and configuration</h3>
+<ul>
+  <li><b>Production (Docker):</b> MySQL 8.4 with <code>utf8mb4</code>, so Sinhala text is stored correctly.
+    <ul>
+      <li>Data is kept on the <code>mysql-data</code> volume.</li>
+      <li>The API connects as a limited application user (<code>ganitha_app</code>), not as root.</li>
+    </ul>
+  </li>
+  <li><b>Local development:</b> SQLite in a single file, <code>apps/api/database/database.sqlite</code>.
+    <ul>
+      <li>The same Laravel code works on both engines, because all access goes through Laravel's database layer (PDO with bound parameters).</li>
+    </ul>
+  </li>
+  <li><b>Schema changes</b> are made only through versioned migrations in <code>apps/api/database/migrations</code>.
+    <ul>
+      <li>There are 28 migration files, from the base tables to the tutor steps and attachments.</li>
+      <li>In Docker, a one-off <code>migrate</code> container applies them before the API starts.</li>
+    </ul>
+  </li>
+  <li><b>Laravel's own tables</b> also live in the database:
+    <ul>
+      <li><code>sessions</code>: signed-in sessions, encrypted;</li>
+      <li><code>cache</code> and <code>cache_locks</code>;</li>
+      <li><code>jobs</code>, <code>job_batches</code> and <code>failed_jobs</code>: the queue;</li>
+      <li><code>password_reset_tokens</code>.</li>
+    </ul>
+  </li>
+</ul>
+
+<h3>4.2 Multi-tenancy (one database, many schools)</h3>
+<p>Every main record belongs to an <b>institution</b> (school) through an <code>institution_id</code> column. Users, classes, topics, textbooks, questions, assignments and attempts all carry it. Code never queries these tables directly by ID. It goes through <code>WorkspaceAccess::tenantQuery()</code> / <code>tenantRecord()</code>, which always filter by the signed-in user's institution. A record from another school returns 404, as if it did not exist.</p>
+
+<h3>4.3 Core data model (simplified ER diagram)</h3>
+<figure>
+<svg viewBox="0 0 760 400" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial" font-size="11">
+  <defs><marker id="c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b4a66"/></marker></defs>
+  <g text-anchor="middle">
+    <rect x="300" y="10" width="160" height="44" rx="8" fill="#12306b"/><text x="380" y="30" fill="#fff" font-weight="700">institutions</text><text x="380" y="45" fill="#cfe0ff">id · name</text>
+    <rect x="40" y="100" width="170" height="58" rx="8" fill="#e8eef9" stroke="#2f6fde"/><text x="125" y="120" font-weight="700">users</text><text x="125" y="135">id · institution_id · role</text><text x="125" y="149">email · password (bcrypt) · status</text>
+    <rect x="300" y="100" width="160" height="44" rx="8" fill="#e8eef9" stroke="#2f6fde"/><text x="380" y="120" font-weight="700">classes</text><text x="380" y="135">id · institution_id · grade</text>
+    <rect x="550" y="100" width="170" height="44" rx="8" fill="#e8eef9" stroke="#2f6fde"/><text x="635" y="120" font-weight="700">topics (lessons)</text><text x="635" y="135">id · institution_id · grade</text>
+    <rect x="40" y="200" width="170" height="44" rx="8" fill="#fff" stroke="#2f6fde"/><text x="125" y="220" font-weight="700">guardian_links</text><text x="125" y="235">guardian_id · student_id</text>
+    <rect x="300" y="200" width="160" height="44" rx="8" fill="#fff" stroke="#2f6fde"/><text x="380" y="220" font-weight="700">class_members</text><text x="380" y="235">class_id · user_id</text>
+    <rect x="550" y="200" width="170" height="44" rx="8" fill="#fff" stroke="#2f6fde"/><text x="635" y="220" font-weight="700">questions · textbooks</text><text x="635" y="235">topic_id · textbook_pages</text>
+    <rect x="300" y="290" width="160" height="44" rx="8" fill="#fff" stroke="#2f6fde"/><text x="380" y="310" font-weight="700">assignments</text><text x="380" y="325">class_id · topic_id · due</text>
+    <rect x="550" y="290" width="170" height="44" rx="8" fill="#fff" stroke="#2f6fde"/><text x="635" y="310" font-weight="700">attempts → responses</text><text x="635" y="325">student · score · answers</text>
+    <rect x="40" y="290" width="170" height="44" rx="8" fill="#fff" stroke="#2f6fde"/><text x="125" y="310" font-weight="700">subscriptions</text><text x="125" y="325">student · plan · expires · payments</text>
+    <rect x="40" y="350" width="170" height="40" rx="8" fill="#fff" stroke="#2f6fde"/><text x="125" y="368" font-weight="700">tutor_conversations</text><text x="125" y="382">→ tutor_messages</text>
+    <rect x="300" y="350" width="160" height="40" rx="8" fill="#fff" stroke="#2f6fde"/><text x="380" y="368" font-weight="700">audit_logs</text><text x="380" y="382">actor · action · resource</text>
+    <rect x="550" y="350" width="170" height="40" rx="8" fill="#fff" stroke="#2f6fde"/><text x="635" y="368" font-weight="700">game_* / student_game_*</text><text x="635" y="382">worlds · levels · progress</text>
+  </g>
+  <g stroke="#3b4a66" stroke-width="1.2" fill="none">
+    <path d="M330,54 L150,98" marker-end="url(#c)"/><line x1="380" y1="54" x2="380" y2="98" marker-end="url(#c)"/><path d="M430,54 L610,98" marker-end="url(#c)"/>
+    <line x1="125" y1="158" x2="125" y2="198" marker-end="url(#c)"/>
+    <path d="M210,140 C260,170 300,190 330,198" marker-end="url(#c)"/>
+    <line x1="380" y1="144" x2="380" y2="198" marker-end="url(#c)"/>
+    <line x1="635" y1="144" x2="635" y2="198" marker-end="url(#c)"/>
+    <path d="M455,144 C485,200 480,262 440,288" marker-end="url(#c)"/>
+    <path d="M560,144 C520,230 470,270 455,288" marker-end="url(#c)"/>
+    <line x1="460" y1="312" x2="548" y2="312" marker-end="url(#c)"/>
+    <path d="M60,158 C20,220 20,260 60,288" marker-end="url(#c)"/>
+  </g>
+</svg>
+<figcaption>Figure 3. Main tables and relationships (arrows point from "one" to "many")</figcaption>
+</figure>
+
+<h3>4.4 Tables by feature area</h3>
+<table>
+  <tr><th style="width:24%">Area</th><th>Tables</th></tr>
+  <tr><td>Accounts and schools</td><td><code>institutions</code>, <code>users</code>, <code>classes</code>, <code>class_members</code>, <code>guardian_links</code>, <code>notification_preferences</code>, <code>notifications</code>, <code>audit_logs</code></td></tr>
+  <tr><td>Curriculum and content</td><td><code>topics</code>, <code>textbooks</code>, <code>textbook_pages</code>, <code>lesson_worksheets</code>, <code>questions</code></td></tr>
+  <tr><td>Assessment</td><td><code>assignments</code>, <code>assignment_questions</code>, <code>attempts</code>, <code>responses</code>, <code>lesson_assignments</code>, <code>lesson_assignment_submissions</code>, <code>practice_answers</code>, <code>tute_exercise_submissions</code></td></tr>
+  <tr><td>Messaging</td><td><code>direct_messages</code> (with private attachments)</td></tr>
+  <tr><td>Game Mode</td><td><code>game_worlds</code>, <code>game_levels</code>, <code>game_level_questions</code>, <code>game_level_topics</code>, <code>game_mini_games</code>, <code>game_attempts</code> (+ questions / answers), <code>student_game_profiles</code>, <code>student_game_progress</code>, avatar items, rewards, achievements, <code>game_transactions</code> (coin ledger)</td></tr>
+  <tr><td>AI maths tutor</td><td><code>syllabus_chapters</code>, <code>syllabus_pages</code> (about 2,200 Sinhala + 2,200 English textbook pages), <code>tutor_conversations</code>, <code>tutor_messages</code> (steps, sources, attachments, translations)</td></tr>
+  <tr><td>Subscriptions</td><td><code>subscriptions</code>, <code>subscription_payments</code> (bank-transfer slips approved by an admin)</td></tr>
+  <tr><td>Framework</td><td><code>sessions</code>, <code>cache</code>, <code>cache_locks</code>, <code>jobs</code>, <code>job_batches</code>, <code>failed_jobs</code>, <code>password_reset_tokens</code></td></tr>
+</table>
+
+<h3>4.5 Data integrity</h3>
+<ul>
+  <li>Foreign keys link child rows to their parents, for example <code>class_members → classes / users</code> and <code>tutor_messages → tutor_conversations</code>.</li>
+  <li>Unique keys stop duplicates, for example one membership per class and user.</li>
+  <li>Multi-step changes such as submitting an attempt or awarding game coins run inside database transactions. Either all of the change is saved or none of it.</li>
+  <li>Game coins are recorded in a ledger (<code>game_transactions</code>) rather than only as a running total, so balances can be audited.</li>
+  <li>Uploaded files are not stored in the database. The database keeps only the private storage path, file name and type.</li>
+</ul>
+
+<h2 class="page-break">5. How the frontend, backend, database and AI connect</h2>
+<table>
+  <tr><th style="width:22%">Connection</th><th style="width:26%">How</th><th>Details</th></tr>
+  <tr><td>Web app → API</td><td>HTTPS fetch to <code>/api/v1/*</code> on the same origin</td><td>JSON bodies, or multipart for files. The session cookie is HttpOnly. <code>X-CSRF-TOKEN</code> is sent on POST / PUT / DELETE, and <code>Accept-Language</code> carries Sinhala or English. A 401 sends the user back to sign-in; a 402 shows the subscription lock screen.</td></tr>
+  <tr><td>Web app ← API (tutor)</td><td>Server-sent events over the same POST</td><td><code>apiStream()</code> reads <code>event:</code> / <code>data:</code> blocks as they arrive. Nginx allows reads of up to 80 s.</td></tr>
+  <tr><td>Nginx → API</td><td>FastCGI to <code>api:9000</code></td><td>Only on the internal Docker network. PHP itself is never exposed.</td></tr>
+  <tr><td>API → database</td><td>Laravel DB layer (PDO)</td><td>Settings come from environment variables: <code>DB_CONNECTION</code>, <code>DB_HOST</code>, <code>DB_DATABASE</code>, <code>DB_USERNAME</code>, <code>DB_PASSWORD</code>. Every query uses bound parameters.</td></tr>
+  <tr><td>API → Redis</td><td>phpredis client</td><td>Cache store (including the AI "model is down" flags) and the job queue in Docker.</td></tr>
+  <tr><td>API → AI service</td><td>HTTP to <code>http://ai:8000/internal/v1</code></td><td>Sent with <code>Authorization: Bearer AI_SERVICE_TOKEN</code>. The service compares the token in constant time and has no public docs or OpenAPI page.</td></tr>
+  <tr><td>API → Gemini / Claude</td><td>HTTPS from the server only</td><td>The key travels in the <code>x-goog-api-key</code> header (never in the URL) and lives only in the server's <code>.env</code>. The browser never sees it.</td></tr>
+  <tr><td>API → file storage</td><td>Laravel Storage (local disk or S3)</td><td>Files are read back only by controller routes that check ownership or membership first.</td></tr>
+</table>
+
+<div class="note"><b>Configuration lives in environment files, not in code.</b> <code>apps/api/.env</code> (local) and <code>.env.compose</code> (Docker) hold the app key, database password, service token and AI keys. Both are git-ignored. <code>.env.example</code> lists every setting without real values.</div>
+
+<h2 class="page-break">6. Security controls</h2>
+<h3>6.1 Authentication and sessions</h3>
+<table>
+  <tr><th style="width:30%">Control</th><th>How it is implemented</th></tr>
+  <tr><td>Password storage</td><td>bcrypt hashes through Laravel's <code>Hash</code>. Passwords are never stored or logged in plain text, and the <code>password</code> field is hidden from every JSON response.</td></tr>
+  <tr><td>Password rules</td><td>At least 8 characters with letters and numbers, at most 64, and typed twice to confirm at registration.</td></tr>
+  <tr><td>Session login</td><td>Cookie-based session. The session ID is regenerated at login to stop session fixation, and is invalidated with a new CSRF token at logout. Only <code>active</code> accounts can sign in.</td></tr>
+  <tr><td>Session cookie</td><td>HttpOnly (JavaScript cannot read it), SameSite=Lax, session data encrypted (<code>SESSION_ENCRYPT=true</code>) and stored in the <code>sessions</code> table. Sessions end after 120 minutes idle.</td></tr>
+  <tr><td>CSRF protection</td><td>Every request that changes data must send a valid <code>X-CSRF-TOKEN</code>. An expired token (419) is fetched again automatically.</td></tr>
+  <tr><td>Password reset</td><td>Laravel's signed one-time reset tokens, sent only for active accounts. The reply does not reveal whether an email exists.</td></tr>
+  <tr><td>Parent account reuse</td><td>Adding a child to an existing parent email needs that parent's current password.</td></tr>
+</table>
+
+<h3>6.2 Authorisation (who can see what)</h3>
+<ul>
+  <li><b>Role checks:</b> <code>requireRole('teacher', 'admin')</code> and similar guards protect every action that isn't for students.</li>
+  <li><b>Tenant isolation:</b> every query is scoped to the user's institution, so one school can never read another school's data.</li>
+  <li><b>Relationship checks:</b>
+    <ul>
+      <li>teachers see only their own classes;</li>
+      <li>parents see only verified, linked children;</li>
+      <li>message attachments open only for the people in the conversation while they share a class;</li>
+      <li>tutor attachments open only for their owner.</li>
+    </ul>
+  </li>
+  <li><b>Subscription lock:</b> students with an expired plan get HTTP 402 on learning routes, while sign-in, profile, payments and messages stay open.</li>
+  <li><b>Answer keys:</b> correct answers are marked on the server and are not sent to the browser before a student submits.</li>
+</ul>
+
+<h3>6.3 Abuse prevention (rate limits)</h3>
+<table>
+  <tr><th>Endpoint</th><th>Limit</th></tr>
+  <tr><td>Sign in</td><td>8 per minute</td></tr>
+  <tr><td>Register</td><td>5 per minute</td></tr>
+  <tr><td>Forgot password / reset</td><td>4 / 8 per minute</td></tr>
+  <tr><td>CSRF token</td><td>60 per minute</td></tr>
+  <tr><td>AI tutor (lesson) / question drafts</td><td>15 / 10 per minute</td></tr>
+  <tr><td>Textbook upload and ingestion</td><td>10 per minute</td></tr>
+  <tr><td>Attempt photo upload</td><td>20 per minute</td></tr>
+</table>
+
+<h3>6.4 File upload safety</h3>
+<ul>
+  <li>Size limits:
+    <ul>
+      <li>8 MB per tutor, message or tute file;</li>
+      <li>2 MB for a profile photo;</li>
+      <li>24 MB for the whole request at Nginx.</li>
+    </ul>
+  </li>
+  <li>The server checks the type in two ways: the declared MIME type, and the file's actual first bytes (<code>PrivateUploads::inspect()</code>). For example, a PDF must start with <code>%PDF-</code>, and photos are verified as real JPEG / PNG files.</li>
+  <li>Files are stored on a <b>private</b> disk with server-generated names, never in the public web folder. They are served only through authorised API routes.</li>
+  <li>Text is extracted from PDFs in a separate worker process with a time limit.</li>
+</ul>
+
+<h3>6.5 Browser and transport protection (Nginx headers)</h3>
+<table>
+  <tr><th style="width:32%">Header</th><th>Effect</th></tr>
+  <tr><td>Content-Security-Policy</td><td>Scripts, styles, fonts and connections are allowed only from the site itself. No plugins and no framing. This blocks most XSS and data-exfiltration paths.</td></tr>
+  <tr><td>X-Frame-Options: DENY</td><td>The site cannot be embedded in another page (clickjacking).</td></tr>
+  <tr><td>X-Content-Type-Options: nosniff</td><td>Browsers do not guess file types (stops content-sniffing attacks).</td></tr>
+  <tr><td>Referrer-Policy: same-origin</td><td>Page addresses are not leaked to other sites.</td></tr>
+  <tr><td>Permissions-Policy</td><td>The camera is allowed only for this site (photo uploads); location and microphone are off.</td></tr>
+  <tr><td>Cache-Control: no-store (API)</td><td>Personal data is not kept in browser or proxy caches.</td></tr>
+  <tr><td><code>server_tokens off</code></td><td>The Nginx version is hidden.</td></tr>
+</table>
+
+<h3>6.6 Infrastructure and secrets</h3>
+<ul>
+  <li><b>Network isolation:</b> the database, Redis and the AI service sit on <code>internal</code> Docker networks with no internet route. Only Nginx publishes a port, and only on <code>127.0.0.1</code>.</li>
+  <li><b>Least privilege:</b> the API uses a non-root MySQL account. The AI container has a read-only file system, a small temporary folder and a 512 MB memory cap.</li>
+  <li><b>Secrets:</b> the app key, database passwords, service token and AI keys come from git-ignored env files. Compose refuses to start if any is missing. AI keys are sent in headers, never in URLs or to the browser.</li>
+  <li><b>Errors:</b> <code>APP_DEBUG=false</code> in Docker. API errors are plain JSON with a request ID, so no stack traces reach users.</li>
+  <li><b>Audit trail:</b> important actions write to <code>audit_logs</code> (sign-in, user and class changes, payment approvals and more; 55 audit points in the code). Each request ID is in the logs for tracing.</li>
+  <li><b>AI data minimisation:</b> only the question, the relevant textbook pages and any attached file go to the AI provider. No passwords, emails or other personal records are sent.</li>
+</ul>
+
+<h2 class="page-break">7. Deployment checklist and recommendations</h2>
+<p>The controls above are in place in the code. The items below depend on how the system is hosted, and should be completed before going live on the internet.</p>
+<table>
+  <tr><th style="width:5%">#</th><th style="width:35%">Action</th><th>Why</th></tr>
+  <tr><td>1</td><td>Put HTTPS in front of Nginx (a TLS reverse proxy or load balancer) and set <code>SESSION_SECURE_COOKIE=true</code></td><td>The Compose file sets secure cookies to <code>false</code> for local use. On the internet, cookies must only travel over HTTPS. Add an HSTS header at the TLS proxy.</td></tr>
+  <tr><td>2</td><td>Set <code>APP_ENV=production</code>, <code>APP_DEBUG=false</code> and generate a fresh <code>APP_KEY</code></td><td>Hides debug output. A unique key protects encrypted sessions.</td></tr>
+  <tr><td>3</td><td>Schedule database backups (a daily <code>mysqldump</code> of the <code>mysql-data</code> volume, kept off the server) and test restoring them</td><td>Protects student work, payments and progress against hardware failure or mistakes.</td></tr>
+  <tr><td>4</td><td>Back up the <code>private-uploads</code> volume, or move it to an S3 bucket with versioning and server-side encryption</td><td>Uploaded tutes, textbooks and student work are not in the database.</td></tr>
+  <tr><td>5</td><td>Rotate the Gemini / Claude keys, database passwords and <code>AI_SERVICE_TOKEN</code> if they were ever shared, and keep them in a secret manager</td><td>Limits damage if a key leaks. Set a monthly spending cap on the AI provider account.</td></tr>
+  <tr><td>6</td><td>Change or remove the demo accounts (shared demo password) on any public server</td><td>Demo credentials are published in the README.</td></tr>
+  <tr><td>7</td><td>Add two-factor sign-in for administrator accounts</td><td>Administrators can approve payments and manage users.</td></tr>
+  <tr><td>8</td><td>Keep dependencies patched (<code>composer audit</code>, <code>npm audit</code>, newer Docker base images) and run the test suite (127 tests) before each release</td><td>Closes known vulnerabilities and catches regressions.</td></tr>
+  <tr><td>9</td><td>Monitor the <code>/up</code> health check, failed jobs and the "Gemini tutor request failed" warnings</td><td>Shows outages and AI quota problems early.</td></tr>
+  <tr><td>10</td><td>Publish a privacy notice for students and parents, covering what is stored, how long, and that tutor questions are processed by an AI provider</td><td>The users are children, so families should know how their data is used.</td></tr>
+</table>
+
+<div class="note"><b>Summary.</b> Ganitha Mithura is a single-origin React app in front of a Laravel API. A MySQL (or SQLite) database stores the data, Redis handles cache and queues, and a private Python AI service plus Gemini / Claude power the maths tutor. Security is layered:
+  <ul>
+    <li>hashed passwords and encrypted, HttpOnly sessions with CSRF protection;</li>
+    <li>role checks and per-school data isolation;</li>
+    <li>rate limits and strict file checks;</li>
+    <li>browser security headers;</li>
+    <li>isolated internal networks;</li>
+    <li>secrets kept out of code;</li>
+    <li>an audit log.</li>
+  </ul>
+  The remaining steps are hosting tasks: HTTPS with secure cookies, backups and key management.</div>
+
+</body>
+</html>

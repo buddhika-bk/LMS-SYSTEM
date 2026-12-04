@@ -161,4 +161,14 @@ final class MathGlossary
 
         return array_values(array_unique($found));
     }
+
+    /** Sinhala-medium textbook terms (shortest form, which matches the inflected ones) for a question in any language. */
+    public static function sinhalaTerms(string $question): array
+    {
+        $english = array_map('mb_strtolower', self::englishTerms($question));
+
+        return collect(self::TERMS)->filter(fn ($term) => array_intersect(array_map('mb_strtolower', $term[0]), $english))
+            ->map(fn ($term) => collect($term[1])->sortBy(fn ($form) => mb_strlen($form))->first())
+            ->filter()->unique()->values()->all();
+    }
 }

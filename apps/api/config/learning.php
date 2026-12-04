@@ -11,12 +11,16 @@ return [
     'gemini_key' => env('GEMINI_API_KEY'),
     // Tried in order; the next one is used when a model is busy, rate-limited or unavailable.
     'gemini_models' => env('GEMINI_MODELS', 'gemini-3.8-flash,gemini-3.5-flash,gemini-3.1-flash-lite'),
-    'gemini_model_seconds' => (int) env('GEMINI_MODEL_SECONDS', 45),
+    'gemini_model_seconds' => (int) env('GEMINI_MODEL_SECONDS', 30),
     'gemini_thinking' => env('GEMINI_THINKING', 'low'),
-    // Deeper reasoning for questions with numbers to calculate or solve, so the working is checked.
-    'gemini_thinking_solve' => env('GEMINI_THINKING_SOLVE', 'high'),
-    // Translating an answer needs no reasoning, so it uses the lightest level for speed.
-    'gemini_thinking_translate' => env('GEMINI_THINKING_TRANSLATE', 'minimal'),
+    // Deeper reasoning for questions with numbers to calculate or solve, so the working is checked ("medium" balances
+    // accuracy and speed; problems the system already solved exactly use the quick level).
+    'gemini_thinking_solve' => env('GEMINI_THINKING_SOLVE', 'medium'),
+    // Translating an answer needs little reasoning, so it uses a light level for speed.
+    'gemini_thinking_translate' => env('GEMINI_THINKING_TRANSLATE', 'low'),
+    // Google Search for questions the textbooks and question bank can't answer: auto (only then), always or off.
+    'tutor_web_search' => env('TUTOR_WEB_SEARCH', 'auto'),
+    'tutor_web_search_below' => (float) env('TUTOR_WEB_SEARCH_BELOW', 3),
     'gemini_total_seconds' => (int) env('GEMINI_TOTAL_SECONDS', 120),
     'anthropic_key' => env('ANTHROPIC_API_KEY'),
     'tutor_model' => env('TUTOR_MODEL', 'claude-opus-5-5'),

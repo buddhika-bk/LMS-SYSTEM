@@ -24,12 +24,12 @@ final class TutorKnowledge
      */
     public function gather(int $institutionId, int $grade, ?int $chapter, string $question, string $context = '', string $language = 'en'): array
     {
-        $found = $this->search->search($grade, $question, $chapter, $context, $chapter ? 5 : 4);
+        $found = $this->search->search($grade, $question, $chapter, $context, $chapter ? 5 : 4, $language);
         $pages = $found['pages'];
         if ($chapter) {
             // Keep the chosen lesson first: its opening page states the key ideas, and other lessons only appear
             // when they match the question clearly better (a prerequisite from an earlier lesson).
-            $opening = $this->openingPage($grade, $chapter);
+            $opening = $this->openingPage($grade, $chapter, $language);
             if ($opening && ! $pages->contains(fn ($page) => $page->id === $opening->id)) {
                 $pages = $pages->push($opening);
             }
@@ -121,10 +121,12 @@ final class TutorKnowledge
             fn ($line) => mb_strlen($line) > 3)), 0, 6);
     }
 
-    private function openingPage(int $grade, int $chapter): ?object
+    /** The lesson's opening page, from the Sinhala-medium book for a Sinhala or Singlish reply. */
+    private function openingPage(int $grade, int $chapter, string $language = 'en'): ?object
     {
         $first = DB::table('syllabus_chapters')->where('grade', $grade)->where('number', $chapter)->value('first_page');
         $page = DB::table('syllabus_pages')->where('grade', $grade)->where('chapter_number', $chapter)
+            ->orderByRaw("(part like 'si%') ".($language === 'en' ? 'asc' : 'desc'))
             ->when($first, fn ($q) => $q->orderByRaw('page = ? desc', [$first]))->orderBy('page')
             ->first(['id', 'grade', 'part', 'page', 'chapter_number', 'text']);
         if ($page) {

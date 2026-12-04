@@ -9,9 +9,10 @@ use Illuminate\Support\Facades\DB;
  * (textbooks/grade-N/text/en-p*.txt, one page per form feed). Each chapter starts on a page whose first lines
  * are "<number>   <Title>" followed by "By studying this lesson, you will be able to …" (the objectives).
  *
- * The Sinhala-medium text files use the legacy FM font encoding, not Unicode, so they cannot be searched;
- * the English-medium books cover the same syllabus page for page, and the tutor answers in the student's
- * language from them (lesson names in Sinhala come from the topics table).
+ * The Sinhala-medium books (grade-N/g*-sinhala-part*.pdf) are typeset in the legacy FM fonts. Their text is
+ * extracted with `pdftotext -raw -enc Latin1` into text/si-p*.latin1.txt (done here when pdftotext is available)
+ * and converted to Unicode by FmSinhala; those pages are stored as parts "si-p1", "si-p2" … next to the English
+ * ones, with lessons found from "මෙම පාඩම අධ්‍යයනය කිරීමෙන් …" openings.
  */
 final class SyllabusImporter
 {
@@ -20,25 +21,33 @@ final class SyllabusImporter
     {
         $summary = [];
         foreach ($grades ?? range(6, 11) as $grade) {
-            $files = collect(glob(rtrim($root, '/\\')."/grade-$grade/text/en-p*.txt") ?: [])->sort()->values();
+            $files = collect(glob(rtrim($root, '/\\')."/grade-$grade/text/en-p*.txt") ?: [])
+                ->filter(fn ($file) => preg_match('/en-p\d+\.txt$/', $file))->sort()->values();
             if ($files->isEmpty()) {
                 continue;
             }
             $chapters = [];
             $pages = [];
+            $seen = [];
             $current = null;
             // Official English lesson names from the curriculum import (same numbering as the textbook).
             $names = DB::table('topics')->where('grade', $grade)->whereNotNull('chapter_number')->whereNotNull('title_en')
                 ->pluck('title_en', 'chapter_number');
             foreach ($files as $file) {
+                if ($names->isNotEmpty() && count($chapters) >= $names->count()) {
+                    break; // the earlier file already held every lesson (later part files repeat it)
+                }
                 $part = basename($file, '.txt');
                 foreach (explode("\f", (string) file_get_contents($file)) as $index => $raw) {
                     // The PDF text has stray invalid bytes (symbol fonts); make it valid UTF-8 before any /u regex.
                     $raw = str_replace("\u{FFFD}", '', mb_scrub($raw, 'UTF-8'));
                     $text = self::clean($raw);
-                    if (mb_strlen($text) < 40) {
+                    // Some part-1 files already hold the later parts; a page seen before is skipped.
+                    $key = md5(preg_replace('/\s+/u', '', mb_strtolower($text)));
+                    if (mb_strlen($text) < 40 || isset($seen[$key])) {
                         continue;
                     }
+                    $seen[$key] = true;
                     $page = self::pageNumber($raw) ?? ($index + 1);
                     if ($start = self::chapterStart($raw, $current)) {
                         [$number, $title] = $start;
@@ -57,6 +66,8 @@ final class SyllabusImporter
                         'text' => $text, 'search_text' => mb_strtolower($text)];
                 }
             }
+            $sinhala = $this->sinhalaPages($root, $grade, $pages, array_keys($chapters));
+            $pages = [...$pages, ...$sinhala];
             DB::transaction(function () use ($grade, $chapters, $pages) {
                 DB::table('syllabus_pages')->where('grade', $grade)->delete();
                 DB::table('syllabus_chapters')->where('grade', $grade)->delete();
@@ -65,10 +76,110 @@ final class SyllabusImporter
                     DB::table('syllabus_pages')->insert($chunk);
                 }
             });
-            $summary[$grade] = ['chapters' => count($chapters), 'pages' => count($pages)];
+            $summary[$grade] = ['chapters' => count($chapters), 'pages' => count($pages) - count($sinhala), 'sinhalaPages' => count($sinhala)];
         }
 
         return $summary;
+    }
+
+    /**
+     * Sinhala-medium pages of one grade, converted from the FM font to Unicode. A lesson opens on the page with
+     * "මෙම පාඩම අධ්‍යයනය කිරීමෙන්"; its number is the "N Title" line just above (otherwise the next number).
+     *
+     * @param  list<array>  $englishPages  this grade's English pages (their words are kept as English)
+     * @param  list<int>  $chapters  lesson numbers found in the English book
+     * @return list<array>
+     */
+    private function sinhalaPages(string $root, int $grade, array $englishPages, array $chapters): array
+    {
+        $dir = rtrim($root, '/\\')."/grade-$grade";
+        foreach (glob("$dir/g$grade-sinhala-part*.pdf") ?: [] as $pdf) {
+            $part = preg_match('/part(\d+)\.pdf$/', $pdf, $m) ? (int) $m[1] : 1;
+            $target = "$dir/text/si-p$part.latin1.txt";
+            if (! is_file($target) && self::pdftotext()) {
+                @mkdir(dirname($target), 0777, true);
+                exec(sprintf('%s -raw -enc Latin1 %s %s', self::pdftotext(), escapeshellarg($pdf), escapeshellarg($target)));
+            }
+        }
+        $files = collect(glob("$dir/text/si-p*.latin1.txt") ?: [])->sort()->values();
+        if ($files->isEmpty()) {
+            return [];
+        }
+        $english = [];
+        foreach ($englishPages as $page) {
+            foreach (preg_split('/[^a-z]+/', $page['search_text'], -1, PREG_SPLIT_NO_EMPTY) as $word) {
+                if (strlen($word) >= 4) {
+                    $english[$word] = true;
+                }
+            }
+        }
+        $known = array_flip($chapters);
+        $pages = [];
+        $current = null;
+        foreach ($files as $file) {
+            $part = 'si-p'.(preg_match('/si-p(\d+)/', $file, $m) ? $m[1] : '1');
+            foreach (explode("\f", (string) file_get_contents($file)) as $index => $raw) {
+                $text = FmSinhala::fromLatin1($raw, $english);
+                $lines = array_values(array_filter(array_map(fn ($line) => trim(preg_replace('/[ \t]+/u', ' ', $line)), explode("\n", $text)),
+                    fn ($line) => $line !== ''));
+                $page = isset($lines[0]) && preg_match('/^\d{1,3}$/', $lines[0]) ? (int) $lines[0] : $index + 1;
+                $opening = null;
+                foreach ($lines as $i => $line) {
+                    // "මෙම පාඩම ඉගෙනීමෙන් ඔබට" (Grades 9–11), "… අධ්‍යයනය කිරීමෙන් ඔබට", "… අධ්‍යනයෙන් ඔබට"
+                    if (preg_match('/^මෙම\s+(?:පාඩම|පරිච්ඡේදය)\s+(?:ඉගෙනීමෙන්|අධ්‍යයනය\s+කිරීමෙන්|අධ්‍යයනයෙන්|අධ්‍යනයෙන්)/u', $line)) {
+                        $opening = $i;
+                        break;
+                    }
+                }
+                if ($opening !== null) {
+                    $number = null;
+                    for ($i = $opening - 1; $i >= max(0, $opening - 4); $i--) {
+                        if (preg_match('/^(\d{1,2})(?:\s+\S.*)?$/u', $lines[$i], $m) && (int) $m[1] > 0 && (int) $m[1] <= 60) {
+                            $number = (int) $m[1];
+                            break;
+                        }
+                    }
+                    $continues = preg_match('/II\s*කොටස|\(II\)/u', implode(' ', array_slice($lines, 0, $opening)));
+                    $next = $continues && $current ? $current : ($current ?? 0) + 1;
+                    // Trust the printed number when it is a lesson of this grade a small step ahead (page numbers
+                    // and figure labels also sit near the opening).
+                    // The next lesson the English book has also counts (a book may skip numbers).
+                    $nextKnown = collect(array_keys($known))->filter(fn ($n) => $n >= $next)->min();
+                    $current = ($number && isset($known[$number]) && $number >= $next && ($number <= $next + 2 || $number === $nextKnown))
+                        ? $number : $next;
+                }
+                if ($current === null) {
+                    continue; // front matter before lesson 1
+                }
+                // Drop the footer ("නොමිලේ බෙදා හැරීම සඳහා") and the page-number / decoration lines at the top.
+                $body = array_filter($lines, fn ($line) => ! preg_match('/^(?:\d{1,3}|[+×÷\s]+|\d(?:\s\d)*)$|නොමිලේ\s+බෙදා\s+හැරීම/u', $line));
+                $clean = mb_substr(implode("\n", $body), 0, 6000);
+                if (mb_strlen($clean) < 40) {
+                    continue;
+                }
+                $pages[] = ['grade' => $grade, 'part' => $part, 'page' => $page, 'chapter_number' => $current,
+                    'text' => $clean, 'search_text' => mb_strtolower($clean)];
+            }
+        }
+
+        return $pages;
+    }
+
+    private static function pdftotext(): ?string
+    {
+        static $path = false;
+        if ($path === false) {
+            $path = null;
+            foreach (['pdftotext', '/usr/bin/pdftotext', 'C:/Program Files/Git/mingw64/bin/pdftotext.exe'] as $candidate) {
+                exec(escapeshellarg($candidate).' -v 2>&1', $out, $code);
+                if ($code === 0 || str_contains(implode(' ', $out), 'pdftotext')) {
+                    $path = escapeshellarg($candidate);
+                    break;
+                }
+            }
+        }
+
+        return $path;
     }
 
     /**

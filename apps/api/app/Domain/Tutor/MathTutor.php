@@ -46,29 +46,108 @@ final class MathTutor
 
     /**
      * @param  list<array{role: string, content: string}>  $history  earlier turns, oldest first
-     * @return array{answer: string, finalAnswer: ?string, sources: list<array>, followUps: list<string>, mode: string, lesson: ?int}
+     * @param  (callable(array{intro: string, steps: list<array>}): void)|null  $onAnswer  receives the intro and the
+     *     steps written so far while Gemini writes them
+     * @param  list<array{mime: string, data: string, name: string}>  $files  uploaded images/PDFs (data base64-encoded)
+     * @return array{answer: string, intro: string, steps: list<array{title: string, work: string, note: string}>, check: ?string,
+     *     tryThis: ?string, finalAnswer: ?string, sources: list<array>, followUps: list<string>, mode: string, lesson: ?int, attachmentText: ?string}
      */
-    public function answer(int $institutionId, int $grade, ?int $chapter, string $question, string $language, array $history = []): array
+    public function answer(int $institutionId, int $grade, ?int $chapter, string $question, string $language, array $history = [],
+        ?callable $onAnswer = null, array $files = []): array
     {
+        $provider = self::provider();
+        // An uploaded problem is read first, so its text can find the right lesson, textbook pages and exact result.
+        $read = $files && $provider ? $this->readFiles($provider, $files, $question) : null;
+        $searchText = trim($question.($read ? "\n".$read : ''));
         $context = collect($history)->where('role', 'user')->take(-2)->pluck('content')->implode(' ');
-        $knowledge = $this->knowledge->gather($institutionId, $grade, $chapter, $question, $context, $language);
+        $knowledge = $this->knowledge->gather($institutionId, $grade, $chapter, $searchText, $context, $language);
+        $knowledge['attachment'] = $files ? ['count' => count($files), 'text' => $read] : null;
         $sources = $this->sources($knowledge);
 
-        if ($provider = self::provider()) {
+        if ($provider) {
             try {
+                $search = $provider === 'gemini' && self::needsWeb($knowledge, $searchText);
                 $system = TutorPrompt::system($grade, $language);
-                $prompt = TutorPrompt::question($grade, $chapter, $knowledge, $sources, $question, $language);
+                $prompt = TutorPrompt::question($grade, $chapter, $knowledge, $sources, $question, $language, $search);
                 $reply = $provider === 'gemini'
-                    ? $this->askGemini($system, $prompt, $history, self::isProblem($question))
-                    : $this->askClaude($system, $prompt, $history, $language);
+                    ? $this->askGemini($system, $prompt, $history, self::thinking($searchText, $knowledge), $search, $onAnswer, $files)
+                    : $this->askClaude($system, $prompt, $history, $language, $files);
 
-                return $this->finish($reply, $sources, $knowledge);
+                return [...$this->finish($reply, $sources, $knowledge, $language), 'attachmentText' => $read];
             } catch (AnthropicException|\RuntimeException $error) {
                 Log::warning('Math tutor AI request failed; answering from the textbook.', ['message' => $error->getMessage()]);
             }
         }
 
-        return $this->fromMaterial($question, $language, $knowledge, $sources);
+        return [...$this->fromMaterial($question, $language, $knowledge, $sources), 'attachmentText' => $read];
+    }
+
+    /**
+     * What an uploaded photo or PDF says: the problem(s) written out in plain text (numbers, powers, units and the
+     * labels of any diagram), so the textbook search and the exact solver can use them. Null when it can't be read.
+     */
+    private function readFiles(string $provider, array $files, string $question): ?string
+    {
+        $instruction = 'Write out the maths problem(s) in these files exactly as printed, in their own language (Sinhala, English or both), '
+            .'in plain text: every number, sign, power (x²), fraction (3/4), unit and the labels and measurements of any diagram, which you '
+            .'describe in one sentence. If the student\'s own working is shown, copy it too. Do not solve anything. '
+            ."The student's message, which may say which question they mean: ".($question !== '' ? $question : '(none)');
+        try {
+            if ($provider === 'gemini') {
+                $result = (new GeminiClient)->generate('You read photos and PDFs of school maths problems accurately.',
+                    [['role' => 'user', 'text' => $instruction, 'files' => $files]],
+                    ['type' => 'OBJECT', 'properties' => ['text' => ['type' => 'STRING']], 'required' => ['text']], 3000, 'low');
+                $text = json_decode($result['text'], true)['text'] ?? null;
+            } else {
+                $message = (new Client(apiKey: config('learning.anthropic_key')))->beta->messages->create(
+                    model: config('learning.tutor_model'), maxTokens: 3000,
+                    messages: [['role' => 'user', 'content' => [...self::claudeFiles($files), ['type' => 'text', 'text' => $instruction]]]],
+                    requestOptions: ['timeout' => 60]);
+                $text = collect($message->content)->where('type', 'text')->pluck('text')->implode('');
+            }
+        } catch (AnthropicException|\RuntimeException $error) {
+            Log::warning('Math tutor could not read an uploaded file.', ['message' => $error->getMessage()]);
+
+            return null;
+        }
+
+        return is_string($text) && trim($text) !== '' ? mb_substr(trim($text), 0, 4000) : null;
+    }
+
+    /** Uploaded files as Claude content blocks (images, or PDFs as documents). */
+    private static function claudeFiles(array $files): array
+    {
+        return array_map(fn ($file) => $file['mime'] === 'application/pdf'
+            ? ['type' => 'document', 'source' => ['type' => 'base64', 'media_type' => 'application/pdf', 'data' => $file['data']]]
+            : ['type' => 'image', 'source' => ['type' => 'base64', 'media_type' => $file['mime'], 'data' => $file['data']]], $files);
+    }
+
+    /**
+     * How hard Gemini thinks. Problems get deeper reasoning than concept questions, except when the system already
+     * worked the answer out exactly (LocalSolver) or the question bank has it: then only the explanation is needed.
+     */
+    public static function thinking(string $question, array $knowledge): string
+    {
+        if (! self::isProblem($question) || $knowledge['verified'] || $knowledge['exact']) {
+            return (string) config('learning.gemini_thinking', 'low');
+        }
+
+        return (string) config('learning.gemini_thinking_solve', 'medium');
+    }
+
+    /**
+     * Google Search is used only when the system's own material can't answer a question of fact or concept: no exact
+     * result, no matching bank question and no textbook page that really matches ("auto"). Problems to solve never
+     * need it (they need reasoning, not facts). TUTOR_WEB_SEARCH=always|off.
+     */
+    public static function needsWeb(array $knowledge, string $question = ''): bool
+    {
+        return match ((string) config('learning.tutor_web_search', 'auto')) {
+            'off', 'false', '0' => false,
+            'always' => true,
+            default => ! self::isProblem($question) && ! $knowledge['verified'] && ! $knowledge['exact']
+                && (float) collect($knowledge['pages'])->max(fn ($page) => $page->match ?? 0) < (float) config('learning.tutor_web_search_below', 3),
+        };
     }
 
     /** Questions with numbers or "solve / find" words get deeper reasoning than concept questions. */
@@ -79,42 +158,101 @@ final class MathTutor
 
     /* ------------------------------------------------------------------ Gemini */
 
-    private function askGemini(string $system, string $prompt, array $history, bool $problem): array
+    private function askGemini(string $system, string $prompt, array $history, string $thinking, bool $search, ?callable $onAnswer,
+        array $files = []): array
     {
         $turns = [];
         foreach (array_slice($history, -8) as $turn) {
             $turns[] = ['role' => $turn['role'] === 'assistant' ? 'model' : 'user', 'text' => mb_substr($turn['content'], 0, 4000)];
         }
-        $turns[] = ['role' => 'user', 'text' => $prompt];
-        $thinking = (string) config($problem ? 'learning.gemini_thinking_solve' : 'learning.gemini_thinking', $problem ? 'high' : 'low');
-        $result = (new GeminiClient)->generate($system, $turns, self::GEMINI_SCHEMA, 16000, $thinking);
+        $turns[] = ['role' => 'user', 'text' => $prompt, 'files' => $files];
+        $shown = '';
+        $onText = $onAnswer ? function (string $json) use ($onAnswer, &$shown) {
+            // The JSON streams in field order (intro, then steps): pass on what is complete so far.
+            $partial = self::partialReply($json);
+            $key = $partial ? $partial['intro'].'|'.count($partial['steps']) : '';
+            if ($partial !== null && $key !== $shown) {
+                $shown = $key;
+                $onAnswer($partial);
+            }
+        } : null;
+        $result = (new GeminiClient)->generate($system, $turns, self::GEMINI_SCHEMA, 16000, $thinking, $search, $onText);
 
-        return self::parse($result['text']);
+        return [...self::parse($result['text']), 'web' => $result['web']];
+    }
+
+    /**
+     * The intro and the complete steps of a JSON reply that is still arriving, or null before the intro starts.
+     *
+     * @return array{intro: string, steps: list<array{title: string, work: string, note: string}>}|null
+     */
+    public static function partialReply(string $json): ?array
+    {
+        // Complete characters and escapes only; a half-received escape ("\" or "\u00") at the end is left out.
+        $string = '((?:[^"\\\\]|\\\\[^u]|\\\\u[0-9a-fA-F]{4})*)';
+        if (! preg_match('/"answer"\s*:\s*"'.$string.'/s', $json, $m)) {
+            return null;
+        }
+        $steps = [];
+        if (preg_match('/"steps"\s*:\s*\[(.*)$/s', $json, $list)) {
+            preg_match_all('/\{\s*"title"\s*:\s*"'.$string.'"\s*,\s*"work"\s*:\s*"'.$string.'"\s*,\s*"note"\s*:\s*"'.$string.'"\s*\}/s', $list[1], $found, PREG_SET_ORDER);
+            foreach ($found as $step) {
+                $steps[] = ['title' => (string) json_decode('"'.$step[1].'"'), 'work' => (string) json_decode('"'.$step[2].'"'),
+                    'note' => (string) json_decode('"'.$step[3].'"')];
+            }
+        }
+        $intro = json_decode('"'.$m[1].'"');
+
+        return ['intro' => is_string($intro) ? $intro : '', 'steps' => $steps];
+    }
+
+    /** The "answer" string of a JSON reply that is still arriving, or null before it starts. */
+    public static function partialAnswer(string $json): ?string
+    {
+        // Complete characters and escapes only; a half-received escape ("\" or "\u00") at the end is left out.
+        if (! preg_match('/"answer"\s*:\s*"((?:[^"\\\\]|\\\\[^u]|\\\\u[0-9a-fA-F]{4})*)/s', $json, $m)) {
+            return null;
+        }
+        $text = json_decode('"'.$m[1].'"');
+
+        return is_string($text) ? $text : null;
     }
 
     private const GEMINI_SCHEMA = [
         'type' => 'OBJECT',
         'properties' => [
-            'answer' => ['type' => 'STRING', 'description' => 'The full step-by-step explanation for the student, in the reply language.'],
+            'answer' => ['type' => 'STRING', 'description' => 'The intro: one to three sentences, in the reply language.'],
+            'steps' => ['type' => 'ARRAY', 'description' => 'The solution, one operation per step, in order.', 'items' => [
+                'type' => 'OBJECT',
+                'properties' => [
+                    'title' => ['type' => 'STRING', 'description' => 'The rule or operation, 2–6 words.'],
+                    'work' => ['type' => 'STRING', 'description' => 'The full maths line after this step, or "".'],
+                    'note' => ['type' => 'STRING', 'description' => 'One short sentence: why or how.'],
+                ],
+                'required' => ['title', 'work', 'note'],
+                'propertyOrdering' => ['title', 'work', 'note'],
+            ]],
+            'check' => ['type' => 'STRING', 'description' => 'Checking the result a second way, ending with ✔, or "".'],
             'finalAnswer' => ['type' => 'STRING', 'description' => 'Only the final result (for example "x = 4"), or "" for a concept question.'],
+            'tryThis' => ['type' => 'STRING', 'description' => 'One practice question in the same style, without its answer.'],
             'sources' => ['type' => 'ARRAY', 'items' => ['type' => 'STRING'], 'description' => 'IDs like "S1", "Q2", "M1" of the material used.'],
             'followUps' => ['type' => 'ARRAY', 'items' => ['type' => 'STRING'], 'description' => 'Up to three short next questions, in the reply language.'],
             'lesson' => ['type' => 'INTEGER', 'description' => 'The lesson number in the student\'s grade, or 0.'],
         ],
-        'required' => ['answer', 'finalAnswer', 'sources', 'followUps', 'lesson'],
-        'propertyOrdering' => ['answer', 'finalAnswer', 'sources', 'followUps', 'lesson'],
+        'required' => ['answer', 'steps', 'check', 'finalAnswer', 'tryThis', 'sources', 'followUps', 'lesson'],
+        'propertyOrdering' => ['answer', 'steps', 'check', 'finalAnswer', 'tryThis', 'sources', 'followUps', 'lesson'],
     ];
 
     /* ------------------------------------------------------------------ Claude */
 
-    private function askClaude(string $system, string $prompt, array $history, string $language): array
+    private function askClaude(string $system, string $prompt, array $history, string $language, array $files = []): array
     {
         $client = new Client(apiKey: config('learning.anthropic_key'));
         $messages = [];
         foreach (array_slice($history, -8) as $turn) {
             $messages[] = ['role' => $turn['role'] === 'assistant' ? 'assistant' : 'user', 'content' => mb_substr($turn['content'], 0, 4000)];
         }
-        $messages[] = ['role' => 'user', 'content' => $prompt];
+        $messages[] = ['role' => 'user', 'content' => $files ? [...self::claudeFiles($files), ['type' => 'text', 'text' => $prompt]] : $prompt];
 
         $message = $client->beta->messages->create(
             model: config('learning.tutor_model'),
@@ -149,13 +287,21 @@ final class MathTutor
     private const SCHEMA = [
         'type' => 'object',
         'properties' => [
-            'answer' => ['type' => 'string', 'description' => 'The full step-by-step explanation for the student, in the reply language.'],
+            'answer' => ['type' => 'string', 'description' => 'The intro: one to three sentences, in the reply language.'],
+            'steps' => ['type' => 'array', 'description' => 'The solution, one operation per step, in order.', 'items' => [
+                'type' => 'object',
+                'properties' => ['title' => ['type' => 'string'], 'work' => ['type' => 'string'], 'note' => ['type' => 'string']],
+                'required' => ['title', 'work', 'note'],
+                'additionalProperties' => false,
+            ]],
+            'check' => ['type' => 'string', 'description' => 'Checking the result a second way, ending with ✔, or "".'],
+            'tryThis' => ['type' => 'string', 'description' => 'One practice question in the same style, without its answer.'],
             'finalAnswer' => ['type' => 'string', 'description' => 'Only the final result (for example "x = 4"), or "" for a concept question.'],
             'sources' => ['type' => 'array', 'items' => ['type' => 'string'], 'description' => 'IDs like "S1", "Q2", "M1" of the material used.'],
             'followUps' => ['type' => 'array', 'items' => ['type' => 'string'], 'description' => 'Up to three short next questions, in the reply language.'],
             'lesson' => ['type' => 'integer', 'description' => 'The lesson number in the student\'s grade, or 0.'],
         ],
-        'required' => ['answer', 'finalAnswer', 'sources', 'followUps', 'lesson'],
+        'required' => ['answer', 'steps', 'check', 'tryThis', 'finalAnswer', 'sources', 'followUps', 'lesson'],
         'additionalProperties' => false,
     ];
 
@@ -172,8 +318,12 @@ final class MathTutor
         return $data;
     }
 
-    private function finish(array $data, array $sources, array $knowledge): array
+    private function finish(array $data, array $sources, array $knowledge, string $language = 'en'): array
     {
+        $intro = self::clean(trim((string) $data['answer']));
+        $steps = self::steps($data['steps'] ?? []);
+        $check = is_string($data['check'] ?? null) && trim($data['check']) !== '' ? self::clean(trim($data['check'])) : null;
+        $tryThis = is_string($data['tryThis'] ?? null) && trim($data['tryThis']) !== '' ? self::clean(trim($data['tryThis'])) : null;
         $cited = collect($data['sources'] ?? [])->filter(fn ($id) => is_string($id))->map(fn ($id) => strtoupper(trim($id, '[] ')))->unique();
         $used = collect($sources)->whereIn('id', $cited->all())->values()->all();
         $final = is_string($data['finalAnswer'] ?? null) ? trim($data['finalAnswer']) : '';
@@ -183,14 +333,58 @@ final class MathTutor
             $final = $verified['answer'];
         }
 
+        // Web pages Google Search found (only when the textbook had no answer), shown as links.
+        $web = collect($data['web'] ?? [])->values()->map(fn ($page, $i) => ['id' => 'W'.($i + 1), 'kind' => 'web', 'url' => $page['url'],
+            'grade' => null, 'chapter' => null, 'label' => $page['title'] ?: parse_url($page['url'], PHP_URL_HOST), 'labelSi' => $page['title']])->all();
+
         return [
-            'answer' => self::clean(trim($data['answer'])),
+            'answer' => self::compose($intro, $steps, $check, $tryThis, $language),
+            'intro' => $intro,
+            'steps' => $steps,
+            'check' => $check,
+            'tryThis' => $tryThis,
             'finalAnswer' => $final !== '' ? $final : null,
-            'sources' => $used ?: array_slice(collect($sources)->where('kind', 'page')->values()->all(), 0, 1),
+            'sources' => [...($used ?: array_slice(collect($sources)->where('kind', 'page')->values()->all(), 0, 1)), ...$web],
             'followUps' => collect($data['followUps'] ?? [])->filter(fn ($item) => is_string($item) && trim($item) !== '')->map(fn ($item) => trim($item))->take(3)->values()->all(),
             'mode' => self::MODE_AI,
             'lesson' => is_int($data['lesson'] ?? null) && $data['lesson'] > 0 ? $data['lesson'] : $knowledge['chapter'],
         ];
+    }
+
+    /**
+     * Clean steps: strings only, Markdown removed, a leading "1." / "Step 1:" taken off the title, empty steps dropped.
+     *
+     * @return list<array{title: string, work: string, note: string}>
+     */
+    public static function steps(mixed $steps): array
+    {
+        return collect(is_array($steps) ? $steps : [])->filter(fn ($step) => is_array($step))->map(fn ($step) => [
+            'title' => preg_replace('/^\s*(?:\d{1,2}[.)]|(?:step|පියවර)\s*\d{1,2}\s*[:.)-]?)\s*/iu', '', self::clean(trim((string) ($step['title'] ?? '')))),
+            // Lines the model chained with " | " are shown one under the other.
+            'work' => preg_replace('/\s+\|\s+/u', "\n", self::clean(trim((string) ($step['work'] ?? '')))),
+            'note' => self::clean(trim((string) ($step['note'] ?? ''))),
+        ])->filter(fn ($step) => $step['title'] !== '' || $step['work'] !== '' || $step['note'] !== '')->values()->all();
+    }
+
+    /**
+     * The whole answer as plain text (kept as the message content: the conversation history the AI sees, the
+     * translation input, and what older screens show).
+     */
+    public static function compose(string $intro, array $steps, ?string $check, ?string $tryThis, string $language): string
+    {
+        $parts = $intro !== '' ? [$intro] : [];
+        if ($steps) {
+            $parts[] = collect($steps)->values()->map(fn ($step, $i) => trim(($i + 1).'. '.$step['title']
+                .($step['work'] !== '' ? "\n   ".$step['work'] : '').($step['note'] !== '' ? "\n   ".$step['note'] : '')))->implode("\n");
+        }
+        if ($check) {
+            $parts[] = self::text($language, 'පරීක්ෂා කිරීම: ', 'Check: ', 'Check karamu: ').$check;
+        }
+        if ($tryThis) {
+            $parts[] = self::text($language, 'උත්සාහ කරන්න: ', 'Try this: ', 'Try karanna: ').$tryThis;
+        }
+
+        return implode("\n\n", $parts);
     }
 
     /**
@@ -265,11 +459,13 @@ final class MathTutor
         $chapter = DB::table('syllabus_chapters')->where('grade', $page->grade)->where('number', $page->chapter_number)->first();
         $si = DB::table('topics')->where('grade', $page->grade)->where('chapter_number', $page->chapter_number)->value('title');
         $part = preg_match('/p(\d)/', $page->part, $m) ? (int) $m[1] : 1;
+        $medium = str_starts_with($page->part, 'si') ? 'si' : 'en';
 
         return [
             'id' => $id, 'kind' => 'page', 'grade' => (int) $page->grade, 'chapter' => (int) $page->chapter_number, 'page' => (int) $page->page, 'part' => $part,
-            'lessonName' => $chapter->title_en ?? "Lesson {$page->chapter_number}", 'lessonNameSi' => $si,
-            'label' => sprintf('Grade %d · Lesson %d %s · Part %d, page %d', $page->grade, $page->chapter_number, $chapter->title_en ?? '', $part, $page->page),
+            'medium' => $medium, 'lessonName' => $chapter->title_en ?? "Lesson {$page->chapter_number}", 'lessonNameSi' => $si,
+            'label' => sprintf('%s textbook, Grade %d · Lesson %d %s · Part %d, page %d', $medium === 'si' ? 'Sinhala-medium' : 'English-medium',
+                $page->grade, $page->chapter_number, $medium === 'si' ? ($si ?? '') : ($chapter->title_en ?? ''), $part, $page->page),
         ];
     }
 
@@ -280,10 +476,31 @@ final class MathTutor
         $parts = [];
         $final = null;
         $used = [];
+        $steps = [];
+        $check = null;
+        if ($knowledge['attachment'] ?? null) {
+            $parts[] = self::text($language, 'උඩුගත කළ රූප සහ ගොනු කියවීමට AI ගුරුවරයා සක්‍රිය විය යුතුය. කරුණාකර ගැටලුව ලියා අසන්න.',
+                'Reading uploaded images and files needs the AI tutor. Please type the problem instead.',
+                'Upload karapu photo kiyawanna AI tutor eka on wenna one. Prashnaya type karala ahanna.');
+        }
         if ($solved = $knowledge['verified']) {
             $parts[] = self::text($language, 'මෙන්න පියවරෙන් පියවර විසඳුම:', 'Here is the step-by-step working:', 'Me thiyenne step by step widihata:');
-            foreach ($solved['steps'] as $i => $step) {
-                $parts[] = ($i + 1).'. '.$step;
+            // The solver's lines become steps: "Rule: maths" gives a title and a work line; the answer line is shown
+            // in the answer box and the check line as the check.
+            foreach ($solved['steps'] as $line) {
+                if (preg_match('/^(?:පිළිතුර|Answer|Uththaraya)\s*:/iu', $line)) {
+                    continue;
+                }
+                if (preg_match('/^(?:පරීක්ෂාව|Check)\s*:\s*(.+)$/iu', $line, $m)) {
+                    $check = $m[1];
+
+                    continue;
+                }
+                $number = count($steps) + 1;
+                $label = self::text($language, "පියවර $number", "Step $number", "Step $number");
+                $steps[] = preg_match('/^(.{3,60}?):\s*(.*\d.*)$/u', $line, $m) ? ['title' => $m[1], 'work' => $m[2], 'note' => '']
+                    : (preg_match('/[=×÷+]/u', $line) && preg_match('/\d/', $line) ? ['title' => $label, 'work' => $line, 'note' => '']
+                        : ['title' => $label, 'work' => '', 'note' => $line]);
             }
             $final = $solved['answer'];
         } elseif ($exact = $knowledge['exact']) {
@@ -310,13 +527,21 @@ final class MathTutor
             }
         }
         if ($top && ! $solved && ! $knowledge['exact']) {
-            $key = self::keySentences($knowledge['pages'], 3);
+            // Quote the Sinhala-medium book for a Sinhala reply, the English-medium book otherwise.
+            $sinhala = in_array($language, ['si', 'both'], true);
+            $indexed = $knowledge['pages']->values()->map(fn ($page, $i) => [$i, $page]);
+            $preferred = $indexed->filter(fn ($item) => str_starts_with($item[1]->part, 'si') === $sinhala)->values();
+            $chosen = ($preferred->isNotEmpty() ? $preferred : $indexed)->take(2);
+            $key = self::keySentences($chosen->map(fn ($item) => $item[1]), 3);
             if ($key) {
-                $parts[] = self::text($language, 'පෙළපොතේ (ඉංග්‍රීසි මාධ්‍ය) අදාළ කොටස:', 'From the textbook:', 'Textbook eke (English medium) thiyena widihata:');
+                $medium = str_starts_with($chosen->first()[1]->part, 'si');
+                $parts[] = self::text($language, $medium ? 'පෙළපොතේ අදාළ කොටස:' : 'පෙළපොතේ (ඉංග්‍රීසි මාධ්‍ය) අදාළ කොටස:', 'From the textbook:',
+                    $medium ? 'Textbook eke thiyena widihata:' : 'Textbook eke (English medium) thiyena widihata:');
                 $parts[] = $key;
-                $used[] = 'S1';
+                $used[] = 'S'.($chosen->first()[0] + 1);
             }
-            $parts[] = self::text($language, 'වැඩි විස්තර සඳහා: '.$sources[0]['label'], 'Read more: '.$sources[0]['label'], 'Wadi wisthara: '.$sources[0]['label']);
+            $read = collect($sources)->firstWhere('id', $key ? end($used) : 'S1') ?? $sources[0];
+            $parts[] = self::text($language, 'වැඩි විස්තර සඳහා: '.$read['label'], 'Read more: '.$read['label'], 'Wadi wisthara: '.$read['label']);
         }
         if (! $parts) {
             $parts[] = self::text($language, 'මෙම ප්‍රශ්නයට ගැළපෙන පාඩමක් සොයා ගත නොහැකි විය. පාඩමක් තෝරා, හෝ ගණිත වචනයක් (උදා: භාග, වර්ගඵලය) එක් කර නැවත අසන්න.',
@@ -324,9 +549,14 @@ final class MathTutor
                 'Match wena padamak hoyaganna bari una. Padamak select karala, nathnam math wachanayak (udaharanayak widihata bhaga, area) ekka ahanna.');
         }
         $cited = collect($sources)->whereIn('id', $used)->values()->all();
+        $intro = implode("\n\n", $parts);
 
         return [
-            'answer' => implode("\n\n", $parts),
+            'answer' => self::compose($intro, $steps, $check, null, $language),
+            'intro' => $intro,
+            'steps' => $steps,
+            'check' => $check,
+            'tryThis' => null,
             'finalAnswer' => $final,
             'sources' => $cited ?: ($top ? array_slice($sources, 0, 1) : []),
             'followUps' => ($top || $lesson) ? [self::text($language, 'මේ පාඩමෙන් උදාහරණයක් දෙන්න', 'Give me an example from this lesson', 'Me padamen udaharanayak denna'),
@@ -341,7 +571,8 @@ final class MathTutor
     {
         $sentences = $pages->take(2)->flatMap(fn ($page) => preg_split('/(?<=[.!?])\s+|\n{2,}/', preg_replace('/\n(?!\n)/', ' ', $page->text)))
             ->map(fn ($s) => trim(str_replace('??', '', $s)))
-            ->filter(fn ($s) => mb_strlen($s) > 30 && mb_strlen($s) < 320 && preg_match_all('/\b[a-zA-Z]{3,}\b/', $s) >= 6
+            ->filter(fn ($s) => mb_strlen($s) > 30 && mb_strlen($s) < 320
+                && (preg_match_all('/\b[a-zA-Z]{3,}\b/', $s) >= 6 || preg_match_all('/[\x{0D80}-\x{0DFF}\x{200D}]{2,}/u', $s) >= 5)
                 && preg_match_all('/\(\w\)/', $s) < 2)
             ->unique(fn ($s) => mb_strtolower(preg_replace('/\W+/u', '', $s)));
         $ranked = $sentences->sortByDesc(fn ($s) => preg_match_all('/\b(is called|is known as|is defined|means|formula|rule|always|equal to|=)\b/i', $s))->take($count);

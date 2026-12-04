@@ -2,15 +2,19 @@
 
 namespace Tests\Feature;
 
+use App\Domain\Tutor\FmSinhala;
+use App\Domain\Tutor\GeminiClient;
 use App\Domain\Tutor\LocalSolver;
 use App\Domain\Tutor\MathTutor;
 use App\Domain\Tutor\SyllabusImporter;
 use App\Domain\Tutor\TutorLanguage;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Facades\Storage;
 use Tests\TestCase;
 
 class MathTutorTest extends TestCase
@@ -50,7 +54,7 @@ class MathTutorTest extends TestCase
     public function test_importer_builds_chapters_with_objectives_and_pages(): void
     {
         $summary = (new SyllabusImporter)->import($this->root, [6]);
-        $this->assertSame(['chapters' => 2, 'pages' => 3], $summary[6]);
+        $this->assertSame(['chapters' => 2, 'pages' => 3, 'sinhalaPages' => 0], $summary[6]);
         $fractions = DB::table('syllabus_chapters')->where('grade', 6)->where('number', 9)->first();
         $this->assertStringContainsString('add and subtract proper fractions', $fractions->objectives);
         $this->assertSame(112, (int) $fractions->first_page);
@@ -223,7 +227,8 @@ class MathTutorTest extends TestCase
                 && str_contains($prompt, 'Reply language: Singlish')
                 && str_contains($system, 'REPLY LANGUAGE: SINGLISH') && ! str_contains($system, 'REPLY LANGUAGE: SINHALA')
                 && str_contains($system, 'fraction = භාග (bhaga)')
-                && $request['generationConfig']['thinkingConfig']['thinkingLevel'] === 'high'
+                // The system already worked out 5/4, so Gemini only explains: quick thinking.
+                && $request['generationConfig']['thinkingConfig']['thinkingLevel'] === 'low'
                 && ! isset($request['generationConfig']['temperature']);
         });
 
@@ -276,5 +281,172 @@ class MathTutorTest extends TestCase
         $this->assertSame("Steps 3k thiyenawa.\n1. Guna karanna: 2 × 4 = 8.\n2. Ekathu karanna: 8 + 3 = 11.",
             MathTutor::clean('Steps 3k thiyenawa. 1. Guna karanna: 2 × 4 = 8. 2. Ekathu karanna: 8 + 3 = 11.'));
         $this->assertSame('0.5 + 0.25 = 0.75', MathTutor::clean('0.5 + 0.25 = 0.75'));
+    }
+
+    public function test_fm_font_text_from_the_sinhala_textbooks_becomes_unicode(): void
+    {
+        $cases = [
+            'jD;a;' => 'වෘත්ත', 'fldgi' => 'කොටස', 'fYa%Ksh' => 'ශ්‍රේණිය', 'ls%hdldrlu' => 'ක්‍රියාකාරකම', 'md¾;fïka;=j' => 'පාර්තමේන්තුව',
+            'fuu mdvu wOHhkh lsÍfuka Tng' => 'මෙම පාඩම අධ්‍යයනය කිරීමෙන් ඔබට', 'uqøKh' => 'මුද්‍රණය', 'ish¨' => 'සියලු',
+            'ms<sn`o' => 'පිළිබඳ', 'fndaâ' => 'බෝඩ්', "1'2" => '1.2', '60]la' => '60%ක්', 'ISBN' => 'ISBN', '(a + b)' => '(a + b)',
+            '2x + 3 = 11' => '2x + 3 = 11', 'rEmh' => 'රූපය', 'm,;=re' => 'පලතුරු',
+        ];
+        foreach ($cases as $fm => $unicode) {
+            $this->assertSame($unicode, FmSinhala::convert($fm), "FM text \"$fm\"");
+        }
+        // Text comes from pdftotext -enc Latin1: bytes above 0x7F are the ligatures (Í = රී).
+        $this->assertSame('කිරීම', FmSinhala::fromLatin1("ls\xCDu"));
+        // English words of the book are kept when they are in the English edition's vocabulary.
+        $this->assertSame('Educational Publications', FmSinhala::convert('Educational Publications', ['educational' => true, 'publications' => true]));
+    }
+
+    public function test_sinhala_textbook_pages_are_imported_and_used_for_sinhala_questions(): void
+    {
+        file_put_contents("$this->root/grade-6/text/si-p1.latin1.txt", mb_convert_encoding(implode("\f", [
+            "wOHdmk m%ldYk fomd¾;fïka;=j",
+            "112\n9 Nd.\nfuu mdvu wOHhkh lsÍfuka Tng\n² Nd. y÷kd .ekSug\n9'1 Nd.\nNd.hl by< ixLHdj ,jh o my< ixLHdj yrh o fõ'",
+        ]), 'ISO-8859-1', 'UTF-8'));
+        $summary = (new SyllabusImporter)->import($this->root, [6]);
+        $this->assertSame(1, $summary[6]['sinhalaPages']);
+        $page = DB::table('syllabus_pages')->where('part', 'si-p1')->sole();
+        $this->assertSame(9, (int) $page->chapter_number);
+        $this->assertSame(112, (int) $page->page);
+        $this->assertStringContainsString('භාගයක ඉහළ සංඛ්‍යාව ලවය ද පහළ සංඛ්‍යාව හරය ද වේ.', $page->text);
+
+        $this->actingAs($this->demo('student'));
+        $reply = $this->postJson('/api/v1/tutor/ask', ['message' => 'භාගයක ලවය කියන්නේ මොකක්ද?', 'grade' => 6])->assertOk()->json('messages.1');
+        $this->assertContains('si', collect($reply['sources'])->pluck('medium')->all());
+        $this->assertStringContainsString('ලවය', $reply['content']);
+    }
+
+    public function test_quadratics_are_not_taken_for_linear_equations(): void
+    {
+        $this->assertNull(LocalSolver::solve('x² - 5x + 6 = 0 විසඳන්න', 'si'));
+        $this->assertNull(LocalSolver::solve('solve x^2 + 5x + 6 = 0', 'en'));
+        $this->assertNull(LocalSolver::solve('2x + 3x + 5 = 20', 'en'));
+        $this->assertSame('x = 4', LocalSolver::solve('Solve 2x + 3 = 11.', 'en')['answer']);
+        $this->assertSame('x = 4', LocalSolver::solve('if 2x+3=11 find x', 'en')['answer']);
+        $this->assertSame('x = 5', LocalSolver::solve('3x + 7 = 22 විසඳන්න', 'si')['answer']);
+    }
+
+    public function test_answers_stream_and_google_search_is_used_when_the_textbook_has_no_answer(): void
+    {
+        // No textbook imported and no bank question: the tutor may search the web.
+        config(['learning.gemini_key' => 'test-key', 'learning.tutor_provider' => 'gemini', 'learning.gemini_models' => 'good-model']);
+        $json = json_encode(['answer' => "Pythagoras: a² + b² = c²\nExample: 3, 4, 5", 'finalAnswer' => '', 'sources' => [], 'followUps' => ['Try 6, 8?'], 'lesson' => 0]);
+        [$first, $second] = [mb_substr($json, 0, 30), mb_substr($json, 30)];
+        $chunk = fn (string $text, array $extra = []) => 'data: '.json_encode(['candidates' => [['content' => ['parts' => [['text' => $text]]]] + $extra]])."\n\n";
+        Http::fake(['*good-model:streamGenerateContent*' => Http::response($chunk($first).$chunk($second, ['finishReason' => 'STOP',
+            'groundingMetadata' => ['groundingChunks' => [['web' => ['uri' => 'https://example.org/pythagoras', 'title' => 'example.org']]]]]), 200,
+            ['Content-Type' => 'text/event-stream'])]);
+        $this->actingAs($this->demo('student'));
+
+        $response = $this->post('/api/v1/tutor/ask/stream', ['message' => 'Who discovered the Pythagoras theorem?', 'grade' => 9, 'language' => 'en'],
+            ['Accept' => 'application/json'])->assertOk();
+        $this->assertStringContainsString('text/event-stream', $response->headers->get('Content-Type'));
+        $body = $response->streamedContent();
+        $this->assertStringContainsString('event: delta', $body);
+        preg_match('/event: done\ndata: (.+)\n/', $body, $done);
+        $message = json_decode($done[1], true)['messages'][1];
+        $this->assertSame("Pythagoras: a² + b² = c²\nExample: 3, 4, 5", $message['content']);
+        $this->assertSame(['kind' => 'web', 'url' => 'https://example.org/pythagoras'],
+            collect($message['sources'])->firstWhere('kind', 'web') ? array_intersect_key(collect($message['sources'])->firstWhere('kind', 'web'), ['kind' => 1, 'url' => 1]) : null);
+        Http::assertSent(fn ($request) => isset($request['tools'][0]['google_search']) && str_contains($request['contents'][0]['parts'][0]['text'], 'WEB SEARCH'));
+
+        // A bad request is an ordinary validation error, not a stream.
+        $this->postJson('/api/v1/tutor/ask/stream', ['message' => ''])->assertUnprocessable();
+    }
+
+    public function test_a_model_that_rejects_a_thinking_level_is_retried_at_low(): void
+    {
+        config(['learning.gemini_key' => 'test-key', 'learning.gemini_models' => 'picky-model']);
+        Http::fake(['*picky-model:generateContent' => Http::sequence()
+            ->push(['error' => ['message' => 'Thinking level MINIMAL is not supported for this model.']], 400)
+            ->push(['candidates' => [['content' => ['parts' => [['text' => '{"ok":true}']]]]]])]);
+        $result = (new GeminiClient)->generate('system', [['role' => 'user', 'text' => 'hi']], ['type' => 'OBJECT'], 100, 'minimal');
+        $this->assertSame('{"ok":true}', $result['text']);
+        Http::assertSent(fn ($request) => $request['generationConfig']['thinkingConfig']['thinkingLevel'] === 'low');
+    }
+
+    public function test_answers_come_as_teacher_style_steps(): void
+    {
+        config(['learning.gemini_key' => 'test-key', 'learning.tutor_provider' => 'gemini', 'learning.gemini_models' => 'good-model']);
+        $answer = json_encode(['answer' => 'BODMAS පිළිවෙළට සුළු කරමු.', 'steps' => [
+            ['title' => '1. වරහන්', 'work' => '10 + 3 × 3² − 4', 'note' => '6 ÷ 2 = 3'],
+            ['title' => 'දර්ශක', 'work' => '10 + 3 × 9 − 4', 'note' => '3² = 9'],
+            ['title' => '**ගුණ කිරීම**', 'work' => '10 + 27 − 4', 'note' => '3 × 9 = 27'],
+            ['title' => '', 'work' => '', 'note' => ''],
+        ], 'check' => '10 + 27 − 4 = 33 ✔', 'finalAnswer' => '33', 'tryThis' => '8 + (12 ÷ 4) × 2² = ?', 'sources' => [], 'followUps' => [], 'lesson' => 0],
+            JSON_UNESCAPED_UNICODE);
+        Http::fake(['*' => Http::response(['candidates' => [['content' => ['parts' => [['text' => $answer]]]]]])]);
+        $this->actingAs($this->demo('student'));
+
+        $message = $this->postJson('/api/v1/tutor/ask', ['message' => '10 + (6 ÷ 2) × 3² - 4 සුළු කරන්න', 'grade' => 9])->assertOk()->json('messages.1');
+        $this->assertSame('BODMAS පිළිවෙළට සුළු කරමු.', $message['intro']);
+        $this->assertSame(['වරහන්', 'දර්ශක', 'ගුණ කිරීම'], array_column($message['steps'], 'title'), 'Numbers, Markdown and empty steps are removed.');
+        $this->assertSame('10 + 3 × 9 − 4', $message['steps'][1]['work']);
+        $this->assertSame('10 + 27 − 4 = 33 ✔', $message['check']);
+        $this->assertSame('8 + (12 ÷ 4) × 2² = ?', $message['tryThis']);
+        // The plain-text version (history, translation) has every step too.
+        $this->assertStringContainsString("2. දර්ශක\n   10 + 3 × 9 − 4\n   3² = 9", $message['content']);
+        $this->assertStringContainsString('පරීක්ෂා කිරීම: 10 + 27 − 4 = 33 ✔', $message['content']);
+
+        // While streaming, the intro and the finished steps are passed on.
+        $partial = MathTutor::partialReply('{"answer": "BODMAS", "steps": [{"title": "Brackets", "work": "10 + 3", "note": "6 ÷ 2 = 3"}, {"title": "Ind');
+        $this->assertSame(['intro' => 'BODMAS', 'steps' => [['title' => 'Brackets', 'work' => '10 + 3', 'note' => '6 ÷ 2 = 3']]], $partial);
+        $this->assertNull(MathTutor::partialReply('{"ans'));
+    }
+
+    public function test_without_ai_an_exact_result_is_shown_as_steps(): void
+    {
+        $this->actingAs($this->demo('student'));
+        $message = $this->postJson('/api/v1/tutor/ask', ['message' => '3x + 7 = 22 විසඳන්න', 'grade' => 7])->assertOk()->json('messages.1');
+        $this->assertSame('x = 5', $message['finalAnswer']);
+        $this->assertGreaterThanOrEqual(3, count($message['steps']));
+        $this->assertContains('3x = 22 − 7 = 15', array_column($message['steps'], 'work'));
+        $this->assertNotNull($message['check']);
+    }
+
+    public function test_a_photo_of_a_problem_is_read_solved_and_kept_privately(): void
+    {
+        Storage::fake('local');
+        config(['learning.gemini_key' => 'test-key', 'learning.tutor_provider' => 'gemini', 'learning.gemini_models' => 'good-model']);
+        $answer = json_encode(['answer' => 'Solve the equation in your photo.', 'steps' => [['title' => 'Subtract 3', 'work' => '2x = 8', 'note' => '11 − 3 = 8'],
+            ['title' => 'Divide by 2', 'work' => 'x = 4', 'note' => '8 ÷ 2 = 4']], 'check' => '2 × 4 + 3 = 11 ✔', 'finalAnswer' => 'x = 4',
+            'tryThis' => '3x + 1 = 10', 'sources' => [], 'followUps' => [], 'lesson' => 0]);
+        Http::fake(['*good-model:generateContent' => Http::sequence()
+            ->push(['candidates' => [['content' => ['parts' => [['text' => '{"text": "Solve: 2x + 3 = 11"}']]]]]])
+            ->push(['candidates' => [['content' => ['parts' => [['text' => $answer]]]]]])]);
+        $student = $this->demo('student');
+        $this->actingAs($student);
+
+        $reply = $this->post('/api/v1/tutor/ask', ['message' => '', 'grade' => 8, 'language' => 'en', 'files' => [self::png('homework.png')]],
+            ['Accept' => 'application/json'])->assertOk()->json();
+        [$question, $message] = $reply['messages'];
+        $this->assertSame('Please solve the problem in the attached file, step by step.', $question['content']);
+        $this->assertSame('homework.png', $question['attachments'][0]['name']);
+        $this->assertSame('x = 4', $message['finalAnswer']);
+        // The image went to Gemini, and the text read from it found the exact result.
+        Http::assertSent(fn ($request) => isset($request['contents'][0]['parts'][0]['inlineData']) && str_contains(json_encode($request->data()), 'MUST equal x = 4')
+            && str_contains($request['contents'][0]['parts'][1]['text'], 'UPLOADED FILES'));
+
+        // Only its owner can open the file; deleting the conversation deletes it.
+        $this->get($question['attachments'][0]['url'])->assertOk()->assertHeader('Content-Type', 'image/png');
+        $this->actingAs($this->demo('teacher'))->get($question['attachments'][0]['url'])->assertNotFound();
+        $this->assertCount(1, Storage::disk('local')->allFiles('tutor-attachments'));
+        $this->actingAs($student)->deleteJson('/api/v1/tutor/conversations/'.$reply['conversation']['id'])->assertOk();
+        $this->assertCount(0, Storage::disk('local')->allFiles('tutor-attachments'));
+
+        // Only images and PDFs, at most three.
+        $this->post('/api/v1/tutor/ask', ['files' => [UploadedFile::fake()->create('notes.exe', 10, 'application/x-msdownload')]], ['Accept' => 'application/json'])
+            ->assertUnprocessable();
+        $this->post('/api/v1/tutor/ask', ['message' => 'hi', 'files' => array_map(fn ($i) => self::png("a$i.png"), range(1, 4))], ['Accept' => 'application/json'])
+            ->assertUnprocessable();
+    }
+
+    /** A real (tiny) PNG, so the upload is recognised as image/png without the GD extension. */
+    private static function png(string $name): UploadedFile
+    {
+        return UploadedFile::fake()->createWithContent($name, base64_decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=='));
     }
 }

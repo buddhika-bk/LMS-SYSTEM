@@ -108,3 +108,79 @@
 .tutor-translate button:disabled { opacity: .6; cursor: progress; }
 .mode-tag.translated { background: #eef2ff; color: #2b4cc4; }
 [data-theme="dark"] .mode-tag.translated { background: #22325c; color: #a9c0ff; }
+
+/* Answer being written (streamed) and web sources */
+.tutor-bubble.streaming .meta { display: block; margin-top: 6px; color: var(--muted); font-size: 12px; }
+.tutor-bubble.streaming .bubble-text::after { content: '▍'; margin-left: 2px; color: var(--blue); animation: tutor-caret 1s steps(2) infinite; }
+@keyframes tutor-caret { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .tutor-bubble.streaming .bubble-text::after { animation: none; } }
+.tutor-sources .source-web a { background: #eef2ff; color: #3b4cca; }
+[data-theme="dark"] .tutor-sources .source-web a { background: #232a5c; color: #c7d0ff; }
+
+/* Teacher-style steps: a numbered line down the left, the rule, the maths line on its own "board", and why */
+.tutor-intro { margin-bottom: 4px; }
+.tutor-steps-list { list-style: none; margin: 10px 0 4px; padding: 0; display: grid; gap: 0; }
+.tutor-steps-list li { position: relative; display: grid; grid-template-columns: 30px 1fr; gap: 12px; padding-bottom: 14px; }
+.tutor-steps-list li:not(:last-child)::before { content: ''; position: absolute; left: 14px; top: 30px; bottom: 0; width: 2px; background: color-mix(in srgb, var(--blue) 25%, transparent); }
+.tutor-steps-list .step-no { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--blue); color: #fff; font-weight: 800; font-size: 14px; }
+.tutor-steps-list .step-body { display: grid; gap: 6px; min-width: 0; padding-top: 4px; }
+.tutor-steps-list .step-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; font-weight: 800; font-size: 15px; }
+.tutor-steps-list .step-title small { font-size: 11px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--blue); }
+.tutor-steps-list .step-work { padding: 10px 14px; border-radius: 12px; background: #f3f6fc; border: 1px solid #dbe4f3; font-size: 17px; font-weight: 600;
+  letter-spacing: .01em; white-space: pre-wrap; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.tutor-steps-list .step-note { margin: 0; color: var(--muted); font-size: 14px; white-space: pre-wrap; }
+.tutor-steps-list .step-en { display: block; color: var(--muted); font-weight: 600; font-size: .92em; }
+.tutor-check, .tutor-try { display: grid; gap: 4px; margin-top: 10px; padding: 10px 14px; border-radius: 12px; font-size: 14px; white-space: pre-wrap; }
+.tutor-check { background: #eef8f2; border: 1px solid #cdeedd; color: #155b3d; }
+.tutor-try { background: #fff6e0; border: 1px solid #f6e2a8; color: #6b4a00; }
+.tutor-check strong, .tutor-try strong { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+[data-theme="dark"] .tutor-steps-list .step-work { background: #17223a; border-color: #2a3a5c; }
+[data-theme="dark"] .tutor-check { background: #12382a; border-color: #1f5a42; color: #a7f0cb; }
+[data-theme="dark"] .tutor-try { background: #3a2e10; border-color: #5c4a1c; color: #f5dc9b; }
+
+/* Photos and PDFs with a question */
+.tutor-attach { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; border: 1px solid var(--edge); background: var(--paper); color: var(--blue); cursor: pointer; }
+.tutor-attach:disabled { opacity: .45; cursor: default; }
+.tutor-attach:not(:disabled):hover { border-color: var(--blue); }
+.tutor-picked { list-style: none; margin: 0 0 8px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.tutor-picked li { display: flex; align-items: center; gap: 6px; max-width: 240px; padding: 5px 6px 5px 10px; border-radius: 999px; background: #eef2ff; color: #3b4cca; font-size: 13px; }
+.tutor-picked span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tutor-picked button { display: grid; place-items: center; width: 20px; height: 20px; border: 0; border-radius: 50%; background: transparent; color: inherit; cursor: pointer; }
+.tutor-picked button:hover { background: rgba(59, 76, 202, .15); }
+.tutor-attachments { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+.tutor-attachments img { display: block; width: 120px; height: 90px; object-fit: cover; border-radius: 10px; border: 2px solid rgba(255, 255, 255, .5); }
+.tutor-attachments .file-chip { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 10px; background: rgba(255, 255, 255, .18); color: inherit; font-size: 13px; }
+.tutor-file-input[hidden] { display: none !important; }
+
+/* Roomier reading: the conversation grows down the page (no small inner scroll box), answers use the full width,
+   and the question box stays pinned to the bottom of the screen. */
+.tutor-chat { overflow: visible; min-height: calc(100vh - 140px); grid-template-rows: auto auto auto 1fr auto; }
+.tutor-log { max-height: none; overflow: visible; min-height: 55vh; padding: 24px 28px 28px; gap: 18px; }
+.tutor-bubble { scroll-margin-top: 96px; }
+.tutor-bubble.theirs { max-width: min(100%, 980px); width: 100%; padding: 18px 22px; }
+.tutor-bubble.mine { max-width: 75%; font-size: 15.5px; }
+.bubble-text { font-size: 16px; line-height: 1.75; }
+.tutor-steps-list .step-title { font-size: 16px; }
+.tutor-steps-list .step-work { font-size: 19px; padding: 12px 16px; }
+.tutor-steps-list .step-note { font-size: 15px; }
+.tutor-check, .tutor-try { font-size: 15px; }
+.tutor-input { position: sticky; bottom: 0; z-index: 5; background: var(--paper); border-radius: 0 0 var(--radius, 20px) var(--radius, 20px);
+  box-shadow: 0 -8px 18px -12px #14244640; }
+@media (max-width: 900px) {
+  .tutor-log { padding: 16px 12px 20px; }
+  .tutor-bubble.theirs { padding: 14px 14px; }
+  .tutor-bubble.mine { max-width: 90%; }
+  .tutor-steps-list .step-work { font-size: 17px; }
+}
+/* The pinned question box is solid (the glass panel would let the answer show through it). */
+.tutor-input { background: rgba(255, 255, 255, .94); backdrop-filter: blur(22px) saturate(1.6); -webkit-backdrop-filter: blur(22px) saturate(1.6); border-radius: 0 0 24px 24px; }
+[data-theme="dark"] .tutor-input { background: rgba(16, 29, 62, .95); }
+/* Up to large laptop widths the conversation list moves above the chat, so the answers get the full width. */
+@media (max-width: 1280px) {
+  .tutor-page { grid-template-columns: minmax(0, 1fr); }
+  .tutor-history { position: static; max-height: none; grid-template-columns: auto 1fr; align-items: center; }
+  .tutor-history h2 { display: none; }
+  .tutor-history ul { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; }
+  .tutor-history li { flex: 0 0 auto; max-width: 240px; border: 1px solid var(--edge); }
+  .tutor-history > p { margin: 0; }
+}

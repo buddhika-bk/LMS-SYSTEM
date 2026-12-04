@@ -25,13 +25,18 @@ final class LocalSolver
         if (preg_match('/^\D*?(?<!\d)(\d+)\s+(\d+)\s*\/\s*(\d+)(?![\d\/])\D*$/u', $text, $m) && (int) $m[3] > 0) {
             return self::mixed((int) $m[1], (int) $m[2], (int) $m[3], $language);
         }
-        if (preg_match('/(?<![a-z])(-?\d*)\s*([a-z])\s*([+-])\s*(\d+)\s*=\s*(-?\d+)/', $text, $m)) {
+        // ax + b = c only when that is the whole equation: no powers (x², x^2) and no other terms on either side,
+        // so "x² - 5x + 6 = 0" is never taken for "5x + 6 = 0".
+        if (! preg_match('/[²³^]/u', $text)
+            && preg_match('/(?<![a-z0-9+\-*\/.)])(?<![0-9+\-*\/.)]\s)(-?\d*)\s*([a-z])\s*([+-])\s*(\d+)\s*=\s*(-?\d+)(?!\.\d)(?!\s*[*\/(+\-]\s*[0-9a-z(])(?!\s*[a-z](?![a-z]))/u', $text, $m)) {
             return self::linear($m, $language);
         }
         if (preg_match('/^\D*?(\d+)\s*\/\s*(\d+)\s*([+-])\s*(\d+)\s*\/\s*(\d+)\D*$/', $text, $m)) {
             return self::fractions($m, $language);
         }
-        if (preg_match('/[\d)]\s*[-+*\/]\s*[\d(]/', $text) && preg_match('/^[\d\s+\-*\/().=?]+$/', $expr = trim(preg_replace('/[^\d+\-*\/(). ]/', ' ', $text)))) {
+        // Plain arithmetic only: never when the question has algebra (2x, x^2, a + 3, x²), whose letters would be dropped.
+        $algebra = preg_match('/[\^²³]|\d\s*[a-z](?![a-z])|(?<![a-z])[a-z]\s*[-+*\/=]|[-+*\/=]\s*[a-z](?![a-z])/u', $text);
+        if (! $algebra && preg_match('/[\d)]\s*[-+*\/]\s*[\d(]/', $text) && preg_match('/^[\d\s+\-*\/().=?]+$/', $expr = trim(preg_replace('/[^\d+\-*\/(). ]/', ' ', $text)))) {
             return self::arithmetic($expr, $language);
         }
 

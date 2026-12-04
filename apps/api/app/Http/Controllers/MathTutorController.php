@@ -10,6 +10,8 @@ use App\Domain\WorkspaceAccess;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Log;
+use Illuminate\Support\Facades\Storage;
+use Symfony\Component\HttpFoundation\StreamedResponse;
 
 /**
  * Math tutor chat. The student picks any grade (6–11) and, optionally, a lesson; the tutor then answers from that
@@ -60,6 +62,10 @@ class MathTutorController
     {
         $access = $this->access($request);
         $this->owned($access, $id);
+        // Uploaded files go with the conversation.
+        foreach (DB::table('tutor_messages')->where('conversation_id', $id)->whereNotNull('attachments')->pluck('attachments') as $files) {
+            Storage::disk('local')->delete(array_column(json_decode($files, true) ?: [], 'path'));
+        }
         DB::table('tutor_conversations')->where('id', $id)->delete();
 
         return ['deleted' => $id];
@@ -67,14 +73,77 @@ class MathTutorController
 
     public function ask(Request $request, MathTutor $tutor): array
     {
+        $turn = $this->prepare($request);
+        @set_time_limit(180);
+
+        return $this->save($turn, $tutor->answer(...[...$turn['args'], null, $turn['files']]));
+    }
+
+    private const MAX_FILES = 3;
+
+    /** An uploaded file of one of the user's own questions, shown inline. */
+    public function attachment(Request $request, int $id, int $index)
+    {
+        $access = $this->access($request);
+        $message = DB::table('tutor_messages')->join('tutor_conversations', 'tutor_conversations.id', '=', 'tutor_messages.conversation_id')
+            ->where('tutor_conversations.user_id', $access->user->id)->where('tutor_messages.id', $id)->select('tutor_messages.attachments')->first() ?? abort(404);
+        $file = (json_decode($message->attachments ?? '[]', true) ?: [])[$index] ?? abort(404);
+        abort_unless(Storage::disk('local')->exists($file['path']), 404);
+
+        return Storage::disk('local')->response($file['path'], $file['name'], [
+            'Content-Type' => $file['mime'], 'Cache-Control' => 'private, max-age=86400', 'X-Content-Type-Options' => 'nosniff',
+        ], 'inline');
+    }
+
+    /**
+     * The same as ask(), as server-sent events: "delta" events carry the explanation written so far (about four
+     * times a second), then "done" carries what ask() returns, or "error" a message for the student.
+     */
+    public function askStream(Request $request, MathTutor $tutor): StreamedResponse
+    {
+        $turn = $this->prepare($request); // validation and access errors are ordinary JSON responses
+
+        return response()->stream(function () use ($turn, $tutor) {
+            @set_time_limit(180);
+            $send = function (string $event, array $data): void {
+                echo "event: $event\ndata: ".json_encode($data, JSON_UNESCAPED_UNICODE)."\n\n";
+                if (ob_get_level() > 0) {
+                    @ob_flush();
+                }
+                flush();
+            };
+            $send('start', ['ok' => true]);
+            $last = 0.0;
+            try {
+                $reply = $tutor->answer(...[...$turn['args'], function (array $partial) use ($send, &$last) {
+                    if (microtime(true) - $last >= 0.25) {
+                        $last = microtime(true);
+                        $send('delta', ['text' => MathTutor::clean($partial['intro']), 'steps' => MathTutor::steps($partial['steps'])]);
+                    }
+                }, $turn['files']]);
+                $send('done', $this->save($turn, $reply));
+            } catch (\Throwable $error) {
+                Log::error('Math tutor stream failed.', ['message' => $error->getMessage()]);
+                $send('error', ['message' => app()->getLocale() === 'en' ? 'The tutor could not answer right now. Please try again.'
+                    : 'ගුරුවරයාට දැන් පිළිතුරු දිය නොහැකි විය. නැවත උත්සාහ කරන්න.']);
+            }
+        }, 200, ['Content-Type' => 'text/event-stream; charset=UTF-8', 'Cache-Control' => 'no-cache, no-transform', 'X-Accel-Buffering' => 'no']);
+    }
+
+    /** Validate a question and work out its conversation, grade, lesson, language and history. */
+    private function prepare(Request $request): array
+    {
         $access = $this->access($request);
         $data = $request->validate([
-            'message' => 'required|string|max:1500',
+            'message' => 'nullable|required_without:files|string|max:1500',
             'conversationId' => 'nullable|integer|min:1',
             'topicId' => 'nullable|integer|min:1',
             'chapter' => 'nullable|integer|between:1,60',
             'language' => 'nullable|in:auto,si,en,singlish,both',
             'grade' => 'nullable|integer|between:6,11',
+            // Photos or PDFs of the problem (sent as multipart form data).
+            'files' => 'nullable|array|max:'.self::MAX_FILES,
+            'files.*' => 'file|max:8192|mimetypes:image/jpeg,image/png,image/webp,image/heic,image/heif,application/pdf',
         ]);
         $conversation = ($data['conversationId'] ?? null) ? $this->owned($access, $data['conversationId']) : null;
         $grade = $conversation ? (int) $conversation->grade : (int) ($data['grade'] ?? ($this->grades($access)[0] ?? 6));
@@ -86,28 +155,55 @@ class MathTutorController
         }
         $chapter = ($data['chapter'] ?? null) !== null ? (int) $data['chapter']
             : ($topic?->chapter_number ? (int) $topic->chapter_number : ($conversation?->chapter_number ? (int) $conversation->chapter_number : null));
-        $question = trim($data['message']);
         $history = $conversation ? DB::table('tutor_messages')->where('conversation_id', $conversation->id)->orderBy('id')
             ->get(['role', 'content', 'language'])->all() : [];
         $previous = collect($history)->where('role', 'user')->last()?->language;
-        $language = TutorLanguage::resolve($data['language'] ?? 'auto', $question, $previous);
+        $question = trim((string) ($data['message'] ?? ''));
+        $choice = $data['language'] ?? 'auto';
+        $language = $question === '' && $choice === 'auto'
+            ? ($previous ?: (app()->getLocale() === 'en' ? 'en' : 'si')) // nothing typed: the conversation's or the app's language
+            : TutorLanguage::resolve($choice, $question, $previous);
+        if ($question === '') {
+            // Only a photo or file was sent: the question is the problem in it.
+            $question = match ($language) { 'en' => 'Please solve the problem in the attached file, step by step.',
+                'singlish' => 'Attach karapu file eke thiyena prashnaya step by step wisadanna.', default => 'අමුණා ඇති ගොනුවේ ගැටලුව පියවරෙන් පියවර විසඳන්න.' };
+        }
         $turns = array_map(fn ($row) => ['role' => $row->role, 'content' => $row->content], $history);
+        // Uploaded files are kept privately with the question; the AI gets their contents.
+        $stored = [];
+        $files = [];
+        foreach ($request->file('files', []) as $file) {
+            $stored[] = ['path' => $file->store('tutor-attachments/'.$access->user->id, 'local'), 'name' => mb_substr($file->getClientOriginalName(), 0, 120),
+                'mime' => $file->getMimeType(), 'size' => $file->getSize()];
+            $files[] = ['mime' => $file->getMimeType(), 'data' => base64_encode((string) file_get_contents($file->getRealPath())), 'name' => $file->getClientOriginalName()];
+        }
 
-        @set_time_limit(180);
-        $reply = $tutor->answer((int) $access->user->institution_id, $grade, $chapter, $question, $language, $turns);
+        return ['access' => $access, 'conversation' => $conversation, 'grade' => $grade, 'chapter' => $chapter, 'topic' => $topic,
+            'question' => $question, 'language' => $language, 'attachments' => $stored,
+            'args' => [(int) $access->user->institution_id, $grade, $chapter, $question, $language, $turns], 'files' => $files];
+    }
 
-        $id = DB::transaction(function () use ($access, $conversation, $grade, $chapter, $topic, $question, $language, $reply) {
+    /** Store the question and answer, and return the conversation and the two new messages. */
+    private function save(array $turn, array $reply): array
+    {
+        ['access' => $access, 'conversation' => $conversation, 'grade' => $grade, 'chapter' => $chapter, 'topic' => $topic,
+            'question' => $question, 'language' => $language] = $turn;
+        $id = DB::transaction(function () use ($access, $conversation, $grade, $chapter, $topic, $question, $language, $reply, $turn) {
             $id = $conversation?->id ?? DB::table('tutor_conversations')->insertGetId([
                 'institution_id' => $access->user->institution_id, 'user_id' => $access->user->id, 'grade' => $grade,
                 'topic_id' => $topic?->id, 'chapter_number' => $chapter, 'title' => mb_substr(preg_replace('/\s+/u', ' ', $question), 0, 80),
                 'created_at' => now(), 'updated_at' => now(),
             ]);
+            $json = fn ($value) => $value ? json_encode($value, JSON_UNESCAPED_UNICODE) : null;
             DB::table('tutor_messages')->insert([
                 ['conversation_id' => $id, 'role' => 'user', 'content' => $question, 'final_answer' => null, 'language' => $language, 'mode' => null,
-                    'sources' => null, 'follow_ups' => null, 'created_at' => now()],
+                    'sources' => null, 'follow_ups' => null, 'intro' => null, 'steps' => null, 'check_text' => null, 'try_this' => null,
+                    'attachments' => $json($turn['attachments']), 'attachment_text' => $reply['attachmentText'] ?? null, 'created_at' => now()],
                 ['conversation_id' => $id, 'role' => 'assistant', 'content' => $reply['answer'], 'final_answer' => $reply['finalAnswer'],
                     'language' => $language, 'mode' => $reply['mode'], 'sources' => json_encode($reply['sources'], JSON_UNESCAPED_UNICODE),
-                    'follow_ups' => json_encode($reply['followUps'], JSON_UNESCAPED_UNICODE), 'created_at' => now()],
+                    'follow_ups' => json_encode($reply['followUps'], JSON_UNESCAPED_UNICODE), 'intro' => $reply['intro'] ?? null,
+                    'steps' => $json($reply['steps'] ?? []), 'check_text' => $reply['check'] ?? null, 'try_this' => $reply['tryThis'] ?? null,
+                    'attachments' => null, 'attachment_text' => null, 'created_at' => now()],
             ]);
             DB::table('tutor_conversations')->where('id', $id)->update(['updated_at' => now(), 'chapter_number' => $chapter]);
 
@@ -140,7 +236,8 @@ class MathTutorController
             @set_time_limit(120);
             try {
                 $saved[$data['to']] = $translator->translate($message->content, $message->final_answer,
-                    json_decode($message->follow_ups ?? '[]', true) ?: [], $data['to']);
+                    json_decode($message->follow_ups ?? '[]', true) ?: [], $data['to'], ['intro' => $message->intro,
+                        'steps' => json_decode($message->steps ?? '[]', true) ?: [], 'check' => $message->check_text, 'tryThis' => $message->try_this]);
             } catch (\Throwable $error) {
                 Log::warning('Math tutor translation failed.', ['message' => $error->getMessage()]);
                 abort(503, $data['to'] === 'si' ? 'පරිවර්තනය කළ නොහැකි විය. නැවත උත්සාහ කරන්න.' : 'Could not translate right now. Please try again.');
@@ -157,6 +254,10 @@ class MathTutorController
             'id' => $row->id, 'role' => $row->role, 'content' => $row->content, 'finalAnswer' => $row->final_answer ?? null,
             'language' => $row->language, 'mode' => $row->mode,
             'sources' => json_decode($row->sources ?? '[]', true) ?: [], 'followUps' => json_decode($row->follow_ups ?? '[]', true) ?: [],
+            'intro' => $row->intro ?? null, 'steps' => json_decode($row->steps ?? '[]', true) ?: [], 'check' => $row->check_text ?? null,
+            'tryThis' => $row->try_this ?? null,
+            'attachments' => collect(json_decode($row->attachments ?? '[]', true) ?: [])->values()->map(fn ($file, $i) => ['index' => $i,
+                'name' => $file['name'], 'mime' => $file['mime'], 'url' => "/api/v1/tutor/messages/{$row->id}/attachments/$i"])->all(),
             'translations' => (object) (json_decode($row->translations ?? '{}', true) ?: []),
             'createdAt' => $row->created_at,
         ])->all();
