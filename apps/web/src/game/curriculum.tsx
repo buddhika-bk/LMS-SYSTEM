@@ -80,8 +80,8 @@ export function CurriculumPanel({ levelId, grade, onChange }: { levelId: number;
     {mapping.status === 'changes_requested' && mapping.notes && <Notice tone="info">{t('සමාලෝචකගේ සටහන', 'Reviewer note')}: {mapping.notes}</Notice>}
     {mapping.status === 'approved' && <Notice tone="success">{t(`${mapping.reviewedBy} විසින් ${dateLabel(mapping.reviewedAt, locale)} අනුමත කළා.`, `Signed off by ${mapping.reviewedBy} on ${dateLabel(mapping.reviewedAt, locale)}.`)}{mapping.notes ? ` “${mapping.notes}”` : ''}</Notice>}
     <form className="curriculum-form" onSubmit={save}>
-      <Field label={t('විෂය නිර්දේශ අනුවාදය', 'Curriculum version')}><input maxLength={40} value={form.curriculumVersion} onChange={set('curriculumVersion')} placeholder={t('උදා: 2015 සංශෝධිත', 'e.g. 2015 revised')} /></Field>
-      <Field label={t('පෙළපොත / මොඩියුල සංස්කරණය', 'Textbook or module edition')}><input maxLength={100} value={form.textbookEdition} onChange={set('textbookEdition')} /></Field>
+      <Field label={t('විෂය නිර්දේශ අනුවාදය', 'Curriculum version')}><input maxLength={100} value={form.curriculumVersion} onChange={set('curriculumVersion')} placeholder={t('උදා: 2015 සංශෝධිත', 'e.g. 2015 revised')} /></Field>
+      <Field label={t('පෙළපොත / මොඩියුල සංස්කරණය', 'Textbook or module edition')}><input maxLength={200} value={form.textbookEdition} onChange={set('textbookEdition')} /></Field>
       <Field label={t('පරිච්ඡේදය / මාතෘකාව', 'Chapter or topic')}><input maxLength={180} value={form.chapter} onChange={set('chapter')} /></Field>
       <Field label={t('ඉගෙනුම් ඵල (පේළියකට එකක්)', 'Learning outcomes (one per line)')}><textarea rows={3} value={form.outcomes} onChange={set('outcomes')} /></Field>
       <div className="form-actions">

@@ -23,7 +23,7 @@ class GameManagementController
         $data = $request->validate([
             'grade' => ['required', 'integer', Rule::in(array_keys(GameDefaults::WORLDS))],
             'name' => 'nullable|string|max:120',
-            'curriculumVersion' => 'nullable|string|max:40',
+            'curriculumVersion' => 'nullable|string|max:100',
         ]);
         $institution = $game->user()->institution_id;
         if (DB::table('game_worlds')->where(['institution_id' => $institution, 'grade' => $data['grade']])->exists()) {
@@ -57,7 +57,7 @@ class GameManagementController
         $game->access->requireRole('admin');
         $data = $request->validate([
             'name' => 'sometimes|required|string|max:120',
-            'curriculumVersion' => 'sometimes|nullable|string|max:40',
+            'curriculumVersion' => 'sometimes|nullable|string|max:100',
             'status' => 'sometimes|required|in:draft,published,archived',
         ]);
         DB::transaction(function () use ($game, $data, $id) {

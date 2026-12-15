@@ -36,8 +36,8 @@ class CurriculumController
     {
         [$game, $level] = $this->context($request, $levelId);
         $data = $request->validate([
-            'curriculumVersion' => 'present|nullable|string|max:40',
-            'textbookEdition' => 'present|nullable|string|max:100',
+            'curriculumVersion' => 'present|nullable|string|max:100',
+            'textbookEdition' => 'present|nullable|string|max:200',
             'chapter' => 'present|nullable|string|max:180',
             'learningOutcomes' => 'present|array|max:10',
             'learningOutcomes.*' => 'required|string|max:255|distinct',

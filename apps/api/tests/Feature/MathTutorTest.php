@@ -349,7 +349,8 @@ class MathTutorTest extends TestCase
         preg_match('/event: done\ndata: (.+)\n/', $body, $done);
         $message = json_decode($done[1], true)['messages'][1];
         $this->assertSame("Pythagoras: a² + b² = c²\nExample: 3, 4, 5", $message['content']);
-        $this->assertSame(['kind' => 'web', 'url' => 'https://example.org/pythagoras'],
+        // Equal, not identical: MySQL stores JSON object keys in its own order.
+        $this->assertEquals(['kind' => 'web', 'url' => 'https://example.org/pythagoras'],
             collect($message['sources'])->firstWhere('kind', 'web') ? array_intersect_key(collect($message['sources'])->firstWhere('kind', 'web'), ['kind' => 1, 'url' => 1]) : null);
         Http::assertSent(fn ($request) => isset($request['tools'][0]['google_search']) && str_contains($request['contents'][0]['parts'][0]['text'], 'WEB SEARCH'));
 
