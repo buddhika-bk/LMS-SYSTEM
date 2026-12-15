@@ -32,8 +32,10 @@ class GameProgress
             ->whereIn('level_id', $ids)->where('status', 'in_progress')->pluck('level_id')->flip();
         $miniGames = DB::table('game_level_mini_games')->whereIn('level_id', $ids)->where('is_active', true)
             ->pluck('level_id')->flip();
+        // Latest bonus status per level, except that a completed bonus game stays completed.
         $miniStatus = DB::table('game_mini_game_attempts')->where('profile_id', $profile->id)
-            ->whereIn('level_id', $ids)->orderBy('id')->pluck('status', 'level_id');
+            ->whereIn('level_id', $ids)->orderBy('id')->get(['level_id', 'status'])
+            ->groupBy('level_id')->map(fn ($rows) => $rows->contains('status', 'completed') ? 'completed' : $rows->last()->status);
 
         $previousCompleted = true;
         $states = collect();

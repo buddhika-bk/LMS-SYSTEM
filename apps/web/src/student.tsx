@@ -6,6 +6,7 @@ import { demoText } from './demo-language'
 import { Button, dateLabel, Empty, Field, Icon, Notice, PageTitle, Progress, SectionTitle, Status } from './ui'
 import { StudentLessonFiles } from './lesson-files'
 import { StudentTutes } from './tutes'
+import { ContinueLessons } from './hub/student'
 
 const topicIcons = ['calculator', 'cube', 'function', 'chart'] as const
 const colors = ['blue', 'gold', 'lilac', 'mint']
@@ -27,31 +28,17 @@ function TopicCard({ topic, index }: { topic: Topic; index: number }) {
 export function StudentHome({ data }: { data: Workspace }) {
   const { t } = useLanguage()
   const { user, topics, stats, assignments, attempts } = data
-  const nextTopic = topics.find(topic => topic.mastery < 100) ?? topics[0]
   const nextTask = assignments.find(assignment => !attempts.some(attempt => attempt.assignmentId === assignment.id && [...completedStatuses, 'needs_review'].includes(attempt.status)))
   const firstName = user.name.split(' ')[0]
   return <>
     <div className="greeting">
       <div><h1>{t("ආයුබෝවන්, ", "Hello, ")}{firstName}! <span aria-hidden="true">👋</span></h1>
         <p>{t("අදත් ගණිතය ටිකක් ඉගෙන ගනිමු!", "Ready to learn some math today?")}</p></div>
-      <span className="grade-pill"><Icon name="school" size={19} />{t(" 6 ශ්‍රේණිය · ගණිතය", " Grade 6 · Mathematics")}</span>
+      <span className="grade-pill"><Icon name="school" size={19} />{t(` ${data.classes[0]?.grade ?? ''} ශ්‍රේණිය · ගණිතය`, ` Grade ${data.classes[0]?.grade ?? ''} · Mathematics`)}</span>
     </div>
     <div className="dashboard-grid">
       <div className="dashboard-primary">
-        <section className="learning-hero">
-          <img className="hero-art" src="/math-forms.webp" alt="" width="980" height="653" fetchPriority="high" />
-          <div className="hero-copy">
-            <span className="hero-tag"><Icon name="book" size={16} /> {nextTopic ? t("දිගටම ඉගෙන ගන්න", "Continue learning") : t("ඔබේ ගණිත පාඩම්", "Your math lessons")}</span>
-            <h2>{nextTopic?.title || t("ගණිත ගමන අරඹමු", "Start learning math")}</h2>
-            <p>{nextTopic?.description || t("පාඩම් ලබා ගැනීමට ඔබේ ගුරුවරයා සමඟ සම්බන්ධ වන්න.", "Ask your teacher about adding lessons to your class.")}</p>
-            <Link className="button gold" to={nextTopic ? `/topics/${nextTopic.id}` : '/topics'}>{t("පාඩම බලන්න ", "Open lesson ")}<Icon name="right" size={18} /></Link>
-          </div>
-        </section>
-        <section className="dash-section">
-          <SectionTitle title={t("ගණිත මාතෘකා", "Math topics")}><Link className="text-link" to="/topics">{t("සියල්ල බලන්න ", "View all ")}<Icon name="right" size={17} /></Link></SectionTitle>
-          {topics.length ? <div className="topic-grid dashboard-topics">{topics.slice(0, 4).map((topic, index) => <TopicCard key={topic.id} topic={topic} index={index} />)}</div>
-            : <Empty title={t("තවමත් පාඩම් කිසිවක් නැත", "No lessons yet")} />}
-        </section>
+        <ContinueLessons />
         <section className="dash-section">
           <SectionTitle title={t("මගේ පුහුණුව", "My practice")}><Link className="text-link" to="/practice">{t("සියල්ල බලන්න ", "View all ")}<Icon name="right" size={17} /></Link></SectionTitle>
           {nextTask ? <AssignmentRow assignment={nextTask} data={data} /> : <Empty icon="calculator" title={t("කරන්න ඉතිරි පුහුණු නැත", "You're all caught up")} />}

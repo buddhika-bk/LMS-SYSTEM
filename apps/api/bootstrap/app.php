@@ -15,6 +15,8 @@ return Application::configure(basePath: dirname(__DIR__))
     )
     ->withMiddleware(function (Middleware $middleware) {
         $middleware->append(RequestMetadata::class);
+        // After the session starts, so the signed-in student is known (app/Http/Middleware/EnsureActiveSubscription.php).
+        $middleware->web(append: [\App\Http\Middleware\EnsureActiveSubscription::class]);
         $middleware->redirectGuestsTo(fn (Request $request) => $request->is('api/*') ? null : '/');
     })
     ->withExceptions(function (Exceptions $exceptions) {

@@ -1,8 +1,12 @@
-import { useEffect, useState, type FormEvent, type ReactNode } from 'react'
+import { lazy, Suspense, useEffect, useState, type FormEvent, type ReactNode } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import { api, type User, type Workspace } from './api'
 import { useLanguage } from './language'
 import { Button, Field, Icon, Notice, PageTitle, SectionTitle } from './ui'
+import { Tabs } from './hub/common'
 import './profile.css'
+
+const SubscriptionTab = lazy(() => import('./subscription').then(module => ({ default: module.SubscriptionTab })))
 
 export function ProfileAvatar({ user, large = false }: {
   user: Pick<User, 'name' | 'avatarUrl'>; large?: boolean
@@ -99,8 +103,19 @@ export function Profile({ data, refresh, preferences }: {
     setFile(selected)
   }
 
+  // Students and parents also get a Subscription tab (/profile?tab=subscription).
+  const [params, setParams] = useSearchParams()
+  const hasSubscription = user.role === 'student' || user.role === 'parent'
+  const tab = hasSubscription && params.get('tab') === 'subscription' ? 'subscription' : 'profile'
+
   return <>
-    <PageTitle title={t('මගේ පැතිකඩ', 'My profile')} description={t('ඔබේ නම සහ පැතිකඩ පින්තූරය යාවත්කාලීන කරන්න.', 'Update your personal details and profile photo.')} />
+    <PageTitle title={t('මගේ පැතිකඩ', 'My profile')} description={tab === 'subscription'
+      ? t('ඔබේ දායක සැලසුම, කල් ඉකුත් දිනය සහ ගෙවීම්.', 'Your subscription plan, expiry date and payments.')
+      : t('ඔබේ නම සහ පැතිකඩ පින්තූරය යාවත්කාලීන කරන්න.', 'Update your personal details and profile photo.')} />
+    {hasSubscription && <div className="profile-tabs"><Tabs label={t('පැතිකඩ කොටස්', 'Profile sections')} value={tab}
+      onChange={value => setParams(value === 'subscription' ? { tab: 'subscription' } : {}, { replace: true })}
+      options={[['profile', t('පැතිකඩ', 'Profile')], ['subscription', t('දායකත්වය', 'Subscription')]]} /></div>}
+    {tab === 'subscription' ? <Suspense fallback={<p role="status">{t('පූරණය වෙමින්…', 'Loading…')}</p>}><SubscriptionTab /></Suspense> :
     <div className="management-grid profile-grid">
       <section className="panel action-panel">
         <SectionTitle title={t('ගිණුමේ විස්තර', 'Account details')} />
@@ -146,6 +161,6 @@ export function Profile({ data, refresh, preferences }: {
           <SectionTitle title={t('භාෂාව සහ පෙනුම', 'Language and appearance')} />{preferences}
         </section>}
       </div>
-    </div>
+    </div>}
   </>
 }

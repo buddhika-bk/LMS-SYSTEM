@@ -67,6 +67,15 @@ jobs:
           DB_DATABASE: ganitha_test
           DB_USERNAME: ganitha_test
           DB_PASSWORD: ephemeral-test-password
+      # The full suite (including Game Mode locking, JSON and ledger behaviour) on the production database engine.
+      - run: php artisan test
+        env:
+          DB_CONNECTION: mysql
+          DB_HOST: '127.0.0.1'
+          DB_PORT: '3306'
+          DB_DATABASE: ganitha_test
+          DB_USERNAME: ganitha_test
+          DB_PASSWORD: ephemeral-test-password
 
   ai:
     runs-on: ubuntu-latest

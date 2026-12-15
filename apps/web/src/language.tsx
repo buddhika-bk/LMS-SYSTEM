@@ -29,7 +29,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   const [theme, setTheme] = useState<Theme>(() => load('ganitha.theme') === 'dark' ? 'dark' : 'light')
   useEffect(() => {
     document.documentElement.lang = locale
-    document.title = locale === 'en' ? 'Ganitha Mithura' : 'ගණිත මිතුරා · Ganitha Mithura'
+    document.title = 'mathsfirst.lk · Maths - Sarath C. Pathirana'
     remember('ganitha.locale', locale)
   }, [locale])
   useEffect(() => {

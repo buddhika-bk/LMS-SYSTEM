@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Domain\Notifications;
 use App\Domain\Progress;
+use App\Domain\Subscriptions;
 use App\Domain\WorkspaceAccess;
 use Illuminate\Http\Request;
 use Illuminate\Support\Collection;
@@ -42,12 +43,13 @@ class WorkspaceController
         $members = DB::table('class_members')->whereIn('class_id', $classes->pluck('id'))
             ->whereIn('user_id', $student ? [$user->id] : $students->pluck('id'))->get();
 
-        return [
+        $payload = [
             'user' => AuthController::profile($user),
             'institution' => ['id' => $institution->id, 'name' => $institution->name, 'demo' => (bool) $institution->demo],
             'topics' => $student || $teacher ? $access->topics()->orderBy('id')->get()->map(function ($topic) use ($topicProgress) {
                 return [
                     'id' => $topic->id, 'title' => $topic->title, 'subtitle' => $topic->subtitle, 'grade' => $topic->grade,
+                    'titleEn' => $topic->title_en ?? null, 'chapterNumber' => $topic->chapter_number === null ? null : (int) $topic->chapter_number,
                     'description' => $topic->description, 'slug' => $topic->slug, 'chapter' => $topic->chapter,
                     'page' => $topic->page, 'reading' => $topic->reading, 'example' => $topic->example,
                     'minutes' => $topic->minutes,
@@ -102,7 +104,7 @@ class WorkspaceController
                 ]) : [],
             'preferences' => ['inApp' => (bool) ($preferences?->in_app ?? true), 'email' => (bool) ($preferences?->email ?? false)],
             'notifications' => Notifications::recent($user->id),
-            'features' => ['game' => (bool) config('learning.game_enabled') && ! $parent],
+            'features' => ['game' => \App\Domain\Game\GameRollout::enabledFor($user->institution_id) && ! $parent],
             'stats' => [
                 ...Progress::summary($final), 'assigned' => $assignments->count(),
                 'streak' => self::streak($final), 'studyMinutes' => null,
@@ -121,7 +123,18 @@ class WorkspaceController
                     'studentId' => $link->student_id, 'studentName' => $link->student_name,
                     'verifiedAt' => $link->verified_at, 'consentedAt' => $link->consented_at,
                 ]) : [],
+            // Students: their own subscription; parents: each child's (for renewal reminders and the lock screen).
+            'subscription' => $student ? Subscriptions::brief($user) : null,
+            'childSubscriptions' => $parent ? $access->children()->orderBy('users.name')->get()
+                ->map(fn ($child) => Subscriptions::brief($child))->values() : [],
         ];
+        if ($payload['subscription']['locked'] ?? false) {
+            // An expired student gets no lesson content until the subscription is renewed.
+            $payload['topics'] = [];
+            $payload['assignments'] = [];
+        }
+
+        return $payload;
     }
 
     public static function textbook(object $textbook, bool $includePages = true): array
