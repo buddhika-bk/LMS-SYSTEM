@@ -79,7 +79,7 @@ final class LevelReadiness
                     ->where('game_level_mini_games.level_id', $level->id)->where('game_level_mini_games.is_active', true)
                     ->where('game_mini_games.status', 'active')->value('game_mini_games.title');
                 if (MiniGames\LessonCatalog::for($grade, (int) $level->level_number)) {
-                    // Every Grade 6–11 level has its own lesson game (LessonCatalog); keep it current.
+                    // Every Grade 9–11 level has its own lesson game (LessonCatalog); keep it current.
                     if ($active !== 'Lesson game') {
                         $audit('game.level.mini_game_updated', 'game_level:'.$level->id);
                     }

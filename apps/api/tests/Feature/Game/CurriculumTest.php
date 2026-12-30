@@ -33,7 +33,7 @@ class CurriculumTest extends TestCase
 
         $this->postJson("$url/submit")->assertUnprocessable()->assertJsonValidationErrors('mapping');
         $questions = $this->mapQuestions(2, tagged: false);
-        $this->putJson($url, ['curriculumVersion' => '2015 (revised)', 'textbookEdition' => 'Grade 6 Part I, 2024', 'chapter' => 'Whole numbers',
+        $this->putJson($url, ['curriculumVersion' => '2015 (revised)', 'textbookEdition' => 'Grade 9 Part I, 2024', 'chapter' => 'Whole numbers',
             'learningOutcomes' => ['Reads and writes numbers up to 1 000 000']])->assertOk()
             ->assertJsonPath('mapping.status', 'draft')->assertJsonPath('checklist.missingMetadata', 2);
         $this->postJson("$url/submit")->assertUnprocessable();
@@ -68,7 +68,7 @@ class CurriculumTest extends TestCase
     {
         $this->approve();
         $url = "/api/v1/teacher/game/levels/{$this->level}/curriculum";
-        $this->actingAs($this->demo('teacher'))->putJson($url, ['curriculumVersion' => '2015 (revised)', 'textbookEdition' => 'Grade 6 Part I, 2024',
+        $this->actingAs($this->demo('teacher'))->putJson($url, ['curriculumVersion' => '2015 (revised)', 'textbookEdition' => 'Grade 9 Part I, 2024',
             'chapter' => 'Whole numbers and place value', 'learningOutcomes' => ['Reads and writes numbers']])->assertJsonPath('mapping.status', 'draft');
 
         $this->approve();

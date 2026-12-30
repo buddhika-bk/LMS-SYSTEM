@@ -9,7 +9,7 @@ This page explains how teachers add quiz questions to Game Mode, lesson by lesso
 ## 1. Choose the grade and lesson
 
 1. **Grade** — choose 6, 7, 8, 9, 10 or 11. A grade shows "(no world yet)" until an administrator creates its game world (Game management → Create world). You only see grades you teach.
-2. **Lesson (level)** — lessons are listed in textbook order, for example *Level 7 · Chapter 9: Fractions*. Each game level covers one textbook chapter. Where Grade 6 has more chapters than levels, one level covers two short chapters (5 + 6, 7 + 8, 15 + 16, 18 + 19, 22 + 23), and each chapter appears as its own lesson in the list.
+2. **Lesson (level)** — lessons are listed in textbook order, for example *Level 7 · Chapter 9: Fractions*. Each game level covers one textbook chapter. Longer lessons are divided into several levels.
 
 The line under the pickers shows the level's status, how many **approved** questions it has against how many a quiz needs, and how many drafts are waiting for approval.
 
@@ -52,42 +52,12 @@ An approved question cannot be edited, so past quiz results stay accurate. To re
 - A level can be published only when its pool has enough approved questions and, in production, a second teacher or an administrator has signed off the curriculum mapping (see [game-curriculum-guide.md](game-curriculum-guide.md)).
 - Students answer in Sinhala or English; marking is identical in both.
 
-## 5. Starter content for Grade 6 (draft)
-
-A starter set of **375 bilingual draft questions** (15 per chapter, all 25 Grade 6 chapters) was written to follow the official NIE syllabus and the Educational Publications Department Grade 6 Mathematics textbooks, Parts I and II. It mixes multiple choice, true/false and numeric questions at three difficulty levels.
-
-They are **drafts written by the development team, not by a subject specialist**. Before students use them, a teacher must read each question, correct anything that does not match the textbook's wording or method, and approve it.
-
-Load them into a school with:
-
-```powershell
-php artisan game:import-curriculum 6 --institution=<id> --author=<teacher user id>
-```
-
-- Running the command again never duplicates questions.
-- It names each level after its chapter(s), links the chapters, and fills the level's curriculum version, textbook edition, chapter and learning outcomes.
-- It never publishes a level or approves a question.
-- The source files are in `apps/api/database/curriculum/grade-6/`: `manifest.json` lists the levels and chapters, and `chapter-XX.json` holds each chapter's questions.
-
-## 6. Starter content for Grade 7 (draft)
-
-**435 bilingual draft questions** (15 per chapter, all 29 Grade 7 chapters), written from the EPD Grade 7 Mathematics textbooks, Parts I and II. Grade 7 has 29 chapters for 20 levels, so nine levels cover two neighbouring chapters (1 + 2, 3 + 4, 5 + 6, 16 + 17, 19 + 20, 21 + 22, 23 + 24, 26 + 27, 28 + 29).
-
-An administrator first creates the Grade 7 world (Game management → Create world), then:
-
-```powershell
-php artisan game:import-curriculum 7 --institution=<id> --author=<teacher user id>
-```
-
-The authoring screen shows a grade only to teachers who have a class in that grade. The author named in the command must teach a Grade 7 class to review and approve these drafts on screen.
-
-## 7. Starter content for Grades 8–11 (draft)
+## 5. Starter content for Grades 9–11 (draft)
 
 Every grade has 15 hand-written bilingual drafts per chapter, a mix of multiple choice, true/false and numeric questions. Since 2026-12-01 each grade has 100 levels (2–7 per lesson, ending with a review level) of 10 questions each; the planner adds bilingual multiple-choice questions generated from the lesson topics (`"generated": true`) so every level has a pool of 12. See [game-lesson-games.md](game-lesson-games.md).
 
 | Grade | Chapters | Textbooks | Two-chapter levels | Drafts |
 | --- | --- | --- | --- | --- |
-| 8 | 30 | Parts I–II | 2 + 3, 4 + 5, 6 + 7, 10 + 11, 13 + 14, 15 + 16, 17 + 18, 20 + 21, 23 + 24, 28 + 29 | 450 |
 | 9 | 28 | Parts I–III | 3 + 4, 5 + 6, 9 + 10, 11 + 12, 16 + 17, 21 + 22, 24 + 25, 26 + 27 | 420 |
 | 10 | 32 | Parts I–II | 1 + 2, 3 + 4, 6 + 7, 8 + 9, 10 + 11, 12 + 13, 16 + 17, 19 + 20, 22 + 23, 25 + 26, 27 + 28, 31 + 32 | 480 |
 | 11 | 25 | Parts I–III | 2 + 3, 4 + 5, 6 + 7, 19 + 20, 23 + 24 | 375 |
@@ -105,7 +75,7 @@ The author must teach a class in that grade to see the drafts on screen. Running
 - Numeric answers are marked exactly. Where a question needs rounding, the prompt says so, for example "to 2 decimal places".
 - Questions that rely on a diagram in the textbook were rewritten to give the facts in words.
 
-## 8. Making the first levels playable quickly
+## 6. Making the first levels playable quickly
 
 To open the first levels of a grade from its imported textbook questions without approving them one by one, an administrator runs:
 
@@ -122,4 +92,4 @@ For each listed level, the command:
 
 Every step is recorded in the audit log under the named administrator. Running it again changes nothing. Teachers can still edit, unlink or archive any of these questions afterwards.
 
-**Current state (2026-11-29, local database):** levels 1–5 of Grades 6–11 are published and use only textbook questions (690 approved). Grade 11 has only one bonus game, Strategy Arena, for all five levels, because it is the only active game for Grade 11. Levels 6–20 are still drafts.
+**Current state (2026-12-30, local database):** levels 1–10 of Grades 9–11 are published. Levels 11–100 are drafts.

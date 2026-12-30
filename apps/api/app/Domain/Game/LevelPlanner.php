@@ -49,20 +49,6 @@ final class LevelPlanner
 
     /** Grade => chapter => LessonTopics topics that teach that textbook lesson (first = main topic). */
     public const CHAPTER_TOPICS = [
-        6 => [1 => ['circle'], 2 => ['placevalue'], 3 => ['wholeops'], 4 => ['time'], 5 => ['rounding', 'placevalue'], 6 => ['rounding'],
-            7 => ['angles'], 8 => ['directions', 'angles'], 9 => ['fractions'], 10 => ['sets'], 11 => ['factors'], 12 => ['planefig'],
-            13 => ['decimals'], 14 => ['patterns', 'factors'], 15 => ['length'], 16 => ['volume'], 17 => ['solids'], 18 => ['algebra'],
-            19 => ['algebra'], 20 => ['mass'], 21 => ['ratio'], 22 => ['data'], 23 => ['data'], 24 => ['indices'], 25 => ['area', 'perimeter']],
-        7 => [1 => ['symmetry'], 2 => ['sets'], 3 => ['wholeops'], 4 => ['factors'], 5 => ['indices'], 6 => ['time'], 7 => ['parallel'],
-            8 => ['integers'], 9 => ['complementary', 'angles'], 10 => ['fractions'], 11 => ['decimals'], 12 => ['algebra'], 13 => ['mass'],
-            14 => ['planefig', 'triangles'], 15 => ['equations'], 16 => ['length', 'perimeter'], 17 => ['area'], 18 => ['circle'], 19 => ['volume'],
-            20 => ['volume'], 21 => ['ratio'], 22 => ['percentage'], 23 => ['cartesian'], 24 => ['triangles', 'planefig'], 25 => ['solids'],
-            26 => ['data'], 27 => ['scale'], 28 => ['tessellation', 'polygon'], 29 => ['probability']],
-        8 => [1 => ['patterns'], 2 => ['perimeter'], 3 => ['angles', 'complementary'], 4 => ['integers'], 5 => ['algebra'], 6 => ['solids'],
-            7 => ['factors'], 8 => ['sqrt'], 9 => ['mass'], 10 => ['indices'], 11 => ['symmetry'], 12 => ['triangles', 'polygon'],
-            13 => ['fractions'], 14 => ['fractions'], 15 => ['decimals'], 16 => ['ratio'], 17 => ['equations'], 18 => ['percentage'],
-            19 => ['sets'], 20 => ['area'], 21 => ['time'], 22 => ['volume'], 23 => ['circle'], 24 => ['bearing', 'directions'],
-            25 => ['cartesian', 'integers'], 26 => ['triangles'], 27 => ['data'], 28 => ['scale'], 29 => ['probability'], 30 => ['tessellation', 'polygon']],
         9 => [1 => ['patterns', 'ap'], 2 => ['binary'], 3 => ['fractions'], 4 => ['percentage'], 5 => ['algebra'], 6 => ['factorquad', 'algebra'],
             7 => ['axioms'], 8 => ['parallel'], 9 => ['volume'], 10 => ['ratio'], 11 => ['calculator'], 12 => ['indices'],
             13 => ['scinot', 'rounding'], 14 => ['loci'], 15 => ['equations'], 16 => ['triangles'], 17 => ['algebra', 'equations'],
@@ -85,6 +71,9 @@ final class LevelPlanner
     {
         $manifestFile = $directory.'/manifest.json';
         $manifest = self::read($manifestFile);
+        if (self::handPlanned($directory)) {
+            throw new RuntimeException('Some levels of this grade were planned by hand from a term module; re-planning would overwrite them.');
+        }
         $files = glob($directory.'/chapter-*.json') ?: [];
         sort($files);
         $chapters = [];
@@ -174,6 +163,12 @@ final class LevelPlanner
         file_put_contents($manifestFile, json_encode($manifest, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES)."\n");
 
         return ['levels' => count($levels), 'chapters' => count($chapters), 'generated' => $generated, 'handwritten' => $handwritten];
+    }
+
+    /** Grades with levels planned from a term module (see chapter files with a "slug") are never re-planned. */
+    public static function handPlanned(string $directory): bool
+    {
+        return ! empty(self::read($directory.'/manifest.json')['handPlannedLevels']);
     }
 
     public static function poolFor(int $level): int

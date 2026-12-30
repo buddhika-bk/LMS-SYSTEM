@@ -24,7 +24,7 @@ class QuestionBankTest extends TestCase
 
     public function test_every_grade_plans_a_bank_of_fifty_distinct_questions_for_levels_one_to_ten(): void
     {
-        foreach (range(6, 11) as $grade) {
+        foreach (\App\Domain\Grades::ALL as $grade) {
             $manifest = json_decode((string) file_get_contents(database_path("curriculum/grade-$grade/manifest.json")), true);
             $questions = collect(glob(database_path("curriculum/grade-$grade/chapter-*.json")))
                 ->flatMap(fn ($file) => json_decode((string) file_get_contents($file), true)['questions'])->keyBy('key');
@@ -36,6 +36,23 @@ class QuestionBankTest extends TestCase
                     $this->assertTrue($questions->has($key), "Grade $grade level {$level['number']}: $key is missing");
                 }
             }
+        }
+    }
+
+    public function test_a_grade_planned_by_hand_from_a_term_module_is_never_replanned(): void
+    {
+        $folder = sys_get_temp_dir().'/term-module-'.uniqid();
+        mkdir($folder);
+        file_put_contents("$folder/manifest.json", $before = json_encode(['grade' => 9, 'handPlannedLevels' => [1], 'levels' => []]));
+        try {
+            \App\Domain\Game\LevelPlanner::write(9, $folder);
+            $this->fail('A hand-planned grade was planned again.');
+        } catch (\RuntimeException $error) {
+            $this->assertStringContainsString('planned by hand', $error->getMessage());
+            $this->assertSame($before, file_get_contents("$folder/manifest.json"));
+        } finally {
+            unlink("$folder/manifest.json");
+            rmdir($folder);
         }
     }
 
@@ -62,8 +79,8 @@ class QuestionBankTest extends TestCase
     public function test_a_student_works_through_the_whole_bank_before_any_question_repeats(): void
     {
         $institution = (int) DB::table('institutions')->where('demo', true)->value('id');
-        CurriculumImport::run(database_path('curriculum/grade-6'), $institution, $this->demo('teacher')->id);
-        $this->artisan('game:ready-levels', ['grade' => 6, '--levels' => '1', '--institution' => $institution, '--reviewer' => $this->demo('admin')->id, '--textbook-only' => true])
+        CurriculumImport::run(database_path('curriculum/grade-9'), $institution, $this->demo('teacher')->id);
+        $this->artisan('game:ready-levels', ['grade' => 9, '--levels' => '1', '--institution' => $institution, '--reviewer' => $this->demo('admin')->id, '--textbook-only' => true])
             ->assertExitCode(0);
         $level = (int) DB::table('game_levels')->where('level_number', 1)->value('id');
         $this->actingAs($this->demo('student'));

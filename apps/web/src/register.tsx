@@ -1,6 +1,6 @@
-import { useMemo, useState, type FormEvent, type ReactNode } from 'react'
+import { useState, type FormEvent, type ReactNode } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { ApiError, api } from './api'
+import { ApiError, api, GRADES } from './api'
 import { MathBackdrop } from './backdrop'
 import { useLanguage } from './language'
 import { whatsappLink, TEACHER_PHONE_DISPLAY } from './contact'
@@ -96,7 +96,7 @@ export function Register({ onRegistered }: { onRegistered: () => Promise<void> }
     } finally { setBusy(false) }
   }
 
-  const grades = useMemo(() => [6, 7, 8, 9, 10, 11], [])
+  const grades = GRADES
   const field = (key: string) => errors[key]
 
   return <><MathBackdrop /><main className="auth-layout register-layout" id="main-content">
@@ -158,7 +158,7 @@ export function Register({ onRegistered }: { onRegistered: () => Promise<void> }
             <Input label={t('සම්බන්ධතාව', 'Relationship')} error={field('parent.relationship')}>
               <select value={parent.relationship} onChange={e => setParent({ ...parent, relationship: e.target.value })}>
                 <option value="mother">{t('මව', 'Mother')}</option><option value="father">{t('පියා', 'Father')}</option><option value="guardian">{t('භාරකරු', 'Guardian')}</option></select></Input>
-            <Input label={t('දෙමාපියන්ගේ ජංගම අංකය', 'Parent’s mobile number')} error={field('parent.phone')} hint={t('WhatsApp සහ දැනුම්දීම් සඳහා.', 'For WhatsApp and updates.')}>
+            <Input label={t('දෙමාපියන්ගේ ජංගම අංකය', 'Parent’s mobile number')} error={field('parent.phone')} hint={t('වට්ස්ඇප් සහ දැනුම්දීම් සඳහා.', 'For WhatsApp and updates.')}>
               <input type="tel" inputMode="tel" placeholder="077 123 4567" value={parent.phone} onChange={e => setParent({ ...parent, phone: e.target.value })} /></Input>
             <Input label={t('දෙමාපියන්ගේ ඊමේල්', 'Parent’s email')} error={field('parent.email')} hint={t('දෙමාපිය ගිණුමට පිවිසීමට.', 'Used to log in to the parent account.')}>
               <input type="email" autoComplete={who === 'parent' ? 'email' : 'off'} value={parent.email} onChange={e => setParent({ ...parent, email: e.target.value })} /></Input>
@@ -193,7 +193,7 @@ export function Register({ onRegistered }: { onRegistered: () => Promise<void> }
         </form>
         <p className="auth-switch">{t('දැනටමත් ගිණුමක් තිබේද?', 'Already have an account?')} <Link to="/login">{t('පිවිසෙන්න', 'Log in')}</Link></p>
         <a className="auth-help" href={whatsappLink(t('ආයුබෝවන් සර්, ලියාපදිංචි වීමට උදව් අවශ්‍යයි.', 'Hello Sir, I need help registering.'))} target="_blank" rel="noopener noreferrer">
-          <Icon name="whatsapp" size={17} />{t(`උදව් අවශ්‍යද? WhatsApp ${TEACHER_PHONE_DISPLAY}`, `Need help? WhatsApp ${TEACHER_PHONE_DISPLAY}`)}</a>
+          <Icon name="whatsapp" size={17} />{t(`උදව් අවශ්‍යද? වට්ස්ඇප් ${TEACHER_PHONE_DISPLAY}`, `Need help? WhatsApp ${TEACHER_PHONE_DISPLAY}`)}</a>
       </div>
       <SiteFooter />
     </section>

@@ -12,6 +12,7 @@ import { Messages } from './messages'
 import { Profile, ProfileAvatar } from './profile'
 import { LearnerProgress, PracticeAttempt, PracticeList, StudentHome, TopicLesson, Topics, Tutor } from './student'
 import { StudentTute, StudentTutes, TeacherTuteProgress } from './tutes'
+import { notificationText } from './notification-text'
 import { Brand, Button, dateLabel, Empty, Field, Icon, Notice, PageTitle, type IconName, SiteFooter, APP_NAME } from './ui'
 
 const menu: Record<Role, { path: string; text: readonly [string, string]; icon: IconName }[]> = {
@@ -20,6 +21,7 @@ const menu: Record<Role, { path: string; text: readonly [string, string]; icon: 
     { path: '/topics', text: ["ගණිත පාඩම්", "Math lessons"] as const, icon: 'book' },
     { path: '/practice', text: ["පුහුණුව", "Practice"] as const, icon: 'calculator' },
     { path: '/tutes', text: ['මගේ ටියුට්', 'My tutes'], icon: 'file' },
+    { path: '/online-classes', text: ['මාර්ගගත පන්ති', 'Online classes'], icon: 'video' },
     { path: '/tutor', text: ["ගණිත සහායක", "Math tutor"] as const, icon: 'spark' },
     { path: '/messages', text: ['පණිවිඩ', 'Messages'], icon: 'messages' },
     { path: '/progress', text: ["මගේ ප්‍රගතිය", "My progress"] as const, icon: 'bars' },
@@ -28,15 +30,19 @@ const menu: Record<Role, { path: string; text: readonly [string, string]; icon: 
     { path: '/dashboard', text: ["ගුරු වැඩබිම", "Teacher dashboard"] as const, icon: 'home' },
     { path: '/classes', text: ["පන්ති සහ සිසුන්", "Classes and students"] as const, icon: 'school' },
     { path: '/textbooks', text: ['පාඩම් ගොනු', 'Lesson files'], icon: 'book' },
+    { path: '/online-classes', text: ['මාර්ගගත පන්ති', 'Online classes'], icon: 'video' },
     { path: '/questions', text: ["ප්‍රශ්න බැංකුව", "Question bank"] as const, icon: 'calculator' },
     { path: '/assessments', text: ["පුහුණු පත්‍ර", "Assignments"] as const, icon: 'file' },
     { path: '/reviews', text: ["පිළිතුරු සමාලෝචනය", "Review answers"] as const, icon: 'check' },
+    { path: '/student-files', text: ['සිසුන්ගේ ලේඛන', 'Student documents'], icon: 'layers' },
     { path: '/tutor', text: ["ගණිත සහායක", "Math tutor"] as const, icon: 'spark' },
     { path: '/messages', text: ['පණිවිඩ', 'Messages'], icon: 'messages' },
     { path: '/payments', text: ['දායක ගෙවීම්', 'Subscription payments'], icon: 'coins' },
   ],
   parent: [
     { path: '/dashboard', text: ["දරුවන්ගේ ප්‍රගතිය", "Learner progress"] as const, icon: 'chart' },
+    { path: '/children', text: ['යැවූ වැඩ', 'Submitted work'], icon: 'file' },
+    { path: '/game-report', text: ['ක්‍රීඩා වාර්තාව', 'Game report'], icon: 'game' },
     { path: '/preferences', text: ["දැනුම්දීම් සැකසුම්", "Notification settings"] as const, icon: 'settings' },
   ],
   admin: [
@@ -65,6 +71,11 @@ const PracticeHub = lazy(() => import('./hub/student').then(module => ({ default
 const PracticeRunner = lazy(() => import('./hub/student').then(module => ({ default: module.PracticeRunner })))
 const MyTutesHub = lazy(() => import('./hub/student').then(module => ({ default: module.MyTutesHub })))
 const ProgressHub = lazy(() => import('./hub/student').then(module => ({ default: module.ProgressHub })))
+const OnlineClassesStudent = lazy(() => import('./hub/media').then(module => ({ default: module.OnlineClassesStudent })))
+const OnlineClassesTeacher = lazy(() => import('./hub/media').then(module => ({ default: module.OnlineClassesTeacher })))
+const StudentFiles = lazy(() => import('./hub/media').then(module => ({ default: module.StudentFiles })))
+const ChildSubmissions = lazy(() => import('./hub/parent').then(module => ({ default: module.ChildSubmissions })))
+const GameReport = lazy(() => import('./hub/parent').then(module => ({ default: module.GameReport })))
 const QuestionBankHub = lazy(() => import('./hub/teacher').then(module => ({ default: module.QuestionBankHub })))
 const LessonAssignmentsHub = lazy(() => import('./hub/teacher').then(module => ({ default: module.LessonAssignmentsHub })))
 const ReviewsHub = lazy(() => import('./hub/teacher').then(module => ({ default: module.ReviewsHub })))
@@ -193,7 +204,7 @@ export function App() {
       <Route path="/" element={<Suspense fallback={null}><LandingPage appearance={<AppearanceControls save={savePreferences} />} /></Suspense>} />
       <Route path="/home" element={<Navigate to="/" replace />} />
       <Route path="/register" element={<Suspense fallback={null}><Register onRegistered={registered} /></Suspense>} />
-      <Route path="/demo-login" element={<SignIn demoMode signIn={signIn} connectionError={connectionError} appearance={<AppearanceControls save={savePreferences} />} />} />
+      <Route path="/demo-login" element={!import.meta.env.DEV ? <Navigate to="/login" replace /> : <SignIn demoMode signIn={signIn} connectionError={connectionError} appearance={<AppearanceControls save={savePreferences} />} />} />
       <Route path="*" element={<SignIn signIn={signIn} connectionError={connectionError} appearance={<AppearanceControls save={savePreferences} />} />} />
     </Routes>
   }
@@ -247,7 +258,8 @@ function AppearanceControls({ save, captions = false }: { save: SavePreferences;
 
 /**
  * Professional sign-in for students, parents and staff. The demo accounts are not offered here; they live on a
- * separate link, /demo-login, which shows the same form plus one-click demo sign-in.
+ * separate link, /demo-login, which shows the same form plus one-click demo sign-in. It exists only on the
+ * development server: the live site sends /demo-login to /login and its code has no demo password.
  */
 function SignIn({ signIn, connectionError, appearance, demoMode = false }: {
   signIn: (email: string, password: string) => Promise<void>; connectionError: string; appearance: ReactNode; demoMode?: boolean
@@ -279,7 +291,7 @@ function SignIn({ signIn, connectionError, appearance, demoMode = false }: {
         <p>{t('ඔබේ පාඩම්, පුහුණුව, ක්‍රීඩා සහ ප්‍රගතිය — ඔබ නතර කළ තැනින්ම.', 'Your lessons, practice, games and progress — right where you left off.')}</p>
         <ul className="auth-points">
           <li><Icon name="tick" size={18} />{t('සිසුන් සහ දෙමාපියන් සඳහා', 'For students and parents')}</li>
-          <li><Icon name="tick" size={18} />{t('6–11 ශ්‍රේණි, සිංහල සහ ඉංග්‍රීසි', 'Grades 6–11, Sinhala and English')}</li>
+          <li><Icon name="tick" size={18} />{t('9–11 ශ්‍රේණි, සිංහල සහ ඉංග්‍රීසි', 'Grades 9–11, Sinhala and English')}</li>
           <li><Icon name="tick" size={18} />{t('ආරක්ෂිත, පෞද්ගලික ගිණුම්', 'Secure, private accounts')}</li>
         </ul>
       </div>
@@ -309,7 +321,7 @@ function SignIn({ signIn, connectionError, appearance, demoMode = false }: {
           <div className="auth-row"><span /><Link className="text-link" to="/forgot-password">{t("මුරපදය අමතකද?", "Forgot your password?")}</Link></div>
           <Button type="submit" disabled={busy} className="full">{busy ? t("පිවිසෙමින්…", "Logging in…") : <><Icon name="login" size={19} />{t("පිවිසෙන්න", "Log in")}</>}</Button>
         </form>
-        {demoMode && <section className="demo-panel"><h3><Icon name="spark" size={16} filled />{t("ආදර්ශ ගිණුමකින් අත්හදා බලන්න", "Try a demo account")}</h3>
+        {import.meta.env.DEV && demoMode && <section className="demo-panel"><h3><Icon name="spark" size={16} filled />{t("ආදර්ශ ගිණුමකින් අත්හදා බලන්න", "Try a demo account")}</h3>
           <div>{(Object.keys(roleLabels) as Role[]).map(role => <Button variant="outline" key={role} disabled={busy}
             onClick={() => login(`${role}@demo.mathpath.lk`, 'MathpathDemo!26')}><Icon name={demoIcons[role]} size={18} /> {t(...roleLabels[role])}</Button>)}</div>
         </section>}
@@ -391,7 +403,7 @@ function Notifications({ data, refresh }: { data: Workspace; refresh: () => Prom
       {error && <Notice>{error}</Notice>}
       {data.notifications.length ? <ul className="notification-list">{data.notifications.map(item => <li key={item.id}>
         <button type="button" className={item.readAt ? '' : 'unread'} onClick={() => void visit(item)}>
-          <strong>{item.title}</strong><span>{item.message}</span><small>{dateLabel(item.createdAt, locale)}</small>
+          <strong>{notificationText(locale, item).title}</strong><span>{notificationText(locale, item).message}</span><small>{dateLabel(item.createdAt, locale)}</small>
         </button>
       </li>)}</ul> : <p>{t("අලුත් දැනුම්දීම් නැත.", "No new notifications.")}</p>}
     </section>
@@ -416,7 +428,7 @@ function Shell({ data, signOut, connectionError, refresh, savePreferences, prefe
   }, [menuOpen])
   const gameEnabled = Boolean(data.features?.game)
   const gameItem = gameEnabled ? gameMenu[user.role] : undefined
-  const navItems = gameItem ? [...menu[user.role].slice(0, user.role === 'student' ? 4 : menu[user.role].length), gameItem, ...(user.role === 'student' ? menu.student.slice(4) : [])] : menu[user.role]
+  const navItems = gameItem ? [...menu[user.role].slice(0, user.role === 'student' ? 5 : menu[user.role].length), gameItem, ...(user.role === 'student' ? menu.student.slice(5) : [])] : menu[user.role]
   const activePage = navItems.find(item => item.path === '/dashboard' ? location.pathname === '/dashboard' : location.pathname.startsWith(item.path))
   const props = { data, refresh }
   const isStaff = user.role === 'teacher' || user.role === 'admin'
@@ -498,8 +510,9 @@ function Shell({ data, signOut, connectionError, refresh, savePreferences, prefe
             <Route path="/practice/lesson/:id" element={<PracticeRunner key={location.pathname} />} />
             <Route path="/practice/:id" element={<PracticeAttempt key={location.pathname} {...props} />} />
             <Route path="/tutes" element={<MyTutesHub data={data} />} />
-            <Route path="/tutes/:id" element={<StudentTute key={location.pathname} topics={data.topics} />} />
+            <Route path="/tutes/:id" element={<StudentTute key={location.pathname} topics={data.topics} userId={user.id} />} />
             <Route path="/progress" element={<ProgressHub />} />
+            <Route path="/online-classes" element={<OnlineClassesStudent />} />
           </>}
           {canMessage && <>
             <Route path="/tutor" element={<MathTutorPage data={data} />} />
@@ -509,6 +522,8 @@ function Shell({ data, signOut, connectionError, refresh, savePreferences, prefe
           {isStaff && <Route path="/payments" element={<PaymentApprovals />} />}
           {(user.role === 'student' || user.role === 'parent') && <Route path="/checkout" element={<Checkout />} />}
           {user.role === 'teacher' && <>
+            <Route path="/online-classes" element={<OnlineClassesTeacher data={data} />} />
+            <Route path="/student-files" element={<StudentFiles data={data} />} />
             <Route path="/textbooks" element={<TeacherLessonFiles {...props} />} />
             <Route path="/tutes/:id/class-progress" element={<TeacherTuteProgress key={location.pathname} topics={data.topics} />} />
             <Route path="/questions" element={<QuestionBankHub {...props} />} />
@@ -519,6 +534,9 @@ function Shell({ data, signOut, connectionError, refresh, savePreferences, prefe
             <Route path="/users" element={<Users {...props} />} />
             <Route path="/audit" element={<Audit data={data} />} />
           </>}
+          {(user.role === 'student' || user.role === 'parent') && <Route path="/game-report" element={<GameReport data={data} />} />}
+          {user.role === 'parent' && <Route path="/children" element={<ChildSubmissions data={data} />} />}
+          {user.role === 'parent' && <Route path="/children/:id/work" element={<ChildSubmissions data={data} />} />}
           {user.role === 'parent' && <Route path="/preferences" element={<ParentSettings {...props} />} />}
           <Route path="/profile" element={<Profile {...props} preferences={<AppearanceControls save={savePreferences} captions />} />} />
           <Route path="/help" element={<PublicInformation help inside />} />

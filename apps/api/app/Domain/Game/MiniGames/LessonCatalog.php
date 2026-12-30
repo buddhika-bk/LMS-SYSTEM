@@ -3,7 +3,7 @@
 namespace App\Domain\Game\MiniGames;
 
 /**
- * One lesson game per level, Grades 6–11, 100 levels each. Each level's game (bilingual name, play style and
+ * One lesson game per level, Grades 9–11. Each level's game (bilingual name, play style and
  * topics) is part of the grade's level plan in database/curriculum/grade-N/manifest.json, written by
  * php artisan game:plan-levels (App\Domain\Game\LevelPlanner). Styles: balloons, runner, chests, rockets (pick
  * the answer), match (pair cards) and sort (drop into bins; the first topic must have a sorting set in

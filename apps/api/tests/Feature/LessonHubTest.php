@@ -20,7 +20,7 @@ class LessonHubTest extends TestCase
         return User::where('email', "$role@demo.mathpath.lk")->sole();
     }
 
-    private function chapter(int $grade = 6, int $number = 9): object
+    private function chapter(int $grade = 9, int $number = 9): object
     {
         return DB::table('topics')->where('grade', $grade)->where('chapter_number', $number)->first()
             ?? DB::table('topics')->where('grade', $grade)->orderBy('id')->first();
@@ -39,27 +39,27 @@ class LessonHubTest extends TestCase
         $before = DB::table('questions')->where('topic_id', $topic->id)->where('author_id', $teacher->id)->count();
         $beforeText = DB::table('questions')->where('topic_id', $topic->id)->where('author_id', $teacher->id)->where('type', 'text')->count();
         $mcq = $this->postJson('/api/v1/question-bank', [
-            'grade' => 6, 'topicId' => $topic->id, 'type' => 'choice', 'prompt' => '1/2 + 1/4 = ?',
+            'grade' => 9, 'topicId' => $topic->id, 'type' => 'choice', 'prompt' => '1/2 + 1/4 = ?',
             'options' => ['3/4', '2/6', '1/8'], 'answer' => '3/4', 'marks' => 1,
         ])->assertOk()->assertJsonPath('status', 'approved')->assertJsonPath('source', 'teacher')->json();
         $short = $this->postJson('/api/v1/question-bank', [
-            'grade' => 6, 'topicId' => $topic->id, 'type' => 'text', 'prompt' => 'What do we call the top number of a fraction?',
+            'grade' => 9, 'topicId' => $topic->id, 'type' => 'text', 'prompt' => 'What do we call the top number of a fraction?',
             'answer' => 'Numerator', 'explanation' => 'The numerator counts the parts.', 'marks' => 2,
         ])->assertOk()->json();
-        $this->postJson('/api/v1/question-bank', ['grade' => 6, 'topicId' => $topic->id, 'type' => 'choice', 'prompt' => 'x',
+        $this->postJson('/api/v1/question-bank', ['grade' => 9, 'topicId' => $topic->id, 'type' => 'choice', 'prompt' => 'x',
             'options' => ['a', 'b'], 'answer' => 'c', 'marks' => 1])->assertUnprocessable();
-        $this->postJson('/api/v1/question-bank', ['grade' => 7, 'topicId' => $topic->id, 'type' => 'text', 'prompt' => 'x',
+        $this->postJson('/api/v1/question-bank', ['grade' => 10, 'topicId' => $topic->id, 'type' => 'text', 'prompt' => 'x',
             'answer' => 'y', 'marks' => 1])->assertNotFound();
 
-        $mine = $this->getJson("/api/v1/question-bank?grade=6&topicId={$topic->id}&source=mine")->assertOk();
+        $mine = $this->getJson("/api/v1/question-bank?grade=9&topicId={$topic->id}&source=mine")->assertOk();
         $this->assertSame($before + 2, $mine->json('total'));
-        $this->assertSame($beforeText + 1, $this->getJson("/api/v1/question-bank?grade=6&topicId={$topic->id}&source=mine&type=text")->json('total'));
+        $this->assertSame($beforeText + 1, $this->getJson("/api/v1/question-bank?grade=9&topicId={$topic->id}&source=mine&type=text")->json('total'));
         $this->assertSame(DB::table('questions')->join('topics', 'topics.id', '=', 'questions.topic_id')->where('topics.grade', 6)
             ->where('questions.status', 'approved')->where('questions.provenance->source', 'curriculum_import')->count(),
-            $this->getJson('/api/v1/question-bank?grade=6&source=textbook')->json('total'));
+            $this->getJson('/api/v1/question-bank?grade=9&source=textbook')->json('total'));
 
         $this->putJson("/api/v1/question-bank/{$short['id']}", [
-            'grade' => 6, 'topicId' => $topic->id, 'type' => 'text', 'prompt' => 'Name the top number of a fraction.',
+            'grade' => 9, 'topicId' => $topic->id, 'type' => 'text', 'prompt' => 'Name the top number of a fraction.',
             'answer' => 'numerator', 'marks' => 2,
         ])->assertOk()->assertJsonPath('prompt', 'Name the top number of a fraction.');
         $this->deleteJson("/api/v1/question-bank/{$mcq['id']}")->assertOk()->assertJsonPath('archived', false);
@@ -75,11 +75,11 @@ class LessonHubTest extends TestCase
         $topic = $this->chapter();
         $teacher = $this->demo('teacher');
         $this->actingAs($teacher)->postJson('/api/v1/question-bank', [
-            'grade' => 6, 'topicId' => $topic->id, 'type' => 'choice', 'prompt' => 'Teacher question', 'options' => ['A', 'B', 'C'],
+            'grade' => 9, 'topicId' => $topic->id, 'type' => 'choice', 'prompt' => 'Teacher question', 'options' => ['A', 'B', 'C'],
             'answer' => 'B', 'marks' => 1,
         ])->assertOk();
         $this->actingAs($teacher)->postJson('/api/v1/question-bank', [
-            'grade' => 6, 'topicId' => $topic->id, 'type' => 'text', 'prompt' => 'Short one', 'answer' => 'Numerator', 'marks' => 1,
+            'grade' => 9, 'topicId' => $topic->id, 'type' => 'text', 'prompt' => 'Short one', 'answer' => 'Numerator', 'marks' => 1,
         ])->assertOk();
 
         $this->actingAs($this->demo('student'));
@@ -113,8 +113,8 @@ class LessonHubTest extends TestCase
         $topic = $this->chapter();
         $this->actingAs($this->demo('teacher'));
         $tute = $this->post('/api/v1/lesson-worksheets', [
-            'grade' => 6, 'topicId' => $topic->id, 'title' => 'Fractions tute', 'kind' => 'tute', 'exerciseCount' => 4, 'file' => $this->pdf(),
-        ], ['Accept' => 'application/json'])->assertOk()->assertJsonPath('classId', null)->assertJsonPath('grade', 6)->json();
+            'grade' => 9, 'topicId' => $topic->id, 'title' => 'Fractions tute', 'kind' => 'tute', 'exerciseCount' => 4, 'file' => $this->pdf(),
+        ], ['Accept' => 'application/json'])->assertOk()->assertJsonPath('classId', null)->assertJsonPath('grade', 9)->json();
 
         $this->patchJson("/api/v1/lesson-worksheets/{$tute['id']}", [
             'topicId' => $topic->id, 'title' => 'Fractions tute 1', 'kind' => 'tute', 'exerciseCount' => 5, 'instructions' => 'Show working.',
@@ -137,7 +137,7 @@ class LessonHubTest extends TestCase
         $topic = $this->chapter();
         $this->actingAs($this->demo('teacher'));
         $assignment = $this->post('/api/v1/lesson-assignments', [
-            'grade' => 6, 'topicId' => $topic->id, 'title' => 'Fraction poster', 'details' => 'Make a poster.', 'totalMarks' => 20,
+            'grade' => 9, 'topicId' => $topic->id, 'title' => 'Fraction poster', 'details' => 'Make a poster.', 'totalMarks' => 20,
             'dueDate' => now()->addWeek()->toDateString(), 'guide' => $this->pdf('guide.pdf'),
         ], ['Accept' => 'application/json'])->assertOk()->assertJsonPath('title', 'Fraction poster')->json();
         $this->assertNotNull($assignment['guideUrl']);
@@ -176,7 +176,7 @@ class LessonHubTest extends TestCase
         $student = $this->demo('student');
         $this->actingAs($student);
         $lessons = $this->getJson('/api/v1/student/lessons')->assertOk()->json('lessons');
-        $this->assertSame(DB::table('topics')->where('grade', 6)->where('approved', true)->count(), count($lessons));
+        $this->assertSame(DB::table('topics')->where('grade', 9)->where('approved', true)->count(), count($lessons));
         $numbers = collect($lessons)->pluck('chapterNumber')->filter()->values()->all();
         $sorted = $numbers;
         sort($sorted);
@@ -185,5 +185,79 @@ class LessonHubTest extends TestCase
         $this->assertCount(8, $report['weeks']);
         $this->assertArrayHasKey('practiceAccuracy', $report['summary']);
         $this->actingAs($this->demo('teacher'))->getJson('/api/v1/student/progress')->assertForbidden();
+    }
+
+    public function test_parent_sees_the_same_progress_as_the_student_from_all_kinds_of_work(): void
+    {
+        config(['learning.game_enabled' => true]);
+        $student = $this->demo('student');
+        $parent = $this->demo('parent');
+        $institution = $student->institution_id;
+        $teacher = $this->demo('teacher')->id;
+        $topic = $this->chapter();
+        DB::table('attempts')->where('student_id', $student->id)->delete();
+        $url = "/api/v1/parent/children/{$student->id}/weekly-report";
+        $this->actingAs($parent)->getJson($url)->assertOk()->assertJsonPath('mastery', null)->assertJsonPath('weekly.mastery', null);
+        $this->actingAs($student)->getJson('/api/v1/workspace')->assertJsonPath('stats.mastery', null)->assertJsonPath('stats.streak', 0);
+
+        $this->travelTo(now('Asia/Colombo')->setTime(12, 0)->utc()); // midday, so days are clear in Sri Lanka
+        // Two questions: one right, one wrong then right (the first try counts). An older answer is outside the week.
+        $questions = collect(range(1, 3))->map(fn ($n) => DB::table('questions')->insertGetId([
+            'institution_id' => $institution, 'topic_id' => $topic->id, 'author_id' => $teacher, 'prompt' => "Q$n", 'type' => 'number',
+            'options' => '[]', 'answer' => '1', 'explanation' => '', 'marks' => 1, 'status' => 'approved',
+        ]));
+        foreach ([[0, true, 1], [1, false, 1], [1, true, 0], [2, true, 20]] as [$index, $correct, $daysAgo]) {
+            DB::table('practice_answers')->insert(['student_id' => $student->id, 'topic_id' => $topic->id,
+                'question_id' => $questions[$index], 'answer' => 'x', 'correct' => $correct, 'created_at' => now()->subDays($daysAgo)->subMinute()]);
+        }
+        $assignment = DB::table('lesson_assignments')->insertGetId(['institution_id' => $institution, 'topic_id' => $topic->id, 'grade' => 9,
+            'title' => 'Homework', 'total_marks' => 20, 'due_date' => now()->addWeek()->toDateString(), 'author_id' => $teacher,
+            'created_at' => now(), 'updated_at' => now()]);
+        DB::table('lesson_assignment_submissions')->insert(['assignment_id' => $assignment, 'student_id' => $student->id, 'note' => 'Done',
+            'score' => 18, 'submitted_at' => now()->subDay()]);
+        $tute = DB::table('lesson_worksheets')->insertGetId(['institution_id' => $institution, 'topic_id' => $topic->id, 'grade' => 9,
+            'title' => 'Tute', 'kind' => 'tute', 'exercise_count' => 2, 'object_key' => 'tutes/test.pdf', 'uploaded_by' => $teacher, 'created_at' => now(), 'updated_at' => now()]);
+        DB::table('tute_exercise_submissions')->insert(['worksheet_id' => $tute, 'student_id' => $student->id, 'exercise_number' => 1,
+            'answer' => 'x', 'created_at' => now(), 'updated_at' => now()]);
+
+        $own = $this->actingAs($student)->getJson('/api/v1/student/progress')->assertOk()->json();
+        $report = $this->actingAs($parent)->getJson($url)->assertOk()
+            ->assertJsonPath('work.practice', 3)->assertJsonPath('work.tutes', 1)->assertJsonPath('work.assignments', 1)
+            ->assertJsonMissingPath('work.gameLevels')
+            ->assertJsonPath('weekly.work.practice', 2)->assertJsonPath('weekly.work.tutes', 1)->assertJsonPath('weekly.work.assignments', 1)
+            ->assertJsonPath('weekly.mastery', 70)->json(); // average of 1 of 2 first tries and 18 of 20 marks
+        $this->assertSame($own['summary']['averageScore'], $report['mastery']);
+        $this->assertSame(collect($own['lessons'])->pluck('score', 'id')->all(), collect($report['topics'])->pluck('mastery', 'id')->all());
+        $this->assertSame($report['topics'], $this->getJson('/api/v1/workspace')->assertOk()->json('children.0.topics'));
+
+        // Student Home and the teacher's class list show the same score, and Home counts all work.
+        $home = $this->actingAs($student)->getJson('/api/v1/workspace')->assertOk()->assertJsonPath('stats.mastery', $report['mastery'])
+            ->assertJsonPath('stats.completed', 1)->assertJsonPath('stats.streak', 2)->json();
+        $this->assertSame($own['summary']['assignmentsTotal'], $home['stats']['assigned']);
+        $classList = collect($this->actingAs($this->demo('teacher'))->getJson('/api/v1/workspace')->assertOk()->json('students'));
+        $this->assertSame($report['mastery'], $classList->firstWhere('id', $student->id)['mastery']);
+        foreach ($classList as $row) {
+            $lessons = collect(\App\Domain\LessonProgress::forStudent(new \App\Domain\WorkspaceAccess(User::find($row['id']))))->whereNotNull('score');
+            $this->assertSame($lessons->isEmpty() ? null : (int) round($lessons->avg('score')), $row['mastery'], $row['name']);
+        }
+        $this->actingAs($parent);
+
+        $level = DB::table('game_levels')->value('id');
+        DB::table('game_levels')->where('id', $level)->update(['status' => 'published']);
+        DB::table('game_worlds')->update(['status' => 'published']);
+        $profile = DB::table('student_game_profiles')->insertGetId(['institution_id' => $institution, 'student_id' => $student->id,
+            'world_id' => DB::table('game_levels')->where('id', $level)->value('world_id'), 'created_at' => now(), 'updated_at' => now()]);
+        DB::table('student_game_progress')->insert(['profile_id' => $profile, 'level_id' => $level, 'state' => 'completed',
+            'completed_at' => now()->subDays(30), 'created_at' => now(), 'updated_at' => now()]);
+        // Games never change the progress report; they have their own.
+        $this->assertSame($report, $this->getJson($url)->assertOk()->json());
+        $this->getJson("/api/v1/parent/children/{$student->id}/game-report")->assertOk()->assertJsonPath('summary.levelsCompleted', 1);
+
+        // The weekly notice counts the same work: 2 questions, 1 exercise and 1 assignment.
+        $this->artisan('learning:weekly-digests')->assertExitCode(0);
+        $this->assertStringContainsString(' 4 ', DB::table('notifications')->where('recipient_id', $parent->id)->where('event_key', 'like', 'weekly:%')->value('message'));
+        config(['learning.game_enabled' => false]);
+        $this->getJson("/api/v1/parent/children/{$student->id}/game-report")->assertOk()->assertJsonPath('enabled', false);
+        $this->actingAs($student)->getJson($url)->assertForbidden();
     }
 }

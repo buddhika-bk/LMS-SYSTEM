@@ -80,6 +80,23 @@ class WorkspaceAccess
             ->whereIn('lesson_assignments.topic_id', $this->topics()->select('topics.id'));
     }
 
+    /** Lesson videos for the grades this user teaches or learns in. */
+    public function lessonVideos(): Builder
+    {
+        return $this->tenantQuery('lesson_videos')
+            ->whereIn('lesson_videos.grade', $this->classes()->select('classes.grade'))
+            ->whereIn('lesson_videos.topic_id', $this->topics()->select('topics.id'));
+    }
+
+    /** Online classes for this user's own classes, or (class_id null) for every class of their grades. */
+    public function onlineClasses(): Builder
+    {
+        return $this->tenantQuery('online_classes')
+            ->where(fn (Builder $query) => $query->whereIn('online_classes.class_id', $this->classes()->select('classes.id'))
+                ->orWhere(fn (Builder $shared) => $shared->whereNull('online_classes.class_id')
+                    ->whereIn('online_classes.grade', $this->classes()->select('classes.grade'))));
+    }
+
     /** Active students in this user's classes of one grade. */
     public function gradeStudents(int $grade): Builder
     {

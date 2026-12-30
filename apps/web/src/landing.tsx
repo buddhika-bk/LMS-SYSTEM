@@ -176,7 +176,7 @@ export function LandingPage({ appearance, signedInAs }: { appearance: ReactNode;
   ]
 
   const modules: [IconName, string, string][] = [
-    ['book', t('පාඩම් සහ පෙළපොත්', 'Lessons & textbooks'), t('6–11 ශ්‍රේණිවල සම්පූර්ණ විෂය නිර්දේශය පාඩමෙන් පාඩමට, සිංහල සහ ඉංග්‍රීසි මාධ්‍යයෙන්.', 'The full Grade 6–11 syllabus, lesson by lesson, in Sinhala and English medium.')],
+    ['book', t('පාඩම් සහ පෙළපොත්', 'Lessons & textbooks'), t('9–11 ශ්‍රේණිවල සම්පූර්ණ විෂය නිර්දේශය පාඩමෙන් පාඩමට, සිංහල සහ ඉංග්‍රීසි මාධ්‍යයෙන්.', 'The full Grade 9–11 syllabus, lesson by lesson, in Sinhala and English medium.')],
     ['calculator', t('පුහුණුව සහ පැවරුම්', 'Practice & assignments'), t('එක් එක් පාඩමට ප්‍රශ්න, ස්වයංක්‍රීය ලකුණු සහ ගුරුවරයාගේ සමාලෝචනය.', 'Questions for every lesson, instant marking and teacher review.')],
     ['game', t('ක්‍රීඩා ප්‍රකාරය', 'Game Mode'), t('එක් ශ්‍රේණියකට මට්ටම් 100ක්, කාල සීමිත ප්‍රශ්නාවලි සහ පාඩමට ගැළපෙන ක්‍රීඩා.', '100 levels per grade, timed quizzes and a game for every lesson.')],
     ['spark', t('ගණිත සහායක', 'Maths tutor'), t('සිංහල, ඉංග්‍රීසි හෝ සිංග්ලිෂ් වලින් ප්‍රශ්න අසන්න — පෙළපොතට අනුව පියවරෙන් පියවර පිළිතුරු.', 'Ask in Sinhala, English or Singlish and get step-by-step answers based on the textbook.')],
@@ -235,11 +235,11 @@ export function LandingPage({ appearance, signedInAs }: { appearance: ReactNode;
       {/* ---------------------------------------------------------------- hero */}
       <section className="hero-3d" id="top" data-depth>
         <div className="hero-text">
-          <span className="eyebrow hero-eyebrow"><Icon name="school" size={15} filled />Maths - Sarath C. Pathirana · {t('6–11 ශ්‍රේණි', 'Grades 6–11')}</span>
+          <span className="eyebrow hero-eyebrow"><Icon name="school" size={15} filled />Maths - Sarath C. Pathirana · {t('9–11 ශ්‍රේණි', 'Grades 9–11')}</span>
           <h1><Words text={t('ගණිතයට ප්‍රථම තැන.', 'Put maths first.')} /><br />
             <Words className="gold-text" start={4} text={t('පියවරෙන් පියවර ජය.', 'Win it step by step.')} /></h1>
-          <p className="hero-lead">{t('පාඩම්, පුහුණුව, ක්‍රීඩා, ගණිත සහායකයා සහ දෙමාපිය වාර්තා — 6–11 ශ්‍රේණිවල ගණිතයට අවශ්‍ය සියල්ල එකම තැනක, Sarath C. Pathirana සර්ගේ මඟපෙන්වීම යටතේ.',
-            'Lessons, practice, games, a maths tutor and parent reports — everything for Grade 6–11 maths in one place, guided by Sarath C. Pathirana.')}</p>
+          <p className="hero-lead">{t('පාඩම්, පුහුණුව, ක්‍රීඩා, ගණිත සහායකයා සහ දෙමාපිය වාර්තා — 9–11 ශ්‍රේණිවල ගණිතයට අවශ්‍ය සියල්ල එකම තැනක, Sarath C. Pathirana සර්ගේ මඟපෙන්වීම යටතේ.',
+            'Lessons, practice, games, a maths tutor and parent reports — everything for Grade 9–11 maths in one place, guided by Sarath C. Pathirana.')}</p>
           <div className="hero-cta">
             <Link to="/register" className="button gold" data-magnetic><Icon name="school" size={19} />{t('සිසුවෙකු ලෙස ලියාපදිංචි වන්න', 'Sign up as a student')}</Link>
             <Link to="/register?as=parent" className="button outline" data-magnetic><Icon name="people" size={19} />{t('දෙමාපියෙකු ලෙස ලියාපදිංචි වන්න', 'Sign up as a parent')}</Link>
@@ -248,8 +248,8 @@ export function LandingPage({ appearance, signedInAs }: { appearance: ReactNode;
             ? <>{t(`${signedInAs} ලෙස පිවිසී ඇත.`, `Signed in as ${signedInAs}.`)} <Link to="/dashboard">{t('මගේ වැඩබිමට යන්න', 'Go to my dashboard')} <Icon name="right" size={14} /></Link></>
             : <>{t('දැනටමත් ගිණුමක් තිබේද?', 'Already have an account?')} <Link to="/login">{t('පිවිසෙන්න', 'Log in')} <Icon name="right" size={14} /></Link></>}</p>
           <ul className="hero-stats">
-            <li><strong>6–11</strong><span>{t('ශ්‍රේණි', 'Grades')}</span></li>
-            <li><CountUp to={600} /><span>{t('ක්‍රීඩා මට්ටම්', 'Game levels')}</span></li>
+            <li><strong>9–11</strong><span>{t('ශ්‍රේණි', 'Grades')}</span></li>
+            <li><CountUp to={300} /><span>{t('ක්‍රීඩා මට්ටම්', 'Game levels')}</span></li>
             <li><CountUp to={2} /><span>{t('මාධ්‍ය', 'Mediums')}</span></li>
             <li><strong>24/7</strong><span>{t('ගණිත සහායක', 'Maths tutor')}</span></li>
           </ul>
@@ -435,19 +435,15 @@ function RollingNumber({ value }: { value: number }) {
 type Billing = 'monthly' | 'annual'
 const rupees = (value: number) => `Rs. ${value.toLocaleString('en')}`
 
-/** Subscription plans: Grade 6–8 and Grade 9–11, monthly or annual, each with a 14-day free trial. */
+/** Subscription plans: one plan for Grades 9–11, monthly or annual, each with a 14-day free trial. */
 function Pricing() {
   const { t } = useLanguage()
   const [billing, setBilling] = useState<Billing>('monthly')
   const plans = [
-    { id: 'junior', grades: '6–8', name: t('කනිෂ්ඨ', 'Junior'), icon: 'school' as IconName, monthly: 799, annual: 7998, featured: false,
-      tagline: t('6, 7 සහ 8 ශ්‍රේණි සඳහා ශක්තිමත් පදනමක්.', 'Strong foundations for Grades 6, 7 and 8.'),
-      perks: [t('6–8 ශ්‍රේණි විෂය නිර්දේශය, සිංහල සහ ඉංග්‍රීසි', 'Grade 6–8 syllabus, Sinhala and English'), t('ඔබේ ශ්‍රේණියට ක්‍රීඩා මට්ටම් 100', '100 Game Mode levels for your grade'),
-        t('පුහුණුව සහ ක්ෂණික ලකුණු', 'Practice with instant marking'), t('ඕනෑම වේලාවක ගණිත සහායක', 'Maths tutor, any time'), t('දෙමාපිය ගිණුම සහ වාර්තා', 'Parent account and reports')] },
     { id: 'senior', grades: '9–11', name: t('ජ්‍යෙෂ්ඨ', 'Senior'), icon: 'trophy' as IconName, monthly: 999, annual: 9998, featured: true,
       tagline: t('9, 10 සහ 11 ශ්‍රේණි — සා/පෙළ දක්වා.', 'Grades 9, 10 and 11 — all the way to O/L.'),
       perks: [t('9–11 ශ්‍රේණි විෂය නිර්දේශය, සිංහල සහ ඉංග්‍රීසි', 'Grade 9–11 syllabus, Sinhala and English'), t('ඔබේ ශ්‍රේණියට ක්‍රීඩා මට්ටම් 100', '100 Game Mode levels for your grade'),
-        t('සා/පෙළ ඉලක්ක කළ පුහුණුව', 'Practice that builds towards O/L'), t('ඕනෑම වේලාවක ගණිත සහායක', 'Maths tutor, any time'), t('දෙමාපිය ගිණුම සහ වාර්තා', 'Parent account and reports')] },
+        t('පුහුණුව සහ ක්ෂණික ලකුණු', 'Practice with instant marking'), t('ඕනෑම වේලාවක ගණිත සහායක', 'Maths tutor, any time'), t('දෙමාපිය ගිණුම සහ වාර්තා', 'Parent account and reports')] },
   ]
   const services: [IconName, string, string][] = [
     ['book', t('සම්පූර්ණ පාඩම්', 'Every lesson'), t('පෙළපොතට අනුව පාඩම්, වැඩ කළ උදාහරණ සහ සාරාංශ.', 'Textbook-based lessons, worked examples and summaries.')],
@@ -460,7 +456,7 @@ function Pricing() {
     ['phone', t('ජංගම ඇප් එක', 'Mobile app'), t('එකම ගිණුමෙන් දුරකථනයෙන් සහ පරිගණකයෙන්.', 'The same account on phone and computer.')],
   ]
   return <section className="landing-section pricing" id="pricing" data-depth>
-    <SectionHead icon="gift" eyebrow={t('දායකත්ව සැලසුම්', 'Subscription plans')} title={t('ඔබේ ශ්‍රේණියට ගැළපෙන සැලසුම', 'A plan for every grade')}
+    <SectionHead icon="gift" eyebrow={t('දායකත්ව සැලසුම්', 'Subscription plans')} title={t('9, 10 සහ 11 ශ්‍රේණි සඳහා එක් සැලසුමක්', 'One plan for Grades 9, 10 and 11')}
       text={t('දින 14ක් නොමිලේ උත්සාහ කරන්න. පසුව මාසිකව හෝ වාර්ෂිකව — වාර්ෂිකව ගෙවා තවත් ඉතිරි කරගන්න.', 'Try everything free for 14 days. Then pay monthly or yearly — and save more with yearly.')} />
     <div className="billing-switch" role="radiogroup" aria-label={t('ගෙවීමේ කාලය', 'Billing period')} data-reveal data-billing={billing}>
       <span className="billing-thumb" aria-hidden="true" />
@@ -477,7 +473,6 @@ function Pricing() {
         <div className="plan-head">
           <span className="plan-icon"><Icon name={plan.icon} size={26} filled /></span>
           <div><small>{t(`${plan.grades} ශ්‍රේණි`, `Grade ${plan.grades}`)}</small><h3>{plan.name}</h3></div>
-          {plan.featured && <span className="plan-badge"><Icon name="star" size={13} filled />{t('සා/පෙළ සූදානම', 'O/L ready')}</span>}
         </div>
         <p className="plan-tagline">{plan.tagline}</p>
         <div className="plan-price">
@@ -520,7 +515,7 @@ function InstallPhone() {
       </div>
       <strong className="install-name">mathsfirst.lk</strong>
       <span className="install-dev">Sarath C. Pathirana</span>
-      <div className="install-tags"><span>{t('අධ්‍යාපනය', 'Education')}</span><span>{t('6–11 ශ්‍රේණි', 'Grades 6–11')}</span><span>{t('සිං / ඉං', 'Sin / Eng')}</span></div>
+      <div className="install-tags"><span>{t('අධ්‍යාපනය', 'Education')}</span><span>{t('9–11 ශ්‍රේණි', 'Grades 9–11')}</span><span>{t('සිං / ඉං', 'Sin / Eng')}</span></div>
       <div className={`install-button ${done ? 'ready' : ''}`}>
         <i style={{ width: `${progress}%` }} />
         <span>{done ? t('විවෘත කරන්න', 'Open') : t(`ස්ථාපනය වෙමින්… ${progress}%`, `Installing… ${progress}%`)}</span>

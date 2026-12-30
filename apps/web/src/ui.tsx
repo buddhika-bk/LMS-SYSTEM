@@ -95,11 +95,11 @@ export function SiteFooter() {
   const { t } = useLanguage()
   return <footer className="site-footer" aria-label={t('පාදකය', 'Footer')}>
     <span className="footer-credit"><span className="footer-mark" aria-hidden="true">∑</span>
-      <span>Provided by <strong>Sarath C. Pathirana</strong> <span className="footer-year">© 2026</span></span></span>
+      <span>{t('ඉදිරිපත් කරන්නේ', 'Provided by')} <strong>Sarath C. Pathirana</strong> <span className="footer-year">© 2026</span></span></span>
     <span className="footer-dot" aria-hidden="true" />
     <a className="footer-site" href="/" aria-label={`${APP_NAME} ${t('මුල් පිටුව', 'home')}`}>{APP_NAME}</a>
     <span className="footer-dot" aria-hidden="true" />
-    <span className="footer-dev">Developed by <a href="https://webpoint.lk" target="_blank" rel="noopener noreferrer">webpoint.lk</a></span>
+    <span className="footer-dev">{t('සංවර්ධනය', 'Developed by')} <a href="https://webpoint.lk" target="_blank" rel="noopener noreferrer">webpoint.lk</a></span>
   </footer>
 }
 
@@ -154,10 +154,33 @@ export function Field({ label, children }: { label: string; children: ReactNode 
   return <label className="field"><span>{label}</span>{children}</label>
 }
 
+/** Browsers do not all have Sinhala month names, so they are listed here. */
+const sinhalaMonths = ['ජනවාරි', 'පෙබරවාරි', 'මාර්තු', 'අප්‍රේල්', 'මැයි', 'ජූනි', 'ජූලි', 'අගෝස්තු', 'සැප්තැම්බර්', 'ඔක්තෝබර්', 'නොවැම්බර්', 'දෙසැම්බර්']
+
+function sinhalaDate(date: Date, year: boolean, timeZone?: string) {
+  const parts = new Intl.DateTimeFormat('en-CA', { year: 'numeric', month: '2-digit', day: '2-digit', timeZone }).formatToParts(date)
+  const part = (type: string) => Number(parts.find(item => item.type === type)?.value)
+  return `${year ? `${part('year')} ` : ''}${sinhalaMonths[part('month') - 1]} ${part('day')}`
+}
+
+/** "Dec 2" / "දෙසැම්බර් 2" for a date without a time (2026-12-02). */
+export function shortDate(value: string, locale: Locale) {
+  const date = new Date(`${value}T00:00:00`)
+  return locale === 'en' ? new Intl.DateTimeFormat('en-LK', { day: 'numeric', month: 'short' }).format(date) : sinhalaDate(date, false)
+}
+
+/** Sri Lankan clock time: "4:30 pm" / "ප.ව. 4:30". */
+export function timeLabel(value: string, locale: Locale) {
+  const [hour, minute] = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Colombo' }).format(new Date(value)).split(':')
+  const clock = `${Number(hour) % 12 || 12}:${minute}`
+  return locale === 'en' ? `${clock} ${Number(hour) < 12 ? 'am' : 'pm'}` : `${Number(hour) < 12 ? 'පෙ.ව.' : 'ප.ව.'} ${clock}`
+}
+
 export function dateLabel(value: string | null, locale: Locale = 'si') {
   if (!value) return locale === 'en' ? 'No date' : 'දිනයක් නැත'
   const date = new Date(value)
-  return Number.isNaN(date.valueOf()) ? value : new Intl.DateTimeFormat(locale === 'en' ? 'en-LK' : 'si-LK', {
+  if (Number.isNaN(date.valueOf())) return value
+  return locale === 'si' ? sinhalaDate(date, true, 'Asia/Colombo') : new Intl.DateTimeFormat('en-LK', {
     day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Colombo',
   }).format(date)
 }

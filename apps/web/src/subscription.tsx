@@ -2,7 +2,7 @@ import { useEffect, useState, type FormEvent } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { api, ApiError } from './api'
 import { whatsappLink, TEACHER_PHONE_DISPLAY } from './contact'
-import { useLanguage, type Translate } from './language'
+import { useLanguage, type Locale, type Translate } from './language'
 import { Button, Empty, Field, Icon, Notice, PageTitle, SectionTitle, dateLabel, type IconName } from './ui'
 import { Tabs } from './hub/common'
 import './hub/hub.css'
@@ -13,7 +13,7 @@ import './subscription.css'
  * payment approval page for teachers and administrators (API: routes/subscriptions.php).
  */
 type Billing = 'monthly' | 'annual'
-type PlanId = 'junior' | 'senior'
+type PlanId = 'senior'
 type SubscriptionStatus = 'trial' | 'active' | 'expiring' | 'expired'
 type Plan = { id: PlanId; grades: number[]; name: [string, string]; monthly: number; annual: number }
 type Payment = {
@@ -32,7 +32,7 @@ type StaffPayment = Payment & {
   reviewer: string | null; currentExpiry: string | null
 }
 
-const rupees = (value: number) => `Rs. ${value.toLocaleString('en')}`
+const rupeeText = (locale: Locale, value: number) => `${locale === 'en' ? 'Rs.' : 'රු.'} ${value.toLocaleString('en')}`
 
 function statusInfo(t: Translate, status: SubscriptionStatus): { label: string; icon: IconName } {
   const info: Record<SubscriptionStatus, { label: string; icon: IconName }> = {
@@ -83,7 +83,7 @@ function SubscriptionCard({ item, plans, trialDays, showName }: { item: StudentS
   return <section className={`panel sub-card status-${item.status}`}>
     <div className="sub-hero">
       <div className="sub-plan">
-        <span className="sub-plan-icon"><Icon name={item.plan === 'senior' ? 'trophy' : 'school'} size={26} filled /></span>
+        <span className="sub-plan-icon"><Icon name="trophy" size={26} filled /></span>
         <div>
           {showName && <small>{item.student.name}{item.student.grade ? t(` · ${item.student.grade} ශ්‍රේණිය`, ` · Grade ${item.student.grade}`) : ''}</small>}
           <h2>{t(`${plan.name[0]} සැලසුම`, `${plan.name[1]} plan`)} <span>{t(`${plan.grades[0]}–${plan.grades[plan.grades.length - 1]} ශ්‍රේණි`, `Grade ${plan.grades[0]}–${plan.grades[plan.grades.length - 1]}`)}</span></h2>
@@ -96,23 +96,23 @@ function SubscriptionCard({ item, plans, trialDays, showName }: { item: StudentS
     </div>
     <dl className="sub-facts">
       <div><dt>{item.status === 'trial' || (!item.paidUntil && item.status !== 'expired') ? t('අත්හදා බැලීම අවසන් වන්නේ', 'Trial ends') : t('කල් ඉකුත් වන දිනය', 'Expires on')}</dt><dd>{dateLabel(item.expiresAt, locale)}</dd></div>
-      <div><dt>{t('මාසික මිල', 'Monthly')}</dt><dd>{rupees(plan.monthly)}</dd></div>
-      <div><dt>{t('වාර්ෂික මිල', 'Annual')}</dt><dd>{rupees(plan.annual)} <em>{t(`${rupees(plan.monthly * 12 - plan.annual)} ඉතිරියි`, `save ${rupees(plan.monthly * 12 - plan.annual)}`)}</em></dd></div>
+      <div><dt>{t('මාසික මිල', 'Monthly')}</dt><dd>{rupeeText(locale, plan.monthly)}</dd></div>
+      <div><dt>{t('වාර්ෂික මිල', 'Annual')}</dt><dd>{rupeeText(locale, plan.annual)} <em>{t(`${rupeeText(locale, plan.monthly * 12 - plan.annual)} ඉතිරියි`, `save ${rupeeText(locale, plan.monthly * 12 - plan.annual)}`)}</em></dd></div>
     </dl>
     {item.status === 'expired' && <Notice>{t('දායකත්වය කල් ඉකුත් වී ඇත. දිගටම ඉගෙන ගැනීමට අලුත් කරන්න.', 'This subscription has expired. Renew it to keep learning without a break.')}</Notice>}
     {item.status === 'expiring' && <Notice tone="info">{t(`දායකත්වය දින ${item.daysLeft}කින් අවසන් වේ. කලින් අලුත් කළත් ඉතිරි දින අහිමි නොවේ.`, `It ends in ${item.daysLeft} days. Renewing early never loses days — the new period starts when this one ends.`)}</Notice>}
     {item.pending
       ? <div className="sub-pending"><Icon name="clock" size={20} filled /><div><strong>{t('ගෙවීම අනුමැතිය බලාපොරොත්තුවෙන්', 'Payment waiting for approval')}</strong>
-        <p>{rupees(item.pending.amount)} · {billingLabel(t, item.pending.billing)} · {t('යවූ දිනය', 'sent')} {dateLabel(item.pending.submittedAt, locale)}. {t('ගුරුවරයා හෝ පරිපාලක අනුමත කළ විට ඔබට දැනුම් දෙනු ලැබේ.', 'You will be notified when the teacher or an administrator approves it.')}</p></div></div>
+        <p>{rupeeText(locale, item.pending.amount)} · {billingLabel(t, item.pending.billing)} · {t('යවූ දිනය', 'sent')} {dateLabel(item.pending.submittedAt, locale)}. {t('ගුරුවරයා හෝ පරිපාලක අනුමත කළ විට ඔබට දැනුම් දෙනු ලැබේ.', 'You will be notified when the teacher or an administrator approves it.')}</p></div></div>
       : <div className="sub-actions">
         <Link to={`/checkout?student=${item.student.id}&billing=monthly`} className="button gold"><Icon name="rocket" size={18} />{renewLabel}</Link>
-        <Link to={`/checkout?student=${item.student.id}&billing=annual`} className="button outline">{t(`වාර්ෂිකව ගෙවන්න · ${rupees(plan.annual)}`, `Pay yearly · ${rupees(plan.annual)}`)}</Link>
+        <Link to={`/checkout?student=${item.student.id}&billing=annual`} className="button outline">{t(`වාර්ෂිකව ගෙවන්න · ${rupeeText(locale, plan.annual)}`, `Pay yearly · ${rupeeText(locale, plan.annual)}`)}</Link>
       </div>}
     {item.payments.length > 0 && <details className="sub-history">
       <summary><Icon name="list" size={16} />{t(`ගෙවීම් ඉතිහාසය (${item.payments.length})`, `Payment history (${item.payments.length})`)}</summary>
       <ul>{item.payments.map(payment => <li key={payment.id}>
         <span className={`pay-dot ${payment.status}`} aria-hidden="true" />
-        <div><strong>{rupees(payment.amount)} · {billingLabel(t, payment.billing)}</strong>
+        <div><strong>{rupeeText(locale, payment.amount)} · {billingLabel(t, payment.billing)}</strong>
           <small>{t('ගෙවූ දිනය', 'Paid')} {dateLabel(payment.paidOn, locale)}{payment.reference ? ` · ${payment.reference}` : ''}
             {payment.periodEnd ? ` · ${t('දක්වා', 'until')} ${dateLabel(payment.periodEnd, locale)}` : ''}</small>
           {payment.status === 'rejected' && payment.note && <small className="pay-note">{payment.note}</small>}</div>
@@ -190,8 +190,8 @@ export function Checkout() {
   if (done) return <div className="checkout-done panel">
     <span className="done-mark"><Icon name="check" size={44} filled /></span>
     <h1>{t('ගෙවීම යවා ඇත!', 'Payment sent!')}</h1>
-    <p>{t(`${rupees(amount)} ගෙවීම ගුරුවරයාට යවා ඇත. අනුමත කළ විට ${item.student.name} ගේ දායකත්වය ${dateLabel(end.toISOString(), locale)} දක්වා දීර්ඝ වේ.`,
-      `Your ${rupees(amount)} payment has gone to the teacher. Once approved, ${item.student.name}’s subscription runs until ${dateLabel(end.toISOString(), locale)}.`)}</p>
+    <p>{t(`${rupeeText(locale, amount)} ගෙවීම ගුරුවරයාට යවා ඇත. අනුමත කළ විට ${item.student.name} ගේ දායකත්වය ${dateLabel(end.toISOString(), locale)} දක්වා දීර්ඝ වේ.`,
+      `Your ${rupeeText(locale, amount)} payment has gone to the teacher. Once approved, ${item.student.name}’s subscription runs until ${dateLabel(end.toISOString(), locale)}.`)}</p>
     <Button onClick={() => navigate('/profile?tab=subscription')}><Icon name="back" size={17} />{t('දායකත්වයට ආපසු', 'Back to subscription')}</Button>
   </div>
 
@@ -207,47 +207,47 @@ export function Checkout() {
             {(['monthly', 'annual'] as Billing[]).map(option => <label key={option} className={`billing-option ${billing === option ? 'on' : ''}`}>
               <input type="radio" name="billing" value={option} checked={billing === option} onChange={() => setBilling(option)} />
               <span className="radio-dot" aria-hidden="true" />
-              <span className="option-copy"><strong>{billingLabel(t, option)}</strong><small>{option === 'monthly' ? t('මාසයකට', 'Billed every month') : t(`මසකට ${rupees(Math.round(plan.annual / 12))} පමණ`, `About ${rupees(Math.round(plan.annual / 12))} a month`)}</small></span>
-              <span className="option-price">{rupees(option === 'monthly' ? plan.monthly : plan.annual)}</span>
-              {option === 'annual' && <em className="option-save">{t(`${rupees(plan.monthly * 12 - plan.annual)} ඉතිරියි`, `Save ${rupees(plan.monthly * 12 - plan.annual)}`)}</em>}
+              <span className="option-copy"><strong>{billingLabel(t, option)}</strong><small>{option === 'monthly' ? t('මාසයකට', 'Billed every month') : t(`මසකට ${rupeeText(locale, Math.round(plan.annual / 12))} පමණ`, `About ${rupeeText(locale, Math.round(plan.annual / 12))} a month`)}</small></span>
+              <span className="option-price">{rupeeText(locale, option === 'monthly' ? plan.monthly : plan.annual)}</span>
+              {option === 'annual' && <em className="option-save">{t(`${rupeeText(locale, plan.monthly * 12 - plan.annual)} ඉතිරියි`, `Save ${rupeeText(locale, plan.monthly * 12 - plan.annual)}`)}</em>}
             </label>)}
           </div>
         </section>
         <section className="panel checkout-step">
           <h2><span>2</span>{t('බැංකු මාරුව කරන්න', 'Make the bank transfer')}</h2>
-          <div className="pay-method"><span className="method-icon"><Icon name="home" size={22} filled /></span><div><strong>{t('බැංකු මාරුව / තැන්පතුව', 'Bank transfer or deposit')}</strong><small>{t('ඔන්ලයින් බැංකුකරණය, ATM/CDM හෝ බැංකු කවුන්ටරය', 'Online banking, CDM or at the bank counter')}</small></div><Icon name="check" size={20} filled /></div>
+          <div className="pay-method"><span className="method-icon"><Icon name="home" size={22} filled /></span><div><strong>{t('බැංකු මාරුව / තැන්පතුව', 'Bank transfer or deposit')}</strong><small>{t('ඔන්ලයින් බැංකුකරණය, මුදල් තැන්පතු යන්ත්‍රය හෝ බැංකු කවුන්ටරය', 'Online banking, CDM or at the bank counter')}</small></div><Icon name="check" size={20} filled /></div>
           {data.bank ? <dl className="bank-card">
             {data.bank.bank_name && <div><dt>{t('බැංකුව', 'Bank')}</dt><dd>{data.bank.bank_name}{data.bank.branch ? ` · ${data.bank.branch}` : ''}</dd></div>}
             {data.bank.account_name && <div><dt>{t('ගිණුමේ නම', 'Account name')}</dt><dd>{data.bank.account_name}</dd></div>}
             <div><dt>{t('ගිණුම් අංකය', 'Account number')}</dt><dd><CopyValue value={data.bank.account_number} label={t('ගිණුම් අංකය', 'account number')} /></dd></div>
             <div><dt>{t('මුදල', 'Amount')}</dt><dd><CopyValue value={String(amount)} label={t('මුදල', 'amount')} /></dd></div>
             <div><dt>{t('විස්තරය ලෙස', 'Description')}</dt><dd><CopyValue value={`${item.student.name} G${item.student.grade ?? ''}`.trim()} label={t('විස්තරය', 'description')} /></dd></div>
-          </dl> : <Notice tone="info">{t('බැංකු ගිණුම් විස්තර ලබා ගැනීමට ගුරුවරයාට WhatsApp කරන්න: ', 'Message the teacher on WhatsApp for the bank account details: ')}
-            <a className="text-link" href={whatsappLink(`Hello Sir, please send the bank details to pay ${rupees(amount)} for ${item.student.name}.`)} target="_blank" rel="noopener noreferrer">{TEACHER_PHONE_DISPLAY}</a></Notice>}
+          </dl> : <Notice tone="info">{t('බැංකු ගිණුම් විස්තර ලබා ගැනීමට ගුරුවරයාට වට්ස්ඇප් කරන්න: ', 'Message the teacher on WhatsApp for the bank account details: ')}
+            <a className="text-link" href={whatsappLink(`Hello Sir, please send the bank details to pay ${rupeeText(locale, amount)} for ${item.student.name}.`)} target="_blank" rel="noopener noreferrer">{TEACHER_PHONE_DISPLAY}</a></Notice>}
           <p className="meta">{t('විස්තරය ලෙස සිසුවාගේ නම යොදන්න — එවිට ගෙවීම ඉක්මනින් හඳුනාගත හැක.', 'Use the student’s name as the description so the payment is easy to match.')}</p>
         </section>
         <section className="panel checkout-step">
           <h2><span>3</span>{t('ගෙවීමේ සාක්ෂි යවන්න', 'Send the payment proof')}</h2>
           <div className="form-grid">
-            <Field label={t('යොමු / ගනුදෙනු අංකය', 'Transfer reference')}><input value={reference} onChange={event => setReference(event.target.value)} maxLength={80} placeholder={t('උදා: BOC-778812', 'e.g. BOC-778812')} /></Field>
+            <Field label={t('යොමු / ගනුදෙනු අංකය', 'Transfer reference')}><input value={reference} onChange={event => setReference(event.target.value)} maxLength={80} placeholder={t('උදා: 778812', 'e.g. BOC-778812')} /></Field>
             <Field label={t('ගෙවූ දිනය', 'Date paid')}><input type="date" value={paidOn} onChange={event => setPaidOn(event.target.value)} required /></Field>
           </div>
           <label className={`slip-drop ${file ? 'has-file' : ''}`}>
             <input type="file" accept="image/jpeg,image/png,application/pdf" onChange={event => {
               const picked = event.target.files?.[0] ?? null
-              if (picked && picked.size > 5 * 1024 * 1024) { setProblem(t('5 MB ට අඩු ගොනුවක් තෝරන්න.', 'Choose a file no larger than 5 MB.')); event.target.value = ''; return }
+              if (picked && picked.size > 5 * 1024 * 1024) { setProblem(t('5 මෙගාබයිට් ට අඩු ගොනුවක් තෝරන්න.', 'Choose a file no larger than 5 MB.')); event.target.value = ''; return }
               setProblem(''); setFile(picked)
             }} />
             <Icon name={file ? 'check' : 'camera'} size={26} filled />
-            <strong>{file ? file.name : t('රිසිට්පතේ ඡායාරූපය හෝ PDF එක', 'Photo or PDF of the bank slip')}</strong>
-            <small>{file ? t('වෙනස් කිරීමට ඔබන්න', 'Tap to change') : t('JPEG, PNG හෝ PDF · උපරිම 5 MB', 'JPEG, PNG or PDF · up to 5 MB')}</small>
+            <strong>{file ? file.name : t('රිසිට්පතේ ඡායාරූපය හෝ පීඩීඑෆ් එක', 'Photo or PDF of the bank slip')}</strong>
+            <small>{file ? t('වෙනස් කිරීමට ඔබන්න', 'Tap to change') : t('ඡායාරූපයක් හෝ පීඩීඑෆ් ගොනුවක් · උපරිම 5 මෙගාබයිට්', 'JPEG, PNG or PDF · up to 5 MB')}</small>
           </label>
           {problem && <Notice>{problem}</Notice>}
         </section>
       </div>
       <aside className="panel checkout-summary">
         <h2>{t('ඇණවුම් සාරාංශය', 'Order summary')}</h2>
-        <div className="summary-plan"><span className="sub-plan-icon"><Icon name={item.plan === 'senior' ? 'trophy' : 'school'} size={22} filled /></span>
+        <div className="summary-plan"><span className="sub-plan-icon"><Icon name="trophy" size={22} filled /></span>
           <div><strong>{t(`${plan.name[0]} සැලසුම`, `${plan.name[1]} plan`)}</strong><small>{item.student.name}</small></div></div>
         <dl>
           <div><dt>{t('කාලය', 'Billing')}</dt><dd>{billingLabel(t, billing)}</dd></div>
@@ -255,7 +255,7 @@ export function Checkout() {
           <div><dt>{t('නව කල් ඉකුත් දිනය', 'New expiry')}</dt><dd>{dateLabel(end.toISOString(), locale)}</dd></div>
           <div><dt>{t('ගෙවීමේ ක්‍රමය', 'Payment method')}</dt><dd>{t('බැංකු මාරුව', 'Bank transfer')}</dd></div>
         </dl>
-        <div className="summary-total"><span>{t('මුළු මුදල', 'Total')}</span><strong>{rupees(amount)}</strong></div>
+        <div className="summary-total"><span>{t('මුළු මුදල', 'Total')}</span><strong>{rupeeText(locale, amount)}</strong></div>
         <Button type="submit" variant="gold" className="full" disabled={busy || Boolean(item.pending)}>{busy ? t('යවමින්…', 'Sending…') : <><Icon name="check" size={18} />{t('ගෙවීම තහවුරු කරන්න', 'Confirm payment')}</>}</Button>
         <p className="meta"><Icon name="shield" size={14} filled /> {t('ගුරුවරයා හෝ පරිපාලක ගෙවීම පරීක්ෂා කළ පසු දායකත්වය දීර්ඝ වේ.', 'The subscription is extended once the teacher or an administrator checks the payment.')}</p>
       </aside>
@@ -303,10 +303,10 @@ export function PaymentApprovals() {
         {status === 'pending' ? t('පවුලක් ගෙවීමක් යැවූ විට එය මෙහි සහ දැනුම්දීම්වල දිස් වේ.', 'When a family sends a payment it appears here and in your notifications.') : null}</Empty>
       : <ul className="pay-list">{data.payments.map(payment => <li key={payment.id} className={`panel pay-row ${payment.status}`}>
         <div className="pay-who">
-          <span className="sub-plan-icon small"><Icon name={payment.plan === 'senior' ? 'trophy' : 'school'} size={18} filled /></span>
+          <span className="sub-plan-icon small"><Icon name="trophy" size={18} filled /></span>
           <div><strong>{payment.student.name}</strong><small>{payment.student.grade ? t(`${payment.student.grade} ශ්‍රේණිය · `, `Grade ${payment.student.grade} · `) : ''}{t('යැව්වේ', 'sent by')} {payment.payer.name} ({payment.payer.role === 'parent' ? t('දෙමාපිය', 'parent') : t('සිසු', 'student')}){payment.payer.phone ? ` · ${payment.payer.phone}` : ''}</small></div>
         </div>
-        <div className="pay-amount"><strong>{rupees(payment.amount)}</strong><small>{billingLabel(t, payment.billing)}</small></div>
+        <div className="pay-amount"><strong>{rupeeText(locale, payment.amount)}</strong><small>{billingLabel(t, payment.billing)}</small></div>
         <dl className="pay-meta">
           <div><dt>{t('ගෙවූ දිනය', 'Paid on')}</dt><dd>{dateLabel(payment.paidOn, locale)}</dd></div>
           <div><dt>{t('යොමුව', 'Reference')}</dt><dd>{payment.reference ?? '—'}</dd></div>

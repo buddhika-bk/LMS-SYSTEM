@@ -23,6 +23,8 @@ class PrivateUploads
         $valid = match ($kind) {
             'pdf' => str_starts_with($header, '%PDF-'),
             'photo' => self::photo($path, $header),
+            // MP4 (an "ftyp" box first) or WebM (EBML header).
+            'video' => substr($header, 4, 4) === 'ftyp' || str_starts_with($header, "\x1A\x45\xDF\xA3"),
             'text' => self::plainText($path),
         };
         if (! $valid) {

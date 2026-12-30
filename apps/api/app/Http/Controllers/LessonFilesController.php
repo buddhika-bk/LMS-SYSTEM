@@ -55,7 +55,7 @@ class LessonFilesController
         $access->requireRole('teacher');
         $data = $request->validate([
             'classId' => 'nullable|integer|min:1',
-            'grade' => 'required_without:classId|nullable|integer|between:1,13',
+            'grade' => 'required_without:classId|nullable|'.\App\Domain\Grades::rule(),
             'topicId' => 'required|integer|min:1',
             'title' => 'required|string|max:180',
             'kind' => 'required|in:worksheet,quiz,tute',
@@ -144,10 +144,10 @@ class LessonFilesController
         $key = $file->store('lesson-worksheets/'.$access->user->institution_id, config('learning.upload_disk'));
         abort_unless($key, 503);
         DB::transaction(function () use ($access, $id, $key) {
-            DB::table('lesson_worksheets')->where('id', $id)->update(['object_key' => $key, 'updated_at' => now()]);
+            DB::table('lesson_worksheets')->where('id', $id)->update(['object_key' => $key, 'object_key_en' => null, 'updated_at' => now()]);
             $access->audit('worksheet.file_replaced', 'worksheet:'.$id);
         });
-        PrivateUploads::disk()->delete($worksheet->object_key);
+        PrivateUploads::disk()->delete(array_filter([$worksheet->object_key, $worksheet->object_key_en]));
 
         return self::worksheet($this->worksheetDetails($access)->where('lesson_worksheets.id', $id)->first());
     }
@@ -165,7 +165,7 @@ class LessonFilesController
             DB::table('lesson_worksheets')->where('id', $id)->delete();
             $access->audit('worksheet.deleted', 'worksheet:'.$id);
         });
-        PrivateUploads::disk()->delete($worksheet->object_key);
+        PrivateUploads::disk()->delete(array_filter([$worksheet->object_key, $worksheet->object_key_en]));
 
         return ['deleted' => $id];
     }
@@ -176,7 +176,9 @@ class LessonFilesController
         $access->requireRole('teacher', 'student');
         $worksheet = $access->lessonWorksheets()->find($id) ?? abort(404);
 
-        return PrivateUploads::disk()->response($worksheet->object_key, 'worksheet.pdf', [
+        $key = $request->query('lang') === 'en' && $worksheet->object_key_en ? $worksheet->object_key_en : $worksheet->object_key;
+
+        return PrivateUploads::disk()->response($key, 'worksheet.pdf', [
             'Content-Type' => 'application/pdf',
             'X-Content-Type-Options' => 'nosniff',
             'Cache-Control' => 'private, no-store',
@@ -187,7 +189,7 @@ class LessonFilesController
     {
         return $access->lessonWorksheets()->leftJoin('classes', 'classes.id', '=', 'lesson_worksheets.class_id')
             ->join('topics', 'topics.id', '=', 'lesson_worksheets.topic_id')
-            ->select(['lesson_worksheets.*', 'classes.name as class_name', 'topics.grade', 'topics.title as topic_title',
+            ->select(['lesson_worksheets.*', 'classes.name as class_name', 'topics.grade', 'topics.title as topic_title', 'topics.title_en as topic_title_en',
                 'topics.subtitle as topic_subtitle', 'topics.chapter as topic_chapter']);
     }
 
@@ -196,12 +198,15 @@ class LessonFilesController
         return [
             'id' => $item->id,
             'title' => $item->title,
+            'titleEn' => $item->title_en,
             'kind' => $item->kind,
             'instructions' => $item->instructions,
+            'instructionsEn' => $item->instructions_en,
             'exerciseCount' => $item->exercise_count === null ? null : (int) $item->exercise_count,
             'grade' => (int) $item->grade,
             'topicId' => $item->topic_id,
             'topicTitle' => $item->topic_title,
+            'topicTitleEn' => $item->topic_title_en,
             'topicSubtitle' => $item->topic_subtitle,
             'classId' => $item->class_id,
             'className' => $item->class_name,

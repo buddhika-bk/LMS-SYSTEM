@@ -25,7 +25,7 @@ Editing an approved mapping, adding questions to it, or changing a mapped questi
 
 ## 2. Step by step
 
-1. **Check the syllabus.** Open the official e-Thaksalawa course for the grade (links below) and the textbook or module edition your school is authorised to use. Check for curriculum transition notices, especially Grade 6.
+1. **Check the syllabus.** Open the official e-Thaksalawa course for the grade (links below) and the textbook or module edition your school is authorised to use. Check for curriculum transition notices.
 2. **Write questions.** Either one at a time in **Question bank**, or many at once with **Game management → Import questions** (CSV, below). Every imported question starts as a draft.
 3. **Approve your questions.** Only the author can approve their own drafts — read each one carefully, including the answer.
 4. **Map questions to a level.** Game management → choose the world → **Questions** on the level. Select approved questions; spread them across the level's topics.
@@ -81,9 +81,6 @@ Difficulty should rise through reasoning steps, topic integration and independen
 ## 5. Official references (report §9)
 
 - e-Thaksalawa Mathematics index: https://e-thaksalawa.moe.gov.lk/lcms/course/index.php?categoryid=29
-- Grade 6: https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=288
-- Grade 7: https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=451
-- Grade 8: https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=531
 - Grade 9: https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=817
 - Grade 10: https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=842
 - Grade 11: https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=799

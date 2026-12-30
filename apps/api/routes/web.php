@@ -22,6 +22,7 @@ Route::prefix('api/v1')->group(function () {
         require __DIR__.'/lesson-files.php';
         require __DIR__.'/tute-progress.php';
         require __DIR__.'/lesson-hub.php';
+        require __DIR__.'/lesson-media.php';
         require __DIR__.'/tutor.php';
         require __DIR__.'/game.php';
         Route::post('auth/logout', [AuthController::class, 'logout']);

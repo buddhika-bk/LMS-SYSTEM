@@ -90,18 +90,18 @@ class CharacterTest extends TestCase
         $this->setUpCharacter('female');
 
         $institution = $student->institution_id;
-        $grade7 = DB::table('game_worlds')->insertGetId([
-            'institution_id' => $institution, 'grade' => 7, 'slug' => 'mountain-expedition', 'name' => 'Mountain Expedition',
+        $grade10 = DB::table('game_worlds')->insertGetId([
+            'institution_id' => $institution, 'grade' => 10, 'slug' => 'modern-engineering-city', 'name' => 'Modern Engineering City',
             'status' => 'published', 'published_at' => now(),
         ]);
-        $class7 = DB::table('classes')->insertGetId(['institution_id' => $institution, 'name' => '7 A', 'grade' => 7]);
-        DB::table('class_members')->insert(['class_id' => $class7, 'user_id' => $student->id]);
+        $class10 = DB::table('classes')->insertGetId(['institution_id' => $institution, 'name' => '10 A', 'grade' => 10]);
+        DB::table('class_members')->insert(['class_id' => $class10, 'user_id' => $student->id]);
 
-        $this->getJson('/api/v1/game/character')->assertOk()->assertJsonPath('world.grade', 7)->assertJsonPath('needsSetup', true);
+        $this->getJson('/api/v1/game/character')->assertOk()->assertJsonPath('world.grade', 10)->assertJsonPath('needsSetup', true);
         $this->setUpCharacter('male');
         $this->assertSame(2, DB::table('student_game_profiles')->where('student_id', $student->id)->count());
-        $grade6 = DB::table('student_game_profiles')->where('student_id', $student->id)->where('world_id', '!=', $grade7)->first();
-        $this->assertSame('female', $grade6->base_presentation);
+        $grade9 = DB::table('student_game_profiles')->where('student_id', $student->id)->where('world_id', '!=', $grade10)->first();
+        $this->assertSame('female', $grade9->base_presentation);
     }
 
     public function test_wardrobe_v2_adds_skin_hats_and_bottoms(): void

@@ -17,14 +17,15 @@ class LessonGameTest extends TestCase
 
     protected $seed = true;
 
-    public function test_every_grade_has_a_hundred_distinct_lesson_games_that_build_valid_boards(): void
+    public function test_every_level_has_its_own_distinct_lesson_game_that_build_valid_boards(): void
     {
         $game = new LessonGame;
         $names = [];
-        foreach (range(6, 11) as $grade) {
-            $this->assertCount(100, LessonCatalog::games($grade), "Grade $grade");
+        foreach (\App\Domain\Grades::ALL as $grade) {
+            $count = 100;
+            $this->assertCount($count, LessonCatalog::games($grade), "Grade $grade");
             $gradeNames = [];
-            foreach (range(1, 100) as $number) {
+            foreach (range(1, $count) as $number) {
                 $lesson = LessonCatalog::for($grade, $number);
                 $this->assertNotNull($lesson, "Grade $grade level $number");
                 $gradeNames[] = $lesson['en'];
@@ -49,9 +50,9 @@ class LessonGameTest extends TestCase
                     };
                 }
             }
-            $this->assertCount(100, array_unique($gradeNames), "Each Grade $grade level has its own game name.");
+            $this->assertCount($count, array_unique($gradeNames), "Each Grade $grade level has its own game name.");
         }
-        $this->assertCount(600, $names);
+        $this->assertCount(300, $names);
     }
 
     private function assertChoiceBoard(array $config, array $secret, string $name): void
@@ -84,7 +85,7 @@ class LessonGameTest extends TestCase
     public function test_answers_are_checked_on_the_server_and_only_the_first_answer_counts(): void
     {
         $game = new LessonGame;
-        $board = $game->generateFor(7, LessonCatalog::for(7, 13)); // a pick-the-answer (balloon) level
+        $board = $game->generateFor(9, LessonCatalog::for(9, 1)); // a pick-the-answer (balloon) level
         $state = ['config' => $board['config'], 'secret' => $board['secret']];
 
         foreach ($board['config']['rounds'] as $i => $round) {
@@ -117,7 +118,7 @@ class LessonGameTest extends TestCase
         DB::table('student_game_progress')->insert(['profile_id' => $profile, 'level_id' => $level->id, 'state' => 'completed',
             'best_percentage' => 100, 'quiz_passed_at' => now(), 'completed_at' => now()]);
 
-        $lesson = LessonCatalog::for(6, (int) $level->level_number);
+        $lesson = LessonCatalog::for(9, (int) $level->level_number);
         $session = $this->postJson("/api/v1/game/levels/{$level->id}/mini-game-attempts")->assertOk()
             ->assertJsonPath('miniGame.code', 'lesson_game')->assertJsonPath('miniGame.title', $lesson['en'])
             ->assertJsonPath('miniGame.titleSi', $lesson['si'])->assertJsonPath('config.style', $lesson['style'])->json();
@@ -146,7 +147,9 @@ class LessonGameTest extends TestCase
 
     public function test_migration_gives_every_level_its_own_lesson_game(): void
     {
-        $levels = DB::table('game_levels')->count();
+        $levels = DB::table('game_levels')->join('game_worlds', 'game_worlds.id', '=', 'game_levels.world_id')
+            ->get(['grade', 'level_number'])->filter(fn ($level) => LessonCatalog::for((int) $level->grade, (int) $level->level_number) !== null)->count();
+        $this->assertGreaterThan(0, $levels);
         (require database_path('migrations/2026_11_30_000003_lesson_games.php'))->up();
         $game = DB::table('game_mini_games')->where('code', 'lesson_game')->value('id');
         $active = DB::table('game_level_mini_games')->where('is_active', true)->get();

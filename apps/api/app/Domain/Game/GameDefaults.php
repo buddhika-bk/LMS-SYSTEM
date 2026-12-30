@@ -27,9 +27,6 @@ final class GameDefaults
 
     /** Grade => [slug, world name]. */
     public const WORLDS = [
-        6 => ['wonderwood-discovery-island', 'Wonderwood Discovery Island'],
-        7 => ['mountain-expedition', 'Mountain Expedition'],
-        8 => ['ocean-research-archipelago', 'Ocean Research Archipelago'],
         9 => ['desert-research-route', 'Desert Research Route'],
         10 => ['modern-engineering-city', 'Modern Engineering City'],
         11 => ['advanced-science-region', 'Advanced Science Region'],

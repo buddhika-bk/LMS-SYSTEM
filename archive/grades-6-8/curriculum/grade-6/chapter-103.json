@@ -1,0 +1,2207 @@
+{
+  "number": 103,
+  "slug": "g6-t1-ch03",
+  "lessonNumber": 3,
+  "label": "පාඩම 3 · සංඛ්‍යා රේඛාව",
+  "title": "සංඛ්‍යා රේඛාව",
+  "titleEn": "The Number Line",
+  "topicTitle": "සංඛ්‍යා රේඛාව",
+  "topicTitleEn": "The Number Line",
+  "source": "Term 1 Module 1: The Number Line",
+  "curriculumVersion": "NIE Grade 6 Mathematics, new syllabus (first-term module, 2026)",
+  "textbookEdition": "Grade 6 Mathematics First Term Module (Sinhala medium), 2026",
+  "outcomes": [
+    "පූර්ණ සංඛ්‍යා සංඛ්‍යා රේඛාවක නිරූපණය කිරීම.",
+    "සෘණ සංඛ්‍යා හඳුනා ගැනීම.",
+    "එදිනෙදා අවස්ථා නිඛිලවලින් දැක්වීම.",
+    "නිඛිල සංඛ්‍යා රේඛාවක නිරූපණය කිරීම.",
+    "<, >, = යොදා නිඛිල සංසන්දනය කිරීම.",
+    "නිඛිල දෙකක් අතර පිහිටන නිඛිල ලිවීම.",
+    "නිඛිල ආරෝහණ හා අවරෝහණ පිළිවෙළට ලිවීම."
+  ],
+  "outcomesEn": [
+    "Show whole numbers on a number line.",
+    "Recognise negative numbers.",
+    "Describe everyday situations with integers.",
+    "Show integers on a number line.",
+    "Compare integers with <, > and =.",
+    "List the integers between two integers.",
+    "Put integers in ascending and descending order."
+  ],
+  "questions": [
+    {
+      "key": "g6-t1-03-001",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "34 සිට ආරම්භ වන සංඛ්‍යා රේඛාවක අනුයාත ලකුණු දෙකක් අතර පරතරය 2 වේ. 34ට දකුණින් 4 වන ලකුණේ ඇති සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "A number line starts at 34 and goes up 2 at each mark. What number is at mark 4 to the right of 34?",
+      "answer": "42",
+      "explanation": "34 + 4 × 2 = 42",
+      "explanationEn": "34 + 4 × 2 = 42",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-002",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "සංඛ්‍යා රේඛාවක සමාන පරතර සහිත ලකුණු 0, 50, 100, 150 වේ. අනුයාත ලකුණු දෙකක් අතර පරතරය කීයද?",
+      "promptEn": "The equally spaced marks on a number line are 0, 50, 100, 150. What is the gap between two marks?",
+      "answer": "50",
+      "explanation": "50 − 0 = 50",
+      "explanationEn": "50 − 0 = 50",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-003",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "සංඛ්‍යා රේඛාවේ 500 සහ 550 අතර හරි මැද පිහිටන සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "Which number is exactly halfway between 500 and 550 on the number line?",
+      "answer": "525",
+      "explanation": "500 සිට 25ක් දකුණට: 525.",
+      "explanationEn": "Go 25 to the right of 500: 525.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-004",
+      "generated": true,
+      "topic": "lineread",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "ගණිත තරගයක කණ්ඩායම් හතරක ලකුණු සංඛ්‍යා රේඛාවේ දැක්වේ: A = 10, B = 3, C = 19, D = 13. සංඛ්‍යා රේඛාවේ දකුණු කෙළවරට ම ආසන්න වන්නේ කුමන කණ්ඩායමද?",
+      "promptEn": "The scores of four quiz teams are marked on a number line: A = 10, B = 3, C = 19, D = 13. Which team is furthest to the right?",
+      "options": [
+        "C",
+        "A",
+        "B",
+        "D"
+      ],
+      "optionsEn": [
+        "C",
+        "A",
+        "B",
+        "D"
+      ],
+      "correct": 0,
+      "explanation": "විශාල සංඛ්‍යා දකුණට වන්නට පිහිටයි.",
+      "explanationEn": "Larger numbers are further to the right.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-005",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "එළකිරි එකතු කරන මධ්‍යස්ථානයකට සඳුදා ලීටර 97ක් ද ඉරිදා ලීටර 70ක් ද ලැබුණි. සංඛ්‍යා රේඛාවේ මේ සංඛ්‍යා දෙක අතර දුර (ඒකක ගණන) කීයද?",
+      "promptEn": "A milk centre gets 97 litres on Monday and 70 litres on Sunday. How many units apart are these numbers on the number line?",
+      "answer": "27",
+      "explanation": "97 − 70 = 27",
+      "explanationEn": "97 − 70 = 27",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-006",
+      "generated": true,
+      "topic": "lineread",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "සංඛ්‍යා රේඛාවක සංඛ්‍යාවක් නිරූපණය කරන්නේ කෙසේද?",
+      "promptEn": "How do we show a number on a number line?",
+      "options": [
+        "අදාළ ස්ථානයේ වර්ණ ගැන්වූ කුඩා වෘත්තයකින්",
+        "රේඛාව මකා දැමීමෙන්",
+        "වචනයක් ලිවීමෙන්",
+        "ත්‍රිකෝණයක් ඇඳීමෙන්"
+      ],
+      "optionsEn": [
+        "with a small filled circle at its place",
+        "by rubbing out the line",
+        "by writing a word",
+        "by drawing a triangle"
+      ],
+      "correct": 0,
+      "explanation": "සංඛ්‍යාව අයත් ස්ථානයේ වර්ණ ගැන්වූ කුඩා වෘත්තයක් යොදයි.",
+      "explanationEn": "A small filled circle marks the number’s place.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-007",
+      "generated": true,
+      "topic": "lineread",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "92, 69, 63, 85, 32 ආරෝහණ පිළිවෙළට (කුඩා සිට විශාලට) ලියා ඇත්තේ කුමක්ද?",
+      "promptEn": "Which list puts 92, 69, 63, 85, 32 in ascending order (smallest first)?",
+      "options": [
+        "92, 85, 69, 63, 32",
+        "32, 63, 69, 85, 92",
+        "32, 69, 63, 85, 92",
+        "32, 63, 69, 92, 85"
+      ],
+      "optionsEn": [
+        "92, 85, 69, 63, 32",
+        "32, 63, 69, 85, 92",
+        "32, 69, 63, 85, 92",
+        "32, 63, 69, 92, 85"
+      ],
+      "correct": 1,
+      "explanation": "සංඛ්‍යා රේඛාවේ වමේ සිට දකුණට: 32, 63, 69, 85, 92.",
+      "explanationEn": "From left to right on the number line: 32, 63, 69, 85, 92.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-008",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "700 සිට ආරම්භ වන සංඛ්‍යා රේඛාවක අනුයාත ලකුණු දෙකක් අතර පරතරය 50 වේ. 700ට දකුණින් 7 වන ලකුණේ ඇති සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "A number line starts at 700 and goes up 50 at each mark. What number is at mark 7 to the right of 700?",
+      "answer": "1050",
+      "explanation": "700 + 7 × 50 = 1050",
+      "explanationEn": "700 + 7 × 50 = 1050",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-009",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "සංඛ්‍යා රේඛාවක සමාන පරතර සහිත ලකුණු 550, 600, 650, 700 වේ. අනුයාත ලකුණු දෙකක් අතර පරතරය කීයද?",
+      "promptEn": "The equally spaced marks on a number line are 550, 600, 650, 700. What is the gap between two marks?",
+      "answer": "50",
+      "explanation": "600 − 550 = 50",
+      "explanationEn": "600 − 550 = 50",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-010",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "සංඛ්‍යා රේඛාවේ 280 සහ 300 අතර හරි මැද පිහිටන සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "Which number is exactly halfway between 280 and 300 on the number line?",
+      "answer": "290",
+      "explanation": "280 සිට 10ක් දකුණට: 290.",
+      "explanationEn": "Go 10 to the right of 280: 290.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-011",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "0 සිට ආරම්භ වන සංඛ්‍යා රේඛාවක අනුයාත ලකුණු දෙකක් අතර පරතරය 10 වේ. 0ට දකුණින් 3 වන ලකුණේ ඇති සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "A number line starts at 0 and goes up 10 at each mark. What number is at mark 3 to the right of 0?",
+      "answer": "30",
+      "explanation": "0 + 3 × 10 = 30",
+      "explanationEn": "0 + 3 × 10 = 30",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-012",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "සංඛ්‍යා රේඛාවක සමාන පරතර සහිත ලකුණු 350, 400, 450, 500 වේ. අනුයාත ලකුණු දෙකක් අතර පරතරය කීයද?",
+      "promptEn": "The equally spaced marks on a number line are 350, 400, 450, 500. What is the gap between two marks?",
+      "answer": "50",
+      "explanation": "400 − 350 = 50",
+      "explanationEn": "400 − 350 = 50",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-013",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "සංඛ්‍යා රේඛාවේ 1300 සහ 1350 අතර හරි මැද පිහිටන සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "Which number is exactly halfway between 1300 and 1350 on the number line?",
+      "answer": "1325",
+      "explanation": "1300 සිට 25ක් දකුණට: 1325.",
+      "explanationEn": "Go 25 to the right of 1300: 1325.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-014",
+      "generated": true,
+      "topic": "lineread",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "ගණිත තරගයක කණ්ඩායම් හතරක ලකුණු සංඛ්‍යා රේඛාවේ දැක්වේ: A = 11, B = 5, C = 19, D = 12. සංඛ්‍යා රේඛාවේ දකුණු කෙළවරට ම ආසන්න වන්නේ කුමන කණ්ඩායමද?",
+      "promptEn": "The scores of four quiz teams are marked on a number line: A = 11, B = 5, C = 19, D = 12. Which team is furthest to the right?",
+      "options": [
+        "A",
+        "C",
+        "B",
+        "D"
+      ],
+      "optionsEn": [
+        "A",
+        "C",
+        "B",
+        "D"
+      ],
+      "correct": 1,
+      "explanation": "විශාල සංඛ්‍යා දකුණට වන්නට පිහිටයි.",
+      "explanationEn": "Larger numbers are further to the right.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-015",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "එළකිරි එකතු කරන මධ්‍යස්ථානයකට සඳුදා ලීටර 98ක් ද ඉරිදා ලීටර 95ක් ද ලැබුණි. සංඛ්‍යා රේඛාවේ මේ සංඛ්‍යා දෙක අතර දුර (ඒකක ගණන) කීයද?",
+      "promptEn": "A milk centre gets 98 litres on Monday and 95 litres on Sunday. How many units apart are these numbers on the number line?",
+      "answer": "3",
+      "explanation": "98 − 95 = 3",
+      "explanationEn": "98 − 95 = 3",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-016",
+      "generated": true,
+      "topic": "lineread",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "සංඛ්‍යා රේඛාවක දකුණු කෙළවරේ ඊ හිසක් යොදන්නේ ඇයි?",
+      "promptEn": "Why is an arrowhead drawn at the right end of a number line?",
+      "options": [
+        "සංඛ්‍යා තවදුරටත් වැඩි වෙමින් යන බව දැක්වීමට",
+        "රේඛාව අවසන් බව දැක්වීමට",
+        "බින්දුව පෙන්වීමට",
+        "රේඛාව ලස්සන කිරීමට"
+      ],
+      "optionsEn": [
+        "to show that the numbers keep going",
+        "to show that the line ends",
+        "to show zero",
+        "to make it look nice"
+      ],
+      "correct": 0,
+      "explanation": "සංඛ්‍යා අනන්තව ඉදිරියට යයි.",
+      "explanationEn": "Numbers go on without end.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-017",
+      "generated": true,
+      "topic": "lineread",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "24, 10, 81, 32, 23 ආරෝහණ පිළිවෙළට (කුඩා සිට විශාලට) ලියා ඇත්තේ කුමක්ද?",
+      "promptEn": "Which list puts 24, 10, 81, 32, 23 in ascending order (smallest first)?",
+      "options": [
+        "81, 32, 24, 23, 10",
+        "10, 23, 24, 32, 81",
+        "10, 24, 23, 32, 81",
+        "10, 23, 24, 81, 32"
+      ],
+      "optionsEn": [
+        "81, 32, 24, 23, 10",
+        "10, 23, 24, 32, 81",
+        "10, 24, 23, 32, 81",
+        "10, 23, 24, 81, 32"
+      ],
+      "correct": 1,
+      "explanation": "සංඛ්‍යා රේඛාවේ වමේ සිට දකුණට: 10, 23, 24, 32, 81.",
+      "explanationEn": "From left to right on the number line: 10, 23, 24, 32, 81.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-018",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "160 සිට ආරම්භ වන සංඛ්‍යා රේඛාවක අනුයාත ලකුණු දෙකක් අතර පරතරය 20 වේ. 160ට දකුණින් 5 වන ලකුණේ ඇති සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "A number line starts at 160 and goes up 20 at each mark. What number is at mark 5 to the right of 160?",
+      "answer": "260",
+      "explanation": "160 + 5 × 20 = 260",
+      "explanationEn": "160 + 5 × 20 = 260",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-019",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "සංඛ්‍යා රේඛාවක සමාන පරතර සහිත ලකුණු 500, 550, 600, 650 වේ. අනුයාත ලකුණු දෙකක් අතර පරතරය කීයද?",
+      "promptEn": "The equally spaced marks on a number line are 500, 550, 600, 650. What is the gap between two marks?",
+      "answer": "50",
+      "explanation": "550 − 500 = 50",
+      "explanationEn": "550 − 500 = 50",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-020",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "සංඛ්‍යා රේඛාවේ 38 සහ 40 අතර හරි මැද පිහිටන සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "Which number is exactly halfway between 38 and 40 on the number line?",
+      "answer": "39",
+      "explanation": "38 සිට 1ක් දකුණට: 39.",
+      "explanationEn": "Go 1 to the right of 38: 39.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-021",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "250 සිට ආරම්භ වන සංඛ්‍යා රේඛාවක අනුයාත ලකුණු දෙකක් අතර පරතරය 50 වේ. 250ට දකුණින් 3 වන ලකුණේ ඇති සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "A number line starts at 250 and goes up 50 at each mark. What number is at mark 3 to the right of 250?",
+      "answer": "400",
+      "explanation": "250 + 3 × 50 = 400",
+      "explanationEn": "250 + 3 × 50 = 400",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-022",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "සංඛ්‍යා රේඛාවක සමාන පරතර සහිත ලකුණු 110, 120, 130, 140 වේ. අනුයාත ලකුණු දෙකක් අතර පරතරය කීයද?",
+      "promptEn": "The equally spaced marks on a number line are 110, 120, 130, 140. What is the gap between two marks?",
+      "answer": "10",
+      "explanation": "120 − 110 = 10",
+      "explanationEn": "120 − 110 = 10",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-023",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "සංඛ්‍යා රේඛාවේ 200 සහ 250 අතර හරි මැද පිහිටන සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "Which number is exactly halfway between 200 and 250 on the number line?",
+      "answer": "225",
+      "explanation": "200 සිට 25ක් දකුණට: 225.",
+      "explanationEn": "Go 25 to the right of 200: 225.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-024",
+      "generated": true,
+      "topic": "lineread",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "ගණිත තරගයක කණ්ඩායම් හතරක ලකුණු සංඛ්‍යා රේඛාවේ දැක්වේ: A = 4, B = 7, C = 8, D = 2. සංඛ්‍යා රේඛාවේ දකුණු කෙළවරට ම ආසන්න වන්නේ කුමන කණ්ඩායමද?",
+      "promptEn": "The scores of four quiz teams are marked on a number line: A = 4, B = 7, C = 8, D = 2. Which team is furthest to the right?",
+      "options": [
+        "C",
+        "A",
+        "B",
+        "D"
+      ],
+      "optionsEn": [
+        "C",
+        "A",
+        "B",
+        "D"
+      ],
+      "correct": 0,
+      "explanation": "විශාල සංඛ්‍යා දකුණට වන්නට පිහිටයි.",
+      "explanationEn": "Larger numbers are further to the right.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-025",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "එළකිරි එකතු කරන මධ්‍යස්ථානයකට සඳුදා ලීටර 99ක් ද ඉරිදා ලීටර 82ක් ද ලැබුණි. සංඛ්‍යා රේඛාවේ මේ සංඛ්‍යා දෙක අතර දුර (ඒකක ගණන) කීයද?",
+      "promptEn": "A milk centre gets 99 litres on Monday and 82 litres on Sunday. How many units apart are these numbers on the number line?",
+      "answer": "17",
+      "explanation": "99 − 82 = 17",
+      "explanationEn": "99 − 82 = 17",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-026",
+      "generated": true,
+      "topic": "lineread",
+      "format": "true_false",
+      "difficulty": 1,
+      "prompt": "තිරස් සංඛ්‍යා රේඛාවක වමේ සිට දකුණට යන විට සංඛ්‍යාවල අගය වැඩි වේ.",
+      "promptEn": "On a horizontal number line, values increase from left to right.",
+      "correct": 0,
+      "explanation": "දකුණට යන විට අගය වැඩි වේ.",
+      "explanationEn": "Values grow as you move right.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-027",
+      "generated": true,
+      "topic": "lineread",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "94, 97, 69, 15, 61 ආරෝහණ පිළිවෙළට (කුඩා සිට විශාලට) ලියා ඇත්තේ කුමක්ද?",
+      "promptEn": "Which list puts 94, 97, 69, 15, 61 in ascending order (smallest first)?",
+      "options": [
+        "15, 61, 69, 94, 97",
+        "97, 94, 69, 61, 15",
+        "15, 69, 61, 94, 97",
+        "15, 61, 69, 97, 94"
+      ],
+      "optionsEn": [
+        "15, 61, 69, 94, 97",
+        "97, 94, 69, 61, 15",
+        "15, 69, 61, 94, 97",
+        "15, 61, 69, 97, 94"
+      ],
+      "correct": 0,
+      "explanation": "සංඛ්‍යා රේඛාවේ වමේ සිට දකුණට: 15, 61, 69, 94, 97.",
+      "explanationEn": "From left to right on the number line: 15, 61, 69, 94, 97.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-028",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "35 සිට ආරම්භ වන සංඛ්‍යා රේඛාවක අනුයාත ලකුණු දෙකක් අතර පරතරය 5 වේ. 35ට දකුණින් 7 වන ලකුණේ ඇති සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "A number line starts at 35 and goes up 5 at each mark. What number is at mark 7 to the right of 35?",
+      "answer": "70",
+      "explanation": "35 + 7 × 5 = 70",
+      "explanationEn": "35 + 7 × 5 = 70",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-029",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "සංඛ්‍යා රේඛාවක සමාන පරතර සහිත ලකුණු 20, 40, 60, 80 වේ. අනුයාත ලකුණු දෙකක් අතර පරතරය කීයද?",
+      "promptEn": "The equally spaced marks on a number line are 20, 40, 60, 80. What is the gap between two marks?",
+      "answer": "20",
+      "explanation": "40 − 20 = 20",
+      "explanationEn": "40 − 20 = 20",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-030",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "සංඛ්‍යා රේඛාවේ 160 සහ 170 අතර හරි මැද පිහිටන සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "Which number is exactly halfway between 160 and 170 on the number line?",
+      "answer": "165",
+      "explanation": "160 සිට 5ක් දකුණට: 165.",
+      "explanationEn": "Go 5 to the right of 160: 165.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-031",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "360 සිට ආරම්භ වන සංඛ්‍යා රේඛාවක අනුයාත ලකුණු දෙකක් අතර පරතරය 20 වේ. 360ට දකුණින් 7 වන ලකුණේ ඇති සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "A number line starts at 360 and goes up 20 at each mark. What number is at mark 7 to the right of 360?",
+      "answer": "500",
+      "explanation": "360 + 7 × 20 = 500",
+      "explanationEn": "360 + 7 × 20 = 500",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-032",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "සංඛ්‍යා රේඛාවක සමාන පරතර සහිත ලකුණු 30, 35, 40, 45 වේ. අනුයාත ලකුණු දෙකක් අතර පරතරය කීයද?",
+      "promptEn": "The equally spaced marks on a number line are 30, 35, 40, 45. What is the gap between two marks?",
+      "answer": "5",
+      "explanation": "35 − 30 = 5",
+      "explanationEn": "35 − 30 = 5",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-033",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "සංඛ්‍යා රේඛාවේ 1250 සහ 1300 අතර හරි මැද පිහිටන සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "Which number is exactly halfway between 1250 and 1300 on the number line?",
+      "answer": "1275",
+      "explanation": "1250 සිට 25ක් දකුණට: 1275.",
+      "explanationEn": "Go 25 to the right of 1250: 1275.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-034",
+      "generated": true,
+      "topic": "lineread",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "ගණිත තරගයක කණ්ඩායම් හතරක ලකුණු සංඛ්‍යා රේඛාවේ දැක්වේ: A = 12, B = 11, C = 5, D = 10. සංඛ්‍යා රේඛාවේ වම් කෙළවරට ම ආසන්න වන්නේ කුමන කණ්ඩායමද?",
+      "promptEn": "The scores of four quiz teams are marked on a number line: A = 12, B = 11, C = 5, D = 10. Which team is furthest to the left?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionsEn": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct": 2,
+      "explanation": "කුඩා සංඛ්‍යා වමට වන්නට පිහිටයි.",
+      "explanationEn": "Smaller numbers are further to the left.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-035",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "එළකිරි එකතු කරන මධ්‍යස්ථානයකට සඳුදා ලීටර 78ක් ද ඉරිදා ලීටර 64ක් ද ලැබුණි. සංඛ්‍යා රේඛාවේ මේ සංඛ්‍යා දෙක අතර දුර (ඒකක ගණන) කීයද?",
+      "promptEn": "A milk centre gets 78 litres on Monday and 64 litres on Sunday. How many units apart are these numbers on the number line?",
+      "answer": "14",
+      "explanation": "78 − 64 = 14",
+      "explanationEn": "78 − 64 = 14",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-036",
+      "generated": true,
+      "topic": "lineread",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "එදිනෙදා ජීවිතයේ සංඛ්‍යා රේඛාවක් ලෙස සැලකිය හැක්කේ කුමක්ද?",
+      "promptEn": "Which everyday object works like a number line?",
+      "options": [
+        "පන්දුව",
+        "කෝප්පය",
+        "පොත් බෑගය",
+        "අඩි කෝදුව"
+      ],
+      "optionsEn": [
+        "a ball",
+        "a cup",
+        "a school bag",
+        "a ruler"
+      ],
+      "correct": 3,
+      "explanation": "අඩි කෝදුවේ සමාන පරතරවලින් සංඛ්‍යා ලකුණු කර ඇත.",
+      "explanationEn": "A ruler has numbers marked at equal spaces.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-037",
+      "generated": true,
+      "topic": "lineread",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "37, 88, 97, 25, 28 ආරෝහණ පිළිවෙළට (කුඩා සිට විශාලට) ලියා ඇත්තේ කුමක්ද?",
+      "promptEn": "Which list puts 37, 88, 97, 25, 28 in ascending order (smallest first)?",
+      "options": [
+        "97, 88, 37, 28, 25",
+        "25, 37, 28, 88, 97",
+        "25, 28, 37, 88, 97",
+        "25, 28, 37, 97, 88"
+      ],
+      "optionsEn": [
+        "97, 88, 37, 28, 25",
+        "25, 37, 28, 88, 97",
+        "25, 28, 37, 88, 97",
+        "25, 28, 37, 97, 88"
+      ],
+      "correct": 2,
+      "explanation": "සංඛ්‍යා රේඛාවේ වමේ සිට දකුණට: 25, 28, 37, 88, 97.",
+      "explanationEn": "From left to right on the number line: 25, 28, 37, 88, 97.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-038",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "700 සිට ආරම්භ වන සංඛ්‍යා රේඛාවක අනුයාත ලකුණු දෙකක් අතර පරතරය 100 වේ. 700ට දකුණින් 7 වන ලකුණේ ඇති සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "A number line starts at 700 and goes up 100 at each mark. What number is at mark 7 to the right of 700?",
+      "answer": "1400",
+      "explanation": "700 + 7 × 100 = 1400",
+      "explanationEn": "700 + 7 × 100 = 1400",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-039",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "සංඛ්‍යා රේඛාවක සමාන පරතර සහිත ලකුණු 250, 275, 300, 325 වේ. අනුයාත ලකුණු දෙකක් අතර පරතරය කීයද?",
+      "promptEn": "The equally spaced marks on a number line are 250, 275, 300, 325. What is the gap between two marks?",
+      "answer": "25",
+      "explanation": "275 − 250 = 25",
+      "explanationEn": "275 − 250 = 25",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-040",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "සංඛ්‍යා රේඛාවේ 600 සහ 620 අතර හරි මැද පිහිටන සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "Which number is exactly halfway between 600 and 620 on the number line?",
+      "answer": "610",
+      "explanation": "600 සිට 10ක් දකුණට: 610.",
+      "explanationEn": "Go 10 to the right of 600: 610.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-041",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "40 සිට ආරම්භ වන සංඛ්‍යා රේඛාවක අනුයාත ලකුණු දෙකක් අතර පරතරය 5 වේ. 40ට දකුණින් 8 වන ලකුණේ ඇති සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "A number line starts at 40 and goes up 5 at each mark. What number is at mark 8 to the right of 40?",
+      "answer": "80",
+      "explanation": "40 + 8 × 5 = 80",
+      "explanationEn": "40 + 8 × 5 = 80",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-042",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "සංඛ්‍යා රේඛාවක සමාන පරතර සහිත ලකුණු 80, 90, 100, 110 වේ. අනුයාත ලකුණු දෙකක් අතර පරතරය කීයද?",
+      "promptEn": "The equally spaced marks on a number line are 80, 90, 100, 110. What is the gap between two marks?",
+      "answer": "10",
+      "explanation": "90 − 80 = 10",
+      "explanationEn": "90 − 80 = 10",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-043",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "සංඛ්‍යා රේඛාවේ 40 සහ 50 අතර හරි මැද පිහිටන සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "Which number is exactly halfway between 40 and 50 on the number line?",
+      "answer": "45",
+      "explanation": "40 සිට 5ක් දකුණට: 45.",
+      "explanationEn": "Go 5 to the right of 40: 45.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-044",
+      "generated": true,
+      "topic": "lineread",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "ගණිත තරගයක කණ්ඩායම් හතරක ලකුණු සංඛ්‍යා රේඛාවේ දැක්වේ: A = 5, B = 3, C = 9, D = 12. සංඛ්‍යා රේඛාවේ දකුණු කෙළවරට ම ආසන්න වන්නේ කුමන කණ්ඩායමද?",
+      "promptEn": "The scores of four quiz teams are marked on a number line: A = 5, B = 3, C = 9, D = 12. Which team is furthest to the right?",
+      "options": [
+        "D",
+        "A",
+        "B",
+        "C"
+      ],
+      "optionsEn": [
+        "D",
+        "A",
+        "B",
+        "C"
+      ],
+      "correct": 0,
+      "explanation": "විශාල සංඛ්‍යා දකුණට වන්නට පිහිටයි.",
+      "explanationEn": "Larger numbers are further to the right.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-045",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "එළකිරි එකතු කරන මධ්‍යස්ථානයකට සඳුදා ලීටර 87ක් ද ඉරිදා ලීටර 61ක් ද ලැබුණි. සංඛ්‍යා රේඛාවේ මේ සංඛ්‍යා දෙක අතර දුර (ඒකක ගණන) කීයද?",
+      "promptEn": "A milk centre gets 87 litres on Monday and 61 litres on Sunday. How many units apart are these numbers on the number line?",
+      "answer": "26",
+      "explanation": "87 − 61 = 26",
+      "explanationEn": "87 − 61 = 26",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-046",
+      "generated": true,
+      "topic": "lineread",
+      "format": "true_false",
+      "difficulty": 1,
+      "prompt": "සෑම සංඛ්‍යා රේඛාවක්ම 0න් ආරම්භ කළ යුතු ය.",
+      "promptEn": "Every number line must start at 0.",
+      "correct": 1,
+      "explanation": "60, 70, 80, … වැනි ඕනෑම සංඛ්‍යාවකින් කොටසක් ඇඳිය හැකි ය.",
+      "explanationEn": "You can draw any part of it, for example 60, 70, 80, …",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-047",
+      "generated": true,
+      "topic": "lineread",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "49, 75, 31, 68, 39 ආරෝහණ පිළිවෙළට (කුඩා සිට විශාලට) ලියා ඇත්තේ කුමක්ද?",
+      "promptEn": "Which list puts 49, 75, 31, 68, 39 in ascending order (smallest first)?",
+      "options": [
+        "75, 68, 49, 39, 31",
+        "31, 39, 49, 68, 75",
+        "31, 49, 39, 68, 75",
+        "31, 39, 49, 75, 68"
+      ],
+      "optionsEn": [
+        "75, 68, 49, 39, 31",
+        "31, 39, 49, 68, 75",
+        "31, 49, 39, 68, 75",
+        "31, 39, 49, 75, 68"
+      ],
+      "correct": 1,
+      "explanation": "සංඛ්‍යා රේඛාවේ වමේ සිට දකුණට: 31, 39, 49, 68, 75.",
+      "explanationEn": "From left to right on the number line: 31, 39, 49, 68, 75.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-048",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "0 සිට ආරම්භ වන සංඛ්‍යා රේඛාවක අනුයාත ලකුණු දෙකක් අතර පරතරය 20 වේ. 0ට දකුණින් 2 වන ලකුණේ ඇති සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "A number line starts at 0 and goes up 20 at each mark. What number is at mark 2 to the right of 0?",
+      "answer": "40",
+      "explanation": "0 + 2 × 20 = 40",
+      "explanationEn": "0 + 2 × 20 = 40",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-049",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "සංඛ්‍යා රේඛාවක සමාන පරතර සහිත ලකුණු 250, 300, 350, 400 වේ. අනුයාත ලකුණු දෙකක් අතර පරතරය කීයද?",
+      "promptEn": "The equally spaced marks on a number line are 250, 300, 350, 400. What is the gap between two marks?",
+      "answer": "50",
+      "explanation": "300 − 250 = 50",
+      "explanationEn": "300 − 250 = 50",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-050",
+      "generated": true,
+      "topic": "lineread",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "සංඛ්‍යා රේඛාවේ 1500 සහ 1600 අතර හරි මැද පිහිටන සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "Which number is exactly halfway between 1500 and 1600 on the number line?",
+      "answer": "1550",
+      "explanation": "1500 සිට 50ක් දකුණට: 1550.",
+      "explanationEn": "Go 50 to the right of 1500: 1550.",
+      "learningOutcome": "The Number Line: Getting to Know the Number Line"
+    },
+    {
+      "key": "g6-t1-03-051",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "මුහුදු මට්ටමට පහළින් 140 mක් ඇති සබ්මැරීනයක් නිඛිලයක් ලෙස දක්වන්නේ කෙසේද?",
+      "promptEn": "Which integer shows a submarine 140 m below sea level?",
+      "options": [
+        "140",
+        "−1 400",
+        "−141",
+        "−140"
+      ],
+      "optionsEn": [
+        "140",
+        "−1 400",
+        "−141",
+        "−140"
+      ],
+      "correct": 3,
+      "explanation": "බින්දුවට අඩු නම් − ලකුණ යොදයි. පිළිතුර −140.",
+      "explanationEn": "Values below zero get a − sign. The answer is −140.",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-052",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "මේවා අතරින් ධන නිඛිලය කුමක්ද?",
+      "promptEn": "Which of these is a positive integer?",
+      "options": [
+        "−13",
+        "−17",
+        "20",
+        "−9"
+      ],
+      "optionsEn": [
+        "−13",
+        "−17",
+        "20",
+        "−9"
+      ],
+      "correct": 2,
+      "explanation": "ධන නිඛිල 0ට දකුණින් පිහිටයි.",
+      "explanationEn": "Positive integers are to the right of 0.",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-053",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "හිස්තැනට සුදුසු නිඛිලය ලියන්න: −7, −6, −5, −4, ☐, −2, −1",
+      "promptEn": "Which integer is missing? −7, −6, −5, −4, ☐, −2, −1",
+      "answer": "-3",
+      "explanation": "සෑම පියවරකදීම 1කින් වැඩි වේ: −3.",
+      "explanationEn": "Each step goes up by 1: −3.",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-054",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "සංඛ්‍යා රේඛාවේ 8 සිට ඒකක 6ක් වමට ගිය විට ලැබෙන නිඛිලය කුමක්ද?",
+      "promptEn": "Start at 8 on the number line and move 6 units to the left. Which integer do you reach?",
+      "answer": "2",
+      "explanation": "වමට යන විට අඩු වේ: 2.",
+      "explanationEn": "Moving left decreases the value: 2.",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-055",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "තිරස් සංඛ්‍යා රේඛාවේ සෘණ නිඛිල පිහිටන්නේ කොතැනද?",
+      "promptEn": "Where are the negative integers on a horizontal number line?",
+      "options": [
+        "0ට දකුණින්",
+        "0ට වමින්",
+        "0 මත",
+        "1 සහ 2 අතර"
+      ],
+      "optionsEn": [
+        "to the right of 0",
+        "to the left of 0",
+        "at 0",
+        "between 1 and 2"
+      ],
+      "correct": 1,
+      "explanation": "0ට වමින් සෘණ නිඛිල ද දකුණින් ධන නිඛිල ද පිහිටයි.",
+      "explanationEn": "Negative integers are left of 0 and positive ones right of 0.",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-056",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "බිම් මහල (0) සිට සෝපානයක් මහල් 3ක් පහළට ගොස්, ඉන්පසු මහල් 5ක් ඉහළට යයි. දැන් එය ඇති මහල නිඛිලයක් ලෙස ලියන්න.",
+      "promptEn": "A lift starts at the ground floor (0), goes down 3 floors and then up 5 floors. Write its floor now as an integer.",
+      "answer": "2",
+      "explanation": "0 → −3 → 2",
+      "explanationEn": "0 → −3 → 2",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-057",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "සංඛ්‍යා රේඛාවේ 0 සිට −30ට ඇති දුරට සමාන දුරකින් 0හි අනෙක් පැත්තේ පිහිටන නිඛිලය කුමක්ද?",
+      "promptEn": "Which integer is the same distance from 0 as −30, but on the other side?",
+      "answer": "30",
+      "explanation": "−30 සහ 30 දෙකම 0 සිට ඒකක 30ක් දුරින් පිහිටයි.",
+      "explanationEn": "−30 and 30 are both 30 units from 0.",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-058",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "මුහුදු මට්ටමට පහළින් 6 mක් ඇති සබ්මැරීනයක් නිඛිලයක් ලෙස දක්වන්නේ කෙසේද?",
+      "promptEn": "Which integer shows a submarine 6 m below sea level?",
+      "options": [
+        "6",
+        "−60",
+        "−7",
+        "−6"
+      ],
+      "optionsEn": [
+        "6",
+        "−60",
+        "−7",
+        "−6"
+      ],
+      "correct": 3,
+      "explanation": "බින්දුවට අඩු නම් − ලකුණ යොදයි. පිළිතුර −6.",
+      "explanationEn": "Values below zero get a − sign. The answer is −6.",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-059",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "බින්දුවට අඩු 58 °C උෂ්ණත්වය නිඛිලයක් ලෙස දක්වන්නේ කෙසේද?",
+      "promptEn": "Which integer shows a temperature 58 °C below zero?",
+      "options": [
+        "58",
+        "−58",
+        "−580",
+        "−59"
+      ],
+      "optionsEn": [
+        "58",
+        "−58",
+        "−580",
+        "−59"
+      ],
+      "correct": 1,
+      "explanation": "බින්දුවට අඩු නම් − ලකුණ යොදයි. පිළිතුර −58.",
+      "explanationEn": "Values below zero get a − sign. The answer is −58.",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-060",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "මේවා අතරින් සෘණ නිඛිලය කුමක්ද?",
+      "promptEn": "Which of these is a negative integer?",
+      "options": [
+        "−6",
+        "3",
+        "18",
+        "13"
+      ],
+      "optionsEn": [
+        "−6",
+        "3",
+        "18",
+        "13"
+      ],
+      "correct": 0,
+      "explanation": "සෘණ නිඛිල 0ට වමින් පිහිටන අතර − ලකුණ සහිත ය.",
+      "explanationEn": "Negative integers are to the left of 0 and have a − sign.",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-061",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "හිස්තැනට සුදුසු නිඛිලය ලියන්න: −6, −5, ☐, −3, −2, −1, 0",
+      "promptEn": "Which integer is missing? −6, −5, ☐, −3, −2, −1, 0",
+      "answer": "-4",
+      "explanation": "සෑම පියවරකදීම 1කින් වැඩි වේ: −4.",
+      "explanationEn": "Each step goes up by 1: −4.",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-062",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "සංඛ්‍යා රේඛාවේ 1 සිට ඒකක 2ක් දකුණට ගිය විට ලැබෙන නිඛිලය කුමක්ද?",
+      "promptEn": "Start at 1 on the number line and move 2 units to the right. Which integer do you reach?",
+      "answer": "3",
+      "explanation": "දකුණට යන විට වැඩි වේ: 3.",
+      "explanationEn": "Moving right increases the value: 3.",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-063",
+      "generated": true,
+      "topic": "integerline",
+      "format": "true_false",
+      "difficulty": 1,
+      "prompt": "ධන නිඛිලයක් ලිවීමේදී + ලකුණ අනිවාර්යයෙන් යෙදිය යුතු ය.",
+      "promptEn": "You must always write the + sign in front of a positive integer.",
+      "correct": 1,
+      "explanation": "5 සහ +5 එකම සංඛ්‍යාවකි; + ලකුණ අනිවාර්ය නැත.",
+      "explanationEn": "5 and +5 are the same; the + sign is optional.",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-064",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "බිම් මහල (0) සිට සෝපානයක් මහල් 4ක් පහළට ගොස්, ඉන්පසු මහල් 9ක් ඉහළට යයි. දැන් එය ඇති මහල නිඛිලයක් ලෙස ලියන්න.",
+      "promptEn": "A lift starts at the ground floor (0), goes down 4 floors and then up 9 floors. Write its floor now as an integer.",
+      "answer": "5",
+      "explanation": "0 → −4 → 5",
+      "explanationEn": "0 → −4 → 5",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-065",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "සංඛ්‍යා රේඛාවේ 0 සිට 28ට ඇති දුරට සමාන දුරකින් 0හි අනෙක් පැත්තේ පිහිටන නිඛිලය කුමක්ද?",
+      "promptEn": "Which integer is the same distance from 0 as 28, but on the other side?",
+      "answer": "-28",
+      "explanation": "28 සහ −28 දෙකම 0 සිට ඒකක 28ක් දුරින් පිහිටයි.",
+      "explanationEn": "28 and −28 are both 28 units from 0.",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-066",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "මුහුදු මට්ටමට ඉහළින් 72 mක් ඇති කුරුල්ලෙක් නිඛිලයක් ලෙස දක්වන්නේ කෙසේද?",
+      "promptEn": "Which integer shows a bird 72 m above sea level?",
+      "options": [
+        "−72",
+        "720",
+        "72",
+        "73"
+      ],
+      "optionsEn": [
+        "−72",
+        "720",
+        "72",
+        "73"
+      ],
+      "correct": 2,
+      "explanation": "බින්දුවට අඩු නම් − ලකුණ යොදයි. පිළිතුර 72.",
+      "explanationEn": "Values below zero get a − sign. The answer is 72.",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-067",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "රු. 60ක ණයක් නිඛිලයක් ලෙස දක්වන්නේ කෙසේද?",
+      "promptEn": "Which integer shows a debt of Rs. 60?",
+      "options": [
+        "60",
+        "−600",
+        "−61",
+        "−60"
+      ],
+      "optionsEn": [
+        "60",
+        "−600",
+        "−61",
+        "−60"
+      ],
+      "correct": 3,
+      "explanation": "බින්දුවට අඩු නම් − ලකුණ යොදයි. පිළිතුර −60.",
+      "explanationEn": "Values below zero get a − sign. The answer is −60.",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-068",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "මේවා අතරින් ධන නිඛිලය කුමක්ද?",
+      "promptEn": "Which of these is a positive integer?",
+      "options": [
+        "−2",
+        "−4",
+        "−7",
+        "7"
+      ],
+      "optionsEn": [
+        "−2",
+        "−4",
+        "−7",
+        "7"
+      ],
+      "correct": 3,
+      "explanation": "ධන නිඛිල 0ට දකුණින් පිහිටයි.",
+      "explanationEn": "Positive integers are to the right of 0.",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-069",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "හිස්තැනට සුදුසු නිඛිලය ලියන්න: −3, ☐, −1, 0, 1, 2, 3",
+      "promptEn": "Which integer is missing? −3, ☐, −1, 0, 1, 2, 3",
+      "answer": "-2",
+      "explanation": "සෑම පියවරකදීම 1කින් වැඩි වේ: −2.",
+      "explanationEn": "Each step goes up by 1: −2.",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-070",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "සංඛ්‍යා රේඛාවේ 3 සිට ඒකක 3ක් දකුණට ගිය විට ලැබෙන නිඛිලය කුමක්ද?",
+      "promptEn": "Start at 3 on the number line and move 3 units to the right. Which integer do you reach?",
+      "answer": "6",
+      "explanation": "දකුණට යන විට වැඩි වේ: 6.",
+      "explanationEn": "Moving right increases the value: 6.",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-071",
+      "generated": true,
+      "topic": "integerline",
+      "format": "true_false",
+      "difficulty": 1,
+      "prompt": "සෘණ නිඛිලයක් ලිවීමේදී − ලකුණ අනිවාර්යයෙන් යෙදිය යුතු ය.",
+      "promptEn": "You must always write the − sign in front of a negative integer.",
+      "correct": 0,
+      "explanation": "− ලකුණ නැති නම් එය ධන සංඛ්‍යාවක් වේ.",
+      "explanationEn": "Without the − sign it would be a positive number.",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-072",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "බිම් මහල (0) සිට සෝපානයක් මහල් 3ක් පහළට ගොස්, ඉන්පසු මහල් 9ක් ඉහළට යයි. දැන් එය ඇති මහල නිඛිලයක් ලෙස ලියන්න.",
+      "promptEn": "A lift starts at the ground floor (0), goes down 3 floors and then up 9 floors. Write its floor now as an integer.",
+      "answer": "6",
+      "explanation": "0 → −3 → 6",
+      "explanationEn": "0 → −3 → 6",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-073",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "සංඛ්‍යා රේඛාවේ 0 සිට −2ට ඇති දුරට සමාන දුරකින් 0හි අනෙක් පැත්තේ පිහිටන නිඛිලය කුමක්ද?",
+      "promptEn": "Which integer is the same distance from 0 as −2, but on the other side?",
+      "answer": "2",
+      "explanation": "−2 සහ 2 දෙකම 0 සිට ඒකක 2ක් දුරින් පිහිටයි.",
+      "explanationEn": "−2 and 2 are both 2 units from 0.",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-074",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "බිම් මහලට (0) ඉහළින් 5 වන මහල නිඛිලයක් ලෙස දක්වන්නේ කෙසේද?",
+      "promptEn": "Which integer shows floor 5 above the ground floor (0)?",
+      "options": [
+        "5",
+        "−5",
+        "50",
+        "6"
+      ],
+      "optionsEn": [
+        "5",
+        "−5",
+        "50",
+        "6"
+      ],
+      "correct": 0,
+      "explanation": "බින්දුවට අඩු නම් − ලකුණ යොදයි. පිළිතුර 5.",
+      "explanationEn": "Values below zero get a − sign. The answer is 5.",
+      "learningOutcome": "The Number Line: Negative Numbers and Integers"
+    },
+    {
+      "key": "g6-t1-03-075",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "හිස්තැනට ගැළපෙන සංකේතය තෝරන්න: −19 ☐ 6",
+      "promptEn": "Choose the correct sign: −19 ☐ 6",
+      "options": [
+        "<",
+        ">",
+        "=",
+        "+"
+      ],
+      "optionsEn": [
+        "<",
+        ">",
+        "=",
+        "+"
+      ],
+      "correct": 0,
+      "explanation": "සංඛ්‍යා රේඛාවේ 6 පිහිටන්නේ −19ට දකුණින් නිසා 6 විශාල ය.",
+      "explanationEn": "6 is to the right of −19, so it is greater.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-076",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "−25, −8, −17, −13 අතරින් කුඩා ම නිඛිලය කුමක්ද?",
+      "promptEn": "Which is the smallest integer: −25, −8, −17, −13?",
+      "options": [
+        "−8",
+        "−17",
+        "−13",
+        "−25"
+      ],
+      "optionsEn": [
+        "−8",
+        "−17",
+        "−13",
+        "−25"
+      ],
+      "correct": 3,
+      "explanation": "සංඛ්‍යා රේඛාවේ වමට ම පිහිටන්නේ −25 ය.",
+      "explanationEn": "−25 is furthest to the left on the number line.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-077",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "−10, 7, 6, 5, −11 ආරෝහණ (කුඩා සිට විශාලට) පිළිවෙළට ඇත්තේ කුමක්ද?",
+      "promptEn": "Which list puts −10, 7, 6, 5, −11 in ascending (smallest first) order?",
+      "options": [
+        "5, 6, 7, −10, −11",
+        "−11, −10, 5, 6, 7",
+        "7, 6, 5, −10, −11",
+        "−10, −11, 5, 6, 7"
+      ],
+      "optionsEn": [
+        "5, 6, 7, −10, −11",
+        "−11, −10, 5, 6, 7",
+        "7, 6, 5, −10, −11",
+        "−10, −11, 5, 6, 7"
+      ],
+      "correct": 1,
+      "explanation": "සංඛ්‍යා රේඛාව අනුව: −11, −10, 5, 6, 7.",
+      "explanationEn": "Using the number line: −11, −10, 5, 6, 7.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-078",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "එක් දිනක නගර හතරක අවම උෂ්ණත්ව: ඔස්ලෝ 17 °C, හෙල්සින්කි 14 °C, පැරිස් 19 °C, නුවරඑළිය −13 °C. උෂ්ණත්වය වැඩි ම නගරය කුමක්ද?",
+      "promptEn": "The lowest temperatures in four cities on one day: Oslo 17 °C, Helsinki 14 °C, Paris 19 °C, Nuwara Eliya −13 °C. Which city was the warmest?",
+      "options": [
+        "ඔස්ලෝ",
+        "හෙල්සින්කි",
+        "පැරිස්",
+        "නුවරඑළිය"
+      ],
+      "optionsEn": [
+        "Oslo",
+        "Helsinki",
+        "Paris",
+        "Nuwara Eliya"
+      ],
+      "correct": 2,
+      "explanation": "19 °C වැඩි ම අගයයි.",
+      "explanationEn": "19 °C is the highest value.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-079",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 3,
+      "prompt": "නගරයක උෂ්ණත්වය −7 °C ද තවත් නගරයක 22 °C ද වේ. උෂ්ණත්ව දෙක අතර වෙනස අංශක කීයද?",
+      "promptEn": "One city is at −7 °C and another is at 22 °C. How many degrees apart are they?",
+      "answer": "29",
+      "explanation": "−7 සිට 0ට 7යි; 0 සිට 22ට 22යි. 7 + 22 = 29.",
+      "explanationEn": "From −7 to 0 is 7; from 0 to 22 is 22. 7 + 22 = 29.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-080",
+      "generated": true,
+      "topic": "integerline",
+      "format": "true_false",
+      "difficulty": 1,
+      "prompt": "0 < −12",
+      "promptEn": "0 < −12",
+      "correct": 1,
+      "explanation": "සංඛ්‍යා රේඛාවේ විශාල සංඛ්‍යාව දකුණින් පිහිටයි: 0 විශාල ය.",
+      "explanationEn": "The greater number is further right: 0 is greater.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-081",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "−14 < 8 යන අසමානතාවේ තේරුම කුමක්ද?",
+      "promptEn": "What does −14 < 8 say?",
+      "options": [
+        "−14, 8ට වඩා විශාල ය",
+        "−14, 8ට වඩා කුඩා ය",
+        "8, −14ට වඩා කුඩා ය",
+        "−14, 8ට සමාන ය"
+      ],
+      "optionsEn": [
+        "−14 is greater than 8",
+        "−14 is less than 8",
+        "8 is less than −14",
+        "−14 is equal to 8"
+      ],
+      "correct": 1,
+      "explanation": "සංකේතයේ තුඩ යොමු වන්නේ කුඩා සංඛ්‍යාව දෙසට ය.",
+      "explanationEn": "The point of the sign faces the smaller number.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-082",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "හිස්තැනට ගැළපෙන සංකේතය තෝරන්න: 4 ☐ −10",
+      "promptEn": "Choose the correct sign: 4 ☐ −10",
+      "options": [
+        "<",
+        ">",
+        "=",
+        "+"
+      ],
+      "optionsEn": [
+        "<",
+        ">",
+        "=",
+        "+"
+      ],
+      "correct": 1,
+      "explanation": "සංඛ්‍යා රේඛාවේ 4 පිහිටන්නේ −10ට දකුණින් නිසා 4 විශාල ය.",
+      "explanationEn": "4 is to the right of −10, so it is greater.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-083",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "හිස්තැනට ගැළපෙන සංකේතය තෝරන්න: −19 ☐ −17",
+      "promptEn": "Choose the correct sign: −19 ☐ −17",
+      "options": [
+        ">",
+        "<",
+        "=",
+        "+"
+      ],
+      "optionsEn": [
+        ">",
+        "<",
+        "=",
+        "+"
+      ],
+      "correct": 1,
+      "explanation": "සංඛ්‍යා රේඛාවේ −17 පිහිටන්නේ −19ට දකුණින් නිසා −17 විශාල ය.",
+      "explanationEn": "−17 is to the right of −19, so it is greater.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-084",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "−10, 1, −4, −21 අතරින් විශාල ම නිඛිලය කුමක්ද?",
+      "promptEn": "Which is the greatest integer: −10, 1, −4, −21?",
+      "options": [
+        "−10",
+        "1",
+        "−4",
+        "−21"
+      ],
+      "optionsEn": [
+        "−10",
+        "1",
+        "−4",
+        "−21"
+      ],
+      "correct": 1,
+      "explanation": "සංඛ්‍යා රේඛාවේ දකුණට ම පිහිටන්නේ 1 ය.",
+      "explanationEn": "1 is furthest to the right on the number line.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-085",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "−15, 6, 8, −8, −6 අවරෝහණ (විශාල සිට කුඩාට) පිළිවෙළට ඇත්තේ කුමක්ද?",
+      "promptEn": "Which list puts −15, 6, 8, −8, −6 in descending (greatest first) order?",
+      "options": [
+        "−15, 8, −8, 6, −6",
+        "8, 6, −6, −8, −15",
+        "−15, −8, −6, 6, 8",
+        "6, 8, −6, −8, −15"
+      ],
+      "optionsEn": [
+        "−15, 8, −8, 6, −6",
+        "8, 6, −6, −8, −15",
+        "−15, −8, −6, 6, 8",
+        "6, 8, −6, −8, −15"
+      ],
+      "correct": 1,
+      "explanation": "සංඛ්‍යා රේඛාව අනුව: 8, 6, −6, −8, −15.",
+      "explanationEn": "Using the number line: 8, 6, −6, −8, −15.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-086",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "එක් දිනක නගර හතරක අවම උෂ්ණත්ව: ටෝකියෝ 1 °C, ලන්ඩන් −12 °C, මොස්කව් 11 °C, යාපනය 15 °C. උෂ්ණත්වය වැඩි ම නගරය කුමක්ද?",
+      "promptEn": "The lowest temperatures in four cities on one day: Tokyo 1 °C, London −12 °C, Moscow 11 °C, Jaffna 15 °C. Which city was the warmest?",
+      "options": [
+        "ටෝකියෝ",
+        "ලන්ඩන්",
+        "යාපනය",
+        "මොස්කව්"
+      ],
+      "optionsEn": [
+        "Tokyo",
+        "London",
+        "Jaffna",
+        "Moscow"
+      ],
+      "correct": 2,
+      "explanation": "15 °C වැඩි ම අගයයි.",
+      "explanationEn": "15 °C is the highest value.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-087",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 3,
+      "prompt": "නගරයක උෂ්ණත්වය −6 °C ද තවත් නගරයක 26 °C ද වේ. උෂ්ණත්ව දෙක අතර වෙනස අංශක කීයද?",
+      "promptEn": "One city is at −6 °C and another is at 26 °C. How many degrees apart are they?",
+      "answer": "32",
+      "explanation": "−6 සිට 0ට 6යි; 0 සිට 26ට 26යි. 6 + 26 = 32.",
+      "explanationEn": "From −6 to 0 is 6; from 0 to 26 is 26. 6 + 26 = 32.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-088",
+      "generated": true,
+      "topic": "integerline",
+      "format": "true_false",
+      "difficulty": 1,
+      "prompt": "−10 > −14",
+      "promptEn": "−10 > −14",
+      "correct": 0,
+      "explanation": "සංඛ්‍යා රේඛාවේ විශාල සංඛ්‍යාව දකුණින් පිහිටයි: −10 විශාල ය.",
+      "explanationEn": "The greater number is further right: −10 is greater.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-089",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "4 > −18 යන අසමානතාවේ තේරුම කුමක්ද?",
+      "promptEn": "What does 4 > −18 say?",
+      "options": [
+        "4, −18ට වඩා විශාල ය",
+        "4, −18ට වඩා කුඩා ය",
+        "−18, 4ට වඩා විශාල ය",
+        "4, −18ට සමාන ය"
+      ],
+      "optionsEn": [
+        "4 is greater than −18",
+        "4 is less than −18",
+        "−18 is greater than 4",
+        "4 is equal to −18"
+      ],
+      "correct": 0,
+      "explanation": "සංකේතයේ තුඩ යොමු වන්නේ කුඩා සංඛ්‍යාව දෙසට ය.",
+      "explanationEn": "The point of the sign faces the smaller number.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-090",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "හිස්තැනට ගැළපෙන සංකේතය තෝරන්න: −4 ☐ 4",
+      "promptEn": "Choose the correct sign: −4 ☐ 4",
+      "options": [
+        "<",
+        ">",
+        "=",
+        "+"
+      ],
+      "optionsEn": [
+        "<",
+        ">",
+        "=",
+        "+"
+      ],
+      "correct": 0,
+      "explanation": "සංඛ්‍යා රේඛාවේ 4 පිහිටන්නේ −4ට දකුණින් නිසා 4 විශාල ය.",
+      "explanationEn": "4 is to the right of −4, so it is greater.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-091",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "හිස්තැනට ගැළපෙන සංකේතය තෝරන්න: −7 ☐ −11",
+      "promptEn": "Choose the correct sign: −7 ☐ −11",
+      "options": [
+        "<",
+        "=",
+        "+",
+        ">"
+      ],
+      "optionsEn": [
+        "<",
+        "=",
+        "+",
+        ">"
+      ],
+      "correct": 3,
+      "explanation": "සංඛ්‍යා රේඛාවේ −7 පිහිටන්නේ −11ට දකුණින් නිසා −7 විශාල ය.",
+      "explanationEn": "−7 is to the right of −11, so it is greater.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-092",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "−20, −15, 6, 8 අතරින් විශාල ම නිඛිලය කුමක්ද?",
+      "promptEn": "Which is the greatest integer: −20, −15, 6, 8?",
+      "options": [
+        "−20",
+        "8",
+        "−15",
+        "6"
+      ],
+      "optionsEn": [
+        "−20",
+        "8",
+        "−15",
+        "6"
+      ],
+      "correct": 1,
+      "explanation": "සංඛ්‍යා රේඛාවේ දකුණට ම පිහිටන්නේ 8 ය.",
+      "explanationEn": "8 is furthest to the right on the number line.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-093",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "4, −13, −12, 11, −1 ආරෝහණ (කුඩා සිට විශාලට) පිළිවෙළට ඇත්තේ කුමක්ද?",
+      "promptEn": "Which list puts 4, −13, −12, 11, −1 in ascending (smallest first) order?",
+      "options": [
+        "−1, 4, 11, −12, −13",
+        "11, 4, −1, −12, −13",
+        "−12, −13, −1, 4, 11",
+        "−13, −12, −1, 4, 11"
+      ],
+      "optionsEn": [
+        "−1, 4, 11, −12, −13",
+        "11, 4, −1, −12, −13",
+        "−12, −13, −1, 4, 11",
+        "−13, −12, −1, 4, 11"
+      ],
+      "correct": 3,
+      "explanation": "සංඛ්‍යා රේඛාව අනුව: −13, −12, −1, 4, 11.",
+      "explanationEn": "Using the number line: −13, −12, −1, 4, 11.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-094",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "එක් දිනක නගර හතරක අවම උෂ්ණත්ව: යාපනය 21 °C, පැරිස් 19 °C, ටෝකියෝ 4 °C, ඔස්ලෝ −6 °C. උෂ්ණත්වය වැඩි ම නගරය කුමක්ද?",
+      "promptEn": "The lowest temperatures in four cities on one day: Jaffna 21 °C, Paris 19 °C, Tokyo 4 °C, Oslo −6 °C. Which city was the warmest?",
+      "options": [
+        "පැරිස්",
+        "ටෝකියෝ",
+        "ඔස්ලෝ",
+        "යාපනය"
+      ],
+      "optionsEn": [
+        "Paris",
+        "Tokyo",
+        "Oslo",
+        "Jaffna"
+      ],
+      "correct": 3,
+      "explanation": "21 °C වැඩි ම අගයයි.",
+      "explanationEn": "21 °C is the highest value.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-095",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 3,
+      "prompt": "නගරයක උෂ්ණත්වය −4 °C ද තවත් නගරයක 2 °C ද වේ. උෂ්ණත්ව දෙක අතර වෙනස අංශක කීයද?",
+      "promptEn": "One city is at −4 °C and another is at 2 °C. How many degrees apart are they?",
+      "answer": "6",
+      "explanation": "−4 සිට 0ට 4යි; 0 සිට 2ට 2යි. 4 + 2 = 6.",
+      "explanationEn": "From −4 to 0 is 4; from 0 to 2 is 2. 4 + 2 = 6.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-096",
+      "generated": true,
+      "topic": "integerline",
+      "format": "true_false",
+      "difficulty": 1,
+      "prompt": "−19 > 9",
+      "promptEn": "−19 > 9",
+      "correct": 1,
+      "explanation": "සංඛ්‍යා රේඛාවේ විශාල සංඛ්‍යාව දකුණින් පිහිටයි: 9 විශාල ය.",
+      "explanationEn": "The greater number is further right: 9 is greater.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-097",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "−13 < 7 යන අසමානතාවේ තේරුම කුමක්ද?",
+      "promptEn": "What does −13 < 7 say?",
+      "options": [
+        "−13, 7ට වඩා විශාල ය",
+        "7, −13ට වඩා කුඩා ය",
+        "−13, 7ට සමාන ය",
+        "−13, 7ට වඩා කුඩා ය"
+      ],
+      "optionsEn": [
+        "−13 is greater than 7",
+        "7 is less than −13",
+        "−13 is equal to 7",
+        "−13 is less than 7"
+      ],
+      "correct": 3,
+      "explanation": "සංකේතයේ තුඩ යොමු වන්නේ කුඩා සංඛ්‍යාව දෙසට ය.",
+      "explanationEn": "The point of the sign faces the smaller number.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-098",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "හිස්තැනට ගැළපෙන සංකේතය තෝරන්න: 1 ☐ −13",
+      "promptEn": "Choose the correct sign: 1 ☐ −13",
+      "options": [
+        ">",
+        "<",
+        "=",
+        "+"
+      ],
+      "optionsEn": [
+        ">",
+        "<",
+        "=",
+        "+"
+      ],
+      "correct": 0,
+      "explanation": "සංඛ්‍යා රේඛාවේ 1 පිහිටන්නේ −13ට දකුණින් නිසා 1 විශාල ය.",
+      "explanationEn": "1 is to the right of −13, so it is greater.",
+      "learningOutcome": "The Number Line: Comparing Integers"
+    },
+    {
+      "key": "g6-t1-03-099",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "−8 සහ 2 අතර පිහිටන නිඛිල ගණන කීයද? (−8 සහ 2 ඇතුළත් නොවේ.)",
+      "promptEn": "How many integers are there between −8 and 2? (Do not count −8 and 2.)",
+      "answer": "9",
+      "explanation": "ඒවා −7, −6, −5, −4, −3, −2, −1, 0, 1 වේ: 9කි.",
+      "explanationEn": "They are −7, −6, −5, −4, −3, −2, −1, 0, 1: 9 integers.",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-100",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "−3 සහ 2 අතර පිහිටි සියලු ම නිඛිල මොනවාද?",
+      "promptEn": "Which are all the integers between −3 and 2?",
+      "options": [
+        "−3, −2, −1, 0, 1, 2",
+        "−2, −1, 0, 1, 2",
+        "−3, −2, −1, 0, 1",
+        "−2, −1, 0, 1"
+      ],
+      "optionsEn": [
+        "−3, −2, −1, 0, 1, 2",
+        "−2, −1, 0, 1, 2",
+        "−3, −2, −1, 0, 1",
+        "−2, −1, 0, 1"
+      ],
+      "correct": 3,
+      "explanation": "දෙකෙළවර සංඛ්‍යා ඇතුළත් නොවේ: −2, −1, 0, 1.",
+      "explanationEn": "The end numbers are not included: −2, −1, 0, 1.",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-101",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "අනුයාත නොවන නිඛිල දෙකක් වන −9 සහ −7 අතර පිහිටි එක ම නිඛිලය කුමක්ද?",
+      "promptEn": "What is the only integer between −9 and −7?",
+      "answer": "-8",
+      "explanation": "−9, −8, −7",
+      "explanationEn": "−9, −8, −7",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-102",
+      "generated": true,
+      "topic": "integerline",
+      "format": "true_false",
+      "difficulty": 1,
+      "prompt": "10 සහ 11 අනුයාත (එක ළඟ පිහිටි) නිඛිල දෙකකි.",
+      "promptEn": "10 and 11 are consecutive integers.",
+      "correct": 0,
+      "explanation": "ඒවා අතර වෙනත් නිඛිලයක් නැත.",
+      "explanationEn": "There is no other integer between them.",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-103",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "−7ට වහාම පසුව එන නිඛිලය කුමක්ද?",
+      "promptEn": "Which integer comes just after −7?",
+      "answer": "-6",
+      "explanation": "සංඛ්‍යා රේඛාවේ −7ට දකුණින් ඒකක 1ක්: −6.",
+      "explanationEn": "One unit to the right of −7: −6.",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-104",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 3,
+      "prompt": "−5 සහ 3 අතර පිහිටන සෘණ නිඛිල කීයක් තිබේද?",
+      "promptEn": "How many negative integers lie between −5 and 3?",
+      "answer": "4",
+      "explanation": "−4, −3, −2, −1: 4කි.",
+      "explanationEn": "−4, −3, −2, −1: 4.",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-105",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 3,
+      "prompt": "අයිස් කන්දක මුදුන මුහුදු මට්ටමට ඉහළින් 60 mක් ද පතුල මුහුදු මට්ටමට පහළින් 180 mක් ද වේ. මුදුන සිට පතුලට උස මීටර කීයද?",
+      "promptEn": "The top of an iceberg is 60 m above sea level and its base is 180 m below sea level. How many metres is it from top to base?",
+      "answer": "240",
+      "explanation": "60 + 180 = 240",
+      "explanationEn": "60 + 180 = 240",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-106",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "හිස්තැනට ගැළපෙන සංකේතය තෝරන්න: 19 ☐ −14",
+      "promptEn": "Choose the correct sign: 19 ☐ −14",
+      "options": [
+        ">",
+        "<",
+        "=",
+        "+"
+      ],
+      "optionsEn": [
+        ">",
+        "<",
+        "=",
+        "+"
+      ],
+      "correct": 0,
+      "explanation": "සංඛ්‍යා රේඛාවේ 19 පිහිටන්නේ −14ට දකුණින් නිසා 19 විශාල ය.",
+      "explanationEn": "19 is to the right of −14, so it is greater.",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-107",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "−14, −3, −7, 2, −11 ආරෝහණ (කුඩා සිට විශාලට) පිළිවෙළට ඇත්තේ කුමක්ද?",
+      "promptEn": "Which list puts −14, −3, −7, 2, −11 in ascending (smallest first) order?",
+      "options": [
+        "2, −3, −7, −11, −14",
+        "−14, −11, −7, −3, 2",
+        "−11, −14, −7, −3, 2",
+        "−14, −11, −3, −7, 2"
+      ],
+      "optionsEn": [
+        "2, −3, −7, −11, −14",
+        "−14, −11, −7, −3, 2",
+        "−11, −14, −7, −3, 2",
+        "−14, −11, −3, −7, 2"
+      ],
+      "correct": 1,
+      "explanation": "සංඛ්‍යා රේඛාව අනුව: −14, −11, −7, −3, 2.",
+      "explanationEn": "Using the number line: −14, −11, −7, −3, 2.",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-108",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "සංඛ්‍යා රේඛාවේ −4 සිට ඒකක 2ක් වමට ගිය විට ලැබෙන නිඛිලය කුමක්ද?",
+      "promptEn": "Start at −4 on the number line and move 2 units to the left. Which integer do you reach?",
+      "answer": "-6",
+      "explanation": "වමට යන විට අඩු වේ: −6.",
+      "explanationEn": "Moving left decreases the value: −6.",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-109",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "එක් දිනක නගර හතරක අවම උෂ්ණත්ව: පැරිස් −11 °C, යාපනය −15 °C, මොස්කව් −4 °C, ඔස්ලෝ −8 °C. උෂ්ණත්වය අඩු ම නගරය කුමක්ද?",
+      "promptEn": "The lowest temperatures in four cities on one day: Paris −11 °C, Jaffna −15 °C, Moscow −4 °C, Oslo −8 °C. Which city was the coldest?",
+      "options": [
+        "පැරිස්",
+        "යාපනය",
+        "මොස්කව්",
+        "ඔස්ලෝ"
+      ],
+      "optionsEn": [
+        "Paris",
+        "Jaffna",
+        "Moscow",
+        "Oslo"
+      ],
+      "correct": 1,
+      "explanation": "−15 °C අඩු ම අගයයි.",
+      "explanationEn": "−15 °C is the lowest value.",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-110",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "55 සිට ආරම්භ වන සංඛ්‍යා රේඛාවක අනුයාත ලකුණු දෙකක් අතර පරතරය 5 වේ. 55ට දකුණින් 7 වන ලකුණේ ඇති සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "A number line starts at 55 and goes up 5 at each mark. What number is at mark 7 to the right of 55?",
+      "answer": "90",
+      "explanation": "55 + 7 × 5 = 90",
+      "explanationEn": "55 + 7 × 5 = 90",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-111",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "3 සහ 13 අතර පිහිටන නිඛිල ගණන කීයද? (3 සහ 13 ඇතුළත් නොවේ.)",
+      "promptEn": "How many integers are there between 3 and 13? (Do not count 3 and 13.)",
+      "answer": "9",
+      "explanation": "ඒවා 4, 5, 6, 7, 8, 9, 10, 11, 12 වේ: 9කි.",
+      "explanationEn": "They are 4, 5, 6, 7, 8, 9, 10, 11, 12: 9 integers.",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-112",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "−6 සහ −3 අතර පිහිටි සියලු ම නිඛිල මොනවාද?",
+      "promptEn": "Which are all the integers between −6 and −3?",
+      "options": [
+        "−6, −5, −4, −3",
+        "−5, −4, −3",
+        "−6, −5, −4",
+        "−5, −4"
+      ],
+      "optionsEn": [
+        "−6, −5, −4, −3",
+        "−5, −4, −3",
+        "−6, −5, −4",
+        "−5, −4"
+      ],
+      "correct": 3,
+      "explanation": "දෙකෙළවර සංඛ්‍යා ඇතුළත් නොවේ: −5, −4.",
+      "explanationEn": "The end numbers are not included: −5, −4.",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-113",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "අනුයාත නොවන නිඛිල දෙකක් වන 9 සහ 11 අතර පිහිටි එක ම නිඛිලය කුමක්ද?",
+      "promptEn": "What is the only integer between 9 and 11?",
+      "answer": "10",
+      "explanation": "9, 10, 11",
+      "explanationEn": "9, 10, 11",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-114",
+      "generated": true,
+      "topic": "integerline",
+      "format": "true_false",
+      "difficulty": 1,
+      "prompt": "4 සහ 6 අනුයාත (එක ළඟ පිහිටි) නිඛිල දෙකකි.",
+      "promptEn": "4 and 6 are consecutive integers.",
+      "correct": 1,
+      "explanation": "ඒවා අතර 5 පිහිටයි.",
+      "explanationEn": "5 lies between them.",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-115",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "−8ට වහාම පසුව එන නිඛිලය කුමක්ද?",
+      "promptEn": "Which integer comes just after −8?",
+      "answer": "-7",
+      "explanation": "සංඛ්‍යා රේඛාවේ −8ට දකුණින් ඒකක 1ක්: −7.",
+      "explanationEn": "One unit to the right of −8: −7.",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-116",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 3,
+      "prompt": "−1 සහ 9 අතර පිහිටන ධන නිඛිල කීයක් තිබේද?",
+      "promptEn": "How many positive integers lie between −1 and 9?",
+      "answer": "8",
+      "explanation": "1, 2, 3, 4, 5, 6, 7, 8: 8කි.",
+      "explanationEn": "1, 2, 3, 4, 5, 6, 7, 8: 8.",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-117",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 3,
+      "prompt": "අයිස් කන්දක මුදුන මුහුදු මට්ටමට ඉහළින් 70 mක් ද පතුල මුහුදු මට්ටමට පහළින් 190 mක් ද වේ. මුදුන සිට පතුලට උස මීටර කීයද?",
+      "promptEn": "The top of an iceberg is 70 m above sea level and its base is 190 m below sea level. How many metres is it from top to base?",
+      "answer": "260",
+      "explanation": "70 + 190 = 260",
+      "explanationEn": "70 + 190 = 260",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-118",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "හිස්තැනට ගැළපෙන සංකේතය තෝරන්න: −3 ☐ 13",
+      "promptEn": "Choose the correct sign: −3 ☐ 13",
+      "options": [
+        ">",
+        "<",
+        "=",
+        "+"
+      ],
+      "optionsEn": [
+        ">",
+        "<",
+        "=",
+        "+"
+      ],
+      "correct": 1,
+      "explanation": "සංඛ්‍යා රේඛාවේ 13 පිහිටන්නේ −3ට දකුණින් නිසා 13 විශාල ය.",
+      "explanationEn": "13 is to the right of −3, so it is greater.",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-119",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "10, 2, −4, 1, −6 ආරෝහණ (කුඩා සිට විශාලට) පිළිවෙළට ඇත්තේ කුමක්ද?",
+      "promptEn": "Which list puts 10, 2, −4, 1, −6 in ascending (smallest first) order?",
+      "options": [
+        "1, 2, −4, −6, 10",
+        "−6, −4, 1, 2, 10",
+        "10, 2, 1, −4, −6",
+        "−4, −6, 1, 2, 10"
+      ],
+      "optionsEn": [
+        "1, 2, −4, −6, 10",
+        "−6, −4, 1, 2, 10",
+        "10, 2, 1, −4, −6",
+        "−4, −6, 1, 2, 10"
+      ],
+      "correct": 1,
+      "explanation": "සංඛ්‍යා රේඛාව අනුව: −6, −4, 1, 2, 10.",
+      "explanationEn": "Using the number line: −6, −4, 1, 2, 10.",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-120",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "සංඛ්‍යා රේඛාවේ −6 සිට ඒකක 3ක් වමට ගිය විට ලැබෙන නිඛිලය කුමක්ද?",
+      "promptEn": "Start at −6 on the number line and move 3 units to the left. Which integer do you reach?",
+      "answer": "-9",
+      "explanation": "වමට යන විට අඩු වේ: −9.",
+      "explanationEn": "Moving left decreases the value: −9.",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-121",
+      "generated": true,
+      "topic": "integerline",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "එක් දිනක නගර හතරක අවම උෂ්ණත්ව: හෙල්සින්කි −9 °C, ටෝකියෝ 14 °C, යාපනය 21 °C, මොස්කව් 10 °C. උෂ්ණත්වය වැඩි ම නගරය කුමක්ද?",
+      "promptEn": "The lowest temperatures in four cities on one day: Helsinki −9 °C, Tokyo 14 °C, Jaffna 21 °C, Moscow 10 °C. Which city was the warmest?",
+      "options": [
+        "යාපනය",
+        "හෙල්සින්කි",
+        "ටෝකියෝ",
+        "මොස්කව්"
+      ],
+      "optionsEn": [
+        "Jaffna",
+        "Helsinki",
+        "Tokyo",
+        "Moscow"
+      ],
+      "correct": 0,
+      "explanation": "21 °C වැඩි ම අගයයි.",
+      "explanationEn": "21 °C is the highest value.",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    },
+    {
+      "key": "g6-t1-03-122",
+      "generated": true,
+      "topic": "integerline",
+      "format": "numeric",
+      "difficulty": 2,
+      "prompt": "12 සිට ආරම්භ වන සංඛ්‍යා රේඛාවක අනුයාත ලකුණු දෙකක් අතර පරතරය 2 වේ. 12ට දකුණින් 2 වන ලකුණේ ඇති සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "A number line starts at 12 and goes up 2 at each mark. What number is at mark 2 to the right of 12?",
+      "answer": "16",
+      "explanation": "12 + 2 × 2 = 16",
+      "explanationEn": "12 + 2 × 2 = 16",
+      "learningOutcome": "The Number Line: Integers in Between and Review"
+    }
+  ]
+}

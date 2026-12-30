@@ -31,7 +31,7 @@ export type GameDashboard = {
     id: number; characterReady: boolean; characterName: string | null; basePresentation: 'female' | 'male' | null
     totalXp: number; coins: number; equipped: Equipped
   } | null
-  levels: { published: number; total: number; completed: number; current: { id: number; number: number; title: string; state: LevelState } | null } | null
+  levels: { published: number; total: number; completed: number; current: { id: number; number: number; title: string; titleEn: string | null; state: LevelState } | null } | null
   recentAchievements?: { code: string; title: string; achievedAt: string }[]
 }
 
@@ -61,7 +61,7 @@ export type GameReport = {
 }
 
 export type MapNode = {
-  id: number; number: number; title: string | null; questionCount: number | null
+  id: number; number: number; title: string | null; titleEn?: string | null; questionCount: number | null
   state: LevelState; reason: LockReason; bestPercentage: number | null; miniGame: MiniGameStatus; status?: string
 }
 export type WorldMap = { world: GameWorld; nodes: MapNode[] }
@@ -69,7 +69,7 @@ export type WorldMap = { world: GameWorld; nodes: MapNode[] }
 export type LevelBriefing = {
   world: GameWorld
   level: {
-    id: number; number: number; title: string; topicSummary: string | null; topics: string[]; objectives: string[]; objectivesEn?: string[]
+    id: number; number: number; title: string; titleEn: string | null; topicSummary: string | null; topics: string[]; topicsEn: string[]; objectives: string[]; objectivesEn?: string[]
     questionCount: number; estimatedMinutes: number; timeLimitMinutes?: number; passPercentage: number; xpReward: number
     maxAttempts: number | null; attemptsUsed: number; state: LevelState; reason: LockReason
     bestPercentage: number | null; miniGame: MiniGameStatus; canStart: boolean
@@ -97,7 +97,7 @@ export type QuizQuestion = {
 export type QuizAttempt = {
   id: number; status: 'in_progress' | 'submitted'; attemptNumber: number; canSkip: false
   world: { id: number; grade: number; name: string }
-  level: { id: number; number: number; title: string; passPercentage: number }
+  level: { id: number; number: number; title: string; titleEn: string | null; passPercentage: number }
   questionCount: number; totalMarks: number; answeredCount: number; questions: QuizQuestion[]
   /** Seconds the quiz allows (600) and seconds left when the server answered; the server enforces the deadline. */
   timeLimitSeconds: number; secondsLeft: number; expiresAt: string
@@ -171,11 +171,4 @@ export function idempotencyKey() {
   return typeof crypto !== 'undefined' && 'randomUUID' in crypto
     ? crypto.randomUUID()
     : `k${Date.now().toString(36)}${Math.random().toString(36).slice(2, 12)}`
-}
-
-export const GRADES = [6, 7, 8, 9, 10, 11] as const
-
-/** Grades 6–8 get playful styling; 9–11 get the mature map treatment (report §5). */
-export function isMatureGrade(grade: number) {
-  return grade >= 9
 }

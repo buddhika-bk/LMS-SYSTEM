@@ -138,7 +138,7 @@ class RewardsTest extends TestCase
         $peer = User::where('email', 'kavindu@demo.mathpath.lk')->sole();
 
         $report = $this->actingAs($this->demo('teacher'))->getJson('/api/v1/teacher/game/reports')->assertOk()
-            ->assertJsonPath('world.grade', 6)->assertJsonPath('summary.students', 2)->assertJsonPath('summary.started', 1)
+            ->assertJsonPath('world.grade', 9)->assertJsonPath('summary.students', 2)->assertJsonPath('summary.started', 1)
             ->assertJsonPath('summary.quizAttempts', 2);
         $students = collect($report->json('students'))->keyBy('id');
         $this->assertSame(1, $students[$this->demo('student')->id]['levelsCompleted']);

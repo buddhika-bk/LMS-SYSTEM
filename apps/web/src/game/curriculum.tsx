@@ -9,8 +9,7 @@ import './game.css'
 /** Official e-Thaksalawa Mathematics course pages listed in the architecture report (§9). */
 const ETHAKSALAWA: Record<number, string> = {
   6: 'https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=288', 7: 'https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=451',
-  8: 'https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=531', 9: 'https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=817',
-  10: 'https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=842', 11: 'https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=799',
+  8: 'https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=531',
 }
 
 export function mappingLabel(t: Translate, status: MappingStatus | undefined) {

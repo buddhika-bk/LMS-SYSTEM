@@ -6,7 +6,7 @@ use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
 
 /**
- * LOCAL DEMO ONLY: synthetic, teacher-attributed practice questions so the first three Grade 6 levels can be
+ * LOCAL DEMO ONLY: synthetic, teacher-attributed practice questions so the first three Grade 9 levels can be
  * played. Real deployments must use teacher-created, curriculum-mapped questions (report §7, §9).
  * Not run in the test environment, so feature tests control their own pools.
  */
@@ -18,7 +18,7 @@ class GameDemoContentSeeder extends Seeder
             return;
         }
         $institution = DB::table('institutions')->where('demo', true)->value('id');
-        $world = DB::table('game_worlds')->where(['institution_id' => $institution, 'grade' => 6])->first();
+        $world = DB::table('game_worlds')->where(['institution_id' => $institution, 'grade' => 9])->first();
         if (! $world || DB::table('questions')->where('institution_id', $institution)->whereNotNull('provenance->synthetic')->exists()) {
             return;
         }

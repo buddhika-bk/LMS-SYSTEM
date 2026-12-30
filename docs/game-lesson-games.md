@@ -1,4 +1,4 @@
-# Game levels and lesson games, Grades 6–11
+# Game levels and lesson games, Grades 9–11
 
 Each grade has **100 levels** that follow the textbook lesson order. Every lesson is divided into 2–7 levels (more for longer lessons, by textbook page count); the lesson's last level is a **review** of the whole lesson. Every level has:
 
@@ -17,105 +17,6 @@ In the demo workspace, levels 1–10 of every grade are published; levels 11–1
 
 Teachers can review and edit every question in Game management → Write questions.
 
-
-## Grade 6
-
-| Levels | Lesson | පාඩම | Parts | Game topics | Games |
-|---|---|---|---|---|---|
-| 1–2 | 1. Circles | වෘත්ත | 2 | circle | Balloon pop, Treasure chests |
-| 3–6 | 2. Place Value | ස්ථානීය අගය | 4 | placevalue | Lane runner, Card match, Rocket launch |
-| 7–11 | 3. Mathematical Operations on Whole Numbers | පූර්ණ සංඛ්‍යා මත ගණිත කර්ම | 5 | wholeops | Balloon pop, Treasure chests, Lane runner, Card match, Rocket launch |
-| 12–18 | 4. Time | කාලය | 7 | time | Card match, Balloon pop, Treasure chests, Lane runner, Rocket launch |
-| 19–22 | 5. Number Line | සංඛ්‍යා රේඛාව | 4 | rounding, placevalue | Balloon pop, Treasure chests, Lane runner, Card match |
-| 23–25 | 6. Estimation and Rounding Off | නිමානය හා වටැයීම | 3 | rounding | Rocket launch, Card match, Balloon pop |
-| 26–28 | 7. Angles | කෝණ | 3 | angles | Treasure chests, Lane runner |
-| 29–33 | 8. Directions | දිශා | 5 | directions, angles | Rocket launch, Sorting bins, Balloon pop, Treasure chests, Lane runner |
-| 34–40 | 9. Fractions | භාග | 7 | fractions | Card match, Rocket launch, Sorting bins, Balloon pop, Treasure chests, Lane runner |
-| 41–42 | 10. Selecting | තේරීම | 2 | sets | Rocket launch, Card match |
-| 43–48 | 11. Factors and Multiples | සාධක හා ගුණාකාර | 6 | factors | Balloon pop, Treasure chests, Lane runner, Card match, Rocket launch, Sorting bins |
-| 49–51 | 12. Rectilinear Plane Figures | සරල රේඛීය තල රූප | 3 | planefig | Balloon pop, Treasure chests, Lane runner |
-| 52–56 | 13. Decimals | දශම | 5 | decimals | Card match, Rocket launch, Sorting bins, Balloon pop, Treasure chests |
-| 57–60 | 14. Types of Numbers and Number Patterns | සංඛ්‍යා වර්ග හා සංඛ්‍යා රටා | 4 | patterns, factors | Lane runner, Card match, Rocket launch, Sorting bins |
-| 61–66 | 15. Length | දිග | 6 | length | Balloon pop, Treasure chests, Lane runner, Card match, Rocket launch |
-| 67–70 | 16. Liquid Measurements | ද්‍රව මිනුම් | 4 | volume | Balloon pop, Treasure chests, Lane runner, Card match |
-| 71–75 | 17. Solids | ඝන වස්තු | 5 | solids | Rocket launch, Sorting bins, Balloon pop, Treasure chests, Lane runner |
-| 76–77 | 18. Algebraic Symbols | වීජීය සංකේත | 2 | algebra | Card match, Rocket launch |
-| 78–79 | 19. Constructing Algebraic Expressions and Substitution | වීජීය ප්‍රකාශන ගොඩනැගීම හා ආදේශය | 2 | algebra | Card match, Balloon pop |
-| 80–83 | 20. Mass | ස්කන්ධය | 4 | mass | Treasure chests, Lane runner, Card match, Rocket launch |
-| 84–87 | 21. Ratio | අනුපාත | 4 | ratio | Card match, Balloon pop, Treasure chests, Lane runner |
-| 88–91 | 22. Data Collection and Representation | දත්ත රැස් කිරීම හා නිරූපණය | 4 | data | Card match, Rocket launch, Balloon pop |
-| 92–94 | 23. Data Interpretation | දත්ත අර්ථකථනය | 3 | data | Treasure chests, Lane runner, Card match |
-| 95–96 | 24. Indices | දර්ශක | 2 | indices | Rocket launch, Card match |
-| 97–100 | 25. Area | වර්ගඵලය | 4 | area, perimeter | Balloon pop, Treasure chests, Lane runner, Card match |
-
-## Grade 7
-
-| Levels | Lesson | පාඩම | Parts | Game topics | Games |
-|---|---|---|---|---|---|
-| 1–4 | 1. Symmetry | සමමිතිය | 4 | symmetry | Balloon pop, Treasure chests, Lane runner |
-| 5–6 | 2. Sets | කුලක | 2 | sets | Rocket launch, Card match |
-| 7–9 | 3. Operations on Whole Numbers | පූර්ණ සංඛ්‍යා මත ගණිත කර්ම | 3 | wholeops | Balloon pop, Treasure chests, Lane runner |
-| 10–15 | 4. Factors and Multiples | සාධක හා ගුණාකාර | 6 | factors | Card match, Rocket launch, Sorting bins, Balloon pop, Treasure chests, Lane runner |
-| 16–17 | 5. Indices | දර්ශක | 2 | indices | Card match, Rocket launch |
-| 18–20 | 6. Time | කාලය | 3 | time | Card match, Balloon pop, Treasure chests |
-| 21–23 | 7. Parallel Straight Lines | සමාන්තර සරල රේඛා | 3 | parallel | Lane runner, Card match, Rocket launch |
-| 24–26 | 8. Directed Numbers | සදිශ සංඛ්‍යා | 3 | integers | Sorting bins, Balloon pop, Treasure chests |
-| 27–32 | 9. Angles | කෝණ | 6 | complementary, angles | Lane runner, Card match, Rocket launch, Sorting bins, Balloon pop, Treasure chests |
-| 33–39 | 10. Fractions | භාග | 7 | fractions | Lane runner, Card match, Rocket launch, Sorting bins, Balloon pop, Treasure chests |
-| 40–43 | 11. Decimals | දශම | 4 | decimals | Card match, Rocket launch, Sorting bins, Balloon pop |
-| 44–50 | 12. Algebraic Expressions | වීජීය ප්‍රකාශන | 7 | algebra | Treasure chests, Lane runner, Card match, Rocket launch, Balloon pop |
-| 51–54 | 13. Mass | ස්කන්ධය | 4 | mass | Lane runner, Card match, Rocket launch |
-| 55–57 | 14. Rectilinear Plane Figures | සරල රේඛීය තල රූප | 3 | planefig, triangles | Balloon pop, Treasure chests, Lane runner |
-| 58–60 | 15. Equations and Formulae | සමීකරණ සහ සූත්‍ර | 3 | equations | Card match, Rocket launch |
-| 61–64 | 16. Length | දිග | 4 | length, perimeter | Balloon pop, Treasure chests, Lane runner, Card match |
-| 65–67 | 17. Area | වර්ගඵලය | 3 | area | Rocket launch, Card match, Balloon pop |
-| 68–69 | 18. Circles | වෘත්ත | 2 | circle | Treasure chests, Lane runner |
-| 70–72 | 19. Volume | පරිමාව | 3 | volume | Card match, Rocket launch |
-| 73–75 | 20. Liquid Measurements | ද්‍රව මිනුම් | 3 | volume | Balloon pop, Treasure chests, Lane runner |
-| 76–78 | 21. Ratios | අනුපාත | 3 | ratio | Card match, Rocket launch |
-| 79–80 | 22. Percentages | ප්‍රතිශත | 2 | percentage | Balloon pop, Treasure chests |
-| 81–82 | 23. Cartesian Plane | කාටීසීය තලය | 2 | cartesian | Lane runner, Card match |
-| 83–84 | 24. Construction of Rectilinear Plane Figures | සරල රේඛීය තල රූප නිර්මාණය | 2 | triangles, planefig | Rocket launch, Sorting bins |
-| 85–86 | 25. Solids | ඝන වස්තු | 2 | solids | Balloon pop, Treasure chests |
-| 87–89 | 26. Data Representation and Interpretation | දත්ත නිරූපණය හා අර්ථකථනය | 3 | data | Lane runner, Card match, Rocket launch |
-| 90–91 | 27. Scale Diagrams | පරිමාණ රූප | 2 | scale | Card match, Balloon pop |
-| 92–93 | 28. Tessellation | ටෙසලාකරණය | 2 | tessellation, polygon | Treasure chests, Lane runner |
-| 94–100 | 29. Likelihood of an Event Occurring | සිදුවීමක විය හැකියාව | 7 | probability | Card match, Rocket launch, Sorting bins, Balloon pop, Treasure chests, Lane runner |
-
-## Grade 8
-
-| Levels | Lesson | පාඩම | Parts | Game topics | Games |
-|---|---|---|---|---|---|
-| 1–3 | 1. Number Patterns | සංඛ්‍යා රටා | 3 | patterns | Balloon pop, Treasure chests, Lane runner |
-| 4–5 | 2. Perimeter | පරිමිතිය | 2 | perimeter | Card match, Rocket launch |
-| 6–10 | 3. Angles | කෝණ | 5 | angles, complementary | Sorting bins, Balloon pop, Treasure chests, Lane runner, Card match |
-| 11–13 | 4. Directed Numbers | සදිශ සංඛ්‍යා | 3 | integers | Rocket launch, Sorting bins, Balloon pop |
-| 14–17 | 5. Algebraic Expressions | වීජීය ප්‍රකාශන | 4 | algebra | Treasure chests, Lane runner, Card match, Rocket launch |
-| 18–20 | 6. Solids | ඝන වස්තු | 3 | solids | Sorting bins, Balloon pop, Treasure chests |
-| 21–23 | 7. Factors | සාධක | 3 | factors | Lane runner, Card match, Rocket launch |
-| 24–26 | 8. Square Root | වර්ගමූලය | 3 | sqrt | Sorting bins, Balloon pop, Treasure chests |
-| 27–29 | 9. Mass | ස්කන්ධය | 3 | mass | Lane runner, Card match, Rocket launch |
-| 30–34 | 10. Indices | දර්ශක | 5 | indices | Card match, Balloon pop, Treasure chests, Lane runner |
-| 35–36 | 11. Symmetry | සමමිතිය | 2 | symmetry | Rocket launch, Treasure chests |
-| 37–40 | 12. Triangles and Quadrilaterals | ත්‍රිකෝණ | 4 | triangles, polygon | Balloon pop, Treasure chests, Lane runner, Card match |
-| 41–43 | 13. Fractions I | භාග I | 3 | fractions | Rocket launch, Sorting bins, Balloon pop |
-| 44–50 | 14. Fractions II | භාග II | 7 | fractions | Treasure chests, Lane runner, Card match, Rocket launch, Sorting bins, Balloon pop |
-| 51–53 | 15. Decimals | දශම | 3 | decimals | Lane runner, Card match, Rocket launch |
-| 54–56 | 16. Ratios | අනුපාත | 3 | ratio | Card match, Balloon pop, Treasure chests |
-| 57–58 | 17. Equations | සමීකරණ | 2 | equations | Lane runner, Card match |
-| 59–60 | 18. Percentages | ප්‍රතිශත | 2 | percentage | Rocket launch, Sorting bins |
-| 61–62 | 19. Sets | කුලක | 2 | sets | Balloon pop, Treasure chests |
-| 63–69 | 20. Area | වර්ගඵලය | 7 | area | Lane runner, Card match, Rocket launch, Balloon pop, Treasure chests |
-| 70–73 | 21. Time | කාලය | 4 | time | Card match, Rocket launch, Balloon pop |
-| 74–75 | 22. Volume and Capacity | පරිමාව හා ධාරිතාව | 2 | volume | Treasure chests, Lane runner |
-| 76–77 | 23. Circle | වෘත්තය | 2 | circle | Card match, Rocket launch |
-| 78–79 | 24. Location of a Place | ස්ථානයක පිහිටීම | 2 | bearing, directions | Card match, Balloon pop |
-| 80–82 | 25. Number Line and Cartesian Plane | සංඛ්‍යා රේඛාව හා කාටීසීය තලය | 3 | cartesian, integers | Treasure chests, Lane runner, Card match |
-| 83–84 | 26. Triangle Constructions | ත්‍රිකෝණ නිර්මාණය | 2 | triangles | Rocket launch, Sorting bins |
-| 85–88 | 27. Data Representation and Interpretation | දත්ත නිරූපණය හා අර්ථකථනය | 4 | data | Balloon pop, Treasure chests, Lane runner, Card match |
-| 89–90 | 28. Scale Drawings | පරිමාණ රූප | 2 | scale | Rocket launch, Card match |
-| 91–93 | 29. Probability | සම්භාවිතාව | 3 | probability | Balloon pop, Treasure chests, Lane runner |
-| 94–100 | 30. Tessellation | ටෙසලාකරණය | 7 | tessellation, polygon | Card match, Rocket launch, Sorting bins, Balloon pop, Treasure chests, Lane runner |
 
 ## Grade 9
 

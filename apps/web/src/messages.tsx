@@ -234,7 +234,7 @@ function Conversation({ contactId, userId, refreshContacts }: { contactId: numbe
     }
   }
 
-  const date = new Intl.DateTimeFormat(locale === 'en' ? 'en-LK' : 'si-LK', {
+  const date = new Intl.DateTimeFormat(locale === 'en' ? 'en-LK' : 'en-GB', {
     dateStyle: 'short', timeStyle: 'short', timeZone: 'Asia/Colombo',
   })
 
@@ -280,7 +280,7 @@ function Conversation({ contactId, userId, refreshContacts }: { contactId: numbe
               setSendError('')
               if (selected && selected.size > ATTACHMENT_LIMIT) {
                 clearFile()
-                setSendError(t('8 MB හෝ ඊට අඩු ගොනුවක් තෝරන්න.', 'Choose a file up to 8 MB.'))
+                setSendError(t('8 මෙගාබයිට් හෝ ඊට අඩු ගොනුවක් තෝරන්න.', 'Choose a file up to 8 MB.'))
               } else {
                 setFile(selected ?? undefined)
               }
@@ -296,7 +296,7 @@ function Conversation({ contactId, userId, refreshContacts }: { contactId: numbe
           <Icon name="close" size={18} />
         </Button>
       </div>}
-      <p id="message-file-rules" className="message-file-rules">{t('PDF, JPEG, PNG හෝ TXT · උපරිම 8 MB', 'PDF, JPEG, PNG or TXT · up to 8 MB')}</p>
+      <p id="message-file-rules" className="message-file-rules">{t('පීඩීඑෆ්, ඡායාරූප හෝ පෙළ ගොනු · උපරිම 8 මෙගාබයිට්', 'PDF, JPEG, PNG or TXT · up to 8 MB')}</p>
     </form>}
   </section>
 }

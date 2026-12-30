@@ -74,7 +74,7 @@ final class TutorKnowledge
     /** Every lesson of a grade, for the lesson picker. */
     public static function lessons(int $grade): array
     {
-        $names = DB::table('topics')->where('grade', $grade)->whereNotNull('chapter_number')->get(['chapter_number', 'title', 'title_en'])->keyBy('chapter_number');
+        $names = DB::table('topics')->where('grade', $grade)->whereNotNull('chapter_number')->get(['chapter_number', 'title', 'title_en', 'description'])->keyBy('chapter_number');
         $chapters = DB::table('syllabus_chapters')->where('grade', $grade)->orderBy('number')->get(['number', 'title_en', 'objectives'])->keyBy('number');
         $numbers = $chapters->keys()->merge($names->keys())->map(fn ($n) => (int) $n)->unique()->sort()->values();
 
@@ -83,6 +83,7 @@ final class TutorKnowledge
             'title' => $chapters[$n]->title_en ?? $names[$n]->title_en ?? "Lesson $n",
             'titleSi' => $names[$n]->title ?? null,
             'objectives' => self::objectives($chapters[$n]->objectives ?? null),
+            'objectivesSi' => array_values(array_filter(array_map('trim', explode("\n", $names[$n]->description ?? '')), fn ($line) => preg_match('/\p{Sinhala}/u', $line) === 1)),
             'hasPages' => isset($chapters[$n]),
         ])->all();
     }

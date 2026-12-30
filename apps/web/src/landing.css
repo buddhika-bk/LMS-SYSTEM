@@ -453,7 +453,7 @@
 [data-theme="dark"] .billing-switch button[aria-checked="true"] { color: var(--navy); }
 [data-theme="dark"] .billing-switch button[aria-checked="true"] em { background: var(--navy); color: var(--gold-2); }
 
-.plan-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(18px, 3vw, 34px); max-width: 980px; margin: 0 auto; align-items: stretch; }
+.plan-grid { display: grid; grid-template-columns: minmax(0, 480px); justify-content: center; gap: clamp(18px, 3vw, 34px); max-width: 980px; margin: 0 auto; align-items: stretch; }
 .plan-card { translate: 0 calc(var(--p, 0) * (16px + var(--k) * 36px)); rotate: y calc(var(--p, 0) * (var(--k) * 2 - 1) * -7deg); }
 .plan-card .tilt-inner { display: flex; flex-direction: column; gap: 16px; padding: 34px 32px 30px; border-radius: 34px; overflow: hidden; isolation: isolate; }
 .plan-card .tilt-inner > .button { margin-top: auto; }

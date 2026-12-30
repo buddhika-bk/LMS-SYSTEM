@@ -18,7 +18,7 @@ class RegistrationTest extends TestCase
         return array_replace_recursive([
             'signInAs' => 'student', 'locale' => 'en', 'classInterest' => 'group', 'consent' => true,
             'student' => ['name' => 'Nimal Perera', 'email' => 'Nimal@Example.com', 'password' => 'maths2026x', 'password_confirmation' => 'maths2026x',
-                'grade' => 7, 'school' => 'Royal College', 'phone' => null],
+                'grade' => 10, 'school' => 'Royal College', 'phone' => null],
             'parent' => ['name' => 'Kamala Perera', 'relationship' => 'mother', 'email' => 'kamala@example.com', 'phone' => '077 901 1752',
                 'password' => 'parent2026x', 'password_confirmation' => 'parent2026x'],
         ], $overrides);
@@ -37,11 +37,11 @@ class RegistrationTest extends TestCase
         $this->assertSame('Royal College', $student->school);
         $this->assertSame($student->institution_id, $parent->institution_id);
         $this->assertTrue(DB::table('guardian_links')->where(['guardian_id' => $parent->id, 'student_id' => $student->id])->whereNotNull('consented_at')->exists());
-        $this->assertSame(7, (int) DB::table('class_members')->join('classes', 'classes.id', '=', 'class_members.class_id')->where('user_id', $student->id)->value('classes.grade'));
+        $this->assertSame(10, (int) DB::table('class_members')->join('classes', 'classes.id', '=', 'class_members.class_id')->where('user_id', $student->id)->value('classes.grade'));
         $this->assertTrue(DB::table('notifications')->where('event_key', 'registration')->exists(), 'Staff hear about the new family');
         $this->assertTrue(DB::table('audit_logs')->where('action', 'guardian.linked')->exists());
 
-        // The student is signed in and gets a Grade 7 workspace; the parent can sign in and sees the child.
+        // The student is signed in and gets a Grade 10 workspace; the parent can sign in and sees the child.
         $this->getJson('/api/v1/workspace')->assertOk()->assertJsonPath('user.role', 'student');
         $this->postJson('/api/v1/auth/logout')->assertOk();
         $this->postJson('/api/v1/auth/login', ['email' => 'kamala@example.com', 'password' => 'parent2026x'])->assertOk()->assertJsonPath('user.role', 'parent');
@@ -74,7 +74,7 @@ class RegistrationTest extends TestCase
     {
         $this->postJson('/api/v1/auth/register', $this->form())->assertOk();
         $this->postJson('/api/v1/auth/logout');
-        $sibling = ['student' => ['name' => 'Sunil Perera', 'email' => 'sunil@example.com', 'grade' => 10]];
+        $sibling = ['student' => ['name' => 'Sunil Perera', 'email' => 'sunil@example.com', 'grade' => 11]];
 
         $this->postJson('/api/v1/auth/register', $this->form([...$sibling, 'parent' => ['password' => 'wrongpass99', 'password_confirmation' => 'wrongpass99']]))
             ->assertUnprocessable()->assertJsonValidationErrors('parent.email');

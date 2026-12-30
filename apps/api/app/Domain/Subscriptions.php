@@ -8,8 +8,7 @@ use Illuminate\Support\Facades\DB;
 /**
  * Subscription plans and the rules for a student's subscription.
  *
- * - Plans follow the student's grade: Junior for Grades 6–8, Senior for Grades 9–11. Prices are in rupees and
- *   match the home page (landing.tsx).
+ * - One plan, Senior, for Grades 9–11. Prices are in rupees and match the home page (landing.tsx).
  * - Every student starts with a free trial of TRIAL_DAYS from sign-up.
  * - An approved payment adds one month or one year, starting from the later of today and the current expiry,
  *   so renewing early never loses days.
@@ -21,13 +20,12 @@ class Subscriptions
     public const EXPIRING_DAYS = 7;
 
     public const PLANS = [
-        'junior' => ['grades' => [6, 7, 8], 'name' => ['කනිෂ්ඨ', 'Junior'], 'monthly' => 799, 'annual' => 7998],
         'senior' => ['grades' => [9, 10, 11], 'name' => ['ජ්‍යෙෂ්ඨ', 'Senior'], 'monthly' => 999, 'annual' => 9998],
     ];
 
     public static function planForGrade(?int $grade): string
     {
-        return $grade !== null && $grade >= 9 ? 'senior' : 'junior';
+        return 'senior';
     }
 
     public static function amount(string $plan, string $billing): int
@@ -59,7 +57,7 @@ class Subscriptions
             return DB::table('subscriptions')->where('student_id', $student->id)->first();
         }
         if ($row->plan !== $plan) {
-            // The student moved grade band (for example from Grade 8 to Grade 9): renewals use the new plan.
+            // From the time Grades 6–8 had their own plan: renewals use the current one.
             DB::table('subscriptions')->where('id', $row->id)->update(['plan' => $plan, 'updated_at' => now()]);
             $row->plan = $plan;
         }

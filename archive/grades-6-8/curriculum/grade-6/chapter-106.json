@@ -1,0 +1,1287 @@
+{
+  "number": 106,
+  "slug": "g6-t1-ch06",
+  "lessonNumber": 6,
+  "label": "පාඩම 6 · නිමානය හා වටැයීම",
+  "title": "නිමානය හා වටැයීම",
+  "titleEn": "Estimation and Rounding",
+  "topicTitle": "නිමානය හා වටැයීම",
+  "topicTitleEn": "Estimation and Rounding",
+  "source": "Term 1 Module 3: Estimation and Rounding",
+  "curriculumVersion": "NIE Grade 6 Mathematics, new syllabus (first-term module, 2026)",
+  "textbookEdition": "Grade 6 Mathematics First Term Module (Sinhala medium), 2026",
+  "outcomes": [
+    "ඒකක කොටස් ඇසුරෙන් ප්‍රමාණ නිමානය කිරීම.",
+    "පූර්ණ සංඛ්‍යා ආසන්න දහයට වටැයීම.",
+    "පූර්ණ සංඛ්‍යා ආසන්න සියයට වටැයීම.",
+    "වටැයූ අගයකට අදාළ සංඛ්‍යා සෙවීම."
+  ],
+  "outcomesEn": [
+    "Estimate amounts from a unit part.",
+    "Round whole numbers to the nearest ten.",
+    "Round whole numbers to the nearest hundred.",
+    "Find the numbers that round to a given value."
+  ],
+  "questions": [
+    {
+      "key": "g6-t1-06-001",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "වාහන නැවැත්වීමේ පේළියක වාහන 45ක් පමණ ඇත. එවැනි පේළි 18ක ඇති ගණන නිමානය කරන්න.",
+      "promptEn": "A parking row holds about 45 cars. Estimate how many cars there are in 18 rows.",
+      "answer": "810",
+      "explanation": "ඒකක කොටසක ගණන × කොටස් ගණන: 45 × 18 = 810",
+      "explanationEn": "Amount in one part × number of parts: 45 × 18 = 810",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-002",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "සතුන් රංචුවක ඡායාරූපයක් සමාන කොටු 7කට බෙදා ඇත. එක් කොටුවක සතුන් 60ක් පමණ සිටිති. ඡායාරූපයේ සිටින මුළු සතුන් ගණන නිමානය කරන්න.",
+      "promptEn": "A photo of a herd is divided into 7 equal squares. One square shows about 60 animals. Estimate the number of animals in the photo.",
+      "answer": "420",
+      "explanation": "60 × 7 = 420",
+      "explanationEn": "60 × 7 = 420",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-003",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "නිමානය කිරීම යනු කුමක්ද?",
+      "promptEn": "What is estimation?",
+      "options": [
+        "එකින් එක හරියටම ගණන් කිරීම",
+        "කිසිදු හේතුවක් නැතිව අනුමාන කිරීම",
+        "නිවැරදි අගයට ආසන්න අගයක් සිතා බලා ලබා ගැනීම",
+        "සෑම විටම වැඩි අගයක් කීම"
+      ],
+      "optionsEn": [
+        "counting exactly, one by one",
+        "guessing without any reason",
+        "finding a sensible value close to the exact one",
+        "always giving a larger value"
+      ],
+      "correct": 2,
+      "explanation": "නිමානය ආසන්න අගයකි.",
+      "explanationEn": "An estimate is a close value.",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-004",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "ගොඩනැගිල්ලක එක් මහලක ජනෙල් 24ක් පමණ ඇත. මහල් 6ක් ඇති ගොඩනැගිල්ලේ ජනෙල් ගණනට වඩාත් ම සුදුසු නිමානය කුමක්ද?",
+      "promptEn": "One floor of a building has about 24 windows. Which is the best estimate for all 6 floors?",
+      "options": [
+        "144",
+        "1 440",
+        "14",
+        "432"
+      ],
+      "optionsEn": [
+        "144",
+        "1 440",
+        "14",
+        "432"
+      ],
+      "correct": 0,
+      "explanation": "24 × 6 = 144",
+      "explanationEn": "24 × 6 = 144",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-005",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "නියම ගණන 785 නම්, වඩාත් ම හොඳ නිමානය කුමක්ද?",
+      "promptEn": "The exact number is 785. Which estimate is the best?",
+      "options": [
+        "771",
+        "790",
+        "810",
+        "714"
+      ],
+      "optionsEn": [
+        "771",
+        "790",
+        "810",
+        "714"
+      ],
+      "correct": 1,
+      "explanation": "785ට ආසන්න ම අගය 790 ය.",
+      "explanationEn": "790 is closest to 785.",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-006",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 3,
+      "prompt": "පොල් ගෙඩි ගොඩකින් ගෙඩි 50ක් ගැනීමට මිනිත්තු 10ක් ගත වේ. එම වේගයෙන් මිනිත්තු 60ක දී ගත හැකි ගෙඩි ගණන නිමානය කරන්න.",
+      "promptEn": "It takes 10 minutes to move 50 coconuts. At the same speed, estimate how many can be moved in 60 minutes.",
+      "answer": "300",
+      "explanation": "60 ÷ 10 = 6; 6 × 50 = 300",
+      "explanationEn": "60 ÷ 10 = 6; 6 × 50 = 300",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-007",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "වාහන නැවැත්වීමේ පේළියක වාහන 29ක් පමණ ඇත. එවැනි පේළි 15ක ඇති ගණන නිමානය කරන්න.",
+      "promptEn": "A parking row holds about 29 cars. Estimate how many cars there are in 15 rows.",
+      "answer": "435",
+      "explanation": "ඒකක කොටසක ගණන × කොටස් ගණන: 29 × 15 = 435",
+      "explanationEn": "Amount in one part × number of parts: 29 × 15 = 435",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-008",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "සතුන් රංචුවක ඡායාරූපයක් සමාන කොටු 14කට බෙදා ඇත. එක් කොටුවක සතුන් 30ක් පමණ සිටිති. ඡායාරූපයේ සිටින මුළු සතුන් ගණන නිමානය කරන්න.",
+      "promptEn": "A photo of a herd is divided into 14 equal squares. One square shows about 30 animals. Estimate the number of animals in the photo.",
+      "answer": "420",
+      "explanation": "30 × 14 = 420",
+      "explanationEn": "30 × 14 = 420",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-009",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "බෝතලයක ඇති පබළු ගණන නිමානය කිරීමට හොඳ ම ක්‍රමය කුමක්ද?",
+      "promptEn": "What is the best way to estimate the beads in a jar?",
+      "options": [
+        "බෝතලයේ උස පමණක් මැනීම",
+        "කුඩා කොටසක ගණන සොයා කොටස් ගණනින් ගුණ කිරීම",
+        "ඕනෑම සංඛ්‍යාවක් කීම",
+        "බෝතලයේ වර්ණය බැලීම"
+      ],
+      "optionsEn": [
+        "measure only the height of the jar",
+        "count a small part, then multiply by the number of parts",
+        "say any number",
+        "look at the colour of the jar"
+      ],
+      "correct": 1,
+      "explanation": "ඒකක කොටසක් ගෙන ගුණ කරයි.",
+      "explanationEn": "Use one unit part and multiply.",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-010",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "ගොඩනැගිල්ලක එක් මහලක ජනෙල් 30ක් පමණ ඇත. මහල් 5ක් ඇති ගොඩනැගිල්ලේ ජනෙල් ගණනට වඩාත් ම සුදුසු නිමානය කුමක්ද?",
+      "promptEn": "One floor of a building has about 30 windows. Which is the best estimate for all 5 floors?",
+      "options": [
+        "1 500",
+        "150",
+        "15",
+        "450"
+      ],
+      "optionsEn": [
+        "1 500",
+        "150",
+        "15",
+        "450"
+      ],
+      "correct": 1,
+      "explanation": "30 × 5 = 150",
+      "explanationEn": "30 × 5 = 150",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-011",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "නියම ගණන 676 නම්, වඩාත් ම හොඳ නිමානය කුමක්ද?",
+      "promptEn": "The exact number is 676. Which estimate is the best?",
+      "options": [
+        "663",
+        "646",
+        "675",
+        "731"
+      ],
+      "optionsEn": [
+        "663",
+        "646",
+        "675",
+        "731"
+      ],
+      "correct": 2,
+      "explanation": "676ට ආසන්න ම අගය 675 ය.",
+      "explanationEn": "675 is closest to 676.",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-012",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 3,
+      "prompt": "පොල් ගෙඩි ගොඩකින් ගෙඩි 50ක් ගැනීමට මිනිත්තු 20ක් ගත වේ. එම වේගයෙන් මිනිත්තු 60ක දී ගත හැකි ගෙඩි ගණන නිමානය කරන්න.",
+      "promptEn": "It takes 20 minutes to move 50 coconuts. At the same speed, estimate how many can be moved in 60 minutes.",
+      "answer": "150",
+      "explanation": "60 ÷ 20 = 3; 3 × 50 = 150",
+      "explanationEn": "60 ÷ 20 = 3; 3 × 50 = 150",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-013",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "වාහන නැවැත්වීමේ පේළියක වාහන 26ක් පමණ ඇත. එවැනි පේළි 7ක ඇති ගණන නිමානය කරන්න.",
+      "promptEn": "A parking row holds about 26 cars. Estimate how many cars there are in 7 rows.",
+      "answer": "182",
+      "explanation": "ඒකක කොටසක ගණන × කොටස් ගණන: 26 × 7 = 182",
+      "explanationEn": "Amount in one part × number of parts: 26 × 7 = 182",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-014",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "සතුන් රංචුවක ඡායාරූපයක් සමාන කොටු 15කට බෙදා ඇත. එක් කොටුවක සතුන් 60ක් පමණ සිටිති. ඡායාරූපයේ සිටින මුළු සතුන් ගණන නිමානය කරන්න.",
+      "promptEn": "A photo of a herd is divided into 15 equal squares. One square shows about 60 animals. Estimate the number of animals in the photo.",
+      "answer": "900",
+      "explanation": "60 × 15 = 900",
+      "explanationEn": "60 × 15 = 900",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-015",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "නිමානය කිරීම වඩාත් ප්‍රයෝජනවත් වන්නේ කුමන අවස්ථාවේ දී ද?",
+      "promptEn": "When is estimation most useful?",
+      "options": [
+        "පෑන් 3ක් ගණන් කිරීමේ දී",
+        "බෙහෙත් පෙති ගණන දීමේ දී",
+        "පවුලේ සාමාජිකයන් ගණන් කිරීමේ දී",
+        "උත්සවයකට පැමිණි විශාල සෙනඟක් ගණන් ගැනීමේ දී"
+      ],
+      "optionsEn": [
+        "counting 3 pens",
+        "giving the number of tablets for medicine",
+        "counting the members of your family",
+        "finding the size of a very large crowd"
+      ],
+      "correct": 3,
+      "explanation": "ගණන් කිරීමට අපහසු විශාල ගණනක් සඳහා නිමානය ප්‍රයෝජනවත් ය.",
+      "explanationEn": "It helps with large amounts that are hard to count.",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-016",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "ගොඩනැගිල්ලක එක් මහලක ජනෙල් 32ක් පමණ ඇත. මහල් 6ක් ඇති ගොඩනැගිල්ලේ ජනෙල් ගණනට වඩාත් ම සුදුසු නිමානය කුමක්ද?",
+      "promptEn": "One floor of a building has about 32 windows. Which is the best estimate for all 6 floors?",
+      "options": [
+        "1 920",
+        "192",
+        "19",
+        "576"
+      ],
+      "optionsEn": [
+        "1 920",
+        "192",
+        "19",
+        "576"
+      ],
+      "correct": 1,
+      "explanation": "32 × 6 = 192",
+      "explanationEn": "32 × 6 = 192",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-017",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "නියම ගණන 823 නම්, වඩාත් ම හොඳ නිමානය කුමක්ද?",
+      "promptEn": "The exact number is 823. Which estimate is the best?",
+      "options": [
+        "803",
+        "783",
+        "874",
+        "821"
+      ],
+      "optionsEn": [
+        "803",
+        "783",
+        "874",
+        "821"
+      ],
+      "correct": 3,
+      "explanation": "823ට ආසන්න ම අගය 821 ය.",
+      "explanationEn": "821 is closest to 823.",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-018",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 3,
+      "prompt": "පොල් ගෙඩි ගොඩකින් ගෙඩි 50ක් ගැනීමට මිනිත්තු 5ක් ගත වේ. එම වේගයෙන් මිනිත්තු 60ක දී ගත හැකි ගෙඩි ගණන නිමානය කරන්න.",
+      "promptEn": "It takes 5 minutes to move 50 coconuts. At the same speed, estimate how many can be moved in 60 minutes.",
+      "answer": "600",
+      "explanation": "60 ÷ 5 = 12; 12 × 50 = 600",
+      "explanationEn": "60 ÷ 5 = 12; 12 × 50 = 600",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-019",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "බෝතලයක තට්ටුවක පබළු 31ක් පමණ ඇත. එවැනි තට්ටු 12ක ඇති ගණන නිමානය කරන්න.",
+      "promptEn": "One layer in a jar has about 31 beads. Estimate how many beads there are in 12 layers.",
+      "answer": "372",
+      "explanation": "ඒකක කොටසක ගණන × කොටස් ගණන: 31 × 12 = 372",
+      "explanationEn": "Amount in one part × number of parts: 31 × 12 = 372",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-020",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "සතුන් රංචුවක ඡායාරූපයක් සමාන කොටු 7කට බෙදා ඇත. එක් කොටුවක සතුන් 30ක් පමණ සිටිති. ඡායාරූපයේ සිටින මුළු සතුන් ගණන නිමානය කරන්න.",
+      "promptEn": "A photo of a herd is divided into 7 equal squares. One square shows about 30 animals. Estimate the number of animals in the photo.",
+      "answer": "210",
+      "explanation": "30 × 7 = 210",
+      "explanationEn": "30 × 7 = 210",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-021",
+      "generated": true,
+      "topic": "round10",
+      "format": "true_false",
+      "difficulty": 1,
+      "prompt": "නිමානය කළ අගය සෑම විටම නියම අගයට සමාන විය යුතු ය.",
+      "promptEn": "An estimate must always equal the exact value.",
+      "correct": 1,
+      "explanation": "නිමානය ආසන්න අගයකි.",
+      "explanationEn": "An estimate is only close to the exact value.",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-022",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "ගොඩනැගිල්ලක එක් මහලක ජනෙල් 33ක් පමණ ඇත. මහල් 5ක් ඇති ගොඩනැගිල්ලේ ජනෙල් ගණනට වඩාත් ම සුදුසු නිමානය කුමක්ද?",
+      "promptEn": "One floor of a building has about 33 windows. Which is the best estimate for all 5 floors?",
+      "options": [
+        "165",
+        "1 650",
+        "16",
+        "495"
+      ],
+      "optionsEn": [
+        "165",
+        "1 650",
+        "16",
+        "495"
+      ],
+      "correct": 0,
+      "explanation": "33 × 5 = 165",
+      "explanationEn": "33 × 5 = 165",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-023",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "නියම ගණන 290 නම්, වඩාත් ම හොඳ නිමානය කුමක්ද?",
+      "promptEn": "The exact number is 290. Which estimate is the best?",
+      "options": [
+        "303",
+        "284",
+        "319",
+        "232"
+      ],
+      "optionsEn": [
+        "303",
+        "284",
+        "319",
+        "232"
+      ],
+      "correct": 1,
+      "explanation": "290ට ආසන්න ම අගය 284 ය.",
+      "explanationEn": "284 is closest to 290.",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-024",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 3,
+      "prompt": "පොල් ගෙඩි ගොඩකින් ගෙඩි 10ක් ගැනීමට මිනිත්තු 20ක් ගත වේ. එම වේගයෙන් මිනිත්තු 60ක දී ගත හැකි ගෙඩි ගණන නිමානය කරන්න.",
+      "promptEn": "It takes 20 minutes to move 10 coconuts. At the same speed, estimate how many can be moved in 60 minutes.",
+      "answer": "30",
+      "explanation": "60 ÷ 20 = 3; 3 × 10 = 30",
+      "explanationEn": "60 ÷ 20 = 3; 3 × 10 = 30",
+      "learningOutcome": "Estimation and Rounding: Estimation"
+    },
+    {
+      "key": "g6-t1-06-025",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "21 ආසන්න දහයට වටයන්න.",
+      "promptEn": "Round 21 to the nearest ten.",
+      "answer": "20",
+      "explanation": "21 පිහිටන්නේ 20 සහ 30 අතර ය. වඩා ආසන්න 20ට ය.",
+      "explanationEn": "21 lies between 20 and 30. It is closer to 20.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-026",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "755 ආසන්න දහයට වටැයූ විට ලැබෙන අගය කුමක්ද?",
+      "promptEn": "What is 755 rounded to the nearest ten?",
+      "options": [
+        "750",
+        "760",
+        "770",
+        "755"
+      ],
+      "optionsEn": [
+        "750",
+        "760",
+        "770",
+        "755"
+      ],
+      "correct": 1,
+      "explanation": "755 පිහිටන්නේ 750 සහ 760 අතර ය. හරි මැද නිසා විශාල අගයට වටයයි: 760.",
+      "explanationEn": "755 lies between 750 and 760. It is exactly halfway, so round up: 760.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-027",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "ආසන්න දහයට වටැයූ විට 130 ලැබෙන සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "Which number rounds to 130 (nearest ten)?",
+      "options": [
+        "134",
+        "138",
+        "124",
+        "120"
+      ],
+      "optionsEn": [
+        "134",
+        "138",
+        "124",
+        "120"
+      ],
+      "correct": 0,
+      "explanation": "130 ලැබෙන්නේ 125 සිට 134 දක්වා සංඛ්‍යාවලිනි.",
+      "explanationEn": "Numbers from 125 to 134 round to 130.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-028",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 3,
+      "prompt": "පූර්ණ සංඛ්‍යාවක් ආසන්න දහයට වටැයූ විට 640 ලැබේ. එම සංඛ්‍යාව විය හැකි කුඩා ම අගය කුමක්ද?",
+      "promptEn": "A whole number rounds to 640 (nearest ten). What is the smallest number it could be?",
+      "answer": "635",
+      "explanation": "640 ලැබෙන්නේ 635 සිට 644 දක්වා සංඛ්‍යාවලිනි.",
+      "explanationEn": "Numbers from 635 to 644 round to 640.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-029",
+      "generated": true,
+      "topic": "round10",
+      "format": "true_false",
+      "difficulty": 1,
+      "prompt": "304 ආසන්න දහයට වටැයූ විට 300 ලැබේ.",
+      "promptEn": "304 rounded to the nearest ten is 300.",
+      "correct": 0,
+      "explanation": "304 පිහිටන්නේ 300 සහ 310 අතර ය. වඩා ආසන්න 300ට ය.",
+      "explanationEn": "304 lies between 300 and 310. It is closer to 300.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-030",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "පොතක පිටු 687ක් ඇත. පිටු ගණන ආසන්න දහයට වටයන්න.",
+      "promptEn": "A book has 687 pages. The number of pages to the nearest ten is …?",
+      "answer": "690",
+      "explanation": "687 පිහිටන්නේ 680 සහ 690 අතර ය. වඩා ආසන්න 690ට ය.",
+      "explanationEn": "687 lies between 680 and 690. It is closer to 690.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-031",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "64 පිහිටා ඇත්තේ 10හි අනුයාත ගුණාකාර කුමන දෙක අතරද?",
+      "promptEn": "Between which two neighbouring multiples of 10 does 64 lie?",
+      "options": [
+        "50, 60",
+        "70, 80",
+        "60, 70",
+        "80, 90"
+      ],
+      "optionsEn": [
+        "50, 60",
+        "70, 80",
+        "60, 70",
+        "80, 90"
+      ],
+      "correct": 2,
+      "explanation": "60 < 64 < 70",
+      "explanationEn": "60 < 64 < 70",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-032",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "616 ආසන්න දහයට වටයන්න.",
+      "promptEn": "Round 616 to the nearest ten.",
+      "answer": "620",
+      "explanation": "616 පිහිටන්නේ 610 සහ 620 අතර ය. වඩා ආසන්න 620ට ය.",
+      "explanationEn": "616 lies between 610 and 620. It is closer to 620.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-033",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "42 ආසන්න දහයට වටයන්න.",
+      "promptEn": "Round 42 to the nearest ten.",
+      "answer": "40",
+      "explanation": "42 පිහිටන්නේ 40 සහ 50 අතර ය. වඩා ආසන්න 40ට ය.",
+      "explanationEn": "42 lies between 40 and 50. It is closer to 40.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-034",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "335 ආසන්න දහයට වටැයූ විට ලැබෙන අගය කුමක්ද?",
+      "promptEn": "What is 335 rounded to the nearest ten?",
+      "options": [
+        "330",
+        "340",
+        "350",
+        "335"
+      ],
+      "optionsEn": [
+        "330",
+        "340",
+        "350",
+        "335"
+      ],
+      "correct": 1,
+      "explanation": "335 පිහිටන්නේ 330 සහ 340 අතර ය. හරි මැද නිසා විශාල අගයට වටයයි: 340.",
+      "explanationEn": "335 lies between 330 and 340. It is exactly halfway, so round up: 340.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-035",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "ආසන්න දහයට වටැයූ විට 330 ලැබෙන සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "Which number rounds to 330 (nearest ten)?",
+      "options": [
+        "323",
+        "320",
+        "339",
+        "326"
+      ],
+      "optionsEn": [
+        "323",
+        "320",
+        "339",
+        "326"
+      ],
+      "correct": 3,
+      "explanation": "330 ලැබෙන්නේ 325 සිට 334 දක්වා සංඛ්‍යාවලිනි.",
+      "explanationEn": "Numbers from 325 to 334 round to 330.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-036",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 3,
+      "prompt": "පූර්ණ සංඛ්‍යාවක් ආසන්න දහයට වටැයූ විට 380 ලැබේ. එම සංඛ්‍යාව විය හැකි කුඩා ම අගය කුමක්ද?",
+      "promptEn": "A whole number rounds to 380 (nearest ten). What is the smallest number it could be?",
+      "answer": "375",
+      "explanation": "380 ලැබෙන්නේ 375 සිට 384 දක්වා සංඛ්‍යාවලිනි.",
+      "explanationEn": "Numbers from 375 to 384 round to 380.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-037",
+      "generated": true,
+      "topic": "round10",
+      "format": "true_false",
+      "difficulty": 1,
+      "prompt": "576 ආසන්න දහයට වටැයූ විට 580 ලැබේ.",
+      "promptEn": "576 rounded to the nearest ten is 580.",
+      "correct": 0,
+      "explanation": "576 පිහිටන්නේ 570 සහ 580 අතර ය. වඩා ආසන්න 580ට ය.",
+      "explanationEn": "576 lies between 570 and 580. It is closer to 580.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-038",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "පොතක පිටු 258ක් ඇත. පිටු ගණන ආසන්න දහයට වටයන්න.",
+      "promptEn": "A book has 258 pages. The number of pages to the nearest ten is …?",
+      "answer": "260",
+      "explanation": "258 පිහිටන්නේ 250 සහ 260 අතර ය. වඩා ආසන්න 260ට ය.",
+      "explanationEn": "258 lies between 250 and 260. It is closer to 260.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-039",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "943 පිහිටා ඇත්තේ 10හි අනුයාත ගුණාකාර කුමන දෙක අතරද?",
+      "promptEn": "Between which two neighbouring multiples of 10 does 943 lie?",
+      "options": [
+        "930, 940",
+        "950, 960",
+        "940, 950",
+        "960, 970"
+      ],
+      "optionsEn": [
+        "930, 940",
+        "950, 960",
+        "940, 950",
+        "960, 970"
+      ],
+      "correct": 2,
+      "explanation": "940 < 943 < 950",
+      "explanationEn": "940 < 943 < 950",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-040",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "257 ආසන්න දහයට වටයන්න.",
+      "promptEn": "Round 257 to the nearest ten.",
+      "answer": "260",
+      "explanation": "257 පිහිටන්නේ 250 සහ 260 අතර ය. වඩා ආසන්න 260ට ය.",
+      "explanationEn": "257 lies between 250 and 260. It is closer to 260.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-041",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "54 ආසන්න දහයට වටයන්න.",
+      "promptEn": "Round 54 to the nearest ten.",
+      "answer": "50",
+      "explanation": "54 පිහිටන්නේ 50 සහ 60 අතර ය. වඩා ආසන්න 50ට ය.",
+      "explanationEn": "54 lies between 50 and 60. It is closer to 50.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-042",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "805 ආසන්න දහයට වටැයූ විට ලැබෙන අගය කුමක්ද?",
+      "promptEn": "What is 805 rounded to the nearest ten?",
+      "options": [
+        "810",
+        "800",
+        "820",
+        "805"
+      ],
+      "optionsEn": [
+        "810",
+        "800",
+        "820",
+        "805"
+      ],
+      "correct": 0,
+      "explanation": "805 පිහිටන්නේ 800 සහ 810 අතර ය. හරි මැද නිසා විශාල අගයට වටයයි: 810.",
+      "explanationEn": "805 lies between 800 and 810. It is exactly halfway, so round up: 810.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-043",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "ආසන්න දහයට වටැයූ විට 670 ලැබෙන සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "Which number rounds to 670 (nearest ten)?",
+      "options": [
+        "677",
+        "665",
+        "678",
+        "661"
+      ],
+      "optionsEn": [
+        "677",
+        "665",
+        "678",
+        "661"
+      ],
+      "correct": 1,
+      "explanation": "670 ලැබෙන්නේ 665 සිට 674 දක්වා සංඛ්‍යාවලිනි.",
+      "explanationEn": "Numbers from 665 to 674 round to 670.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-044",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 3,
+      "prompt": "පූර්ණ සංඛ්‍යාවක් ආසන්න දහයට වටැයූ විට 110 ලැබේ. එම සංඛ්‍යාව විය හැකි කුඩා ම අගය කුමක්ද?",
+      "promptEn": "A whole number rounds to 110 (nearest ten). What is the smallest number it could be?",
+      "answer": "105",
+      "explanation": "110 ලැබෙන්නේ 105 සිට 114 දක්වා සංඛ්‍යාවලිනි.",
+      "explanationEn": "Numbers from 105 to 114 round to 110.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-045",
+      "generated": true,
+      "topic": "round10",
+      "format": "true_false",
+      "difficulty": 1,
+      "prompt": "916 ආසන්න දහයට වටැයූ විට 910 ලැබේ.",
+      "promptEn": "916 rounded to the nearest ten is 910.",
+      "correct": 1,
+      "explanation": "916 පිහිටන්නේ 910 සහ 920 අතර ය. වඩා ආසන්න 920ට ය.",
+      "explanationEn": "916 lies between 910 and 920. It is closer to 920.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-046",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "කඳු මාර්ගයක දිග මීටර 517කි. දිග මීටරවලින් ආසන්න දහයට වටයන්න.",
+      "promptEn": "A hill path is 517 m long. Its length in metres to the nearest ten is …?",
+      "answer": "520",
+      "explanation": "517 පිහිටන්නේ 510 සහ 520 අතර ය. වඩා ආසන්න 520ට ය.",
+      "explanationEn": "517 lies between 510 and 520. It is closer to 520.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-047",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 1,
+      "prompt": "461 පිහිටා ඇත්තේ 10හි අනුයාත ගුණාකාර කුමන දෙක අතරද?",
+      "promptEn": "Between which two neighbouring multiples of 10 does 461 lie?",
+      "options": [
+        "450, 460",
+        "460, 470",
+        "470, 480",
+        "480, 490"
+      ],
+      "optionsEn": [
+        "450, 460",
+        "460, 470",
+        "470, 480",
+        "480, 490"
+      ],
+      "correct": 1,
+      "explanation": "460 < 461 < 470",
+      "explanationEn": "460 < 461 < 470",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-048",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "455 ආසන්න දහයට වටයන්න.",
+      "promptEn": "Round 455 to the nearest ten.",
+      "answer": "460",
+      "explanation": "455 පිහිටන්නේ 450 සහ 460 අතර ය. හරි මැද නිසා විශාල අගයට වටයයි: 460.",
+      "explanationEn": "455 lies between 450 and 460. It is exactly halfway, so round up: 460.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 10"
+    },
+    {
+      "key": "g6-t1-06-049",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "304 ආසන්න සියයට වටයන්න.",
+      "promptEn": "Round 304 to the nearest hundred.",
+      "answer": "300",
+      "explanation": "304 පිහිටන්නේ 300 සහ 400 අතර ය. වඩා ආසන්න 300ට ය.",
+      "explanationEn": "304 lies between 300 and 400. It is closer to 300.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-050",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "515 ආසන්න දහයට සහ ආසන්න සියයට වටැයූ විට පිළිවෙළින් ලැබෙන අගයන් මොනවාද?",
+      "promptEn": "Round 515 to the nearest ten and then round 515 to the nearest hundred. Which pair is correct?",
+      "options": [
+        "500, 520",
+        "520, 500",
+        "520, 600",
+        "510, 500"
+      ],
+      "optionsEn": [
+        "500, 520",
+        "520, 500",
+        "520, 600",
+        "510, 500"
+      ],
+      "correct": 1,
+      "explanation": "ආසන්න දහයට 520; ආසන්න සියයට 500.",
+      "explanationEn": "Nearest ten: 520. Nearest hundred: 500.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-051",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "250 ආසන්න සියයට වටැයූ විට ලැබෙන අගය කුමක්ද?",
+      "promptEn": "What is 250 rounded to the nearest hundred?",
+      "options": [
+        "200",
+        "400",
+        "250",
+        "300"
+      ],
+      "optionsEn": [
+        "200",
+        "400",
+        "250",
+        "300"
+      ],
+      "correct": 3,
+      "explanation": "250 පිහිටන්නේ 200 සහ 300 අතර ය. හරි මැද නිසා විශාල අගයට වටයයි: 300.",
+      "explanationEn": "250 lies between 200 and 300. It is exactly halfway, so round up: 300.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-052",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 3,
+      "prompt": "පූර්ණ සංඛ්‍යාවක් ආසන්න සියයට වටැයූ විට 400 ලැබේ. එම සංඛ්‍යාව විය හැකි විශාල ම අගය කුමක්ද?",
+      "promptEn": "A whole number rounds to 400 (nearest hundred). What is the largest number it could be?",
+      "answer": "449",
+      "explanation": "400 ලැබෙන්නේ 350 සිට 449 දක්වා සංඛ්‍යාවලිනි.",
+      "explanationEn": "Numbers from 350 to 449 round to 400.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-053",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "ආසන්න සියයට වටැයූ විට 400 ලැබෙන සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "Which number rounds to 400 (nearest hundred)?",
+      "options": [
+        "460",
+        "350",
+        "300",
+        "338"
+      ],
+      "optionsEn": [
+        "460",
+        "350",
+        "300",
+        "338"
+      ],
+      "correct": 1,
+      "explanation": "400 ලැබෙන්නේ 350 සිට 449 දක්වා සංඛ්‍යාවලිනි.",
+      "explanationEn": "Numbers from 350 to 449 round to 400.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-054",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "කඳු මාර්ගයක දිග මීටර 921කි. දිග මීටරවලින් ආසන්න සියයට වටයන්න.",
+      "promptEn": "A hill path is 921 m long. Its length in metres to the nearest hundred is …?",
+      "answer": "900",
+      "explanation": "921 පිහිටන්නේ 900 සහ 1000 අතර ය. වඩා ආසන්න 900ට ය.",
+      "explanationEn": "921 lies between 900 and 1000. It is closer to 900.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-055",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 3,
+      "prompt": "450 සහ 327 වෙන වෙන ම ආසන්න සියයට වටයා එකතු කරන්න. ලැබෙන නිමානිත එකතුව කීයද?",
+      "promptEn": "Round 450 and 327 to the nearest hundred, then add. What is the estimated total?",
+      "answer": "800",
+      "explanation": "500 + 300 = 800",
+      "explanationEn": "500 + 300 = 800",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-056",
+      "generated": true,
+      "topic": "round10",
+      "format": "true_false",
+      "difficulty": 1,
+      "prompt": "772 ආසන්න සියයට වටැයූ විට 800 ලැබේ.",
+      "promptEn": "772 rounded to the nearest hundred is 800.",
+      "correct": 0,
+      "explanation": "772 පිහිටන්නේ 700 සහ 800 අතර ය. වඩා ආසන්න 800ට ය.",
+      "explanationEn": "772 lies between 700 and 800. It is closer to 800.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-057",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "787 ආසන්න දහයට වටයන්න.",
+      "promptEn": "Round 787 to the nearest ten.",
+      "answer": "790",
+      "explanation": "787 පිහිටන්නේ 780 සහ 790 අතර ය. වඩා ආසන්න 790ට ය.",
+      "explanationEn": "787 lies between 780 and 790. It is closer to 790.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-058",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "සතුන් රංචුවක ඡායාරූපයක් සමාන කොටු 5කට බෙදා ඇත. එක් කොටුවක සතුන් 80ක් පමණ සිටිති. ඡායාරූපයේ සිටින මුළු සතුන් ගණන නිමානය කරන්න.",
+      "promptEn": "A photo of a herd is divided into 5 equal squares. One square shows about 80 animals. Estimate the number of animals in the photo.",
+      "answer": "400",
+      "explanation": "80 × 5 = 400",
+      "explanationEn": "80 × 5 = 400",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-059",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "ආසන පේළියක ආසන 19ක් පමණ ඇත. එවැනි පේළි 12ක ඇති ගණන නිමානය කරන්න.",
+      "promptEn": "A row in a hall has about 19 seats. Estimate how many seats there are in 12 rows.",
+      "answer": "228",
+      "explanation": "ඒකක කොටසක ගණන × කොටස් ගණන: 19 × 12 = 228",
+      "explanationEn": "Amount in one part × number of parts: 19 × 12 = 228",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-060",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "487 ආසන්න සියයට වටයන්න.",
+      "promptEn": "Round 487 to the nearest hundred.",
+      "answer": "500",
+      "explanation": "487 පිහිටන්නේ 400 සහ 500 අතර ය. වඩා ආසන්න 500ට ය.",
+      "explanationEn": "487 lies between 400 and 500. It is closer to 500.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-061",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "876 ආසන්න දහයට සහ ආසන්න සියයට වටැයූ විට පිළිවෙළින් ලැබෙන අගයන් මොනවාද?",
+      "promptEn": "Round 876 to the nearest ten and then round 876 to the nearest hundred. Which pair is correct?",
+      "options": [
+        "900, 880",
+        "880, 800",
+        "880, 900",
+        "870, 900"
+      ],
+      "optionsEn": [
+        "900, 880",
+        "880, 800",
+        "880, 900",
+        "870, 900"
+      ],
+      "correct": 2,
+      "explanation": "ආසන්න දහයට 880; ආසන්න සියයට 900.",
+      "explanationEn": "Nearest ten: 880. Nearest hundred: 900.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-062",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "350 ආසන්න සියයට වටැයූ විට ලැබෙන අගය කුමක්ද?",
+      "promptEn": "What is 350 rounded to the nearest hundred?",
+      "options": [
+        "300",
+        "400",
+        "500",
+        "350"
+      ],
+      "optionsEn": [
+        "300",
+        "400",
+        "500",
+        "350"
+      ],
+      "correct": 1,
+      "explanation": "350 පිහිටන්නේ 300 සහ 400 අතර ය. හරි මැද නිසා විශාල අගයට වටයයි: 400.",
+      "explanationEn": "350 lies between 300 and 400. It is exactly halfway, so round up: 400.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-063",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 3,
+      "prompt": "පූර්ණ සංඛ්‍යාවක් ආසන්න සියයට වටැයූ විට 500 ලැබේ. එම සංඛ්‍යාව විය හැකි කුඩා ම අගය කුමක්ද?",
+      "promptEn": "A whole number rounds to 500 (nearest hundred). What is the smallest number it could be?",
+      "answer": "450",
+      "explanation": "500 ලැබෙන්නේ 450 සිට 549 දක්වා සංඛ්‍යාවලිනි.",
+      "explanationEn": "Numbers from 450 to 549 round to 500.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-064",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "ආසන්න සියයට වටැයූ විට 200 ලැබෙන සංඛ්‍යාව කුමක්ද?",
+      "promptEn": "Which number rounds to 200 (nearest hundred)?",
+      "options": [
+        "283",
+        "260",
+        "180",
+        "129"
+      ],
+      "optionsEn": [
+        "283",
+        "260",
+        "180",
+        "129"
+      ],
+      "correct": 2,
+      "explanation": "200 ලැබෙන්නේ 150 සිට 249 දක්වා සංඛ්‍යාවලිනි.",
+      "explanationEn": "Numbers from 150 to 249 round to 200.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-065",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "පොතක පිටු 611ක් ඇත. පිටු ගණන ආසන්න සියයට වටයන්න.",
+      "promptEn": "A book has 611 pages. The number of pages to the nearest hundred is …?",
+      "answer": "600",
+      "explanation": "611 පිහිටන්නේ 600 සහ 700 අතර ය. වඩා ආසන්න 600ට ය.",
+      "explanationEn": "611 lies between 600 and 700. It is closer to 600.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-066",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 3,
+      "prompt": "121 සහ 444 වෙන වෙන ම ආසන්න සියයට වටයා එකතු කරන්න. ලැබෙන නිමානිත එකතුව කීයද?",
+      "promptEn": "Round 121 and 444 to the nearest hundred, then add. What is the estimated total?",
+      "answer": "500",
+      "explanation": "100 + 400 = 500",
+      "explanationEn": "100 + 400 = 500",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-067",
+      "generated": true,
+      "topic": "round10",
+      "format": "true_false",
+      "difficulty": 1,
+      "prompt": "656 ආසන්න සියයට වටැයූ විට 700 ලැබේ.",
+      "promptEn": "656 rounded to the nearest hundred is 700.",
+      "correct": 0,
+      "explanation": "656 පිහිටන්නේ 600 සහ 700 අතර ය. වඩා ආසන්න 700ට ය.",
+      "explanationEn": "656 lies between 600 and 700. It is closer to 700.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-068",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "936 ආසන්න දහයට වටයන්න.",
+      "promptEn": "Round 936 to the nearest ten.",
+      "answer": "940",
+      "explanation": "936 පිහිටන්නේ 930 සහ 940 අතර ය. වඩා ආසන්න 940ට ය.",
+      "explanationEn": "936 lies between 930 and 940. It is closer to 940.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-069",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "සතුන් රංචුවක ඡායාරූපයක් සමාන කොටු 9කට බෙදා ඇත. එක් කොටුවක සතුන් 90ක් පමණ සිටිති. ඡායාරූපයේ සිටින මුළු සතුන් ගණන නිමානය කරන්න.",
+      "promptEn": "A photo of a herd is divided into 9 equal squares. One square shows about 90 animals. Estimate the number of animals in the photo.",
+      "answer": "810",
+      "explanation": "90 × 9 = 810",
+      "explanationEn": "90 × 9 = 810",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-070",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "පොත් රාක්කයක තට්ටුවක පොත් 25ක් පමණ ඇත. එවැනි තට්ටු 8ක ඇති ගණන නිමානය කරන්න.",
+      "promptEn": "A library shelf holds about 25 books. Estimate how many books there are in 8 shelves.",
+      "answer": "200",
+      "explanation": "ඒකක කොටසක ගණන × කොටස් ගණන: 25 × 8 = 200",
+      "explanationEn": "Amount in one part × number of parts: 25 × 8 = 200",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-071",
+      "generated": true,
+      "topic": "round10",
+      "format": "numeric",
+      "difficulty": 1,
+      "prompt": "876 ආසන්න සියයට වටයන්න.",
+      "promptEn": "Round 876 to the nearest hundred.",
+      "answer": "900",
+      "explanation": "876 පිහිටන්නේ 800 සහ 900 අතර ය. වඩා ආසන්න 900ට ය.",
+      "explanationEn": "876 lies between 800 and 900. It is closer to 900.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    },
+    {
+      "key": "g6-t1-06-072",
+      "generated": true,
+      "topic": "round10",
+      "format": "mcq",
+      "difficulty": 2,
+      "prompt": "583 ආසන්න දහයට සහ ආසන්න සියයට වටැයූ විට පිළිවෙළින් ලැබෙන අගයන් මොනවාද?",
+      "promptEn": "Round 583 to the nearest ten and then round 583 to the nearest hundred. Which pair is correct?",
+      "options": [
+        "600, 580",
+        "580, 500",
+        "580, 600",
+        "590, 600"
+      ],
+      "optionsEn": [
+        "600, 580",
+        "580, 500",
+        "580, 600",
+        "590, 600"
+      ],
+      "correct": 2,
+      "explanation": "ආසන්න දහයට 580; ආසන්න සියයට 600.",
+      "explanationEn": "Nearest ten: 580. Nearest hundred: 600.",
+      "learningOutcome": "Estimation and Rounding: Rounding to the Nearest 100, and Review"
+    }
+  ]
+}

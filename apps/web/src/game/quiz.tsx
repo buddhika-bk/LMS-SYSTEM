@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { api } from '../api'
 import { useLanguage } from '../language'
+import { worldName } from './names'
 import { Button, Icon, Notice, PageTitle, Progress } from '../ui'
 import { idempotencyKey, type QuizAttempt, type QuizQuestion } from './api'
 import { RewardSummary } from './rewards'
@@ -234,7 +235,7 @@ function QuizResult({ attempt }: { attempt: QuizAttempt }) {
     navigate(mapPath)
   }
   return <div className={`game-page world-g${attempt.world.grade}`}>
-    <Link className="text-link back-link" to={mapPath}><Icon name="back" size={18} /> {attempt.world.name}</Link>
+    <Link className="text-link back-link" to={mapPath}><Icon name="back" size={18} /> {worldName(locale, attempt.world.name)}</Link>
     <PageTitle title={`${t(`මට්ටම ${attempt.level.number}`, `Level ${attempt.level.number}`)} · ${t('ප්‍රතිඵලය', 'Result')}`} />
     {error && <Notice>{error}</Notice>}
     <div className="reading-layout">

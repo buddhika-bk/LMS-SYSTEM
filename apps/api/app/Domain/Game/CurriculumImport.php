@@ -21,6 +21,10 @@ use RuntimeException;
  *   level lists its "questions" keys, only those are mapped and other imported questions are unlinked from it
  *   (questions teachers added themselves are never unlinked)
  *
+ * A chapter from a term module instead of the textbook has its own "slug" (with "label", "topicTitle", "source" and
+ * versions). Its "lessonNumber" is its place in the grade; leave it out while the grade still has textbook chapters with
+ * those numbers. A level can have its own "focus" name (si/en), used instead of "Part 2".
+ *
  * Nothing reaches students until a teacher approves the drafts and publishes the level. Level status is never changed.
  */
 final class CurriculumImport
@@ -42,16 +46,16 @@ final class CurriculumImport
         return DB::transaction(function () use ($manifest, $grade, $world, $author, $chapters, $version, $edition, $institutionId, $directory) {
             $topicIds = [];
             foreach ($chapters as $number => $chapter) {
-                $slug = sprintf('g%d-ch%02d', $grade, $number);
+                $slug = $chapter['slug'] ?? sprintf('g%d-ch%02d', $grade, $number);
                 $outcomes = array_values($chapter['outcomes'] ?? []);
                 $values = [
                     'grade' => $grade, 'subject' => 'mathematics', 'language' => 'si',
-                    'title' => $chapter['title'], 'title_en' => $chapter['titleEn'], 'subtitle' => $chapter['titleEn'],
+                    'title' => $chapter['topicTitle'] ?? $chapter['title'], 'title_en' => $chapter['topicTitleEn'] ?? $chapter['titleEn'], 'subtitle' => $chapter['topicTitleEn'] ?? $chapter['titleEn'],
                     'description' => implode("\n", $outcomes),
-                    'chapter' => sprintf('පාඩම %d · %s', $number, $chapter['title']),
-                    'chapter_number' => $number, 'textbook_part' => (int) ($chapter['part'] ?? 1),
+                    'chapter' => $chapter['label'] ?? sprintf('පාඩම %d · %s', $number, $chapter['title']),
+                    'chapter_number' => isset($chapter['slug']) ? ($chapter['lessonNumber'] ?? null) : $number, 'textbook_part' => isset($chapter['slug']) ? null : (int) ($chapter['part'] ?? 1),
                     'reading' => '', 'example' => '', 'approved' => true, 'game_only' => true,
-                    'curriculum_version' => $version ?: null,
+                    'curriculum_version' => ($chapter['curriculumVersion'] ?? $version) ?: null,
                 ];
                 $existing = DB::table('topics')->where(['institution_id' => $institutionId, 'slug' => $slug])->value('id');
                 if ($existing) {
@@ -60,6 +64,12 @@ final class CurriculumImport
                 } else {
                     $topicIds[$number] = DB::table('topics')->insertGetId([...$values, 'institution_id' => $institutionId, 'slug' => $slug]);
                 }
+            }
+
+            // A term module has fewer levels than a new world starts with: drop the empty ones that are left over.
+            if (isset($manifest['handPlannedLevels'])) {
+                DB::table('game_levels')->where(['world_id' => $world->id, 'status' => 'draft'])->whereNotIn('level_number', array_column($manifest['levels'], 'number'))
+                    ->whereNotIn('id', DB::table('game_level_topics')->select('level_id'))->whereNotIn('id', DB::table('game_level_questions')->select('level_id'))->delete();
             }
 
             $levels = 0;
@@ -85,14 +95,19 @@ final class CurriculumImport
                 // A lesson split over several levels: "Fractions · Part 2", and its last level "Fractions · Review".
                 [$suffix, $suffixEn] = ($entry['parts'] ?? 1) > 1
                     ? (! empty($entry['review']) ? [' · පුනරීක්ෂණය', ' · Review'] : [" · {$entry['part']} කොටස", " · Part {$entry['part']}"]) : ['', ''];
+                if (isset($entry['focus'])) {
+                    [$suffix, $suffixEn] = [' · '.$entry['focus']['si'], ' · '.$entry['focus']['en']];
+                }
+                $levelVersion = $parts[0]['curriculumVersion'] ?? $version;
+                $levelEdition = $parts[0]['textbookEdition'] ?? $edition;
                 $pick = fn (array $list) => isset($entry['outcomes']) ? array_values(array_intersect_key($list, array_flip($entry['outcomes']))) : $list;
                 $update = [
                     'title' => mb_substr(implode(' · ', array_column($parts, 'title')).$suffix, 0, 160),
                     'title_en' => mb_substr(implode(' · ', array_column($parts, 'titleEn')).$suffixEn, 0, 160),
                     'topic_summary' => implode("\n", array_merge(...array_map(fn ($c) => $pick($c['outcomesEn'] ?? []), $parts))),
-                    'curriculum_version' => $version ?: $level->curriculum_version,
-                    'textbook_edition' => $edition ?: $level->textbook_edition,
-                    'chapter' => mb_substr(implode(', ', array_map(fn ($n) => "Chapter {$n} (Part ".($chapters[$n]['part'] ?? 1).')', $numbers)), 0, 160),
+                    'curriculum_version' => $levelVersion ?: $level->curriculum_version,
+                    'textbook_edition' => $levelEdition ?: $level->textbook_edition,
+                    'chapter' => mb_substr(implode(', ', array_map(fn ($n) => $chapters[$n]['source'] ?? "Chapter {$n} (Part ".($chapters[$n]['part'] ?? 1).')', $numbers)), 0, 160),
                     'learning_outcomes' => json_encode(array_merge(...array_map(fn ($c) => $pick($c['outcomes'] ?? []), $parts)), JSON_UNESCAPED_UNICODE),
                     'updated_at' => now(),
                 ];
@@ -143,14 +158,15 @@ final class CurriculumImport
                             'author_id' => $author->id, 'status' => 'draft',
                             'provenance' => json_encode([
                                 'source' => 'curriculum_import', 'importKey' => $key, 'grade' => $grade, 'chapter' => $number,
-                                'file' => basename($directory), 'curriculumVersion' => $version,
+                                'file' => basename($directory), 'curriculumVersion' => $chapters[$number]['curriculumVersion'] ?? $version,
                                 ...(! empty($item['generated']) ? ['generated' => $item['topic'] ?? true] : []),
-                                'note' => ! empty($item['generated'])
+                                'note' => ! empty($item['generated']) || isset($chapters[$number]['slug'])
                                     ? 'Generated from the chapter topics for practice. Teacher review required.'
                                     : 'Draft written to align with the official textbook chapter. Teacher review required.',
                             ], JSON_UNESCAPED_UNICODE),
                         ]);
                         $questionIds[$key] = $id;
+                        $added++;
                         if ($planned !== null && ! in_array($key, $planned, true)) {
                             continue;
                         }
@@ -159,7 +175,6 @@ final class CurriculumImport
                             'level_id' => $level->id, 'question_id' => $id, 'topic_id' => $topicIds[$number],
                             'difficulty_weight' => $columns['difficulty'] ?? 1, 'is_active' => true,
                         ]);
-                        $added++;
                         $mapped = true;
                     }
                 }

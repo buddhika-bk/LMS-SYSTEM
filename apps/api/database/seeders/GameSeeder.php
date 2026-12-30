@@ -7,7 +7,7 @@ use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
 
 /**
- * Synthetic Game Mode fixtures for the demo institution: the Grade 6 world, 100 draft levels of 10
+ * Synthetic Game Mode fixtures for the demo institution: the Grade 9 world, 100 draft levels of 10
  * questions, and free placeholder starter cosmetics. Safe to run repeatedly.
  */
 class GameSeeder extends Seeder
@@ -22,13 +22,13 @@ class GameSeeder extends Seeder
             return;
         }
         DB::transaction(function () use ($institution) {
-            [$slug, $name] = GameDefaults::WORLDS[6];
+            [$slug, $name] = GameDefaults::WORLDS[9];
             DB::table('game_worlds')->insertOrIgnore([
-                'institution_id' => $institution, 'grade' => 6, 'slug' => $slug, 'name' => $name,
-                'curriculum_version' => 'synthetic-demo', 'theme_config' => json_encode(['palette' => 'forest', 'style' => 'playful']),
+                'institution_id' => $institution, 'grade' => 9, 'slug' => $slug, 'name' => $name,
+                'curriculum_version' => 'synthetic-demo', 'theme_config' => json_encode(['palette' => 'desert', 'style' => 'playful']),
                 'status' => 'published', 'published_at' => now(), 'created_at' => now(), 'updated_at' => now(),
             ]);
-            $world = DB::table('game_worlds')->where(['institution_id' => $institution, 'grade' => 6])->value('id');
+            $world = DB::table('game_worlds')->where(['institution_id' => $institution, 'grade' => 9])->value('id');
             foreach (range(1, GameDefaults::LEVELS_PER_WORLD) as $number) {
                 DB::table('game_levels')->insertOrIgnore([
                     'institution_id' => $institution, 'world_id' => $world, 'level_number' => $number,

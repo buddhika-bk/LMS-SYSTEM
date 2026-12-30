@@ -464,7 +464,8 @@ final class MathTutor
         return [
             'id' => $id, 'kind' => 'page', 'grade' => (int) $page->grade, 'chapter' => (int) $page->chapter_number, 'page' => (int) $page->page, 'part' => $part,
             'medium' => $medium, 'lessonName' => $chapter->title_en ?? "Lesson {$page->chapter_number}", 'lessonNameSi' => $si,
-            'label' => sprintf('%s textbook, Grade %d · Lesson %d %s · Part %d, page %d', $medium === 'si' ? 'Sinhala-medium' : 'English-medium',
+            'label' => str_contains($page->part, '-m') ? sprintf('Term 1 module, Grade %d · Lesson %d %s · page %d', $page->grade, $page->chapter_number,
+                $medium === 'si' ? ($si ?? '') : ($chapter->title_en ?? ''), $page->page) : sprintf('%s textbook, Grade %d · Lesson %d %s · Part %d, page %d', $medium === 'si' ? 'Sinhala-medium' : 'English-medium',
                 $page->grade, $page->chapter_number, $medium === 'si' ? ($si ?? '') : ($chapter->title_en ?? ''), $part, $page->page),
         ];
     }

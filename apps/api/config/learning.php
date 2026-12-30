@@ -3,6 +3,8 @@
 return [
     'upload_disk' => env('PRIVATE_UPLOAD_DISK', 'local'),
     'scanner' => env('UPLOAD_SCANNER'),
+    // Largest lesson video a teacher can upload, in MB (the server's own upload limit applies too). YouTube links have no limit.
+    'video_max_mb' => (int) env('VIDEO_MAX_MB', 200),
     'ai_url' => env('AI_SERVICE_URL', 'http://127.0.0.1:8001'),
     'ai_token' => env('AI_SERVICE_TOKEN'),
     // Math tutor (app/Domain/Tutor). Provider "gemini" or "anthropic"; without that provider's key it answers

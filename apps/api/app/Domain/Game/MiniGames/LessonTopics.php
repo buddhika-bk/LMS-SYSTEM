@@ -13,6 +13,9 @@ final class LessonTopics
     /** @return array{p: array{0: string, 1: string}, a: string, d: list<string>} */
     public static function item(string $topic, int $g): array
     {
+        if (in_array($topic, ModuleTopics::TOPICS, true)) {
+            return ModuleTopics::item($topic);
+        }
         $r = fn (int $a, int $b) => random_int($a, $b);
         $pick = fn (array $list) => $list[array_rand($list)];
         $big = $g >= 9;
@@ -479,6 +482,9 @@ final class LessonTopics
      */
     public static function sort(string $topic, int $g): ?array
     {
+        if (in_array($topic, ModuleTopics::TOPICS, true)) {
+            return ModuleTopics::sort($topic);
+        }
         $r = fn (int $a, int $b) => random_int($a, $b);
         switch ($topic) {
             case 'angles': case 'complementary': case 'parallel':

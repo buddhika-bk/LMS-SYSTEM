@@ -272,7 +272,7 @@ class QuizService
             'id' => $attempt->id, 'status' => $attempt->status, 'attemptNumber' => $attempt->attempt_number,
             'canSkip' => false,
             'world' => ['id' => $world->id, 'grade' => (int) $world->grade, 'name' => $world->name],
-            'level' => ['id' => $level->id, 'number' => $level->level_number, 'title' => $level->title, 'passPercentage' => $level->pass_percentage],
+            'level' => ['id' => $level->id, 'number' => $level->level_number, 'title' => $level->title, 'titleEn' => $level->title_en, 'passPercentage' => $level->pass_percentage],
             'questionCount' => $attempt->total_questions, 'totalMarks' => $attempt->total_marks,
             // The browser counts down from secondsLeft (its own clock may be wrong); the server enforces the deadline.
             'timeLimitSeconds' => GameDefaults::QUIZ_TIME_LIMIT_SECONDS,

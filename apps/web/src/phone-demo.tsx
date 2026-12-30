@@ -124,7 +124,7 @@ function StudentGame() {
   }
   const clock = `${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}`
   if (!playing) return <>
-    <header className="app-head"><div><small>{t('ක්‍රීඩා ප්‍රකාරය', 'Game Mode')}</small><strong>{t('වන්ඩර්වුඩ් දූපත', 'Wonderwood Island')}</strong></div><span className="app-chip"><Icon name="trophy" size={12} filled />7/100</span></header>
+    <header className="app-head"><div><small>{t('ක්‍රීඩා ප්‍රකාරය', 'Game Mode')}</small><strong>{t('නවීන ඉංජිනේරු නගරය', 'Engineering City')}</strong></div><span className="app-chip"><Icon name="trophy" size={12} filled />7/100</span></header>
     <div className="level-path">{[1, 2, 3, 4, 5, 6, 7, 8, 9].map(level => <span key={level} className={level < 8 ? 'done' : level === 8 ? 'now' : 'lock'}
       style={{ '--i': level } as CSSProperties}>{level < 8 ? <Icon name="tick" size={12} /> : level === 8 ? level : <Icon name="lock" size={11} />}</span>)}</div>
     <div className="level-card">
@@ -176,7 +176,7 @@ function StudentTutor() {
 function StudentProfile() {
   const { t } = useLanguage()
   return <>
-    <div className="profile-hero"><span className="big-avatar">🧑🏽‍🎓</span><strong>Nimal Perera</strong><small>{t('7 ශ්‍රේණිය · වන්ඩර්වුඩ් දූපත', 'Grade 7 · Wonderwood Island')}</small>
+    <div className="profile-hero"><span className="big-avatar">🧑🏽‍🎓</span><strong>Nimal Perera</strong><small>{t('10 ශ්‍රේණිය · නවීන ඉංජිනේරු නගරය', 'Grade 10 · Engineering City')}</small>
       <div className="xp-ring"><i style={{ '--w': '72%' } as CSSProperties} /><span>{t('ලෙවල් 12 → 13', 'Rank 12 → 13')}</span></div></div>
     <p className="app-label">{t('ජයග්‍රහණ', 'Achievements')}</p>
     <div className="badges">{([['trophy', t('පළමු ජය', 'First win')], ['fire', t('දින 5', '5-day streak')], ['star', '10/10'], ['award', t('වේගවත්', 'Speedy')]] as [IconName, string][])
@@ -197,8 +197,8 @@ export function ParentPhone() {
   const { t } = useLanguage()
   const { tab, choose, box, stop } = useAutoTabs(parentTabs, 4600)
   const children = [
-    { name: 'Nimal', grade: 7, score: 86, lessons: 14, levels: 7, week: [62, 80, 70, 92, 86], topics: [[t('භාග', 'Fractions'), 92], [t('දශම', 'Decimals'), 78], [t('කෝණ', 'Angles'), 64], [t('වර්ගඵලය', 'Area'), 85]] },
-    { name: 'Sachini', grade: 9, score: 74, lessons: 9, levels: 5, week: [55, 68, 72, 60, 81], topics: [[t('සමීකරණ', 'Equations'), 81], [t('ප්‍රතිශත', 'Percentages'), 70], [t('පයිතගරස්', 'Pythagoras'), 58], [t('කුලක', 'Sets'), 88]] },
+    { name: 'Nimal', grade: 10, score: 86, lessons: 14, tutes: 7, week: [62, 80, 70, 92, 86], topics: [[t('භාග', 'Fractions'), 92], [t('ලඝුගණක', 'Logarithms'), 78], [t('වෘත්ත', 'Circles'), 64], [t('වර්ගඵලය', 'Area'), 85]] },
+    { name: 'Sachini', grade: 9, score: 74, lessons: 9, tutes: 5, week: [55, 68, 72, 60, 81], topics: [[t('සමීකරණ', 'Equations'), 81], [t('ප්‍රතිශත', 'Percentages'), 70], [t('පයිතගරස්', 'Pythagoras'), 58], [t('කුලක', 'Sets'), 88]] },
   ] as const
   const [child, setChild] = useState(0)
   const kid = children[child]
@@ -212,7 +212,7 @@ export function ParentPhone() {
         {tab === 'overview' && <>
           <div className="parent-score">
             <div className="ring" style={{ '--v': kid.score } as CSSProperties}><b>{kid.score}%</b><small>{t('සාමාන්‍යය', 'Average')}</small></div>
-            <ul><li><b>{kid.lessons}</b>{t('පාඩම්', 'Lessons')}</li><li><b>{kid.levels}</b>{t('මට්ටම්', 'Levels')}</li><li><b>2/3</b>{t('පැවරුම්', 'Tasks')}</li></ul>
+            <ul><li><b>{kid.lessons}</b>{t('පාඩම්', 'Lessons')}</li><li><b>{kid.tutes}</b>{t('ටියුට්', 'Tutes')}</li><li><b>2/3</b>{t('පැවරුම්', 'Tasks')}</li></ul>
           </div>
           <p className="app-label">{t('මෙම සතිය', 'This week')}</p>
           <div className="week-bars">{kid.week.map((value, i) => <span key={i} style={{ '--h': `${value}%`, '--i': i } as CSSProperties}><i />{['M', 'T', 'W', 'T', 'F'][i]}</span>)}</div>
@@ -227,7 +227,7 @@ export function ParentPhone() {
           {([['check', 'green', t('ප්‍රශ්නාවලිය සමත් · 9/10', 'Quiz passed · 9/10'), t('විනාඩි 5කට පෙර', '5 min ago')],
             ['file', 'blue', t('නව පැවරුමක්: භාග', 'New assignment: Fractions'), t('අද', 'Today')],
             ['messages', 'gold', t('ගුරුවරයාගෙන් පණිවිඩයක්', 'Message from the teacher'), t('ඊයේ', 'Yesterday')],
-            ['award', 'lilac', t(`${kid.name} මට්ටම ${kid.levels} සමත් විය`, `${kid.name} passed level ${kid.levels}`), t('ඊයේ', 'Yesterday')]] as [IconName, string, string, string][])
+            ['award', 'lilac', t(`${kid.name} ටියුට් ${kid.tutes}ක් සම්පූර්ණ කළා`, `${kid.name} finished ${kid.tutes} tutes`), t('ඊයේ', 'Yesterday')]] as [IconName, string, string, string][])
             .map(([icon, tone, text, when], i) => <li key={text} style={{ '--i': i } as CSSProperties}><span className={`alert-icon ${tone}`}><Icon name={icon} size={15} filled /></span><div><b>{text}</b><small>{when}</small></div></li>)}
         </ul>}
       </div>

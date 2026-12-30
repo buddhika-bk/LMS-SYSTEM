@@ -41,7 +41,7 @@ final class LessonGames
         return true;
     }
 
-    /** Assign lesson games to every level of every Grade 6–11 world. Returns the number of levels updated. */
+    /** Assign lesson games to every level of every Grade 9–11 world. Returns the number of levels updated. */
     public static function assignAll(): int
     {
         $gameId = self::catalogueId();

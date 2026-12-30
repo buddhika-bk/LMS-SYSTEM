@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState, type FormEvent } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { api } from '../api'
 import { useLanguage, type Translate } from '../language'
+import { itemName } from './names'
 import { Button, Field, Icon, Notice, PageTitle } from '../ui'
 import type { AvatarCatalogue, AvatarItem, Character, Equipped } from './api'
 import { Avatar, type Base } from './Avatar'
@@ -29,12 +30,13 @@ const SUGGESTED: Record<Base, Record<string, string>> = {
 }
 
 function ProBadge() {
-  return <span className="pro-badge" aria-label="Pro">PRO</span>
+  const { t } = useLanguage()
+  return <span className="pro-badge" aria-label={t('විශේෂ', 'Pro')}>{t('විශේෂ', 'PRO')}</span>
 }
 
 /** First entry to each grade world: base, skin tone, hair, name and starter outfit with a live preview. */
 export function CharacterSetup() {
-  const { t } = useLanguage()
+  const { t, locale } = useLanguage()
   const navigate = useNavigate()
   const [character, setCharacter] = useState<Character>()
   const [catalogue, setCatalogue] = useState<AvatarCatalogue>()
@@ -89,7 +91,7 @@ export function CharacterSetup() {
     {options(category).map(item => <label key={item.id} className={`choice-card ${chosen(category)?.id === item.id ? 'selected' : ''}`}>
       <input type="radio" name={category} value={item.id} checked={chosen(category)?.id === item.id} onChange={() => pick(category, item.id)} />
       <Avatar base={base} equipped={{ ...preview, [category]: item }} size={64} focus={focus} label="" />
-      <span>{item.title}</span>
+      <span>{itemName(locale, item.title)}</span>
     </label>)}
   </fieldset>
 
@@ -130,7 +132,7 @@ export function CharacterSetup() {
  * buy bar under the stage (two-step confirm).
  */
 export function Wardrobe() {
-  const { t } = useLanguage()
+  const { t, locale } = useLanguage()
   const navigate = useNavigate()
   const [character, setCharacter] = useState<Character>()
   const [catalogue, setCatalogue] = useState<AvatarCatalogue>()
@@ -210,7 +212,7 @@ export function Wardrobe() {
       const next = await api<AvatarCatalogue>(`/game/avatar-items/${item.id}/purchase`, 'POST', {})
       setCatalogue(next)
       setConfirming(false)
-      setSaved(t(`${item.title} ඔබේ ඇඳුම් කබඩයට එක් විය! සුරකින්න ඔබන්න.`, `${item.title} is now in your wardrobe! Press Save to keep this look.`))
+      setSaved(t(`${itemName('si', item.title)} ඔබේ ඇඳුම් කබඩයට එක් විය! සුරකින්න ඔබන්න.`, `${item.title} is now in your wardrobe! Press Save to keep this look.`))
     } catch (reason) { setError((reason as Error).message) } finally { setBusy(false) }
   }
 
@@ -236,10 +238,10 @@ export function Wardrobe() {
 
   const tile = (item: AvatarItem | null, side: 'left' | 'right') => {
     const selected = item ? draft[tab]?.id === item.id : !draft[tab]
-    const label = item ? item.title : t('කිසිවක් නැත', 'None')
+    const label = item ? itemName(locale, item.title) : t('කිසිවක් නැත', 'None')
     return <li key={item?.id ?? 'none'}>
       <button type="button" className={`dress-tile ${side} ${selected ? 'selected' : ''} ${item && !item.owned ? 'locked' : ''} ${item?.pro ? 'pro' : ''}`} aria-pressed={selected}
-        aria-label={`${item?.pro ? 'Pro · ' : ''}${item && !item.owned ? t(`${label} · කාසි ${item.priceCoins} · අඳින්න බලන්න`, `${label} · ${item.priceCoins} coins · try on`) : label}`}
+        aria-label={`${item?.pro ? t('විශේෂ · ', 'Pro · ') : ''}${item && !item.owned ? t(`${label} · කාසි ${item.priceCoins} · අඳින්න බලන්න`, `${label} · ${item.priceCoins} coins · try on`) : label}`}
         onClick={() => wear(item)}>
         <span className="dress-tile-art">{item
           ? <Avatar base={base} equipped={{ ...draft, [tab]: item }} size={tab === 'shoes' ? 82 : 70} focus={tab} label="" />
@@ -280,20 +282,20 @@ export function Wardrobe() {
 
     <div className="wardrobe-filter" role="group" aria-label={t('පෙරහන', 'Filter')}>
       <Button variant={filter === 'all' ? 'primary' : 'outline'} aria-pressed={filter === 'all'} onClick={() => setFilter('all')}>{t('සියල්ල', 'All items')}</Button>
-      <Button variant={filter === 'pro' ? 'gold' : 'outline'} aria-pressed={filter === 'pro'} onClick={() => setFilter('pro')}><ProBadge /> {t('Pro එකතුව', 'Pro collection')}</Button>
-      <span className="meta">{t(`Pro අයිතම ${catalogue.items.filter(item => item.pro && fits(item)).length}ක් · කාසි වලින් මිලදී ගන්න`, `${catalogue.items.filter(item => item.pro && fits(item)).length} Pro items · buy them with coins`)}</span>
+      <Button variant={filter === 'pro' ? 'gold' : 'outline'} aria-pressed={filter === 'pro'} onClick={() => setFilter('pro')}><ProBadge /> {t('විශේෂ එකතුව', 'Pro collection')}</Button>
+      <span className="meta">{t(`විශේෂ අයිතම ${catalogue.items.filter(item => item.pro && fits(item)).length}ක් · කාසි වලින් මිලදී ගන්න`, `${catalogue.items.filter(item => item.pro && fits(item)).length} Pro items · buy them with coins`)}</span>
     </div>
 
     <div className="dressup" role="tabpanel" id="wardrobe-panel" aria-labelledby={`wardrobe-tab-${tab}`}>
       <ul className="dressup-column left">{tiles.slice(0, half).map(item => tile(item, 'left'))}
-        {!tiles.length && <li className="meta">{t('මෙම කාණ්ඩයේ Pro අයිතම නැත.', 'No Pro items in this category.')}</li>}</ul>
+        {!tiles.length && <li className="meta">{t('මෙම කාණ්ඩයේ විශේෂ අයිතම නැත.', 'No Pro items in this category.')}</li>}</ul>
       <div className="dressup-stage">
         <div className="dressup-scene">
           <Avatar base={base} equipped={draft} size={300} label={t('චරිතයේ පෙරදසුන', 'Character preview')} />
           {character.characterName && <strong className="dressup-name">{character.characterName}</strong>}
         </div>
         {tryingOn && <div className="try-on-bar" role="status">
-          <span>{tryingOn.pro && <ProBadge />} {t('අඳින්න බලමින්:', 'Trying on:')} <strong>{tryingOn.title}</strong> · <Icon name="coins" size={14} /> {tryingOn.priceCoins}</span>
+          <span>{tryingOn.pro && <ProBadge />} {t('අඳින්න බලමින්:', 'Trying on:')} <strong>{itemName(locale, tryingOn.title)}</strong> · <Icon name="coins" size={14} /> {tryingOn.priceCoins}</span>
           {tryingOn.priceCoins > catalogue.coins
             ? <small>{t(`තව කාසි ${tryingOn.priceCoins - catalogue.coins}ක් අවශ්‍යයි`, `${tryingOn.priceCoins - catalogue.coins} more coins needed`)}</small>
             : <Button variant={confirming ? 'gold' : 'primary'} disabled={busy} onClick={() => void buy(tryingOn)}>

@@ -44,7 +44,7 @@ class MiniGameController
             return [
                 'attemptId' => $id, 'sessionToken' => $token, 'status' => 'in_progress',
                 'miniGame' => ['code' => $miniGame->code, 'title' => $lesson['en'] ?? $miniGame->title, 'titleSi' => $lesson['si'] ?? $miniGame->title],
-                'level' => ['id' => $level->id, 'number' => $level->level_number, 'title' => $level->title],
+                'level' => ['id' => $level->id, 'number' => $level->level_number, 'title' => $level->title, 'titleEn' => $level->title_en],
                 'world' => ['id' => $world->id, 'grade' => (int) $world->grade, 'name' => $world->name],
                 'config' => [...$config, 'bonusXp' => (int) $miniGame->bonus_xp, 'bonusCoins' => (int) $miniGame->bonus_coins],
             ];

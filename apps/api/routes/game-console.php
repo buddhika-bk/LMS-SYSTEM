@@ -164,7 +164,7 @@ Artisan::command('game:student-data {user : Student user id} {--export= : Write 
 Schedule::command('game:reconcile-ledger')->dailyAt('02:30')->timezone('Asia/Colombo');
 Schedule::command('game:health --fix')->dailyAt('02:45')->timezone('Asia/Colombo');
 
-Artisan::command('game:import-curriculum {grade : Grade 6–11} {--institution= : Institution id} {--author= : Teacher user id who owns the draft questions}', function () {
+Artisan::command('game:import-curriculum {grade : Grade 9–11} {--institution= : Institution id} {--author= : Teacher user id who owns the draft questions}', function () {
     $directory = database_path('curriculum/grade-'.(int) $this->argument('grade'));
     $institution = (int) $this->option('institution');
     $author = (int) $this->option('author');
@@ -188,7 +188,7 @@ Artisan::command('game:import-curriculum {grade : Grade 6–11} {--institution= 
     return 0;
 })->purpose('Import a grade\'s textbook chapters and bilingual draft questions for Game Mode');
 
-Artisan::command('game:ready-levels {grade : Grade 6–11} {--levels=1-5 : Level numbers, e.g. 1-5 or 1,2,4} {--institution= : Institution id} {--reviewer= : Administrator user id who signs off} {--textbook-only : Use only imported textbook questions in these levels\' quizzes}', function () {
+Artisan::command('game:ready-levels {grade : Grade 9–11} {--levels=1-5 : Level numbers, e.g. 1-5 or 1,2,4} {--institution= : Institution id} {--reviewer= : Administrator user id who signs off} {--textbook-only : Use only imported textbook questions in these levels\' quizzes}', function () {
     $institution = (int) $this->option('institution');
     $reviewer = (int) $this->option('reviewer');
     if (! $institution || ! $reviewer) {
@@ -221,10 +221,15 @@ Artisan::command('game:ready-levels {grade : Grade 6–11} {--levels=1-5 : Level
     return collect($rows)->every(fn ($row) => $row['status'] === 'published') ? 0 : 1;
 })->purpose('Approve imported textbook questions, sign off, add bonus games and publish a grade\'s first levels');
 
-Artisan::command('game:plan-levels {grade?* : Grades 6–11 (default: all)}', function () {
-    $grades = array_map('intval', $this->argument('grade') ?: range(6, 11));
+Artisan::command('game:plan-levels {grade?* : Grades 9–11 (default: all)}', function () {
+    $grades = array_map('intval', $this->argument('grade') ?: \App\Domain\Grades::ALL);
     $rows = [];
     foreach ($grades as $grade) {
+        if (! $this->argument('grade') && \App\Domain\Game\LevelPlanner::handPlanned(database_path("curriculum/grade-$grade"))) {
+            $this->warn("Grade $grade: skipped, because some of its levels were planned by hand from a term module.");
+
+            continue;
+        }
         try {
             $result = \App\Domain\Game\LevelPlanner::write($grade, database_path("curriculum/grade-$grade"));
         } catch (\RuntimeException $error) {

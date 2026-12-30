@@ -3,9 +3,11 @@
 namespace App\Http\Controllers;
 
 use App\Domain\AnswerMarker;
+use App\Domain\Grades;
 use App\Domain\LessonProgress;
 use App\Domain\Notifications;
 use App\Domain\PrivateUploads;
+use App\Domain\Submissions;
 use App\Domain\WorkspaceAccess;
 use Illuminate\Http\Request;
 use Illuminate\Http\UploadedFile;
@@ -27,7 +29,7 @@ class LessonHubController
         $access = new WorkspaceAccess($request->user());
         $access->requireRole('teacher');
         $data = $request->validate([
-            'grade' => 'nullable|integer|between:1,13', 'topicId' => 'nullable|integer|min:1',
+            'grade' => 'nullable|'.Grades::rule(), 'topicId' => 'nullable|integer|min:1',
             'type' => 'nullable|in:choice,text,number', 'source' => 'nullable|in:teacher,textbook,mine',
             'q' => 'nullable|string|max:100', 'page' => 'nullable|integer|min:1|max:500',
         ]);
@@ -125,7 +127,7 @@ class LessonHubController
     private function validateQuestion(Request $request): array
     {
         $data = $request->validate([
-            'grade' => 'required|integer|between:1,13', 'topicId' => 'required|integer|min:1',
+            'grade' => 'required|'.Grades::rule(), 'topicId' => 'required|integer|min:1',
             'type' => 'required|in:choice,text,number', 'prompt' => 'required|string|max:1800',
             'options' => 'array|max:8', 'options.*' => 'required|string|distinct|max:300',
             'answer' => 'required|string|max:1500', 'explanation' => 'nullable|string|max:2500',
@@ -249,7 +251,7 @@ class LessonHubController
             return ['assignments' => $rows->map(fn ($row) => [...self::assignment($row), 'submission' => self::submission($own->get($row->id))])];
         }
         $counts = $submissions->get()->groupBy('assignment_id');
-        $classSizes = collect(range(1, 13))->mapWithKeys(fn ($grade) => [$grade => 0]);
+        $classSizes = [];
         foreach ($rows->pluck('grade')->unique() as $grade) {
             $classSizes[$grade] = $access->gradeStudents((int) $grade)->count();
         }
@@ -409,12 +411,16 @@ class LessonHubController
     public function submissionFile(Request $request, int $id): Response
     {
         $access = new WorkspaceAccess($request->user());
-        $access->requireRole('teacher', 'student');
-        $submission = DB::table('lesson_assignment_submissions')
-            ->whereIn('assignment_id', $access->lessonAssignments()->select('lesson_assignments.id'))->find($id) ?? abort(404);
-        if ($access->user->role === 'student') {
-            abort_unless((int) $submission->student_id === $access->user->id, 404);
-        }
+        $access->requireRole('teacher', 'student', 'parent');
+        $submissions = DB::table('lesson_assignment_submissions');
+        $submission = match ($access->user->role) {
+            'parent' => $submissions->whereIn('student_id', $access->children()->select('users.id')),
+            'student' => $submissions->where('student_id', $access->user->id)
+                ->whereIn('assignment_id', $access->lessonAssignments()->select('lesson_assignments.id')),
+            default => $submissions->whereIn('student_id', $access->students()->select('users.id'))
+                ->whereIn('assignment_id', $access->lessonAssignments()->select('lesson_assignments.id')),
+        };
+        $submission = $submission->find($id) ?? abort(404);
         abort_unless($submission->object_key && PrivateUploads::disk()->exists($submission->object_key), 404);
 
         return PrivateUploads::disk()->response($submission->object_key, $submission->file_name ?: 'submission', [
@@ -449,7 +455,7 @@ class LessonHubController
     private function validateAssignment(Request $request, bool $creating): array
     {
         return $request->validate([
-            ...($creating ? ['grade' => 'required|integer|between:1,13'] : []),
+            ...($creating ? ['grade' => 'required|'.Grades::rule()] : []),
             'topicId' => 'required|integer|min:1', 'title' => 'required|string|max:180',
             'details' => 'nullable|string|max:3000', 'totalMarks' => 'nullable|integer|between:1,500',
             'dueDate' => 'required|date_format:Y-m-d', 'removeGuide' => 'sometimes|boolean',
@@ -483,7 +489,7 @@ class LessonHubController
             'id' => $row->id, 'grade' => (int) $row->grade, 'topicId' => $row->topic_id, 'topicTitle' => $row->topic_title,
             'topicTitleEn' => $row->topic_title_en ?? null, 'chapter' => $row->topic_chapter ?? null,
             'title' => $row->title, 'details' => $row->details, 'totalMarks' => $row->total_marks === null ? null : (int) $row->total_marks,
-            'dueDate' => $row->due_date, 'overdue' => $row->due_date < now()->toDateString(),
+            'dueDate' => $row->due_date, 'overdue' => $row->due_date < now('Asia/Colombo')->toDateString(),
             'guideUrl' => $row->guide_key ? "/api/v1/lesson-assignments/$row->id/guide" : null, 'guideName' => $row->guide_name,
             'createdAt' => $row->created_at,
         ];
@@ -498,7 +504,7 @@ class LessonHubController
 
         return [
             'id' => $row->id, 'note' => $row->note, 'submittedAt' => $row->submitted_at,
-            'late' => $due && substr((string) $row->submitted_at, 0, 10) > $due,
+            'late' => $due && Submissions::day((string) $row->submitted_at) > $due,
             'fileUrl' => $row->object_key ? "/api/v1/lesson-assignment-submissions/$row->id/file" : null, 'fileName' => $row->file_name,
             'score' => $row->score === null ? null : (float) $row->score, 'feedback' => $row->feedback,
             'reviewedAt' => $row->reviewed_at, 'status' => $row->reviewed_at ? 'reviewed' : 'submitted',

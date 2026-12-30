@@ -1,6 +1,6 @@
 # Maths tutor
 
-Students and teachers open **Math tutor** (`/tutor`), pick a grade (6–11) and a lesson, then ask in Sinhala, English or Singlish.
+Students and teachers open **Math tutor** (`/tutor`), pick a grade (9–11) and a lesson, then ask in Sinhala, English or Singlish.
 
 ## How an answer is built
 
@@ -41,7 +41,7 @@ The question bank and the exact result count as checked answers:
   - The conversion table was built from the fonts embedded in the books. About 99% of words convert cleanly, and 157 of 169 lesson names match the lesson list exactly.
   - English words and maths (`2x + 3`, `(a + b)`, `ABC`) are left as they are.
 
-Each grade now has about the same number of Sinhala and English pages (Grades 6–11, about 4,300 pages in all).
+Each grade now has about the same number of Sinhala and English pages (Grades 9–11, about 2,400 pages in all).
 
 ## Speed
 

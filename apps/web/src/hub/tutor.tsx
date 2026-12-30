@@ -1,6 +1,6 @@
 import { Fragment, useEffect, useMemo, useRef, useState, type ClipboardEvent, type FormEvent, type KeyboardEvent } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { api, apiStream, type Workspace } from '../api'
+import { api, apiStream, GRADES, type Workspace } from '../api'
 import { useLanguage } from '../language'
 import { Button, Icon, Notice, APP_NAME } from '../ui'
 import { useLoad } from './common'
@@ -15,7 +15,7 @@ type Target = 'si' | 'en'
 type Message = { id: number; role: 'user' | 'assistant'; content: string; finalAnswer: string | null; language: string; mode: 'ai' | 'textbook' | null; sources: Source[]; followUps: string[]; translations?: Partial<Record<Target, Translation>>; createdAt: string
   intro?: string | null; steps?: Step[]; check?: string | null; tryThis?: string | null; attachments?: Attachment[] }
 type Conversation = { id: number; title: string; grade: number; topicId: number | null; chapter: number | null; updatedAt?: string }
-type Lesson = { chapter: number; title: string; titleSi: string | null; objectives: string[]; hasPages: boolean }
+type Lesson = { chapter: number; title: string; titleSi: string | null; objectives: string[]; objectivesSi?: string[]; hasPages: boolean }
 type Status = { aiEnabled: boolean; provider: 'gemini' | 'anthropic' | null; grades: number[]; myGrades: number[]; defaultGrade: number; lessons: Record<string, Lesson[]>; chapters: number; pages: number; questions: number }
 type Reply = 'auto' | 'si' | 'en' | 'singlish' | 'both'
 
@@ -80,7 +80,7 @@ function lessonExamples(reply: Exclude<Reply, 'auto'>, name: string): string[] {
 }
 
 /**
- * Math tutor: the student chooses a grade (6–11) and a lesson, then asks in Sinhala, English or Singlish. Answers
+ * Math tutor: the student chooses a grade (9–11) and a lesson, then asks in Sinhala, English or Singlish. Answers
  * are built from that lesson's textbook pages, question bank, tutes and assignments, with a clear final answer.
  */
 export function MathTutorPage({ data }: { data: Workspace }) {
@@ -114,7 +114,8 @@ export function MathTutorPage({ data }: { data: Workspace }) {
   const input = useRef<HTMLTextAreaElement>(null)
 
   const grades = status.data?.grades ?? []
-  const activeGrade = conversation?.grade ?? grade ?? status.data?.defaultGrade ?? 6
+  // A conversation about a grade that is no longer taught continues with the student's own grade.
+  const activeGrade = [conversation?.grade, grade, status.data?.defaultGrade].find(value => GRADES.some(item => item === value)) ?? GRADES[0]
   const activeChapter = conversation ? conversation.chapter : chapter
   const lessons = useMemo(() => status.data?.lessons[String(activeGrade)] ?? [], [status.data, activeGrade])
   const lesson = lessons.find(item => item.chapter === activeChapter)
@@ -163,10 +164,10 @@ export function MathTutorPage({ data }: { data: Workspace }) {
   /** Add photos/PDFs (from the button, a paste or a drop), at most three, images shrunk for upload. */
   async function attach(list: FileList | File[]) {
     const accepted = [...list].filter(file => /^image\//.test(file.type) || file.type === 'application/pdf')
-    if (accepted.length < [...list].length) setError(t('රූප (JPG, PNG) සහ PDF ගොනු පමණක් අමුණන්න.', 'Only images (JPG, PNG) and PDF files can be attached.'))
+    if (accepted.length < [...list].length) setError(t('ඡායාරූප සහ පීඩීඑෆ් ගොනු පමණක් අමුණන්න.', 'Only images (JPG, PNG) and PDF files can be attached.'))
     const ready = await Promise.all(accepted.map(shrink))
     const big = ready.find(file => file.size > 8 * 1024 * 1024)
-    if (big) setError(t(`"${big.name}" ඉතා විශාලයි (උපරිම 8 MB).`, `"${big.name}" is too large (8 MB at most).`))
+    if (big) setError(t(`"${big.name}" ඉතා විශාලයි (උපරිම 8 මෙගාබයිට්).`, `"${big.name}" is too large (8 MB at most).`))
     setFiles(current => [...current, ...ready.filter(file => file.size <= 8 * 1024 * 1024)].slice(0, MAX_FILES))
   }
 
@@ -232,6 +233,7 @@ export function MathTutorPage({ data }: { data: Workspace }) {
 
   const topicFor = (g: number | null, c: number | null) => data.topics.find(topic => topic.grade === g && topic.chapterNumber === c)
   const replyKey: Exclude<Reply, 'auto'> = reply === 'auto' ? (locale === 'en' ? 'en' : 'si') : reply
+  const objectives = locale === 'en' ? lesson?.objectives ?? [] : lesson?.objectivesSi ?? []
   const exampleSet = lesson ? lessonExamples(replyKey, replyKey === 'en' || replyKey === 'singlish' || !lesson.titleSi ? lesson.title : lesson.titleSi) : generalExamples[replyKey]
 
   function sourceChip(source: Source) {
@@ -264,8 +266,8 @@ export function MathTutorPage({ data }: { data: Workspace }) {
       <header className="tutor-head">
         <span className="tutor-avatar" aria-hidden="true">∑</span>
         <div><h1>{t('ගණිත සහායක', 'Math tutor')}</h1>
-          <p>{status.data ? t(`6–11 ශ්‍රේණි · පාඩම් ${status.data.chapters} · පෙළපොත් පිටු ${status.data.pages} · ප්‍රශ්න ${status.data.questions}`, `Grades 6–11 · ${status.data.chapters} lessons · ${status.data.pages} textbook pages · ${status.data.questions} checked questions`) : t('පෙළපොත් පූරණය වෙමින්…', 'Loading textbooks…')}</p></div>
-        {status.data && <span className={`tutor-mode ${status.data.aiEnabled ? 'ai' : 'book'}`}>{status.data.aiEnabled ? t('AI පැහැදිලි කිරීම්', 'AI explanations') + (status.data.provider === 'gemini' ? ' · Gemini' : status.data.provider === 'anthropic' ? ' · Claude' : '') : t('පෙළපොත් ප්‍රකාරය', 'Textbook mode')}</span>}
+          <p>{status.data ? t(`9–11 ශ්‍රේණි · පාඩම් ${status.data.chapters} · පෙළපොත් පිටු ${status.data.pages} · ප්‍රශ්න ${status.data.questions}`, `Grades 9–11 · ${status.data.chapters} lessons · ${status.data.pages} textbook pages · ${status.data.questions} checked questions`) : t('පෙළපොත් පූරණය වෙමින්…', 'Loading textbooks…')}</p></div>
+        {status.data && <span className={`tutor-mode ${status.data.aiEnabled ? 'ai' : 'book'}`}>{status.data.aiEnabled ? t('කෘත්‍රිම බුද්ධි පැහැදිලි කිරීම්', 'AI explanations') + (locale === 'si' ? '' : status.data.provider === 'gemini' ? ' · Gemini' : status.data.provider === 'anthropic' ? ' · Claude' : '') : t('පෙළපොත් ප්‍රකාරය', 'Textbook mode')}</span>}
       </header>
 
       <div className="tutor-focus">
@@ -279,7 +281,7 @@ export function MathTutorPage({ data }: { data: Workspace }) {
           <span className={`lesson-chevron ${picking ? 'open' : ''}`} aria-hidden="true"><Icon name="right" size={14} /></span>
         </button>
         <div className="reply-switch" role="group" aria-label={t('පිළිතුරු භාෂාව', 'Reply language')}>
-          {([['auto', t('ස්වයං', 'Auto')], ['si', 'සිංහල'], ['en', 'English'], ['singlish', 'Singlish'], ['both', 'සිං + En']] as [Reply, string][]).map(([key, label]) =>
+          {([['auto', t('ස්වයං', 'Auto')], ['si', t('සිංහල', 'Sinhala')], ['en', t('ඉංග්‍රීසි', 'English')], ['singlish', t('සිංග්ලිෂ්', 'Singlish')], ['both', t('දෙකම', 'Both')]] as [Reply, string][]).map(([key, label]) =>
             <button key={key} type="button" aria-pressed={reply === key} className={reply === key ? 'active' : ''} onClick={() => setReply(key)}>{label}</button>)}
         </div>
       </div>
@@ -293,7 +295,7 @@ export function MathTutorPage({ data }: { data: Workspace }) {
           <li><button type="button" className={activeChapter === null ? 'active' : ''} onClick={() => choose(activeGrade, null)}>
             <span className="lesson-no">∗</span><span><strong>{t('ඕනෑම පාඩමක්', 'Any lesson')}</strong><small>{t('ප්‍රශ්නයට ගැළපෙන පාඩම සහායක සොයා ගනී', 'The tutor finds the matching lesson')}</small></span></button></li>
           {shown.map(item => <li key={item.chapter}><button type="button" className={activeChapter === item.chapter ? 'active' : ''} onClick={() => choose(activeGrade, item.chapter)}>
-            <span className="lesson-no">{item.chapter}</span><span><strong>{lessonTitle(item)}</strong><small>{locale === 'en' ? item.titleSi : item.title}</small></span></button></li>)}
+            <span className="lesson-no">{item.chapter}</span><span><strong>{lessonTitle(item)}</strong></span></button></li>)}
         </ul>
       </div>}
 
@@ -302,9 +304,9 @@ export function MathTutorPage({ data }: { data: Workspace }) {
           <span className="tutor-avatar big" aria-hidden="true">∑</span>
           {lesson ? <>
             <h2>{t(`${activeGrade} ශ්‍රේණිය · පාඩම ${lesson.chapter}`, `Grade ${activeGrade} · Lesson ${lesson.chapter}`)}<br />{lessonTitle(lesson)}</h2>
-            {lesson.objectives.length > 0 && <div className="lesson-card">
+            {objectives.length > 0 && <div className="lesson-card">
               <strong>{t('මෙම පාඩමෙන් ඉගෙන ගන්නේ', 'In this lesson you learn to')}</strong>
-              <ul>{lesson.objectives.map(line => <li key={line}>{line}</li>)}</ul>
+              <ul>{objectives.map(line => <li key={line}>{line}</li>)}</ul>
             </div>}
             <p>{t('මෙම පාඩමේ පෙළපොත, ප්‍රශ්න බැංකුව, ටියුට් සහ පැවරුම් ඇසුරින් පිළිතුරු දෙමි. ඕනෑම ප්‍රශ්නයක් අහන්න.', 'I’ll answer from this lesson’s textbook pages, question bank, tutes and assignments. Ask anything.')}</p>
           </> : <>
@@ -312,7 +314,7 @@ export function MathTutorPage({ data }: { data: Workspace }) {
             <ol className="tutor-steps">
               <li><span>1</span>{t('ශ්‍රේණිය තෝරන්න', 'Choose your grade')}</li>
               <li><span>2</span>{t('පාඩම තෝරන්න', 'Choose the lesson')}</li>
-              <li><span>3</span>{t('සිංහලෙන්, English හෝ Singlish වලින් අහන්න', 'Ask in Sinhala, English or Singlish')}</li>
+              <li><span>3</span>{t('සිංහලෙන්, ඉංග්‍රීසියෙන් හෝ සිංග්ලිෂ් වලින් අහන්න', 'Ask in Sinhala, English or Singlish')}</li>
             </ol>
             <Button variant="outline" onClick={() => setPicking(true)}><Icon name="book" size={16} /> {t('පාඩමක් තෝරන්න', 'Choose a lesson')}</Button>
           </>}
@@ -355,7 +357,7 @@ export function MathTutorPage({ data }: { data: Workspace }) {
                 {targets.filter(to => to !== view).map(to => {
                   const busyHere = translating?.id === message.id && translating.to === to
                   return <button key={to} type="button" disabled={Boolean(translating)} onClick={() => void translate(message, to)}>
-                    {busyHere ? t('පරිවර්තනය කරමින්…', 'Translating…') : to === 'si' ? 'සිංහලට පරිවර්තනය' : 'Translate to English'}</button>
+                    {busyHere ? t('පරිවර්තනය කරමින්…', 'Translating…') : to === 'si' ? t('සිංහලට පරිවර්තනය', 'Translate to Sinhala') : t('ඉංග්‍රීසියට පරිවර්තනය', 'Translate to English')}</button>
                 })}
               </div>}
               {message.sources.length > 0 && <ul className="tutor-sources" aria-label={t('මූලාශ්‍ර', 'Sources')}>{message.sources.map(sourceChip)}</ul>}
@@ -385,11 +387,11 @@ export function MathTutorPage({ data }: { data: Workspace }) {
           <input ref={picker} type="file" className="tutor-file-input" hidden multiple accept="image/jpeg,image/png,image/webp,image/heic,application/pdf"
             onChange={event => { if (event.target.files) void attach(event.target.files); event.target.value = '' }} />
           <button type="button" className="tutor-attach" disabled={busy || files.length >= MAX_FILES} onClick={() => picker.current?.click()}
-            title={t('ගැටලුවේ ඡායාරූපයක් හෝ PDF එකක් අමුණන්න (උපරිම 3)', 'Attach a photo or PDF of the problem (up to 3)')}
+            title={t('ගැටලුවේ ඡායාරූපයක් හෝ පීඩීඑෆ් එකක් අමුණන්න (උපරිම 3)', 'Attach a photo or PDF of the problem (up to 3)')}
             aria-label={t('ඡායාරූපයක් හෝ ගොනුවක් අමුණන්න', 'Attach a photo or file')}><Icon name="camera" size={20} /></button>
           <textarea ref={input} rows={2} value={text} maxLength={1500} onChange={event => setText(event.target.value)} onKeyDown={keys} onPaste={paste}
             placeholder={files.length ? t('ගැටලුව ගැන කියන්න (විකල්ප)… උදා: "3 වන ප්‍රශ්නය"', 'Say what to do (optional)… e.g. "question 3"')
-              : lesson ? t(`"${lessonTitle(lesson)}" ගැන ඔබේ ප්‍රශ්නය… (Enter = යවන්න)`, `Your question about "${lesson.title}"… (Enter to send)`) : t('ඔබේ ගණිත ප්‍රශ්නය ලියන්න, හෝ ගැටලුවේ ඡායාරූපයක් අමුණන්න…', 'Type your maths question, or attach a photo of the problem…')} aria-label={t('ගණිත ප්‍රශ්නය', 'Maths question')} />
+              : lesson ? t(`"${lessonTitle(lesson)}" ගැන ඔබේ ප්‍රශ්නය…`, `Your question about "${lesson.title}"… (Enter to send)`) : t('ඔබේ ගණිත ප්‍රශ්නය ලියන්න, හෝ ගැටලුවේ ඡායාරූපයක් අමුණන්න…', 'Type your maths question, or attach a photo of the problem…')} aria-label={t('ගණිත ප්‍රශ්නය', 'Maths question')} />
           <Button type="submit" disabled={busy || (!text.trim() && !files.length)} aria-label={t('යවන්න', 'Send')}><Icon name="right" size={20} /></Button>
         </div>
         <p className="meta tutor-note">{t('පිළිතුරු පෙළපොත් සහ ගුරුවරුන් පරීක්ෂා කළ ප්‍රශ්න ඇසුරින් සකසයි. සැකයක් ඇත්නම් ගුරුවරයාගෙන් අහන්න.', 'Answers use your textbooks and teacher-checked questions. If something seems wrong, check with your teacher.')}</p>

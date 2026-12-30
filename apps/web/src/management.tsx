@@ -1,7 +1,8 @@
 import { useLanguage } from './language'
 import { useState, type FormEvent, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
-import { api, type AttemptDetail, type Child, type Role, type Workspace } from './api'
+import { api, GRADES, type AttemptDetail, type Child, type ChildWork, type Role, type Workspace } from './api'
+import { lessonName } from './hub/common'
 import { Button, dateLabel, Empty, Field, Icon, Notice, PageTitle, Progress, SectionTitle, Status } from './ui'
 
 type Save = (path: string, body?: object, method?: string) => Promise<void>
@@ -72,8 +73,8 @@ export function Classes({ data, refresh }: ManagementProps) {
     <div className="management-grid">
       <ActionPanel title={t("පන්තියක් සාදන්න", "Create a class")} refresh={refresh}>{(save, busy) =>
         <form className="form-stack" onSubmit={formValues(values => save('/classes', { name: values.get('name'), grade: Number(values.get('grade')) }))}>
-          <Field label={t("පන්තියේ නම", "Class name")}><input name="name" required maxLength={100} placeholder={t("6 ශ්‍රේණිය A", "Grade 6 A")} /></Field>
-          <Field label={t("ශ්‍රේණිය", "Grade")}><input name="grade" type="number" min={1} max={13} defaultValue={6} required /></Field>
+          <Field label={t("පන්තියේ නම", "Class name")}><input name="name" required maxLength={100} placeholder={t("9 ශ්‍රේණිය A", "Grade 9 A")} /></Field>
+          <Field label={t("ශ්‍රේණිය", "Grade")}><select name="grade" defaultValue={GRADES[0]}>{GRADES.map(item => <option key={item} value={item}>{item}</option>)}</select></Field>
           <Button type="submit" disabled={busy}><Icon name="add" size={18} />{t(" පන්තිය සාදන්න", " Create class")}</Button>
         </form>}</ActionPanel>
       <ActionPanel title={t("පන්තියට එක් කරන්න", "Add to class")} refresh={refresh}>{(save, busy) =>
@@ -119,7 +120,7 @@ function StudentDirectory({ data }: { data: Workspace }) {
     {students.length ? <div className="row-list">{students.map(student => <div className="item-row" key={student.id}>
       <span className="avatar-initial" aria-hidden="true">{student.name.slice(0, 1)}</span>
       <div className="row-copy"><strong>{student.name}</strong><p>{student.email}{student.classIds.length ? ` · ${className(student.classIds)}` : ''}</p></div>
-      <div className="student-score"><Progress value={student.mastery} label={t(`${student.name} ප්‍රගතිය`, `${student.name} progress`)} /><span>{Math.round(student.mastery)}%</span></div>
+      <div className="student-score"><Progress value={student.mastery ?? 0} label={t(`${student.name} ප්‍රගතිය`, `${student.name} progress`)} /><span>{student.mastery === null ? '—' : `${student.mastery}%`}</span></div>
     </div>)}</div> : <Empty icon="people" title={t("ගැළපෙන සිසුන් නැත", "No matching students")}>{t("වෙනත් නමක් උත්සාහ කරන්න.", "Try a different name.")}</Empty>}
   </section>
 }
@@ -250,16 +251,28 @@ export function Reviews({ data, refresh }: ManagementProps) {
 export function ParentHome({ data }: { data: Workspace }) {
   const { t } = useLanguage()
   return <>
-    <PageTitle title={t("දරුවන්ගේ ගණිත ප්‍රගතිය", "Learner math progress")} description={t("ඔබට සම්බන්ධ කර ඇති දරුවන්ගේ පුහුණු සහ ප්‍රගතිය බලන්න.", "See practice and progress for learners linked to your account.")} />
+    <PageTitle title={t("දරුවන්ගේ ගණිත ප්‍රගතිය", "Learner math progress")} description={t("පුහුණු ප්‍රශ්න, ටියුට් සහ පැවරුම්: ඔබේ දරුවන්ගේ සියලු වැඩ මෙහි බලන්න.", "Practice, tutes and assignments: see all your children's work here.")} />
     {data.children.length ? <div className="management-grid">{data.children.map(child => <ChildProgress child={child} key={child.id} />)}</div>
       : <Empty title={t("දරුවෙකු සම්බන්ධ කර නැත", "No learners are linked")} icon="people">{t("ඔබේ ආයතන පරිපාලකයා අමතන්න.", "Contact your institution administrator.")}</Empty>}
   </>
 }
 
+function WorkCounts({ work }: { work: ChildWork }) {
+  const { t } = useLanguage()
+  const items: [number | null, string][] = [
+    [work.practice, t('පුහුණු ප්‍රශ්න', 'Practice questions')],
+    [work.tutes, t('ටියුට් අභ්‍යාස', 'Tute exercises')],
+    [work.assignments, t('යැවූ පැවරුම්', 'Assignments handed in')],
+    [work.papers || null, t('පුහුණු පත්‍ර', 'Practice papers')],
+  ]
+  return <dl className="child-work">{items.map(([value, label]) => value !== null && <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
+}
+
 function ChildProgress({ child }: { child: Child }) {
   const { t, locale } = useLanguage()
-  type Weekly = { mastery: number; completed: number; from: string; through: string }
+  type Weekly = { mastery: number | null; work: ChildWork; from: string; through: string }
   const [weekly, setWeekly] = useState<Weekly>()
+  const started = child.topics.filter(topic => topic.status !== 'not_started')
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
   async function loadWeekly() {
@@ -272,12 +285,22 @@ function ChildProgress({ child }: { child: Child }) {
   }
   return <section className="panel action-panel">
     <div className="entry-heading"><h2>{child.name}</h2><span className="grade-pill">{t(`${child.grade} ශ්‍රේණිය`, `Grade ${child.grade}`)}</span></div>
-    <div className="child-score"><strong>{Math.round(child.mastery)}%</strong><div>{t("සාමාන්‍ය ලකුණු", "Average score")}<br />{t("සම්පූර්ණ කළ පුහුණු ", "Completed assignments ")}{child.completed}</div></div>
-    <div className="parent-topics">{child.topics.map(topic => <div key={topic.id}><div><span>{topic.title}</span><strong>{Math.round(topic.mastery)}%</strong></div>
-      <Progress value={topic.mastery} label={topic.title} /></div>)}</div>
+    <div className="child-score"><strong>{child.mastery === null ? '—' : `${child.mastery}%`}</strong><div>{t("සාමාන්‍ය ලකුණු", "Average score")}<br />
+      {t(`ආරම්භ කළ පාඩම් ${started.length}/${child.topics.length}`, `${started.length} of ${child.topics.length} lessons started`)}</div></div>
+    <WorkCounts work={child.work} />
+    <div className="form-actions"><Link className="button primary" to={`/children/${child.id}/work`}><Icon name="file" size={18} /> {t('යැවූ වැඩ බලන්න', 'View submitted work')}</Link>
+      <Link className="button outline" to={`/game-report?child=${child.id}`}><Icon name="game" size={18} /> {t('ක්‍රීඩා වාර්තාව', 'Game report')}</Link></div>
+    <h3>{t('පාඩම් අනුව', 'Lesson by lesson')}</h3>
+    {started.length ? <div className="parent-topics">{started.map(topic => <div key={topic.id}>
+      <div><span>{lessonName(topic, locale)}</span><strong>{topic.mastery === null ? t('තවම ලකුණු නැත', 'No score yet') : t(`ලකුණු ${topic.mastery}%`, `Score ${topic.mastery}%`)}</strong></div>
+      <Progress value={topic.progress ?? 0} label={lessonName(topic, locale)} />
+      <p className="meta">{t(`වැඩ ${topic.progress ?? 0}% ක් නිමයි`, `${topic.progress ?? 0}% of the work done`)}</p></div>)}</div>
+      : <p className="meta">{t('තවම පාඩමක් ආරම්භ කර නැත.', 'No lessons started yet.')}</p>}
     <div className="dash-section">
       {error && <Notice>{error}</Notice>}
-      {weekly ? <Notice tone="info">{dateLabel(weekly.from, locale)} – {dateLabel(weekly.through, locale)}<br />{t("සම්පූර්ණ කළ පුහුණු ", "Completed assignments ")}{weekly.completed}{t(" · සාමාන්‍ය ලකුණු ", " · Average score ")}{Math.round(weekly.mastery)}%</Notice>
+      {weekly ? <div className="child-week"><h3>{dateLabel(weekly.from, locale)} – {dateLabel(weekly.through, locale)}</h3>
+        <p>{t('සතියේ සාමාන්‍ය ලකුණු ', 'Average score this week ')}<strong>{weekly.mastery === null ? '—' : `${weekly.mastery}%`}</strong></p>
+        <WorkCounts work={weekly.work} /></div>
         : <Button variant="outline" onClick={loadWeekly} disabled={busy}><Icon name="calendar" size={18} />{t(" සති වාර්තාව බලන්න", " View weekly report")}</Button>}
     </div>
   </section>
@@ -290,6 +313,7 @@ export function ParentSettings({ data, refresh }: ManagementProps) {
       <form className="form-stack" onSubmit={formValues(values => save('/preferences', { inApp: values.has('inApp'), email: values.has('email') }, 'PATCH'))}>
         <label className="choice"><input type="checkbox" name="inApp" defaultChecked={data.preferences.inApp} />{t(" යෙදුම තුළ දැනුම්දීම්", " In-app notifications")}</label>
         <label className="choice"><input type="checkbox" name="email" defaultChecked={data.preferences.email} />{t(" ඊමේල් දැනුම්දීම්", " Email notifications")}</label>
+        <p className="meta">{t('ඉදිරිපත් නොකළ පැවරුම් සහ සතිපතා සාරාංශය ගැන දැනුම්දීම් ලැබේ.', 'You are told about assignments that were not handed in, and get a weekly summary.')}</p>
         <Button type="submit" disabled={busy}>{t("කැමැත්ත සුරකින්න", "Save preferences")}</Button>
       </form>}</ActionPanel></>
 }

@@ -113,7 +113,7 @@ class MiniGameTest extends TestCase
 
     public function test_boards_have_distinct_values_and_unique_tiles(): void
     {
-        foreach ([6, 9, 11] as $grade) {
+        foreach ([9, 10] as $grade) {
             $generated = (new EquationMatch)->generate($grade);
             $board = ['tiles' => $generated['config']['tiles'], 'values' => $generated['secret']['values']];
             $this->assertCount(12, $board['tiles']);
@@ -125,7 +125,7 @@ class MiniGameTest extends TestCase
         }
     }
 
-    public function test_number_runner_and_shape_builder_play_end_to_end_for_grade_six(): void
+    public function test_number_runner_and_shape_builder_play_end_to_end_for_grade_nine(): void
     {
         $this->passLevel($this->level1);
         foreach (['number_runner', 'shape_builder'] as $code) {
@@ -165,6 +165,7 @@ class MiniGameTest extends TestCase
     {
         $this->actingAs($this->demo('teacher'));
         $planned = DB::table('game_mini_games')->where('code', 'math_duel')->value('id');
+        DB::table('game_mini_games')->where('code', 'strategy_arena')->update(['min_grade' => 10]);
         $tooOld = DB::table('game_mini_games')->where('code', 'strategy_arena')->value('id');
         $this->putJson("/api/v1/teacher/game/levels/{$this->level2}/mini-game", ['miniGameId' => $planned])->assertUnprocessable();
         $this->putJson("/api/v1/teacher/game/levels/{$this->level2}/mini-game", ['miniGameId' => $tooOld])->assertUnprocessable();

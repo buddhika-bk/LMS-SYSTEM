@@ -5,7 +5,7 @@ namespace App\Domain\Tutor;
 use Illuminate\Support\Facades\DB;
 
 /**
- * Builds the tutor's syllabus knowledge base from the Grade 6–11 textbook text files
+ * Builds the tutor's syllabus knowledge base from the Grade 9–11 textbook text files
  * (textbooks/grade-N/text/en-p*.txt, one page per form feed). Each chapter starts on a page whose first lines
  * are "<number>   <Title>" followed by "By studying this lesson, you will be able to …" (the objectives).
  *
@@ -20,7 +20,13 @@ final class SyllabusImporter
     public function import(string $root, ?array $grades = null): array
     {
         $summary = [];
-        foreach ($grades ?? range(6, 11) as $grade) {
+        foreach ($grades ?? \App\Domain\Grades::ALL as $grade) {
+            // A term module of the new syllabus replaces the grade's textbooks.
+            if (is_file($module = rtrim($root, '/\\')."/grade-$grade/text/module.json")) {
+                $summary[$grade] = $this->importModule($grade, $module);
+
+                continue;
+            }
             $files = collect(glob(rtrim($root, '/\\')."/grade-$grade/text/en-p*.txt") ?: [])
                 ->filter(fn ($file) => preg_match('/en-p\d+\.txt$/', $file))->sort()->values();
             if ($files->isEmpty()) {
@@ -80,6 +86,27 @@ final class SyllabusImporter
         }
 
         return $summary;
+    }
+
+    /** module.json: chapters (number, titleEn, objectives, firstPage, lastPage) and pages (chapter, part, page, text). */
+    private function importModule(int $grade, string $file): array
+    {
+        $data = json_decode((string) file_get_contents($file), true, 512, JSON_THROW_ON_ERROR);
+        $chapters = array_map(fn ($c) => ['grade' => $grade, 'number' => $c['number'], 'title_en' => $c['titleEn'], 'objectives' => $c['objectives'],
+            'part' => 'si-m1', 'first_page' => $c['firstPage'], 'last_page' => $c['lastPage']], $data['chapters']);
+        $pages = array_map(fn ($p) => ['grade' => $grade, 'part' => $p['part'], 'page' => $p['page'], 'chapter_number' => $p['chapter'],
+            'text' => $p['text'], 'search_text' => mb_strtolower($p['text'])], $data['pages']);
+        DB::transaction(function () use ($grade, $chapters, $pages) {
+            DB::table('syllabus_pages')->where('grade', $grade)->delete();
+            DB::table('syllabus_chapters')->where('grade', $grade)->delete();
+            DB::table('syllabus_chapters')->insert($chapters);
+            foreach (array_chunk($pages, 100) as $chunk) {
+                DB::table('syllabus_pages')->insert($chunk);
+            }
+        });
+        $sinhala = count(array_filter($pages, fn ($page) => str_starts_with($page['part'], 'si')));
+
+        return ['chapters' => count($chapters), 'pages' => count($pages) - $sinhala, 'sinhalaPages' => $sinhala];
     }
 
     /**

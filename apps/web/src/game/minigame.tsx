@@ -2,8 +2,9 @@ import { useCallback, useEffect, useMemo, useRef, useState, type ComponentType }
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { api } from '../api'
 import { useLanguage, type Translate } from '../language'
+import { worldName } from './names'
 import { Button, Icon, Notice, PageTitle } from '../ui'
-import { isMatureGrade, type EarnedAchievement, type Rewards } from './api'
+import { type EarnedAchievement, type Rewards } from './api'
 import { RewardSummary } from './rewards'
 import { AudioSystem } from './engine/AudioSystem'
 import { GameEventBus } from './engine/GameEventBus'
@@ -53,7 +54,7 @@ function howToPlay(t: Translate, code: string): string[] {
 
 /** Optional bonus game shell (report §10): instructions, pause, mute, reduced motion, accessible board and Skip Game. */
 export function MiniGamePage() {
-  const { t } = useLanguage()
+  const { t, locale } = useLanguage()
   const { id } = useParams()
   const navigate = useNavigate()
   const [session, setSession] = useState<Session>()
@@ -116,7 +117,7 @@ export function MiniGamePage() {
   </div>
 
   return <div className={`game-page world-g${session.world.grade}`}>
-    <Link className="text-link back-link" to={mapPath}><Icon name="back" size={18} /> {session.world.name}</Link>
+    <Link className="text-link back-link" to={mapPath}><Icon name="back" size={18} /> {worldName(locale, session.world.name)}</Link>
     <PageTitle title={`${t('ප්‍රසාද ක්‍රීඩාව', 'Bonus game')} · ${title}`}
       description={t(`මට්ටම ${session.level.number} · විකල්පයි — ඔබට ඕනෑම වේලාවක මඟ හැරිය හැක.`, `Level ${session.level.number} · Optional — you can skip at any time.`)}>
       <Button variant="outline" disabled={busy} onClick={() => void skip()}>{t('ක්‍රීඩාව මඟ හරින්න', 'Skip game')}</Button>
@@ -135,7 +136,7 @@ export function MiniGamePage() {
           {lesson ? <LessonGamePlay key={session.attemptId} attemptId={session.attemptId} sessionToken={session.sessionToken} config={lesson} audio={audio}
             paused={paused} reducedMotion={reducedMotion} onProgress={setProgress} onComplete={complete} onRestart={() => setRun(run + 1)} />
             : Game ? <Game key={session.attemptId} config={session.config} bus={bus} audio={audio} paused={paused} reducedMotion={reducedMotion} accessible={accessible}
-            mature={isMatureGrade(session.world.grade)} onProgress={setProgress} onComplete={complete} onRestart={() => setRun(run + 1)} />
+            mature={false} onProgress={setProgress} onComplete={complete} onRestart={() => setRun(run + 1)} />
             : <Notice>{t('මෙම ක්‍රීඩාව තවම ලබා ගත නොහැක.', 'This game is not available yet.')}</Notice>}
           {paused && !accessible && <div className="canvas-paused" aria-hidden="true">{t('විරාමයි', 'Paused')}</div>}
         </div>

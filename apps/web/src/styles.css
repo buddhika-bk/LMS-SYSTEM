@@ -224,7 +224,12 @@ input::file-selector-button { padding: 5px 8px; border: 0; background: #e9efff; 
 .entry-heading h2 { font-size: 17px; }
 .child-score { display: flex; align-items: center; gap: 12px; padding: 12px; background: #edf2ff; border-radius: 12px; margin: 11px 0 17px; font-size: 12px; color: #344a85; }
 .child-score > strong { font-size: 30px; color: #2339a2; }
-.parent-topics { display: grid; gap: 13px; }
+.child-work { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 9px; margin: 0 0 17px; }
+.child-work > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; padding: 10px 12px; border: 1px solid var(--edge); border-radius: 12px; }
+.child-work dt { font-size: 12px; }
+.child-work dd { margin: 0; font-size: 20px; font-weight: 700; }
+.child-week > p { margin: 5px 0 10px; }
+.parent-topics { display: grid; gap: 13px; margin-top: 11px; }
 .parent-topics > div > div { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; }
 .public-page { margin: min(12vh, 110px) auto 25px; width: min(95%, 540px); padding: clamp(20px, 4vw, 35px); }
 .public-page p + p, .action-panel p + p { margin-top: 8px; }

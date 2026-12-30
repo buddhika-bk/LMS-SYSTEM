@@ -43,17 +43,18 @@ class SubscriptionTest extends TestCase
         DB::table('users')->where('id', $student->id)->update(['registered_at' => now()->subDays(3)]);
         $response = $this->actingAs($student)->getJson('/api/v1/subscription')->assertOk()
             ->assertJsonPath('trialDays', 14)
-            ->assertJsonPath('plans.0.monthly', 799)->assertJsonPath('plans.1.annual', 9998)
+            ->assertJsonPath('plans.0.monthly', 999)->assertJsonPath('plans.0.annual', 9998)->assertJsonCount(1, 'plans')
             ->assertJsonCount(1, 'students')
-            ->assertJsonPath('students.0.plan', 'junior')       // Grade 6
+            ->assertJsonPath('students.0.plan', 'senior')       // Grade 9
             ->assertJsonPath('students.0.status', 'trial')
             ->assertJsonPath('students.0.daysLeft', 11)
             ->assertJsonPath('students.0.pending', null)
             ->assertJsonPath('bank', null);                       // no BANK_ACCOUNT_NUMBER yet
         $this->assertTrue(Carbon::parse($response->json('students.0.trialEndsAt'))->isSameDay(now()->addDays(11)));
 
-        // A Grade 10 student is on the Senior plan.
-        DB::table('classes')->where('id', DB::table('class_members')->where('user_id', $student->id)->value('class_id'))->update(['grade' => 10]);
+        // Grades 9–11 share one plan; a subscription from the old Junior plan moves to it.
+        DB::table('classes')->where('id', DB::table('class_members')->where('user_id', $student->id)->value('class_id'))->update(['grade' => 11]);
+        DB::table('subscriptions')->where('student_id', $student->id)->update(['plan' => 'junior']);
         $this->getJson('/api/v1/subscription')->assertJsonPath('students.0.plan', 'senior');
 
         // Staff have no subscription of their own; the bank account shows once it is configured.
@@ -72,7 +73,7 @@ class SubscriptionTest extends TestCase
         $this->postJson('/api/v1/subscription/payments', $this->payment([
             'reference' => null, 'file' => UploadedFile::fake()->createWithContent('slip.png',
                 base64_decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jR1cAAAAASUVORK5CYII=')),
-        ]))->assertOk()->assertJsonPath('pending.status', 'pending')->assertJsonPath('pending.amount', 799)
+        ]))->assertOk()->assertJsonPath('pending.status', 'pending')->assertJsonPath('pending.amount', 999)
             ->assertJsonPath('pending.billing', 'monthly');
         $payment = DB::table('subscription_payments')->sole();
         $this->assertSame($parent->id, (int) $payment->submitted_by);
@@ -113,7 +114,7 @@ class SubscriptionTest extends TestCase
         $student = $this->demo('student');
         DB::table('users')->where('id', $student->id)->update(['registered_at' => now()->subDays(40)]);
         $this->actingAs($student)->getJson('/api/v1/subscription')->assertJsonPath('students.0.status', 'expired')->assertJsonPath('students.0.daysLeft', 0);
-        $this->postJson('/api/v1/subscription/payments', $this->payment(['billing' => 'annual']))->assertOk()->assertJsonPath('pending.amount', 7998);
+        $this->postJson('/api/v1/subscription/payments', $this->payment(['billing' => 'annual']))->assertOk()->assertJsonPath('pending.amount', 9998);
         $id = DB::table('subscription_payments')->value('id');
 
         $this->actingAs($this->demo('admin'))->postJson("/api/v1/subscription/payments/$id/approve", ['note' => 'Checked with the bank'])->assertOk();
@@ -204,7 +205,7 @@ class SubscriptionTest extends TestCase
     {
         $this->postJson('/api/v1/auth/register', [
             'signInAs' => 'student', 'locale' => 'en', 'classInterest' => 'group', 'consent' => true,
-            'student' => ['name' => 'Nimal Perera', 'email' => 'nimal@example.com', 'password' => 'maths2026x', 'password_confirmation' => 'maths2026x', 'grade' => 9],
+            'student' => ['name' => 'Nimal Perera', 'email' => 'nimal@example.com', 'password' => 'maths2026x', 'password_confirmation' => 'maths2026x', 'grade' => 11],
             'parent' => ['name' => 'Kamala Perera', 'relationship' => 'mother', 'email' => 'kamala@example.com', 'phone' => '0779011752',
                 'password' => 'parent2026x', 'password_confirmation' => 'parent2026x'],
         ])->assertOk();

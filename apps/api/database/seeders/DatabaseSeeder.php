@@ -33,7 +33,7 @@ class DatabaseSeeder extends Seeder
             ]);
             $teacher = $accounts['teacher']->id;
             $student = $accounts['student']->id;
-            $class = DB::table('classes')->insertGetId(['institution_id' => $institution, 'name' => '6 ශ්‍රේණිය A', 'grade' => 6]);
+            $class = DB::table('classes')->insertGetId(['institution_id' => $institution, 'name' => '9 ශ්‍රේණිය A', 'grade' => 9]);
             DB::table('class_members')->insert([
                 ['class_id' => $class, 'user_id' => $teacher],
                 ['class_id' => $class, 'user_id' => $student],
@@ -79,12 +79,12 @@ class DatabaseSeeder extends Seeder
             foreach ($lessons as $i => [$slug, $title, $subtitle, $description, $reading, $example, $minutes, $question]) {
                 $topic = DB::table('topics')->insertGetId([
                     'institution_id' => $institution, 'slug' => $slug, 'title' => $title, 'subtitle' => $subtitle,
-                    'description' => $description, 'chapter' => $title, 'page' => $i + 1,
+                    'description' => $description, 'chapter' => $title, 'page' => $i + 1, 'grade' => 9,
                     'reading' => $reading, 'example' => $example, 'minutes' => $minutes,
                 ]);
                 $book = DB::table('textbooks')->insertGetId([
                     'institution_id' => $institution, 'uploaded_by' => $teacher, 'approved_by' => $teacher,
-                    'topic_id' => $topic, 'title' => 'MathPath ආදර්ශ පාඩම්', 'edition' => 'Synthetic demo',
+                    'topic_id' => $topic, 'grade' => 9, 'title' => 'MathPath ආදර්ශ පාඩම්', 'edition' => 'Synthetic demo',
                     'checksum' => hash('sha256', $reading), 'rights_confirmed_at' => now(), 'approved_at' => now(),
                     'status' => 'approved', 'model_version' => 'demo-authored-v1', 'created_at' => now(), 'updated_at' => now(),
                 ]);

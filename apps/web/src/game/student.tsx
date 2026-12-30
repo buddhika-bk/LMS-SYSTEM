@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { api } from '../api'
-import { useLanguage, type Translate } from '../language'
+import { named, useLanguage, type Translate } from '../language'
+import { worldName } from './names'
 import { Button, Empty, Icon, Notice, PageTitle, Progress, SectionTitle, type IconName } from '../ui'
-import { isMatureGrade, type Character, type GameDashboard, type LevelBriefing, type LevelState, type MapNode, type WorldMap } from './api'
+import { type Character, type GameDashboard, type LevelBriefing, type LevelState, type MapNode, type WorldMap } from './api'
 import { Avatar } from './Avatar'
 import { levelPoints, mapHeight, MAP_WIDTH, RoadScenery, themeFor } from './RoadMap'
 import { useStartQuiz } from './quiz'
@@ -36,7 +37,7 @@ export function stateLabel(t: Translate, state: LevelState, reason: MapNode['rea
 const stateIcons: Record<LevelState, IconName> = { locked: 'lock', available: 'star', in_progress: 'clock', completed: 'check' }
 
 export function GameHome() {
-  const { t } = useLanguage()
+  const { t, locale } = useLanguage()
   const { data, error } = useLoad<GameDashboard>('/game/dashboard')
   if (error) return <Notice>{error}</Notice>
   if (!data) return <Loading />
@@ -47,15 +48,15 @@ export function GameHome() {
   }
   const { world, profile, levels } = data
   return <div className={`game-page world-g${world.grade}`}>
-    <PageTitle title={t('ක්‍රීඩා ප්‍රකාරය', 'Game Mode')} description={t(`${world.grade} ශ්‍රේණිය · ${world.name}`, `Grade ${world.grade} · ${world.name}`)}>
+    <PageTitle title={t('ක්‍රීඩා ප්‍රකාරය', 'Game Mode')} description={t(`${world.grade} ශ්‍රේණිය · ${worldName('si', world.name)}`, `Grade ${world.grade} · ${world.name}`)}>
       <Link className="button primary" to={`/game/worlds/${world.id}`}><Icon name="map" size={18} />{t(' සිතියම විවෘත කරන්න', ' Open map')}</Link>
     </PageTitle>
     <div className="game-dashboard">
       <div className="game-main">
-      <section className={`panel game-hero ${isMatureGrade(world.grade) ? 'mature' : 'playful'}`}>
-        <span className="hero-tag"><Icon name="game" size={16} /> {world.name}</span>
+      <section className={`panel game-hero playful`}>
+        <span className="hero-tag"><Icon name="game" size={16} /> {worldName(locale, world.name)}</span>
         {levels.current ? <>
-          <h2>{t(`මට්ටම ${levels.current.number}`, `Level ${levels.current.number}`)} · {levels.current.title}</h2>
+          <h2>{t(`මට්ටම ${levels.current.number}`, `Level ${levels.current.number}`)} · {named(locale, levels.current.title, levels.current.titleEn)}</h2>
           <p>{levels.current.state === 'in_progress' ? t('ඔබ නතර කළ තැනින් දිගටම කරගෙන යන්න.', 'Pick up where you left off.') : t('ඊළඟ අභියෝගය සූදානම්.', 'Your next challenge is ready.')}</p>
           <Link className="button gold" to={`/game/levels/${levels.current.id}`}>{t('දිගටම යන්න ', 'Continue adventure ')}<Icon name="right" size={18} /></Link>
         </> : <>
@@ -66,6 +67,7 @@ export function GameHome() {
       <DashboardMap worldId={world.id} />
       </div>
       <aside className="game-aside">
+        <Link className="button outline full" to="/game-report"><Icon name="chart" size={18} /> {t('මගේ ක්‍රීඩා වාර්තාව', 'My game report')}</Link>
         <section className="panel character-card">
           <SectionTitle title={t('මගේ චරිතය', 'My character')} />
           {profile.characterReady ? <>
@@ -80,7 +82,7 @@ export function GameHome() {
         </section>
         <section className="panel">
           <ul className="stat-list">
-            <li><span className="icon-tile small lilac"><Icon name="star" size={18} /></span><span>XP</span><strong>{profile.totalXp}</strong></li>
+            <li><span className="icon-tile small lilac"><Icon name="star" size={18} /></span><span>{t('අත්දැකීම් ලකුණු', 'XP')}</span><strong>{profile.totalXp}</strong></li>
             <li><span className="icon-tile small gold"><Icon name="coins" size={18} /></span><span>{t('කාසි', 'Coins')}</span><strong>{profile.coins}</strong></li>
             <li><span className="icon-tile small mint"><Icon name="check" size={18} /></span><span>{t('සම්පූර්ණ මට්ටම්', 'Levels completed')}</span><strong>{levels.completed}/{levels.total}</strong></li>
           </ul>
@@ -105,7 +107,7 @@ export function levelStars(node: MapNode) {
 }
 
 export function GameWorldMap() {
-  const { t } = useLanguage()
+  const { t, locale } = useLanguage()
   const { id } = useParams()
   const { data, error } = useLoad<WorldMap>(`/game/worlds/${Number(id)}/map`)
   const [character, setCharacter] = useState<Character>()
@@ -118,7 +120,7 @@ export function GameWorldMap() {
 
   return <div className={`game-page world-g${world.grade}`}>
     <Link className="text-link back-link" to="/game"><Icon name="back" size={18} />{t(' ක්‍රීඩා ප්‍රකාරය', ' Game Mode')}</Link>
-    <PageTitle title={world.name} description={t(`${world.grade} ශ්‍රේණිය · මට්ටම් ${nodes.length}`, `Grade ${world.grade} · ${nodes.length} levels`)}>
+    <PageTitle title={worldName(locale, world.name)} description={t(`${world.grade} ශ්‍රේණිය · මට්ටම් ${nodes.length}`, `Grade ${world.grade} · ${nodes.length} levels`)}>
       <div className="segmented" role="group" aria-label={t('දර්ශනය', 'View')}>
         <Button variant={view === 'map' ? 'primary' : 'outline'} aria-pressed={view === 'map'} onClick={() => setView('map')}><Icon name="map" size={17} />{t(' සිතියම', ' Map')}</Button>
         <Button variant={view === 'list' ? 'primary' : 'outline'} aria-pressed={view === 'list'} onClick={() => setView('list')}><Icon name="list" size={17} />{t(' ලැයිස්තුව', ' List')}</Button>
@@ -214,13 +216,13 @@ function MapLegend() {
 }
 
 function LevelSheet({ node, close }: { node?: MapNode; close: () => void }) {
-  const { t } = useLanguage()
+  const { t, locale } = useLanguage()
   if (!node) return <aside className="panel level-sheet empty-sheet"><p>{t('විස්තර බැලීමට මට්ටමක් තෝරන්න.', 'Choose a level to see its details.')}</p></aside>
   const open = node.state !== 'locked'
   return <aside className="panel level-sheet" aria-label={t(`මට්ටම ${node.number}`, `Level ${node.number}`)}>
     <div className="sheet-head"><h2>{t(`මට්ටම ${node.number}`, `Level ${node.number}`)}</h2>
       <Button variant="text" className="icon-button" aria-label={t('වසන්න', 'Close')} onClick={close}><Icon name="close" size={18} /></Button></div>
-    {node.title && <p className="sheet-title">{node.title}</p>}
+    {node.title && <p className="sheet-title">{named(locale, node.title, node.titleEn)}</p>}
     <p className={`state-chip ${node.state}`}><Icon name={stateIcons[node.state]} size={15} /> {stateLabel(t, node.state, node.reason)}</p>
     {node.questionCount && <p className="meta">{t(`ප්‍රශ්න ${node.questionCount}`, `${node.questionCount} questions`)}</p>}
     {node.bestPercentage !== null && <p className="meta">{t(`හොඳම ලකුණ ${Math.round(node.bestPercentage)}%`, `Best score ${Math.round(node.bestPercentage)}%`)}</p>}
@@ -230,11 +232,11 @@ function LevelSheet({ node, close }: { node?: MapNode; close: () => void }) {
 }
 
 function LevelList({ nodes }: { nodes: MapNode[] }) {
-  const { t } = useLanguage()
+  const { t, locale } = useLanguage()
   return <ol className="row-list level-list">{nodes.map(node => {
     const content = <>
       <span className={`legend-node level-node ${node.state}`} aria-hidden="true"><Icon name={stateIcons[node.state]} size={14} /></span>
-      <div className="row-copy"><strong>{t(`මට්ටම ${node.number}`, `Level ${node.number}`)}{node.title ? ` · ${node.title}` : ''}</strong>
+      <div className="row-copy"><strong>{t(`මට්ටම ${node.number}`, `Level ${node.number}`)}{node.title ? ` · ${named(locale, node.title, node.titleEn)}` : ''}</strong>
         <p>{stateLabel(t, node.state, node.reason)}{node.questionCount ? ` · ${t(`ප්‍රශ්න ${node.questionCount}`, `${node.questionCount} questions`)}` : ''}
           {node.bestPercentage !== null ? ` · ${t('හොඳම', 'Best')} ${Math.round(node.bestPercentage)}%` : ''}{node.miniGame ? ` · ${t('ප්‍රසාද ක්‍රීඩාව', 'Bonus game')}` : ''}</p></div>
       {node.state !== 'locked' && <Icon name="right" size={18} />}
@@ -256,14 +258,14 @@ export function GameLevelBriefing() {
   const objectives = locale === 'en' && level.objectivesEn?.length ? level.objectivesEn : level.objectives
   const outOfAttempts = level.maxAttempts !== null && level.attemptsUsed >= level.maxAttempts && level.state !== 'completed'
   return <div className={`game-page world-g${world.grade}`}>
-    <Link className="text-link back-link" to={`/game/worlds/${world.id}`}><Icon name="back" size={18} /> {world.name}</Link>
-    <PageTitle title={`${t(`මට්ටම ${level.number}`, `Level ${level.number}`)} · ${level.title}`} description={level.topicSummary ?? undefined}>
+    <Link className="text-link back-link" to={`/game/worlds/${world.id}`}><Icon name="back" size={18} /> {worldName(locale, world.name)}</Link>
+    <PageTitle title={`${t(`මට්ටම ${level.number}`, `Level ${level.number}`)} · ${named(locale, level.title, level.titleEn)}`}>
       <span className={`state-chip ${level.state}`}><Icon name={stateIcons[level.state]} size={15} /> {stateLabel(t, level.state, level.reason)}</span>
     </PageTitle>
     <div className="reading-layout">
       <section className="panel briefing">
         <h2>{t('මෙම මට්ටමේ අඩංගු දේ', 'What this level covers')}</h2>
-        {level.topics.length ? <ul className="chip-list">{level.topics.map(topic => <li key={topic}>{topic}</li>)}</ul> : null}
+        {level.topics.length ? <ul className="chip-list">{(locale === 'en' ? level.topicsEn : level.topics).map(topic => <li key={topic}>{topic}</li>)}</ul> : null}
         {objectives.length > 0 && <><h3>{t('ඉගෙනුම් අරමුණු', 'Learning objectives')}</h3><ul>{objectives.map(item => <li key={item}>{item}</li>)}</ul></>}
         <Notice tone="info">{t('ප්‍රශ්නාවලිය අනිවාර්යයි. ඊළඟ මට්ටම විවෘත කිරීමට එය සමත් විය යුතුය. ප්‍රසාද ක්‍රීඩාව විකල්පයි.', 'The quiz is required — pass it to unlock the next level. The bonus game is optional.')}
           {' '}{t(`ඔබට මිනිත්තු ${level.timeLimitMinutes ?? 10}ක් ඇත; කාලය අවසන් වූ විට ප්‍රශ්නාවලිය ස්වයංක්‍රීයව භාර දෙනු ලැබේ.`, `You have ${level.timeLimitMinutes ?? 10} minutes; the quiz is submitted automatically when time runs out.`)}</Notice>
@@ -273,7 +275,7 @@ export function GameLevelBriefing() {
           <li><span className="icon-tile small blue"><Icon name="calculator" size={18} /></span><span>{t('ප්‍රශ්න', 'Questions')}</span><strong>{level.questionCount}</strong></li>
           <li><span className="icon-tile small mint"><Icon name="clock" size={18} /></span><span>{t('කාල සීමාව', 'Time limit')}</span><strong>{t(`මිනි. ${level.timeLimitMinutes ?? level.estimatedMinutes}`, `${level.timeLimitMinutes ?? level.estimatedMinutes} min`)}</strong></li>
           <li><span className="icon-tile small gold"><Icon name="award" size={18} /></span><span>{t('සමත් ලකුණ', 'Pass mark')}</span><strong>{level.passPercentage}%</strong></li>
-          <li><span className="icon-tile small lilac"><Icon name="star" size={18} /></span><span>XP</span><strong>{level.xpReward}</strong></li>
+          <li><span className="icon-tile small lilac"><Icon name="star" size={18} /></span><span>{t('අත්දැකීම් ලකුණු', 'XP')}</span><strong>{level.xpReward}</strong></li>
         </ul>
         {level.bestPercentage !== null && <p className="meta">{t(`ඔබේ හොඳම ලකුණ: ${Math.round(level.bestPercentage)}%`, `Your best: ${Math.round(level.bestPercentage)}%`)}</p>}
         {level.maxAttempts !== null && <p className="meta">{t(`උත්සාහ ${level.attemptsUsed}/${level.maxAttempts}`, `Attempts ${level.attemptsUsed}/${level.maxAttempts}`)}</p>}

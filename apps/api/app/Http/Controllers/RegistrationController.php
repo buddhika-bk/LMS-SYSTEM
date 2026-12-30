@@ -22,8 +22,6 @@ use Illuminate\Validation\ValidationException;
  */
 class RegistrationController
 {
-    public const GRADES = [6, 7, 8, 9, 10, 11];
-
     public function register(Request $request): array
     {
         abort_unless(config('learning.registration_enabled'), 403, 'Online registration is closed. Please contact the teacher.');
@@ -48,7 +46,7 @@ class RegistrationController
             'student.name' => 'required|string|min:3|max:120',
             'student.email' => 'required|email:rfc|max:255|unique:users,email|different:parent.email',
             'student.password' => ['required', 'string', 'max:64', 'confirmed', $passwords],
-            'student.grade' => 'required|integer|in:'.implode(',', self::GRADES),
+            'student.grade' => 'required|integer|in:'.implode(',', \App\Domain\Grades::ALL),
             'student.school' => 'nullable|string|max:160',
             'student.phone' => ['nullable', 'string', $lkPhone],
             'parent.name' => 'required|string|min:3|max:120',

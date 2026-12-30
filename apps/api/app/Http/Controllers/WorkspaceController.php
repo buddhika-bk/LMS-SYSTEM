@@ -2,12 +2,13 @@
 
 namespace App\Http\Controllers;
 
+use App\Domain\LessonProgress;
 use App\Domain\Notifications;
 use App\Domain\Progress;
 use App\Domain\Subscriptions;
 use App\Domain\WorkspaceAccess;
+use App\Models\User;
 use Illuminate\Http\Request;
-use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
 
 class WorkspaceController
@@ -28,8 +29,9 @@ class WorkspaceController
             ->join('users', 'users.id', '=', 'attempts.student_id')
             ->orderByDesc('attempts.id')
             ->get(['attempts.*', 'assignments.title', 'assignments.topic_id', 'users.name as student_name']) : collect();
-        $final = $student ? $attempts->whereIn('status', ['completed', 'reviewed']) : collect();
-        $topicProgress = $final->groupBy('topic_id');
+        // The same lesson scores as My progress, the parent page and the class list.
+        $lessons = collect($student ? LessonProgress::forStudent($access) : [])->keyBy('id');
+        $scored = $lessons->whereNotNull('score');
         $assignments = $student || $teacher ? $access->assignments()
             ->join('classes', 'classes.id', '=', 'assignments.class_id')
             ->orderByDesc('assignments.published_at')->orderBy('assignments.id')
@@ -40,20 +42,21 @@ class WorkspaceController
         $preferences = DB::table('notification_preferences')->where('user_id', $user->id)->first();
         $classes = $student || $teacher || $admin ? $access->classes()->orderBy('name')->get() : collect();
         $students = $teacher || $admin ? $access->students()->orderBy('name')->get() : collect();
+        $averages = LessonProgress::averageScores($institution->id, $students->pluck('id'));
         $members = DB::table('class_members')->whereIn('class_id', $classes->pluck('id'))
             ->whereIn('user_id', $student ? [$user->id] : $students->pluck('id'))->get();
 
         $payload = [
             'user' => AuthController::profile($user),
             'institution' => ['id' => $institution->id, 'name' => $institution->name, 'demo' => (bool) $institution->demo],
-            'topics' => $student || $teacher ? $access->topics()->orderBy('id')->get()->map(function ($topic) use ($topicProgress) {
+            'topics' => $student || $teacher ? $access->topics()->orderBy('id')->get()->map(function ($topic) use ($lessons) {
                 return [
                     'id' => $topic->id, 'title' => $topic->title, 'subtitle' => $topic->subtitle, 'grade' => $topic->grade,
                     'titleEn' => $topic->title_en ?? null, 'chapterNumber' => $topic->chapter_number === null ? null : (int) $topic->chapter_number,
                     'description' => $topic->description, 'slug' => $topic->slug, 'chapter' => $topic->chapter,
                     'page' => $topic->page, 'reading' => $topic->reading, 'example' => $topic->example,
                     'minutes' => $topic->minutes,
-                    'mastery' => Progress::summary($topicProgress->get($topic->id, collect()))['mastery'],
+                    'mastery' => $lessons->get($topic->id)['score'] ?? null,
                     'sourceTitle' => DB::table('textbooks')->where('topic_id', $topic->id)->where('status', 'approved')
                         ->orderByDesc('approved_at')->orderByDesc('id')->value('title'),
                 ];
@@ -77,12 +80,10 @@ class WorkspaceController
             'students' => $students->map(fn ($stud) => [
                 'id' => $stud->id, 'name' => $stud->name, 'email' => $stud->email,
                 'classIds' => $members->where('user_id', $stud->id)->pluck('class_id')->values(),
-                'mastery' => Progress::summary(Progress::finalAttempts($stud->id, $institution->id)
-                    ->whereIn('assignments.class_id', $access->classes()->select('classes.id'))
-                    ->get(['attempts.total', 'attempts.score']))['mastery'],
+                'mastery' => $averages[$stud->id] ?? null,
             ]),
-            'children' => $parent ? $access->children()->orderBy('users.name')->get()
-                ->map(fn ($child) => Progress::report($child, $institution->id)) : [],
+            'children' => $parent ? User::whereIn('id', $access->children()->select('users.id'))->orderBy('name')->get()
+                ->map(fn (User $child) => Progress::report($child)) : [],
             'questions' => $teacher ? $access->tenantQuery('questions')->where(fn ($query) => $query->where('author_id', $user->id)->orWhere('status', 'approved'))
                 ->orderByDesc('id')->limit(100)->get()->map(fn ($question) => [
                     'id' => $question->id, 'topicId' => $question->topic_id, 'prompt' => $question->prompt,
@@ -106,8 +107,9 @@ class WorkspaceController
             'notifications' => Notifications::recent($user->id),
             'features' => ['game' => \App\Domain\Game\GameRollout::enabledFor($user->institution_id) && ! $parent],
             'stats' => [
-                ...Progress::summary($final), 'assigned' => $assignments->count(),
-                'streak' => self::streak($final), 'studyMinutes' => null,
+                'mastery' => $scored->isEmpty() ? null : (int) round($scored->avg('score')),
+                'completed' => $lessons->sum('assignments.submitted'), 'assigned' => $lessons->sum('assignments.count'),
+                'streak' => $student ? Progress::streak($user) : 0, 'studyMinutes' => null,
                 'reviewCount' => $attempts->where('status', 'needs_review')->count(),
             ],
             'users' => $admin ? $access->tenantQuery('users')->orderBy('name')
@@ -152,21 +154,5 @@ class WorkspaceController
                 'page' => $page->page, 'text' => $page->text, 'needsReview' => (bool) $page->needs_review,
             ]),
         ];
-    }
-
-    private static function streak(Collection $attempts): int
-    {
-        $dates = $attempts->pluck('submitted_at')->filter()->map(fn ($at) => substr($at, 0, 10))->unique();
-        $day = today();
-        if (! $dates->contains($day->toDateString())) {
-            $day->subDay();
-        }
-        $streak = 0;
-        while ($dates->contains($day->toDateString())) {
-            $streak++;
-            $day->subDay();
-        }
-
-        return $streak;
     }
 }

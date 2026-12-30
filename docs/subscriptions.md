@@ -4,11 +4,10 @@
 
 | Plan | Grades | Monthly | Annual |
 |---|---|---|---|
-| Junior | 6–8 | Rs. 799 | Rs. 7,998 |
 | Senior | 9–11 | Rs. 999 | Rs. 9,998 |
 
 - **Free trial:** every student gets 14 days free from sign-up.
-- **Choosing the plan:** the plan follows the student's grade (the lowest-grade class they are in). A student who moves from Grade 8 to Grade 9 renews on the Senior plan.
+- **One plan:** the system teaches Grades 9–11 only. A subscription left from the old Junior plan (Grades 6–8) keeps its paid time and renews on the Senior plan.
 - **Where prices live:** `apps/api/app/Domain/Subscriptions.php`. The home page pricing section (`apps/web/src/landing.tsx`) shows the same numbers, so change both together.
 
 ## How a family pays

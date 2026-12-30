@@ -17,13 +17,13 @@ use Illuminate\Validation\ValidationException;
  */
 class QuestionAuthoringController
 {
-    /** Grades 6–11, each with the teacher's world for that grade if they can manage it. */
+    /** Grades 9–11, each with the teacher's world for that grade if they can manage it. */
     public function index(Request $request): array
     {
         $game = $this->teacher($request);
         $worlds = $game->worlds()->get(['id', 'grade', 'name', 'status'])->keyBy('grade');
 
-        return ['grades' => collect(range(6, 11))->map(fn ($grade) => [
+        return ['grades' => collect(\App\Domain\Grades::ALL)->map(fn ($grade) => [
             'grade' => $grade,
             'world' => ($world = $worlds->get($grade)) ? ['id' => $world->id, 'name' => $world->name, 'status' => $world->status] : null,
         ])->values()];

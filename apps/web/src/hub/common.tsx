@@ -96,7 +96,7 @@ export function Pill({ tone = 'muted', children }: { tone?: 'muted' | 'blue' | '
 
 export function PdfLink({ href, label }: { href: string; label?: string }) {
   const { t } = useLanguage()
-  return <a href={href} target="_blank" rel="noopener noreferrer" className="text-link pdf-link"><Icon name="file" size={16} /> {label ?? t('PDF බලන්න', 'View PDF')}</a>
+  return <a href={href} target="_blank" rel="noopener noreferrer" className="text-link pdf-link"><Icon name="file" size={16} /> {label ?? t('පීඩීඑෆ් බලන්න', 'View PDF')}</a>
 }
 
 /** Small ring for a percentage (null shows a dash). */

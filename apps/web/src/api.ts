@@ -4,7 +4,7 @@ export type Role = 'student' | 'teacher' | 'parent' | 'admin'
 export type User = { id: number; name: string; email: string; role: Role; locale: Locale; theme: Theme; bio: string; avatarUrl: string | null }
 export type Topic = {
   id: number; title: string; subtitle: string; description: string; slug: string; chapter: string; grade: number
-  page: number; reading: string; example: string; mastery: number; minutes: number; sourceTitle?: string | null
+  page: number; reading: string; example: string; mastery: number | null; minutes: number; sourceTitle?: string | null
   titleEn?: string | null; chapterNumber?: number | null
 }
 export type Assignment = {
@@ -25,8 +25,15 @@ export type LessonQuestion = {
   id: number; topicId: number; prompt: string; type: string; options: string[]
   answer: string; explanation: string; marks: number; status: string
 }
-export type Learner = { id: number; name: string; email: string; classIds: number[]; mastery: number }
-export type Child = { id: number; name: string; grade: number; mastery: number; completed: number; topics: Pick<Topic, 'id' | 'title' | 'mastery'>[] }
+export type Learner = { id: number; name: string; email: string; classIds: number[]; mastery: number | null }
+export type ChildWork = { practice: number; tutes: number; assignments: number; papers: number }
+export type Child = {
+  id: number; name: string; grade: number; mastery: number | null; work: ChildWork
+  topics: { id: number; title: string; titleEn: string | null; chapterNumber: number | null; progress: number | null; mastery: number | null
+    status: 'not_started' | 'in_progress' | 'completed' }[]
+}
+/** The grades this system teaches (the server's copy is App\Domain\Grades). */
+export const GRADES = [9, 10, 11] as const
 export type SchoolClass = { id: number; name: string; grade: number; studentCount: number }
 export type Textbook = {
   id: number; title: string; edition: string; status: string; pageCount: number
@@ -46,7 +53,7 @@ export type Workspace = {
   textbooks: Textbook[]
   audit: { id: number; action: string; resource: string; actor: string; createdAt: string }[]
   preferences: { inApp: boolean; email: boolean }
-  stats: { mastery: number; completed: number; assigned: number; streak: number; studyMinutes: number | null; reviewCount: number }
+  stats: { mastery: number | null; completed: number; assigned: number; streak: number; studyMinutes: number | null; reviewCount: number }
   users: (User & { status: string })[]
   guardianLinks: { guardianId: number; guardianName: string; studentId: number; studentName: string; verifiedAt: string; consentedAt: string }[]
   notifications: { id: number; title: string; message: string; path: string; createdAt: string; readAt: string | null }[]
@@ -56,7 +63,7 @@ export type Workspace = {
 }
 /** A student's subscription at a glance (workspace payload; see subscription-lock.tsx). */
 export type SubscriptionBrief = {
-  studentId: number; name: string; plan: 'junior' | 'senior'; status: 'trial' | 'active' | 'expiring' | 'expired'
+  studentId: number; name: string; plan: 'senior'; status: 'trial' | 'active' | 'expiring' | 'expired'
   expiresAt: string; daysLeft: number; locked: boolean; pending: boolean
 }
 export type TutorResult = {

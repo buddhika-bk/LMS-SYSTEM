@@ -6,6 +6,7 @@ import { demoText } from './demo-language'
 import { Button, dateLabel, Empty, Field, Icon, Notice, PageTitle, Progress, SectionTitle, Status } from './ui'
 import { StudentLessonFiles } from './lesson-files'
 import { StudentTutes } from './tutes'
+import { NextOnlineClasses } from './hub/media'
 import { ContinueLessons } from './hub/student'
 
 const topicIcons = ['calculator', 'cube', 'function', 'chart'] as const
@@ -21,7 +22,7 @@ function TopicCard({ topic, index }: { topic: Topic; index: number }) {
       <Icon name="diagonal" size={18} />
     </div>
     <div><h3>{topic.title}</h3><p>{topic.subtitle || topic.description}</p></div>
-    <div className="topic-progress"><Progress value={topic.mastery} label={t(`${topic.title} ප්‍රගතිය`, `${topic.title} progress`)} /><span>{Math.round(topic.mastery)}%</span></div>
+    <div className="topic-progress"><Progress value={topic.mastery ?? 0} label={t(`${topic.title} ප්‍රගතිය`, `${topic.title} progress`)} /><span>{topic.mastery === null ? '—' : `${topic.mastery}%`}</span></div>
   </Link>
 }
 
@@ -38,6 +39,7 @@ export function StudentHome({ data }: { data: Workspace }) {
     </div>
     <div className="dashboard-grid">
       <div className="dashboard-primary">
+        <NextOnlineClasses />
         <ContinueLessons />
         <section className="dash-section">
           <SectionTitle title={t("මගේ පුහුණුව", "My practice")}><Link className="text-link" to="/practice">{t("සියල්ල බලන්න ", "View all ")}<Icon name="right" size={17} /></Link></SectionTitle>
@@ -47,12 +49,12 @@ export function StudentHome({ data }: { data: Workspace }) {
       <aside className="dashboard-aside" aria-label={t("ප්‍රගතිය සහ උපකාර", "Progress and help")}>
         <section className="panel progress-panel">
           <SectionTitle title={t("මගේ ප්‍රගතිය", "My progress")}><span className="icon-tile small blue"><Icon name="bars" size={19} /></span></SectionTitle>
-          <div className="progress-ring" role="img" aria-label={t(`සාමාන්‍ය ලකුණු ${Math.round(stats.mastery)}%`, `Average score ${Math.round(stats.mastery)}%`)}
-            style={{ background: `conic-gradient(#5276ec ${Math.min(Math.max(stats.mastery, 0), 100)}%, var(--track) 0)` }}>
-            <div><strong>{Math.round(stats.mastery)}<small>%</small></strong><span>{t("සාමාන්‍ය ලකුණු", "Average score")}</span></div>
+          <div className="progress-ring" role="img" aria-label={stats.mastery === null ? t('තවම ලකුණු නැත', 'No score yet') : t(`සාමාන්‍ය ලකුණු ${stats.mastery}%`, `Average score ${stats.mastery}%`)}
+            style={{ background: `conic-gradient(#5276ec ${stats.mastery ?? 0}%, var(--track) 0)` }}>
+            <div><strong>{stats.mastery ?? '—'}{stats.mastery !== null && <small>%</small>}</strong><span>{t("සාමාන්‍ය ලකුණු", "Average score")}</span></div>
           </div>
           <ul className="stat-list">
-            <li><span className="icon-tile small mint"><Icon name="check" size={18} /></span><span>{t("සම්පූර්ණ කළ පුහුණු", "Completed assignments")}</span><strong>{stats.completed}/{stats.assigned}</strong></li>
+            <li><span className="icon-tile small mint"><Icon name="check" size={18} /></span><span>{t("යැවූ පැවරුම්", "Assignments handed in")}</span><strong>{stats.completed}/{stats.assigned}</strong></li>
             <li><span className="icon-tile small gold"><Icon name="fire" size={18} /></span><span>{t("අඛණ්ඩ පුහුණු දින", "Day streak")}</span><strong>{stats.streak}</strong></li>
           </ul>
           <Link className="button outline full" to="/progress">{t("ප්‍රගතිය බලන්න ", "View progress ")}<Icon name="right" size={17} /></Link>
@@ -258,7 +260,7 @@ export function Tutor({ data }: { data: Workspace }) {
     <PageTitle title={t("ගණිත සහායක", "Math tutor")} description={t("ගණිත ප්‍රශ්නය සිංහලෙන් අහන්න. අදාළ පාඩමේ මූලාශ්‍රයත් බලන්න පුළුවන්.", "Ask a math question and see the lesson source.")} />
     <section className="panel tutor">
       <div className="tutor-heading"><span className="icon-tile lilac"><Icon name="spark" size={23} /></span>
-        <div><h2>{t("AI ගණිත සහායක", "AI math tutor")}</h2><p>{t("ගුරුවරයා අනුමත කළ පාඩම් ඇසුරින්", "Based on teacher-approved lessons")}</p></div></div>
+        <div><h2>{t("කෘත්‍රිම බුද්ධි ගණිත සහායක", "AI math tutor")}</h2><p>{t("ගුරුවරයා අනුමත කළ පාඩම් ඇසුරින්", "Based on teacher-approved lessons")}</p></div></div>
       <div className="chat-log" role="log" aria-live="polite" aria-label={t("ගණිත සංවාදය", "Math conversation")}>
         {!entries.length && <div className="chat-empty"><span className="icon-tile blue"><Icon name="spark" size={28} /></span>
           <h3>{t("අද මොන ගණිත ප්‍රශ්නයද?", "What math question do you have?")}</h3><p>{t("පහළින් ප්‍රශ්නයක් ලියන්න, නැත්නම් උදාහරණයක් තෝරන්න.", "Type a question below or choose an example.")}</p>
@@ -292,8 +294,8 @@ export function LearnerProgress({ data }: { data: Workspace }) {
   return <>
     <PageTitle title={t("මගේ ප්‍රගතිය", "My progress")} description={t("ඔයාගේ ලකුණු සහ නැවත පුහුණු වීමට අවශ්‍ය පාඩම් බලන්න.", "See your scores and the lessons you can practice again.")} />
     <div className="metric-grid">
-      <div className="panel metric"><span className="icon-tile blue"><Icon name="bars" /></span><strong>{Math.round(data.stats.mastery)}%</strong><p>{t("සාමාන්‍ය ලකුණු", "Average score")}</p></div>
-      <div className="panel metric"><span className="icon-tile mint"><Icon name="check" /></span><strong>{data.stats.completed}/{data.stats.assigned}</strong><p>{t("අවසන් කළ පුහුණු", "Completed assignments")}</p></div>
+      <div className="panel metric"><span className="icon-tile blue"><Icon name="bars" /></span><strong>{data.stats.mastery === null ? '—' : `${data.stats.mastery}%`}</strong><p>{t("සාමාන්‍ය ලකුණු", "Average score")}</p></div>
+      <div className="panel metric"><span className="icon-tile mint"><Icon name="check" /></span><strong>{data.stats.completed}/{data.stats.assigned}</strong><p>{t("යැවූ පැවරුම්", "Assignments handed in")}</p></div>
       <div className="panel metric"><span className="icon-tile gold"><Icon name="fire" /></span><strong>{data.stats.streak}</strong><p>{t("අඛණ්ඩ පුහුණු දින", "Day streak")}</p></div>
     </div>
     <section className="dash-section"><SectionTitle title={t("මාතෘකා අනුව ප්‍රගතිය", "Progress by topic")} />

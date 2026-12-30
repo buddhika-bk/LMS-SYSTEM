@@ -56,3 +56,32 @@
   .tute-list .item-row { flex-wrap: wrap; }
   .tute-list .tute-progress { flex-basis: 100%; order: 1; }
 }
+
+/* On-screen tute questions */
+.tq-form, .tq-results { display: grid; gap: 16px; }
+.tq-list { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.tq-card { display: flex; gap: 12px; padding: 14px; border: 1px solid var(--edge); border-radius: 12px; }
+.tq-card.right { border-left: 4px solid #1d8a5b; }
+.tq-card.wrong, .tq-card.missing { border-left: 4px solid #c8402f; }
+.tq-number { flex: none; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--soft-blue); color: var(--ink); font-size: 13px; font-weight: 750; }
+.tq-body { flex: 1; min-width: 0; display: grid; gap: 10px; }
+.tq-body p { margin: 0; }
+.tq-prompt { color: var(--ink); font-size: 15px; line-height: 1.6; overflow-wrap: anywhere; }
+.tq-figure { max-width: 100%; height: auto; padding: 8px; border-radius: 8px; background: #fff; justify-self: start; }
+.tq-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px; }
+.tq-options label { display: flex; align-items: center; gap: 9px; min-height: 44px; padding: 8px 12px; border: 1px solid var(--edge); border-radius: 10px; color: var(--ink); cursor: pointer; }
+.tq-options label.selected { border-color: var(--blue); background: var(--soft-blue); }
+.tq-options label:focus-within { outline: 2px solid var(--blue); outline-offset: 2px; }
+.tq-options input { flex: none; width: 18px; height: 18px; margin: 0; accent-color: var(--blue); }
+.tq-input { width: min(100%, 260px); min-height: 44px; font-size: 16px; }
+.tq-missing { color: #c8402f; font-size: 13px; font-weight: 650; }
+.tq-given { display: flex; align-items: center; gap: 7px; color: var(--ink); }
+.tq-given.right svg { color: #1d8a5b; }
+.tq-given.wrong svg { color: #c8402f; }
+.tq-answer { color: var(--ink); }
+.tq-why { color: var(--muted); font-size: 13.5px; line-height: 1.6; }
+.tq-send { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.tq-score { display: flex; align-items: center; gap: 14px; padding: 14px; border-radius: 12px; background: var(--soft-blue); color: var(--ink); }
+.tq-score strong { font-size: 26px; }
+@media (max-width: 520px) { .tq-card { padding: 12px; gap: 9px; } }
+.written-work { margin-top: 22px; }

@@ -97,29 +97,29 @@ class WorldMapTest extends TestCase
         $this->assertSame(0, DB::table('student_game_profiles')->count());
     }
 
-    public function test_admin_configures_all_six_grade_worlds(): void
+    public function test_admin_configures_all_three_grade_worlds(): void
     {
         $admin = $this->demo('admin');
         $this->actingAs($admin);
-        foreach ([7, 8, 9, 10, 11] as $grade) {
+        foreach ([10, 11] as $grade) {
             $this->postJson('/api/v1/admin/game/worlds', ['grade' => $grade])->assertOk()
                 ->assertJsonPath('world.grade', $grade)->assertJsonPath('world.status', 'draft')
                 ->assertJsonCount(100, 'levels')->assertJsonPath('levels.99.questionCount', 10);
         }
-        $this->postJson('/api/v1/admin/game/worlds', ['grade' => 6])->assertUnprocessable();
-        $this->postJson('/api/v1/admin/game/worlds', ['grade' => 12])->assertUnprocessable();
-        $this->getJson('/api/v1/game/worlds')->assertOk()->assertJsonCount(6, 'worlds');
-        $this->assertSame(600, DB::table('game_levels')->count());
+        $this->postJson('/api/v1/admin/game/worlds', ['grade' => 9])->assertUnprocessable();
+        $this->postJson('/api/v1/admin/game/worlds', ['grade' => 8])->assertUnprocessable();
+        $this->getJson('/api/v1/game/worlds')->assertOk()->assertJsonCount(3, 'worlds');
+        $this->assertSame(300, DB::table('game_levels')->count());
 
-        $grade10 = DB::table('game_worlds')->where('grade', 10)->value('id');
-        $this->patchJson("/api/v1/admin/game/worlds/$grade10", ['name' => 'Engineering City', 'curriculumVersion' => '2025', 'status' => 'published'])
-            ->assertOk()->assertJsonPath('world.name', 'Engineering City')->assertJsonPath('world.status', 'published');
-        $this->patchJson("/api/v1/admin/game/worlds/$grade10", ['status' => 'draft'])->assertUnprocessable();
-        $this->patchJson("/api/v1/admin/game/worlds/$grade10", ['status' => 'archived'])->assertOk();
-        $this->assertDatabaseHas('audit_logs', ['action' => 'game.world.archived', 'resource' => "game_world:$grade10"]);
+        $grade11 = DB::table('game_worlds')->where('grade', 11)->value('id');
+        $this->patchJson("/api/v1/admin/game/worlds/$grade11", ['name' => 'Science Region', 'curriculumVersion' => '2025', 'status' => 'published'])
+            ->assertOk()->assertJsonPath('world.name', 'Science Region')->assertJsonPath('world.status', 'published');
+        $this->patchJson("/api/v1/admin/game/worlds/$grade11", ['status' => 'draft'])->assertUnprocessable();
+        $this->patchJson("/api/v1/admin/game/worlds/$grade11", ['status' => 'archived'])->assertOk();
+        $this->assertDatabaseHas('audit_logs', ['action' => 'game.world.archived', 'resource' => "game_world:$grade11"]);
 
-        $this->actingAs($this->demo('teacher'))->postJson('/api/v1/admin/game/worlds', ['grade' => 7])->assertForbidden();
-        $this->patchJson("/api/v1/admin/game/worlds/$grade10", ['name' => 'x'])->assertForbidden();
+        $this->actingAs($this->demo('teacher'))->postJson('/api/v1/admin/game/worlds', ['grade' => 10])->assertForbidden();
+        $this->patchJson("/api/v1/admin/game/worlds/$grade11", ['name' => 'x'])->assertForbidden();
     }
 
     public function test_level_publication_requires_a_sufficient_approved_pool(): void
@@ -149,16 +149,16 @@ class WorldMapTest extends TestCase
         $this->assertDatabaseHas('audit_logs', ['action' => 'game.level.published', 'resource' => "game_level:$level"]);
 
         // Teachers only manage worlds for grades they teach; students cannot manage at all.
-        $grade7 = DB::table('game_worlds')->insertGetId([
+        $grade10 = DB::table('game_worlds')->insertGetId([
             'institution_id' => DB::table('institutions')->where('demo', true)->value('id'),
-            'grade' => 7, 'slug' => 'mountain-expedition', 'name' => 'Mountain Expedition', 'status' => 'draft',
+            'grade' => 10, 'slug' => 'modern-engineering-city', 'name' => 'Modern Engineering City', 'status' => 'draft',
         ]);
-        $grade7Level = DB::table('game_levels')->insertGetId([
-            'institution_id' => DB::table('institutions')->where('demo', true)->value('id'), 'world_id' => $grade7,
+        $grade10Level = DB::table('game_levels')->insertGetId([
+            'institution_id' => DB::table('institutions')->where('demo', true)->value('id'), 'world_id' => $grade10,
             'level_number' => 1, 'title' => 'Level 1', 'question_count' => 10,
         ]);
-        $this->getJson("/api/v1/teacher/game/worlds/$grade7")->assertNotFound();
-        $this->patchJson("/api/v1/teacher/game/levels/$grade7Level", ['title' => 'x'])->assertNotFound();
+        $this->getJson("/api/v1/teacher/game/worlds/$grade10")->assertNotFound();
+        $this->patchJson("/api/v1/teacher/game/levels/$grade10Level", ['title' => 'x'])->assertNotFound();
         $this->actingAs($this->demo('student'))->patchJson("/api/v1/teacher/game/levels/$level", ['title' => 'x'])->assertForbidden();
     }
 

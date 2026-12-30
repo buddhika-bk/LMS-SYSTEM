@@ -20,7 +20,7 @@ class GameController
         }
         $profile = $game->profile($world);
         \App\Domain\Game\QuizService::closeOverdue($profile->id); // quizzes whose 10 minutes ran out
-        $all = DB::table('game_levels')->where('world_id', $world->id)->orderBy('level_number')->get();
+        $all = DB::table('game_levels')->where('world_id', $world->id)->where('status', '!=', 'archived')->orderBy('level_number')->get();
         $states = GameProgress::states($profile, $all);
         $levels = $all->where('status', 'published')->values();
         $current = $levels->first(fn ($level) => in_array($states[$level->id]['state'], [GameProgress::AVAILABLE, GameProgress::IN_PROGRESS], true));
@@ -46,7 +46,7 @@ class GameController
                 'total' => $all->count(),
                 'completed' => $levels->filter(fn ($level) => $states[$level->id]['state'] === GameProgress::COMPLETED)->count(),
                 'current' => $current ? [
-                    'id' => $current->id, 'number' => $current->level_number, 'title' => $current->title,
+                    'id' => $current->id, 'number' => $current->level_number, 'title' => $current->title, 'titleEn' => $current->title_en,
                     'state' => $states[$current->id]['state'],
                 ] : null,
             ],
@@ -77,11 +77,11 @@ class GameController
     {
         $game = GameAccess::for($request->user());
         $world = $game->worlds()->find($worldId) ?? abort(404);
-        $levels = DB::table('game_levels')->where('world_id', $world->id)->orderBy('level_number')->get();
+        $levels = DB::table('game_levels')->where('world_id', $world->id)->where('status', '!=', 'archived')->orderBy('level_number')->get();
 
         if (! $game->isStudent()) {
             return ['world' => self::world($world), 'nodes' => $levels->map(fn ($level) => [
-                'id' => $level->id, 'number' => $level->level_number, 'title' => $level->title,
+                'id' => $level->id, 'number' => $level->level_number, 'title' => $level->title, 'titleEn' => $level->title_en,
                 'state' => $level->status === 'published' ? GameProgress::AVAILABLE : GameProgress::LOCKED,
                 'reason' => $level->status === 'published' ? null : 'not_published',
                 'status' => $level->status, 'questionCount' => $level->question_count,
@@ -99,6 +99,7 @@ class GameController
             return [
                 'id' => $level->id, 'number' => $level->level_number,
                 'title' => $published ? $level->title : null,
+                'titleEn' => $published ? $level->title_en : null,
                 'questionCount' => $published ? $level->question_count : null,
                 ...$states[$level->id],
             ];
@@ -126,14 +127,15 @@ class GameController
             ->join('topics', 'topics.id', '=', 'game_level_questions.topic_id')
             ->where('game_level_questions.level_id', $level->id)->where('game_level_questions.is_active', true)
             ->where('questions.status', 'approved')
-            ->get(['topics.title as topic', 'questions.learning_outcome']);
+            ->get(['topics.title as topic', 'topics.title_en as topic_en', 'questions.learning_outcome']);
 
         return [
             'world' => self::world($world),
             'level' => [
-                'id' => $level->id, 'number' => $level->level_number, 'title' => $level->title,
+                'id' => $level->id, 'number' => $level->level_number, 'title' => $level->title, 'titleEn' => $level->title_en,
                 'topicSummary' => $level->topic_summary,
                 'topics' => $mapped->pluck('topic')->unique()->values(),
+                'topicsEn' => $mapped->map(fn ($row) => $row->topic_en ?? $row->topic)->unique()->values(),
                 // The level's own curriculum outcomes (the part of the lesson it covers), else its questions' outcomes.
                 'objectives' => collect(json_decode($level->learning_outcomes ?? '[]', true) ?: $mapped->pluck('learning_outcome')
                     ->reject(fn ($outcome) => str_contains((string) $outcome, ': practice ('))->all())->filter()->unique()->take(6)->values(),

@@ -28,7 +28,7 @@ class TextbooksController
         $access->requireRole('teacher');
         $data = $request->validate([
             'title' => 'required|string|max:180', 'edition' => 'required|string|max:100',
-            'grade' => 'nullable|integer|between:1,13', 'language' => 'nullable|in:si,en,ta',
+            'grade' => 'nullable|'.\App\Domain\Grades::rule(), 'language' => 'nullable|in:si,en,ta',
             'permission' => 'required|accepted',
             'file' => ['required', File::types(['pdf'])->max(20 * 1024)],
         ]);
@@ -45,7 +45,7 @@ class TextbooksController
                 $id = DB::table('textbooks')->insertGetId([
                     'institution_id' => $access->user->institution_id, 'uploaded_by' => $access->user->id,
                     'title' => $data['title'], 'edition' => $data['edition'], 'checksum' => $checksum,
-                    'object_key' => $key, 'grade' => $data['grade'] ?? 6, 'language' => $data['language'] ?? 'si',
+                    'object_key' => $key, 'grade' => $data['grade'] ?? \App\Domain\Grades::ALL[0], 'language' => $data['language'] ?? 'si',
                     'rights_confirmed_at' => now(), 'status' => 'queued', 'created_at' => now(), 'updated_at' => now(),
                 ]);
                 $access->audit('textbook.uploaded', 'textbook:'.$id);

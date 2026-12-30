@@ -29,10 +29,10 @@ class MathTutorTest extends TestCase
     {
         parent::setUp();
         config(['learning.anthropic_key' => null, 'learning.gemini_key' => null]);
-        // A tiny Grade 6 "textbook": front matter, then two chapters, one page per form feed.
+        // A tiny Grade 9 "textbook": front matter, then two chapters, one page per form feed.
         $this->root = storage_path('framework/testing/tutor-'.uniqid());
-        File::ensureDirectoryExists("$this->root/grade-6/text");
-        file_put_contents("$this->root/grade-6/text/en-p1.txt", implode("\f", [
+        File::ensureDirectoryExists("$this->root/grade-9/text");
+        file_put_contents("$this->root/grade-9/text/en-p1.txt", implode("\f", [
             "Preface\nThis book is for free distribution in all schools of Sri Lanka.",
             "9                                 Fractions\n\nBy studying this lesson, you will be able to,\n\n   identify proper fractions,\n   add and subtract proper fractions.\n\n9.1 Fractions\nA part of a whole is called a fraction. In 3/4 the number 3 is the numerator and 4 is the denominator.\n\n For free distribution 112",
             "To add fractions with different denominators, first write equivalent fractions that have the same denominator. Then add the numerators and keep the denominator.\nExample: 1/2 + 1/4 = 2/4 + 1/4 = 3/4.\n\n 113 For free distribution",
@@ -53,15 +53,15 @@ class MathTutorTest extends TestCase
 
     public function test_importer_builds_chapters_with_objectives_and_pages(): void
     {
-        $summary = (new SyllabusImporter)->import($this->root, [6]);
-        $this->assertSame(['chapters' => 2, 'pages' => 3, 'sinhalaPages' => 0], $summary[6]);
-        $fractions = DB::table('syllabus_chapters')->where('grade', 6)->where('number', 9)->first();
+        $summary = (new SyllabusImporter)->import($this->root, [9]);
+        $this->assertSame(['chapters' => 2, 'pages' => 3, 'sinhalaPages' => 0], $summary[9]);
+        $fractions = DB::table('syllabus_chapters')->where('grade', 9)->where('number', 9)->first();
         $this->assertStringContainsString('add and subtract proper fractions', $fractions->objectives);
         $this->assertSame(112, (int) $fractions->first_page);
         $this->assertSame(113, (int) $fractions->last_page);
-        $this->assertNotNull(DB::table('syllabus_chapters')->where('grade', 6)->where('number', 25)->first(), 'A chapter printed with only its number is still found.');
+        $this->assertNotNull(DB::table('syllabus_chapters')->where('grade', 9)->where('number', 25)->first(), 'A chapter printed with only its number is still found.');
         $this->assertSame(0, DB::table('syllabus_pages')->where('text', 'like', '%Preface%')->count(), 'Front matter is skipped.');
-        $this->assertStringContainsString('Grade 6 mathematics', MathTutor::outline(6));
+        $this->assertStringContainsString('Grade 9 mathematics', MathTutor::outline(9));
     }
 
     public function test_language_detection_and_step_by_step_solver(): void
@@ -83,10 +83,10 @@ class MathTutorTest extends TestCase
 
     public function test_student_asks_in_singlish_and_sinhala_and_conversations_are_saved(): void
     {
-        (new SyllabusImporter)->import($this->root, [6]);
+        (new SyllabusImporter)->import($this->root, [9]);
         $student = $this->demo('student');
         $this->actingAs($student);
-        $this->getJson('/api/v1/tutor/status')->assertOk()->assertJsonPath('aiEnabled', false)->assertJsonPath('provider', null)->assertJsonPath('grades', [6])->assertJsonPath('chapters', 2);
+        $this->getJson('/api/v1/tutor/status')->assertOk()->assertJsonPath('aiEnabled', false)->assertJsonPath('provider', null)->assertJsonPath('grades', [9])->assertJsonPath('chapters', 2);
 
         $first = $this->postJson('/api/v1/tutor/ask', ['message' => 'bhaga ekathu karanne kohomada', 'language' => 'auto'])->assertOk()->json();
         $this->assertSame('singlish', $first['messages'][1]['language']);
@@ -111,7 +111,7 @@ class MathTutorTest extends TestCase
 
     public function test_english_question_finds_the_right_lesson_and_page(): void
     {
-        (new SyllabusImporter)->import($this->root, [6]);
+        (new SyllabusImporter)->import($this->root, [9]);
         $this->actingAs($this->demo('student'));
         $reply = $this->postJson('/api/v1/tutor/ask', ['message' => 'How do I find the area of a rectangle?'])->assertOk()->json('messages.1');
         $this->assertSame('en', $reply['language']);
@@ -122,7 +122,7 @@ class MathTutorTest extends TestCase
 
     public function test_gemini_answers_in_sinhala_and_english_and_falls_back_to_the_next_model(): void
     {
-        (new SyllabusImporter)->import($this->root, [6]);
+        (new SyllabusImporter)->import($this->root, [9]);
         config(['learning.gemini_key' => 'test-key', 'learning.tutor_provider' => 'gemini', 'learning.gemini_models' => 'busy-model,good-model']);
         $answer = json_encode(['answer' => "සෘජුකෝණාස්‍රයේ වර්ගඵලය = දිග × පළල\n--- English ---\nArea = length × breadth", 'sources' => ['S1'], 'followUps' => ['සමචතුරස්‍රයක වර්ගඵලය?'], 'lesson' => 25], JSON_UNESCAPED_UNICODE);
         Http::fake([
@@ -146,12 +146,12 @@ class MathTutorTest extends TestCase
         $this->assertSame('textbook', $fallback['mode']);
     }
 
-    /** A Grade 6 "Fractions" lesson (chapter 9) with one approved bank question and a tute. */
+    /** A Grade 9 "Fractions" lesson (chapter 9) with one approved bank question and a tute. */
     private function fractionsLesson(User $student): int
     {
         $teacher = $this->demo('teacher');
         $topic = DB::table('topics')->insertGetId([
-            'institution_id' => $student->institution_id, 'grade' => 6, 'slug' => 'g6-fractions-test', 'title' => 'භාග', 'title_en' => 'Fractions',
+            'institution_id' => $student->institution_id, 'grade' => 9, 'slug' => 'g6-fractions-test', 'title' => 'භාග', 'title_en' => 'Fractions',
             'description' => '', 'chapter' => 'පාඩම 9', 'chapter_number' => 9, 'reading' => '', 'example' => '', 'approved' => true,
         ]);
         DB::table('questions')->insert([
@@ -162,7 +162,7 @@ class MathTutorTest extends TestCase
         ]);
         DB::table('lesson_worksheets')->insert([
             'institution_id' => $student->institution_id, 'class_id' => null, 'topic_id' => $topic, 'uploaded_by' => $teacher->id, 'title' => 'Fractions tute 1',
-            'kind' => 'tute', 'instructions' => 'Adding fractions with the same denominator', 'object_key' => 'x.pdf', 'grade' => 6, 'created_at' => now(),
+            'kind' => 'tute', 'instructions' => 'Adding fractions with the same denominator', 'object_key' => 'x.pdf', 'grade' => 9, 'created_at' => now(),
         ]);
 
         return $topic;
@@ -170,37 +170,40 @@ class MathTutorTest extends TestCase
 
     public function test_student_chooses_any_grade_and_a_lesson_and_gets_the_question_bank_answer(): void
     {
-        (new SyllabusImporter)->import($this->root, [6]);
+        (new SyllabusImporter)->import($this->root, [9]);
         $student = $this->demo('student');
         $this->fractionsLesson($student);
         $this->actingAs($student);
 
         $status = $this->getJson('/api/v1/tutor/status')->assertOk()->json();
-        $this->assertContains(6, $status['grades']);
-        $this->assertSame('භාග', collect($status['lessons']['6'])->firstWhere('chapter', 9)['titleSi']);
-        $this->assertContains('add and subtract proper fractions', collect($status['lessons']['6'])->firstWhere('chapter', 9)['objectives']);
+        $this->assertContains(9, $status['grades']);
+        $this->assertSame('භාග', collect($status['lessons']['9'])->firstWhere('chapter', 9)['titleSi']);
+        $this->assertContains('add and subtract proper fractions', collect($status['lessons']['9'])->firstWhere('chapter', 9)['objectives']);
 
         // Without AI, the lesson's checked bank answer and its explanation come back, cited as a question-bank source.
-        $reply = $this->postJson('/api/v1/tutor/ask', ['message' => '2/5 + 1/5 ගණනය කරන්න', 'grade' => 6, 'chapter' => 9])->assertOk()->json();
+        $reply = $this->postJson('/api/v1/tutor/ask', ['message' => '2/5 + 1/5 ගණනය කරන්න', 'grade' => 9, 'chapter' => 9])->assertOk()->json();
         $this->assertSame(9, $reply['conversation']['chapter']);
         $answer = $reply['messages'][1];
         $this->assertSame('3/5 (= 0.6)', $answer['finalAnswer'], 'Calculations get the exact working.');
         $this->assertStringContainsString('3/5', $answer['content']);
 
-        $bank = $this->postJson('/api/v1/tutor/ask', ['message' => 'What is the bottom number of a fraction called?', 'grade' => 6, 'chapter' => 9, 'language' => 'en'])->assertOk()->json('messages.1');
+        $bank = $this->postJson('/api/v1/tutor/ask', ['message' => 'What is the bottom number of a fraction called?', 'grade' => 9, 'chapter' => 9, 'language' => 'en'])->assertOk()->json('messages.1');
         $this->assertSame('denominator', $bank['finalAnswer']);
         $this->assertStringContainsString('below the line', $bank['content']);
         $this->assertSame('question', $bank['sources'][0]['kind']);
-        $si = $this->postJson('/api/v1/tutor/ask', ['message' => 'භාගයක පහළ සංඛ්‍යාව හඳුන්වන නම කුමක්ද?', 'grade' => 6, 'chapter' => 9])->assertOk()->json('messages.1');
+        $si = $this->postJson('/api/v1/tutor/ask', ['message' => 'භාගයක පහළ සංඛ්‍යාව හඳුන්වන නම කුමක්ද?', 'grade' => 9, 'chapter' => 9])->assertOk()->json('messages.1');
         $this->assertSame('හරය', $si['finalAnswer']);
 
         // Any grade can be chosen, not only the student's class grade.
         $this->postJson('/api/v1/tutor/ask', ['message' => 'What is a fraction?', 'grade' => 11])->assertOk()->assertJsonPath('conversation.grade', 11);
+        $this->postJson('/api/v1/tutor/ask', ['message' => 'What is a fraction?', 'grade' => 8])->assertUnprocessable();
+        $old = DB::table('tutor_conversations')->insertGetId(['institution_id' => $student->institution_id, 'user_id' => $student->id, 'grade' => 6, 'title' => 'Old', 'created_at' => now(), 'updated_at' => now()]);
+        $this->postJson('/api/v1/tutor/ask', ['message' => 'What is a fraction?', 'grade' => 9, 'conversationId' => $old])->assertOk();
     }
 
     public function test_gemini_gets_the_lesson_material_and_a_wrong_final_answer_is_corrected(): void
     {
-        (new SyllabusImporter)->import($this->root, [6]);
+        (new SyllabusImporter)->import($this->root, [9]);
         $student = $this->demo('student');
         $this->fractionsLesson($student);
         config(['learning.gemini_key' => 'test-key', 'learning.tutor_provider' => 'gemini', 'learning.gemini_models' => 'good-model']);
@@ -209,7 +212,7 @@ class MathTutorTest extends TestCase
         Http::fake(['*' => Http::response(['candidates' => [['content' => ['parts' => [['text' => $answer]]]]]])]);
         $this->actingAs($student);
 
-        $reply = $this->postJson('/api/v1/tutor/ask', ['message' => '3/4 + 1/2 kiyada?', 'grade' => 6, 'chapter' => 9])->assertOk()->json();
+        $reply = $this->postJson('/api/v1/tutor/ask', ['message' => '3/4 + 1/2 kiyada?', 'grade' => 9, 'chapter' => 9])->assertOk()->json();
         $message = $reply['messages'][1];
         $this->assertSame('singlish', $message['language']);
         $this->assertSame('5/4 (= 1.25)', $message['finalAnswer'], 'The exact result replaces a wrong final answer.');
@@ -239,11 +242,11 @@ class MathTutorTest extends TestCase
 
     public function test_an_answer_is_translated_to_sinhala_and_saved(): void
     {
-        (new SyllabusImporter)->import($this->root, [6]);
+        (new SyllabusImporter)->import($this->root, [9]);
         $student = $this->demo('student');
         $this->actingAs($student);
         // Without AI the answer still comes, but translation explains it needs the AI tutor.
-        $reply = $this->postJson('/api/v1/tutor/ask', ['message' => 'How do I find the area of a rectangle?', 'grade' => 6, 'language' => 'en'])->assertOk()->json('messages.1');
+        $reply = $this->postJson('/api/v1/tutor/ask', ['message' => 'How do I find the area of a rectangle?', 'grade' => 9, 'language' => 'en'])->assertOk()->json('messages.1');
         $this->postJson("/api/v1/tutor/messages/{$reply['id']}/translate", ['to' => 'si'])->assertStatus(422);
 
         config(['learning.gemini_key' => 'test-key', 'learning.tutor_provider' => 'gemini', 'learning.gemini_models' => 'good-model']);
@@ -302,19 +305,19 @@ class MathTutorTest extends TestCase
 
     public function test_sinhala_textbook_pages_are_imported_and_used_for_sinhala_questions(): void
     {
-        file_put_contents("$this->root/grade-6/text/si-p1.latin1.txt", mb_convert_encoding(implode("\f", [
+        file_put_contents("$this->root/grade-9/text/si-p1.latin1.txt", mb_convert_encoding(implode("\f", [
             "wOHdmk m%ldYk fomd¾;fïka;=j",
             "112\n9 Nd.\nfuu mdvu wOHhkh lsÍfuka Tng\n² Nd. y÷kd .ekSug\n9'1 Nd.\nNd.hl by< ixLHdj ,jh o my< ixLHdj yrh o fõ'",
         ]), 'ISO-8859-1', 'UTF-8'));
-        $summary = (new SyllabusImporter)->import($this->root, [6]);
-        $this->assertSame(1, $summary[6]['sinhalaPages']);
+        $summary = (new SyllabusImporter)->import($this->root, [9]);
+        $this->assertSame(1, $summary[9]['sinhalaPages']);
         $page = DB::table('syllabus_pages')->where('part', 'si-p1')->sole();
         $this->assertSame(9, (int) $page->chapter_number);
         $this->assertSame(112, (int) $page->page);
         $this->assertStringContainsString('භාගයක ඉහළ සංඛ්‍යාව ලවය ද පහළ සංඛ්‍යාව හරය ද වේ.', $page->text);
 
         $this->actingAs($this->demo('student'));
-        $reply = $this->postJson('/api/v1/tutor/ask', ['message' => 'භාගයක ලවය කියන්නේ මොකක්ද?', 'grade' => 6])->assertOk()->json('messages.1');
+        $reply = $this->postJson('/api/v1/tutor/ask', ['message' => 'භාගයක ලවය කියන්නේ මොකක්ද?', 'grade' => 9])->assertOk()->json('messages.1');
         $this->assertContains('si', collect($reply['sources'])->pluck('medium')->all());
         $this->assertStringContainsString('ලවය', $reply['content']);
     }
@@ -341,7 +344,7 @@ class MathTutorTest extends TestCase
             ['Content-Type' => 'text/event-stream'])]);
         $this->actingAs($this->demo('student'));
 
-        $response = $this->post('/api/v1/tutor/ask/stream', ['message' => 'Who discovered the Pythagoras theorem?', 'grade' => 9, 'language' => 'en'],
+        $response = $this->post('/api/v1/tutor/ask/stream', ['message' => 'Who discovered the Pythagoras theorem?', 'grade' => 11, 'language' => 'en'],
             ['Accept' => 'application/json'])->assertOk();
         $this->assertStringContainsString('text/event-stream', $response->headers->get('Content-Type'));
         $body = $response->streamedContent();
@@ -382,7 +385,7 @@ class MathTutorTest extends TestCase
         Http::fake(['*' => Http::response(['candidates' => [['content' => ['parts' => [['text' => $answer]]]]]])]);
         $this->actingAs($this->demo('student'));
 
-        $message = $this->postJson('/api/v1/tutor/ask', ['message' => '10 + (6 ÷ 2) × 3² - 4 සුළු කරන්න', 'grade' => 9])->assertOk()->json('messages.1');
+        $message = $this->postJson('/api/v1/tutor/ask', ['message' => '10 + (6 ÷ 2) × 3² - 4 සුළු කරන්න', 'grade' => 11])->assertOk()->json('messages.1');
         $this->assertSame('BODMAS පිළිවෙළට සුළු කරමු.', $message['intro']);
         $this->assertSame(['වරහන්', 'දර්ශක', 'ගුණ කිරීම'], array_column($message['steps'], 'title'), 'Numbers, Markdown and empty steps are removed.');
         $this->assertSame('10 + 3 × 9 − 4', $message['steps'][1]['work']);
@@ -401,7 +404,7 @@ class MathTutorTest extends TestCase
     public function test_without_ai_an_exact_result_is_shown_as_steps(): void
     {
         $this->actingAs($this->demo('student'));
-        $message = $this->postJson('/api/v1/tutor/ask', ['message' => '3x + 7 = 22 විසඳන්න', 'grade' => 7])->assertOk()->json('messages.1');
+        $message = $this->postJson('/api/v1/tutor/ask', ['message' => '3x + 7 = 22 විසඳන්න', 'grade' => 10])->assertOk()->json('messages.1');
         $this->assertSame('x = 5', $message['finalAnswer']);
         $this->assertGreaterThanOrEqual(3, count($message['steps']));
         $this->assertContains('3x = 22 − 7 = 15', array_column($message['steps'], 'work'));
@@ -421,7 +424,7 @@ class MathTutorTest extends TestCase
         $student = $this->demo('student');
         $this->actingAs($student);
 
-        $reply = $this->post('/api/v1/tutor/ask', ['message' => '', 'grade' => 8, 'language' => 'en', 'files' => [self::png('homework.png')]],
+        $reply = $this->post('/api/v1/tutor/ask', ['message' => '', 'grade' => 11, 'language' => 'en', 'files' => [self::png('homework.png')]],
             ['Accept' => 'application/json'])->assertOk()->json();
         [$question, $message] = $reply['messages'];
         $this->assertSame('Please solve the problem in the attached file, step by step.', $question['content']);

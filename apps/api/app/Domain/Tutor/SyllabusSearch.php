@@ -27,9 +27,9 @@ final class SyllabusSearch
         $terms = $this->terms($question) ?: $this->terms($question.' '.$context);
         $chapters = array_values(array_unique(array_filter([$chapterHint, ...$this->chapterMatches($grade, $question)])));
         $pages = $this->rank($grade, $terms, $chapters, $limit * 3);
-        if (($pages->first()->score ?? 0) < 6 && $grade > 6) {
+        if (($pages->first()->score ?? 0) < 6 && $grade > min(\App\Domain\Grades::ALL)) {
             // Look back through earlier grades for prerequisite topics.
-            $earlier = collect(range($grade - 1, 6))->flatMap(fn ($g) => $this->rank($g, $terms, $this->chapterMatches($g, $question), 4))
+            $earlier = collect(range($grade - 1, min(\App\Domain\Grades::ALL)))->flatMap(fn ($g) => $this->rank($g, $terms, $this->chapterMatches($g, $question), 4))
                 ->map(function ($page) { $page->score *= 0.8; $page->match *= 0.8; return $page; });
             $pages = $pages->concat($earlier)->sortByDesc('score')->values();
         }

@@ -97,7 +97,7 @@ export function Profile({ data, refresh, preferences }: {
     if (selected && selected.size > 2 * 1024 * 1024) {
       input.value = ''
       setFile(null)
-      setPhotoFeedback({ title: t('2 MB ට අඩු පින්තූරයක් තෝරන්න.', 'Choose an image no larger than 2 MB.'), tone: 'error' })
+      setPhotoFeedback({ title: t('2 මෙගාබයිට් ට අඩු පින්තූරයක් තෝරන්න.', 'Choose an image no larger than 2 MB.'), tone: 'error' })
       return
     }
     setFile(selected)
@@ -143,7 +143,7 @@ export function Profile({ data, refresh, preferences }: {
             void updatePhoto('POST', event.currentTarget)
           }}>
             <div className="profile-photo-header"><ProfileAvatar user={{ name: user.name, avatarUrl: preview ?? user.avatarUrl }} large />
-              <span><strong>{user.name}</strong><small>{t('JPEG හෝ PNG · උපරිම 2 MB', 'JPEG or PNG · 2 MB maximum')}</small></span>
+              <span><strong>{user.name}</strong><small>{t('ඡායාරූප ගොනු · උපරිම 2 මෙගාබයිට්', 'JPEG or PNG · 2 MB maximum')}</small></span>
             </div>
             <Field label={t('පින්තූරයක් තෝරන්න', 'Choose a photo')}>
               <input type="file" accept="image/jpeg,image/png" onChange={event => pickPhoto(event.target)} disabled={savingPhoto} />

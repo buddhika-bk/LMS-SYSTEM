@@ -4,6 +4,7 @@ namespace App\Domain;
 
 use Illuminate\Database\Query\Builder;
 use Illuminate\Support\Carbon;
+use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
 
 /**
@@ -78,7 +79,6 @@ final class LessonProgress
             $items = $target + $exercises + $tasks->count() + $papersDone;
             $doneItems = min($answered, $target) + min($completed, $exercises) + $handedIn->count() + $papersDone;
             $progress = $items ? (int) round(100 * $doneItems / $items) : null;
-            $scores = array_filter([$answered ? 100 * $correct / $answered : null, $assignmentScore, $paperScore], fn ($value) => $value !== null);
             $last = collect([
                 $mine->last()?->created_at,
                 $done->whereIn('worksheet_id', $tutes->pluck('id'))->max('updated_at'),
@@ -101,11 +101,68 @@ final class LessonProgress
                     'pending' => $tasks->count() - $handedIn->count()],
                 'papers' => ['count' => $paperRows->count(), 'scorePercent' => $paperScore],
                 'progress' => $progress,
-                'score' => $scores ? (int) round(array_sum($scores) / count($scores)) : null,
+                'score' => self::lessonScore($answered, $correct, $assignmentScore, $paperScore),
                 'status' => ! $active ? 'not_started' : ($progress !== null && $progress >= 100 ? 'completed' : 'in_progress'),
                 'lastActivity' => $last,
             ];
         })->values()->all();
+    }
+
+    /** Average of the kinds of work that have a score, or null when none has. */
+    private static function lessonScore(int $answered, int $correct, ?float $assignmentScore, ?float $paperScore): ?int
+    {
+        $scores = array_filter([$answered ? 100 * $correct / $answered : null, $assignmentScore, $paperScore], fn ($value) => $value !== null);
+
+        return $scores ? (int) round(array_sum($scores) / count($scores)) : null;
+    }
+
+    /**
+     * Average lesson score of many students at once (same rules as forStudent), for class lists.
+     *
+     * @param  Collection<int, int>  $studentIds
+     * @return array<int, int|null> by student id
+     */
+    public static function averageScores(int $institutionId, Collection $studentIds): array
+    {
+        $gradeOf = DB::table('topics')->where('institution_id', $institutionId)->where('approved', true)->pluck('grade', 'id');
+        $averages = [];
+        foreach ($studentIds->unique()->chunk(200) as $ids) {
+            $grades = DB::table('class_members')->join('classes', 'classes.id', '=', 'class_members.class_id')
+                ->where('classes.institution_id', $institutionId)->whereIn('class_members.user_id', $ids)
+                ->get(['class_members.user_id', 'classes.grade'])->groupBy('user_id')->map->pluck('grade');
+            $firstTries = DB::table('practice_answers')->whereIn('student_id', $ids)
+                ->groupBy('student_id', 'topic_id', 'question_id')->selectRaw('min(id)');
+            $practice = DB::table('practice_answers')->whereIn('id', $firstTries)
+                ->get(['student_id', 'topic_id', 'correct'])->groupBy(['student_id', 'topic_id']);
+            $assignments = DB::table('lesson_assignment_submissions')
+                ->join('lesson_assignments', 'lesson_assignments.id', '=', 'lesson_assignment_submissions.assignment_id')
+                ->where('lesson_assignments.institution_id', $institutionId)->whereIn('lesson_assignment_submissions.student_id', $ids)
+                ->whereNotNull('lesson_assignment_submissions.score')->where('lesson_assignments.total_marks', '>', 0)
+                ->get(['lesson_assignment_submissions.student_id', 'lesson_assignments.topic_id', 'lesson_assignments.grade',
+                    'lesson_assignment_submissions.score', 'lesson_assignments.total_marks'])->groupBy(['student_id', 'topic_id']);
+            $papers = DB::table('attempts')->join('assignments', 'assignments.id', '=', 'attempts.assignment_id')
+                ->where('assignments.institution_id', $institutionId)->whereIn('attempts.student_id', $ids)
+                ->whereIn('attempts.status', ['completed', 'reviewed'])
+                ->get(['attempts.student_id', 'assignments.topic_id', 'attempts.score', 'attempts.total'])->groupBy(['student_id', 'topic_id']);
+
+            foreach ($ids as $id) {
+                $own = $grades->get($id, collect());
+                $scores = collect([$practice, $assignments, $papers])->flatMap(fn ($work) => $work->get($id, collect())->keys())->unique()
+                    ->filter(fn ($topic) => $own->contains($gradeOf->get($topic)))
+                    ->map(function ($topic) use ($id, $own, $practice, $assignments, $papers) {
+                        $tries = $practice->get($id)?->get($topic) ?? collect();
+                        $marked = ($assignments->get($id)?->get($topic) ?? collect())->filter(fn ($item) => $own->contains($item->grade));
+                        $done = $papers->get($id)?->get($topic) ?? collect();
+
+                        return self::lessonScore($tries->count(), $tries->where('correct', true)->count(),
+                            $marked->isEmpty() ? null : round($marked->avg(fn ($item) => 100 * $item->score / $item->total_marks), 1),
+                            $done->isEmpty() ? null : Progress::summary($done)['mastery']);
+                    })->filter(fn ($score) => $score !== null);
+                $averages[$id] = $scores->isEmpty() ? null : (int) round($scores->avg());
+            }
+        }
+
+        return $averages;
     }
 
     /** Summary, weekly activity, best lessons, lessons to improve and recent activity. */

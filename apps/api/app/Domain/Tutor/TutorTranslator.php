@@ -83,7 +83,7 @@ final class TutorTranslator
     private static function instructions(string $target): string
     {
         $common = <<<'TXT'
-You translate replies of a maths tutor for Sri Lankan school students (Grades 6–11).
+You translate replies of a maths tutor for Sri Lankan school students (Grades 9–11).
 - Translate the meaning naturally, as a good teacher would say it in the target language. Do not translate word by word.
 - Keep every number, symbol, expression, unit and step EXACTLY as written (3/4, 2x + 3 = 11, 48 cm², ×, ÷, √, ✔). Never change or recalculate any maths.
 - Keep the same line breaks and numbered steps. Plain text only: no Markdown, LaTeX or HTML.

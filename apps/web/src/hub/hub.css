@@ -224,3 +224,25 @@
 .added-list .hub-pill { justify-self: start; }
 .compact-select { max-width: 200px; }
 .improve-list p, .improve-list a { display: block; }
+
+/* Lesson videos, online classes, student documents and a child's submitted work */
+.video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 20px; }
+.video-grid h3 { margin: 10px 0 4px; }
+.video-frame { aspect-ratio: 16 / 9; overflow: hidden; border-radius: 14px; background: #0b1020; }
+.video-frame > * { display: block; width: 100%; height: 100%; border: 0; }
+.media-row { display: grid; gap: 9px; padding: 15px 17px; border: 1px solid var(--edge); border-radius: 14px; }
+.media-row h3, .media-row p { margin: 0; }
+.media-row.live { border-color: #2f9e6b; }
+.media-row > .video-frame { max-width: 640px; width: 100%; }
+.media-row summary { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; cursor: pointer; }
+.class-folders { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 12px; margin-bottom: 18px; }
+.class-folders button { display: flex; align-items: center; gap: 11px; padding: 13px 15px; border: 1px solid var(--edge); border-radius: 14px; background: var(--paper); color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.class-folders button.active { border-color: #5276ec; box-shadow: inset 0 0 0 1px #5276ec; }
+.class-folders small { display: block; color: var(--muted); }
+.missing-note { display: flex; align-items: center; gap: 8px; font-weight: 600; color: var(--ink-red, #c0392b); }
+[data-theme="dark"] .missing-note { color: #ff9d92; }
+.dash-section + .learning-hero { margin-top: 24px; }
+.metric-grid.four + .hub-card { margin-top: 18px; }
+.hub-stack > *, .media-row, .media-row > *, .class-folders > * { min-width: 0; }
+.media-row { grid-template-columns: minmax(0, 1fr); }
+.hub-filters > * { min-width: 0; max-width: 100%; }

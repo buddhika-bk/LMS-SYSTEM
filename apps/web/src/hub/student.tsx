@@ -1,9 +1,11 @@
 import { useEffect, useMemo, useState, type FormEvent } from 'react'
-import { Link, useNavigate, useParams } from 'react-router-dom'
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { api, type Workspace } from '../api'
-import { useLanguage, type Locale } from '../language'
+import { named, useLanguage, type Locale } from '../language'
+import { tutePdf } from '../tutes'
 import { StudentLessonFiles } from '../lesson-files'
-import { Button, dateLabel, Empty, Field, Icon, Notice, PageTitle, Progress, SectionTitle, Status } from '../ui'
+import { LessonVideos } from './media'
+import { shortDate, Button, dateLabel, Empty, Field, Icon, Notice, PageTitle, Progress, SectionTitle, Status } from '../ui'
 import { Loading, LoadError, PdfLink, Pill, Ring, Tabs, lessonName, useAction, useLoad } from './common'
 import type { HubAssignment, HubSubmission } from './teacher'
 
@@ -34,7 +36,7 @@ function LessonCard({ lesson }: { lesson: Lesson }) {
       <span>{lesson.progress === null ? '—' : `${lesson.progress}%`}</span></div>
     <ul className="lesson-counts" aria-label={t('පාඩමේ අන්තර්ගතය', 'Lesson content')}>
       <li title={t('පුහුණු ප්‍රශ්න', 'Practice questions')}><Icon name="calculator" size={15} /> {lesson.practice.questions}</li>
-      <li title={t('ටියුට් / PDF', 'Tutes / PDFs')}><Icon name="file" size={15} /> {lesson.tutes.files}</li>
+      <li title={t('ටියුට් / පීඩීඑෆ්', 'Tutes / PDFs')}><Icon name="file" size={15} /> {lesson.tutes.files}</li>
       <li title={t('පැවරුම්', 'Assignments')}><Icon name="check" size={15} /> {lesson.assignments.count}</li>
     </ul>
   </Link>
@@ -121,7 +123,8 @@ export function LessonHub({ data }: { data: Workspace }) {
   const { id } = useParams()
   const detail = useLoad<{ lesson: Lesson; assignments: HubAssignment[] }>(`/student/lessons/${Number(id)}`)
   const topic = data.topics.find(item => item.id === Number(id))
-  const [tab, setTab] = useState<'practice' | 'tutes' | 'assignments' | 'read'>('practice')
+  const [params] = useSearchParams()
+  const [tab, setTab] = useState<'practice' | 'tutes' | 'videos' | 'assignments' | 'read'>(params.get('tab') === 'videos' ? 'videos' : 'practice')
   if (detail.error) return <><Link className="text-link back-link" to="/topics"><Icon name="back" size={18} /> {t('ගණිත පාඩම්', 'Math lessons')}</Link><LoadError error={detail.error} retry={detail.reload} /></>
   if (!detail.data) return <Loading />
   const { lesson, assignments } = detail.data
@@ -130,7 +133,7 @@ export function LessonHub({ data }: { data: Workspace }) {
     <Link className="text-link back-link" to="/topics"><Icon name="back" size={18} /> {t('ගණිත පාඩම්', 'Math lessons')}</Link>
     <header className="lesson-header panel">
       <span className="chapter-badge large">{lesson.chapterNumber ?? '•'}</span>
-      <div><p className="meta">{t(`${lesson.grade} ශ්‍රේණිය`, `Grade ${lesson.grade}`)} · {lesson.chapter}</p><h1>{lessonName(lesson, locale, false)}</h1><StatusPill status={lesson.status} /></div>
+      <div><p className="meta">{t(`${lesson.grade} ශ්‍රේණිය`, `Grade ${lesson.grade}`)} · {lesson.chapterNumber ? t(`පාඩම ${lesson.chapterNumber}`, `Lesson ${lesson.chapterNumber}`) : lesson.chapter}</p><h1>{lessonName(lesson, locale, false)}</h1><StatusPill status={lesson.status} /></div>
       <div className="lesson-header-stats">
         <Ring value={lesson.progress} size={78} label={t('ප්‍රගතිය', 'Progress')} /><small>{t('ප්‍රගතිය', 'Progress')}</small>
       </div>
@@ -145,7 +148,8 @@ export function LessonHub({ data }: { data: Workspace }) {
     </div>
     <Tabs label={t('පාඩමේ කොටස්', 'Lesson sections')} value={tab} onChange={setTab} options={[
       ['practice', t('ප්‍රශ්නාවලිය / පුහුණුව', 'Quiz & practice'), lesson.practice.questions + papers.length],
-      ['tutes', t('ටියුට් සහ PDF', 'Tutes & PDFs'), lesson.tutes.files],
+      ['tutes', t('ටියුට් සහ පීඩීඑෆ්', 'Tutes & PDFs'), lesson.tutes.files],
+      ['videos', t('වීඩියෝ', 'Videos')],
       ['assignments', t('පැවරුම්', 'Assignments'), assignments.length],
       ...(lesson.hasReading ? [['read', t('පාඩම කියවන්න', 'Read the lesson')] as ['read', string]] : [])]} />
     {tab === 'practice' && <section className="panel hub-card">
@@ -161,6 +165,7 @@ export function LessonHub({ data }: { data: Workspace }) {
           <div className="row-copy"><strong>{paper.title}</strong><p>{paper.questionCount}{t(' ප්‍රශ්න', ' questions')}</p></div><Icon name="right" size={18} /></Link>)}</div></>}
     </section>}
     {tab === 'tutes' && <StudentLessonFiles topicId={lesson.id} />}
+    {tab === 'videos' && <LessonVideos topicId={lesson.id} />}
     {tab === 'assignments' && <section className="panel hub-card">
       {assignments.length ? <div className="hub-stack">{assignments.map(item => <AssignmentPanel key={item.id} assignment={item} saved={detail.reload} />)}</div>
         : <Empty icon="check" title={t('මෙම පාඩමට පැවරුම් නැත', 'No assignments for this lesson')} />}
@@ -192,7 +197,7 @@ export function AssignmentPanel({ assignment, saved, showLesson = false }: { ass
         : assignment.overdue ? <Pill tone="red">{t('කල් ඉකුත්', 'Past due')}</Pill> : <Pill tone="gold">{t('කළ යුතුයි', 'To do')}</Pill>}</div>
     <p className="meta"><Icon name="calendar" size={15} /> {t('අවසන් දිනය ', 'Due ')}{dateLabel(assignment.dueDate, locale)}{assignment.totalMarks ? t(` · ලකුණු ${assignment.totalMarks}`, ` · ${assignment.totalMarks} marks`) : ''}</p>
     {assignment.details && <p className="preserve">{assignment.details}</p>}
-    {assignment.guideUrl && <PdfLink href={assignment.guideUrl} label={t('උපදෙස් PDF එක බලන්න', 'Open the guide PDF')} />}
+    {assignment.guideUrl && <PdfLink href={assignment.guideUrl} label={t('උපදෙස් පීඩීඑෆ් එක බලන්න', 'Open the guide PDF')} />}
     {submission?.status === 'reviewed' && <div className="teacher-review">
       <strong>{t('ගුරුවරයාගේ ප්‍රතිචාරය', 'Teacher feedback')}{submission.score !== null ? ` · ${submission.score}${assignment.totalMarks ? ` / ${assignment.totalMarks}` : ''}` : ''}</strong>
       <p className="preserve">{submission.feedback}</p></div>}
@@ -201,7 +206,7 @@ export function AssignmentPanel({ assignment, saved, showLesson = false }: { ass
     {submission?.status === 'submitted' && !editing && <Button variant="outline" onClick={() => setEditing(true)}>{t('වැඩ යාවත්කාලීන කරන්න', 'Update my work')}</Button>}
     {editing && submission?.status !== 'reviewed' && <form className="hub-form submit-work" onSubmit={submit}>
       <Field label={t('ගුරුවරයාට සටහනක් (අත්‍යවශ්‍ය නොවේ)', 'A note for your teacher (optional)')}><textarea name="note" rows={2} maxLength={3000} defaultValue={submission?.note ?? ''} /></Field>
-      <Field label={t('ඔබේ වැඩ: PDF හෝ ඡායාරූපය', 'Your work: PDF or photo')}><input className="file-drop" name="file" type="file" accept="application/pdf,image/jpeg,image/png" /></Field>
+      <Field label={t('ඔබේ වැඩ: පීඩීඑෆ් හෝ ඡායාරූපය', 'Your work: PDF or photo')}><input className="file-drop" name="file" type="file" accept="application/pdf,image/jpeg,image/png" /></Field>
       {action.feedback}
       <div className="form-actions"><Button type="submit" disabled={action.busy}><Icon name="right" size={18} /> {t('ගුරුවරයාට යවන්න', 'Send to teacher')}</Button>
         {submission && <Button variant="outline" onClick={() => setEditing(false)}>{t('අවලංගු කරන්න', 'Cancel')}</Button>}</div>
@@ -219,7 +224,7 @@ export function PracticeHub({ data }: { data: Workspace }) {
   const withQuestions = (lessons.data?.lessons ?? []).filter(lesson => lesson.practice.questions > 0
     && `${lesson.title} ${lesson.titleEn ?? ''}`.toLowerCase().includes(search.trim().toLowerCase()))
   return <>
-    <PageTitle title={t('ගණිත පුහුණුව', 'Math practice')} description={t('පාඩමෙන් පාඩම ගුරුවරයා එක් කළ MCQ සහ කෙටි ප්‍රශ්න එකින් එක විසඳන්න.', 'Solve your teacher’s MCQs and short questions one by one, lesson by lesson.')} />
+    <PageTitle title={t('ගණිත පුහුණුව', 'Math practice')} description={t('පාඩමෙන් පාඩම ගුරුවරයා එක් කළ බහුවරණ සහ කෙටි ප්‍රශ්න එකින් එක විසඳන්න.', 'Solve your teacher’s MCQs and short questions one by one, lesson by lesson.')} />
     <label className="search-field"><Icon name="search" size={19} /><input type="search" value={search} onChange={event => setSearch(event.target.value)}
       placeholder={t('පාඩමක් සොයන්න', 'Search lessons')} aria-label={t('පාඩමක් සොයන්න', 'Search lessons')} /></label>
     {lessons.error && <LoadError error={lessons.error} retry={lessons.reload} />}
@@ -277,7 +282,7 @@ export function PracticeRunner() {
   const right = results.filter(Boolean).length
   return <>
     <Link className="text-link back-link" to="/practice"><Icon name="back" size={18} /> {t('ගණිත පුහුණුව', 'Math practice')}</Link>
-    <PageTitle title={lessonName({ title: set.data.topic.title, titleEn: set.data.topic.titleEn }, locale, false)} description={set.data.topic.chapter}>
+    <PageTitle title={lessonName({ title: set.data.topic.title, titleEn: set.data.topic.titleEn }, locale, false)}>
       {set.data.questions.some(item => item.attempted) && <label className="choice"><input type="checkbox" checked={onlyNew} onChange={event => setOnlyNew(event.target.checked)} /> {t('නොකළ ප්‍රශ්න පමණක්', 'Only questions I haven’t done')}</label>}
     </PageTitle>
     {!queue.length ? <Empty icon="calculator" title={t('ප්‍රශ්න නැත', 'No questions')} /> : finished ? <section className="panel practice-done">
@@ -289,7 +294,7 @@ export function PracticeRunner() {
       <div className="practice-progress"><span>{t(`ප්‍රශ්නය ${index + 1} / ${queue.length}`, `Question ${index + 1} of ${queue.length}`)}</span>
         <ol className="lesson-pips">{queue.slice(0, 30).map((item, i) => <li key={item.id} className={i < results.length ? (results[i] ? 'ok' : 'miss') : i === index ? 'now' : ''} />)}</ol>
         <span>{t(`නිවැරදි ${right}`, `${right} right`)}</span></div>
-      <div className="practice-tags"><Pill tone={question.type === 'choice' ? 'blue' : 'lilac'}>{question.type === 'choice' ? 'MCQ' : t('කෙටි ප්‍රශ්නය', 'Short question')}</Pill>
+      <div className="practice-tags"><Pill tone={question.type === 'choice' ? 'blue' : 'lilac'}>{question.type === 'choice' ? t('බහුවරණ', 'MCQ') : t('කෙටි ප්‍රශ්නය', 'Short question')}</Pill>
         {question.source === 'teacher' ? <Pill tone="green">{t('ගුරුවරයාගේ', 'From your teacher')}</Pill> : <Pill>{t('පෙළපොත', 'Textbook')}</Pill>}
         <Pill>{t(`ලකුණු ${question.marks}`, `${question.marks} mark(s)`)}</Pill></div>
       <h2 className="practice-prompt">{text(question.prompt, question.promptEn)}</h2>
@@ -317,7 +322,7 @@ export function PracticeRunner() {
 
 /* ====================================================================== my tutes */
 
-type Material = { id: number; title: string; kind: 'tute' | 'quiz' | 'worksheet'; instructions: string | null; exerciseCount: number | null; completedExercises: number; topicId: number; createdAt: string; fileUrl: string }
+type Material = { id: number; title: string; titleEn?: string | null; kind: 'tute' | 'quiz' | 'worksheet'; instructions: string | null; instructionsEn?: string | null; exerciseCount: number | null; completedExercises: number; topicId: number; createdAt: string; fileUrl: string }
 
 export function MyTutesHub({ data }: { data: Workspace }) {
   const { t, locale } = useLanguage()
@@ -337,9 +342,9 @@ export function MyTutesHub({ data }: { data: Workspace }) {
   if (materials.error) return <LoadError error={materials.error} retry={materials.reload} />
   const todo = (materials.data?.assignments ?? []).filter(task => !task.submission).length
   return <>
-    <PageTitle title={t('මගේ ටියුට්', 'My tutes')} description={t('පාඩමෙන් පාඩම ටියුට් PDF සහ පැවරුම්.', 'Tute PDFs and assignments, lesson by lesson.')} />
+    <PageTitle title={t('මගේ ටියුට්', 'My tutes')} description={t('පාඩමෙන් පාඩම ටියුට් පීඩීඑෆ් සහ පැවරුම්.', 'Tute PDFs and assignments, lesson by lesson.')} />
     <Tabs label={t('පෙරහන', 'Filter')} value={filter} onChange={setFilter} options={[
-      ['all', t('සියල්ල', 'All')], ['tutes', t('ටියුට් / PDF', 'Tutes & PDFs'), materials.data?.worksheets.length],
+      ['all', t('සියල්ල', 'All')], ['tutes', t('ටියුට් / පීඩීඑෆ්', 'Tutes & PDFs'), materials.data?.worksheets.length],
       ['assignments', t('පැවරුම්', 'Assignments'), materials.data?.assignments.length], ['todo', t('කළ යුතු', 'To do'), todo]]} />
     {!materials.data ? <Loading /> : lessons.length ? <div className="lesson-accordion">{lessons.map(({ topic, sheets, tasks }) => {
       const open = openLesson === topic.id || lessons.length === 1
@@ -347,18 +352,18 @@ export function MyTutesHub({ data }: { data: Workspace }) {
         <button type="button" className="accordion-head" aria-expanded={open} onClick={() => setOpenLesson(open ? undefined : topic.id)}>
           <span className="chapter-badge small">{topic.chapterNumber ?? '•'}</span>
           <strong>{lessonName(topic, locale, false)}</strong>
-          <span className="accordion-counts">{sheets.length > 0 && filter !== 'assignments' && <Pill tone="blue">{t(`PDF ${sheets.length}`, `${sheets.length} PDF`)}</Pill>}
+          <span className="accordion-counts">{sheets.length > 0 && filter !== 'assignments' && <Pill tone="blue">{t(`ගොනු ${sheets.length}`, `${sheets.length} PDF`)}</Pill>}
             {tasks.length > 0 && filter !== 'tutes' && <Pill tone={tasks.some(task => !task.submission) ? 'gold' : 'green'}>{t(`පැවරුම් ${tasks.length}`, `${tasks.length} assignment(s)`)}</Pill>}</span>
           <Icon name="right" size={18} />
         </button>
         {open && <div className="accordion-body">
           {filter !== 'assignments' && sheets.map(sheet => <article className="material-row" key={sheet.id}>
             <span className="icon-tile blue"><Icon name="file" size={20} /></span>
-            <div className="row-copy"><strong>{sheet.title}</strong> <Pill tone="lilac">{kindLabel[sheet.kind]}</Pill>
-              {sheet.instructions && <p className="preserve">{sheet.instructions}</p>}
+            <div className="row-copy"><strong>{named(locale, sheet.title, sheet.titleEn)}</strong> <Pill tone="lilac">{kindLabel[sheet.kind]}</Pill>
+              {sheet.instructions && <p className="preserve">{named(locale, sheet.instructions, sheet.instructionsEn)}</p>}
               {sheet.kind === 'tute' && sheet.exerciseCount ? <div className="tute-mini"><Progress value={100 * sheet.completedExercises / sheet.exerciseCount} label={t('ටියුට් ප්‍රගතිය', 'Tute progress')} />
                 <span>{sheet.completedExercises}/{sheet.exerciseCount}</span></div> : null}</div>
-            <div className="row-actions"><PdfLink href={sheet.fileUrl} />
+            <div className="row-actions"><PdfLink href={tutePdf(locale, sheet.fileUrl)} />
               {sheet.kind === 'tute' && <Link className="button outline" to={`/tutes/${sheet.id}`}>{t('අභ්‍යාස කරන්න', 'Do exercises')}</Link>}</div>
           </article>)}
           {filter !== 'tutes' && tasks.map(task => <AssignmentPanel key={task.id} assignment={task} saved={materials.reload} />)}
@@ -441,7 +446,7 @@ export function ProgressHub() {
 const SERIES = [['practice', '--series-1'], ['tute', '--series-2'], ['assignment', '--series-3']] as const
 
 function weekLabel(date: string, locale: Locale) {
-  return new Intl.DateTimeFormat(locale === 'en' ? 'en-LK' : 'si-LK', { day: 'numeric', month: 'short' }).format(new Date(`${date}T00:00:00`))
+  return shortDate(date, locale)
 }
 
 /** Stacked weekly bars: practice answers, tute exercises, assignment submissions. Legend + per-bar tooltips. */

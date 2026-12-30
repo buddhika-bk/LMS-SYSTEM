@@ -42,6 +42,16 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   </LanguageContext.Provider>
 }
 
+/** The name in the chosen language; a text that exists in one language only is shown as it is. */
+export function named(locale: Locale, sinhala: string, english: string | null | undefined) {
+  return locale === 'en' ? english || sinhala : sinhala
+}
+
+/** Class names such as "9 ශ්‍රේණිය A" become "Grade 9 A" in English, and the other way round in Sinhala. */
+export function classLabel(locale: Locale, name: string) {
+  return locale === 'en' ? name.replace(/(\d+)\s*(?:වන\s*)?ශ්\u200D?රේණිය/u, 'Grade $1') : name.replace(/grade\s*(\d+)/iu, '$1 ශ්‍රේණිය')
+}
+
 export function useLanguage() {
   const context = useContext(LanguageContext)
   if (!context) throw new Error('LanguageProvider is required')

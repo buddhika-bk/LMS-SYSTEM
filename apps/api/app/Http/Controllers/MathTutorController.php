@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Domain\Grades;
 use App\Domain\Tutor\MathTutor;
 use App\Domain\Tutor\TutorKnowledge;
 use App\Domain\Tutor\TutorLanguage;
@@ -14,7 +15,7 @@ use Illuminate\Support\Facades\Storage;
 use Symfony\Component\HttpFoundation\StreamedResponse;
 
 /**
- * Math tutor chat. The student picks any grade (6–11) and, optionally, a lesson; the tutor then answers from that
+ * Math tutor chat. The student picks any grade (9–11) and, optionally, a lesson; the tutor then answers from that
  * lesson's textbook pages, question bank, tutes and assignments, in Sinhala, English or Singlish, and keeps a
  * history of conversations.
  */
@@ -25,7 +26,7 @@ class MathTutorController
         $access = $this->access($request);
         $available = DB::table('syllabus_chapters')->distinct()->pluck('grade')
             ->merge(DB::table('topics')->whereNotNull('chapter_number')->distinct()->pluck('grade'))
-            ->map(fn ($g) => (int) $g)->filter(fn ($g) => $g >= 6 && $g <= 11)->unique()->sort()->values()->all();
+            ->map(fn ($g) => (int) $g)->filter(fn ($g) => in_array($g, Grades::ALL, true))->unique()->sort()->values()->all();
         $mine = $this->grades($access);
 
         return [
@@ -33,10 +34,10 @@ class MathTutorController
             'provider' => MathTutor::provider(),
             'grades' => $available,
             'myGrades' => $mine,
-            'defaultGrade' => $mine[0] ?? ($available[0] ?? 6),
+            'defaultGrade' => $mine[0] ?? ($available[0] ?? Grades::ALL[0]),
             'lessons' => (object) collect($available)->mapWithKeys(fn ($g) => [$g => TutorKnowledge::lessons($g)])->all(),
-            'chapters' => DB::table('syllabus_chapters')->count(),
-            'pages' => DB::table('syllabus_pages')->count(),
+            'chapters' => DB::table('syllabus_chapters')->whereIn('grade', Grades::ALL)->count(),
+            'pages' => DB::table('syllabus_pages')->whereIn('grade', Grades::ALL)->count(),
             'questions' => DB::table('questions')->where('institution_id', $access->user->institution_id)->where('status', 'approved')->count(),
         ];
     }
@@ -140,13 +141,16 @@ class MathTutorController
             'topicId' => 'nullable|integer|min:1',
             'chapter' => 'nullable|integer|between:1,60',
             'language' => 'nullable|in:auto,si,en,singlish,both',
-            'grade' => 'nullable|integer|between:6,11',
+            'grade' => 'nullable|'.Grades::rule(),
             // Photos or PDFs of the problem (sent as multipart form data).
             'files' => 'nullable|array|max:'.self::MAX_FILES,
             'files.*' => 'file|max:8192|mimetypes:image/jpeg,image/png,image/webp,image/heic,image/heif,application/pdf',
         ]);
         $conversation = ($data['conversationId'] ?? null) ? $this->owned($access, $data['conversationId']) : null;
-        $grade = $conversation ? (int) $conversation->grade : (int) ($data['grade'] ?? ($this->grades($access)[0] ?? 6));
+        $grade = $conversation ? (int) $conversation->grade : (int) ($data['grade'] ?? 0);
+        if (! in_array($grade, Grades::ALL, true)) { // no grade given, or a conversation about a grade no longer taught
+            $grade = $this->grades($access)[0] ?? Grades::ALL[0];
+        }
         // A lesson page links here with ?topic=…; the tutor works with that lesson's grade and chapter number.
         $topic = ($data['topicId'] ?? null)
             ? (DB::table('topics')->where('institution_id', $access->user->institution_id)->find($data['topicId']) ?? abort(404)) : null;
@@ -274,11 +278,11 @@ class MathTutorController
         return DB::table('tutor_conversations')->where('user_id', $access->user->id)->find($id) ?? abort(404);
     }
 
-    /** The grades of the user's classes: the tutor opens on the first, but any grade 6–11 can be chosen. */
+    /** The grades of the user's classes: the tutor opens on the first, but any grade 9–11 can be chosen. */
     private function grades(WorkspaceAccess $access): array
     {
         return $access->classes()->pluck('classes.grade')->map(fn ($grade) => (int) $grade)
-            ->filter(fn ($grade) => $grade >= 6 && $grade <= 11)->unique()->sort()->values()->all();
+            ->filter(fn ($grade) => in_array($grade, Grades::ALL, true))->unique()->sort()->values()->all();
     }
 
     private function access(Request $request): WorkspaceAccess
