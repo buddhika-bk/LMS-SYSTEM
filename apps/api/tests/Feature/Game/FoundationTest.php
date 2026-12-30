@@ -31,20 +31,21 @@ class FoundationTest extends TestCase
         $this->getJson('/api/v1/game/dashboard')->assertUnauthorized();
     }
 
-    public function test_seed_creates_grade_six_world_with_twenty_configurable_levels_and_catalogue(): void
+    public function test_seed_creates_grade_nine_world_with_a_hundred_configurable_levels_and_catalogue(): void
     {
         $world = DB::table('game_worlds')->sole();
-        $this->assertSame(6, (int) $world->grade);
-        $this->assertSame('Wonderwood Discovery Island', $world->name);
+        $this->assertSame(9, (int) $world->grade);
+        $this->assertSame('Desert Research Route', $world->name);
         $counts = DB::table('game_levels')->where('world_id', $world->id)->orderBy('level_number')->pluck('question_count')->all();
-        $this->assertSame([10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25, 27, 29, 31, 33, 35], array_map('intval', $counts));
-        $this->assertSame(20, DB::table('game_levels')->where('status', 'draft')->count());
-        $this->assertSame(10, DB::table('game_mini_games')->count());
+        $this->assertSame(array_fill(0, 100, 10), array_map('intval', $counts), '100 levels of 10 questions');
+        $this->assertSame(100, DB::table('game_levels')->where('status', 'draft')->count());
+        $this->assertSame([52, 250], array_map('intval', DB::table('game_levels')->whereIn('level_number', [1, 100])->orderBy('level_number')->pluck('xp_reward')->all()));
+        $this->assertSame(11, DB::table('game_mini_games')->count(), 'Ten original games plus the lesson game.');
         $this->assertTrue(DB::table('game_avatar_items')->where('is_starter', true)->whereIn('item_code', ['base_male', 'base_female'])->count() === 2);
 
         $this->seed(GameSeeder::class);
         $this->assertSame(1, DB::table('game_worlds')->count());
-        $this->assertSame(20, DB::table('game_levels')->count());
+        $this->assertSame(100, DB::table('game_levels')->count());
     }
 
     public function test_student_dashboard_creates_one_grade_profile_and_tracks_the_current_level(): void
@@ -53,7 +54,7 @@ class FoundationTest extends TestCase
         $student = $this->demo('student');
 
         $this->actingAs($student)->getJson('/api/v1/game/dashboard')->assertOk()
-            ->assertJsonPath('world.grade', 6)
+            ->assertJsonPath('world.grade', 9)
             ->assertJsonPath('profile.characterReady', false)
             ->assertJsonPath('profile.totalXp', 0)
             ->assertJsonPath('profile.coins', 0)
@@ -91,37 +92,37 @@ class FoundationTest extends TestCase
         config(['learning.game_enabled' => true]);
         $demo = DB::table('institutions')->where('demo', true)->value('id');
         DB::table('game_worlds')->insert([
-            'institution_id' => $demo, 'grade' => 7, 'slug' => 'mountain-expedition', 'name' => 'Mountain Expedition',
+            'institution_id' => $demo, 'grade' => 10, 'slug' => 'modern-engineering-city', 'name' => 'Modern Engineering City',
             'status' => 'published', 'published_at' => now(),
         ]);
         $other = DB::table('institutions')->insertGetId(['name' => 'Other School']);
         DB::table('game_worlds')->insert([
-            'institution_id' => $other, 'grade' => 6, 'slug' => 'wonderwood-discovery-island', 'name' => 'Other Wonderwood',
+            'institution_id' => $other, 'grade' => 9, 'slug' => 'desert-research-route', 'name' => 'Other Desert',
             'status' => 'published', 'published_at' => now(),
         ]);
         $otherTeacher = User::create([
             'name' => 'Other teacher', 'email' => 'teacher@other.example', 'password' => 'Password!123',
             'role' => 'teacher', 'institution_id' => $other,
         ]);
-        $otherClass = DB::table('classes')->insertGetId(['institution_id' => $other, 'name' => '6 A', 'grade' => 6]);
+        $otherClass = DB::table('classes')->insertGetId(['institution_id' => $other, 'name' => '9 A', 'grade' => 9]);
         DB::table('class_members')->insert(['class_id' => $otherClass, 'user_id' => $otherTeacher->id]);
 
         // Student: only enrolled grade, no staff-only fields.
         $this->actingAs($this->demo('student'))->getJson('/api/v1/game/worlds')->assertOk()
-            ->assertJsonCount(1, 'worlds')->assertJsonPath('worlds.0.grade', 6)
+            ->assertJsonCount(1, 'worlds')->assertJsonPath('worlds.0.grade', 9)
             ->assertJsonMissingPath('worlds.0.status');
 
         // Teacher: grades of own classes, with configuration counts.
         $this->actingAs($this->demo('teacher'))->getJson('/api/v1/game/worlds')->assertOk()
             ->assertJsonCount(1, 'worlds')->assertJsonPath('worlds.0.status', 'published')
-            ->assertJsonPath('worlds.0.levelCount', 20)->assertJsonPath('worlds.0.publishedLevelCount', 0);
+            ->assertJsonPath('worlds.0.levelCount', 100)->assertJsonPath('worlds.0.publishedLevelCount', 0);
 
         // Admin: every world in own institution, never another tenant's.
         $this->actingAs($this->demo('admin'))->getJson('/api/v1/game/worlds')->assertOk()
-            ->assertJsonCount(2, 'worlds')->assertJsonMissing(['name' => 'Other Wonderwood']);
+            ->assertJsonCount(2, 'worlds')->assertJsonMissing(['name' => 'Other Desert']);
 
         $this->actingAs($otherTeacher)->getJson('/api/v1/game/worlds')->assertOk()
-            ->assertJsonCount(1, 'worlds')->assertJsonPath('worlds.0.name', 'Other Wonderwood');
+            ->assertJsonCount(1, 'worlds')->assertJsonPath('worlds.0.name', 'Other Desert');
 
         // Draft worlds are hidden from students; guardians and staff dashboards are refused.
         DB::table('game_worlds')->where('institution_id', $demo)->update(['status' => 'draft']);

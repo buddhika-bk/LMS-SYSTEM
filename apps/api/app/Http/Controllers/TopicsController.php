@@ -18,7 +18,7 @@ class TopicsController
                 Rule::unique('topics')->where('institution_id', $access->user->institution_id)],
             'title' => 'required|string|max:180', 'subtitle' => 'nullable|string|max:180',
             'description' => 'required|string|max:1800', 'chapter' => 'required|string|max:180',
-            'grade' => 'required|integer|between:1,13', 'language' => 'nullable|in:si,en,ta',
+            'grade' => 'required|'.\App\Domain\Grades::rule(), 'language' => 'nullable|in:si,en,ta',
             'minutes' => 'nullable|integer|between:1,120',
         ]);
 

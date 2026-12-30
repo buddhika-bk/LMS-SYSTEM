@@ -1,9 +1,9 @@
 import type { Workspace } from './api'
-import type { Locale } from './language'
+import { classLabel, type Locale } from './language'
 
 // Translate only the original sample text. Teacher edits and uploaded documents keep their wording.
 const sampleTranslations = new Map([
-  ['6 ශ්‍රේණිය A', 'Grade 6 A'],
+  ['9 ශ්‍රේණිය A', 'Grade 9 A'],
   ['MathPath ආදර්ශ පාඩම්', 'MathPath sample lessons'],
   ['පිළිතුරු සමාලෝචනය කර නැවත පුහුණු වන්න.', 'Review your answers and practice again.'],
   ['ඔබේ පිළිතුරු ගුරුවරයාගේ පරීක්ෂාවට යවා ඇත.', 'Your teacher will review your answers.'],
@@ -50,14 +50,16 @@ export function demoText(value: string, useEnglishDemo: boolean) {
 }
 
 export function displayWorkspace(data: Workspace, locale: Locale): Workspace {
-  if (!data.institution.demo || locale !== 'en') return data
-  const translate = (text: string) => demoText(text, true)
+  if (locale !== 'en') {
+    return { ...data, classes: data.classes.map(group => ({ ...group, name: classLabel(locale, group.name) })) }
+  }
+  const translate = (text: string) => classLabel(locale, demoText(text, Boolean(data.institution.demo)))
 
   return {
     ...data,
     topics: data.topics.map(topic => ({
-      ...topic, title: translate(topic.title), description: translate(topic.description),
-      chapter: translate(topic.chapter), reading: translate(topic.reading), example: translate(topic.example),
+      ...topic, title: topic.titleEn || translate(topic.title), description: translate(topic.description),
+      chapter: topic.chapterNumber ? `Lesson ${topic.chapterNumber}` : translate(topic.chapter), reading: translate(topic.reading), example: translate(topic.example),
       sourceTitle: topic.sourceTitle ? translate(topic.sourceTitle) : topic.sourceTitle,
     })),
     assignments: data.assignments.map(assignment => ({

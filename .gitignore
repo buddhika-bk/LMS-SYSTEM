@@ -14,3 +14,9 @@ __pycache__/
 *.sqlite-*
 *.log
 .phpunit.result.cache
+
+# Downloaded official textbooks (EPD copyright), reference only
+/textbooks/
+
+# cPanel packages: contain the live settings and database
+/deploy/

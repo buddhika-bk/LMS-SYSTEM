@@ -1,6 +1,6 @@
 # ගණිත මිතුරා · Ganitha Mithura
 
-Grade 6 Sinhala-medium mathematics learning platform with student, teacher, guardian, and administrator workspaces. The first curriculum follows the scope of the supplied software engineering architecture. Use the included synthetic data to try the workflows.
+Grades 9–11 Sinhala- and English-medium mathematics learning platform with student, teacher, guardian, and administrator workspaces. The first curriculum follows the scope of the supplied software engineering architecture. Use the included synthetic data to try the workflows.
 
 ## Run with Docker Desktop
 
@@ -115,7 +115,7 @@ Docker starts a scheduler for the opt-in in-app guardian digest on Mondays at 07
 
 ## Pilot and rollout
 
-The supplied PDF is an architecture blueprint. The demo uses original example content. To pilot the system with the intended curriculum, a teacher needs a Grade 6 Sinhala-medium maths textbook the institution is authorised to use and must review the extracted content before approval. Draft or uncertain material needs teacher review before it becomes official content or marks.
+The supplied PDF is an architecture blueprint. The demo uses original example content. To pilot the system with the intended curriculum, a teacher needs a Grade 9–11 maths textbook the institution is authorised to use and must review the extracted content before approval. Draft or uncertain material needs teacher review before it becomes official content or marks.
 
 The local tutor retrieves approved text with page citations and explains supported numerical examples. Scanned pages require teacher transcription or correction. Photo submissions go to teacher review. Parent summaries, in-app digests, and preferences are available in the workspace. Password reset links and outbound email notifications require mail provider configuration.
 

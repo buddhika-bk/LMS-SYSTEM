@@ -67,7 +67,7 @@ class LearningFlowTest extends TestCase
         $this->actingAs($student)->patchJson("/api/v1/notifications/$notification/read")->assertOk();
         $this->assertNotNull($this->getJson('/api/v1/workspace')->assertOk()->json('notifications.0.readAt'));
         $this->actingAs($this->demo('parent'))->getJson("/api/v1/parent/children/$student->id/weekly-report")
-            ->assertOk()->assertJsonPath('completed', 3)->assertJsonPath('mastery', 75)->assertJsonPath('weekly.completed', 3);
+            ->assertOk()->assertJsonPath('work.papers', 3)->assertJsonPath('weekly.work.papers', 3)->assertJsonPath('weekly.mastery', 75);
     }
 
     public function test_attempts_classes_and_reports_enforce_relationships(): void
@@ -85,7 +85,7 @@ class LearningFlowTest extends TestCase
         }
         $secondStudent = User::where('email', 'kavindu@demo.mathpath.lk')->sole();
         $this->actingAs($this->demo('parent'))->getJson("/api/v1/parent/children/$secondStudent->id/weekly-report")->assertNotFound();
-        $this->actingAs($this->demo('student'))->postJson('/api/v1/classes', ['name' => 'Forbidden', 'grade' => 6])->assertForbidden();
+        $this->actingAs($this->demo('student'))->postJson('/api/v1/classes', ['name' => 'Forbidden', 'grade' => 9])->assertForbidden();
     }
 
     public function test_teacher_approval_controls_pdf_visibility_in_tutor(): void

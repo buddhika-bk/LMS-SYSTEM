@@ -100,7 +100,7 @@ class TuteProgressTest extends TestCase
         $this->get($url)->assertOk()->assertHeader('Content-Disposition', 'attachment; filename=new-working.pdf');
 
         $otherStudent = User::factory()->create(['institution_id' => $teacher->institution_id, 'role' => 'student']);
-        $otherClass = DB::table('classes')->insertGetId(['institution_id' => $teacher->institution_id, 'name' => 'Grade 6 B', 'grade' => 6]);
+        $otherClass = DB::table('classes')->insertGetId(['institution_id' => $teacher->institution_id, 'name' => 'Grade 9 B', 'grade' => 9]);
         DB::table('class_members')->insert(['class_id' => $otherClass, 'user_id' => $otherStudent->id]);
         $this->getJson("/api/v1/tutes/$tute/class-progress?studentId=$otherStudent->id")->assertNotFound();
         $this->actingAs($otherStudent)->getJson("/api/v1/tutes/$tute")->assertNotFound();

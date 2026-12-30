@@ -20,7 +20,7 @@ class PeopleController
         $data = $request->validate([
             'name' => ['required', 'string', 'max:120', Rule::unique('classes', 'name')
                 ->where('institution_id', $access->user->institution_id)],
-            'grade' => 'required|integer|between:1,13',
+            'grade' => 'required|'.\App\Domain\Grades::rule(),
         ]);
 
         return DB::transaction(function () use ($access, $data) {
@@ -143,15 +143,13 @@ class PeopleController
     {
         $access = new WorkspaceAccess($request->user());
         $access->requireRole('parent');
-        $child = $access->children()->find($id) ?? abort(404);
-        $report = Progress::report($child, $access->user->institution_id);
+        abort_unless($access->children()->where('users.id', $id)->exists(), 404);
+        $child = User::findOrFail($id);
         $end = now();
         $start = $end->copy()->subDays(7);
-        $recent = Progress::finalAttempts($id, $access->user->institution_id)
-            ->whereBetween('submitted_at', [$start, $end])->get(['attempts.total', 'attempts.score']);
 
-        return [...$report, 'weekly' => [
-            ...Progress::summary($recent),
+        return [...Progress::report($child), 'weekly' => [
+            ...Progress::activity($child, $start, $end),
             'from' => $start->toDateString(),
             'through' => $end->toDateString(),
         ]];

@@ -1,18 +1,20 @@
 import { useEffect, useState, type FormEvent, type ReactNode } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { api, ApiError, type Topic } from './api'
-import { useLanguage, type Translate } from './language'
+import { classLabel, named, useLanguage, type Locale, type Translate } from './language'
+import { TuteAnswerForm, TuteResults, type TuteQuestion } from './tute-questions'
 import { Button, dateLabel, Empty, Field, Icon, Notice, PageTitle, Progress, SectionTitle } from './ui'
 import './tutes.css'
 
 type Tute = {
-  id: number; title: string; instructions: string | null
-  topicId: number; topicTitle: string; topicSubtitle: string; grade: number; className: string
+  id: number; title: string; titleEn?: string | null; instructions: string | null; instructionsEn?: string | null
+  topicId: number; topicTitle: string; topicTitleEn?: string | null; topicSubtitle: string; grade: number; className: string | null
   fileUrl: string; exerciseCount: number; completedExercises: number; percent: number
 }
 type TuteExercise = {
   number: number; answer: string | null; attachment: { name: string; url: string } | null
   submittedAt: string | null; updatedAt: string | null
+  questions: TuteQuestion[]; score: number | null; total: number | null
 }
 type TuteDetail = { tute: Tute; exercises: TuteExercise[] }
 type Learner = { id: number; name: string; completedExercises: number; percent: number }
@@ -23,6 +25,11 @@ type ClassProgress = {
 }
 type Draft = { answer: string; file?: File }
 const attachmentLimit = 8 * 1024 * 1024
+
+/** The tute PDF in the chosen language (a tute with one PDF returns that PDF). */
+export function tutePdf(locale: Locale, url: string) {
+  return locale === 'en' ? `${url}?lang=en` : url
+}
 
 function useTuteData<T>(path: string | null) {
   const [result, setResult] = useState<{ path: string; value?: T; error?: unknown }>()
@@ -48,7 +55,7 @@ function useTuteData<T>(path: string | null) {
 function tuteError(error: unknown, t: Translate) {
   if (error instanceof ApiError) {
     if (error.status === 403 || error.status === 404) return t('මේ ටියුට් එකට ප්‍රවේශය නැහැ.', 'You do not have access to this tute.')
-    if (error.status === 413) return t('8 MB දක්වා ගොනුවක් තෝරන්න.', 'Choose an attachment up to 8 MB.')
+    if (error.status === 413) return t('8 මෙගාබයිට් දක්වා ගොනුවක් තෝරන්න.', 'Choose an attachment up to 8 MB.')
     if (error.status === 429) return t('මඳ වේලාවකින් නැවත උත්සාහ කරන්න.', 'Wait a moment and try again.')
     return error.message
   }
@@ -81,34 +88,35 @@ function OpenPdf({ href, children }: { href: string; children: ReactNode }) {
 }
 
 export function StudentLessonTute({ item }: {
-  item: Pick<Tute, 'id' | 'title' | 'instructions' | 'fileUrl'> & { exerciseCount: number | null; completedExercises?: number }
+  item: Pick<Tute, 'id' | 'title' | 'titleEn' | 'instructions' | 'instructionsEn' | 'fileUrl'> & { exerciseCount: number | null; completedExercises?: number }
 }) {
-  const { t } = useLanguage()
+  const { t, locale } = useLanguage()
+  const instructions = named(locale, item.instructions ?? '', item.instructionsEn)
   return <article>
-    <div className="entry-heading"><h3>{item.title}</h3><span className="grade-pill">{t('ටියුට්', 'Tute')}</span></div>
-    {item.instructions && <p className="preserve">{item.instructions}</p>}
+    <div className="entry-heading"><h3>{named(locale, item.title, item.titleEn)}</h3><span className="grade-pill">{t('ටියුට්', 'Tute')}</span></div>
+    {instructions && <p className="preserve">{instructions}</p>}
     <div className="tute-lesson-progress"><TuteProgress completed={item.completedExercises ?? 0} total={item.exerciseCount ?? 0} /></div>
     <div className="tute-actions">
       <Link className="text-link" to={`/tutes/${item.id}`}>{t('අභ්‍යාස කරන්න', 'Work on tute')} <Icon name="right" size={16} /></Link>
-      <a className="text-link" href={item.fileUrl} target="_blank" rel="noopener noreferrer">{t('PDF එක බලන්න', 'View PDF')} <Icon name="diagonal" size={15} /></a>
+      <a className="text-link" href={tutePdf(locale, item.fileUrl)} target="_blank" rel="noopener noreferrer">{t('පීඩීඑෆ් එක බලන්න', 'View PDF')} <Icon name="diagonal" size={15} /></a>
     </div>
   </article>
 }
 
 function LessonName({ tute, topic }: {
-  tute: Pick<Tute, 'topicTitle' | 'topicSubtitle' | 'grade' | 'className'>; topic?: Topic
+  tute: Pick<Tute, 'topicTitle' | 'topicTitleEn' | 'topicSubtitle' | 'grade' | 'className'>; topic?: Topic
 }) {
   const { locale, t } = useLanguage()
-  const title = topic?.title || (locale === 'en' && tute.topicSubtitle ? tute.topicSubtitle : tute.topicTitle)
-  return <>{title} · {t(`${tute.grade} ශ්‍රේණිය`, `Grade ${tute.grade}`)} · {tute.className}</>
+  const title = topic?.title || named(locale, tute.topicTitle, tute.topicTitleEn || tute.topicSubtitle)
+  return <>{title} · {t(`${tute.grade} ශ්‍රේණිය`, `Grade ${tute.grade}`)}{tute.className ? ` · ${classLabel(locale, tute.className)}` : ''}</>
 }
 
 function TuteListRows({ tutes, topics }: { tutes: Tute[]; topics: Topic[] }) {
-  const { t } = useLanguage()
+  const { t, locale } = useLanguage()
   return <div className="tute-list">{tutes.map(tute => <Link className="item-row" to={`/tutes/${tute.id}`} key={tute.id}>
     <span className="icon-tile blue"><Icon name="file" size={23} /></span>
     <div className="row-copy">
-      <strong>{tute.title}</strong><p><LessonName tute={tute} topic={topics.find(topic => topic.id === tute.topicId)} /></p>
+      <strong>{named(locale, tute.title, tute.titleEn)}</strong><p><LessonName tute={tute} topic={topics.find(topic => topic.id === tute.topicId)} /></p>
       <span className={`meta ${tute.completedExercises === tute.exerciseCount ? 'tute-done' : ''}`}>
         {tute.completedExercises === tute.exerciseCount ? t('සම්පූර්ණයි', 'Complete') : tute.completedExercises ? t('කරමින් පවතී', 'In progress') : t('තවම අරඹා නැහැ', 'Not started')}
       </span>
@@ -145,7 +153,7 @@ export function StudentTutes({ topics, compact = false }: { topics: Topic[]; com
   </>
 }
 
-export function StudentTute({ topics }: { topics: Topic[] }) {
+export function StudentTute({ topics, userId }: { topics: Topic[]; userId: number }) {
   const { locale, t } = useLanguage()
   const { id } = useParams()
   const tuteData = useTuteData<TuteDetail>(`/tutes/${id}`)
@@ -195,20 +203,54 @@ export function StudentTute({ topics }: { topics: Topic[] }) {
     }
   }
 
+  async function sendAnswers(number: number, answers: Record<number, string>) {
+    if (!tute) return false
+    setSelected(number)
+    setSaving(true)
+    setError(undefined)
+    try {
+      tuteData.replace(await api<TuteDetail>(`/tutes/${tute.id}/exercises/${number}/answers`, 'POST', { answers }))
+      window.scrollTo({ top: 0 })
+      return true
+    } catch (reason) {
+      setError(reason)
+      return false
+    } finally {
+      setSaving(false)
+    }
+  }
+
+  const instructions = tute ? named(locale, tute.instructions ?? '', tute.instructionsEn) : ''
+  const fileField = active && <>
+    <Field label={active.attachment ? t('ගොනුව වෙනස් කරන්න (අවශ්‍ය නම්)', 'Replace the file (optional)') : t('ඔයාගේ වැඩේ ගොනුවක් එක් කරන්න', 'Attach your work')}>
+      <input type="file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png" disabled={saving} onChange={event => {
+        const file = event.target.files?.[0]
+        if (file && file.size > attachmentLimit) {
+          event.target.value = ''
+          changeDraft({ ...draft, file: undefined })
+          setError(new ApiError(413, ''))
+          return
+        }
+        changeDraft({ ...draft, file })
+      }} />
+    </Field>
+    <p className="tute-file-note">{draft.file ? draft.file.name : t('පීඩීඑෆ් හෝ ඡායාරූප · 8 මෙගාබයිට් දක්වා', 'PDF, JPG or PNG · Up to 8 MB')}</p>
+  </>
+  const next = exercises?.find(exercise => !exercise.submittedAt && exercise.number !== active?.number)
   const currentTopic = topics.find(topic => topic.id === tute?.topicId)
   return <>
     <Link className="text-link back-link" to="/tutes"><Icon name="back" size={18} /> {t('මගේ ටියුට්', 'My tutes')}</Link>
     {!tute || !exercises || !active ? <LoadState error={tuteData.error} retry={tuteData.retry} /> : <>
-      <PageTitle title={tute.title} description={currentTopic?.title || tute.topicTitle} />
+      <PageTitle title={named(locale, tute.title, tute.titleEn)} description={currentTopic?.title || named(locale, tute.topicTitle, tute.topicTitleEn)} />
       <div className="tute-details">
         <section className="panel tute-overview">
           <TuteProgress completed={tute.completedExercises} total={tute.exerciseCount} />
           <div className="tute-actions">
-            <OpenPdf href={tute.fileUrl}>{t('ටියුට් PDF එක බලන්න', 'Open tute PDF')}</OpenPdf>
+            <OpenPdf href={tutePdf(locale, tute.fileUrl)}>{t('ටියුට් පීඩීඑෆ් එක බලන්න', 'Open tute PDF')}</OpenPdf>
             <Link className="text-link" to={`/topics/${tute.topicId}`}>{t('පාඩමට යන්න', 'Go to lesson')} <Icon name="right" size={16} /></Link>
           </div>
-          {tute.instructions && <p className="preserve">{tute.instructions}</p>}
-          <p className="tute-file-note">{t('PDF එකේ අංක අනුව අභ්‍යාසය තෝරා, පිළිතුරක් හෝ ලිඛිත වැඩේ ගොනුවක් ඉදිරිපත් කරන්න.', 'Use the exercise numbers in the PDF. Submit an answer or a file showing your work for each exercise.')}</p>
+          {instructions && <p className="preserve">{instructions}</p>}
+          {!active.questions.length && <p className="tute-file-note">{t('පීඩීඑෆ් එකේ අංක අනුව අභ්‍යාසය තෝරා, පිළිතුරක් හෝ ලිඛිත වැඩේ ගොනුවක් ඉදිරිපත් කරන්න.', 'Use the exercise numbers in the PDF. Submit an answer or a file showing your work for each exercise.')}</p>}
         </section>
         <div className="tute-workspace">
           <nav className="panel" aria-label={t('ටියුට් අභ්‍යාස', 'Tute exercises')}>
@@ -228,7 +270,21 @@ export function StudentTute({ topics }: { topics: Topic[] }) {
             <SectionTitle title={t(`අභ්‍යාසය ${active.number}`, `Exercise ${active.number}`)}>
               {active.submittedAt && <span className="status green">{t('ඉදිරිපත් කළා', 'Submitted')}</span>}
             </SectionTitle>
-            <form className="form-stack" onSubmit={submit} key={active.number}>
+            {active.questions.length > 0 ? active.submittedAt
+              ? <><TuteResults questions={active.questions} score={active.score} total={active.total} />
+                <form className="form-stack written-work" onSubmit={submit}>
+                  <h3>{t('ලියූ වැඩ (අත්‍යවශ්‍ය නොවේ)', 'Your written work (optional)')}</h3>
+                  {active.attachment && <a className="text-link" href={active.attachment.url} target="_blank" rel="noopener noreferrer"><Icon name="file" size={16} /> {active.attachment.name}</a>}
+                  {fileField}
+                  {error != null && <Notice>{tuteError(error, t)}</Notice>}
+                  {updated === active.number && <Notice tone="success">{t('ඔබේ ගොනුව ගුරුවරයාට යැව්වා.', 'Your file was sent to your teacher.')}</Notice>}
+                  <Button type="submit" variant="outline" disabled={saving || !draft.file}>{saving ? t('සුරකිමින්…', 'Saving…') : t('ගොනුව යවන්න', 'Send file')}</Button>
+                </form>
+                {next && <div className="tute-actions tq-next"><Button onClick={() => { setSelected(next.number); setError(undefined); window.scrollTo({ top: 0 }) }}>
+                  {t('ඊළඟ අභ්‍යාසය', 'Next exercise')} <Icon name="right" size={16} /></Button></div>}</>
+              : <TuteAnswerForm key={active.number} questions={active.questions} draftKey={`tute:${userId}:${tute.id}:${active.number}`} saving={saving}
+                error={error == null ? null : tuteError(error, t)} onSubmit={answers => sendAnswers(active.number, answers)} />
+            : <form className="form-stack" onSubmit={submit} key={active.number}>
               <Field label={t('ඔයාගේ පිළිතුර', 'Your answer')}>
                 <textarea rows={5} maxLength={4000} value={draft.answer} disabled={saving}
                   onChange={event => changeDraft({ ...draft, answer: event.target.value })} />
@@ -236,19 +292,7 @@ export function StudentTute({ topics }: { topics: Topic[] }) {
               {active.attachment && <a className="text-link" href={active.attachment.url} target="_blank" rel="noopener noreferrer">
                 <Icon name="file" size={16} /> {active.attachment.name}
               </a>}
-              <Field label={active.attachment ? t('ගොනුව වෙනස් කරන්න (අවශ්‍ය නම්)', 'Replace the file (optional)') : t('ඔයාගේ වැඩේ ගොනුවක් එක් කරන්න', 'Attach your work')}>
-                <input type="file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png" disabled={saving} onChange={event => {
-                  const file = event.target.files?.[0]
-                  if (file && file.size > attachmentLimit) {
-                    event.target.value = ''
-                    changeDraft({ ...draft, file: undefined })
-                    setError(new ApiError(413, ''))
-                    return
-                  }
-                  changeDraft({ ...draft, file })
-                }} />
-              </Field>
-              <p className="tute-file-note">{draft.file ? draft.file.name : t('PDF, JPG හෝ PNG · 8 MB දක්වා', 'PDF, JPG or PNG · Up to 8 MB')}</p>
+              {fileField}
               {error != null && <Notice>{tuteError(error, t)}</Notice>}
               {updated === active.number && <Notice tone="success">{t('අභ්‍යාසය සුරැකුණා. ප්‍රගතිය යාවත්කාලීන වුණා.', 'Exercise saved. Your progress is up to date.')}</Notice>}
               <div className="tute-actions">
@@ -261,7 +305,7 @@ export function StudentTute({ topics }: { topics: Topic[] }) {
                 }}>{t('ඊළඟ අභ්‍යාසය', 'Next exercise')} <Icon name="right" size={16} /></Button>}
               </div>
               {active.updatedAt && <p className="tute-date">{t('අවසන් වරට සුරැකූ දිනය', 'Last saved')} {dateLabel(active.updatedAt, locale)}</p>}
-            </form>
+            </form>}
           </section>
         </div>
       </div>
@@ -282,7 +326,7 @@ export function TeacherTuteProgress({ topics }: { topics: Topic[] }) {
   const learner = work.value?.student
   return <>
     <Link className="text-link back-link" to="/textbooks?tab=worksheets&kind=tute"><Icon name="back" size={18} /> {t('පාඩම් ගොනු', 'Lesson files')}</Link>
-    <PageTitle title={t('පන්තියේ ටියුට් ප්‍රගතිය', 'Class tute progress')} description={tute?.title} />
+    <PageTitle title={t('පන්තියේ ටියුට් ප්‍රගතිය', 'Class tute progress')} description={tute ? named(locale, tute.title, tute.titleEn) : undefined} />
     {!tute ? <LoadState error={overview.error} retry={overview.retry} /> : <>
       <section className="panel tute-overview">
         <p className="meta"><LessonName tute={tute} topic={topics.find(topic => topic.id === tute.topicId)} /></p>
@@ -290,7 +334,7 @@ export function TeacherTuteProgress({ topics }: { topics: Topic[] }) {
           `සිසුන් ${students.filter(student => student.completedExercises === tute.exerciseCount).length}/${students.length} දෙනෙක් සියලු අභ්‍යාස ඉදිරිපත් කර ඇත.`,
           `${students.filter(student => student.completedExercises === tute.exerciseCount).length}/${students.length} students have submitted every exercise.`,
         )}</p>
-        <OpenPdf href={tute.fileUrl}>{t('ටියුට් PDF එක බලන්න', 'Open tute PDF')}</OpenPdf>
+        <OpenPdf href={tutePdf(locale, tute.fileUrl)}>{t('ටියුට් පීඩීඑෆ් එක බලන්න', 'Open tute PDF')}</OpenPdf>
       </section>
       <div className="management-grid dash-section">
         <section className="panel action-panel">
@@ -310,6 +354,7 @@ export function TeacherTuteProgress({ topics }: { topics: Topic[] }) {
                 {learner.exercises.filter(exercise => exercise.submittedAt).map(exercise => <article key={exercise.number}>
                   <div className="entry-heading"><h3>{t(`අභ්‍යාසය ${exercise.number}`, `Exercise ${exercise.number}`)}</h3>
                     <span className="meta">{dateLabel(exercise.updatedAt, locale)}</span></div>
+                  {exercise.questions.length > 0 && <TuteResults questions={exercise.questions} score={exercise.score} total={exercise.total} name={learner.name} />}
                   {exercise.answer && <p className="preserve">{exercise.answer}</p>}
                   {exercise.attachment && <a className="text-link" href={exercise.attachment.url} target="_blank" rel="noopener noreferrer">
                     <Icon name="file" size={16} /> {exercise.attachment.name}

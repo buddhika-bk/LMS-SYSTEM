@@ -7,6 +7,7 @@ import { App } from './App'
 import { LanguageProvider } from './language'
 import './styles.css'
 import './theme.css'
+import './glass.css'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

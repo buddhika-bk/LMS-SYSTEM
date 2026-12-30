@@ -20,29 +20,29 @@ class LessonMaterialsTest extends TestCase
     {
         Storage::fake('local');
         $teacher = User::where('email', 'teacher@demo.mathpath.lk')->sole();
-        $gradeSixStudent = User::where('email', 'student@demo.mathpath.lk')->sole();
-        $gradeSevenStudent = User::factory()->create(['institution_id' => $teacher->institution_id, 'role' => 'student']);
+        $gradeNineStudent = User::where('email', 'student@demo.mathpath.lk')->sole();
+        $gradeTenStudent = User::factory()->create(['institution_id' => $teacher->institution_id, 'role' => 'student']);
         $classmate = User::factory()->create(['institution_id' => $teacher->institution_id, 'role' => 'student']);
-        $gradeSixClass = DB::table('classes')->where('grade', 6)->value('id');
+        $gradeNineClass = DB::table('classes')->where('grade', 9)->value('id');
         $this->actingAs($teacher);
-        $gradeSevenClass = $this->postJson('/api/v1/classes', ['name' => 'Grade 7 B', 'grade' => 7])
+        $gradeTenClass = $this->postJson('/api/v1/classes', ['name' => 'Grade 10 B', 'grade' => 10])
             ->assertOk()->json('id');
         DB::table('class_members')->insert([
-            ['class_id' => $gradeSevenClass, 'user_id' => $gradeSevenStudent->id],
-            ['class_id' => $gradeSevenClass, 'user_id' => $classmate->id],
+            ['class_id' => $gradeTenClass, 'user_id' => $gradeTenStudent->id],
+            ['class_id' => $gradeTenClass, 'user_id' => $classmate->id],
         ]);
         $topic = $this->postJson('/api/v1/topics', [
             'slug' => 'integers-7', 'title' => 'Integers', 'description' => 'Adding integers',
-            'chapter' => 'Integers', 'grade' => 7, 'language' => 'en',
+            'chapter' => 'Integers', 'grade' => 10, 'language' => 'en',
         ])->assertOk()->json('id');
 
-        $payload = ['classId' => $gradeSevenClass, 'topicId' => $topic, 'title' => 'Integers tute', 'kind' => 'tute', 'exerciseCount' => 4];
-        $this->upload([...$payload, 'classId' => $gradeSixClass])->assertNotFound();
+        $payload = ['classId' => $gradeTenClass, 'topicId' => $topic, 'title' => 'Integers tute', 'kind' => 'tute', 'exerciseCount' => 4];
+        $this->upload([...$payload, 'classId' => $gradeNineClass])->assertNotFound();
         $tute = $this->upload($payload)->assertOk()
             ->assertJsonPath('kind', 'tute')->assertJsonPath('exerciseCount', 4)
-            ->assertJsonPath('grade', 7)->assertJsonPath('topicId', $topic)
-            ->assertJsonPath('classId', $gradeSevenClass)->json();
-        $this->upload(['classId' => $gradeSevenClass, 'topicId' => $topic, 'title' => 'Integers quiz', 'kind' => 'quiz'])
+            ->assertJsonPath('grade', 10)->assertJsonPath('topicId', $topic)
+            ->assertJsonPath('classId', $gradeTenClass)->json();
+        $this->upload(['classId' => $gradeTenClass, 'topicId' => $topic, 'title' => 'Integers quiz', 'kind' => 'quiz'])
             ->assertOk()->assertJsonPath('kind', 'quiz')->assertJsonPath('exerciseCount', null);
         $this->getJson('/api/v1/lesson-worksheets')
             ->assertOk()->assertJsonPath('worksheets.1.exerciseCount', 4)
@@ -54,13 +54,13 @@ class LessonMaterialsTest extends TestCase
         ]);
         $this->actingAs($classmate)->getJson("/api/v1/topics/$topic/files")
             ->assertOk()->assertJsonPath('worksheets.1.completedExercises', 1);
-        $this->actingAs($gradeSevenStudent)->getJson("/api/v1/topics/$topic/files")
+        $this->actingAs($gradeTenStudent)->getJson("/api/v1/topics/$topic/files")
             ->assertOk()->assertJsonCount(2, 'worksheets')
             ->assertJsonMissingPath('worksheets.0.completedExercises')
             ->assertJsonPath('worksheets.1.id', $tute['id'])
             ->assertJsonPath('worksheets.1.completedExercises', 0);
         $this->get($tute['fileUrl'])->assertOk()->assertHeader('Content-Type', 'application/pdf');
-        $this->actingAs($gradeSixStudent)->getJson("/api/v1/topics/$topic/files")->assertNotFound();
+        $this->actingAs($gradeNineStudent)->getJson("/api/v1/topics/$topic/files")->assertNotFound();
         $this->getJson($tute['fileUrl'])->assertNotFound();
     }
 
@@ -70,7 +70,7 @@ class LessonMaterialsTest extends TestCase
         $teacher = User::where('email', 'teacher@demo.mathpath.lk')->sole();
         $this->actingAs($teacher);
         $payload = [
-            'classId' => DB::table('classes')->where('grade', 6)->value('id'),
+            'classId' => DB::table('classes')->where('grade', 9)->value('id'),
             'topicId' => DB::table('topics')->where('slug', 'fractions')->value('id'),
             'title' => 'Fractions exercises',
             'kind' => 'tute',
